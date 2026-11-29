@@ -1,12 +1,14 @@
 version: 2
+# Version updates are paused: every Dependabot branch costs a hosting build and
+# the auth packages must be upgraded together by hand. Raise the limits to turn
+# them back on. Security updates are configured in the repository settings and
+# are not affected by this file.
 updates:
   - package-ecosystem: npm
     directory: /
     schedule:
       interval: monthly
-    # Every open PR can trigger a hosting build, so keep the count low and
-    # leave major upgrades (Next, Prisma, React, ESLint...) to a human.
-    open-pull-requests-limit: 2
+    open-pull-requests-limit: 0
     groups:
       npm-minor-and-patch:
         update-types: [minor, patch]
@@ -17,7 +19,7 @@ updates:
     directory: /
     schedule:
       interval: monthly
-    open-pull-requests-limit: 1
+    open-pull-requests-limit: 0
     groups:
       actions:
         patterns: ["*"]
