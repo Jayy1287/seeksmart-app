@@ -1,0 +1,75 @@
+{
+  "slug": "solve-intelligence",
+  "name": "Solve Intelligence",
+  "vendor": "Solve Intelligence",
+  "websiteUrl": "https://www.solveintelligence.com/",
+  "slice": "legal-disputes-ip",
+  "categorySlug": "legal",
+  "shortDescription": "Workspace where patent attorneys draft applications, answer examiners and build claim charts.",
+  "longDescription": "Solve Intelligence covers the writing side of patent work. An attorney loads an inventor's notes and works with the AI in an editor to produce claims, a description and figures in the firm's own template. It handles chemical structures and gene sequences, and a review step marks inconsistent terms and unsupported wording. When a patent office objects, it analyses the letter and drafts a reply. Other tools chart a patent against a product or earlier documents. Law firms and company patent teams in Europe, the US and elsewhere use it. A registered patent attorney must check every claim and citation, because a mistake in scope can cost the client the patent.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "proprietary-data"
+    ],
+    "why": "It produces whole patent applications with figures, chemical structures and biological sequences in an office's format, checks claim wording for consistency, and draws on examiner statistics and licensed litigation data that an assistant does not have.",
+    "assistantInstead": "For a plain description of your invention to take to a patent attorney, a private assistant account is enough."
+  },
+  "bestFor": "Patent law firms and in-house patent departments that draft or prosecute applications regularly.",
+  "notFor": "Inventors hoping to file without an attorney, or firms that file only one or two patents a year.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services",
+    "pharmaceutical-and-life-sciences",
+    "manufacturing-and-logistics",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; no prices were shown on its site on 19 December 2026.",
+  "integrations": [
+    "LexisNexis",
+    "PatentRenewal.com"
+  ],
+  "alternatives": [
+    "DeepIP",
+    "Patlytics",
+    "Rowan Patents"
+  ],
+  "useCases": [
+    {
+      "slug": "patent-and-trademark-search",
+      "fitScore": 89,
+      "bestFor": "Attorneys drafting applications, answering examiners and building claim charts every week.",
+      "limitations": "Quote-only pricing, and drafting is stronger than its role as a first search tool.",
+      "implementationNote": "Build one template from a past application you are proud of, then compare a new draft with your usual hours and edits."
+    },
+    {
+      "slug": "litigation-preparation",
+      "fitScore": 66,
+      "bestFor": "Claim charts that set a patent against a product or earlier documents.",
+      "limitations": "Patent disputes only, and each chart entry needs checking against its source.",
+      "implementationNote": "Try it on a closed case where the final chart already exists."
+    }
+  ],
+  "evidence": "Thomson Reuters began offering it to patent firms in 2026 and puts its users at over 700 firms and companies; it is a commercial partner, and no independent accuracy test was found.",
+  "sources": [
+    "https://www.solveintelligence.com/",
+    "https://www.solveintelligence.com/product/drafting",
+    "https://legal.thomsonreuters.com/blog/thomson-reuters-and-solve-intelligence-bring-dedicated-patent-ai-to-ip-firms/",
+    "https://www.solveintelligence.com/blog/post/page-white-farrer-adopts-solve-intelligence-for-ai-assisted-patent-drafting",
+    "https://resources.rework.com/tools/ai-tools/best-ai-tools-for-patent-drafting-2026"
+  ],
+  "checkedAt": "2026-12-19"
+}

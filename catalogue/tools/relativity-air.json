@@ -1,0 +1,78 @@
+{
+  "slug": "relativity-air",
+  "name": "Relativity aiR",
+  "vendor": "Relativity",
+  "websiteUrl": "https://www.relativity.com/platform/",
+  "slice": "legal-disputes-ip",
+  "categorySlug": "legal",
+  "shortDescription": "Platform for reviewing very large legal document sets, with AI that marks relevance, key issues and privilege.",
+  "longDescription": "Relativity aiR, formerly RelativityOne, is where law firms, companies and agencies load the emails, chats, files and recordings gathered for a lawsuit or investigation. It groups duplicates and threads, transcribes audio and lets teams tag, redact and produce documents. aiR Review reads each document against written instructions and recommends whether it matters, while Privilege looks for lawyer-client material and helps build the log. Case Strategy pulls facts together for the legal team. Outputs are coded document sets, productions and logs that can be defended to the other side. A qualified lawyer must set the instructions, test samples and sign off what is disclosed or withheld.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "It holds millions of emails, chats and recordings in one governed workspace, records every coding decision, and produces redacted sets and privilege logs. An assistant has no such record and cannot take in a matter that size.",
+    "assistantInstead": "For a few dozen documents that you can read yourself, an assistant on a business plan can summarise them and suggest a timeline."
+  },
+  "bestFor": "Large firms, corporate legal departments, agencies and review providers with big or contested matters.",
+  "notFor": "Small firms with an occasional modest case and nobody trained to administer a discovery platform.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services",
+    "public-sector",
+    "banking-and-payments",
+    "pharmaceutical-and-life-sciences"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. Pay as you go, or a one- or three-year data commitment; the main AI review tools are included with committed volume. Checked 19 December 2026.",
+  "integrations": [
+    "Claude",
+    "Gemini",
+    "Microsoft Copilot",
+    "GPT Enterprise",
+    "MCP",
+    "Microsoft Word"
+  ],
+  "alternatives": [
+    "Everlaw",
+    "DISCO",
+    "Nuix Discover",
+    "Logikcull"
+  ],
+  "useCases": [
+    {
+      "slug": "ediscovery-review",
+      "fitScore": 93,
+      "bestFor": "Very large matters where the other side or the court may question how documents were chosen.",
+      "limitations": "Needs trained administrators; small firms usually reach it through a service provider.",
+      "implementationNote": "Have senior lawyers code a sample first, refine the instructions against it, then measure what the AI missed before relying on it."
+    },
+    {
+      "slug": "litigation-preparation",
+      "fitScore": 72,
+      "bestFor": "Finding key facts and themes in a case whose documents already sit in the platform.",
+      "limitations": "Case Strategy draws on the loaded documents, so it makes little sense without a discovery project.",
+      "implementationNote": "Turn on Case Strategy once review has settled and check each cited document before using it."
+    }
+  ],
+  "evidence": "In Schulte v. LinkedIn (2026), a US federal court declined to apply heightened scrutiny to LinkedIn's use of Relativity aiR, judging it by ordinary discovery standards, as Paul, Weiss reports.",
+  "sources": [
+    "https://www.relativity.com/platform/",
+    "https://www.relativity.com/platform/pricing/",
+    "https://www.paulweiss.com/insights/publications/federal-e-discovery-court-evaluates-generative-ai-review-under-established-discovery-principles",
+    "https://learn.g2.com/best-ediscovery-software"
+  ],
+  "checkedAt": "2026-12-19"
+}

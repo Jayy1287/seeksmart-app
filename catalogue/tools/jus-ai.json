@@ -1,0 +1,72 @@
+{
+  "slug": "jus-ai",
+  "name": "Jus AI",
+  "vendor": "Jus Mundi",
+  "websiteUrl": "https://jusmundi.com/",
+  "slice": "legal-disputes-ip",
+  "categorySlug": "legal",
+  "shortDescription": "Research assistant for international arbitration that answers from a large private collection of awards and treaties.",
+  "longDescription": "Jus AI sits on top of Jus Mundi, a French database of international arbitration awards, court decisions, treaties and rules. A lawyer asks a question in ordinary language, sees the research plan, and gets an answer with numbered links to the passages used. It can draft a memo or email, read an uploaded document and work in several languages. Subscribers to the ICC's library can limit a search to ICC sources. Arbitration teams, institutions such as the Dubai International Arbitration Centre and law school libraries use it. A law librarian who tried it found that one fair test question returned nothing. A qualified lawyer must read each cited source before relying on it.",
+  "edge": {
+    "types": [
+      "proprietary-data"
+    ],
+    "why": "It answers from a licensed collection of arbitral awards, procedural orders and institutional guides, some published through agreements with arbitration centres. Much of this is not openly on the web, so an assistant cannot read or cite it.",
+    "assistantInstead": "For a plain explanation of how arbitration works, or help wording a simple letter, an assistant is enough."
+  },
+  "bestFor": "Law firms, arbitrators and institutions handling international commercial, investment or sports arbitration.",
+  "notFor": "Domestic court cases, small claims, or firms that see an arbitration only once in a while.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Subscription by quote; a librarian's March 2026 review says free trials and single-user academic licences exist. The vendor's own site could not be read. Checked 19 December 2026.",
+  "integrations": [
+    "Claude",
+    "Legora"
+  ],
+  "alternatives": [
+    "Kluwer Arbitration",
+    "Investor-State LawGuide",
+    "Westlaw"
+  ],
+  "useCases": [
+    {
+      "slug": "litigation-preparation",
+      "fitScore": 77,
+      "bestFor": "Finding awards, arguments and arbitrator decisions to support an international arbitration case.",
+      "limitations": "Arbitration and international law only, and answers draw only on the libraries in your subscription.",
+      "implementationNote": "Use a trial to repeat research from a finished case and see which key awards it finds or misses."
+    },
+    {
+      "slug": "legal-research",
+      "fitScore": 82,
+      "bestFor": "Cited research across awards, treaties and arbitration rules.",
+      "limitations": "Leading treatises held by other publishers are not included.",
+      "implementationNote": "Open every numbered source and read it, as the tool gives links and extracts for this purpose."
+    }
+  ],
+  "evidence": "A Brooklyn Law School librarian tested it in March 2026 and described cited answers as well as a failed query; the ICC confirms its library is built in. The vendor's main site blocked automated reading.",
+  "sources": [
+    "https://crivblog.com/2026/03/23/new-jus-ai-single-user-license-option-for-academic-libraries/",
+    "https://iccwbo.org/news-publications/news/icc-dispute-resolution-library-integrates-jus-mundi-ai-tool/",
+    "https://dailyjus.com/news/2026/05/white-case-adopts-jus-ai-becomes-first-joint-customer-of-jus-mundi-legora-agent-to-agent-integration",
+    "https://www.zawya.com/en/press-release/companies-news/ai-innovation-partnership-dubai-international-arbitration-centre-partners-with-jus-mundi-and-jus-ai-to-accelerate-ai-innovation-in-arbitration-491630",
+    "https://claude.com/marketplace/plugins/jus-mundi"
+  ],
+  "checkedAt": "2026-12-19"
+}

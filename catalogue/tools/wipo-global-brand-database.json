@@ -1,0 +1,58 @@
+{
+  "slug": "wipo-global-brand-database",
+  "name": "WIPO Global Brand Database",
+  "vendor": "World Intellectual Property Organization",
+  "websiteUrl": "https://www.wipo.int/en/web/global-brand-database",
+  "slice": "legal-disputes-ip",
+  "categorySlug": "legal",
+  "shortDescription": "Free worldwide trade mark search by name, owner, goods or similar image, run by the UN intellectual property agency.",
+  "longDescription": "The Global Brand Database is a public search service from the World Intellectual Property Organization, the United Nations agency for patents and trade marks. It brings together international marks registered under the Madrid system, protected place names such as food origins, state emblems, medicine names and the registers of participating countries. You can search by word, name, number or type of goods, or upload a picture to find logos that look alike, and combine these to narrow the list. Small businesses, designers, students and trade mark lawyers use it for a first check. WIPO itself advises also checking national registers; ask a trade mark attorney before you spend money on a brand or file.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It compares a logo or name with trade mark records supplied by national offices and the Madrid system, including by image similarity. An assistant cannot search those registers by picture and may wrongly say a name is free.",
+    "assistantInstead": "To brainstorm brand names before checking any of them, an assistant is enough."
+  },
+  "bestFor": "Founders, designers, small firms and lawyers anywhere who want a first look at whether a name or logo is taken.",
+  "notFor": "A final decision that a brand is safe, or continuous watching for new conflicting marks.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free public service, with free webinars on how to use it. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "USPTO Trademark Search",
+    "TMview",
+    "Corsearch TrademarkNow"
+  ],
+  "useCases": [
+    {
+      "slug": "patent-and-trademark-search",
+      "fitScore": 83,
+      "bestFor": "A free first check on a brand name or logo before paying for a professional search.",
+      "limitations": "Not every national register is included, it does not search unregistered names, and it gives no legal view.",
+      "implementationNote": "Search the exact name, then similar spellings, then upload the logo, and repeat on your own national register."
+    }
+  ],
+  "evidence": "It is run by the UN's intellectual property agency and still growing: the national registers of Paraguay and Peru were added in March and April 2026.",
+  "sources": [
+    "https://www.wipo.int/en/web/global-brand-database",
+    "https://www.wipo.int/en/web/ai-tools-services/ipos-initiatives"
+  ],
+  "checkedAt": "2026-12-19"
+}

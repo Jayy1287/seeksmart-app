@@ -1,0 +1,63 @@
+{
+  "slug": "supio",
+  "name": "Supio",
+  "vendor": "Supio",
+  "websiteUrl": "https://www.supio.com/",
+  "slice": "legal-disputes-ip",
+  "categorySlug": "legal",
+  "shortDescription": "Turns medical records and bills into chronologies, demand packages and trial material for US injury lawyers.",
+  "longDescription": "Supio is made for US law firms that represent injured people. It takes in medical records, bills, photos, calls and emails, sorts them by event and provider, and builds a treatment timeline with a link to each page. It points out gaps in treatment, missing records and injuries that nobody has claimed for. Staff then use the same facts to draft demand packages and court documents or to ask questions during mediation and trial. It connects to case management systems and Westlaw. Single-injury cases and mass claims are both covered. A lawyer must check every medical fact, figure and demand against the records before it is sent, and a medical expert must support any claim about cause.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It reads thousands of pages of medical records and bills with models built for injury claims, adds human checking, and ties each treatment, gap and cost to its page. An assistant loses track at that volume and has no such check.",
+    "assistantInstead": "For a minor claim with a few pages of records, an assistant on a business plan can draft a timeline for you to check."
+  },
+  "bestFor": "US plaintiff firms, from small to large, with a steady flow of injury cases full of medical records.",
+  "notFor": "Injured people without a lawyer, defence teams, or firms outside the United States.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Built for US personal injury and mass tort practice, including US medical billing codes."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; the pricing page leads to a demo request. Checked 19 December 2026.",
+  "integrations": [
+    "Westlaw"
+  ],
+  "alternatives": [
+    "EvenUp",
+    "Eve",
+    "Mary Technology"
+  ],
+  "useCases": [
+    {
+      "slug": "litigation-preparation",
+      "fitScore": 86,
+      "bestFor": "Medical chronologies, demand packages and trial preparation in US injury and mass injury cases.",
+      "limitations": "Quote only, US claims only, and the published accuracy figures come from the vendor and its partner.",
+      "implementationNote": "Run two settled cases through it and compare the injuries, gaps and billing totals with your own file."
+    }
+  ],
+  "evidence": "Thomson Reuters, a commercial partner, reports its use on over 27,000 cases, including live transcript analysis in an Oregon trial that ended in a $24 million verdict; no independent accuracy test was found.",
+  "sources": [
+    "https://www.supio.com/",
+    "https://www.supio.com/supio-vs-evenup",
+    "https://www.supio.com/llms.txt",
+    "https://legal.thomsonreuters.com/blog/thomson-reuters-and-supio-ai-partnership-improves-personal-injury-case-outcomes/"
+  ],
+  "checkedAt": "2026-12-19"
+}

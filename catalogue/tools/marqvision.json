@@ -1,0 +1,63 @@
+{
+  "slug": "marqvision",
+  "name": "MarqVision",
+  "vendor": "MarqVision",
+  "websiteUrl": "https://www.marqvision.com/",
+  "slice": "legal-disputes-ip",
+  "categorySlug": "legal",
+  "shortDescription": "Finds fake products, copycat shops and impersonators online, then files and tracks the takedown requests.",
+  "longDescription": "MarqVision watches online shops, social networks and websites for people misusing a brand. It compares logos, product photos and prices with your own, scores each suspicious listing and puts it in front of you. Once you approve, it files the takedown request and follows it until the platform decides. Coverage includes Amazon, Shopee, Coupang, TikTok and, on higher plans, Chinese sites such as Taobao. Fashion, beauty, electronics and game companies use it. The largest plan adds lawyers, test purchases and court action. Check each listing before approving it, as a wrong report can hurt a lawful seller, and take advice from an IP lawyer when a seller disputes the claim.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It scans marketplaces, social networks and websites around the clock for copies of your logo and photos, files removal requests in each platform's format and tracks them. An assistant cannot watch those sites or file and follow hundreds of cases.",
+    "assistantInstead": "For one fake listing, use the marketplace's own report form and ask an assistant to help with the wording."
+  },
+  "bestFor": "Brands with a registered mark that keep finding fakes or copycat accounts across several platforms.",
+  "notFor": "Checking whether a new name is available, or businesses with no registered rights to enforce.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality",
+    "media-and-creators",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 119,
+  "pricingNote": "Base is $119 month to month, or $99 a month billed yearly, for 3 platforms and 30 takedowns. China sites need Max at $2,400 monthly. 14-day trial needs a card. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Corsearch",
+    "Red Points",
+    "BrandShield"
+  ],
+  "useCases": [
+    {
+      "slug": "patent-and-trademark-search",
+      "fitScore": 72,
+      "bestFor": "Enforcing a trade mark or copyright you already own against fakes sold online.",
+      "limitations": "It does not search whether a mark is free or file applications, and platforms decide whether to remove a listing.",
+      "implementationNote": "Register your mark in the countries where fakes sell first, because most platforms ask for proof of rights."
+    }
+  ],
+  "evidence": "Built In reported in September 2025 that it works with more than 350 brands and raised $48 million, from company information; no independent figure for removal rates was found.",
+  "sources": [
+    "https://www.marqvision.com/",
+    "https://www.marqvision.com/pricing",
+    "https://www.builtinla.com/articles/marqvision-raises-48m-series-b-20250917"
+  ],
+  "checkedAt": "2026-12-19"
+}

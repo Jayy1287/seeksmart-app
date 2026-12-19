@@ -1,0 +1,77 @@
+{
+  "slug": "everlaw",
+  "name": "Everlaw",
+  "vendor": "Everlaw",
+  "websiteUrl": "https://www.everlaw.com/",
+  "slice": "legal-disputes-ip",
+  "categorySlug": "legal",
+  "shortDescription": "Document review and trial preparation in one place, with cited AI answers, timelines and deposition tools.",
+  "longDescription": "Everlaw stores and sorts the evidence in a lawsuit or investigation, then carries it through to trial. Files are loaded from sources such as Microsoft 365 and Google Workspace, transcribed and grouped. Lawyers tag documents themselves or ask the AI to suggest tags with reasons. Deep Dive answers questions across the whole collection and links to the documents it used. The same workspace holds timelines, deposition transcripts and draft arguments, so facts found in review are not copied elsewhere. Law firms, companies and public bodies use it, with sites for the US, UK, Canada, EU and Australia. A lawyer must check AI tags by sampling and approve privilege and disclosure decisions.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "It can search and code matters of over 20 million documents, keeps an audit trail, and prepares redacted productions, transcripts and timelines from the same evidence. An assistant cannot hold or produce a set of that size.",
+    "assistantInstead": "For one transcript or a small bundle of documents, an assistant with file upload gives a usable summary."
+  },
+  "bestFor": "Litigation teams of any size beyond very small, including public agencies, that share a matter among many people.",
+  "notFor": "A one-off small dispute, or buyers who need a published price before speaking to sales.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. Unlimited users are included; several AI functions use extra credits when run in bulk. Checked 19 December 2026.",
+  "integrations": [
+    "Microsoft 365",
+    "Google Workspace",
+    "Zoom",
+    "Claude",
+    "Harvey",
+    "Gemini"
+  ],
+  "alternatives": [
+    "Relativity aiR",
+    "DISCO",
+    "Logikcull"
+  ],
+  "useCases": [
+    {
+      "slug": "ediscovery-review",
+      "fitScore": 91,
+      "bestFor": "Teams that want one place for review, depositions and trial preparation without charging each user.",
+      "limitations": "AI coding across many documents uses paid credits, so costs need watching on large sets.",
+      "implementationNote": "Test coding instructions on a small sample that lawyers have already marked, then compare before running the rest."
+    },
+    {
+      "slug": "litigation-preparation",
+      "fitScore": 80,
+      "bestFor": "Building timelines, deposition plans and first-draft arguments from documents already reviewed.",
+      "limitations": "Only as complete as the documents loaded, and excessive for a case with a thin file.",
+      "implementationNote": "Create the timeline during review, not after it, so key documents are added as they are found."
+    }
+  ],
+  "evidence": "Orrick ran its AI tagging on about 10,000 documents in a live IP case and estimated over 50% lower review cost, as told on Everlaw's site; G2's 2026 guide also ranks it among its top five.",
+  "sources": [
+    "https://www.everlaw.com/pricing/",
+    "https://www.everlaw.com/product/everlaw-ai/",
+    "https://www.everlaw.com/blog/ai-and-automation/everlaw-ai-assistant-is-transforming-how-orrick-handles-litigation-discovery/",
+    "https://www.lawnext.com/2024/10/the-three-principles-of-responsible-ai-development-and-other-takeaways-from-the-everlaw-summit.html",
+    "https://learn.g2.com/best-ediscovery-software"
+  ],
+  "checkedAt": "2026-12-19"
+}

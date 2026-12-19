@@ -1,0 +1,77 @@
+{
+  "slug": "clearbrief",
+  "name": "Clearbrief",
+  "vendor": "Clearbrief",
+  "websiteUrl": "https://clearbrief.com/",
+  "slice": "legal-disputes-ip",
+  "categorySlug": "legal",
+  "shortDescription": "Word add-in that checks every legal and factual citation in a brief and links each one to its source.",
+  "longDescription": "Clearbrief sits in Microsoft Word beside the document a litigator is writing. It finds every citation, opens the case or piece of evidence next to it, and flags sources that are missing, badly formatted or do not seem to support the sentence. The checks use fixed rules and not a text generator, and a report records who reviewed what before signing. It also builds timelines, tables of authorities, exhibits and hyperlinked versions for the court, and can examine an opponent's brief. Evidence can come from iManage, NetDocuments or Relativity. Solo lawyers, large firms and arbitrators use it. The signing lawyer must still read the cited sources, since a flag or a clean report is not proof.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It checks each citation inside Word against legal databases and the evidence in your document system using fixed rules, then saves an audit report. An assistant may invent a case, and cannot open the licensed source to prove that it exists.",
+    "assistantInstead": "To tidy the wording or structure of an argument that cites nothing, an assistant is enough."
+  },
+  "bestFor": "US litigators and paralegals who file briefs and need proof that every citation was checked.",
+  "notFor": "People representing themselves, or lawyers working mainly outside US courts.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Citation checks, tables of authorities and filing formats are built around US courts."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote or Microsoft AppSource; no price was shown on the vendor's site on 19 December 2026.",
+  "integrations": [
+    "Microsoft Word",
+    "LexisNexis",
+    "vLex Fastcase",
+    "iManage",
+    "NetDocuments",
+    "SharePoint",
+    "Relativity",
+    "Clio"
+  ],
+  "alternatives": [
+    "BriefCatch",
+    "LawDroid CiteCheck AI",
+    "Benchly"
+  ],
+  "useCases": [
+    {
+      "slug": "litigation-preparation",
+      "fitScore": 88,
+      "bestFor": "Checking a brief before it is signed, and building hyperlinked exhibits and tables of authorities.",
+      "limitations": "Built around US court practice, and full case text can depend on a LexisNexis subscription.",
+      "implementationNote": "Run it first on a brief you have already filed, and see what it flags that your team missed."
+    },
+    {
+      "slug": "legal-research",
+      "fitScore": 60,
+      "bestFor": "Confirming that a cited case exists and supports the sentence that relies on it.",
+      "limitations": "It checks and supports authorities but does not replace a research database.",
+      "implementationNote": "Make the report a fixed step before any partner signs."
+    }
+  ],
+  "evidence": "An ABA Journal technology column in June 2026 lists it among citation checkers for lawyers to consider, and LawNext described its audit report in December 2025; neither measured accuracy.",
+  "sources": [
+    "https://clearbrief.com/",
+    "https://www.lawnext.com/2025/12/clearbrief-launches-cite-check-report-to-give-law-firm-partners-an-audit-trail-against-ai-hallucinations.html",
+    "https://www.abajournal.com/columns/article/fighting-hallucinations-choosing-the-right-ai-citation-checkers"
+  ],
+  "checkedAt": "2026-12-19"
+}

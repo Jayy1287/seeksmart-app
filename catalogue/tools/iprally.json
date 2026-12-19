@@ -1,0 +1,70 @@
+{
+  "slug": "iprally",
+  "name": "IPRally",
+  "vendor": "IPRally Technologies",
+  "websiteUrl": "https://www.iprally.com/",
+  "slice": "legal-disputes-ip",
+  "categorySlug": "legal",
+  "shortDescription": "Patent search engine that finds earlier inventions from a description, claim, patent number or drawing.",
+  "longDescription": "IPRally, from Finland, finds earlier patents that could block or cancel a new one. You paste an invention description or claim, give a patent number or add a drawing, with no need for search codes. Its engine breaks the invention into parts and how they connect, then ranks documents that share that structure. Each result points to the passage or figure behind it. Agents can run several rounds and return a novelty chart and report. Company patent teams, patent attorneys and patent offices use it to decide whether to file, challenge a rival's patent or check a product is free to sell. A patent attorney or trained searcher must read the cited documents and decide what they mean.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It searches over 130 million patents from 58 jurisdictions with a model trained on patent examiners' own decisions, and compares how inventions are built instead of matching words. An assistant with web search sees only a scattered part of that record.",
+    "assistantInstead": "To learn what a patent is, or get a plain explanation of one you have already found, an assistant is enough."
+  },
+  "bestFor": "In-house patent teams, patent law firms, search firms and patent offices with a steady flow of searches.",
+  "notFor": "A lone inventor with one idea and no budget, or anyone needing a trade mark or logo search.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services",
+    "manufacturing-and-logistics",
+    "pharmaceutical-and-life-sciences",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. Sold per named seat on annual contracts, including a single-user plan; per-seat discounts from three seats. Checked 19 December 2026.",
+  "integrations": [
+    "MCP",
+    "API"
+  ],
+  "alternatives": [
+    "Patsnap",
+    "PQAI",
+    "Amplified",
+    "Questel Orbit"
+  ],
+  "useCases": [
+    {
+      "slug": "patent-and-trademark-search",
+      "fitScore": 91,
+      "bestFor": "Novelty, invalidity and freedom-to-operate searches by people who search often.",
+      "limitations": "Annual contracts and no public prices; it covers patents, not trade marks.",
+      "implementationNote": "Rerun five searches whose key documents you already know, and see how high each one ranks."
+    }
+  ],
+  "evidence": "The Finnish Patent and Registration Office announced in April 2020 that its examiners had started using IPRally's search on new applications, mainly at the early stage of examination.",
+  "sources": [
+    "https://www.iprally.com/",
+    "https://www.iprally.com/pricing",
+    "https://www.iprally.com/use-cases/prior-art-search",
+    "https://news.cision.com/patentti--ja-rekisterihallitus/r/prh-and-iprally-collaborate-on-the-application-of-ai-in-patent-examination,c3080280",
+    "https://www.iprally.com/case-studies/how-rpx-uses-iprally-to-provide-stronger-patent-risk-management-for-their-membership-base"
+  ],
+  "checkedAt": "2026-12-19"
+}

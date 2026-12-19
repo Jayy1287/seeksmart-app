@@ -1,0 +1,202 @@
+{
+  "slice": "legal-disputes-ip",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most where a dispute involves too much paper for people to read: sorting thousands of emails, building a timeline from a case file, checking citations and finding earlier patents. It also makes small, routine claims worth pursuing. It does not decide what is privileged, whether a brand or invention is safe to use, or how a case should be argued, and independent accuracy tests remain rare.",
+  "useCases": [
+    {
+      "slug": "ediscovery-review",
+      "outcome": "The documents that matter are found, private lawyer advice is held back, and the set handed over can be explained to a court.",
+      "painPoints": [
+        "Thousands of emails and chats must be read before a deadline",
+        "Confidential advice from a lawyer gets handed over by mistake",
+        "Outside review costs more than the dispute is worth"
+      ],
+      "requiredInputs": [
+        "Exports of the relevant mailboxes, chats, files and recordings",
+        "Clear written rules on what counts as relevant or privileged",
+        "A lawyer who can mark a sample and approve the final set"
+      ],
+      "successMetrics": [
+        "Share of relevant documents found in a checked sample",
+        "Privileged documents caught before handover",
+        "Cost per document reviewed"
+      ],
+      "implementationSteps": [
+        "Preserve the data and agree the date range and people covered",
+        "Have a lawyer mark a few hundred documents as the test set",
+        "Run the AI on that set and adjust the instructions",
+        "Review the rest, then sample what the AI left out"
+      ],
+      "effortLevel": "HIGH",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "We are being sued and have to go through five years of emails",
+        "The other side wants every document about this contract",
+        "How do I find the few messages that matter in 50,000?",
+        "An employee complained and I need to search Slack and email",
+        "I am scared of handing over something our lawyer told us in private",
+        "The law firm quoted a fortune just to read our files",
+        "We got a subpoena and I have no idea where to begin",
+        "How do I black out personal details on hundreds of pages?"
+      ]
+    },
+    {
+      "slug": "patent-and-trademark-search",
+      "outcome": "You learn early whether an idea, name or logo is likely to clash with someone else's, and spend legal fees where they count.",
+      "painPoints": [
+        "An idea turns out to be patented after money has been spent",
+        "A new name or logo is too close to one already registered",
+        "Drafting applications and answering examiners eats expert hours"
+      ],
+      "requiredInputs": [
+        "A plain description of the invention, or the name and logo",
+        "The countries and types of goods or services that matter",
+        "A patent or trade mark attorney for the final opinion"
+      ],
+      "successMetrics": [
+        "Known earlier documents found in a test search",
+        "Hours per search or application",
+        "Conflicts found before launch instead of after"
+      ],
+      "implementationSteps": [
+        "Write down what is new about the idea, or list the names to check",
+        "Run a free search first and save the closest matches",
+        "Use a professional tool or searcher for anything you will invest in",
+        "Take the results to an attorney before filing or launching"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-4 weeks",
+      "asks": [
+        "Has somebody already invented this?",
+        "Can I use this name for my shop without getting sued?",
+        "Does my logo look too much like another one?",
+        "I have an idea for a gadget and do not know if I can protect it",
+        "People are selling fake copies of my product online",
+        "I got a letter saying I am copying someone's patent",
+        "Patent lawyers are expensive, what can I check myself first?",
+        "Our engineers have ten inventions and we cannot afford to file them all"
+      ]
+    },
+    {
+      "slug": "litigation-preparation",
+      "outcome": "The case file becomes a checked story of what happened, with every fact and citation traced to its source.",
+      "painPoints": [
+        "Building a timeline from a messy file takes days",
+        "Contradictions between witnesses and documents are spotted too late",
+        "A filing contains a wrong or invented citation"
+      ],
+      "requiredInputs": [
+        "All case documents in readable form, including scans",
+        "The issues that have to be proved",
+        "A lawyer or trained paralegal to verify each entry"
+      ],
+      "successMetrics": [
+        "Hours to a first complete chronology",
+        "Facts added or corrected on checking",
+        "Citation errors found before filing"
+      ],
+      "implementationSteps": [
+        "Gather the file and remove duplicates",
+        "Build the timeline and check each entry against its page",
+        "List conflicts and missing documents and assign someone to each",
+        "Run a citation check before anything is signed"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-4 weeks",
+      "asks": [
+        "I have boxes of papers and need to work out what happened when",
+        "A customer owes me money and just ignores my invoices",
+        "How do I take someone to small claims court?",
+        "Two witnesses are telling different stories",
+        "I need to go through a thousand pages of hospital notes for an injury claim",
+        "I am worried the AI made up one of these court cases",
+        "We have a hearing next month and the file is a mess",
+        "Is it worth chasing a £900 unpaid bill?"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "recover-small-unpaid-invoices",
+      "name": "Recover small unpaid invoices",
+      "description": "Move overdue bills through a fixed path of reminder, formal letter and small claim, with regulated software preparing each step.",
+      "painPoint": "Small debts are written off because a solicitor would cost more than the bill.",
+      "expectedBenefit": "More old invoices paid, often before court, with little staff time.",
+      "startingPoint": "List invoices under £10,000 that are over 60 days late and not disputed, and begin with the clearest one.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-4 weeks",
+      "successMetrics": [
+        "Share of overdue invoices paid after the formal letter",
+        "Days from overdue to paid",
+        "Fees spent per pound recovered"
+      ],
+      "businessFunction": "finance",
+      "industries": [
+        "local-services",
+        "professional-services",
+        "construction-and-engineering",
+        "consulting-and-agencies"
+      ],
+      "useCases": [
+        "litigation-preparation",
+        "accounts-receivable"
+      ]
+    },
+    {
+      "slug": "build-case-timelines-faster",
+      "name": "Build case timelines faster",
+      "description": "Turn the full case file into one checked record of dated facts, then use it for letters, witness preparation and hearings.",
+      "painPoint": "Each person on the team rereads the same documents and keeps separate notes.",
+      "expectedBenefit": "Earlier sight of weak points and missing documents, and less repeated reading.",
+      "startingPoint": "Take a closed case with a good manual timeline and compare it with what the software produces.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 weeks",
+      "successMetrics": [
+        "Hours to a complete first timeline",
+        "Facts missed against the manual version",
+        "Share of entries verified by a person"
+      ],
+      "businessFunction": "legal-and-compliance",
+      "industries": [
+        "legal-services",
+        "insurance-operations",
+        "public-sector"
+      ],
+      "useCases": [
+        "litigation-preparation",
+        "ediscovery-review"
+      ]
+    },
+    {
+      "slug": "check-ideas-and-names-before-spending",
+      "name": "Check ideas and names before you spend",
+      "description": "Make a quick patent and trade mark search a fixed step before paying for a prototype, packaging or a website.",
+      "painPoint": "Clashes come to light after launch, when changing course costs most.",
+      "expectedBenefit": "Fewer forced name changes and wasted designs, and better questions for the attorney.",
+      "startingPoint": "Search your next product name and logo in a free public database, then send the closest matches to an attorney.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Share of new products checked before spending",
+        "Conflicts found before launch"
+      ],
+      "businessFunction": "legal-and-compliance",
+      "industries": [
+        "ecommerce",
+        "manufacturing-and-logistics",
+        "technology-and-cybersecurity",
+        "media-and-creators"
+      ],
+      "useCases": [
+        "patent-and-trademark-search"
+      ]
+    }
+  ],
+  "gaps": "No independent accuracy comparison of patent drafting, medical chronology or document review tools was found, so much of the evidence is from vendors, partners or customers. Professional trade mark clearance is thin: Corsearch TrademarkNow and Clarivate CompuMark were seen but not researched deeply enough to list. MikeLegal in India, with trade mark search and journal watching, is the first regional tool to look at next, followed by DeepIP, Patlytics and Nuix Discover. No suitable disputes tool was confirmed for Africa, the Middle East, Southeast Asia or East Asia. Nothing was found that is safe for people representing themselves beyond small debt claims in England and Wales."
+}

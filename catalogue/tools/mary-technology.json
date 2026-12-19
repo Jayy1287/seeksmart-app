@@ -1,0 +1,78 @@
+{
+  "slug": "mary-technology",
+  "name": "Mary Technology",
+  "vendor": "Mary Technology",
+  "websiteUrl": "https://www.marytechnology.com/",
+  "slice": "legal-disputes-ip",
+  "categorySlug": "legal",
+  "shortDescription": "Turns a case file into a checked chronology, with each fact tied to its page and contradictions flagged.",
+  "longDescription": "Mary is an Australian tool for lawyers facing thousands of pages of evidence. It splits and names each document, removes duplicates, reads handwriting and pulls out dated facts with a link to the page. It then marks where accounts conflict and where something seems to be missing, such as a reply nobody produced. When new documents arrive they are checked against the existing record. Lawyers verify entries and use them to build chronologies, tables and first drafts, and can let Claude, ChatGPT or Harvey read the same record. Firms use it in commercial, family and personal injury disputes. A lawyer must confirm each fact at its source before it reaches a court or the other side.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "It reads every page of a matter once and keeps a lasting record in which each fact is tied to its page, and only a person can mark it verified. An assistant starts afresh from whatever you paste and leaves no checked record for the team.",
+    "assistantInstead": "If the whole file is under about 50 clean pages, an assistant can draft a timeline that you then check line by line."
+  },
+  "bestFor": "Dispute teams of any size whose cases turn on who said what and when across a large file.",
+  "notFor": "Finding case law, or members of the public without a lawyer to check the record.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free for 100 pages a month. Paid plans start at 2,500 pages a month with unlimited users, price on request; pay as you go is also offered. Checked 19 December 2026.",
+  "integrations": [
+    "iManage",
+    "Smokeball",
+    "Claude",
+    "ChatGPT",
+    "Harvey",
+    "Microsoft Copilot",
+    "MCP"
+  ],
+  "alternatives": [
+    "Everlaw",
+    "Clearbrief",
+    "Supio",
+    "CaseFleet"
+  ],
+  "useCases": [
+    {
+      "slug": "litigation-preparation",
+      "fitScore": 91,
+      "bestFor": "Chronologies and contradiction checks in document-heavy commercial, family and injury cases.",
+      "limitations": "Prices are not published in full and large matters use up page allowances quickly.",
+      "implementationNote": "Use the free 100 pages on a finished case and compare its chronology with the one your team built."
+    },
+    {
+      "slug": "ediscovery-review",
+      "fitScore": 62,
+      "bestFor": "Sorting, naming and removing duplicates from documents received in a dispute.",
+      "limitations": "It is not a disclosure platform, so use another tool to redact, number and produce documents.",
+      "implementationNote": "Export the key documents from your review platform and build the fact record from those."
+    }
+  ],
+  "evidence": "Clayton Utz scored five AI platforms against work by 20 of its lawyers on one live matter and rolled out Mary, according to Mary's case study; LawNext separately covered the product and its 2026 funding.",
+  "sources": [
+    "https://www.marytechnology.com/au/",
+    "https://www.marytechnology.com/au/pricing/",
+    "https://www.marytechnology.com/au/faq/",
+    "https://www.marytechnology.com/us/customers/clayton-utz/",
+    "https://www.lawnext.com/2026/03/mary-technology-raises-a7m-to-bring-fact-management-platform-to-u-s-market.html"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "garfield",
+  "name": "Garfield AI",
+  "vendor": "Garfield.Law",
+  "websiteUrl": "https://www.garfield.law/",
+  "slice": "legal-disputes-ip",
+  "categorySlug": "legal",
+  "shortDescription": "Regulated AI law firm that chases unpaid invoices up to £10,000 through the English small claims court.",
+  "longDescription": "Garfield is a law firm whose service is delivered by software. You upload an unpaid invoice, or connect Xero, and it reads the debt, works out the interest you can claim and sends a polite reminder or a formal letter before action. If the customer still does not pay, it prepares and files the county court claim, applies for judgment or helps answer a defence, and gets directions and witness statements ready for trial. It can also help enforce a judgment. Sole traders, small companies, accountants and even other law firms use it. You should check the facts in each document yourself, and take advice from a solicitor if the debt is seriously disputed.",
+  "edge": {
+    "types": [
+      "regulated",
+      "acts-in-systems"
+    ],
+    "why": "It is a law firm authorised by the Solicitors Regulation Authority, and it sends the letters, files the county court claim and tracks the deadlines. An assistant can only draft text for you to send and cannot act as your regulated firm.",
+    "assistantInstead": "If you only want one polite reminder email, or want to understand how small claims work, an assistant is enough."
+  },
+  "bestFor": "Sole traders, small businesses, accountants and firms in England and Wales owed modest, well-documented sums.",
+  "notFor": "Debts over £10,000, claims outside England and Wales, or disputes that turn on complicated facts.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "uk-ireland"
+    ],
+    "note": "Covers the small claims court of England and Wales only."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Pay per step: £2 for a reminder and £7.50 for a letter before action, plus VAT; court stages and court fees cost more. Checked 19 December 2026.",
+  "integrations": [
+    "Xero"
+  ],
+  "alternatives": [
+    "Chaser",
+    "Money Claim Online"
+  ],
+  "useCases": [
+    {
+      "slug": "litigation-preparation",
+      "fitScore": 84,
+      "bestFor": "Simple unpaid invoices up to £10,000 in England and Wales, from first letter to trial papers.",
+      "limitations": "Not for larger, unusual or heavily disputed claims, and winning does not guarantee payment.",
+      "implementationNote": "Start with one clear overdue invoice, with the contract and emails to hand, and read every letter before it goes."
+    },
+    {
+      "slug": "accounts-receivable",
+      "fitScore": 74,
+      "bestFor": "Escalating invoices that ordinary reminders have failed to collect.",
+      "limitations": "It starts where normal credit control ends and does not replace ringing the customer.",
+      "implementationNote": "Connect Xero, then pick the oldest undisputed invoices first."
+    }
+  ],
+  "evidence": "The Solicitors Regulation Authority announced in May 2025 that it had authorised Garfield.Law, the first purely AI-based firm it had approved, after checking its quality, confidentiality and conflict controls.",
+  "sources": [
+    "https://www.garfield.law/",
+    "https://www.garfield.law/how-it-works",
+    "https://www.sra.org.uk/news/news/releases/2025/garfield-ai-authorised/",
+    "https://www.legalfutures.co.uk/latest-news/lawyers-using-ai-law-firm-to-recover-their-debts",
+    "https://apps.xero.com/uk/app/garfield"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "pqai",
+  "name": "PQAI",
+  "vendor": "PQAI",
+  "websiteUrl": "https://projectpq.ai/",
+  "slice": "legal-disputes-ip",
+  "categorySlug": "legal",
+  "shortDescription": "Free patent search that takes a plain-English idea and returns similar earlier patents and research papers.",
+  "longDescription": "PQAI is an open-source project, begun by AT&T and the Georgia IP Alliance, that lets anyone look for earlier inventions without learning patent search codes. You describe an idea or paste a patent claim, set a date if needed, and receive a ranked list of similar patents and papers. It also suggests classification codes and points out the main technical ideas in a patent. The paid plan shows more results, quotes the passages that match and exports the list. Inventors, students, university offices and small firms use it as a first pass. An empty result does not mean an idea is new, so ask a patent attorney to commission a full search before you file or sell.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It searches an index of over 100 million patents by meaning and can cut off results at a filing date. An assistant's web search reaches only some patents and cannot apply a date limit to a complete index, unless you connect it to a tool like this.",
+    "assistantInstead": "To understand a single patent you have already found, or to describe your idea more clearly, an assistant is enough."
+  },
+  "bestFor": "Inventors, students, university offices and small firms wanting a quick, cheap first check on an invention.",
+  "notFor": "The only search behind a filing, a lawsuit or a decision to launch, or any trade mark check.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 20,
+  "pricingNote": "Free plan shows up to 20 results per query. PQAI+ is $20 a month or $216 a year for up to 500 results. Checked 19 December 2026.",
+  "integrations": [
+    "Claude",
+    "ChatGPT",
+    "MCP",
+    "API"
+  ],
+  "alternatives": [
+    "Google Patents",
+    "Perplexity Patents",
+    "IPRally",
+    "The Lens"
+  ],
+  "useCases": [
+    {
+      "slug": "patent-and-trademark-search",
+      "fitScore": 78,
+      "bestFor": "A free first look at whether an invention already exists, before spending on a search or prototype.",
+      "limitations": "In its own test it found only 5 of 13 known references in the first 100 results, and it is weak on standards documents.",
+      "implementationNote": "Describe the idea in plain English, read at least 100 results, then follow the closest ones with More like this."
+    }
+  ],
+  "evidence": "Its own August 2026 test against public prize-winning references found at least one in four of five patent cases, but only 5 of 13 overall; Carnegie Mellon's site confirms the AT&T origin.",
+  "sources": [
+    "https://projectpq.ai/",
+    "https://projectpq.ai/pricing/",
+    "https://projectpq.ai/benchmarking-pqai-for-invalidity-searches-study/",
+    "https://www.cmu.edu/epp/patents/events/jurix2020/abstracts/zellner-abstract.html"
+  ],
+  "checkedAt": "2026-12-19"
+}

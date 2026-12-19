@@ -1,0 +1,64 @@
+{
+  "slug": "logikcull",
+  "name": "Logikcull",
+  "vendor": "Reveal",
+  "websiteUrl": "https://www.logikcull.com/",
+  "slice": "legal-disputes-ip",
+  "categorySlug": "legal",
+  "shortDescription": "Self-service discovery tool for small legal teams to upload, search, redact and hand over documents.",
+  "longDescription": "Logikcull lets a legal team drop in emails, Slack exports and other files and have them sorted, indexed and stripped of duplicates automatically. Staff then search, tag, redact and produce the documents that must be handed over for a lawsuit, subpoena, staff complaint or public records request. It can find personal details and transcribe audio, and an AI add-on answers questions about the facts. The design suits lawyers and paralegals who do not have a discovery specialist, and it does not charge by user. Now part of Reveal, it also links to separate collection and legal hold tools. A lawyer must decide what is relevant or privileged and check every production.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "It turns raw mailboxes, Slack exports and recordings into a searchable, deduplicated set, then redacts and numbers the files to hand over. An assistant cannot process those exports in bulk or keep the record of who reviewed what.",
+    "assistantInstead": "If you have a short folder of PDFs and no duty to hand anything over, an assistant can summarise them."
+  },
+  "bestFor": "Small and mid-sized firms, in-house teams, councils and universities with regular but manageable matters.",
+  "notFor": "Huge disputes with millions of records, or people who need advice on what they must disclose.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "legal-services",
+    "public-sector",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Monthly pay as you go charged per GB stored, minimum 10 GB, or annual plans; no amounts shown. Includes a free sample matter. Checked 19 December 2026.",
+  "integrations": [
+    "Slack",
+    "MCP",
+    "Onna"
+  ],
+  "alternatives": [
+    "Everlaw",
+    "DISCO",
+    "Nextpoint"
+  ],
+  "useCases": [
+    {
+      "slug": "ediscovery-review",
+      "fitScore": 82,
+      "bestFor": "Straightforward matters, subpoenas and staff investigations run by lawyers without a technical team.",
+      "limitations": "Less depth than Relativity or Everlaw for huge, contested cases; AI fact-finding is an add-on outside some plans.",
+      "implementationNote": "Use the sample matter first, then load one small closed case and time the work."
+    }
+  ],
+  "evidence": "G2's 2026 buyer guide, based on user reviews, names it best for small and mid-sized teams handling straightforward matters, though reviews are not a test of accuracy.",
+  "sources": [
+    "https://www.logikcull.com/pricing",
+    "https://learn.g2.com/best-ediscovery-software"
+  ],
+  "checkedAt": "2026-12-19"
+}
