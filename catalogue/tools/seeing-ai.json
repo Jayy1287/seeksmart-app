@@ -1,0 +1,60 @@
+{
+  "slug": "seeing-ai",
+  "name": "Seeing AI",
+  "vendor": "Microsoft",
+  "websiteUrl": "https://www.seeingai.com/",
+  "slice": "accessibility",
+  "categorySlug": "accessibility",
+  "shortDescription": "Free Microsoft app that speaks text, products, banknotes and scenes aloud for blind phone users.",
+  "longDescription": "Seeing AI turns a phone camera into a set of reading and recognition tools for people who are blind or have low vision. Short text is spoken the moment it enters the view, while page mode gives sound cues until a letter is lined up, then reads it in order. Beeps guide the user towards a barcode before the product name is spoken. Other modes identify banknotes, colours, light level, saved faces and personal belongings the user has taught it. It can describe photos and videos shared from other apps. Microsoft calls it an ongoing research project, so features may change.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It speaks continuously from the live camera and uses beeps and alignment cues to help a person who cannot see the screen aim it. A chatbot waits for a photo that has already been framed well.",
+    "assistantInstead": "If you already have a clear photo or document and want to ask questions about it, ChatGPT or Claude is as good."
+  },
+  "bestFor": "Blind and low-vision people who want a free, quick reader for post, packets, banknotes and labels.",
+  "notFor": "People who want a human to check the answer, or guidance while walking near traffic.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free to download with no paid tier listed. Checked 19 December 2026.",
+  "integrations": [
+    "iOS",
+    "Android"
+  ],
+  "alternatives": [
+    "Be My Eyes",
+    "Envision Ally"
+  ],
+  "useCases": [
+    {
+      "slug": "vision-assistance",
+      "fitScore": 89,
+      "bestFor": "Reading post, labels, barcodes and cash without sighted help",
+      "limitations": "No human back-up; some users report settings resetting",
+      "implementationNote": "Learn the short text and document modes first, then teach it your keys and wallet"
+    }
+  ],
+  "evidence": "A 2025 peer-reviewed study of 25 people with vision impairment found it improved completion of more searching and identifying tasks than Lookout or OrCam.",
+  "sources": [
+    "https://www.seeingai.com/",
+    "https://apps.apple.com/us/app/seeing-ai/id999062298",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11721483/"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "stampli",
+  "name": "Stampli",
+  "vendor": "Stampli",
+  "websiteUrl": "https://www.stampli.com",
+  "slice": "bookkeeping-and-payables",
+  "categorySlug": "finance",
+  "shortDescription": "Invoice approvals and coding for finance teams, with questions and answers kept on the invoice itself.",
+  "longDescription": "Stampli gives each supplier invoice its own page where the bill, coding, approvals and any discussion sit together. Its assistant, Billy, learns how a company codes, routes and matches invoices and fills in those fields for staff to confirm. Approvers can ask a question on the invoice instead of by email. Purchasing, supplier onboarding, bank and card payments and expense control are available as additional parts. It follows the fields already used in the ERP, so the finance system stays as it is. Payables clerks, department approvers and controllers use it daily, and a person releases payment.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It learns coding and routing across the company's own ERP fields and keeps approvals and comments as a record on each invoice. An assistant cannot chase ten approvers or write the result back to the finance system.",
+    "assistantInstead": "If one person approves every bill, an assistant can read the invoice and suggest a ledger code for you to enter."
+  },
+  "bestFor": "Mid-sized US companies where invoices stall because many departments must approve or explain them.",
+  "notFor": "Very small firms, or buyers who need a published price and full three-way matching in the basic package.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "construction-and-engineering",
+    "manufacturing-and-logistics",
+    "retail-and-hospitality",
+    "automotive-and-mobility"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "US-focused company and support; it can send cheques and bank transfers in the US and wires abroad."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only, with no dollar price on the vendor page. Semi-automated matching is included; full matching by Billy, purchasing and advanced vendor tools are separate. Checked 19 December 2026.",
+  "integrations": [
+    "Oracle NetSuite",
+    "Sage Intacct",
+    "SAP S/4HANA",
+    "Microsoft Dynamics 365",
+    "Acumatica",
+    "QuickBooks Online",
+    "Oracle Fusion",
+    "Dealertrack"
+  ],
+  "alternatives": [
+    "Vic.ai",
+    "Tipalti",
+    "Ramp"
+  ],
+  "useCases": [
+    {
+      "slug": "accounts-payable-automation",
+      "fitScore": 89,
+      "bestFor": "Many approvers across sites, where the delay is in questions and sign-off as much as data entry.",
+      "limitations": "Full automatic matching is a separate offer, and the quote must name each module.",
+      "implementationNote": "Start with one entity, import approval rules, and measure days from receipt to approval."
+    },
+    {
+      "slug": "spend-policy-review",
+      "fitScore": 70,
+      "bestFor": "Checking purchases against budgets and approvals before the invoice or card charge arrives.",
+      "limitations": "Expense auditing is lighter than in specialist tools such as AppZen.",
+      "implementationNote": "Add purchase requests only after invoice approval is running smoothly."
+    }
+  ],
+  "evidence": "Toolradar recorded 4.6 of 5 on G2 from 2,013 ratings and 4.8 on Capterra from 463 in September 2026; Stampli measures its assistant at 89% of field work.",
+  "sources": [
+    "https://www.stampli.com/",
+    "https://www.stampli.com/pricing/",
+    "https://toolradar.com/tools/stampli"
+  ],
+  "checkedAt": "2026-12-19"
+}

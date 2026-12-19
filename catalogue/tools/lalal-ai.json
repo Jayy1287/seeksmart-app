@@ -1,0 +1,68 @@
+{
+  "slug": "lalal-ai",
+  "name": "LALAL.AI",
+  "vendor": "LALAL.AI",
+  "websiteUrl": "https://www.lalal.ai",
+  "slice": "music",
+  "categorySlug": "audio",
+  "shortDescription": "Pulls vocals, drums, guitar, piano, strings and other parts out of a finished recording, or cleans up speech.",
+  "longDescription": "LALAL.AI separates a finished song into chosen parts, such as vocals and backing, lead and backing singers, drums, bass, piano, guitar, synth, strings or wind. It runs in a browser, on phones and on Windows, Mac and Linux computers. The Pro plan also offers a plug-in for music software, processing on your own machine and an API. Related tools remove echo and background noise from voice recordings. DJs, remixers, karaoke makers and video editors use it when the original multitrack no longer exists. Each extra part you extract uses more of your monthly fast minutes. You still need permission from the rights holders before releasing anything made from someone else's recording.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It runs separation models on your file and returns usable audio for up to ten kinds of part, including guitar, strings and wind. An assistant has no comparable separation engine or plug-in for music software.",
+    "assistantInstead": "You do not need this if you want advice on remixing or copyright, or if your music software already has a stem splitter."
+  },
+  "bestFor": "Remixers, DJs and editors, especially on Windows or Linux, who need clean vocals or less common instruments.",
+  "notFor": "Musicians who mainly want chords, loops and practice tools, and people who dislike counting processing minutes.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "media-and-creators",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 7.5,
+  "pricingNote": "Free Starter gives 10 minutes with no downloads of results on the plan table. Lite is $7.50 a month and Pro $15 a month, both billed yearly. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Moises",
+    "AudioShake",
+    "Ultimate Vocal Remover"
+  ],
+  "useCases": [
+    {
+      "slug": "music-production",
+      "fitScore": 85,
+      "bestFor": "Getting a clean vocal or a hard-to-find instrument from a stereo recording.",
+      "limitations": "Parts are extracted one at a time, so they may not add back up to the exact original, and the interface drew criticism.",
+      "implementationNote": "Try a difficult 30-second passage first, then process only the parts you need."
+    },
+    {
+      "slug": "audio-cleanup",
+      "fitScore": 70,
+      "bestFor": "Removing background music, echo or noise from a spoken recording.",
+      "limitations": "It offers less manual repair than a dedicated audio restoration editor.",
+      "implementationNote": "Keep the original file and blend a little of it back if the cleaned voice sounds thin."
+    }
+  ],
+  "evidence": "MusicRadar's January 2026 test of 11 separators ranked it third with 15 out of 20, praising instrument recognition while criticising the interface and minute-based charging.",
+  "sources": [
+    "https://www.lalal.ai/pricing/",
+    "https://www.musicradar.com/music-tech/i-tested-11-of-the-best-stem-separation-tools-and-you-might-already-have-the-winner-in-your-daw",
+    "https://www.chartlex.com/blog/marketing/moises-ai-review-2026"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "simscale",
+  "name": "SimScale",
+  "vendor": "SimScale GmbH",
+  "websiteUrl": "https://www.simscale.com/",
+  "slice": "engineering-and-cad",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Browser-based stress, airflow and heat simulation with an agent that sets up, runs and reads the analysis.",
+  "longDescription": "SimScale runs structural, fluid flow, thermal and electromagnetic analysis in a web browser, so no workstation or local licence is needed. You upload a CAD model or bring one from Onshape, Fusion or SOLIDWORKS. Its agent can then set up the study, build and refine the mesh, start the run and pull out results such as the hottest point on a face. Larger customers can also train models on past runs that predict results in seconds. A free community plan exists for learning, but projects there are public. Users include robot makers, pump and valve firms, building engineers and students.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output",
+      "acts-in-systems"
+    ],
+    "why": "It solves the physics equations on cloud computers and returns stress, flow and temperature fields for your actual geometry. An assistant can explain the method or estimate with a formula, but cannot calculate the field.",
+    "assistantInstead": "For a simple beam, pipe or heat sink, ask an assistant to work through the textbook formula and check the units yourself."
+  },
+  "bestFor": "Small and mid-size engineering teams that want real simulation without buying workstations or hiring an analyst for each study.",
+  "notFor": "Confidential work on the free plan, where projects are public, or certified crash and nuclear analysis tied to an approved solver.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "construction-and-engineering",
+    "manufacturing-and-logistics",
+    "automotive-and-mobility",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Community plan is free with 10 simulations and up to 2,000 core hours. Mechanical, Professional and Enterprise plans are by quote. AI credits are limited on the free plan. Checked 2026-12-19.",
+  "integrations": [
+    "Onshape",
+    "Autodesk Fusion",
+    "SOLIDWORKS"
+  ],
+  "alternatives": [
+    "Ansys Discovery",
+    "COMSOL Multiphysics",
+    "Autodesk CFD"
+  ],
+  "useCases": [
+    {
+      "slug": "engineering-simulation",
+      "fitScore": 90,
+      "bestFor": "Checking strength, cooling or airflow on a real CAD model without specialist hardware.",
+      "limitations": "Wrong loads or boundary conditions still give wrong answers, and the agent does not remove the need to check them.",
+      "implementationNote": "Use the free plan on a non-confidential part with a known answer, then ask for a quote for private projects."
+    }
+  ],
+  "evidence": "Robotics 24/7 reported in November 2026 that Ati Robotics uses it for structural checks on factory vehicles. Rimac's 96% time saving on battery thermal runs is a SimScale case study.",
+  "sources": [
+    "https://www.simscale.com/pricing/",
+    "https://www.simscale.com/product/engineering-ai/",
+    "https://www.simscale.com/blog/whats-new-simscale-autumn-2026/",
+    "https://www.robotics247.com/article/ati-robotics-adopts-simscales-engineering-ai-to-validate-autonomous-vehicle-hardware"
+  ],
+  "checkedAt": "2026-12-19"
+}

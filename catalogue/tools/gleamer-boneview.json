@@ -1,0 +1,65 @@
+{
+  "slug": "gleamer-boneview",
+  "name": "Gleamer BoneView",
+  "vendor": "Gleamer (DeepHealth, RadNet)",
+  "websiteUrl": "https://www.gleamer.ai/solutions/boneview",
+  "slice": "medical-imaging",
+  "categorySlug": "healthcare",
+  "shortDescription": "Marks suspected fractures, dislocations and joint fluid on X-rays as a second check for emergency and X-ray staff.",
+  "longDescription": "BoneView checks X-rays of the limbs, pelvis, ribs and mid to lower spine and draws a box around suspected fractures, dislocations, joint fluid and bone lesions. Results appear beside the original image in the normal viewing system. Emergency departments use it when the doctor or nurse treating the patient has to act before a radiologist reports, and radiology groups use it to order their list. It covers adults and children over two. Gleamer became part of RadNet's DeepHealth in 2026. A qualified professional must examine the patient and X-ray, as both missed breaks and false marks occur.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "regulated",
+      "acts-in-systems"
+    ],
+    "why": "It is a CE-marked Class IIa model trained to find fractures on X-rays, and it marks the spot inside the hospital viewer while the patient is still in the department.",
+    "assistantInstead": "If you have a written report and want it explained in everyday language, a general assistant is enough."
+  },
+  "bestFor": "Urgent care and emergency departments where non-radiologists look at X-rays first, especially at night.",
+  "notFor": "Patients checking their own X-ray, skull or neck injuries, and children under two.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Used in more than 50 countries; cleared age range and body parts vary by market."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price. NICE modelled this type of software at about £1 per scan and told buyers to aim for a similar cost. Checked 19 December 2026.",
+  "integrations": [
+    "PACS",
+    "RIS"
+  ],
+  "alternatives": [
+    "AZmed Rayvolve",
+    "Milvue TechCare Alert",
+    "Radiobotics RBfracture"
+  ],
+  "useCases": [
+    {
+      "slug": "medical-imaging-analysis",
+      "fitScore": 87,
+      "bestFor": "Catching missed fractures on X-rays in urgent care",
+      "limitations": "NICE allows use only while more evidence is gathered, and some body areas are not covered",
+      "implementationNote": "Track missed and false fractures for three months against the final radiologist report"
+    }
+  ],
+  "evidence": "NICE named it as one of four tools the NHS can use for fracture detection in urgent care while further evidence is collected.",
+  "sources": [
+    "https://www.gleamer.ai/solutions/boneview",
+    "https://www.gleamer.ai/",
+    "https://www.nice.org.uk/guidance/htg739/chapter/1-recommendations",
+    "https://www.nice.org.uk/guidance/HTG739/chapter/the-technologies"
+  ],
+  "checkedAt": "2026-12-19"
+}

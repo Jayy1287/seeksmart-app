@@ -1,0 +1,67 @@
+{
+  "slug": "neural-concept",
+  "name": "Neural Concept",
+  "vendor": "Neural Concept SA",
+  "websiteUrl": "https://www.neuralconcept.com/",
+  "slice": "engineering-and-cad",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Platform that trains on a manufacturer's past simulations to predict how new 3D shapes will perform.",
+  "longDescription": "Neural Concept learns from a company's own library of CAD models and simulation results, then predicts drag, cooling, crash or other behaviour for a new shape in near real time. Engineers use it to compare many variants, morph a shape towards a target and choose which few deserve a full solver run. It connects to existing CAD, CAE and PLM systems and can run in the customer's cloud or on its own servers. JLR uses it for vehicle aerodynamics, General Motors for pedestrian safety and Leonardo for helicopters. It is sold as a company-wide programme, not a tool one engineer buys.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "Its 3D deep learning models are trained on thousands of your own solver runs and predict performance directly from geometry. An assistant has no access to that history and cannot predict airflow or crash loads from a shape.",
+    "assistantInstead": "If you run only a handful of simulations a year, an assistant can help plan them and write scripts; there is too little data to train on."
+  },
+  "bestFor": "Car, aircraft and large equipment makers that run thousands of simulations and need quicker answers early in design.",
+  "notFor": "Small firms, one-off products or teams without a well-kept archive of past simulations.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "automotive-and-mobility",
+    "manufacturing-and-logistics",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are published. Sold by quote through the sales team. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "PhysicsX",
+    "Siemens Simcenter PhysicsAI",
+    "Ansys SimAI"
+  ],
+  "useCases": [
+    {
+      "slug": "engineering-simulation",
+      "fitScore": 88,
+      "bestFor": "Screening hundreds of shapes a day for drag, cooling or crash before running full simulations.",
+      "limitations": "Needs a large set of consistent past results, and predictions weaken on shapes unlike the training data.",
+      "implementationNote": "Pick one component with a deep simulation archive, hold back recent designs and test the predictions against them."
+    },
+    {
+      "slug": "generative-design",
+      "fitScore": 76,
+      "bestFor": "Morphing an existing component towards a performance target within packaging limits.",
+      "limitations": "It refines families of shapes you already understand. It is not a general CAD modeller.",
+      "implementationNote": "Give it the fixed surfaces and packaging limits first, then confirm the chosen shapes in your normal solver."
+    }
+  ],
+  "evidence": "JLR presented its use at NVIDIA GTC 2026, going from about 50 to 1,500 aerodynamic evaluations a day. The published account is on the vendor's site.",
+  "sources": [
+    "https://www.neuralconcept.com/",
+    "https://www.neuralconcept.com/platform",
+    "https://www.neuralconcept.com/industry-stories/jlr-nvidia-gtc-aerodynamic-engineering"
+  ],
+  "checkedAt": "2026-12-19"
+}

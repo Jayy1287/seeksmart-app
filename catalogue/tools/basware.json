@@ -1,0 +1,71 @@
+{
+  "slug": "basware",
+  "name": "Basware",
+  "vendor": "Basware",
+  "websiteUrl": "https://www.basware.com",
+  "slice": "bookkeeping-and-payables",
+  "categorySlug": "finance",
+  "shortDescription": "Enterprise invoice processing and e-invoicing across many countries, with matching, coding and payment checks.",
+  "longDescription": "Basware handles supplier invoices for large organisations with many entities and finance systems. It receives electronic and PDF invoices, checks them against national e-invoicing rules, matches them to orders, suggests coding and routes exceptions. Other parts look for duplicate or suspicious payments, recover past overpayments and compare supplier statements. It connects to suppliers through its own network, so many invoices arrive as data instead of paper. Shared service centres and group finance teams are the usual users. Tax and compliance staff should confirm how each country mandate is configured before go-live.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It exchanges legally valid e-invoices through a connected supplier network and applies country rules, with models trained on 2.5 billion invoices. An assistant cannot receive or certify an invoice on that network.",
+    "assistantInstead": "To understand what an e-invoicing mandate asks of you, an assistant and the tax authority site are a good start."
+  },
+  "bestFor": "Multinational groups with several ERPs and e-invoicing duties, particularly in Europe.",
+  "notFor": "Small and mid-sized firms with one ledger, for whom the project and contract would be out of proportion.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "retail-and-hospitality",
+    "public-sector",
+    "global-teams"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Finnish company serving clients in more than 190 countries; strongest fit where e-invoicing is required."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; an enterprise quote is needed. Checked 19 December 2026.",
+  "integrations": [
+    "SAP"
+  ],
+  "alternatives": [
+    "Medius",
+    "Vic.ai",
+    "Tipalti"
+  ],
+  "useCases": [
+    {
+      "slug": "accounts-payable-automation",
+      "fitScore": 90,
+      "bestFor": "Very large, multi-country invoice volumes with e-invoicing and audit duties.",
+      "limitations": "A long enterprise project; smaller firms will pay for depth they never use.",
+      "implementationNote": "Move one country and ERP first, and get main suppliers sending data invoices early."
+    },
+    {
+      "slug": "fraud-detection",
+      "fitScore": 66,
+      "bestFor": "Catching duplicate, altered or unusual supplier payments before release.",
+      "limitations": "Covers supplier payments only, and works best on invoices already passing through Basware.",
+      "implementationNote": "Run the audit on past payments first to see what it would have caught."
+    }
+  ],
+  "evidence": "Named a Leader in Gartner's 2026 report on accounts payable applications and included in Forrester's Q2 2026 evaluation of 15 providers.",
+  "sources": [
+    "https://www.basware.com/en/about-basware",
+    "https://www.basware.com/en/resources",
+    "https://www.forrester.com/blogs/announcing-the-forrester-wave-accounts-payable-invoice-automation-software-q2-2026/"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -64,10 +64,11 @@
       "implementationNote": "Set a credit budget and compare light drafting with full automatic replies on one topic."
     }
   ],
-  "evidence": "Its pricing page states more than 1,800 business customers and sets out HIPAA support terms; an independent review was sought to balance the vendor's claims.",
+  "evidence": "The company states 1,800 business customers; SaaStr profiled it as a product AI software firms choose over Zendesk and Intercom, though the figures there come from the company.",
   "sources": [
     "https://www.usepylon.com/pricing",
-    "https://www.usepylon.com/"
+    "https://www.usepylon.com/",
+    "https://www.saastr.com/saastr-ai-app-of-the-week-pylon-the-ai-native-support-platform-built-for-b2b-not-reheated-b2c/"
   ],
   "checkedAt": "2026-12-19"
 }

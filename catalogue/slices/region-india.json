@@ -1,0 +1,131 @@
+{
+  "slice": "region-india",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most here where a general assistant falls short: hearing mixed Hindi-English and regional speech, making phone calls in local languages, matching GST records, and judging cash-on-delivery risk. It does not replace an accountant, lawyer or native speaker, and quality still drops in some dialects. Good tools are plentiful for India, but much thinner for Bangladesh, Nepal and Sri Lanka.",
+  "useCases": [
+    {
+      "slug": "indian-language-ai",
+      "outcome": "People can speak, listen and read in their own language, and staff get an accurate record they can use.",
+      "painPoints": [
+        "Customers mix Hindi and English, and ordinary transcription gets it wrong",
+        "Staff speak only two or three of the languages callers use",
+        "Forms, lessons and notices exist only in English"
+      ],
+      "requiredInputs": [
+        "Sample recordings or pages from your own users",
+        "A list of the languages and dialects you must serve",
+        "A fluent speaker for each language to check results"
+      ],
+      "successMetrics": [
+        "Words or numbers wrong per 100, by language",
+        "Share of people served in their own language",
+        "Corrections needed per page or call"
+      ],
+      "implementationSteps": [
+        "Pick one language and one job, such as call notes or a notice",
+        "Test two services on the same 50 real samples",
+        "Have a fluent speaker mark the mistakes, above all names and amounts",
+        "Add the next language only when the first is good enough"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "My customers talk half in Hindi and half in English and nobody can type it up properly",
+        "I need my lesson videos in Tamil and Telugu but I only speak English",
+        "We get calls in Marathi and Kannada and my staff do not understand them",
+        "The notice is in English and people in my village cannot read it",
+        "I have old handwritten papers in Gujarati and want them on the computer",
+        "My blind student needs her Hindi textbook read out loud",
+        "I want an Urdu voice for my video that does not sound like a robot",
+        "Can my app talk to people who cannot read"
+      ]
+    },
+    {
+      "slug": "india-business-operations",
+      "outcome": "Tax records match, orders get paid for and collected, and customers are answered on the channels they already use.",
+      "painPoints": [
+        "GST credit is lost because supplier bills do not match",
+        "Cash-on-delivery parcels are refused and sent back",
+        "WhatsApp messages and calls pile up after hours"
+      ],
+      "requiredInputs": [
+        "Sales, purchase and GST records for at least one month",
+        "Order history showing which parcels came back",
+        "Customer consent for messages and calls"
+      ],
+      "successMetrics": [
+        "GST credit unmatched at month end",
+        "Share of cash orders refused",
+        "Time to first reply on WhatsApp or phone"
+      ],
+      "implementationSteps": [
+        "Choose the one leak that costs you most: tax credit, refused parcels or missed messages",
+        "Write down last month's figure so you can compare",
+        "Try one tool on one client, product line or phone number",
+        "Have your accountant or manager check the results before you widen it"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "Every month my accountant says the GST does not match and I lose money",
+        "People order cash on delivery and then refuse the parcel",
+        "I get so many WhatsApp messages that I miss orders",
+        "I spend all night typing bank statements into Tally",
+        "I want customers to pay me by UPI right inside the chat",
+        "I need fifty delivery boys before Diwali and nobody picks up the phone",
+        "We have to check Aadhaar and PAN for every new customer and it takes days",
+        "Someone has to ring every customer to confirm the order"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "cut-refused-cash-on-delivery-parcels",
+      "name": "Cut refused cash-on-delivery parcels",
+      "description": "Score cash orders at checkout, confirm doubtful ones by phone or WhatsApp in the buyer's language, and offer a small discount for paying first.",
+      "painPoint": "Each refused parcel costs shipping both ways and ties up stock.",
+      "expectedBenefit": "Fewer wasted deliveries and more orders paid before they leave the warehouse.",
+      "startingPoint": "List last month's returned cash orders by postcode, product and first-time buyer.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "successMetrics": ["Share of cash orders refused", "Share of orders paid in advance", "Honest buyers wrongly turned away"],
+      "businessFunction": "operations",
+      "industries": ["ecommerce", "retail-and-hospitality"],
+      "useCases": ["india-business-operations", "returns-and-order-fraud"]
+    },
+    {
+      "slug": "recover-missed-gst-credit",
+      "name": "Recover missed GST credit every month",
+      "description": "Match purchase bills with GSTR-2B as they arrive, then chase suppliers whose invoices are missing or wrong before the return is due.",
+      "painPoint": "Mismatches are found at the deadline, when there is no time to fix them.",
+      "expectedBenefit": "More of the tax credit you are owed is claimed on time, with fewer notices.",
+      "startingPoint": "Take one finished month and compare your own matching with the tool's list of differences.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": ["Credit unmatched at filing", "Hours spent matching each month", "Notices received"],
+      "businessFunction": "finance",
+      "industries": ["finance-and-accounting", "manufacturing-and-logistics", "retail-and-hospitality"],
+      "useCases": ["india-business-operations", "tax-compliance", "bookkeeping"]
+    },
+    {
+      "slug": "answer-customers-in-their-own-language",
+      "name": "Answer customers in their own language",
+      "description": "Offer phone and message replies in the two or three languages most of your customers speak, with a person ready for anything unusual.",
+      "painPoint": "Callers who are not comfortable in English give up or ring again and again.",
+      "expectedBenefit": "More people get help the first time, without hiring speakers of every language.",
+      "startingPoint": "Count the languages in last week's calls and pick the one you serve worst.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "3-8 weeks",
+      "successMetrics": ["Calls settled first time, by language", "Calls passed to a person", "Complaints about being misunderstood"],
+      "businessFunction": "customer-support",
+      "industries": ["banking-and-payments", "ecommerce", "public-sector"],
+      "useCases": ["indian-language-ai", "phone-answering", "citizen-services"]
+    }
+  ],
+  "gaps": "No mature product made for Bangla in Bangladesh, Nepali or Sinhala was confirmed. Shopkeeper apps with voice billing were mostly new or promoted only by their makers. Bank statement checks for lenders from FinBox and Perfios looked capable, but only vendor claims and no prices were found. Independent accuracy tests of Indian legal research, GST matching and cash-order scoring were not found."
+}

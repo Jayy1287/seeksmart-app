@@ -1,0 +1,68 @@
+{
+  "slug": "quilter",
+  "name": "Quilter",
+  "vendor": "Quilter",
+  "websiteUrl": "https://www.quilter.ai/",
+  "slice": "engineering-and-cad",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Places parts and routes a circuit board from a finished schematic, returning several layouts in native files.",
+  "longDescription": "Quilter takes a finished schematic, a board outline and a set of constraints, then produces several complete board layouts for an engineer to compare. It places components and routes traces using reinforcement learning, and reports the design-rule and physics checks it ran on each candidate. Files go in and come back in Altium, Cadence, Siemens Xpedition or KiCad format, so finishing work happens in the usual tool. You can lay out sensitive sections by hand first and let it fill in the rest. Hardware teams use it for test fixtures, evaluation boards and early prototypes, where waiting weeks for a layout specialist slows the project.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It searches thousands of placements and routes against electrical and fabrication rules and returns a native board file. General assistants can drive a board editor but still rely on a separate routing engine for the actual layout.",
+    "assistantInstead": "Use an assistant to review your constraints, draft the stack-up question list or explain a design-rule error."
+  },
+  "bestFor": "Hardware teams with finished schematics and a queue for layout, especially for prototypes, test boards and evaluation boards.",
+  "notFor": "Ideas without a schematic, or boards dominated by radio frequency, length-matched or blind-via routing.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "automotive-and-mobility",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Charged per board by the number of unrouted pins, with unlimited iterations and no seat licence. Amounts come from sales. Checked 2026-12-19.",
+  "integrations": [
+    "Altium",
+    "Cadence Allegro",
+    "Siemens Xpedition",
+    "KiCad"
+  ],
+  "alternatives": [
+    "DeepPCB",
+    "Cadence Allegro X AI",
+    "JITX"
+  ],
+  "useCases": [
+    {
+      "slug": "electronics-design",
+      "fitScore": 89,
+      "bestFor": "Turning a finished schematic into several board layouts within hours.",
+      "limitations": "JLCPCB's guide says length matching, radio frequency routing and blind or buried vias still need manual checks.",
+      "implementationNote": "Begin with a test fixture or evaluation board, fix connectors and sensitive nets by hand, then compare the candidates."
+    }
+  ],
+  "evidence": "SlashGear covered an 843-part Linux computer laid out by one engineer with 38.5 hours of clean-up that booted first time, and noted that all test data came from Quilter.",
+  "sources": [
+    "https://www.quilter.ai/",
+    "https://www.quilter.ai/pricing",
+    "https://www.slashgear.com/2069823/quilter-ai-project-speedrun-computer-design",
+    "https://jlcpcb.com/blog/ai-tools-for-pcb-design"
+  ],
+  "checkedAt": "2026-12-19"
+}

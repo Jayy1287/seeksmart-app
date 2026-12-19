@@ -1,0 +1,64 @@
+{
+  "slug": "logic-pro",
+  "name": "Logic Pro",
+  "vendor": "Apple",
+  "websiteUrl": "https://www.apple.com/logic-pro/",
+  "slice": "music",
+  "categorySlug": "audio",
+  "shortDescription": "Apple's music studio with built-in stem splitting, automatic mastering and virtual players that follow your chords.",
+  "longDescription": "Logic Pro is a full recording and mixing studio for Mac and iPad whose AI features work inside a normal music project. Stem Splitter separates a finished recording into vocals, drums, bass, guitar, piano and the rest, and version 13 can break the drums into separate kit pieces. Session Players perform bass, keyboard and drum parts that follow your chords. Chord ID works out the harmony of a recording, and Mastering Assistant prepares the final mix. Songwriters, producers and teachers use it to record and finish whole tracks. A newer assistant that controls the program is limited to Creator Studio subscribers with a recent Mac and works only in US English.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It does the work on real multitrack audio on your own Mac: separating parts, playing backing that follows your chords and mastering the mix. An assistant can explain these steps but cannot carry them out in your session.",
+    "assistantInstead": "An assistant is enough for learning music theory, choosing an arrangement or getting help with a setting in software you already have."
+  },
+  "bestFor": "Mac or iPad owners who record and finish their own songs and want one purchase to cover most of the job.",
+  "notFor": "Windows users, and anyone who only needs one quick vocal removal and does not want to learn a full studio program.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "media-and-creators",
+    "games-and-entertainment",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 12.99,
+  "pricingNote": "Creator Studio, which includes Logic Pro, costs $12.99 a month or $129 a year with a free trial. The Mac version can also be bought once for $199.99. Checked 2026-12-19.",
+  "integrations": [
+    "Splice"
+  ],
+  "alternatives": [
+    "Cubase Pro",
+    "Ableton Live",
+    "FL Studio"
+  ],
+  "useCases": [
+    {
+      "slug": "music-production",
+      "fitScore": 92,
+      "bestFor": "Recording, splitting, arranging, mixing and mastering in one program on a Mac.",
+      "limitations": "Apple devices only, with much to learn. The new assistant is subscription-only and in US English.",
+      "implementationNote": "Drop a finished song in, run Stem Splitter, and check the vocal alone before building on it."
+    }
+  ],
+  "evidence": "MusicRadar tested 11 stem separators in January 2026 and placed Logic Pro first with 16 out of 20, above specialist tools.",
+  "sources": [
+    "https://www.apple.com/logic-pro/",
+    "https://www.musicradar.com/music-tech/i-tested-11-of-the-best-stem-separation-tools-and-you-might-already-have-the-winner-in-your-daw",
+    "https://www.production-expert.com/production-expert-1/logic-pro-13-splits-drum-stems-into-kit-pieces-and-rebuilds-the-browser",
+    "https://synthanatomy.com/2026/11/apple-logic-13-ai-powered-assistant-redesigned-sound-browser-and-more.html"
+  ],
+  "checkedAt": "2026-12-19"
+}

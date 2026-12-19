@@ -1,0 +1,202 @@
+{
+  "slice": "construction",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most where the job is measuring: quantities from drawings, installed work from site images, and likely finish dates from past schedules. It also speeds up checking large document sets. It does not replace an estimator's judgement on price and risk, a competent safety person, or a licensed designer, and most of the strongest products are priced for larger contractors.",
+  "useCases": [
+    {
+      "slug": "construction-takeoff",
+      "outcome": "Checked quantities and a priced estimate for a job in hours instead of days, with each number traceable to a drawing.",
+      "painPoints": [
+        "Measuring plans by hand takes evenings or days, so some jobs are never priced",
+        "Missed items or wrong counts turn a won job into a loss",
+        "Revised drawings arrive late and the whole measure has to be checked again"
+      ],
+      "requiredInputs": [
+        "A full, legible set of plans with a known scale",
+        "The specification and a clear scope of what to include",
+        "Your own labour rates, material prices and mark-up"
+      ],
+      "successMetrics": [
+        "Hours spent per estimate",
+        "Variance between estimated and actual quantities",
+        "Number of bids submitted each month"
+      ],
+      "implementationSteps": [
+        "Pick two finished jobs where you know the true quantities",
+        "Run them through the tool and compare scope and amounts line by line",
+        "Load your own rates and templates",
+        "Use it on live bids with a person checking every takeoff"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-3 weeks",
+      "asks": [
+        "I spend every evening pricing jobs and still lose half of them",
+        "How do I work out how much plasterboard I need from these plans?",
+        "Is there something that can count all the doors and sockets on a drawing?",
+        "I keep forgetting things in my quotes and losing money",
+        "The architect sent new drawings and I don't know what changed in my price",
+        "I want to give the customer a price the same day I visit",
+        "We turn work down because nobody has time to measure it up",
+        "Can something measure a house plan for me and give me a materials list?"
+      ]
+    },
+    {
+      "slug": "site-progress-and-safety",
+      "outcome": "A dated visual record of the site, an honest measure of work done against plan, and hazards raised before someone is hurt.",
+      "painPoints": [
+        "Percent complete figures are guesses, so delays show up too late",
+        "Nobody can prove what was behind a wall when a dispute starts",
+        "One safety officer cannot watch every corner of a busy site"
+      ],
+      "requiredInputs": [
+        "Regular site walks, drone flights or fixed cameras",
+        "Current floor plans or a model, plus the schedule for progress measurement",
+        "A named person to review alerts, and clear notice to workers about cameras"
+      ],
+      "successMetrics": [
+        "Days between a delay starting and being noticed",
+        "Hazards found and closed each week",
+        "Hours spent on site reports and travel"
+      ],
+      "implementationSteps": [
+        "Choose one site and one aim, either progress or safety",
+        "Agree capture route, frequency and who reviews the results",
+        "Tell workers and trade contractors how images will be used",
+        "Compare the output with a manual check for a month before relying on it"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "How can I see what's happening on site without driving there every day?",
+        "The subcontractor says they're 80 percent done and I don't believe them",
+        "We closed up a wall and now nobody knows where the pipes are",
+        "People keep taking their hard hats off when I'm not looking",
+        "I want a warning if someone walks under the crane",
+        "I only find out we're behind when it's too late to fix it",
+        "How do I measure how much soil we've moved?",
+        "I need photos that prove what was done and when"
+      ]
+    },
+    {
+      "slug": "construction-planning",
+      "outcome": "A build plan tested against real risks, with drawings and submittals checked before mistakes reach the site.",
+      "painPoints": [
+        "Schedules are optimistic and slip without early warning",
+        "Drawings from different designers contradict each other",
+        "Submittals and questions sit for weeks while work waits"
+      ],
+      "requiredInputs": [
+        "A detailed schedule with logic, crews and calendars",
+        "The latest drawings, specifications and revision history",
+        "A planner, engineer or architect to approve changes and findings"
+      ],
+      "successMetrics": [
+        "Forecast finish date against actual",
+        "Submittal turnaround in days",
+        "Drawing conflicts found before work starts"
+      ],
+      "implementationSteps": [
+        "Decide whether the main problem is dates, drawings or paperwork",
+        "Test one tool on a finished or current project with known problems",
+        "Have a qualified person mark which findings were right",
+        "Fold the checks into bid, design review or monthly reporting"
+      ],
+      "effortLevel": "HIGH",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-8 weeks",
+      "asks": [
+        "Our building jobs always finish late, how do I know the real end date?",
+        "The electrical drawing doesn't match the architect's drawing",
+        "We're six weeks behind, what's the quickest way to catch up?",
+        "Can something check my plans before I send them to the council?",
+        "I can never find the right page in the project documents",
+        "They sent a new set of drawings and didn't say what they changed",
+        "We wait weeks for someone to approve materials",
+        "Marking out the floor takes forever and we still get walls in the wrong place"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "price-more-building-jobs",
+      "name": "Price more building jobs without more evenings",
+      "description": "Use drawing measurement tools to produce the first set of quantities, and spend your time checking scope and setting the price.",
+      "painPoint": "Estimating takes so long that good jobs go unpriced or are quoted in a rush.",
+      "expectedBenefit": "More bids sent on time, with fewer missed items. Savings vary with drawing quality and how much correction is needed.",
+      "startingPoint": "Re-measure two completed jobs with a trial account and compare the result with what you actually used.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-3 weeks",
+      "successMetrics": [
+        "Hours per estimate",
+        "Bids sent per month",
+        "Estimated against actual quantities"
+      ],
+      "businessFunction": "production-and-field",
+      "industries": [
+        "construction-and-engineering",
+        "local-services",
+        "architecture-and-design"
+      ],
+      "useCases": [
+        "construction-takeoff",
+        "job-quoting-and-dispatch"
+      ]
+    },
+    {
+      "slug": "spot-site-delays-and-hazards-early",
+      "name": "Spot site delays and hazards while you can still act",
+      "description": "Capture the site on a fixed routine with a 360 camera, drone or existing cameras, and let the software compare it with the plan or flag unsafe conditions.",
+      "painPoint": "Managers rely on verbal updates and occasional walks, so delays and hazards surface late.",
+      "expectedBenefit": "Earlier conversations with trades, evidence for payment and disputes, and more hazards closed before an incident.",
+      "startingPoint": "Walk one site weekly with a 360 camera for a month and review the images in the trade meeting.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 weeks",
+      "successMetrics": [
+        "Days to notice a delay",
+        "Hazards closed per week",
+        "Site travel hours"
+      ],
+      "businessFunction": "production-and-field",
+      "industries": [
+        "construction-and-engineering",
+        "real-estate",
+        "energy-and-utilities"
+      ],
+      "useCases": [
+        "site-progress-and-safety",
+        "drone-inspection"
+      ]
+    },
+    {
+      "slug": "catch-drawing-errors-before-building",
+      "name": "Catch drawing errors before anything is built",
+      "description": "Run drawing sets and submittals through a cross-check before permit, pricing or installation, then have a qualified person confirm each finding.",
+      "painPoint": "Conflicts between drawings are found on site, where they cost the most to fix.",
+      "expectedBenefit": "Fewer site questions, change orders and rejected permit applications.",
+      "startingPoint": "Use a free or low-cost check on one current set and ask the designer to rate every finding.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Conflicts found before work starts",
+        "Site questions raised per project",
+        "Permit comments received"
+      ],
+      "businessFunction": "production-and-field",
+      "industries": [
+        "construction-and-engineering",
+        "architecture-and-design",
+        "real-estate"
+      ],
+      "useCases": [
+        "construction-planning",
+        "building-design"
+      ]
+    }
+  ],
+  "gaps": "No India, Africa or Latin America product was found that met the bar; the Indian app reviewed had no real AI. Buildxact, the obvious choice for Australian house builders, could not be priced because its site blocks automated reading. Independent accuracy tests are scarce across takeoff and progress tracking, and most site and planning tools hide prices. Scheduling tools for small builders were not found. Robotic floor layout has no use case of its own in the taxonomy."
+}

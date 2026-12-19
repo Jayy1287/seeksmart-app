@@ -1,0 +1,64 @@
+{
+  "slug": "digits",
+  "name": "Digits",
+  "vendor": "Digits",
+  "websiteUrl": "https://digits.com",
+  "slice": "bookkeeping-and-payables",
+  "categorySlug": "finance",
+  "shortDescription": "A US general ledger that categorises, reconciles and drafts statements continuously, with accountants signing off.",
+  "longDescription": "Digits is a newer accounting ledger in which agents sort transactions, reconcile bank and card accounts and draft statements as activity arrives. Bookkeepers see doubtful items, approve the close and lock the period, with each agent action recorded. Invoicing, bill payment, live dashboards and a question box sit on the same books. It is built mainly for accounting firms looking after many clients and for US service companies. It has no stock tracking, sales tax or foreign currency, according to an implementation partner. An accountant should sign off each month.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "Its categorisation engine works inside the ledger and learns each client's history, scoring 97.8% in the company's own test against 87% for the best general model. An assistant works on exports and keeps no ledger.",
+    "assistantInstead": "If you want a one-off clean-up of a messy transaction list, a good assistant now does a fair job for you to check."
+  },
+  "bestFor": "US accounting firms and service start-ups that bill in dollars and want the books kept current.",
+  "notFor": "Businesses with stock, sales tax in several states, foreign currency or a base outside the US.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "saas-teams",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "US businesses and US dollars only."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 65,
+  "pricingNote": "Business plans were listed at $65 and $100 a month in autumn 2026 by two trackers. The live page now shows partner terms for firms without prices, and the home page says it is offered through certified firms. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "QuickBooks Online",
+    "Xero",
+    "Basis"
+  ],
+  "useCases": [
+    {
+      "slug": "bookkeeping",
+      "fitScore": 87,
+      "bestFor": "Accounting firms closing many simple US clients each month.",
+      "limitations": "Young ledger with no stock, sales tax or foreign currency, and a smaller choice of connected apps.",
+      "implementationNote": "Move your own firm's books first, then one simple client, keeping the old ledger for a quarter."
+    }
+  ],
+  "evidence": "An accounting practice that implements both products recommends it for US service firms and states plainly where QuickBooks is better; the accuracy test is the vendor's own.",
+  "sources": [
+    "https://digits.com/",
+    "https://digits.com/pricing/",
+    "https://digits.com/blog/frontier-models-now-beat-human-accountants/",
+    "https://www.certumsolutions.com/library/digits-vs-quickbooks-online",
+    "https://www.usagepricing.com/blueprint/activity/digits-2026-09-23-firm-pricing-partner-only"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "wiso-steuer",
+  "name": "WISO Steuer",
+  "vendor": "Buhl Data Service",
+  "websiteUrl": "https://www.buhl.de/steuer/",
+  "slice": "personal-money-and-admin",
+  "categorySlug": "finance",
+  "shortDescription": "German tax return software that pulls in tax office data, reads receipts by photo and answers questions as you file.",
+  "longDescription": "WISO Steuer prepares and files German income tax returns in a browser, on a phone or as a desktop program, with the same file on each. It collects wage, insurance and pension data held by the tax office, carries over last year's entries, reads receipts from photos, and shows the expected refund growing as you type. SteuerGPT, its AI adviser, answers questions in everyday German and shows where an item belongs. An error check runs before the return goes through the officially recognised channel. It also handles self-employed income, rental property and VAT pre-registration. Complicated cases still belong with a tax adviser.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "regulated"
+    ],
+    "why": "It fetches your official data from the tax office, calculates with that year's rules and files by the recognised transmission route under section 87c of the German tax code. An assistant can explain a deduction but cannot file.",
+    "assistantInstead": "For a single question, such as whether a desk is deductible, an assistant can point you to the rule, which you should then verify."
+  },
+  "bestFor": "Employees, landlords and self-employed people in Germany doing their own return and wanting the full refund.",
+  "notFor": "People taxed outside Germany, non-German speakers, or complex estates and foreign income that need an adviser.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "finance-and-accounting"
+  ],
+  "regions": {
+    "availability": [
+      "europe"
+    ],
+    "note": "Germany only, in German."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free to fill in; you pay to file. €39.99 a year by subscription or €49.99 for one tax year; retailers may charge less. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Taxfix",
+    "SteuerGo",
+    "SteuerSparErklärung"
+  ],
+  "useCases": [
+    {
+      "slug": "tax-compliance",
+      "fitScore": 88,
+      "bestFor": "A private or self-employed German return done without an adviser.",
+      "limitations": "Deep menus take time to learn, and the AI's answers need checking in unusual cases.",
+      "implementationNote": "Request access to your tax office data early, as activation can take time, then start from the imported figures."
+    },
+    {
+      "slug": "consumer-rights-and-admin",
+      "fitScore": 74,
+      "bestFor": "Getting through the yearly tax form and checking the assessment that comes back.",
+      "limitations": "Covers tax only, not other official forms.",
+      "implementationNote": "Use the free version to see the refund before paying."
+    }
+  ],
+  "evidence": "Finanztip's 2026 test of tax programs named it the overall recommendation for both app and desktop; Netzwelt's separate 2026 test scored it 1.5 and rated its AI help most convincing.",
+  "sources": [
+    "https://www.buhl.de/steuer/",
+    "https://www.finanztip.de/steuersoftware/",
+    "https://www.netzwelt.de/news/254001-steuersoftware-2026-worauf-ankommt-keine-ahnung-steuern.html"
+  ],
+  "checkedAt": "2026-12-19"
+}

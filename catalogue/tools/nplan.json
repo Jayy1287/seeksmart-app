@@ -1,0 +1,70 @@
+{
+  "slug": "nplan",
+  "name": "nPlan",
+  "vendor": "nPlan",
+  "websiteUrl": "https://www.nplan.io/",
+  "slice": "construction",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Forecasts when a capital project will really finish, using a model trained on over 780,000 past schedules.",
+  "longDescription": "nPlan predicts how a construction schedule is likely to turn out. You supply the project plan, and its model, trained on more than 780,000 past project schedules, gives a range of likely dates for each activity and milestone, the chance of hitting the planned date, and a ranked list of what threatens it. Teams can test mitigations and see how many days each one wins back. Schedule Studio drafts and edits plans from scope documents and drawings, and an agent prepares assurance reports. Rail, energy, highways and building owners use it alongside or in place of traditional schedule risk workshops. Planners must still decide what to act on.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "Its forecasts come from a private archive of over 780,000 real project schedules. No chat assistant has seen how those jobs actually ran, so it can only repeat general advice about delay.",
+    "assistantInstead": "To understand a schedule report, list common risks or prepare questions for a planner, an assistant is enough."
+  },
+  "bestFor": "Owners and contractors on major programmes who need an independent view of the finish date and its risks.",
+  "notFor": "Short, small jobs without a detailed schedule, or teams wanting a tool for daily task allocation on site.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "construction-and-engineering",
+    "public-sector",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices published; contact the vendor for a quote. Checked 2026-12-19.",
+  "integrations": [
+    "Existing planning tools"
+  ],
+  "alternatives": [
+    "ALICE",
+    "Oracle Primavera Risk Analysis",
+    "Safran Risk"
+  ],
+  "useCases": [
+    {
+      "slug": "construction-planning",
+      "fitScore": 89,
+      "bestFor": "Independent forecasts and ranked delay risks on large programmes.",
+      "limitations": "Accuracy depends on schedule quality, and it suits big projects far more than small ones.",
+      "implementationNote": "Run it on a finished project first and compare its forecast with what really happened."
+    },
+    {
+      "slug": "predictive-modelling",
+      "fitScore": 62,
+      "bestFor": "Forecasting delay in project schedules only.",
+      "limitations": "Not a general modelling tool; it covers construction schedules and nothing else.",
+      "implementationNote": "Use it for schedule risk and keep cost forecasting in your existing controls."
+    }
+  ],
+  "evidence": "Network Rail tested it on two rail projects worth over £3 billion and said savings of up to £30 million could have been made on one of them, then announced a rollout to 40 projects.",
+  "sources": [
+    "https://www.nplan.io/",
+    "https://www.networkrailmediacentre.co.uk/news/network-rail-using-innovative-technology-to-transform-project-planning-and-delivery",
+    "https://constructionmanagement.co.uk/transpennine-route-upgrade-de-risks-with-nplan-ai-led-forecasting"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "numeric",
+  "name": "Numeric",
+  "vendor": "Numeric",
+  "websiteUrl": "https://www.numeric.io",
+  "slice": "bookkeeping-and-payables",
+  "categorySlug": "finance",
+  "shortDescription": "Month-end close workspace that matches cash, drafts variance explanations and watches the ledger for errors.",
+  "longDescription": "Numeric sits on top of the ledger and organises the monthly close. It holds the checklist, pulls balances for reconciliations, drafts explanations of what moved and why, and runs monitors that flag odd or miscoded transactions before the books close. A cash product matches bank lines to ledger entries and prepares journals. Billing, revenue recognition and a replacement ledger are newer additions. In-house accounting teams at fast-growing companies use it, often beside NetSuite. The controller remains responsible for reviewing explanations, journals and sign-offs.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It reads live ledger detail, so a variance note links to the transactions behind it and monitors run through the month. An assistant needs a fresh export each time and keeps no sign-off record for auditors.",
+    "assistantInstead": "For a single variance commentary, upload two trial balances to an assistant and edit what it writes."
+  },
+  "bestFor": "Accounting teams at growing companies whose close is slowed by cash matching and variance notes.",
+  "notFor": "Small firms with one bookkeeper, or groups wanting long-proven audit and controls modules.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "technology-and-cybersecurity",
+    "banking-and-payments"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "San Francisco company; check language and support hours if your team is elsewhere."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quoted on transactions and seats; modules can be bought singly. Checked 19 December 2026.",
+  "integrations": [
+    "NetSuite"
+  ],
+  "alternatives": [
+    "FloQast",
+    "BlackLine",
+    "Basis"
+  ],
+  "useCases": [
+    {
+      "slug": "bookkeeping",
+      "fitScore": 86,
+      "bestFor": "High transaction volumes where bank matching and variance notes hold up the close.",
+      "limitations": "Newer modules have a short record, and it needs a capable in-house accounting team.",
+      "implementationNote": "Begin with flux notes and monitors for one entity, then add cash matching."
+    }
+  ],
+  "evidence": "CPA Practice Advisor reported Brex's cash match rate rising from 30% to more than 90%; investor IVP names OpenAI, Brex and Plaid as customers.",
+  "sources": [
+    "https://www.numeric.io/pricing",
+    "https://www.numeric.io/",
+    "https://www.cpapracticeadvisor.com/2025/11/20/ai-accounting-platform-numeric-raises-51m-series-b/173638/",
+    "https://www.ivp.com/content/numeric-using-AI-to-create-accounting-magic/"
+  ],
+  "checkedAt": "2026-12-19"
+}

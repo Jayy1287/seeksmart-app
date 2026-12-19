@@ -1,0 +1,72 @@
+{
+  "slug": "voiceitt",
+  "name": "Voiceitt",
+  "vendor": "Voiceitt",
+  "websiteUrl": "https://www.voiceitt.com/",
+  "slice": "accessibility",
+  "categorySlug": "accessibility",
+  "shortDescription": "Learns one person's non-standard speech and turns it into clear spoken words, text or captions.",
+  "longDescription": "Voiceitt is speech recognition for people whose speech others find hard to follow because of cerebral palsy, stroke, Parkinson's, Down syndrome, hearing loss or similar. The user first records at least 50 short phrases, and a personal recogniser is ready about two hours later; more recordings improve it. After that they can speak freely and have the words repeated in a clear synthetic voice, dictated as text, entered through a Chrome extension or shown as captions in an online meeting. Schools, employers and therapists also buy it. A speech and language therapist can help judge whether it suits the person.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data"
+    ],
+    "why": "It trains a recogniser on one person's own recordings, backed by a collection of impaired speech. Standard dictation, including voice mode in ChatGPT or Claude, is built for typical speech and often fails these speakers.",
+    "assistantInstead": "If ordinary phone dictation already understands you most of the time, stay with it and skip the recording work."
+  },
+  "bestFor": "English speakers with mild to moderate speech impairment who know what they want to say and can record 50 phrases.",
+  "notFor": "People with severe impairment or word-finding loss, speakers of other languages, and emergency calls.",
+  "audience": [
+    "individual",
+    "small-team",
+    "enterprise"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "healthcare-operations",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Speech recognition supports English at present, so it suits English-speaking users wherever they live."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "A 30-day free trial is offered on request. The current subscription price was not shown on the pages read. Checked 19 December 2026.",
+  "integrations": [
+    "Chrome",
+    "Webex",
+    "Microsoft Teams",
+    "Zoom"
+  ],
+  "alternatives": [
+    "Acapela My-Own-Voice"
+  ],
+  "useCases": [
+    {
+      "slug": "hearing-and-speech-assistance",
+      "fitScore": 87,
+      "bestFor": "Being understood by strangers, colleagues and devices",
+      "limitations": "Results vary widely from person to person; English only",
+      "implementationNote": "Use the trial to record well beyond 50 phrases, then test with someone who does not know the speaker"
+    },
+    {
+      "slug": "dictation",
+      "fitScore": 66,
+      "bestFor": "Dictation for people ordinary speech typing fails",
+      "limitations": "Needs a training period and an internet connection",
+      "implementationNote": "Add names and work terms as personal vocabulary"
+    }
+  ],
+  "evidence": "An EU-funded project from 2020 to 2023 involved 102 participants through 33 partner organisations in the UK and Ireland in testing and training it.",
+  "sources": [
+    "https://www.voiceitt.com/",
+    "https://www.voiceitt.com/faq",
+    "https://nuvoic.karten-network.org.uk/"
+  ],
+  "checkedAt": "2026-12-19"
+}

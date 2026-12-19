@@ -1,0 +1,72 @@
+{
+  "slug": "adalat-ai",
+  "name": "Adalat AI",
+  "vendor": "Adalat AI",
+  "websiteUrl": "https://www.adalat.ai/",
+  "categorySlug": "legal",
+  "shortDescription": "Courtroom speech-to-text that writes down witness evidence for Indian courts as it is spoken.",
+  "longDescription": "Adalat AI builds software for Indian courts. Its main tool listens as a judge or witness speaks and types the deposition on screen, in place of handwriting or dictation to a typist. In Kerala a screen in the witness box lets the witness check what has been recorded. Other parts digitise paper files, track cases and send updates to the people involved. Courts use it through arrangements with their High Court, so individual lawyers cannot simply buy it. The judge and witness must read and correct the record before it is signed.",
+  "bestFor": "High Courts, district courts and tribunals in India that are short of stenographers",
+  "notFor": "Private law firms looking for research or drafting software, or courts outside India",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "legal-services"
+  ],
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price is published. Courts need to contact the organisation, reported to be a non-profit, to arrange use and confirm any cost. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "TERES",
+    "ASR-SHRUTI"
+  ],
+  "evidence": "The Kerala High Court told all its trial courts to use it for witness depositions from 1 November 2025, after a pilot in Ernakulam.",
+  "sources": [
+    "https://www.adalat.ai",
+    "https://egov.eletsonline.com/2025/10/kerala-high-court-makes-adalat-ai-mandatory-in-all-trial-courts-from-november/",
+    "https://www.ictworks.org/how-5-judicial-ai-solutions-are-proving-skeptics-wrong-in-india/"
+  ],
+  "slice": "region-india",
+  "checkedAt": "2026-12-19",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "Its speech recognition is built for Indian courtrooms, with their legal terms and local languages, and it writes the deposition live inside the court's own process and data rules.",
+    "assistantInstead": "A lawyer who wants a rough transcript of their own dictation, with no confidential details, can use a general assistant's voice input."
+  },
+  "regions": {
+    "availability": [
+      "south-asia"
+    ],
+    "note": "Offered to courts in India and arranged through the courts themselves."
+  },
+  "useCases": [
+    {
+      "slug": "indian-language-ai",
+      "fitScore": 80,
+      "bestFor": "Recording evidence spoken in Indian languages",
+      "limitations": "Only for courts, and language quality varies",
+      "implementationNote": "Compare with a typist's record in each local language before relying on it"
+    },
+    {
+      "slug": "audio-transcription",
+      "fitScore": 72,
+      "bestFor": "Live transcripts of witness evidence in court hearings",
+      "limitations": "Not open to the general public",
+      "implementationNote": "Fit proper microphones first, as courtroom noise matters more than settings"
+    },
+    {
+      "slug": "citizen-services",
+      "fitScore": 66,
+      "bestFor": "Cutting waits caused by missing court typists",
+      "limitations": "Covers courts, not other public services",
+      "implementationNote": "Keep a fallback for days when the system or network fails"
+    }
+  ]
+}

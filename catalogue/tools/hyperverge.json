@@ -1,0 +1,73 @@
+{
+  "slug": "hyperverge",
+  "name": "HyperVerge",
+  "vendor": "HyperVerge",
+  "websiteUrl": "https://hyperverge.co/",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Checks Indian customers' identity papers and faces during sign-up, including live video checks for banks.",
+  "longDescription": "HyperVerge gives banks, lenders, brokers and gaming firms the steps needed to check a new customer remotely. It reads identity papers, compares the photo with a selfie, checks that a real person is in front of the camera, and runs video calls for know-your-customer checks. It also looks up company, GST, bank account and court records. Firms can join the steps together in a visual builder or add them to their own app. Compliance staff review anyone who is flagged or turned away, and the firm itself stays answerable to its regulator for each decision.",
+  "bestFor": "Indian banks, lenders, brokers and apps that sign up thousands of customers remotely",
+  "notFor": "A small firm checking a few people a month, or anyone wanting published prices",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "insurance-operations",
+    "games-and-entertainment"
+  ],
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public rates were found, so a quote is needed. Third-party listings describe a sandbox trial of 15 to 30 days. Checked 19 December 2026.",
+  "integrations": [
+    "REST API",
+    "Account Aggregator",
+    "CKYC"
+  ],
+  "alternatives": [
+    "IDfy",
+    "Signzy",
+    "AuthBridge"
+  ],
+  "evidence": "Biometric Update reported in February 2024 the company's statement that it passed ISO 30107 Level 2 spoof testing, after a 2021 round by the iBeta laboratory.",
+  "sources": [
+    "https://hyperverge.co/",
+    "https://hyperverge.co/pricing/",
+    "https://www.biometricupdate.com/202402/hyperverges-passive-liveness-detection-attains-next-level-standard-compliance"
+  ],
+  "slice": "region-india",
+  "checkedAt": "2026-12-19",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input",
+      "regulated"
+    ],
+    "why": "It tells a live face from a photo, mask or injected video, and reports passing Level 2 spoof testing under ISO 30107. It also checks details against Indian company, bank and court records.",
+    "assistantInstead": "To understand which customer checks your kind of business needs, ChatGPT or Claude can explain the rules before you take advice."
+  },
+  "regions": {
+    "availability": [
+      "south-asia"
+    ],
+    "note": "It sells elsewhere too, but this listing covers its Indian record checks and video identity process."
+  },
+  "useCases": [
+    {
+      "slug": "identity-and-aml",
+      "fitScore": 85,
+      "bestFor": "Remote customer checks in India",
+      "limitations": "No published rates, and much comparison material comes from the company itself",
+      "implementationNote": "Test with your own rejected cases, older phones and poor light before rollout"
+    },
+    {
+      "slug": "india-business-operations",
+      "fitScore": 74,
+      "bestFor": "Checking customers and suppliers against Indian records",
+      "limitations": "Only useful where identity checks are part of the work",
+      "implementationNote": "Agree what happens to honest people who fail the face check"
+    }
+  ]
+}

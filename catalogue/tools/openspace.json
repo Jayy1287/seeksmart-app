@@ -1,0 +1,71 @@
+{
+  "slug": "openspace",
+  "name": "OpenSpace",
+  "vendor": "Open Space Labs",
+  "websiteUrl": "https://www.openspace.ai/",
+  "slice": "construction",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Maps 360-degree site walks, phone photos and drone shots to floor plans, giving a dated visual record of a build.",
+  "longDescription": "OpenSpace turns an ordinary site walk into a searchable record. Someone walks the job with a 360 camera or phone, and the software places the images on the floor plan without manual tagging. Teams can then compare two dates, set the site beside the BIM model, raise field notes and see what sat behind a wall before it was closed. A paid add-on, OpenSpace Track, measures completed work against the schedule, mixing computer vision with human checking; this came from Disperse, which OpenSpace bought in 2025. General contractors, trades and owners use it for handover records, payment evidence and remote visits.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "It captures the physical site and works out where each image was taken, building a dated record of every room. A chat assistant can comment on one photo but cannot locate, align and compare thousands over months.",
+    "assistantInstead": "For a small extension or refit, dated phone photos in a shared album and an assistant to write up the notes will do."
+  },
+  "bestFor": "Contractors and owners who want proof of what was built, and when, across many rooms or several sites.",
+  "notFor": "Very small jobs, or teams who will not walk the site regularly, because the record is only as good as the captures.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "construction-and-engineering",
+    "real-estate",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only. Core and Enterprise subscriptions are offered, with Track progress measurement as a paid add-on to either. Checked 2026-12-19.",
+  "integrations": [
+    "Procore",
+    "Autodesk",
+    "Revizto",
+    "Oracle Primavera P6",
+    "Microsoft Project",
+    "Asta Powerproject"
+  ],
+  "alternatives": [
+    "Buildots",
+    "DroneDeploy",
+    "Track3D",
+    "Cupix"
+  ],
+  "useCases": [
+    {
+      "slug": "site-progress-and-safety",
+      "fitScore": 90,
+      "bestFor": "Fast visual records of every floor with light training for site staff.",
+      "limitations": "Measured progress against schedule costs extra, and safety spotting is not its main strength.",
+      "implementationNote": "Fix one weekly walking route and one named person before the first capture."
+    }
+  ],
+  "evidence": "Cleveland Construction told Construction Dive in 2025 that it had rolled the progress tracking product out across its whole portfolio after finding the data accurate.",
+  "sources": [
+    "https://www.openspace.ai/",
+    "https://www.openspace.ai/pricing/",
+    "https://www.constructiondive.com/news/openspace-acquires-disperse-contech-merger/804410/",
+    "https://aecmag.com/project-management/openspace-acquires-construction-progress-tracking-firm-disperse/"
+  ],
+  "checkedAt": "2026-12-19"
+}

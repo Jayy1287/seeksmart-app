@@ -1,0 +1,84 @@
+{
+  "slug": "respond-io",
+  "name": "respond.io",
+  "vendor": "respond.io",
+  "websiteUrl": "https://respond.io",
+  "slice": "support-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Team inbox and AI agents for businesses that serve and sell to customers on WhatsApp and other messaging apps.",
+  "longDescription": "respond.io brings WhatsApp, Instagram, Messenger, web chat and calls into one inbox shared by branches and staff. AI agents can answer, qualify an enquiry, book an appointment or pass the chat to the right person. Workflows handle assignment, follow-up and broadcasts, and managers see response times and results. It is strongest for clinics, car dealers, schools, shops and travel firms in places where customers message rather than email. WhatsApp access uses the official business service.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It uses the official WhatsApp business connection so many staff and an AI agent can share one number with history and assignment. An assistant cannot receive, route or follow up those messages.",
+    "assistantInstead": "With one phone and a few chats a day, use the free WhatsApp Business app and ask an assistant for wording."
+  },
+  "bestFor": "Clinics, dealers, schools and shops with several staff or branches answering WhatsApp enquiries.",
+  "notFor": "Email-led support teams, or very small firms that need AI agents on the lowest plan.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "healthcare-operations",
+    "automotive-and-mobility",
+    "education-and-training",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Most useful where WhatsApp is the normal way to contact a business; interface offered in 13 languages including Arabic, Spanish and Bahasa Indonesia."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 79,
+  "pricingNote": "Starter $79 a month, Growth $159 and Advanced $279, billed yearly, rising with monthly active contacts. AI agents start on Growth and Meta charges for WhatsApp separately. Checked 19 December 2026.",
+  "integrations": [
+    "WhatsApp",
+    "Instagram",
+    "Facebook Messenger",
+    "Zapier",
+    "Make"
+  ],
+  "alternatives": [
+    "Wati",
+    "Tidio",
+    "Front"
+  ],
+  "useCases": [
+    {
+      "slug": "customer-support",
+      "fitScore": 84,
+      "bestFor": "Several branches or staff sharing one business WhatsApp number.",
+      "limitations": "Ticket deadlines and help centre tools are thinner than in a full help desk.",
+      "implementationNote": "Register the number properly, agree who answers each kind of message, then invite staff."
+    },
+    {
+      "slug": "ai-customer-service-agents",
+      "fitScore": 82,
+      "bestFor": "Answering, qualifying and booking enquiries in messaging apps at any hour.",
+      "limitations": "Not included on Starter, and the bill grows with the number of people you talk to.",
+      "implementationNote": "Give the agent your price list and booking rules, and have staff check every chat in week one."
+    },
+    {
+      "slug": "appointment-businesses",
+      "fitScore": 74,
+      "bestFor": "Clinics and studios that take bookings through messages.",
+      "limitations": "You still need a separate diary or booking system for complicated schedules.",
+      "implementationNote": "Connect the calendar and test double bookings, cancellations and late changes."
+    }
+  ],
+  "evidence": "Published cases include car dealer Srikandi running 47 branches on it and clinic group Praga Medica recovering more overseas leads; both are vendor-supplied.",
+  "sources": [
+    "https://respond.io/pricing.md",
+    "https://respond.io/customers",
+    "https://respond.io/pricing"
+  ],
+  "checkedAt": "2026-12-19"
+}

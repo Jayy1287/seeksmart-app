@@ -1,0 +1,68 @@
+{
+  "slug": "vahan-ai",
+  "name": "Vahan.ai",
+  "vendor": "Vahan Technologies",
+  "websiteUrl": "https://www.vahan.ai/",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Phones, screens and places delivery riders, warehouse and factory workers for Indian employers.",
+  "longDescription": "Vahan finds workers for Indian companies that hire in bulk, such as food delivery, quick commerce, warehouses, telesales and clothing factories. Its voice assistant rings people from a large worker network, asks about location, experience and papers, matches them to jobs and guides them through joining. Human recruiters step in for harder cases. Employers talk to the company to set up hiring, recruitment agencies can place people through it, and job seekers apply by voice or chat. Employers should check for unfair rejection and make sure pay and conditions are told plainly on the call.",
+  "bestFor": "Indian employers and agencies filling dozens or hundreds of delivery, warehouse or factory jobs",
+  "notFor": "Office or senior roles, single hires, or employers outside India",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "human-resources-and-staffing",
+    "manufacturing-and-logistics",
+    "retail-and-hospitality"
+  ],
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Employers need to ask for terms, as no price is published. Job seekers can apply through it. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Apna",
+    "WorkIndia"
+  ],
+  "evidence": "Zomato, Blinkit and Shahi Exports appear as named case studies, and a government NITI Aayog page, which does not endorse submissions, cites over 500,000 people placed a year.",
+  "sources": [
+    "https://www.vahan.ai",
+    "https://www.vahan.ai/case-studies",
+    "https://frontiertech.niti.gov.in/story/voice-ai-at-scale-powering-half-a-million-jobs-a-year-in-india/"
+  ],
+  "slice": "region-india",
+  "checkedAt": "2026-12-19",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "real-world-input",
+      "acts-in-systems"
+    ],
+    "why": "It reaches a worker network it puts at over 50 million people, rings them by the thousand and carries suitable people through screening and joining, which needs both the data and the phone line.",
+    "assistantInstead": "To write a job advert in Hindi or plan interview questions for one hire, ChatGPT or Claude is enough."
+  },
+  "regions": {
+    "availability": [
+      "south-asia"
+    ],
+    "note": "Its worker network and jobs are in India."
+  },
+  "useCases": [
+    {
+      "slug": "recruiting-automation",
+      "fitScore": 83,
+      "bestFor": "Bulk hiring of delivery, warehouse and factory workers",
+      "limitations": "Limited to high-volume roles in India",
+      "implementationNote": "Begin with one city and role, and track how many are still working after 30 days"
+    },
+    {
+      "slug": "india-business-operations",
+      "fitScore": 76,
+      "bestFor": "Keeping delivery and factory teams staffed in busy seasons",
+      "limitations": "A hiring service, not general business software",
+      "implementationNote": "Agree the pay, shifts and papers needed before calls start"
+    }
+  ]
+}

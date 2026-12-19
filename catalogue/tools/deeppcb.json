@@ -1,0 +1,69 @@
+{
+  "slug": "deeppcb",
+  "name": "DeepPCB",
+  "vendor": "InstaDeep",
+  "websiteUrl": "https://deeppcb.ai/",
+  "slice": "engineering-and-cad",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Pay-as-you-go cloud router that finishes the traces on a board you have already placed.",
+  "longDescription": "DeepPCB routes a circuit board after the components are in position. You upload a placed board or use the plugin inside KiCad, and its helper, Cooper, checks the stack-up, net classes, planes and pairs and points out what the file leaves unspecified. The routing engine then draws the remaining traces, and you can stop it at any time. The designer is expected to route the critical nets first. It accepts boards from Altium, KiCad, EasyEDA, Zuken and other tools that export the DSN format. Students, makers and small hardware teams use the hourly credits, and larger companies can buy a supported package.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "A routing engine trained by reinforcement learning computes thousands of traces that obey clearance rules. In a test by NextPCB, a leading general AI agent barred from using a router managed only three short traces in an hour.",
+    "assistantInstead": "For a small two-layer board, an assistant can set up the free Freerouting tool with KiCad for you."
+  },
+  "bestFor": "Makers, students and small hardware teams who place their own boards and want the routine traces done cheaply.",
+  "notFor": "Memory buses, radio frequency work or length-matched nets, which the vendor says stay with the engineer.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "technology-and-cybersecurity",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "One free 30-minute trial board. Then credits: $30 for 1 hour, $280 for 10 or $800 for 30. Self-serve limits are 8 layers and 1,200 connections. Checked 2026-12-19.",
+  "integrations": [
+    "KiCad",
+    "Altium",
+    "EasyEDA",
+    "Zuken"
+  ],
+  "alternatives": [
+    "Quilter",
+    "Freerouting",
+    "TopoR"
+  ],
+  "useCases": [
+    {
+      "slug": "electronics-design",
+      "fitScore": 83,
+      "bestFor": "Finishing the routine routing on a placed board of up to eight layers.",
+      "limitations": "It does not draw the schematic or handle high-speed memory nets, and early versions were judged poor in an EEVblog test.",
+      "implementationNote": "Set net classes and route power and sensitive pairs first, use the free trial, then run full design-rule checks."
+    }
+  ],
+  "evidence": "Altium's podcast ran one of its host's own boards through the tool in September 2026. Completion rates above 95% on KiCad boards are DeepPCB's own published figures.",
+  "sources": [
+    "https://deeppcb.ai/",
+    "https://deeppcb.ai/pricing",
+    "https://resources.altium.com/p/ai-pcb-routing-without-epic-fails-inside-deeppcb",
+    "https://www.nextpcb.com/blog/gpt-6-astra-kicad-pcb-routing-test",
+    "https://jlcpcb.com/blog/ai-tools-for-pcb-design"
+  ],
+  "checkedAt": "2026-12-19"
+}

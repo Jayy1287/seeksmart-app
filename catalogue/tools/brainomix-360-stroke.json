@@ -1,0 +1,64 @@
+{
+  "slug": "brainomix-360-stroke",
+  "name": "Brainomix 360 Stroke",
+  "vendor": "Brainomix",
+  "websiteUrl": "https://www.brainomix.com/stroke/",
+  "slice": "medical-imaging",
+  "categorySlug": "healthcare",
+  "shortDescription": "Reads emergency brain scans for stroke, flags blocked vessels and alerts the team deciding on treatment or transfer.",
+  "longDescription": "Brainomix 360 Stroke processes brain CT, CT angiography, perfusion and MRI scans when a stroke is suspected. It scores early damage, looks for a blocked large vessel or bleed, and sends results to the hospital image system and to doctors' phones. Smaller hospitals use it to get an earlier decision on moving a patient to a centre that can remove the clot. It can run on a local server or in a secure cloud. The output supports stroke doctors and radiologists, who must review the original scan; treatment is never decided on the software result alone.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "regulated",
+      "acts-in-systems"
+    ],
+    "why": "It measures stroke damage and vessel blockage directly from raw scan data within minutes and puts the same result in front of both the local hospital and the specialist centre.",
+    "assistantInstead": "A general assistant can explain stroke scores or draft a training handout, but must not be used on an emergency scan."
+  },
+  "bestFor": "Stroke networks where smaller hospitals must decide quickly whether to transfer someone for clot removal.",
+  "notFor": "Hospitals wanting one product for many emergencies beyond stroke, or sites without a route to clot removal.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Available in more than 20 countries; the US version has a separate product page, so confirm which functions are cleared."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price. Hospitals or stroke networks request a quote. Checked 19 December 2026.",
+  "integrations": [
+    "PACS",
+    "Smartphone alerts",
+    "Local or cloud server"
+  ],
+  "alternatives": [
+    "RapidAI",
+    "Viz.ai",
+    "Aidoc"
+  ],
+  "useCases": [
+    {
+      "slug": "medical-imaging-analysis",
+      "fitScore": 90,
+      "bestFor": "Speeding up treatment and transfer decisions in suspected stroke",
+      "limitations": "The English study was observational, so better staffing or pathways may explain part of the gain",
+      "implementationNote": "Agree the transfer call and phone alerts between hospitals before switching the software on"
+    }
+  ],
+  "evidence": "Across 26 English hospitals, clot removal rates rose from 2.3% to 4.6% after introduction, against 1.6% to 2.6% at hospitals without it (Lancet Digital Health, 2025).",
+  "sources": [
+    "https://www.brainomix.com/stroke/",
+    "https://www.doctors.net.uk/news/nhs-ai-tool-doubles-life-saving-thrombectomy-rates-for-stroke-patients",
+    "https://www.nice.org.uk/guidance/htg708/chapter/1-recommendations"
+  ],
+  "checkedAt": "2026-12-19"
+}

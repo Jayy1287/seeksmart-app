@@ -91,92 +91,110 @@
   {
    "slug": "healthcare",
    "name": "Healthcare",
-   "isNew": true
+   "isNew": true,
+   "description": "Tools for clinical notes, imaging, triage and running a medical practice."
   },
   {
    "slug": "life-sciences",
    "name": "Life Sciences",
-   "isNew": true
+   "isNew": true,
+   "description": "Tools for drug discovery, lab work, genomics and clinical trials."
   },
   {
    "slug": "education",
    "name": "Education",
-   "isNew": true
+   "isNew": true,
+   "description": "Tools for teaching, tutoring, marking and running a school."
   },
   {
    "slug": "manufacturing-and-engineering",
    "name": "Manufacturing and Engineering",
-   "isNew": true
+   "isNew": true,
+   "description": "Tools for inspection, maintenance, machining, simulation and product design."
   },
   {
    "slug": "logistics-and-supply-chain",
    "name": "Logistics and Supply Chain",
-   "isNew": true
+   "isNew": true,
+   "description": "Tools for routing, freight, warehouses, stock and demand planning."
   },
   {
    "slug": "construction-and-property",
    "name": "Construction and Property",
-   "isNew": true
+   "isNew": true,
+   "description": "Tools for site monitoring, estimating, building design, letting and sales."
   },
   {
    "slug": "agriculture-and-environment",
    "name": "Agriculture and Environment",
-   "isNew": true
+   "isNew": true,
+   "description": "Tools for crops, livestock, weather, water and environmental monitoring."
   },
   {
    "slug": "ecommerce-and-retail",
    "name": "Ecommerce and Retail",
-   "isNew": true
+   "isNew": true,
+   "description": "Tools for online stores, product data, pricing, stock and shops."
   },
   {
    "slug": "hospitality-and-travel",
    "name": "Hospitality and Travel",
-   "isNew": true
+   "isNew": true,
+   "description": "Tools for hotels, restaurants, bookings and trips."
   },
   {
    "slug": "insurance-and-banking",
    "name": "Insurance and Banking",
-   "isNew": true
+   "isNew": true,
+   "description": "Tools for claims, underwriting, lending, fraud and payments."
   },
   {
    "slug": "investing",
    "name": "Investing",
-   "isNew": true
+   "isNew": true,
+   "description": "Tools for market research, portfolio analysis and company data."
   },
   {
    "slug": "3d-and-games",
    "name": "3D and Games",
-   "isNew": true
+   "isNew": true,
+   "description": "Tools for 3D models, characters, worlds and game production."
   },
   {
    "slug": "ai-infrastructure",
    "name": "AI Infrastructure",
-   "isNew": true
+   "isNew": true,
+   "description": "Building blocks for teams that run or ship their own AI."
   },
   {
    "slug": "accessibility",
    "name": "Accessibility",
-   "isNew": true
+   "isNew": true,
+   "description": "Tools that help people see, hear, read, speak, move or communicate."
   },
   {
    "slug": "personal-life",
    "name": "Personal Life",
-   "isNew": true
+   "isNew": true,
+   "description": "Tools for household money, admin, hobbies and everyday decisions."
   },
   {
    "slug": "public-and-nonprofit",
    "name": "Public and Nonprofit",
-   "isNew": true
+   "isNew": true,
+   "description": "Tools for government, charities, fundraising and public services."
   },
   {
    "slug": "media-and-journalism",
    "name": "Media and Journalism",
-   "isNew": true
+   "isNew": true,
+   "description": "Tools for newsrooms, broadcast, monitoring and verification."
   },
   {
    "slug": "geospatial",
    "name": "Geospatial",
-   "isNew": true
+   "isNew": true,
+   "description": "Tools that read maps, satellite images and location data."
   }
  ],
  "industries": [
@@ -267,62 +285,98 @@
   {
    "slug": "agriculture-and-food",
    "name": "Agriculture and food production",
-   "isNew": true
+   "isNew": true,
+   "description": "Farms, growers and food producers watching crops, animals, weather and cost.",
+   "startingPoint": "Start with the one loss that costs most, such as late disease or weeding labour, and test on a few fields or pens.",
+   "cautions": "Treat alerts as prompts to go and look. Keep an agronomist or vet in the decision."
   },
   {
    "slug": "construction-and-engineering",
    "name": "Construction and engineering",
-   "isNew": true
+   "isNew": true,
+   "description": "Contractors, trades and engineers handling bids, drawings, sites and safety.",
+   "startingPoint": "Start with quantity take-off or site photos on one live project and compare with your own count.",
+   "cautions": "A qualified person must check quantities, drawings and safety findings before anyone relies on them."
   },
   {
    "slug": "energy-and-utilities",
    "name": "Energy and utilities",
-   "isNew": true
+   "isNew": true,
+   "description": "Energy producers, networks and buyers managing assets, demand and emissions.",
+   "startingPoint": "Start with forecasting or inspection for one asset type where you already hold good data.",
+   "cautions": "Keep people in control of anything that touches supply or safety."
   },
   {
    "slug": "automotive-and-mobility",
    "name": "Automotive and mobility",
-   "isNew": true
+   "isNew": true,
+   "description": "Dealers, workshops, fleets and vehicle makers.",
+   "startingPoint": "Start with missed calls, vehicle inspection photos or fleet safety, whichever loses most money today.",
+   "cautions": "Tell drivers and customers when they are recorded, and check damage estimates by hand."
   },
   {
    "slug": "travel-and-tourism",
    "name": "Travel and tourism",
-   "isNew": true
+   "isNew": true,
+   "description": "Travel agents, tour operators and travel companies selling and supporting trips.",
+   "startingPoint": "Start with enquiries that arrive out of hours, or with itinerary building for one popular trip type.",
+   "cautions": "Check prices, visas and opening times at the source before a customer pays."
   },
   {
    "slug": "architecture-and-design",
    "name": "Architecture and design",
-   "isNew": true
+   "isNew": true,
+   "description": "Architects, interior designers and planners moving from site to concept to drawings.",
+   "startingPoint": "Start with early massing or concept renders on one small project.",
+   "cautions": "Generated plans are not code-compliant by default. A qualified professional signs off."
   },
   {
    "slug": "dental-and-veterinary",
    "name": "Dental and veterinary practices",
-   "isNew": true
+   "isNew": true,
+   "description": "Dental and animal practices with appointments, imaging and clinical notes.",
+   "startingPoint": "Start with notes or missed calls before imaging support.",
+   "cautions": "Imaging findings support the clinician and never replace them. Check approval in your country."
   },
   {
    "slug": "fitness-and-wellbeing",
    "name": "Fitness and wellbeing",
-   "isNew": true
+   "isNew": true,
+   "description": "Gyms, coaches and wellbeing services, and the people who use them.",
+   "startingPoint": "Start with one habit that members struggle with, such as logging food or booking sessions.",
+   "cautions": "These tools do not diagnose or treat. Refer health concerns to a professional."
   },
   {
    "slug": "science-and-academia",
    "name": "Science and academia",
-   "isNew": true
+   "isNew": true,
+   "description": "Researchers, labs and universities searching, reading, measuring and writing.",
+   "startingPoint": "Start with literature search for one question you already know well, and compare the results.",
+   "cautions": "Open every cited paper yourself, and follow your journal and university rules on AI use."
   },
   {
    "slug": "individuals-and-households",
    "name": "Individuals and households",
-   "isNew": true
+   "isNew": true,
+   "description": "People using AI at home for money, health, learning, hobbies and admin.",
+   "startingPoint": "Start with the chore you put off most, and use a free plan first.",
+   "cautions": "Check what happens to your data before you share bank, health or family details."
   },
   {
    "slug": "banking-and-payments",
    "name": "Banking and payments",
-   "isNew": true
+   "isNew": true,
+   "description": "Banks, lenders and payment companies working on fraud, credit and compliance.",
+   "startingPoint": "Start by running one model in the background and comparing it with current decisions.",
+   "cautions": "Credit and fraud decisions need explanations, bias testing and a route to appeal."
   },
   {
    "slug": "games-and-entertainment",
    "name": "Games and entertainment",
-   "isNew": true
+   "isNew": true,
+   "description": "Studios and creators making games, film, animation and interactive work.",
+   "startingPoint": "Start with background assets or test dialogue, not your main characters.",
+   "cautions": "Check training data, ownership and store disclosure rules before release."
   }
  ],
  "businessFunctions": [
@@ -369,27 +423,32 @@
   {
    "slug": "personal",
    "name": "Personal life",
-   "isNew": true
+   "isNew": true,
+   "description": "Household money, admin, health, learning and hobbies."
   },
   {
    "slug": "clinical-care",
    "name": "Clinical care",
-   "isNew": true
+   "isNew": true,
+   "description": "Seeing patients, reading images and recording care."
   },
   {
    "slug": "production-and-field",
    "name": "Production and field work",
-   "isNew": true
+   "isNew": true,
+   "description": "Work done on a site, a farm, a factory floor or the road."
   },
   {
    "slug": "teaching-and-research",
    "name": "Teaching and research",
-   "isNew": true
+   "isNew": true,
+   "description": "Teaching, tutoring, marking, reading and experiments."
   },
   {
    "slug": "creative-production",
    "name": "Creative production",
-   "isNew": true
+   "isNew": true,
+   "description": "Making music, film, images, games and books."
   }
  ],
  "regions": [

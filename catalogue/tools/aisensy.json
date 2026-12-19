@@ -1,0 +1,77 @@
+{
+  "slug": "aisensy",
+  "name": "AiSensy",
+  "vendor": "AiSensy",
+  "websiteUrl": "https://aisensy.com/",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Lets small Indian businesses sell, answer questions and take UPI payments inside WhatsApp.",
+  "longDescription": "AiSensy connects a business to the official WhatsApp service for companies, so several staff can share one number and the business can message customers who agreed to it. It can show a product catalogue, take UPI and card payments in the chat, send order updates from Shopify and follow up on abandoned carts. A paid add-on answers common questions using the business's own information and passes the rest to staff. It suits shops, coaching centres, clinics and estate agents. Message only people who said yes, as complaints can get a number restricted.",
+  "bestFor": "Small Indian businesses whose customers already order and ask questions on WhatsApp",
+  "notFor": "Businesses wanting one flat bill, or larger support teams needing a full help desk",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "ecommerce",
+    "education-and-training",
+    "retail-and-hospitality",
+    "local-services"
+  ],
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 16,
+  "pricingNote": "Basic is ₹1,500 a month (about $16). The AI agent adds ₹1,350 a month for 1,000 replies, and WhatsApp charges per message, such as ₹1.09 for marketing. A limited free plan exists. Checked 19 December 2026.",
+  "integrations": [
+    "WhatsApp",
+    "Shopify",
+    "Razorpay",
+    "LeadSquared",
+    "WebEngage",
+    "Meta Ads"
+  ],
+  "alternatives": [
+    "Interakt",
+    "Wati",
+    "LimeChat"
+  ],
+  "evidence": "It publishes 64 case studies with named firms including Skullcandy, Yakult India and Cosco. Their results are the company's own reports.",
+  "sources": [
+    "https://m.aisensy.com/pricing/",
+    "https://m.aisensy.com/case-studies/",
+    "https://m.aisensy.com/blog/whatsapp-api-providers/"
+  ],
+  "slice": "region-india",
+  "checkedAt": "2026-12-19",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It works inside a live WhatsApp business number: it sends approved messages, replies day and night, takes payments in the chat and records each conversation for the team.",
+    "assistantInstead": "If you answer a few customers a day, use the free WhatsApp Business app and ask ChatGPT or Claude for reply wording."
+  },
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Sold in many countries, but strongest in India, where it supports rupee billing and UPI payments."
+  },
+  "useCases": [
+    {
+      "slug": "india-business-operations",
+      "fitScore": 84,
+      "bestFor": "Orders, reminders and payments over WhatsApp",
+      "limitations": "Add-ons and message fees push up the monthly bill",
+      "implementationNote": "Work out the cost for your real message numbers before choosing a plan"
+    },
+    {
+      "slug": "ai-customer-service-agents",
+      "fitScore": 68,
+      "bestFor": "Answering common WhatsApp questions for a small shop",
+      "limitations": "The agent is a paid extra with a monthly reply limit",
+      "implementationNote": "Load your prices, hours and return rules, then test with 30 old questions"
+    }
+  ]
+}

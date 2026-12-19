@@ -1,0 +1,69 @@
+{
+  "slug": "audioshake",
+  "name": "AudioShake",
+  "vendor": "AudioShake",
+  "websiteUrl": "https://www.audioshake.ai",
+  "slice": "music",
+  "categorySlug": "audio",
+  "shortDescription": "Splits finished masters into parts for labels, studios and broadcasters, with lyric timing and an API for large catalogues.",
+  "longDescription": "AudioShake is the separation service aimed at people who own or manage recordings. It takes a finished master and returns up to 14 kinds of part, so an old song can be remixed for Dolby Atmos, cut to a film scene or supplied as an instrumental when the original session is lost. It also separates dialogue, music and effects, strips music from broadcast footage, and times lyrics word by word in more than 50 languages. Individuals can use the browser Studio with monthly credits, while larger companies use the API, batch jobs or software that runs inside their own systems. Labels, music publishers, film dubbing teams and sports broadcasters are the main buyers.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output",
+      "runs-continuously"
+    ],
+    "why": "It turns masters into release-grade parts and timed lyrics across whole catalogues, including inside a company's own systems. An assistant has no separation model and cannot process a library of recordings.",
+    "assistantInstead": "If you only need an idea for a remix, or a quick transcript of clear speech, an assistant can manage it."
+  },
+  "bestFor": "Labels, music publishers, film and TV teams that hold the rights to recordings but have lost the separate tracks.",
+  "notFor": "Hobbyists who want a cheap vocal remover or practice tool, for whom Moises or LALAL.AI costs less.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 20,
+  "pricingNote": "Studio: free with 200 starting credits, Starter $20 a month for 500 credits, Pro $40 for 1,500. Enterprise, API volume and on-site use by quote. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "LALAL.AI",
+    "Moises"
+  ],
+  "useCases": [
+    {
+      "slug": "music-production",
+      "fitScore": 86,
+      "bestFor": "Remastering, spatial mixes and instrumental versions when no session files survive.",
+      "limitations": "Credits run out quickly on long albums, and it does not mix or master the parts for you.",
+      "implementationNote": "Test one difficult track in Studio and have an engineer judge the parts before sending the catalogue."
+    },
+    {
+      "slug": "video-localization",
+      "fitScore": 74,
+      "bestFor": "Keeping the original music and effects while replacing dialogue in old programmes.",
+      "limitations": "It separates sound only, so translation and new voices come from other suppliers.",
+      "implementationNote": "Ask for separate dialogue, music and effects files in the format your dubbing studio expects."
+    }
+  ],
+  "evidence": "A Meta research paper benchmarked AudioShake against Moises, LALAL.AI and others. Among the rivals it scored highest on professional songs at 4.28, though Meta's own model scored 4.45.",
+  "sources": [
+    "https://www.audioshake.ai",
+    "https://studio.audioshake.ai",
+    "https://www.audioshake.ai/use-cases/sync-licensing",
+    "https://arxiv.org/html/2512.18099"
+  ],
+  "checkedAt": "2026-12-19"
+}

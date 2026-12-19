@@ -1,0 +1,72 @@
+{
+  "slug": "cleartax",
+  "name": "ClearTax",
+  "vendor": "Clear",
+  "websiteUrl": "https://cleartax.com/in/indirect-tax-compliance",
+  "categorySlug": "finance",
+  "shortDescription": "GST filing, e-invoicing and tax credit matching for larger Indian companies, linked to their accounts system.",
+  "longDescription": "ClearTax's indirect tax product takes ledger data from systems such as SAP, Oracle or Dynamics and prepares it for Indian GST. It checks each transaction for missing codes, duplicate suppliers and credit that cannot be claimed, then matches purchases with GSTR-2B and lets the team accept or reject invoices in bulk. It files returns, creates e-invoices and e-way bills, and tracks tax notices with the data needed to reply. Tax teams at companies with many registrations are the main users. The tax head or adviser stays responsible for every return and reply.",
+  "bestFor": "Indian companies with several GST registrations, large invoice volumes and an ERP system",
+  "notFor": "A single shop or small practice, where a cheaper Tally add-on is enough",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "manufacturing-and-logistics",
+    "retail-and-hospitality"
+  ],
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price is published for the company product, so a demo and quote are needed. Checked 19 December 2026.",
+  "integrations": [
+    "SAP",
+    "Oracle",
+    "Microsoft Dynamics 365",
+    "GST network"
+  ],
+  "alternatives": [
+    "Masters India",
+    "IRIS GST",
+    "Vyapar TaxOne"
+  ],
+  "evidence": "Rival Masters India's own buyer guide lists it as a platform for large enterprises with many registrations. ClearTax claims more than 6,000 enterprise customers.",
+  "sources": [
+    "https://cleartax.com/in/indirect-tax-compliance",
+    "https://www.mastersindia.co/blog/best-gst-compliance-software-for-enterprises/"
+  ],
+  "slice": "region-india",
+  "checkedAt": "2026-12-19",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "regulated"
+    ],
+    "why": "It reads your accounts system, files GST returns and registers e-invoices itself, describing its service as one of India's official Invoice Registration Portals, with an audit trail throughout.",
+    "assistantInstead": "To understand a GST rule or draft a first reply to a notice for your accountant to check, ChatGPT or Claude can help."
+  },
+  "regions": {
+    "availability": [
+      "south-asia"
+    ],
+    "note": "This listing covers the Indian GST product. The company sells e-invoicing in other countries too."
+  },
+  "useCases": [
+    {
+      "slug": "india-business-operations",
+      "fitScore": 88,
+      "bestFor": "GST returns, e-invoices and credit matching at volume",
+      "limitations": "Needs an integration project and a sales process",
+      "implementationNote": "Map ledgers and tax codes for one registration before adding the rest"
+    },
+    {
+      "slug": "tax-compliance",
+      "fitScore": 83,
+      "bestFor": "Indian indirect tax across many registrations",
+      "limitations": "Coverage described here is India, not global tax in general",
+      "implementationNote": "Run one filing period in parallel and agree every difference"
+    }
+  ]
+}

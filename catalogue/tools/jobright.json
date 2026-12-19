@@ -1,0 +1,63 @@
+{
+  "slug": "jobright",
+  "name": "Jobright",
+  "vendor": "Jobright",
+  "websiteUrl": "https://jobright.ai",
+  "slice": "personal-money-and-admin",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Scores you against millions of US job adverts, filters for visa sponsors and fills in the application forms.",
+  "longDescription": "Jobright collects millions of US job adverts, adding several hundred thousand a day, and ranks them against your experience, skills and preferences. A dedicated filter shows employers that sponsor H1B visas, which matters to international graduates. For each job it shows why you match, suggests a tailored CV, and points to people at the company who might refer you. A browser extension fills in application forms on common hiring systems such as Workday and Greenhouse. An automated apply mode exists but still needs watching. Check every CV edit, since a reviewer found it adding skills and figures that were not true.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It ranks a constantly refreshed database of over 8 million US adverts with sponsorship data, and completes forms inside employers' hiring systems. An assistant's web search sees only a small, often stale part of that.",
+    "assistantInstead": "If you are applying for a handful of chosen roles, an assistant can tailor each CV and letter with more care."
+  },
+  "bestFor": "People applying to many US office and technology jobs, especially those who need visa sponsorship.",
+  "notFor": "Anyone outside the US, or people who would send the AI-edited CV without reading it.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "US vacancies only."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 39.99,
+  "pricingNote": "Free plan with daily credits. Turbo reported by an independent review at $39.99 a month or $17.99 a week; the price is shown only after sign-up. Checked 19 December 2026.",
+  "integrations": [
+    "Workday",
+    "Greenhouse",
+    "Lever"
+  ],
+  "alternatives": [
+    "Simplify",
+    "Teal",
+    "Jack & Jill"
+  ],
+  "useCases": [
+    {
+      "slug": "job-search",
+      "fitScore": 80,
+      "bestFor": "Finding fresh US openings and cutting form-filling time.",
+      "limitations": "Reviews report billing continuing after cancellation and CV edits that invent details.",
+      "implementationNote": "Use the free plan for matching, keep your own master CV, and cancel paid plans well before renewal."
+    }
+  ],
+  "evidence": "ZPlatform's 2026 test found 70 to 80% of highly scored roles a real fit and a 6.4% callback rate, but gave a verdict of wait, citing invented CV details and billing complaints.",
+  "sources": [
+    "https://jobright.ai/",
+    "https://zplatform.ai/ai-reviews/jobright-ai/",
+    "https://jobright.ai/blog/best-ai-job-search-tools-quality-2026/"
+  ],
+  "checkedAt": "2026-12-19"
+}

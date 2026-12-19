@@ -1,0 +1,78 @@
+{
+  "slug": "bhashini",
+  "name": "Bhashini",
+  "vendor": "Digital India BHASHINI Division, Government of India",
+  "websiteUrl": "https://bhashini.gov.in/",
+  "categorySlug": "localization",
+  "shortDescription": "India's public language service: translation, speech and voice models across 36 text and 23 speech languages.",
+  "longDescription": "Bhashini is the Indian government's shared language platform, launched in 2022. It hosts more than 350 models for translating text, turning speech into writing and reading text aloud, and other software can call on them. It translates directly between Indian languages instead of passing through Hindi, and covers smaller languages that commercial services often skip. Over 500 government websites run on it, and Federal Bank and Snapdeal have signed agreements to use its models. Developers, start-ups and public bodies connect through its interfaces. Official notices, medical advice and legal text still need checking by someone fluent in the language.",
+  "bestFor": "Public bodies, charities and developers who must serve people in many Indian languages, including smaller ones",
+  "notFor": "Teams that need a commercial support contract, guaranteed service levels or a polished editing screen",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "nonprofits",
+    "technology-and-cybersecurity"
+  ],
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Reported to be free to connect to. Its own site could not be read by our checker, so confirm terms for commercial use and request limits first. Checked 19 December 2026.",
+  "integrations": [
+    "Open Bhashini APIs"
+  ],
+  "alternatives": [
+    "Sarvam AI",
+    "Reverie",
+    "Google Cloud Translation"
+  ],
+  "evidence": "The ministry reported in March 2026 that it serves more than 500 government websites and handles over 15 million requests a day. Its own site could not be read.",
+  "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2239132",
+    "https://en.wikipedia.org/wiki/Bhashini",
+    "https://egov.eletsonline.com/2026/03/bhashini-bridging-1-4-billion-citizens-to-services-and-opportunities-via-language-ai/"
+  ],
+  "slice": "region-india",
+  "checkedAt": "2026-12-19",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data"
+    ],
+    "why": "It runs over 350 models trained on large collected sets of Indian speech and text, with tribal languages and direct Indian-to-Indian translation, and other software can call them at national scale.",
+    "assistantInstead": "For a one-off translation between English and a major language such as Hindi or Bengali, ChatGPT or Claude will do."
+  },
+  "regions": {
+    "availability": [
+      "south-asia"
+    ],
+    "note": "A national programme for India, run by its electronics and IT ministry."
+  },
+  "useCases": [
+    {
+      "slug": "indian-language-ai",
+      "fitScore": 88,
+      "bestFor": "Wide coverage of Indian languages at little or no cost",
+      "limitations": "Support and service guarantees are unclear",
+      "implementationNote": "Build a small test with your three hardest languages and have speakers grade it"
+    },
+    {
+      "slug": "citizen-services",
+      "fitScore": 80,
+      "bestFor": "Public websites and helplines in local languages",
+      "limitations": "A building block, so someone must connect it to the service",
+      "implementationNote": "Keep the original text one tap away in case a translation is wrong"
+    },
+    {
+      "slug": "translation-and-localization",
+      "fitScore": 72,
+      "bestFor": "Translating sites and notices into Indian languages",
+      "limitations": "Lacks the review workflow of commercial translation software",
+      "implementationNote": "Keep a fixed list of official terms and names for reviewers"
+    }
+  ]
+}

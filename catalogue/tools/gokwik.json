@@ -1,0 +1,72 @@
+{
+  "slug": "gokwik",
+  "name": "GoKwik",
+  "vendor": "GoKwik Commerce Solutions",
+  "websiteUrl": "https://www.gokwik.co/",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Checkout for Indian online shops that spots cash-on-delivery orders likely to be refused at the door.",
+  "longDescription": "GoKwik replaces the checkout on an Indian online shop. It recognises shoppers by phone number, fills in their address, and scores how likely a cash-on-delivery order is to be refused and sent back. The shop can then change the cash option for risky orders or offer a discount for paying up front. Separate products send follow-up messages to shoppers, handle returns and feed buyer signals to Meta ads. It suits brands selling directly to consumers on Shopify, WooCommerce and similar platforms. Shop owners should watch that rules do not turn away honest buyers in particular areas.",
+  "bestFor": "Indian consumer brands losing money on refused cash-on-delivery parcels",
+  "notFor": "Shops with few cash orders, sellers outside India, or thin margins that cannot bear a fee on each transaction",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce"
+  ],
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 33,
+  "pricingNote": "The checkout plan for up to 2,000 orders a month is ₹3,000 a month (about $33) plus 3.5% of transactions and payment charges. Larger shops get a quote. Checked 19 December 2026.",
+  "integrations": [
+    "Shopify",
+    "WooCommerce",
+    "Zoho Commerce",
+    "Meta Ads"
+  ],
+  "alternatives": [
+    "Razorpay Magic Checkout",
+    "Shiprocket",
+    "Cashfree"
+  ],
+  "evidence": "GoKwik says more than 20,000 brands use it, and the voice firm Bolna separately describes 1.8 million shopper conversations run for it. No independent test of its risk scores was found.",
+  "sources": [
+    "https://www.gokwik.co/pricing",
+    "https://www.gokwik.co",
+    "https://www.bolna.ai/customers"
+  ],
+  "slice": "region-india",
+  "checkedAt": "2026-12-19",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It scores each cash order against data from a network it puts at over 220 million shoppers across thousands of Indian shops, then changes the payment options during checkout.",
+    "assistantInstead": "If you only want to see which postcodes send back the most parcels, export your orders and ask ChatGPT or Claude."
+  },
+  "regions": {
+    "availability": [
+      "south-asia"
+    ],
+    "note": "The shopper data and cash-on-delivery rules are specific to India."
+  },
+  "useCases": [
+    {
+      "slug": "returns-and-order-fraud",
+      "fitScore": 87,
+      "bestFor": "Refused cash-on-delivery orders in India",
+      "limitations": "Built around Indian cash orders, not card chargebacks elsewhere",
+      "implementationNote": "Measure your refusal rate for a month before switching on any blocking"
+    },
+    {
+      "slug": "india-business-operations",
+      "fitScore": 84,
+      "bestFor": "Checkout, cash orders and payment nudges for consumer brands",
+      "limitations": "The transaction fee adds up on low-priced goods",
+      "implementationNote": "Start by offering a prepaid discount to risky orders before refusing cash"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "uplift-ai",
+  "name": "Uplift AI",
+  "vendor": "Uplift AI",
+  "websiteUrl": "https://upliftai.org/",
+  "categorySlug": "audio",
+  "shortDescription": "Natural Urdu voices and phone agents for Pakistan, as a simple studio or a service for developers.",
+  "longDescription": "Uplift AI makes voices that sound like people in Pakistan rather than a foreign reader. You can type Urdu text into its studio and download speech, connect the voices to an app, or set up an agent that rings customers and talks in Urdu. The team recorded voice actors in Karachi, Lahore, Quetta and Islamabad and trained its own models. Press reports say it also covers Sindhi and Balochi. Teachers, delivery firms, shops and app makers are typical users. Ask a native speaker to check names, numbers and religious or medical wording before you publish or start calling.",
+  "bestFor": "Schools, shops, couriers and app makers who need spoken Urdu that Pakistani listeners find natural",
+  "notFor": "People who need Indian languages such as Tamil or Marathi, or written translation",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "education-and-training",
+    "ecommerce",
+    "media-and-creators",
+    "agriculture-and-food"
+  ],
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 5,
+  "pricingNote": "Free plan with 10 minutes of speech and 10 of calling. Starter is $5 a month with 100 minutes of speech and 125 of calling, and Pro is $50. Checked 19 December 2026.",
+  "integrations": [
+    "REST API",
+    "SDK"
+  ],
+  "alternatives": [
+    "ElevenLabs",
+    "Azure Speech",
+    "Sarvam AI"
+  ],
+  "evidence": "TechJuice reports that Khan Academy used its voices for 2,500 Urdu lesson videos, that Syngenta is rolling it out to farmers, and that it raised $3.5 million.",
+  "sources": [
+    "https://upliftai.org",
+    "https://www.ycombinator.com/companies/uplift-ai",
+    "https://www.techjuice.pk/pakistani-startup-uplift-ai-raises-3-5m-in-seed-funding/"
+  ],
+  "slice": "region-india",
+  "checkedAt": "2026-12-19",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It trained its own voices on studio recordings from four Pakistani cities, with over 100 local accents and characters, and can place real phone calls in Urdu.",
+    "assistantInstead": "If you only need Urdu text written or translated, ChatGPT or Claude can do that, with a fluent reader checking it."
+  },
+  "regions": {
+    "availability": [
+      "south-asia"
+    ],
+    "note": "Voices and calling are made for Pakistan. The voice service can be reached online from elsewhere."
+  },
+  "useCases": [
+    {
+      "slug": "voice-generation",
+      "fitScore": 82,
+      "bestFor": "Urdu narration and app voices with a local sound",
+      "limitations": "Covers only a narrow set of regional languages",
+      "implementationNote": "Try five voices on the same paragraph and let local listeners choose"
+    },
+    {
+      "slug": "indian-language-ai",
+      "fitScore": 74,
+      "bestFor": "Urdu speech for audiences in Pakistan",
+      "limitations": "Does not cover most Indian languages",
+      "implementationNote": "Check Sindhi or Balochi support with the team before planning around it"
+    },
+    {
+      "slug": "phone-answering",
+      "fitScore": 64,
+      "bestFor": "Short Urdu calls such as invitations and reminders",
+      "limitations": "Shown mainly for outgoing calls, and labelled an early preview",
+      "implementationNote": "Begin with a small list of customers who agreed to be called"
+    }
+  ]
+}

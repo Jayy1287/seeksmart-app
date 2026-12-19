@@ -1,0 +1,81 @@
+{
+  "slug": "front",
+  "name": "Front",
+  "vendor": "Front",
+  "websiteUrl": "https://front.com",
+  "slice": "support-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Shared inbox for complicated client email, where several departments work one thread and AI sorts and drafts.",
+  "longDescription": "Front turns addresses such as orders@ or claims@ into shared inboxes where each message has an owner. Colleagues discuss a thread privately beside it, so sales, operations and accounts can settle one client request without forwarding. AI labels and routes messages, drafts replies, scores quality and, through Autopilot, completes set requests. Agents built elsewhere can also join the inbox. Freight, manufacturing, travel and professional firms use it because their requests involve people outside customer service and rarely fit a simple ticket.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It holds live team mailboxes, routes each message to an owner and records who decided what. An assistant connected to one person's mail cannot run a department's queue with permissions and response targets.",
+    "assistantInstead": "If one person handles the mailbox, an assistant with email access and a few filters will cover it."
+  },
+  "bestFor": "Freight, travel, manufacturing and service firms where client emails pass between departments.",
+  "notFor": "Shops with simple order questions, or tiny teams that only want a low-cost inbox.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "travel-and-tourism",
+    "professional-services",
+    "finance-and-accounting"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 25,
+  "pricingNote": "Starter $25 a seat a month for up to 10 seats and one channel type, Professional $65, Enterprise $105, billed annually. Autopilot is an add-on on every plan; Copilot is included in Enterprise only. Checked 19 December 2026.",
+  "integrations": [
+    "HubSpot",
+    "Claude",
+    "Sierra"
+  ],
+  "alternatives": [
+    "Help Scout",
+    "Pylon",
+    "Zendesk AI"
+  ],
+  "useCases": [
+    {
+      "slug": "customer-support",
+      "fitScore": 87,
+      "bestFor": "Client requests that need answers from operations, billing and sales in one thread.",
+      "limitations": "The useful automation and channels sit on the dearer plans, and seats add up across departments.",
+      "implementationNote": "Move one busy shared address first and agree who owns a message when it changes department."
+    },
+    {
+      "slug": "email-management",
+      "fitScore": 86,
+      "bestFor": "Teams sharing busy addresses such as dispatch@, bookings@ or accounts@.",
+      "limitations": "Built for group mail; an individual gets little from it.",
+      "implementationNote": "Write down routing rules staff already follow, then automate the five most common."
+    },
+    {
+      "slug": "help-desk-automation",
+      "fitScore": 78,
+      "bestFor": "Sorting incoming email by topic and completing set requests.",
+      "limitations": "The automatic agent is a paid add-on and needs clear procedures to work from.",
+      "implementationNote": "Use AI topics for a month to see what people ask before choosing what Autopilot handles."
+    }
+  ],
+  "evidence": "A published case study describes haulier GP Transco, with over 500 trucks, running customer, operations and accounting email through it; Uber Freight is another named user.",
+  "sources": [
+    "https://front.com/pricing",
+    "https://front.com/customer-stories/gp-transco",
+    "https://front.com/customer-stories"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -28,8 +28,7 @@
   ],
   "alternatives": [
     "AI Accountant",
-    "ClearTax",
-    "Tally Prime"
+    "ClearTax"
   ],
   "evidence": "India's Institute of Chartered Accountants lists it among its member benefit offers at a discount, though the institute says it does not endorse quality.",
   "sources": [
@@ -63,7 +62,7 @@
     {
       "slug": "bookkeeping",
       "fitScore": 78,
-      "bestFor": "Indian books kept in Tally",
+      "bestFor": "Indian client accounts kept in Tally",
       "limitations": "Little use with other accounting software",
       "implementationNote": "Clean up ledger names first so that suggestions are right"
     },

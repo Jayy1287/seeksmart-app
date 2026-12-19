@@ -1,0 +1,77 @@
+{
+  "slug": "tidio",
+  "name": "Tidio",
+  "vendor": "Tidio",
+  "websiteUrl": "https://www.tidio.com",
+  "slice": "support-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Website chat for small shops and service firms, with the Lyro agent answering visitors out of hours.",
+  "longDescription": "Tidio adds a chat box to a website and gathers its messages with email and social messages in one inbox. Its Lyro agent answers from your own help pages and product information and passes anything else to staff or creates a ticket. Owners can see who is browsing and start a conversation. Setup takes place in a web dashboard, without a developer, and it connects readily to Shopify and WordPress sites. It suits shops and service firms with one to ten people handling messages.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It sits on your website, sees live visitors and answers within seconds day and night, handing over when stuck. The owner would otherwise have to copy each question into an assistant.",
+    "assistantInstead": "If you rarely get website questions, write a clear questions page with an assistant and leave chat off."
+  },
+  "bestFor": "Small online shops and local firms that want website chat working this week on a modest budget.",
+  "notFor": "Large teams, complex account changes, or sites with big traffic swings that would break conversation limits.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "ecommerce",
+    "local-services",
+    "education-and-training",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Phone calling is an add-on offered only in the US, Canada, Australia and the UK."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 33,
+  "pricingNote": "Free plan with 50 human conversations. Starter $33 a month and Growth from $63, billed annually, with AI and human conversations sharing one limit. Checked 19 December 2026.",
+  "integrations": [
+    "Shopify",
+    "WordPress",
+    "Instagram",
+    "Facebook Messenger",
+    "WhatsApp",
+    "Magento",
+    "Squarespace"
+  ],
+  "alternatives": [
+    "Gorgias AI Agent",
+    "Crisp",
+    "Help Scout"
+  ],
+  "useCases": [
+    {
+      "slug": "ai-customer-service-agents",
+      "fitScore": 83,
+      "bestFor": "Small sites needing quick answers on delivery, opening hours and products.",
+      "limitations": "Runs on Claude underneath, so its value is the website link and handover, not a special model.",
+      "implementationNote": "Add your top thirty questions and test it as an awkward customer before putting it live."
+    },
+    {
+      "slug": "customer-support",
+      "fitScore": 80,
+      "bestFor": "One or two people handling chat, email and social messages together.",
+      "limitations": "Conversation limits cover AI and human chats alike, so growth forces an upgrade.",
+      "implementationNote": "Set office hours and a clear message about when a person will reply."
+    }
+  ],
+  "evidence": "Shopify's app store shows 4.8 out of 5 from 1,368 merchant reviews, which praise ease of use for small teams; the claimed 75% resolution rate is the vendor's own.",
+  "sources": [
+    "https://www.tidio.com/pricing/",
+    "https://www.tidio.com/ai-agent/",
+    "https://apps.shopify.com/tidio-chat/reviews"
+  ],
+  "checkedAt": "2026-12-19"
+}

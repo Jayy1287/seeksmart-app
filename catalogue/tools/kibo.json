@@ -1,0 +1,76 @@
+{
+  "slug": "kibo",
+  "name": "Kibo",
+  "vendor": "Trestle Labs",
+  "websiteUrl": "https://trestlelabs.com/",
+  "categorySlug": "accessibility",
+  "shortDescription": "Scans printed and handwritten pages in Indian languages and reads them aloud or makes them searchable.",
+  "longDescription": "Kibo began as a talking table lamp for blind students and is now sold as two kits. Kibo 1.0 is a scanning device with web software: a student puts a book or a handwritten note under it, then listens, translates or saves the page. Kibo 2.0 adds an overhead scanner for libraries and offices that want to turn shelves of paper into searchable, accessible files. It supports over 60 languages, 15 of them Indian. Schools, libraries, charities and government offices are the main buyers. Check important names, numbers and handwriting against the original page.",
+  "bestFor": "Schools, colleges, libraries and charities in India serving people with sight loss or digitising local-language papers",
+  "notFor": "One person wanting a quick free phone app, or a buyer who needs a published price",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training",
+    "nonprofits",
+    "public-sector"
+  ],
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price is published for the kits, so ask for a quote. An older phone app had a free basic plan, but its current status was not confirmed. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Envision",
+    "Seeing AI",
+    "KNFB Reader"
+  ],
+  "evidence": "The Zero Project, an international disability innovation programme, lists it with 193,000 users and more than 650 institutions by 2024.",
+  "sources": [
+    "https://trestlelabs.com/",
+    "https://trestlelabs.com/faqs",
+    "https://zeroproject.org/view/project/6d808d89-4caa-ef11-b8e9-0022489c2733"
+  ],
+  "slice": "region-india",
+  "checkedAt": "2026-12-19",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "It joins a scanning device to recognition trained on Indian scripts and handwriting, so a blind reader can hear a printed page unaided and a library can convert whole collections.",
+    "assistantInstead": "To read one clear photo of a page in Hindi or English, ChatGPT or Claude on a phone will usually do."
+  },
+  "regions": {
+    "availability": [
+      "south-asia"
+    ],
+    "note": "Built and supported in India, with a focus on Indian scripts."
+  },
+  "useCases": [
+    {
+      "slug": "vision-assistance",
+      "fitScore": 80,
+      "bestFor": "Reading Indian-language books and handwriting aloud",
+      "limitations": "Sold to institutions, and needs a device and a computer",
+      "implementationNote": "Have blind students try it with their own textbooks before ordering"
+    },
+    {
+      "slug": "indian-language-ai",
+      "fitScore": 77,
+      "bestFor": "Turning paper in Indian scripts into usable text",
+      "limitations": "Accuracy falls with poor handwriting",
+      "implementationNote": "Run a trial on your worst pages, not your cleanest"
+    },
+    {
+      "slug": "accessible-content",
+      "fitScore": 74,
+      "bestFor": "Making library collections readable for everyone",
+      "limitations": "Scanning still takes staff time",
+      "implementationNote": "Start with the set books students ask for most"
+    }
+  ]
+}

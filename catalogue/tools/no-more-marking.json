@@ -1,0 +1,62 @@
+{
+  "slug": "no-more-marking",
+  "name": "No More Marking",
+  "vendor": "No More Marking Ltd",
+  "websiteUrl": "https://www.nomoremarking.com/",
+  "slice": "teaching",
+  "categorySlug": "education",
+  "shortDescription": "Compares pairs of pupils' scripts with human and AI judges to give writing scores on a national scale.",
+  "longDescription": "Schools scan or upload pupils' writing and teachers decide which of two pieces is better, again and again. AI judges can take most of those decisions; the company suggests 90%, which still lets a teacher see each script twice. The combined decisions become a scaled score, and in the national windows also a level and writing age compared with other schools. It transcribes handwriting and writes feedback reports. Primary, secondary and post-16 writing projects run in England and Wales, and schools can set their own tasks at any time. Teachers decide how far to rely on the AI.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It places each script on a scale standardised across hundreds of schools, then checks the AI against the school's own human judges. An assistant marking one essay has no such reference.",
+    "assistantInstead": "For comments on a single essay, a general assistant with your mark scheme is quicker and cheaper."
+  },
+  "bestFor": "Schools and trusts that want dependable writing scores and a national comparison without marking every script.",
+  "notFor": "Single teachers marking short answers or maths, or schools that want line-by-line marking against a rubric.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "uk-ireland",
+      "australia-nz"
+    ],
+    "note": "National projects cover England and Wales. An Australian version exists, and custom tasks can be run elsewhere."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "A free account exists. Annual school subscriptions include 500 AI credits, with more at £10 per 100; the subscription fee was not readable on the page. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Letrus",
+    "Graide",
+    "CoGrader"
+  ],
+  "useCases": [
+    {
+      "slug": "marking-and-feedback",
+      "fitScore": 85,
+      "bestFor": "Judging extended writing across a year group",
+      "limitations": "Suits whole cohorts and extended writing, not daily marking of short answers",
+      "implementationNote": "Run one year group with a 10% human share and read the cases where people and AI disagree"
+    }
+  ],
+  "evidence": "Vendor sources only: company figures reported by the press show AI agreeing with teachers 81% of the time in an early writing trial and 77% in history, against 85 to 87% between people.",
+  "sources": [
+    "https://www.nomoremarking.com/pricing",
+    "https://nomoremarking.com/cj-ai",
+    "https://help.nomoremarking.com/en/article/work-with-no-more-marking-in-2026-27-england-wales-aa22ma/",
+    "https://www.edtechinnovationhub.com/news/no-more-marking-reports-new-findings-from-national-ai-assessment-projects"
+  ],
+  "checkedAt": "2026-12-19"
+}

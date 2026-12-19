@@ -1,0 +1,72 @@
+{
+  "slug": "pmcardio",
+  "name": "PMcardio",
+  "vendor": "Powerful Medical",
+  "websiteUrl": "https://www.powerfulmedical.com/pmcardio/",
+  "slice": "medical-imaging",
+  "categorySlug": "healthcare",
+  "shortDescription": "Reads a phone photo of a 12-lead ECG and flags heart attacks, rhythm problems and signs of a weak heart.",
+  "longDescription": "PMcardio turns a photograph or file of a 12-lead ECG into a digital trace and lists likely findings within seconds. Its Queen of Hearts model looks for blocked-artery heart attacks, including patterns that standard criteria can miss, and another model estimates whether the heart pumps weakly. Individual doctors, paramedics and emergency nurses use the phone app; teams get a web version, shared history and an onboarding session. It is for trained professionals only. The person in front of the patient must weigh symptoms and repeat tests, and a cardiologist should confirm urgent findings.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "regulated",
+      "real-world-input"
+    ],
+    "why": "Its heart attack model was trained on ECG traces and received FDA De Novo authorisation in 2026. It works from a photo of paper or a monitor, so no new ECG machine is needed.",
+    "assistantInstead": "For learning what an ECG term means or preparing for an exam, a general assistant or textbook will do."
+  },
+  "bestFor": "Emergency, ambulance and rural clinicians who want a quick second opinion on an ECG without a cardiologist nearby.",
+  "notFor": "Members of the public with chest pain, who should call emergency services, or clinics needing multi-day rhythm monitoring.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Available features and prices vary by country because of local medical device rules."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 12,
+  "pricingNote": "Five free ECGs a month. Individual plan €10 a month (about $12, our conversion) for 50 ECGs; teams pay €22 per user monthly, billed yearly. Prices shown for Slovakia and vary by country. Checked 19 December 2026.",
+  "integrations": [
+    "iOS",
+    "Android",
+    "Web app"
+  ],
+  "alternatives": [
+    "Kardia 12L",
+    "Anumana"
+  ],
+  "useCases": [
+    {
+      "slug": "pathology-and-lab-analysis",
+      "fitScore": 91,
+      "bestFor": "Spotting blocked-artery heart attacks on a 12-lead ECG at first contact",
+      "limitations": "Photo quality matters, and a normal result does not rule out a heart attack",
+      "implementationNote": "Check which models are cleared in your country, then agree how an AI alert triggers a cardiology call"
+    },
+    {
+      "slug": "clinical-decision-support",
+      "fitScore": 76,
+      "bestFor": "A second reading of an ECG at the bedside, on the road or in a small clinic",
+      "limitations": "Covers the ECG only and cannot weigh symptoms, blood tests or patient history",
+      "implementationNote": "Keep the original trace in the record and note when the app disagreed with your reading"
+    }
+  ],
+  "evidence": "The FDA granted De Novo authorisation (DEN250044) in 2026 for its model that flags ECG signs of urgent heart attack for review.",
+  "sources": [
+    "https://www.powerfulmedical.com/pmcardio/",
+    "https://www.powerfulmedical.com/pricing/",
+    "https://longevity.technology/news/ai-tool-spots-hidden-heart-attacks-fda-says-yes/"
+  ],
+  "checkedAt": "2026-12-19"
+}

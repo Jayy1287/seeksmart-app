@@ -1,0 +1,67 @@
+{
+  "slug": "monolith-ai",
+  "name": "Monolith",
+  "vendor": "CoreWeave",
+  "websiteUrl": "https://www.monolithai.com/",
+  "slice": "engineering-and-cad",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Learns from physical test data to flag bad measurements and suggest which lab test to run next.",
+  "longDescription": "Monolith is for engineers who test real hardware: batteries, engines, vehicle chassis, aircraft parts. It takes measurements from test rigs and trains models that predict the result of tests not yet run. One tool scans many sensor channels for faults, so a bad run is caught before the rig is taken down. Another recommends the next most informative test, so a campaign can stop earlier. Engineers work in a notebook-style interface without needing to be data scientists. Nissan's technical centre in Britain uses it on chassis tests. The company became part of CoreWeave in late 2025, so ask about the product plan.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It learns from thousands of sensor channels on your own rigs and recommends the next test with the most to teach. An assistant can chart a spreadsheet but holds no model of how your hardware behaves.",
+    "assistantInstead": "For one small test file, upload it to an assistant with code tools and ask for outliers and a simple fit."
+  },
+  "bestFor": "Battery, automotive and aerospace test labs where rig time is scarce and past test records are plentiful.",
+  "notFor": "Teams that design only on screen, or labs with a few dozen measurements and no plan to collect more.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "automotive-and-mobility",
+    "manufacturing-and-logistics",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are published. Enterprise subscription with implementation help, sold by quote. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "MATLAB",
+    "Siemens Simcenter Testlab"
+  ],
+  "useCases": [
+    {
+      "slug": "engineering-simulation",
+      "fitScore": 80,
+      "bestFor": "Predicting the outcome of physical tests that are too slow or complex to simulate.",
+      "limitations": "Needs good historical test data, and ownership changed recently, which makes the roadmap less certain.",
+      "implementationNote": "Replay a finished test campaign and see how many tests it would have let you skip without changing the decision."
+    },
+    {
+      "slug": "predictive-modelling",
+      "fitScore": 74,
+      "bestFor": "Building prediction models from rig and sensor data without a data science team.",
+      "limitations": "Designed for engineering measurements, not sales, finance or customer data.",
+      "implementationNote": "Agree units, channel names and fault labels across test rigs before loading any history."
+    }
+  ],
+  "evidence": "Nissan's test director is quoted on cutting physical chassis bolt tests by 17% and extending the contract through 2027. The account was published jointly with the vendor.",
+  "sources": [
+    "https://www.monolithai.com/",
+    "https://www.monolithai.com/blog",
+    "https://coreweave.com/news/nissan-harnesses-power-of-ai-to-speed-up-physical-vehicle-tests-monolith"
+  ],
+  "checkedAt": "2026-12-19"
+}

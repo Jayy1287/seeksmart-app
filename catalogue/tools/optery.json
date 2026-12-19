@@ -1,0 +1,63 @@
+{
+  "slug": "optery",
+  "name": "Optery",
+  "vendor": "Optery",
+  "websiteUrl": "https://www.optery.com",
+  "slice": "personal-money-and-admin",
+  "categorySlug": "personal-life",
+  "shortDescription": "Finds your home address and phone number on people-search sites and files the removal requests for you.",
+  "longDescription": "Optery searches hundreds of data broker and people-search sites for pages that show your name, address, phone number and relatives. The free account gives an exposure report with screenshots and links for removing each page yourself. Paid plans send the opt-out requests automatically to between 385 and 645 sites, check again through the year because details tend to come back, and supply before and after screenshots about every 90 days. Higher plans combine AI removals with a named privacy agent for awkward cases, and allow custom removal requests. People use it after harassment, stalking, scam calls or a move.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It scans hundreds of broker sites for your own listings, files each opt-out and repeats the check all year with screenshots as proof. An assistant can name the sites but leaves you to fill in every form.",
+    "assistantInstead": "If you only want to leave a handful of sites, an assistant can list the main brokers and you can opt out by hand for free."
+  },
+  "bestFor": "People in the US worried by strangers finding their address, such as nurses, teachers and public figures.",
+  "notFor": "Deleting social media posts, news stories or court records, or people living in countries it does not serve.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "north-america",
+      "australia-nz",
+      "sub-saharan-africa"
+    ],
+    "note": "The pricing page offers the United States, Canada, Australia, New Zealand and South Africa. Broker coverage is deepest in the US."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 3.99,
+  "pricingNote": "Free exposure report. Month to month: Core $3.99, Extended $14.99, Ultimate $24.99; less if billed yearly. Checked 19 December 2026.",
+  "integrations": [
+    "Optery MCP"
+  ],
+  "alternatives": [
+    "EasyOptOuts",
+    "DeleteMe",
+    "Incogni"
+  ],
+  "useCases": [
+    {
+      "slug": "consumer-rights-and-admin",
+      "fitScore": 84,
+      "bestFor": "Getting your address and phone number off people-search sites.",
+      "limitations": "No service removes everything, and listings return, so it is an ongoing cost.",
+      "implementationNote": "Run the free report first and look at the screenshots, then pay only if the number of listings justifies it."
+    }
+  ],
+  "evidence": "In Consumer Reports' 2024 test of seven services on 13 people-search sites, Optery removed 68% of listings after four months, the joint best group, against 70% for careful manual opt-outs.",
+  "sources": [
+    "https://www.optery.com/pricing/",
+    "https://advocacy.consumerreports.org/press_release/consumer-reports-evaluation-of-people-search-site-removal-services-finds-that-they-are-largely-ineffective/"
+  ],
+  "checkedAt": "2026-12-19"
+}

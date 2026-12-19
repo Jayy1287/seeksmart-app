@@ -1,0 +1,64 @@
+{
+  "slug": "finanzguru",
+  "name": "Finanzguru",
+  "vendor": "dwins GmbH",
+  "websiteUrl": "https://finanzguru.de",
+  "slice": "personal-money-and-admin",
+  "categorySlug": "personal-life",
+  "shortDescription": "German money app that spots every contract in your bank payments, flags savings and sends legally valid cancellations.",
+  "longDescription": "Finanzguru connects current accounts, cards and securities accounts at German banks through the regulated PSD2 interface. Its AI files each payment, recognises running contracts such as mobile, electricity, streaming, gym and insurance, and works out how much is free to spend. You can cancel a contract from inside the app without paperwork, or ask the assistant a question such as how much went on takeaways last month, answered from your own transactions. It never acts without your agreement. The free version now shows only three months of bookings; budgets, monthly statistics and balance forecasts need the Plus subscription.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It reads live bank transactions under a German payment licence, recognises contracts and their costs, and sends the cancellation. An assistant would need your statements and could only draft the letter.",
+    "assistantInstead": "To cancel one known contract, an assistant can write the German cancellation letter and you send it yourself."
+  },
+  "bestFor": "People with German bank accounts who have lost track of contracts, insurance and subscriptions.",
+  "notFor": "Anyone banking outside Germany, people who pay mostly in cash, or those who want a browser version.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "banking-and-payments"
+  ],
+  "regions": {
+    "availability": [
+      "europe"
+    ],
+    "note": "Germany only, in German."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 4.9,
+  "pricingNote": "Free basic version. Plus is €0.99 a week, about €4.29 or $4.90 a month converted approximately. The firm also earns commission on new contracts. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "WISO Steuer",
+    "Outbank"
+  ],
+  "useCases": [
+    {
+      "slug": "personal-finance",
+      "fitScore": 86,
+      "bestFor": "Finding and ending unneeded contracts in Germany.",
+      "limitations": "Contract detection makes some mistakes, and recommended replacements earn it commission.",
+      "implementationNote": "Connect your main account, go through the detected contracts once and delete wrong ones before trusting the totals."
+    },
+    {
+      "slug": "consumer-rights-and-admin",
+      "fitScore": 70,
+      "bestFor": "Sending valid cancellation notices without paperwork.",
+      "limitations": "Covers contracts visible in your bank payments, not disputes or refunds.",
+      "implementationNote": "Check the notice period shown against your original contract."
+    }
+  ],
+  "evidence": "Finanzwissen.de's November 2026 test found it recognised most contracts reliably though not without errors, and lists over 4 million users and 4.7 stars from 129,000 App Store ratings.",
+  "sources": [
+    "https://finanzguru.de/",
+    "https://finanzwissen.de/anbieter/finanzguru/test/"
+  ],
+  "checkedAt": "2026-12-19"
+}

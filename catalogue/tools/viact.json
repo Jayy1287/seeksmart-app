@@ -1,0 +1,66 @@
+{
+  "slug": "viact",
+  "name": "viAct",
+  "vendor": "viAct",
+  "websiteUrl": "https://www.viact.ai/",
+  "slice": "construction",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Watches site cameras for missing helmets, danger-zone entry and open edges, and alerts supervisors as it happens.",
+  "longDescription": "viAct adds live hazard detection to site cameras. Its modules look for missing protective equipment, people in danger zones or under suspended loads, open edges, work at height and machinery coming too close to workers, and send an alert with the image to supervisors. The company, based in Hong Kong, also sells edge devices, smart helmets and watches, gas and weather sensors, permit-to-work software and a bundle for the city's Smart Site Safety System. Customers quoted on its site include contractors in Hong Kong and West Africa and an air cargo operator in Malaysia. A safety officer must still judge alerts, and workers should be told how footage is used.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It watches live camera feeds all day with detection models for specific site hazards and triggers sound, light or phone alerts. An assistant cannot monitor a camera or warn someone stepping into a crane zone.",
+    "assistantInstead": "For writing a risk assessment, method statement or safety briefing that a competent person then checks, use an assistant."
+  },
+  "bestFor": "High-risk sites with cameras already in place, especially in Hong Kong, where it bundles tools for the local smart site rules.",
+  "notFor": "Small sites without cameras or a safety lead, or employers unwilling to settle worker privacy questions first.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "construction-and-engineering",
+    "manufacturing-and-logistics",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Sold worldwide through partners. Camera monitoring of workers is regulated differently in each country; the vendor says facial recognition is off by default."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices published; contact the vendor for a quote covering cameras, devices and modules. Checked 2026-12-19.",
+  "integrations": [
+    "Existing CCTV cameras",
+    "IoT sensors",
+    "Drones"
+  ],
+  "alternatives": [
+    "DroneDeploy Safety AI",
+    "Intenseye",
+    "Protex AI"
+  ],
+  "useCases": [
+    {
+      "slug": "site-progress-and-safety",
+      "fitScore": 86,
+      "bestFor": "Live alerts for protective equipment, danger zones and work at height.",
+      "limitations": "False alerts and privacy need managing, and progress tracking is secondary to safety.",
+      "implementationNote": "Pilot two hazard types on two cameras, and record false alarms before widening it."
+    }
+  ],
+  "evidence": "Hong Kong's Highways Department describes using a viAct camera to control access to a tunnel blasting face, saving almost 50% of the safety officer's time on that task.",
+  "sources": [
+    "https://www.viact.ai/",
+    "https://www.viact.ai/4s",
+    "https://www.hyd.gov.hk/en/information_corner/innovations/smart_camera/index.html"
+  ],
+  "checkedAt": "2026-12-19"
+}

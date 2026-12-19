@@ -1,0 +1,59 @@
+{
+  "slug": "ansys-simai",
+  "name": "Ansys SimAI",
+  "vendor": "Ansys, part of Synopsys",
+  "websiteUrl": "https://www.ansys.com/products/ai/simai",
+  "slice": "engineering-and-cad",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Turns 30 or more past simulation results into a model that predicts new designs, with no coding.",
+  "longDescription": "SimAI lets an engineering team upload results from earlier simulations, choose the outputs that matter and train a prediction model through a web page. Once trained, the model takes a new shape and returns the expected flow, stress or electromagnetic result in minutes, with a confidence level that warns when the design is too far from the training set. It accepts results from other vendors' solvers as well as Ansys. A desktop version handles component-level work on a local graphics card, and a larger version runs in the cloud or on the customer's own servers. Python access is available for automation.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "It builds a physics prediction model from your own solver files and reports confidence for each new shape. An assistant cannot ingest terabytes of 3D simulation results or return a predicted pressure or stress field.",
+    "assistantInstead": "If your design is described by a few numbers in a table, an assistant can write a simple regression script and save you the licence."
+  },
+  "bestFor": "Teams that already run Ansys or similar solvers and have at least 30 to 100 comparable results to learn from.",
+  "notFor": "First-time simulation users, or brand-new products with no earlier runs to train on.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "automotive-and-mobility",
+    "manufacturing-and-logistics",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are published. Pro (desktop) and Premium (cloud or self-hosted) are sold by quote. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Siemens Simcenter PhysicsAI",
+    "Neural Concept",
+    "NVIDIA PhysicsNeMo"
+  ],
+  "useCases": [
+    {
+      "slug": "engineering-simulation",
+      "fitScore": 84,
+      "bestFor": "Reusing an existing archive of solver runs to answer design questions in minutes.",
+      "limitations": "Training can take one to five days, and it is an approximation of a simulation, not of reality.",
+      "implementationNote": "Start with one part family and 30 to 100 runs, then check low-confidence predictions with the full solver."
+    }
+  ],
+  "evidence": "Machine Design reviewed the method: at least 30 runs to train, results 20 to 200 times faster than a solver by Ansys's estimate, and a warning that it is an approximation of an approximation.",
+  "sources": [
+    "https://www.ansys.com/products/ai/simai",
+    "https://www.machinedesign.com/cad-cam-software/article/55304730/ml-enhanced-computer-aided-engineering-in-the-cloud"
+  ],
+  "checkedAt": "2026-12-19"
+}

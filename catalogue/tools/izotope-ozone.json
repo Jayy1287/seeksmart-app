@@ -1,0 +1,60 @@
+{
+  "slug": "izotope-ozone",
+  "name": "iZotope Ozone",
+  "vendor": "iZotope (Boris FX)",
+  "websiteUrl": "https://www.izotope.com/en/products/ozone.html",
+  "slice": "music",
+  "categorySlug": "audio",
+  "shortDescription": "Mastering software that listens to a mix, proposes a chain of settings and lets you adjust every step.",
+  "longDescription": "Ozone is used at the last stage of making a record, when a finished mix is made loud, balanced and consistent enough to release. Its Master Assistant listens to up to a minute of the song, compares it with a chosen style and sets up the processing, which you can then change. Version 12 lets you pick which modules the assistant may use. The Advanced edition adds Stem EQ, which adjusts vocals, drums or bass inside a finished stereo file without the original tracks. Home producers tend to use the cheaper Elements edition, while mastering engineers use Advanced. Reviewers warn that it will not rescue a poor mix and that your own ears should have the last word.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It analyses and processes the actual audio inside your music software, including changing one instrument inside a finished stereo mix. An assistant can suggest settings in words but cannot hear and render the master.",
+    "assistantInstead": "Ask an assistant if you only want to understand loudness targets or why a mix sounds muddy in general terms."
+  },
+  "bestFor": "Producers and engineers who master their own or clients' music and want a strong start with full control after it.",
+  "notFor": "Complete beginners with a weak mix, or people who release one song a year and would do better paying per track.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "media-and-creators",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "One-off licences listed by reviewers at launch: Elements £55, Standard £209, Advanced £479 (Sweetwater listed Advanced at $499). The vendor's site could not be read, so check current prices. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "LANDR",
+    "Logic Pro"
+  ],
+  "useCases": [
+    {
+      "slug": "music-production",
+      "fitScore": 90,
+      "bestFor": "Final mastering with detailed control, including repairs inside a stereo file.",
+      "limitations": "Advanced is costly, and the cheaper editions leave out Stem EQ and separate plug-ins.",
+      "implementationNote": "Run the assistant on the loudest section, match the volume, then compare with the untreated mix."
+    }
+  ],
+  "evidence": "Sound On Sound called the assistant's results fast and effective on decent mixes, and MusicTech and MusicRadar both reviewed version 12 favourably. The vendor's own site could not be read.",
+  "sources": [
+    "https://www.soundonsound.com/reviews/izotope-ozone-12-advanced",
+    "https://musictech.com/reviews/plug-ins-effects/izotope-ozone-12-review/",
+    "https://www.musicradar.com/music-tech/fx/izotope-ozone-12-advanced-review",
+    "https://mixdownmag.com.au/news/boris-fx-acquires-izotope-bringing-rx-and-ozone-under-one-roof/"
+  ],
+  "checkedAt": "2026-12-19"
+}

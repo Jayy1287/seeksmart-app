@@ -78,6 +78,7 @@ model Industry {
   updatedAt       DateTime      @updatedAt @map("updated_at")
 
   industryOpportunities IndustryOpportunity[]
+  toolIndustries        ToolIndustry[]
 
   @@index([status, sortOrder])
   @@map("industries")
@@ -166,6 +167,17 @@ model Tool {
   sourceUrl        String?       @map("source_url")
   screenshotUrl    String?       @map("screenshot_url")
   contentUpdatedAt DateTime?     @map("content_updated_at")
+  /// Why a general assistant cannot do this; values from catalogue/taxonomy.json.
+  edgeTypes        String[]      @default([]) @map("edge_types")
+  edgeWhy          String?       @map("edge_why")
+  /// When a general assistant is the better choice.
+  assistantInstead String?       @map("assistant_instead")
+  audience         String[]      @default([])
+  /// Region slugs from catalogue/taxonomy.json; "global" means everywhere.
+  regions          String[]      @default([])
+  regionNote       String?       @map("region_note")
+  evidence         String?
+  sources          String[]      @default([])
   publishedAt      DateTime?     @map("published_at")
   createdAt        DateTime      @default(now()) @map("created_at")
   updatedAt        DateTime      @updatedAt @map("updated_at")
@@ -173,6 +185,7 @@ model Tool {
   category         Category          @relation(fields: [categoryId], references: [id])
   toolUseCases     ToolUseCase[]
   toolFeatures     ToolFeature[]
+  toolIndustries   ToolIndustry[]
   likes            ToolLike[]
   sourceTools      ToolAlternative[] @relation("SourceTool")
   alternativeTools ToolAlternative[] @relation("AlternativeTool")
@@ -209,6 +222,8 @@ model UseCase {
   requiredInputs      String[]    @default([]) @map("required_inputs")
   successMetrics      String[]    @default([]) @map("success_metrics")
   implementationSteps String[]    @default([]) @map("implementation_steps")
+  /// How people describe this problem in their own words; used for discovery.
+  asks                String[]    @default([])
   effortLevel         EffortLevel @default(MEDIUM) @map("effort_level")
   riskLevel           RiskLevel   @default(MEDIUM) @map("risk_level")
   timeToValue         String?     @map("time_to_value")
@@ -268,6 +283,20 @@ model ToolUseCase {
   @@map("tool_use_cases")
 }
 
+/// Only industries a tool is built for. No rows means it is not industry-specific.
+model ToolIndustry {
+  toolId     String   @map("tool_id")
+  industryId String   @map("industry_id")
+  createdAt  DateTime @default(now()) @map("created_at")
+
+  tool     Tool     @relation(fields: [toolId], references: [id], onDelete: Cascade)
+  industry Industry @relation(fields: [industryId], references: [id], onDelete: Cascade)
+
+  @@id([toolId, industryId])
+  @@index([industryId])
+  @@map("tool_industries")
+}
+
 model ToolAlternative {
   toolId            String   @map("tool_id")
   alternativeToolId String   @map("alternative_tool_id")
@@ -324,10 +353,10 @@ model User {
   createdAt     DateTime  @default(now()) @map("created_at")
   updatedAt     DateTime  @updatedAt @map("updated_at")
 
-  accounts  Account[]
-  sessions  Session[]
-  auditRuns AuditRun[]
-  toolLikes ToolLike[]
+  accounts   Account[]
+  sessions   Session[]
+  auditRuns  AuditRun[]
+  toolLikes  ToolLike[]
   submission Submission?
 
   @@map("users")
@@ -382,16 +411,16 @@ model AuditRun {
   unlockedAt         DateTime? @map("unlocked_at")
   expiresAt          DateTime? @map("expires_at")
   title              String
-  ruleVersion        String   @map("rule_version")
-  inputHash          String   @map("input_hash")
+  ruleVersion        String    @map("rule_version")
+  inputHash          String    @map("input_hash")
   input              Json
   result             Json
-  topOpportunitySlug String?  @map("top_opportunity_slug")
-  topOpportunityName String?  @map("top_opportunity_name")
-  readinessLevel     String?  @map("readiness_level")
-  readinessScore     Int?     @map("readiness_score")
-  createdAt          DateTime @default(now()) @map("created_at")
-  updatedAt          DateTime @updatedAt @map("updated_at")
+  topOpportunitySlug String?   @map("top_opportunity_slug")
+  topOpportunityName String?   @map("top_opportunity_name")
+  readinessLevel     String?   @map("readiness_level")
+  readinessScore     Int?      @map("readiness_score")
+  createdAt          DateTime  @default(now()) @map("created_at")
+  updatedAt          DateTime  @updatedAt @map("updated_at")
 
   user User? @relation(fields: [userId], references: [id], onDelete: Cascade)
 

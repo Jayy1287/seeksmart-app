@@ -1,0 +1,63 @@
+{
+  "slug": "lexplore",
+  "name": "Lexplore",
+  "vendor": "Lexplore",
+  "websiteUrl": "https://lexplore.com/",
+  "slice": "teaching",
+  "categorySlug": "education",
+  "shortDescription": "Tracks a pupil's eye movements through a laptop webcam to produce a reading level and next steps in minutes.",
+  "longDescription": "A pupil reads short passages on screen for about five minutes while the webcam records how their eyes move. Lexplore compares the pattern with more than a million earlier recordings and returns a reading level, the pupil's position against age norms, and suggestions for practice. Schools see results the same day for each pupil, class and year group, and can repeat the check to follow progress. Versions exist for schools and for parents. It measures reading and not the cause of a difficulty, so a low result should lead to a specialist assessment and is not a dyslexia diagnosis.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input",
+      "proprietary-data"
+    ],
+    "why": "It reads eye movements from a camera and compares them with over a million reading recordings. A chat assistant has neither the gaze measurement nor the age norms.",
+    "assistantInstead": "A general assistant is enough for writing practice passages or explaining a reading report to a parent."
+  },
+  "bestFor": "Primary schools that want to check a whole year group quickly, including quiet pupils who hide their difficulties.",
+  "notFor": "Anyone who needs a formal dyslexia diagnosis, or beginners who cannot yet read a passage.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "europe",
+      "uk-ireland",
+      "north-america"
+    ],
+    "note": "Available in nine language variants, with much of its school use in Sweden and the UK. Ask which languages your version covers."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; schools book a demo or a pilot with one year group. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Amira",
+    "Microsoft Reading Progress"
+  ],
+  "useCases": [
+    {
+      "slug": "learning-support-needs",
+      "fitScore": 80,
+      "bestFor": "Whole-year screening to find pupils who need a closer look",
+      "limitations": "Measures reading, not its cause, and independent validation studies are small",
+      "implementationNote": "Pilot one year group and compare the results with your existing reading test"
+    }
+  ],
+  "evidence": "A 2026 peer-reviewed study of 29 US pupils found clearly longer fixation times among those with reading disabilities, but it was small and did not test accuracy.",
+  "sources": [
+    "https://lexplore.com/",
+    "https://lexplore.com/schools",
+    "https://www.frontiersin.org/articles/10.3389/feduc.2026.1790777"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,83 @@
+{
+  "slug": "dronedeploy",
+  "name": "DroneDeploy",
+  "vendor": "DroneDeploy",
+  "websiteUrl": "https://www.dronedeploy.com/",
+  "slice": "construction",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Turns drone flights and 360 site walks into measured maps and 3D models, and flags likely safety breaches in images.",
+  "longDescription": "DroneDeploy combines drone and ground capture of a site. It plans and flies routes, then builds scaled maps and 3D models on which teams measure stockpiles, cut and fill, and progress against design. On the ground, 360 walks are pinned to floor plans. Safety AI reads the same images for hazards such as unsafe ladder use or missing toe boards and links each one to the relevant OSHA rule; Progress AI and Earthworks AI measure work done. Civil contractors, builders, solar developers and mines use it. Flagged hazards need review by a qualified safety person, and drone flights must follow local aviation rules.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It flies the drone and produces scaled maps, models and earthwork volumes. Its hazard checker was tuned on tens of thousands of site violation images, then run across every capture without someone choosing photos.",
+    "assistantInstead": "To ask whether one photo shows an obvious hazard, or to draft a toolbox talk, an ordinary assistant is enough."
+  },
+  "bestFor": "Earthworks, infrastructure and larger building sites that need measurement from the air as well as indoor walks.",
+  "notFor": "Small indoor jobs, or anyone expecting the safety reports to replace a safety officer or live camera alerts.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "construction-and-engineering",
+    "energy-and-utilities",
+    "agriculture-and-food",
+    "real-estate"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Safety AI was built on US OSHA rules; versions for Canada, the UK, South Korea and Australia were reported in 2025. Drone use depends on local aviation law."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Custom quote only. Separate aerial and ground plans in standard and Pro levels, plus a unified plan; a trial is offered. Checked 2026-12-19.",
+  "integrations": [
+    "Procore",
+    "Autodesk",
+    "Esri"
+  ],
+  "alternatives": [
+    "OpenSpace",
+    "Pix4D",
+    "Propeller Aero"
+  ],
+  "useCases": [
+    {
+      "slug": "site-progress-and-safety",
+      "fitScore": 89,
+      "bestFor": "Large outdoor sites needing earthwork volumes, progress maps and hazard review together.",
+      "limitations": "Hazards are found after capture, not live, and need an experienced reviewer.",
+      "implementationNote": "Begin with weekly flights and one ground walk, and have a safety lead check every flag for the first month."
+    },
+    {
+      "slug": "drone-inspection",
+      "fitScore": 86,
+      "bestFor": "Planning flights and turning images into maps, models and defect records.",
+      "limitations": "Needs a compatible drone and a qualified pilot where the law requires one.",
+      "implementationNote": "Check supported hardware and local flight permissions before buying."
+    },
+    {
+      "slug": "geospatial-analysis",
+      "fitScore": 73,
+      "bestFor": "Site-scale maps, elevation and volume measurement.",
+      "limitations": "Built for individual sites, not regional or satellite analysis.",
+      "implementationNote": "Use ground control points when measurements affect payment."
+    }
+  ],
+  "evidence": "MIT Technology Review reported in July 2025 that Safety AI was used on hundreds of US sites; the 95% accuracy figure is the company's claim and it had not released its data for review.",
+  "sources": [
+    "https://www.dronedeploy.com/",
+    "https://www.dronedeploy.com/pricing",
+    "https://www.dronedeploy.com/product/safety-ai",
+    "https://www.technologyreview.com/2025/07/02/1119607/how-generative-ai-could-help-make-construction-sites-safer/amp/"
+  ],
+  "checkedAt": "2026-12-19"
+}

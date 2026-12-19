@@ -1,0 +1,74 @@
+{
+  "slug": "signapse",
+  "name": "Signapse",
+  "vendor": "Signapse",
+  "websiteUrl": "https://www.signapse.ai/",
+  "slice": "accessibility",
+  "categorySlug": "accessibility",
+  "shortDescription": "Turns text and video into photorealistic sign language video in BSL, ASL and German Sign Language.",
+  "longDescription": "Signapse produces sign language video from written or spoken content, using digital signers modelled on real Deaf people, who receive royalties. Transport operators feed it live announcements, so a delay or platform change appears signed on station screens. Video teams upload finished footage and receive a version with a signer added, which the vendor says can take up to an hour. Developers can call a streaming service to sign text inside their own site or kiosk. Public bodies, broadcasters and airports are the main users. Deaf reviewers should approve safety, medical or legal content before it is shown.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output",
+      "acts-in-systems"
+    ],
+    "why": "It generates signed video of a realistic human signer and connects to live announcement feeds. A general assistant can write about sign language but cannot produce grammatical signing on screen.",
+    "assistantInstead": "If your audience reads the written language well and only needs captions or a simpler text, an assistant can draft that."
+  },
+  "bestFor": "Rail, airport, broadcast and public-sector teams with a steady flow of announcements or video to put into BSL, ASL or DGS.",
+  "notFor": "Live two-way conversation with a Deaf person, or medical, legal and emotional content that calls for a human interpreter.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "travel-and-tourism",
+    "media-and-creators",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "uk-ireland",
+      "north-america",
+      "europe"
+    ],
+    "note": "Covers British, American and German Sign Language; signers of other national languages are not served."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "SignStream Chat includes 60 seconds of free translation a week. Paid use is a subscription by quote. Checked 19 December 2026.",
+  "integrations": [
+    "Station announcement feeds",
+    "Streaming API"
+  ],
+  "alternatives": [
+    "Hand Talk",
+    "Human interpreters"
+  ],
+  "useCases": [
+    {
+      "slug": "accessible-content",
+      "fitScore": 87,
+      "bestFor": "Signed versions of public information and recorded video",
+      "limitations": "Three sign languages, and no independent accuracy study found",
+      "implementationNote": "Have Deaf users of that language review samples before launch and spot-check afterwards"
+    },
+    {
+      "slug": "hearing-and-speech-assistance",
+      "fitScore": 72,
+      "bestFor": "Giving Deaf travellers live announcements in their own language",
+      "limitations": "One-way only; it does not read signing back",
+      "implementationNote": "Agree which messages may go out automatically and which need a human interpreter"
+    }
+  ],
+  "evidence": "The Zero Project, a disability innovation programme, records it as live across 2,579 UK rail stations and three US airports.",
+  "sources": [
+    "https://www.signapse.ai/",
+    "https://zeroproject.org/view/project/100ff85a-f64c-f011-8779-7c1e527683f1"
+  ],
+  "checkedAt": "2026-12-19"
+}

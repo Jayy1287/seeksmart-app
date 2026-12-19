@@ -1,0 +1,57 @@
+{
+  "slug": "letrus",
+  "name": "Letrus",
+  "vendor": "Letrus",
+  "websiteUrl": "https://www.letrus.com/",
+  "slice": "teaching",
+  "categorySlug": "education",
+  "shortDescription": "Scores Portuguese practice essays against the ENEM criteria and gives Brazilian pupils feedback in seconds.",
+  "longDescription": "Pupils write essays in Letrus and receive an instant score for each ENEM competency with comments on language and structure. Blank, copied or off-topic texts are flagged with a zero. Teachers see which skills a class is missing and get lessons matched to Brazil's national curriculum, while school networks see results across all their schools. The programme covers the later years of primary and all of secondary school. Several state governments use it in public schools. Teachers should still discuss essays with pupils, since the score is a practice estimate and not an official mark.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It scores essays for a whole state school system on Brazil's exam criteria, with class and network reporting. The AI-only version raised real exam scores in a randomised trial.",
+    "assistantInstead": "One student preparing alone can paste an essay and the ENEM criteria into ChatGPT and get useful comments, though without a tested score."
+  },
+  "bestFor": "Brazilian school networks and secondary schools that want far more essay practice than teachers can mark by hand.",
+  "notFor": "Individual students, schools outside Brazil, or assessment in any language other than Portuguese.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america"
+    ],
+    "note": "Built for Portuguese, the Brazilian curriculum and the ENEM exam."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price. Schools and networks request a quote. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "CoGrader",
+    "No More Marking"
+  ],
+  "useCases": [
+    {
+      "slug": "marking-and-feedback",
+      "fitScore": 88,
+      "bestFor": "Frequent essay practice before the ENEM",
+      "limitations": "Covers writing in Portuguese only and is sold to schools rather than students",
+      "implementationNote": "Set a fixed number of essays per term and reserve class time to discuss the feedback"
+    }
+  ],
+  "evidence": "A randomised study in 178 public schools in Espírito Santo found exam essay scores rose by about 0.09 standard deviations, and human graders on top added no further gain.",
+  "sources": [
+    "https://www.letrus.com/",
+    "https://www.povertyactionlab.org/case-study/artificial-intelligence-strengthen-high-school-students-writing-skills"
+  ],
+  "checkedAt": "2026-12-19"
+}

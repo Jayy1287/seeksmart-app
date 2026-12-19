@@ -71,10 +71,11 @@
       "implementationNote": "Give each address one owner and turn on collision warnings from the first day."
     }
   ],
-  "evidence": "PLACEHOLDER evidence to be replaced after checking an independent review of the product.",
+  "evidence": "A rival vendor's 2026 review rates it best for email-first small teams but notes shallow reporting on lower tiers; Help Scout itself reports 73% average resolution for its agent.",
   "sources": [
     "https://www.helpscout.com/pricing/",
-    "https://www.helpscout.com/"
+    "https://www.helpscout.com/",
+    "https://www.featurebase.app/blog/help-scout-review"
   ],
   "checkedAt": "2026-12-19"
 }

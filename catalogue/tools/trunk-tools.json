@@ -1,0 +1,74 @@
+{
+  "slug": "trunk-tools",
+  "name": "Trunk Tools",
+  "vendor": "Trunk Tools",
+  "websiteUrl": "https://trunktools.com/",
+  "slice": "construction",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Reads every drawing, spec, RFI and submittal on a job, then checks submittals and drawing revisions against them.",
+  "longDescription": "Trunk Tools connects to the document system a contractor already uses and keeps a linked record of the whole job. Its tools compare a submittal with the specification and draft a response, find clouded and unclouded changes in a new drawing set, check whether an RFI is already answered, compare subcontractor bids with scope, and draft change events. Site staff can ask questions by text and get answers with citations. General contractors, owners and larger trades in the US use it. Project engineers remain responsible for approving submittals and for checking each citation before work proceeds.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It stays synced with Procore, Autodesk or SharePoint across thousands of changing files, and its drawing model was trained on over 2 million expert-checked labels. Uploading files to a chat misses small symbols and later revisions.",
+    "assistantInstead": "For a question about one specification section or contract clause, upload that file to an assistant and check the quoted text yourself."
+  },
+  "bestFor": "US general contractors with heavy submittal and revision traffic on several large projects at once.",
+  "notFor": "Small builders: the plan for firms under $100 million in revenue is still early access with a waitlist.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "construction-and-engineering",
+    "real-estate"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "The vendor describes a US customer base and runs the service from the US."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Annual price by quote, set by construction volume and number of projects, with unlimited users. The Growth plan for smaller contractors is a waitlist. Checked 2026-12-19.",
+  "integrations": [
+    "Procore",
+    "Autodesk",
+    "SharePoint",
+    "Box",
+    "Egnyte",
+    "Dropbox"
+  ],
+  "alternatives": [
+    "Procore",
+    "Document Crunch",
+    "InspectMind"
+  ],
+  "useCases": [
+    {
+      "slug": "construction-planning",
+      "fitScore": 90,
+      "bestFor": "Submittal checks, drawing revisions and RFI answers across a live project.",
+      "limitations": "Sold to larger US contractors, and it does not build the schedule.",
+      "implementationNote": "Start with one live job and have an engineer compare its submittal reviews with their own for two weeks."
+    },
+    {
+      "slug": "document-extraction",
+      "fitScore": 66,
+      "bestFor": "Pulling requirements and registers from construction specifications and drawings.",
+      "limitations": "Only worthwhile for construction project documents.",
+      "implementationNote": "Generate one submittal register and reconcile it by hand with the spec book."
+    }
+  ],
+  "evidence": "It reports 1,000 active US projects and names Gilbane as a customer; its own November 2026 test on 118 sheets scored 0.97 against 0.75 for the best general model, which is not independent.",
+  "sources": [
+    "https://trunktools.com/",
+    "https://trunktools.com/pricing",
+    "https://trunktools.com/platform/benchmark/"
+  ],
+  "checkedAt": "2026-12-19"
+}

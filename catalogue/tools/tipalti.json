@@ -1,0 +1,75 @@
+{
+  "slug": "tipalti",
+  "name": "Tipalti",
+  "vendor": "Tipalti",
+  "websiteUrl": "https://tipalti.com",
+  "slice": "bookkeeping-and-payables",
+  "categorySlug": "finance",
+  "shortDescription": "Pays suppliers, creators and partners worldwide, collecting tax forms and bank details as part of the process.",
+  "longDescription": "Tipalti covers the route from supplier sign-up to payment. Suppliers enter their own bank details and tax forms in a portal, invoices are scanned and coded, approvers sign off, and money goes out in many currencies before being matched back to the finance system. A separate mass payments product pays thousands of creators, sellers or affiliates at once. Agents help with approvals, purchase order matching, tax forms and reports. Growing companies with overseas suppliers or payees use it. Finance must still approve payment runs, and a tax adviser should check withholding decisions.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It moves the money: payments to more than 200 countries in 120 currencies, with tax forms gathered from each payee and results reconciled to the ledger. An assistant can explain the forms but cannot collect them or pay anyone.",
+    "assistantInstead": "For a few foreign suppliers, your bank plus an assistant to explain the tax form is usually sufficient."
+  },
+  "bestFor": "Companies paying many overseas suppliers, creators or partners from several entities.",
+  "notFor": "Firms paying a small number of domestic bills, or those needing deep custom reports and workflow changes.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "media-and-creators",
+    "saas-teams",
+    "global-teams"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Payments reach more than 200 countries and territories; where your own company can be based should be confirmed."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 99,
+  "pricingNote": "Payables plans start at $99 a month and mass payments at $249, both plus a charge for each invoice or payment. Larger set-ups are quoted. Checked 19 December 2026.",
+  "integrations": [
+    "NetSuite",
+    "QuickBooks Online",
+    "Xero",
+    "Sage Intacct"
+  ],
+  "alternatives": [
+    "Stampli",
+    "Basware",
+    "Ramp"
+  ],
+  "useCases": [
+    {
+      "slug": "accounts-payable-automation",
+      "fitScore": 87,
+      "bestFor": "Cross-border supplier payment with tax forms and several entities.",
+      "limitations": "Transaction fees add up, and reviewers mention set-up effort and limited reporting.",
+      "implementationNote": "Invite the top 50 suppliers to the portal first and model fees on last quarter's payments."
+    },
+    {
+      "slug": "tax-compliance",
+      "fitScore": 65,
+      "bestFor": "Collecting and checking payee tax forms and preparing year-end payee reports.",
+      "limitations": "It covers payee tax paperwork only, not sales tax or company returns.",
+      "implementationNote": "Have your tax adviser review withholding settings for each payee type."
+    }
+  ],
+  "evidence": "Included in the 2026 Gartner report on accounts payable applications; states over $100 billion in yearly payment volume on its own site.",
+  "sources": [
+    "https://tipalti.com/pricing/",
+    "https://tipalti.com/",
+    "https://www.gartner.com/en/documents/8014469"
+  ],
+  "checkedAt": "2026-12-19"
+}

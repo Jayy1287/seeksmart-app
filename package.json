@@ -31,7 +31,8 @@
     "prisma:migrate": "prisma migrate dev",
     "prisma:studio": "prisma studio",
     "db:seed": "tsx prisma/seed.ts",
-    "db:seed:fits": "tsx prisma/seed-base-fits.ts"
+    "db:seed:fits": "tsx prisma/seed-base-fits.ts",
+    "db:seed:catalogue": "tsx prisma/seed-catalogue.ts"
   },
   "dependencies": {
     "@auth/prisma-adapter": "^2.11.2",

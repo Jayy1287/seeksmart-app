@@ -1,0 +1,72 @@
+{
+  "slug": "freshdesk",
+  "name": "Freshdesk",
+  "vendor": "Freshworks",
+  "websiteUrl": "https://www.freshworks.com/freshdesk/",
+  "slice": "support-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Mid-priced ticketing system with Freddy AI agents, reply help and routing for growing support teams.",
+  "longDescription": "Freshdesk turns email, portal and other customer requests into tickets with owners, priorities and deadlines. Freddy AI Agent answers from your help content and carries out connected tasks, while a separate Copilot helps staff summarise and reply. Higher plans add routing by skill, several languages, a test area and audit logs. It offers much of what a large service platform does at a lower entry price, and is widely used by mid-sized firms in India, Europe and North America.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It assigns, times and escalates every request and lets an AI agent answer from inside that queue. An assistant has no ticket list, deadlines or record of which customers are still waiting.",
+    "assistantInstead": "To write saved replies or a returns policy, use an assistant; a shared mailbox may be enough below twenty requests a day."
+  },
+  "bestFor": "Growing teams that need proper ticket rules without paying top-tier platform prices.",
+  "notFor": "Buyers who want to pay only for solved queries, or teams supporting clients mainly in Slack.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 19,
+  "pricingNote": "Growth $19, Pro $55 and Enterprise $89 per agent a month, billed annually. The first 500 AI sessions are included once, then $49 per 100. Copilot is $29 per agent. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Zendesk AI",
+    "Help Scout",
+    "Intercom Fin"
+  ],
+  "useCases": [
+    {
+      "slug": "help-desk-automation",
+      "fitScore": 86,
+      "bestFor": "Ticket assignment, deadlines and repeat answers for teams of five to a hundred.",
+      "limitations": "AI is charged per session whether or not the customer's problem was solved.",
+      "implementationNote": "Set up assignment rules and deadlines first, then give the AI one well-documented topic."
+    },
+    {
+      "slug": "customer-support",
+      "fitScore": 85,
+      "bestFor": "Moving from a shared mailbox to a proper queue at moderate cost.",
+      "limitations": "Better reporting, languages and routing need the Pro plan, nearly three times the entry price.",
+      "implementationNote": "Trial it with real tickets from last week and check which plan holds the features you used."
+    },
+    {
+      "slug": "ai-customer-service-agents",
+      "fitScore": 76,
+      "bestFor": "Existing Freshdesk users wanting automatic replies without a second supplier.",
+      "limitations": "Specialist agents generally go deeper, and session charges can exceed pay-per-solution deals.",
+      "implementationNote": "Track sessions against solved queries monthly to find your real cost for each answer."
+    }
+  ],
+  "evidence": "Freshworks states 74,000 customers for the product; a published case study has Frasers Group deflecting over 25% of contacts and recovering almost 20,000 work hours.",
+  "sources": [
+    "https://www.freshworks.com/freshdesk/pricing/",
+    "https://www.freshworks.com/customers/",
+    "https://www.featurebase.app/blog/freshdesk-ai"
+  ],
+  "checkedAt": "2026-12-19"
+}

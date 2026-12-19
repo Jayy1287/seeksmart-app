@@ -1,0 +1,8 @@
+{
+  "slug": "landinglens",
+  "name": "LandingLens",
+  "websiteUrl": "https://landing.ai/landinglens",
+  "slice": "manufacturing",
+  "reason": "Still updated (September 2026 release notes), but LandingAI's site and pricing page now sell document extraction, the free plan bars commercial use of downloaded models, and paid use is quote only. Roboflow serves the same buyer with clear prices.",
+  "checkedAt": "2026-12-19"
+}

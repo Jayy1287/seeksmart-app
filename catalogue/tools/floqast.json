@@ -1,0 +1,73 @@
+{
+  "slug": "floqast",
+  "name": "FloQast",
+  "vendor": "FloQast",
+  "websiteUrl": "https://www.floqast.com",
+  "slice": "bookkeeping-and-payables",
+  "categorySlug": "finance",
+  "shortDescription": "Close checklist, reconciliations, matching and audit evidence for corporate accounting teams.",
+  "longDescription": "FloQast runs the month-end close for established accounting departments. Teams follow a shared checklist, tie account balances to support, match high volumes of transactions, prepare and post journals, and record who reviewed each item. Accountants can describe a routine task in plain words and have an agent repeat it each period, with its decisions logged. Related modules cover financial controls, audit evidence and risk. It works alongside the ledger already in place. Controllers, accounting managers and internal auditors use it, and a named accountant keeps the final sign-off.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It keeps preparer and reviewer sign-offs, logged agent decisions and ledger tie-outs that an external auditor can inspect. An assistant can draft a reconciliation but gives no controlled record of who approved it.",
+    "assistantInstead": "To design your first close checklist or explain an accrual, an assistant and a spreadsheet are enough."
+  },
+  "bestFor": "Accounting teams of several people facing external audit or financial controls testing.",
+  "notFor": "Owner-run businesses, or teams wanting software that keeps the ledger itself.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "finance-and-accounting"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; sold by quote according to modules and team. Checked 19 December 2026.",
+  "integrations": [
+    "NetSuite",
+    "SAP",
+    "Workday",
+    "Microsoft Dynamics",
+    "Sage Intacct",
+    "Xero"
+  ],
+  "alternatives": [
+    "Numeric",
+    "BlackLine",
+    "Trintech"
+  ],
+  "useCases": [
+    {
+      "slug": "bookkeeping",
+      "fitScore": 88,
+      "bestFor": "Multi-person closes that must leave evidence for auditors.",
+      "limitations": "Reviewers mention slow spells at peak close and limits in reporting; it is not a ledger.",
+      "implementationNote": "Copy your existing checklist in first, then automate the three slowest reconciliations."
+    },
+    {
+      "slug": "audit-automation",
+      "fitScore": 72,
+      "bestFor": "Collecting close evidence and controls testing in the place the work is done.",
+      "limitations": "Made for companies being audited and their internal audit teams, not for audit firms.",
+      "implementationNote": "Agree evidence formats with your auditor before building requests."
+    }
+  ],
+  "evidence": "States more than 3,500 customer companies; G2 reviewers rate it about 4.6 of 5 across roughly 1,400 reviews, with complaints about speed at peak times.",
+  "sources": [
+    "https://www.floqast.com/",
+    "https://www.floqast.com/pricing",
+    "https://www.g2.com/products/floqast/reviews"
+  ],
+  "checkedAt": "2026-12-19"
+}

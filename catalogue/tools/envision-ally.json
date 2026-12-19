@@ -1,0 +1,66 @@
+{
+  "slug": "envision-ally",
+  "name": "Envision Ally",
+  "vendor": "Envision",
+  "websiteUrl": "https://www.letsenvision.com/",
+  "slice": "accessibility",
+  "categorySlug": "accessibility",
+  "shortDescription": "Reads text, describes scenes and recognises faces through smart glasses for blind and low-vision people.",
+  "longDescription": "Envision makes camera assistants for people who cannot see well. The software reads print, handwriting and whole documents aloud in more than 60 languages, describes a room, names familiar faces and finds objects. It runs as a phone app or on two kinds of glasses: the lighter Ally Solos frames and the older, dearer Envision Glasses built on Google hardware. On the glasses the wearer speaks a question and hears the answer, leaving both hands free for a cane, dog or shopping. If the AI falls short, some models can video call a chosen friend or family member, or Aira. Buyers include individuals, agencies and employers.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "It works hands-free from eye level, guides the wearer to capture a page, remembers taught faces and can hand the camera view to a trusted person. A phone chatbot needs a free hand and an aimed photo.",
+    "assistantInstead": "If you are happy holding up a phone for the occasional letter or label, a general assistant or the free Be My Eyes app will do."
+  },
+  "bestFor": "Blind and low-vision people who read and identify things often and need their hands free while doing it.",
+  "notFor": "Detecting traffic, kerbs or drop-offs, or buyers who cannot risk a delay in delivery or support on a costly device.",
+  "audience": [
+    "individual",
+    "small-team",
+    "enterprise"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "The Envision phone app is free. Ally Solos glasses launched at $399 with a year of Ally Pro, valued at $200; the current shop price could not be read. Checked 19 December 2026.",
+  "integrations": [
+    "iOS",
+    "Android",
+    "Aira"
+  ],
+  "alternatives": [
+    "Be My Eyes",
+    "Seeing AI",
+    "Aira"
+  ],
+  "useCases": [
+    {
+      "slug": "vision-assistance",
+      "fitScore": 85,
+      "bestFor": "Hands-free reading and scene description at home, work or shops",
+      "limitations": "Not a mobility aid; buyer reports on delivery and value are mixed",
+      "implementationNote": "Try the free app first, then ask a local distributor for a demonstration before buying glasses"
+    }
+  ],
+  "evidence": "In a 2025 crossover study of 25 people with vision impairment, Envision Glasses raised completion of text tasks and of more search tasks than OrCam or Lookout.",
+  "sources": [
+    "https://www.letsenvision.com/",
+    "https://www.letsenvision.com/glasses",
+    "https://letsenvision.com/blog/ally-solos-glasses",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11721483/"
+  ],
+  "checkedAt": "2026-12-19"
+}

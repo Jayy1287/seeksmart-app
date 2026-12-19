@@ -1,0 +1,72 @@
+{
+  "slug": "acapela-my-own-voice",
+  "name": "Acapela My-Own-Voice",
+  "vendor": "Acapela Group",
+  "websiteUrl": "https://mov.acapela-group.com/",
+  "slice": "accessibility",
+  "categorySlug": "accessibility",
+  "shortDescription": "Builds an offline synthetic copy of a person's voice before illness takes their speech.",
+  "longDescription": "My-Own-Voice lets someone who may lose their speech, for example through motor neurone disease or throat surgery, keep a synthetic copy of how they sound. The person reads 50 sentences into a website with a headset, which takes about ten minutes. Acapela then builds a text-to-speech voice that can be tried online before anyone pays. Once bought, it installs on Windows, Android or iOS and speaks typed words through communication aids and other apps. Speech and language therapists often guide the recording. It should be done early, while the voice is still clear.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It builds a personal voice that runs without internet inside dedicated communication aids and as a phone system voice. An assistant can read text aloud but not in the user's own voice on those devices.",
+    "assistantInstead": "If any clear synthetic voice will do, the voices already built into a phone or an assistant app cost nothing."
+  },
+  "bestFor": "People with motor neurone disease or a planned laryngectomy, and the therapists helping them, who need an offline voice.",
+  "notFor": "People whose speech is already badly affected, or anyone wanting a cloned voice for videos or marketing.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Covers about 25 languages, mostly European plus Arabic; check yours before recording."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Recording and testing are free. A UK charity chart of October 2025 lists about 99 euros a year or 999 euros outright, and grants may cover it. Checked 19 December 2026.",
+  "integrations": [
+    "Windows",
+    "Android",
+    "iOS",
+    "Tobii Dynavox"
+  ],
+  "alternatives": [
+    "SpeakUnique",
+    "ElevenLabs",
+    "Apple Personal Voice"
+  ],
+  "useCases": [
+    {
+      "slug": "hearing-and-speech-assistance",
+      "fitScore": 86,
+      "bestFor": "Keeping a personal voice for use on a communication aid",
+      "limitations": "Needs clear speech at the time of recording; costly to buy outright",
+      "implementationNote": "Record soon after diagnosis with a therapist, and ask a patient charity about funding"
+    },
+    {
+      "slug": "voice-generation",
+      "fitScore": 61,
+      "bestFor": "Personal offline voices for assistive use",
+      "limitations": "Not meant for media production",
+      "implementationNote": "Use a media voice tool instead for narration work"
+    }
+  ],
+  "evidence": "Tobii Dynavox announced in July 2026 that it includes the service at no extra cost with qualifying speech devices, and the UK MND Association lists it.",
+  "sources": [
+    "https://mov.acapela-group.com/",
+    "https://www.acapela-group.com/solutions/my-own-voice/",
+    "https://www.mndassociation.org/sites/default/files/public/2025-10/Voice%20banking%20services%20comparison%20chart%20-%20Oct%202025.pdf",
+    "https://uk.tobiidynavox.com/blogs/product-news/acapela-my-own-voice-now-included-at-no-additional-cost-with-qualifying-td-devices"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "buildots",
+  "name": "Buildots",
+  "vendor": "Buildots",
+  "websiteUrl": "https://buildots.com/",
+  "slice": "construction",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Measures installed work from hard-hat 360 footage against model and schedule, then forecasts which tasks will slip.",
+  "longDescription": "Buildots tracks how much of each activity has actually been installed on a large building project. Site staff walk with a 360 camera on a hard hat, and the software recognises installed elements and compares them with the design and the programme. Managers see percentage complete by trade and area, the pace needed to hit each date, missing or wrong work, and tasks likely to run late weeks ahead. Newer modules cover the workforce on site and comparison across a whole portfolio. Main contractors and owners of data centres, hospitals, housing blocks and offices use it in trade meetings and when checking payment applications.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "proprietary-data"
+    ],
+    "why": "It measures installation by trade from site footage and judges pace against data from past projects. An assistant only sees the percentages people type into a report, which are often guesses.",
+    "assistantInstead": "If progress is simple enough to judge by walking round, an assistant can turn your own notes into a weekly report."
+  },
+  "bestFor": "Main contractors on large, repetitive buildings where fit-out trades follow one another and delay is costly.",
+  "notFor": "Small builders, civil works such as roads, or projects with no usable schedule to compare against.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "construction-and-engineering",
+    "real-estate"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices published; contact the vendor for a quote. Checked 2026-12-19.",
+  "integrations": [
+    "BIM models",
+    "Project schedules"
+  ],
+  "alternatives": [
+    "OpenSpace",
+    "Doxel",
+    "Track3D"
+  ],
+  "useCases": [
+    {
+      "slug": "site-progress-and-safety",
+      "fitScore": 91,
+      "bestFor": "Objective progress by trade and early warning of delay on large buildings.",
+      "limitations": "Needs disciplined regular capture, a maintained schedule and a sizeable project to justify it.",
+      "implementationNote": "Agree with trade contractors at the start how the measurements will be used in payment and pace discussions."
+    },
+    {
+      "slug": "construction-planning",
+      "fitScore": 72,
+      "bestFor": "Checking whether planned pace is realistic against past performance.",
+      "limitations": "It tests and monitors a schedule; it does not write one.",
+      "implementationNote": "Bring the trade programme and design into the platform before fit-out begins."
+    }
+  ],
+  "evidence": "Named users include Turner Construction, JE Dunn, Intel and Bouygues; its claim of delays cut by up to 50% is the company's own figure and has not been independently checked.",
+  "sources": [
+    "https://buildots.com/",
+    "https://www.prnewswire.com/il/news-releases/buildots-unveils-construction-intelligence-as-the-new-standard-for-construction-operations-302742982.html",
+    "https://constructionmanagement.co.uk/buildots-launches-delay-risks-alert/"
+  ],
+  "checkedAt": "2026-12-19"
+}

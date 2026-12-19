@@ -1,0 +1,70 @@
+{
+  "slug": "scc-online-ai-pro",
+  "name": "SCC Online AI Pro",
+  "vendor": "EBC Publishing",
+  "websiteUrl": "https://www.scconline.com/ai-pro",
+  "categorySlug": "legal",
+  "shortDescription": "Answers Indian legal questions from a law publisher's own judgments and statutes, with citations.",
+  "longDescription": "SCC Online is a long-standing Indian law database from the publisher of Supreme Court Cases. AI Pro lets a lawyer ask a question in plain words and get an answer drawn from that collection, with links to the judgments, statutes and articles behind it. The publisher says questions are not used to train AI models. Advocates, law firms, judges and company legal teams use it for research before drafting. Indian courts have penalised filings that cite invented cases, so a lawyer must open and read every authority before relying on it. It is not a source of advice for the public.",
+  "bestFor": "Indian advocates, law firms and in-house lawyers who need citations they can open and verify",
+  "notFor": "Members of the public, lawyers on a tight budget, or teams needing hearing-date tracking and large document uploads",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services",
+    "public-sector"
+  ],
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 47,
+  "pricingNote": "A competitor's 2026 guide gives AI Pro from ₹51,500 a year (about $47 a month), and the database without AI from ₹33,500 plus GST. The vendor's page did not load prices for us, so confirm. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Manupatra AI",
+    "CaseMine",
+    "Bharat.Law",
+    "Indian Kanoon"
+  ],
+  "evidence": "A rival research vendor's 2026 comparison says it has the largest Indian legal collection and headnotes trusted by courts, while calling its AI features early.",
+  "sources": [
+    "https://www.scconline.com/ai-pro",
+    "https://www.scconline.com/blog/post/2026/11/14/story-behind-scc-online-ai-pro/",
+    "https://bharat.law/resources/best-ai-legal-research-tools-india-2026",
+    "https://blog.ipleaders.in/ai-tools-for-lawyers-in-india-the-2026-definitive-guide/"
+  ],
+  "slice": "region-india",
+  "checkedAt": "2026-12-19",
+  "edge": {
+    "types": [
+      "proprietary-data"
+    ],
+    "why": "Its answers come from a licensed collection of more than 6.5 million Indian judgments, statutes and articles, with the publisher's own headnotes, so each point can be opened and checked at source.",
+    "assistantInstead": "For a plain explanation of a legal idea, or tidying a draft you have already researched, ChatGPT or Claude is enough."
+  },
+  "regions": {
+    "availability": [
+      "south-asia"
+    ],
+    "note": "The collection centres on Indian law. A higher plan adds foreign and international material."
+  },
+  "useCases": [
+    {
+      "slug": "legal-research",
+      "fitScore": 85,
+      "bestFor": "Finding and checking Indian case law",
+      "limitations": "Costly, and no independent accuracy test was found",
+      "implementationNote": "Ask ten questions whose answers you already know and check every citation"
+    },
+    {
+      "slug": "india-business-operations",
+      "fitScore": 62,
+      "bestFor": "In-house teams checking Indian rules and rulings",
+      "limitations": "For trained lawyers, not general managers",
+      "implementationNote": "Have a lawyer confirm the current position before acting on an answer"
+    }
+  ]
+}

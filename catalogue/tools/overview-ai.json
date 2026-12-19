@@ -1,0 +1,69 @@
+{
+  "slug": "overview-ai",
+  "name": "Overview AI",
+  "vendor": "Overview",
+  "websiteUrl": "https://www.overview.ai/",
+  "slice": "manufacturing",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Smart cameras that learn to spot defects and missing parts on the line, with the AI trained and run inside the camera.",
+  "longDescription": "Overview sells industrial cameras with the inspection software already on board. An engineer mounts one over a station, opens its interface in a browser, marks examples of good and bad parts, and trains the model on the camera's own processor. The camera then passes or fails each part and signals the line controller. It handles cosmetic flaws, assembly checks, counting and reading several regions in one shot. Production images stay on the device for later review and retraining. A bundled tool draws artificial defects onto clean part images when real examples are rare. The range runs from a basic sensor to a 65 MP and thermal platform.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "The camera captures every part, judges it on its own processor and triggers the line controller. An assistant can comment on one uploaded photo but cannot stand over a conveyor and reject parts.",
+    "assistantInstead": "If you only need a second opinion on a few photos of a flaw, or help writing an inspection checklist, an assistant will do."
+  },
+  "bestFor": "Plants that want one station working quickly, with a known hardware price and no images leaving the building.",
+  "notFor": "Factories that want to reuse cameras they already own, or that need a fixed-price quote including lighting and installation from day one.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "automotive-and-mobility"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "One-off hardware prices in the vendor's online shop: OV10i $4,950, OV20i $9,950, OV80i $14,450 per unit, before accessories, tax and shipping. The OV20i page says no software subscription is needed. OV Spark and OVX are by quote. Checked 2026-12-19.",
+  "integrations": [
+    "EtherNet/IP",
+    "PROFINET",
+    "OPC UA",
+    "Modbus",
+    "MQTT",
+    "Node-RED"
+  ],
+  "alternatives": [
+    "Cognex In-Sight",
+    "Keyence",
+    "Roboflow"
+  ],
+  "useCases": [
+    {
+      "slug": "visual-inspection",
+      "fitScore": 88,
+      "bestFor": "Adding an AI check to a single station without a PC, a cloud account or a vision specialist.",
+      "limitations": "Each station needs its own camera, and lighting still decides whether faint flaws show up at all.",
+      "implementationNote": "Start with the defect that causes most returns, gather good and bad parts, and run beside your human inspector for two weeks."
+    }
+  ],
+  "evidence": "Trade title Vision Systems Design carried the June 2026 OVX launch as a supplier-submitted item. Hundreds of factories and the defect-reduction figures are the vendor's own claims.",
+  "sources": [
+    "https://www.overview.ai/",
+    "https://www.overview.ai/shop/",
+    "https://www.overview.ai/products/ov20i/",
+    "https://www.vision-systems.com/directory/cameras/smart-cameras/press-release/55384452/overview-ai-overview-ai-extends-its-smart-camera-line-with-ovx-bringing-high-resolution-and-thermal-inspection-to-the-same-edge-ai-platform"
+  ],
+  "checkedAt": "2026-12-19"
+}

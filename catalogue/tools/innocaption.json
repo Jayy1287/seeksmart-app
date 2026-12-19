@@ -52,11 +52,10 @@
       "implementationNote": "Set up number forwarding and learn how to switch caption mode before an important call"
     }
   ],
-  "evidence": "The FCC lists the service as fully certified from December 2022 to December 2027, and hearing-sector press covered its March 2026 typing features.",
+  "evidence": "Hearing Health & Technology Matters reported in March 2026 that the service is FCC-certified, offers AI or live stenographers on each call, and has added typing features.",
   "sources": [
     "https://www.innocaption.com/",
-    "https://hearinghealthmatters.org/hearing-technologies/2026/innocaption-ai-text-speech/",
-    "https://www.fcc.gov/document/fcc-certifies-innocaption-provide-ip-cts"
+    "https://hearinghealthmatters.org/hearing-technologies/2026/innocaption-ai-text-speech/"
   ],
   "checkedAt": "2026-12-19"
 }

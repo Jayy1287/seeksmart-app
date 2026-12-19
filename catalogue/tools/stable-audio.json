@@ -1,0 +1,71 @@
+{
+  "slug": "stable-audio",
+  "name": "Stable Audio",
+  "vendor": "Stability AI",
+  "websiteUrl": "https://stability.ai/stable-audio",
+  "slice": "music",
+  "categorySlug": "audio",
+  "shortDescription": "Family of music and sound models you can run on your own computer, call by API or train on your own recordings.",
+  "longDescription": "Stable Audio 3.0 is a set of models that create instrumental music and sound effects from a text description or an audio sample. The smaller three can be downloaded and run on a laptop or server, while the largest is reached through an API or an enterprise licence. The bigger models write pieces of up to about six minutes, and can rework part of a track or continue it. Labels, studios and game teams can also fine-tune a model on their own recordings so new material keeps a house sound. Stability AI says all training data was licensed, though a musician sued the company and a library partner in December 2025. The people who get most from it are developers and technically confident producers.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "You can keep the model on your own machine and train it on your own catalogue, so the audio it makes follows your sound and your files need not leave. No general assistant gives you a music model to own and adapt.",
+    "assistantInstead": "If you only want one finished song, a ready-made song app is easier, and an assistant is enough for planning the sound you want."
+  },
+  "bestFor": "Game, app and audio teams that want to build music or effects into a product, or tune a model on their own recordings.",
+  "notFor": "People who want a simple song maker with sung lyrics, or who are not comfortable installing models or using an API.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "games-and-entertainment",
+    "media-and-creators",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Open models are free for those with under $1M annual revenue; above that needs a quoted enterprise licence. The API costs 8 credits, or $0.08, per generation. Training on up to 50 tracks costs $3. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Eleven Music",
+    "Suno"
+  ],
+  "useCases": [
+    {
+      "slug": "music-generation",
+      "fitScore": 81,
+      "bestFor": "Instrumentals and effects generated inside your own product or on your own hardware.",
+      "limitations": "Needs technical skill, and it is weaker than song apps for sung vocals and lyrics.",
+      "implementationNote": "Test the API with the 25 free credits before deciding whether to host a model yourself."
+    },
+    {
+      "slug": "game-development",
+      "fitScore": 70,
+      "bestFor": "Looping beds and sound effects made in bulk for prototypes and small games.",
+      "limitations": "Results need a sound designer to select, trim and balance them, and there is no game engine link we could confirm.",
+      "implementationNote": "Start with the small effects model, then move to a tuned model once the style is agreed."
+    }
+  ],
+  "evidence": "TechCrunch covered the May 2026 release, its open models, and Stability AI's earlier agreements with Warner Music and Universal Music. The research paper and model files are public.",
+  "sources": [
+    "https://stability.ai/stable-audio",
+    "https://platform.stability.ai/pricing",
+    "https://stability.ai/license",
+    "https://techcrunch.com/2026/05/20/stability-ai-release-a-new-audio-model-that-can-create-six-minute-songs/",
+    "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models"
+  ],
+  "checkedAt": "2026-12-19"
+}

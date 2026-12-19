@@ -1,0 +1,61 @@
+{
+  "slug": "dusty-robotics",
+  "name": "Dusty Robotics FieldPrinter",
+  "vendor": "Dusty Robotics",
+  "websiteUrl": "https://www.dustyrobotics.com/",
+  "slice": "construction",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "A floor robot that prints walls, services and notes from the building model at full size onto the slab.",
+  "longDescription": "The FieldPrinter is a small mobile robot that replaces chalk lines. A coordinator prepares the Revit or AutoCAD model in the Dusty portal, a laser tracker fixes the robot's position, and it prints wall lines, services positions and text directly on the concrete. The maker states accuracy of 1/16 inch and 10,000 to 15,000 square feet a day with one operator. All trades can be printed in one pass, so conflicts appear on the floor before anything is fixed. General contractors, framers and mechanical trades use it on hospitals, offices, flats and data centres. Site staff should still check control points and the model version.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "professional-output"
+    ],
+    "why": "It is a machine that puts the model physically on the slab to 1/16 inch. No assistant can mark a floor, and converting drawings to chalk lines by hand is where many setting-out errors begin.",
+    "assistantInstead": "If your layout is a few partitions, use a tape, a laser and the drawing; an assistant can help with the arithmetic."
+  },
+  "bestFor": "Contractors building large floor plates with a coordinated BIM model and several trades to set out.",
+  "notFor": "Projects without a reliable model, small refits, or sites outside North America.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "construction-and-engineering"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "The vendor states that the FieldPrinter is currently available in North America."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Usage-based pricing by days used, with rates given on request; tracker, robot, tablet and training are included. Checked 2026-12-19.",
+  "integrations": [
+    "Autodesk Revit",
+    "AutoCAD"
+  ],
+  "alternatives": [
+    "HP SitePrint",
+    "Rugged Robotics"
+  ],
+  "useCases": [
+    {
+      "slug": "construction-planning",
+      "fitScore": 64,
+      "bestFor": "Carrying coordinated drawings onto the floor and exposing trade clashes early.",
+      "limitations": "It handles setting out only; it does not schedule work or manage documents.",
+      "implementationNote": "Book it for one typical floor, with all trades signed off in the model at least a week before."
+    }
+  ],
+  "evidence": "A 2025 case study in Construction Robotics found 68% fewer labour hours, 824 against a modelled 2,500, on an eight-storey medical building; seen through Dusty's summary.",
+  "sources": [
+    "https://www.dustyrobotics.com/",
+    "https://www.dustyrobotics.com/pricing",
+    "https://www.dustyrobotics.com/articles/construction-layout-labor-hours"
+  ],
+  "checkedAt": "2026-12-19"
+}

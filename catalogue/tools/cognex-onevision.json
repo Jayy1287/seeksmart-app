@@ -1,0 +1,64 @@
+{
+  "slug": "cognex-onevision",
+  "name": "Cognex OneVision",
+  "vendor": "Cognex",
+  "websiteUrl": "https://www.cognex.com/products/onevision",
+  "slice": "manufacturing",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Trains inspection models centrally and rolls them out to Cognex smart cameras across many lines and plants.",
+  "longDescription": "OneVision is the shared workspace for Cognex's AI inspection cameras. Teams collect production images, label defects, train models and manage versions in the cloud, then send the finished model to In-Sight cameras on the line. The inspection itself runs on the camera, so the line keeps working without an internet link. Recent cameras such as the In-Sight 3900 need no separate PC, reach 25 megapixels and combine AI tools with traditional measuring rules. Quality and automation engineers in car, electronics, food and healthcare plants use it to hold the same inspection standard at every site.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It controls a fleet of rugged cameras that inspect parts at line speed and keeps one approved model in step across sites. An assistant has no camera, no line connection and no version control for inspections.",
+    "assistantInstead": "To draft a defect catalogue or compare inspection methods before talking to an integrator, an assistant is enough."
+  },
+  "bestFor": "Manufacturers with several lines or plants that need one inspection standard and long-term supplier support.",
+  "notFor": "A workshop wanting one cheap check with a posted price, or a plant committed to another camera brand.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "automotive-and-mobility",
+    "pharmaceutical-and-life-sciences"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public prices found. Cameras and OneVision are sold by quote through Cognex and its distributors. The vendor's own site blocked automated reading. Checked 2026-12-19.",
+  "integrations": [
+    "Cognex In-Sight 3900",
+    "Cognex In-Sight 6900"
+  ],
+  "alternatives": [
+    "Keyence",
+    "Zebra Aurora",
+    "Overview AI"
+  ],
+  "useCases": [
+    {
+      "slug": "visual-inspection",
+      "fitScore": 90,
+      "bestFor": "Holding the same automated inspection across many lines, sites and camera stations.",
+      "limitations": "Models run on Cognex hardware, so you are committing to one camera family.",
+      "implementationNote": "Ask a distributor to test your hardest twenty parts on an In-Sight camera before discussing a multi-site rollout."
+    }
+  ],
+  "evidence": "Essity and Schneider Electric managers are named and quoted in the May 2026 release, which counts over 100 customers since beta. Vision Systems Design covered the In-Sight 3900. The vendor's site could not be read.",
+  "sources": [
+    "https://www.aap.com.au/aapreleases/cision20260513ae56115/",
+    "https://www.vision-systems.com/embedded/article/55375627/scalable-pc-free-ai-inspection-with-cognex-in-sight-3900"
+  ],
+  "checkedAt": "2026-12-19"
+}

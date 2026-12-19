@@ -1,0 +1,68 @@
+{
+  "slug": "jack-and-jill",
+  "name": "Jack & Jill",
+  "vendor": "Tinker Tailor Talent",
+  "websiteUrl": "https://jackandjill.ai",
+  "slice": "personal-money-and-admin",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "A voice agent interviews you about your next move, searches millions of jobs and introduces you to hiring managers.",
+  "longDescription": "Jack is an AI career agent you talk to by phone call, email or WhatsApp. After a conversation about your experience and what you want, it scans new jobs each day and sends the ones that fit. Its counterpart, Jill, works for employers and questions them about a role. When the two agree on a match, you are introduced straight to the hiring manager and skip the application form. Mock interviews, salary negotiation practice and career coaching come at no charge. Employers pay 10% of first-year salary when they hire. The company is based in London and is growing fastest in the United States, mainly with startups.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It has thousands of employers on the other side with their own agent, so it can secure a direct introduction to a hiring manager. An assistant can search public adverts and rehearse you, but nobody is waiting for its call.",
+    "assistantInstead": "To improve a CV for one advert or rehearse common questions, an assistant is quicker and does not need your career history stored."
+  },
+  "bestFor": "People in technology, startups or commercial roles in the UK or US who want introductions more than application forms.",
+  "notFor": "Trades, care, retail or public sector work, or areas with few startup employers.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "uk-ireland",
+      "north-america"
+    ],
+    "note": "London-based, with operations in the US; employer coverage elsewhere was not confirmed."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free for candidates, including mock interviews and coaching. Employers pay 10% of first-year salary on hiring. Checked 19 December 2026.",
+  "integrations": [
+    "WhatsApp"
+  ],
+  "alternatives": [
+    "Jobright",
+    "LinkedIn"
+  ],
+  "useCases": [
+    {
+      "slug": "job-search",
+      "fitScore": 83,
+      "bestFor": "Being introduced directly to startup and technology employers.",
+      "limitations": "No figure is published for how many interviews lead to jobs, and some users report poor matches and glitches.",
+      "implementationNote": "Be precise about pay, place and deal-breakers in the first call, and keep applying elsewhere at the same time."
+    },
+    {
+      "slug": "roleplay-practice",
+      "fitScore": 66,
+      "bestFor": "Spoken mock interviews at no cost.",
+      "limitations": "A side feature with less feedback detail than dedicated interview trainers.",
+      "implementationNote": "Give it the real job advert before the practice call."
+    }
+  ],
+  "evidence": "The Next Web reported in September 2026 that 350,000 people had used Jack and 25,000 interviews were arranged, while noting that the number of hires is not disclosed.",
+  "sources": [
+    "https://jackandjill.ai/",
+    "https://jackandjill.ai/pricing",
+    "https://thenextweb.com/news/jack-and-jill-40m-series-a"
+  ],
+  "checkedAt": "2026-12-19"
+}

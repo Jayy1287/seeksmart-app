@@ -1,0 +1,68 @@
+{
+  "slug": "moises",
+  "name": "Moises",
+  "vendor": "Moises Systems",
+  "websiteUrl": "https://moises.ai",
+  "slice": "music",
+  "categorySlug": "audio",
+  "shortDescription": "Practice app that removes or isolates any part of a song, shows the chords and changes speed or key.",
+  "longDescription": "Moises takes a song you upload and separates it into parts, so a bassist can mute the bass and play along, or a singer can rehearse with only the band. It also detects chords, writes out lyrics, follows the beat with a click track, loops a section and changes speed or key. The same account covers phones, tablets and a browser studio for recording with others. Music teachers, cover bands and church musicians use it to prepare songs without sheet music. Producers can export the separated parts, although a tester found its vocals less clean than some rivals. The company says it trains only on licensed music and does not train on customers' uploads.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It splits the actual recording you want to learn into separate parts and keeps chords, click and tempo matched to it. An assistant cannot hand you a version of the song with your instrument taken out.",
+    "assistantInstead": "If you just need lyrics explained, a practice schedule or the theory behind a chord, an assistant is fine."
+  },
+  "bestFor": "Players, singers and music teachers who learn songs by ear and want to rehearse with the real recording.",
+  "notFor": "Producers whose only need is the cleanest possible vocal, and anyone planning to release parts of songs they do not own.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "education-and-training",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 5.99,
+  "pricingNote": "Free plan with a few uploads a month. The US App Store lists Premium at $5.99 and Pro at $29.99 a month. A July 2026 review found lower web prices of $3.99 and $9.99. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "LALAL.AI",
+    "Logic Pro"
+  ],
+  "useCases": [
+    {
+      "slug": "music-production",
+      "fitScore": 84,
+      "bestFor": "Practising with any song: mute your part, slow it down and see the chords.",
+      "limitations": "A MusicRadar test heard clicks and spill in separated vocals, and some users complain about refunds.",
+      "implementationNote": "Buy on the web, not in the phone app, after checking both prices."
+    },
+    {
+      "slug": "tutoring",
+      "fitScore": 66,
+      "bestFor": "Self-taught musicians and teachers who need slowed-down, chord-labelled versions of real songs.",
+      "limitations": "It does not listen to you play or correct technique, so it supports lessons and does not replace them.",
+      "implementationNote": "Give a pupil one loop at 70 per cent speed and raise it a little each week."
+    }
+  ],
+  "evidence": "Apple named it iPad App of the Year in 2024. The US App Store showed 4.7 from 29,000 ratings and an update on 30 November 2026.",
+  "sources": [
+    "https://moises.ai/",
+    "https://apps.apple.com/us/app/moises-the-musicians-app/id1515796612",
+    "https://www.chartlex.com/blog/marketing/moises-ai-review-2026",
+    "https://www.musicradar.com/music-tech/i-tested-11-of-the-best-stem-separation-tools-and-you-might-already-have-the-winner-in-your-daw"
+  ],
+  "checkedAt": "2026-12-19"
+}

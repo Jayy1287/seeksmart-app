@@ -1,0 +1,58 @@
+{
+  "slug": "boldin",
+  "name": "Boldin",
+  "vendor": "Boldin",
+  "websiteUrl": "https://www.boldin.com",
+  "slice": "personal-money-and-admin",
+  "categorySlug": "finance",
+  "shortDescription": "US retirement planner that projects taxes, benefits and investments over a lifetime and tests when you can stop work.",
+  "longDescription": "Boldin, formerly NewRetirement, builds a long-term plan from your savings, pay, pensions, home, debts, benefits and spending. The engine projects US federal and state taxes each year, compares Social Security claiming ages, models moving money into a Roth account, estimates Medicare premiums, and runs thousands of market scenarios to show the chance of your money lasting. Linked accounts keep balances current. Boldin AI answers questions from your own plan and can update it when told. Coaching and fee-only certified planners cost extra. Results are educational, so have a qualified adviser review big decisions.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It keeps a maintained engine of US tax brackets, Social Security, Medicare and market simulations tied to your linked balances, so each what-if is recalculated consistently. An assistant would rebuild the sums, with fresh errors, each time.",
+    "assistantInstead": "For a rough idea of how long savings might last, an assistant can run a simple projection from a few figures you give it."
+  },
+  "bestFor": "Americans roughly ten years either side of retirement who want to test choices before paying an adviser.",
+  "notFor": "People outside the US tax system, or those who only need a monthly budget.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Built on US federal and state tax, Social Security and Medicare rules."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 14,
+  "pricingNote": "Free basic planner. PlannerPlus is $168 a year, shown as $14 a month billed annually, after a 14-day trial. Planner checkup $3,200. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "ProjectionLab",
+    "MaxiFi",
+    "Empower"
+  ],
+  "useCases": [
+    {
+      "slug": "personal-finance",
+      "fitScore": 86,
+      "bestFor": "Deciding when to retire, claim benefits and move pension money.",
+      "limitations": "Takes an evening to enter properly, covers only the US, and forecasts depend on your assumptions.",
+      "implementationNote": "Enter spending honestly first, then change one thing at a time, such as retiring two years earlier."
+    }
+  ],
+  "evidence": "The White Coat Investor's review, updated November 2026, calls it the first retirement calculator to check, while disclosing a commercial relationship. The vendor counts over 250,000 planners.",
+  "sources": [
+    "https://www.boldin.com/retirement/pricing/",
+    "https://www.boldin.com/",
+    "https://www.whitecoatinvestor.com/newretirement-review-online-retirement-calculator/"
+  ],
+  "checkedAt": "2026-12-19"
+}

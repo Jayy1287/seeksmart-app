@@ -1,0 +1,66 @@
+{
+  "slug": "alice-technologies",
+  "name": "ALICE",
+  "vendor": "ALICE Technologies",
+  "websiteUrl": "https://www.alicetechnologies.com/",
+  "slice": "construction",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Simulates many ways to build a major project from your P6 schedule and shows the time and cost effect of each.",
+  "longDescription": "ALICE is a scheduling engine for large construction projects. It imports a Primavera P6 or Microsoft Project schedule, or starts from a BIM model, then applies crews, production rates, calendars and sequencing rules and simulates large numbers of possible plans. Planners compare options, such as adding a crane or a second formwork crew, by finish date and cost, and use it to recover time on a late job. ALICE Agent drafts bulk schedule changes from plain instructions and applies them only after the planner approves. Contractors, owners and consultants use it on infrastructure, data centres, energy and industrial work.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It runs a construction simulation that respects logic, crews and calendars over thousands of activities and gives comparable schedules. An assistant can suggest a sequence but cannot calculate whether it works.",
+    "assistantInstead": "For a house build or a small fit-out, an assistant can draft a sensible task order and durations for you to check in a spreadsheet."
+  },
+  "bestFor": "Planning teams on projects of roughly $50 million and up who need to test options or win back lost time.",
+  "notFor": "Small builders, or teams whose schedule logic and production rates are too poor to simulate.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "construction-and-engineering",
+    "energy-and-utilities",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only, based on project details such as size and type. Checked 2026-12-19.",
+  "integrations": [
+    "Oracle Primavera P6",
+    "Microsoft Project",
+    "BIM models"
+  ],
+  "alternatives": [
+    "nPlan",
+    "Oracle Primavera P6",
+    "Asta Powerproject"
+  ],
+  "useCases": [
+    {
+      "slug": "construction-planning",
+      "fitScore": 91,
+      "bestFor": "Comparing build sequences and resource options before bidding or during recovery.",
+      "limitations": "Needs an experienced planner, good input data and a project large enough to repay the set-up.",
+      "implementationNote": "Use a live schedule that is already late, agree the fixed constraints, then compare three recovery options."
+    }
+  ],
+  "evidence": "McKinsey partnered with ALICE in April 2026 and said the two had already used it with more than 35 clients, with schedules shortened by up to 20%; that figure comes from the partners.",
+  "sources": [
+    "https://www.alicetechnologies.com/",
+    "https://www.alicetechnologies.com/pricing",
+    "https://aecmag.com/project-management/alice-agent-moves-from-analysing-schedules-to-editing-them/",
+    "https://blog.alicetechnologies.com/news/mckinsey-alice-technologies-partner-on-generative-ai-scheduling"
+  ],
+  "checkedAt": "2026-12-19"
+}

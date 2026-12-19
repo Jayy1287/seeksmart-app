@@ -1,0 +1,8 @@
+{
+  "slug": "flux-ai",
+  "name": "Flux",
+  "websiteUrl": "https://www.flux.ai/",
+  "slice": "engineering-and-cad",
+  "reason": "Capable browser PCB tool, but not safe to recommend now. In June 2026 Adafruit said Flux's lawyers had demanded it not publish an article on the company, and that data had been exposed by a server misconfiguration; Flux disputes this. Plan prices did not load and agent use is metered. Look again once resolved.",
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "roboflow",
+  "name": "Roboflow",
+  "vendor": "Roboflow",
+  "websiteUrl": "https://roboflow.com/",
+  "slice": "manufacturing",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Platform for training your own image-recognition models and running them on cameras you already have.",
+  "longDescription": "Roboflow is a workbench for teams that want to build their own camera checks. You upload images from the line, label them with AI assistance, train a detection model and chain it with rules in a visual workflow. The result can run in Roboflow's cloud or on a small computer beside the machine, such as an NVIDIA Jetson. Outputs include pass or fail events, counts and images stored for retraining. Manufacturing engineers use it for defects, jams and assembly checks, and the same account can cover yard counting or safety. Links to line controllers and industrial camera hardware sit in the enterprise tier.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It trains a model on your own parts and runs it on live video beside the machine, thousands of frames an hour. An assistant looks at single images with no training on your defects and no link to the line.",
+    "assistantInstead": "For sorting a few dozen photos once, upload them to an assistant and ask. Training a model is not worth it."
+  },
+  "bestFor": "Manufacturers with an engineer who likes to tinker, existing cameras, and several different checks to build over time.",
+  "notFor": "Plants that want a sealed inspection station delivered and supported by one supplier, with nobody in house to maintain models.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "technology-and-cybersecurity",
+    "construction-and-engineering"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 39,
+  "pricingNote": "Free tier with 10 credits a month. Core starts at $39 a month for 20 credits in total. Controller triggers, industrial camera support and uptime terms need a custom enterprise contract. Checked 2026-12-19.",
+  "integrations": [
+    "NVIDIA Jetson",
+    "Raspberry Pi",
+    "OPC UA",
+    "MQTT"
+  ],
+  "alternatives": [
+    "LandingLens",
+    "Ultralytics",
+    "Overview AI"
+  ],
+  "useCases": [
+    {
+      "slug": "visual-inspection",
+      "fitScore": 84,
+      "bestFor": "Building several checks on mixed cameras, from jam detection to surface flaws, under one roof.",
+      "limitations": "You own the labelling, lighting and upkeep. Controller triggers are an enterprise add-on.",
+      "implementationNote": "Prove one check on the free tier with 200 of your own images before asking for an enterprise quote."
+    },
+    {
+      "slug": "speech-and-vision-apis",
+      "fitScore": 85,
+      "bestFor": "Developers who need custom object detection behind an API or on an edge device.",
+      "limitations": "Covers images and video only, and heavy use burns through credits.",
+      "implementationNote": "Estimate images per month against the credit table first, then compare with self-hosted inference."
+    }
+  ],
+  "evidence": "USG, which has over 50 manufacturing sites, describes its drywall line use in a named case study hosted by Roboflow, and BNSF and Pella executives are quoted. No independent test was found.",
+  "sources": [
+    "https://roboflow.com/pricing",
+    "https://roboflow.com/customer-stories",
+    "https://roboflow.com/case-studies/usg",
+    "https://roboflow.com/comparison/overview-ai"
+  ],
+  "checkedAt": "2026-12-19"
+}

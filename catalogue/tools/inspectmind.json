@@ -1,0 +1,69 @@
+{
+  "slug": "inspectmind",
+  "name": "InspectMind",
+  "vendor": "InspectMind AI",
+  "websiteUrl": "https://www.inspectmind.ai/",
+  "slice": "construction",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Checks construction drawings against codes, specs and other sheets, marking conflicts, usually within a day.",
+  "longDescription": "InspectMind reviews a drawing set before it goes to the permit office or the site. You upload the plans and specifications, choose the scope, see the price, and receive findings that name the sheet and the section concerned. It looks for clashes between architecture, structure and services, quantities that disagree, missing details and, on higher tiers, building code and accessibility problems. Separate services cover land purchase reviews, takeoffs, and field reports made from photos and voice notes. Architects, engineers, builders and developers use it as a second check. A licensed professional must review the findings; it does not certify code compliance.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It works through every sheet of a set, cross-checks disciplines and returns located findings. Chat assistants struggle with dense full-size drawings and tend to skip sheets, so a careful user could not match the coverage in an hour.",
+    "assistantInstead": "If you want one code clause explained or a single detail sanity-checked, ask an assistant and confirm it in the published code."
+  },
+  "bestFor": "Small design firms and builders who want a paid-per-set second look before permit or pricing.",
+  "notFor": "Anyone needing a stamped review, or projects governed by codes outside the North American sets it centres on.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "construction-and-engineering",
+    "architecture-and-design",
+    "real-estate"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Its published code checks centre on US rules such as the IBC and ADA."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free check on up to 10 drawing pages, then $3.50 to $6 per drawing page with a $79 minimum; code checks need the $5 tier. Field reports from $100 per inspector a month. Free checks may be used to improve its models. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Buildcheck",
+    "UpCodes",
+    "Trunk Tools"
+  ],
+  "useCases": [
+    {
+      "slug": "construction-planning",
+      "fitScore": 84,
+      "bestFor": "Finding drawing conflicts and missing information before permit or construction.",
+      "limitations": "It covers checking only, not scheduling, and every finding needs professional review.",
+      "implementationNote": "Try the free check on a set with known errors, and count what it misses as well as what it flags."
+    },
+    {
+      "slug": "building-design",
+      "fitScore": 68,
+      "bestFor": "A coordination and code check on a nearly finished design.",
+      "limitations": "It reviews drawings and does not produce or edit them.",
+      "implementationNote": "Run it before internal quality review so the reviewer can focus on judgement calls."
+    }
+  ],
+  "evidence": "A named director at Cold Summit Development credits it with 47 critical issues on a cold storage project; results are vendor-published, and its SOC 2 audit was still in progress.",
+  "sources": [
+    "https://www.inspectmind.ai/",
+    "https://www.inspectmind.ai/pricing",
+    "https://www.asce.org/education-and-events/explore-education/elearning-webinars/ai-assisted-plan-checking"
+  ],
+  "checkedAt": "2026-12-19"
+}

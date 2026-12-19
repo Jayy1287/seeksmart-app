@@ -1,0 +1,58 @@
+{
+  "slug": "oak-aila",
+  "name": "Aila",
+  "vendor": "Oak National Academy",
+  "websiteUrl": "https://labs.thenational.academy/",
+  "slice": "teaching",
+  "categorySlug": "education",
+  "shortDescription": "Free lesson planner from England's public curriculum body that produces a plan, slides, quizzes and a worksheet.",
+  "longDescription": "Aila walks a teacher through building a lesson section by section: learning outcome, prior knowledge, likely misconceptions, teaching steps and checks for understanding. It finishes with an editable lesson plan, slide deck, two quizzes and a worksheet to download. It draws on Oak National Academy's curriculum material, which was written by teachers for England. A second tool makes extra quizzes, glossaries and tasks for an existing lesson. It is still described as a beta, it does not create images or diagrams, and the teacher must check the facts and adapt the material for the class.",
+  "edge": {
+    "types": [
+      "proprietary-data"
+    ],
+    "why": "It builds on a teacher-written national curriculum library and returns a matching set of classroom files. An independent trial measured the time saved and found no loss of quality, which few planning tools can show.",
+    "assistantInstead": "If you mainly adapt your own worksheets, a general assistant does as well. An earlier trial found science teachers using ChatGPT with a guide saved 31% of preparation time."
+  },
+  "bestFor": "Primary and secondary teachers in England who need to plan a lesson from scratch, especially outside their main subject.",
+  "notFor": "Teachers following another country's curriculum, or those who mostly want to adjust resources they already have.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "uk-ireland"
+    ],
+    "note": "Content follows the national curriculum for England, so other nations and countries would need to adapt it."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free with an Oak account. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Brisk Teaching",
+    "MagicSchool",
+    "Diffit"
+  ],
+  "useCases": [
+    {
+      "slug": "lesson-planning",
+      "fitScore": 84,
+      "bestFor": "New lessons aligned to the curriculum in England",
+      "limitations": "Use fell away during the trial and it is weaker for adapting existing materials",
+      "implementationNote": "Try it on one unplanned lesson a week and check every fact and quiz answer before class"
+    }
+  ],
+  "evidence": "A 2025 randomised trial run by NFER found primary teachers saved about 49 minutes a week with no drop in quality, although they used it for only about 7% of lessons.",
+  "sources": [
+    "https://labs.thenational.academy/",
+    "https://www.edtechinnovationhub.com/news/oaks-aila-saves-primary-teachers-49-minutes-a-week-on-lesson-planning-eef-trial-finds",
+    "https://www.thenational.academy/blog/youre-likely-already-using-ai-where-we-fit-in"
+  ],
+  "checkedAt": "2026-12-19"
+}

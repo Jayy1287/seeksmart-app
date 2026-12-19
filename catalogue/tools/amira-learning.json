@@ -1,0 +1,60 @@
+{
+  "slug": "amira-learning",
+  "name": "Amira",
+  "vendor": "Amira Learning",
+  "websiteUrl": "https://amiralearning.com/",
+  "slice": "teaching",
+  "categorySlug": "education",
+  "shortDescription": "Listens to young children read aloud, scores their reading, flags dyslexia risk and tutors them in English or Spanish.",
+  "longDescription": "A child wears a headset and reads aloud to Amira, which follows each word, notes errors and steps in with a short prompt when the child gets stuck. The same session gives the teacher measures of fluency, phonics, vocabulary and comprehension, a dyslexia risk screen and suggested reading groups. Districts see results by pupil, class and school. A Spanish suite runs alongside the English one. It is sold to school districts, mostly for the first years of primary. The risk screen is a prompt for a specialist to look further, not a diagnosis.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It hears a child read, marks errors word by word and coaches in the moment for a whole class at once. That needs speech recognition built for children and a reading assessment scale behind it.",
+    "assistantInstead": "A general assistant can write decodable passages or phonics games, but it will not give a dependable reading score from a child's voice."
+  },
+  "bestFor": "US districts and schools that want reading screening and regular practice from one product in the early primary years.",
+  "notFor": "Families buying for one child, noisy rooms without headsets, or pupils with significant speech differences.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Built around US reading standards and state testing. Pearson also sells it in Canada."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Evidence for ESSA lists about $20 per pupil a year; districts need a quote. Some states pay for it centrally, including North Dakota to June 2027. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Microsoft Reading Progress",
+    "Lexplore",
+    "Bookbot"
+  ],
+  "useCases": [
+    {
+      "slug": "learning-support-needs",
+      "fitScore": 83,
+      "bestFor": "Finding and practising with early readers who are behind",
+      "limitations": "New Mexico teachers report misheard accents, speech differences and background noise",
+      "implementationNote": "Use headsets, start with a few classes and compare scores with a teacher listening in person"
+    }
+  ],
+  "evidence": "Evidence for ESSA rates it Moderate from two studies of 15,602 pupils, with an average effect of +0.15; teachers in Albuquerque have also reported erratic scores.",
+  "sources": [
+    "https://amiralearning.com/how-it-works",
+    "https://evidenceforessa.org/?p=665",
+    "https://www.abqjournal.com/news/students-read-aloud-ai-scores-them/3029121",
+    "https://www.nd.gov/dpi/education-programs/literacy/amira-learning"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "circuit-mind",
+  "name": "Circuit Mind",
+  "vendor": "Circuit Mind",
+  "websiteUrl": "https://www.circuitmind.io/",
+  "slice": "engineering-and-cad",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Turns a block diagram into a schematic and parts list, and checks existing schematics for errors.",
+  "longDescription": "Circuit Mind covers the stage before board layout. In its ACE application an engineer draws the architecture as blocks with requirements, and the software selects components, builds the schematic and writes the parts list, power analysis, derating report and failure-mode template. It can be limited to approved parts and company libraries. A second application, AVE, reviews existing schematics for mistakes that an ordinary design-rule check misses. Output goes into the design tools a team already uses. Customers are professional electronics teams in industrial, defence and contract design firms, for whom a faulty board revision costs weeks.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It solves the circuit against a structured database of component behaviour taken from datasheets, so part choices can be traced and checked. An assistant reading a few PDFs may misread a limit or invent a part.",
+    "assistantInstead": "For a single sub-circuit or hobby project, an assistant can suggest a reference design that you check against the datasheet."
+  },
+  "bestFor": "Professional electronics teams that design many boards and lose time to part selection, documentation and board revisions.",
+  "notFor": "Hobbyists and one-off boards, or anyone who needs placement and routing: its work ends at the schematic.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "automotive-and-mobility",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are published. Access starts with a demonstration and onboarding. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "CELUS",
+    "JITX",
+    "Cadstrom"
+  ],
+  "useCases": [
+    {
+      "slug": "electronics-design",
+      "fitScore": 87,
+      "bestFor": "Selecting parts and drafting a documented schematic from an architecture, or reviewing one before layout.",
+      "limitations": "Stops before board layout, and results depend on clear requirements and up-to-date parts lists.",
+      "implementationNote": "Run the checking application on a board that once failed, and see whether it finds the known mistake."
+    }
+  ],
+  "evidence": "The company cites a peer-reviewed Los Alamos National Laboratory study of the tool. I-Connect007 names Emerson and Schneider Electric among users; its 25% cost saving is a company claim.",
+  "sources": [
+    "https://www.circuitmind.io/",
+    "https://iconnect007.com/article/152182/circuit-mind-announces-25m-in-funding-to-accelerate-the-rise-of-electronic-design-intelligence/152179/ein",
+    "https://jlcpcb.com/blog/ai-tools-for-pcb-design"
+  ],
+  "checkedAt": "2026-12-19"
+}
