@@ -1,0 +1,69 @@
+{
+  "slug": "polimorphic",
+  "name": "Polimorphic",
+  "vendor": "Polimorphic",
+  "websiteUrl": "https://www.polimorphic.com/",
+  "slice": "public-and-nonprofit",
+  "categorySlug": "public-and-nonprofit",
+  "shortDescription": "Answers residents by phone, chat, text and email for a council, then tracks their requests and permits to completion.",
+  "longDescription": "Polimorphic gives a town hall one system for resident questions and requests. A voice agent and website chat answer from the council’s own pages in more than 75 languages, at any hour, and route callers to the right department. Residents can apply for permits or licences and check progress, while staff handle the case in a shared record of contacts and requests. It can check applications before staff see them and send mass texts or emails. Managers see what people ask most often. Small American towns and counties are the usual buyers. Staff must keep source pages up to date and decide any application, since a wrong answer about a deadline or fee can cost a resident money.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It picks up the town hall phone, opens and tracks real permit and service requests, and links to council systems. An assistant can explain a rule but cannot log the request or move the case on.",
+    "assistantInstead": "If staff only need help rewriting a web page or letter in plain words, an assistant is enough."
+  },
+  "bestFor": "American towns, cities and counties with a busy front desk and no large digital team.",
+  "notFor": "Councils outside the United States, or those that already run a large service desk system they want to keep.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Built for and sold to United States local government."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Tiered plans from Activate to Enterprise, but no figures published; quote needed. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Govstream.ai",
+    "Salesforce Agentforce",
+    "Tyler Technologies"
+  ],
+  "useCases": [
+    {
+      "slug": "citizen-services",
+      "fitScore": 88,
+      "bestFor": "Covering calls, chat, forms and case tracking for a small or medium council in one place.",
+      "limitations": "Call reductions are reported by the supplier, and the price is not public.",
+      "implementationNote": "Begin after hours or on one department’s line, and review unanswered questions weekly."
+    },
+    {
+      "slug": "phone-answering",
+      "fitScore": 76,
+      "bestFor": "A town hall number that is answered at night and at weekends.",
+      "limitations": "Sold only to government bodies, not to shops or clinics.",
+      "implementationNote": "Clean up outdated web pages first because the agent answers from them."
+    }
+  ],
+  "evidence": "GovTech reported Prospect Park, New Jersey using its phone agent. Littleton, Colorado says receptionist calls fell by about half, though the supplier does not say how that was measured.",
+  "sources": [
+    "https://www.polimorphic.com/pricing",
+    "https://polimorphic.com/",
+    "https://govtech.com/biz/short-staffed-how-ai-helps-new-jersey-residents-reach-city-hall",
+    "https://polimorphic.com/case-studies/how-littleton-co-took-the-guess-work-out-of-resident-needs-cutting-calls-by-50"
+  ],
+  "checkedAt": "2026-12-20"
+}

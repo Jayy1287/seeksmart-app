@@ -1,0 +1,62 @@
+{
+  "slug": "govstream-ai",
+  "name": "Govstream.ai",
+  "vendor": "Govstream.ai",
+  "websiteUrl": "https://govstream.ai/",
+  "slice": "public-and-nonprofit",
+  "categorySlug": "public-and-nonprofit",
+  "shortDescription": "Answers building permit questions for a given plot and checks applications for gaps before city staff review them.",
+  "longDescription": "Govstream.ai works alongside a city’s permitting system. Its guide answers questions by web, email or voice, such as whether a fence or extension needs a permit, using the city’s own code and the details of the plot, and shows the rule behind each answer. An application assistant looks through the forms and plans before they are sent in and points out missing documents. A further stage flags basic code problems for reviewers. Bellevue, Everett and Louisville are named partners. The product is young and has been tested mostly on houses and small residential projects. Permit staff and licensed reviewers keep the final decision, and applicants should treat an answer as guidance and not approval.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "proprietary-data"
+    ],
+    "why": "It ties each answer to the plot, the local code and the live application, and checks whole plan sets at intake. An assistant can quote a public code but does not know the parcel record or the city’s document rules.",
+    "assistantInstead": "For a general idea of whether a garden shed usually needs a permit, ask an assistant and then confirm with your city."
+  },
+  "bestFor": "American city planning and building departments with a backlog of incomplete applications and repeat questions.",
+  "notFor": "Homeowners looking for a personal app, or small towns that issue only a few permits a month.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "construction-and-engineering"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Set up city by city around local codes; all named partners are in the United States."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; no prices published. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Polimorphic",
+    "Clariti CivCheck",
+    "Archistar"
+  ],
+  "useCases": [
+    {
+      "slug": "citizen-services",
+      "fitScore": 85,
+      "bestFor": "Cutting permit questions and incomplete applications in a busy planning office.",
+      "limitations": "Covers permitting only, and its strongest results come from one city on small residential work.",
+      "implementationNote": "Measure how many applications arrive complete today, then pilot one permit type."
+    }
+  ],
+  "evidence": "The City of Bellevue reports three times more applications complete at first submission, 96% of required documents identified correctly and an estimated 152 staff hours saved in one month.",
+  "sources": [
+    "https://govstream.ai/",
+    "https://bellevuewa.gov/city-government/departments/ITD/innovation-programs/innovation-partnership-govstreamai",
+    "https://www.mbaks.com/news/buildersblog/2026/06/25/bellevue-reports-early-success-with-ai-assisted-permitting",
+    "https://www.smartcitiesdive.com/news/ai-permitting-bellevue-washington-govstreamai/808019/"
+  ],
+  "checkedAt": "2026-12-20"
+}

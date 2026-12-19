@@ -1,0 +1,72 @@
+{
+  "slug": "floodmapp",
+  "name": "FloodMapp",
+  "vendor": "FloodMapp",
+  "websiteUrl": "https://www.floodmapp.com/",
+  "slice": "public-and-nonprofit",
+  "categorySlug": "public-and-nonprofit",
+  "shortDescription": "Forecasts which streets, homes and assets will flood and how deep, updated hourly, inside an agency’s own maps.",
+  "longDescription": "FloodMapp runs flood models every hour, fed by live rain, river and coastal gauges and land height data. ForeCast shows what is likely to flood and how deep, NowCast shows the water’s extent at present, and PostCast records the highest reach for damage checks and funding claims. The results arrive as map layers, down to about one metre of detail, in software such as Esri that the control room already uses. Staff can list affected houses, roads and substations and choose which to warn or close. Clients include the City of Norfolk and Energy Queensland, and more than 15 agencies in south-west Virginia share a scheme. Duty managers should set it beside the official forecast and reports from the ground before ordering an evacuation.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It turns live gauge readings into street-level depth maps every hour and matches them to local buildings and roads. An assistant can only repeat the general flood warning already published.",
+    "assistantInstead": "For a family flood plan or an explanation of an official warning, an assistant and your weather service are enough."
+  },
+  "bestFor": "Councils, state emergency services, road agencies and power networks in flood-prone parts of Australia and the United States.",
+  "notFor": "Households, or agencies with no mapping staff and no flood gauges nearby.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "australia-nz",
+      "north-america"
+    ],
+    "note": "Sold in Australia and the United States, where its gauge and terrain data are set up."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Set-up fee plus a yearly licence; amounts need a quote. Checked 2026-12-20.",
+  "integrations": [
+    "Esri",
+    "Waze"
+  ],
+  "alternatives": [
+    "Google Flood Hub",
+    "Previsico"
+  ],
+  "useCases": [
+    {
+      "slug": "emergency-response",
+      "fitScore": 86,
+      "bestFor": "Deciding which streets to warn, close or evacuate before the water peaks.",
+      "limitations": "Floods only, and no independent study of forecast error was found.",
+      "implementationNote": "Load critical sites first, then replay a past flood to see how well the maps match memory."
+    },
+    {
+      "slug": "climate-risk",
+      "fitScore": 68,
+      "bestFor": "Showing a power or road network which assets flood in a live event.",
+      "limitations": "It is for events under way, not long-term climate planning.",
+      "implementationNote": "Give it asset locations with floor or platform heights so depth means something."
+    }
+  ],
+  "evidence": "WCYB News reported in March 2026 that over 15 agencies in south-west Virginia use it. The UNDP says 5,800 driver confirmations in Waze matched its flooded road predictions.",
+  "sources": [
+    "https://www.floodmapp.com/",
+    "https://www.floodmapp.com/case-studies",
+    "https://wcyb.com/news/local/real-time-flood-forecasting-system-rolls-out-in-southwest-virginia-to-track-storm-flooding",
+    "https://digitalx.undp.org/catalogs/floodmapp.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

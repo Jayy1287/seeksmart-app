@@ -1,0 +1,71 @@
+{
+  "slug": "instrumentl",
+  "name": "Instrumentl",
+  "vendor": "Instrumentl",
+  "websiteUrl": "https://www.instrumentl.com/",
+  "slice": "public-and-nonprofit",
+  "categorySlug": "public-and-nonprofit",
+  "shortDescription": "Matches American nonprofits to open grants, shows what each funder has backed before, and tracks deadlines.",
+  "longDescription": "Instrumentl keeps a database of more than 36,000 open grant calls and 457,000 funder profiles. You describe a project and it suggests grants that fit, with the funder’s giving history beside each one so you can judge your chances. Deadlines and tasks sit in one shared pipeline. Higher plans show which funders back similar organisations, draft application answers from your own past proposals, and pull dates and conditions out of award letters. The top plan also tracks spending against each grant. It is used by nonprofits, grant consultants and universities. A person still needs to read the funder’s own guidelines, check every drafted claim and decide whether the grant is worth the effort.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It searches a maintained database of open calls and past awards, and keeps matching new ones to your projects. An assistant finds only what is on the open web and often misses closed or changed deadlines.",
+    "assistantInstead": "If you already know the funder and need help shaping a draft from your notes, an assistant is enough."
+  },
+  "bestFor": "American nonprofits and grant consultants that apply for several foundation or government grants each year.",
+  "notFor": "Groups outside the United States, or very small charities that apply once a year and cannot justify the monthly fee.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "nonprofits",
+    "education-and-training",
+    "science-and-academia"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "The database centres on United States funders."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 349,
+  "pricingNote": "Discover is USD 349 month to month or USD 299 a month paid yearly; Pre-Award USD 579 and Full Lifecycle USD 1,159 monthly. 14-day trial. Checked 2026-12-20.",
+  "integrations": [
+    "Google Calendar",
+    "Outlook"
+  ],
+  "alternatives": [
+    "Candid",
+    "GrantWatch",
+    "Plinth"
+  ],
+  "useCases": [
+    {
+      "slug": "grants-and-fundraising",
+      "fitScore": 89,
+      "bestFor": "Finding suitable United States grants and keeping every deadline in one place.",
+      "limitations": "Writing help and peer funder search are left out of the entry plan.",
+      "implementationNote": "Use the trial to test two real projects, and count how many matches you would truly apply for."
+    },
+    {
+      "slug": "proposal-and-rfp-response",
+      "fitScore": 66,
+      "bestFor": "Reusing past grant answers when drafting a new application.",
+      "limitations": "Made for grants only, and needs the Pre-Award plan.",
+      "implementationNote": "Load your best past applications first and have the programme lead check each figure."
+    }
+  ],
+  "evidence": "Vendor sources only: the pricing page documents 36,000 open calls and 457,000 funder profiles. Review sites could not be read, and no independent test of match quality was found.",
+  "sources": [
+    "https://www.instrumentl.com/pricing",
+    "https://www.instrumentl.com/impact"
+  ],
+  "checkedAt": "2026-12-20"
+}

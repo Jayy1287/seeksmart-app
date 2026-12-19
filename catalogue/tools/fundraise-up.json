@@ -1,0 +1,65 @@
+{
+  "slug": "fundraise-up",
+  "name": "Fundraise Up",
+  "vendor": "Fundraise Up",
+  "websiteUrl": "https://fundraiseup.com/",
+  "slice": "public-and-nonprofit",
+  "categorySlug": "public-and-nonprofit",
+  "shortDescription": "Donation checkout for charity websites that adjusts suggested amounts and monthly giving prompts for each visitor.",
+  "longDescription": "Fundraise Up replaces the donation form on a charity’s website. When someone opens it, a model looks at signals such as device, place, time and past giving patterns, then picks the amounts to suggest and whether to invite a monthly gift. It handles the payment, offers donors the choice of covering the fees, and gives them a page to manage regular gifts. It also covers campaign pages, sponsored events and giving in person. Staff can ask questions about donations through an assistant such as Claude. Charities with steady web traffic gain most. Suggested amounts can feel pushy, so fundraisers should watch complaints and cancelled gifts as well as income, and follow their fundraising regulator’s code.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It decides the ask during a live checkout using patterns from many charities’ donations, then takes the payment. An assistant can suggest amounts for your page but cannot adapt them per visitor or process a gift.",
+    "assistantInstead": "For wording a donation page or thank-you email, an assistant will do the job."
+  },
+  "bestFor": "Charities with regular website traffic and an online form that many visitors abandon.",
+  "notFor": "Groups that raise money mostly through grants, post or cash, or that have very few website visitors.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Check that your country and currency are supported before you commit."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No set-up or monthly fee. It takes a share of donations, said to average about 1% after donors cover costs, plus card processing. Contract rate not published. Checked 2026-12-20.",
+  "integrations": [
+    "Claude",
+    "ChatGPT",
+    "Stripe"
+  ],
+  "alternatives": [
+    "Donorbox",
+    "GoFundMe Pro",
+    "Raisely"
+  ],
+  "useCases": [
+    {
+      "slug": "grants-and-fundraising",
+      "fitScore": 83,
+      "bestFor": "Getting more from people who already reach the charity’s donation page.",
+      "limitations": "Does not bring visitors in, and some of its own tests show larger gifts offset by fewer donors.",
+      "implementationNote": "Run it beside the old form for two months and compare income per visitor, not just average gift."
+    }
+  ],
+  "evidence": "Vendor sources only: it publishes its own tests, including a 2024 trial on 1.6 million visitors where monthly gifts grew 4.57% but fewer people gave, so income per visitor stayed flat.",
+  "sources": [
+    "https://fundraiseup.com/ai/",
+    "https://fundraiseup.com/pricing/",
+    "https://fundraiseup.com/donor-experience-hub/smart-suggested-amounts-in-the-donation-form-element/",
+    "https://blog.everraise.com/blog/ai-fundraising-tools"
+  ],
+  "checkedAt": "2026-12-20"
+}

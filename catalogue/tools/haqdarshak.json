@@ -1,0 +1,70 @@
+{
+  "slug": "haqdarshak",
+  "name": "Haqdarshak",
+  "vendor": "Haqdarshak Empowerment Solutions",
+  "websiteUrl": "https://haqdarshak.com/",
+  "slice": "public-and-nonprofit",
+  "categorySlug": "public-and-nonprofit",
+  "shortDescription": "Shows people in India which government schemes they qualify for, in their language, with field agents to help apply.",
+  "longDescription": "Haqdarshak keeps a checked list of more than 6,000 central and state welfare schemes in India. A person answers a few questions in the phone app, in one of over ten languages, and sees which schemes fit, what they offer and which papers are needed. Trained local agents, many of them women, help people who cannot manage the forms alone. Companies, foundations and governments pay for programmes that reach workers, farmers or small firms, and receive data on take-up. It is a private company and cannot approve a benefit or promise a result. Check the final rules on the official portal, and ask about any service fee before handing over documents.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "real-world-input"
+    ],
+    "why": "Its research team keeps scheme rules from dozens of state and central sources up to date, and real people help with papers and follow-up. An assistant may quote an old rule and cannot go to the office with you.",
+    "assistantInstead": "If you already know the scheme name and can read the official page, an assistant can explain the form."
+  },
+  "bestFor": "Families, workers and small traders in India, and the charities or employers that help them claim benefits.",
+  "notFor": "Anyone outside India, or people expecting a guaranteed or instant payment.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "nonprofits",
+    "public-sector",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "south-asia"
+    ],
+    "note": "Covers Indian central and state schemes only."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "The app is free to install. Any fee for help with an application is not shown, and programmes for organisations need a quote. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "myScheme",
+    "Bhashini"
+  ],
+  "useCases": [
+    {
+      "slug": "citizen-services",
+      "fitScore": 86,
+      "bestFor": "Helping low-income people find and apply for welfare schemes they did not know about.",
+      "limitations": "Decisions rest with the government office, and some app users report slow or no follow-up.",
+      "implementationNote": "Charities can start with one district and one group, such as construction workers, and track claims paid."
+    },
+    {
+      "slug": "india-business-operations",
+      "fitScore": 66,
+      "bestFor": "Small firms looking for subsidies, registration or credit schemes.",
+      "limitations": "Finds schemes but does not run accounts, tax or payroll.",
+      "implementationNote": "Have Udyam registration and identity papers ready before checking eligibility."
+    }
+  ],
+  "evidence": "A NITI Aayog story of March 2026 cites 7.6 million families helped, though it is a submission and not an official endorsement. The app has 500,000+ installs and a 4.5 rating on Google Play.",
+  "sources": [
+    "https://haqdarshak.com/",
+    "https://play.google.com/store/apps/details?id=com.haqdarshak.jana",
+    "https://frontiertech.niti.gov.in/story/a-revolution-for-indias-welfare-how-ai-is-helping-families-access-public-schemes/",
+    "https://solve.mit.edu/solutions/101897"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "ororatech",
+  "name": "OroraTech Wildfire Solution",
+  "vendor": "OroraTech",
+  "websiteUrl": "https://ororatech.com/",
+  "slice": "public-and-nonprofit",
+  "categorySlug": "public-and-nonprofit",
+  "shortDescription": "Finds wildfires from space with its own heat-sensing satellites and 30 or more others, then predicts their spread.",
+  "longDescription": "OroraTech runs small satellites that sense heat and can spot fires on board, then merges their data with more than 30 other satellite sources. Its web platform shows new hot spots, sends alerts for the areas you choose, and draws the fire edge as it grows. Other parts simulate spread under different winds and fuels, forecast danger days ahead and map burnt land afterwards. Fire services, forestry firms, insurers and carbon projects use it, including the Hellenic Fire Service in Greece, SOPFEU in Quebec and Arauco in Chile. It helps most where no tower or person can see. Small fires between satellite passes can be missed, so it adds to lookouts and emergency calls. The fire commander decides what to do.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It owns heat-sensing satellites and processes their images within a live alert service. An assistant has no satellite feed and cannot tell you that a fire has just started in a remote valley.",
+    "assistantInstead": "For learning how fires spread or writing a fire season plan, an assistant is enough."
+  },
+  "bestFor": "National and regional fire services, forestry companies and land managers covering large remote areas.",
+  "notFor": "Homeowners, or towns that mainly need evacuation messages or street-level warnings.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "agriculture-and-food",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; depends on area covered. Live demo on request. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Pano AI",
+    "Dryad Networks",
+    "NASA FIRMS"
+  ],
+  "useCases": [
+    {
+      "slug": "emergency-response",
+      "fitScore": 88,
+      "bestFor": "Spotting and tracking fires across huge areas with no cameras or roads.",
+      "limitations": "Cloud, satellite timing and fire size limit what is seen, and accuracy figures come from the company.",
+      "implementationNote": "Run it beside the free NASA FIRMS feed for one season and compare first alert times."
+    },
+    {
+      "slug": "climate-risk",
+      "fitScore": 70,
+      "bestFor": "Fire danger forecasts and burnt area records for forests and carbon projects.",
+      "limitations": "Covers wildfire and heat only.",
+      "implementationNote": "Load your land boundaries and past fires so alerts match the places you manage."
+    }
+  ],
+  "evidence": "The EU Copernicus service describes it as an emerging data supplier and confirms contracts for fire monitoring in Greece and Canada. A Hellenic Fire Service colonel vouches for it on its site.",
+  "sources": [
+    "https://ororatech.com/",
+    "https://ororatech.com/testimonials",
+    "https://www.rapidresponse.copernicus.eu/emerging-european-thermal-imaging-firm-enjoys-global-success/",
+    "https://meetingorganizer.copernicus.org/EGU26/EGU26-5334.html",
+    "https://meetingorganizer.copernicus.org/EGU26/EGU26-3365.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

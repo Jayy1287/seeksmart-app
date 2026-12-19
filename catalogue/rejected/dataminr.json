@@ -1,0 +1,8 @@
+{
+  "slug": "dataminr",
+  "name": "Dataminr First Alert",
+  "websiteUrl": "https://www.dataminr.com/",
+  "slice": "public-and-nonprofit",
+  "reason": "Strong alert feed, but The Intercept reported in 2020 and 2025 that police used it to follow protests, and no independent accuracy test was found. AWS lists it at USD 30,000 per user a year. Spectee Pro fills the niche with human checking.",
+  "checkedAt": "2026-12-20"
+}

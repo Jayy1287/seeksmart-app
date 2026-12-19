@@ -1,0 +1,63 @@
+{
+  "slug": "spectee-pro",
+  "name": "Spectee Pro",
+  "vendor": "Spectee",
+  "websiteUrl": "https://spectee.co.jp/",
+  "slice": "public-and-nonprofit",
+  "categorySlug": "public-and-nonprofit",
+  "shortDescription": "Maps fires, floods and accidents in near real time from social posts, weather data and road cameras, with staff checking.",
+  "longDescription": "Spectee Pro gathers social media posts, weather agency data, local government alerts and pictures from about 10,000 road and river cameras in Japan. Its software filters out noise and places each incident on a map, and a verification team checks reports before they go out. Duty officers set the places they care about and get voice, email or phone app alerts when something happens nearby. It can also estimate how far flood water has spread. Prefectures such as Miyazaki and Ishikawa use it, as do Sony and Narita Airport. There are versions for the Philippines and Vietnam. It informs the officer on duty; warnings to the public remain the job of the authorities.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It reads live posts, weather feeds and thousands of road and river cameras around the clock, and people check what the software finds. An assistant cannot watch those feeds or raise an alarm at 3am.",
+    "assistantInstead": "For writing an evacuation plan or summing up a storm that is already in the news, an assistant with web search will do."
+  },
+  "bestFor": "Japanese councils, prefectures and companies with many sites that need to know quickly what has happened and where.",
+  "notFor": "Households, or places outside Asia where the camera and official data links do not exist.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "manufacturing-and-logistics",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia",
+      "southeast-asia"
+    ],
+    "note": "Richest in Japan, where it links to national weather, alert and camera feeds. Versions exist for the Philippines and Vietnam."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Fixed monthly fee; the price list is sent on request. A free trial is offered. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Dataminr",
+    "Google Flood Hub"
+  ],
+  "useCases": [
+    {
+      "slug": "emergency-response",
+      "fitScore": 90,
+      "bestFor": "Seeing where damage is in the first hours, before official reports arrive.",
+      "limitations": "Places with few social media users or cameras show up less, so silence does not mean safety.",
+      "implementationNote": "Register your sites and districts first, then use it in a drill before relying on it in a real event."
+    }
+  ],
+  "evidence": "The Japanese government magazine Kizuna reports over 1,100 contracts since 2020, and the UNDP lists it in its Digital X catalogue with a round-the-clock human checking team.",
+  "sources": [
+    "https://spectee.co.jp/service/specteepro/",
+    "https://spectee.co.jp/feature/",
+    "https://www.japan.go.jp/kizuna/2025/03/next-gen_disaster_tech.html",
+    "https://digitalx.undp.org/SpecteePro_dx3.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

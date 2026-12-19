@@ -1,0 +1,77 @@
+{
+  "slug": "go-vocal",
+  "name": "Go Vocal",
+  "vendor": "Go Vocal",
+  "websiteUrl": "https://www.govocal.com/",
+  "slice": "public-and-nonprofit",
+  "categorySlug": "public-and-nonprofit",
+  "shortDescription": "Runs council consultations online and on paper, then groups thousands of resident comments into themes with sources.",
+  "longDescription": "Go Vocal, once called CitizenLab, gives a council its own website for surveys, idea boards, map comments, votes and shared budgets. Paper forms can be scanned in so that people without internet access still count. Its Sensemaking tool sorts open comments by topic, drafts summaries that link back to the original words, and shows how views differ by age or area. Staff can then build the report and tell residents what happened next. More than 500 public bodies are said to use it, among them Ards and North Down in Northern Ireland and Lambeth in London. A summary can hide a minority view, so officers should read a sample of the raw comments and publish how the analysis was done.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "It hosts the consultation, verifies and moderates contributors, joins online and paper replies, and keeps each theme tied to its comments for the public record. An assistant only sees a file after the event.",
+    "assistantInstead": "If you have one spreadsheet with a few hundred survey comments and no personal data, an assistant can sort them."
+  },
+  "bestFor": "Councils and public bodies that consult residents several times a year on planning, transport or budgets.",
+  "notFor": "A small parish running one survey, or anyone wanting to handle service requests and complaints.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "europe",
+      "uk-ireland",
+      "north-america",
+      "australia-nz"
+    ],
+    "note": "Sales sites cover Europe, the UK and the United States, with partners in Australia and New Zealand."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Essential, Standard and Premium plans by population, with no public figures. Standard analyses only 30 inputs per project; Premium has the full tool. Checked 2026-12-20.",
+  "integrations": [
+    "Power BI",
+    "Esri",
+    "Konveio"
+  ],
+  "alternatives": [
+    "Commonplace",
+    "Zencity",
+    "Pol.is"
+  ],
+  "useCases": [
+    {
+      "slug": "citizen-services",
+      "fitScore": 78,
+      "bestFor": "Hearing from residents on a plan or budget and reporting back quickly.",
+      "limitations": "Covers consultation, not casework, calls or payments.",
+      "implementationNote": "Pick a live consultation, agree the themes by hand on 100 comments, then compare them with the tool."
+    },
+    {
+      "slug": "qualitative-analysis",
+      "fitScore": 70,
+      "bestFor": "Coding open consultation replies when the source of each theme must be shown.",
+      "limitations": "Tied to its own platform and full analysis needs the Premium plan.",
+      "implementationNote": "Keep an officer’s log of corrected themes for audit."
+    }
+  ],
+  "evidence": "It is an approved supplier on the UK government’s G-Cloud 15 and in the Digital Planning Directory, which carries a case of Cambridge City Council analysing replies 50% faster.",
+  "sources": [
+    "https://www.govocal.com/pricing",
+    "https://govocal.com/platform-features/sensemaking",
+    "https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/876502081494544",
+    "https://www.ardsandnorthdown.gov.uk/article/1706/Our-engagement-platform",
+    "https://digitalplanningdirectory.org/providers/go-vocal/"
+  ],
+  "checkedAt": "2026-12-20"
+}

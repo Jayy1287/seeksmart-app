@@ -1,0 +1,75 @@
+{
+  "slug": "dataro",
+  "name": "Dataro",
+  "vendor": "Dataro",
+  "websiteUrl": "https://dataro.io/",
+  "slice": "public-and-nonprofit",
+  "categorySlug": "public-and-nonprofit",
+  "shortDescription": "Scores every donor on a charity’s list for the next gift, appeal or risk of leaving, and updates the scores weekly.",
+  "longDescription": "Dataro connects to a charity’s donor database and trains prediction models on its giving history. Each supporter gets a score for things like replying to a postal appeal, starting a monthly gift or cancelling one. Scores are written back to the donor record weekly, so fundraisers can build a mailing or calling list in the system they already use. It also suggests audience sizes and drafts campaign text, and compares results with other charities. Medium and large charities in Australia, the United Kingdom and North America use it to mail fewer people and raise more. Fundraisers still set contact rules, respect opt-outs and take care with vulnerable donors, and should test the scores against their own selection first.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It trains models on your whole giving history and writes fresh scores into your donor system every week. An assistant can analyse one exported file but will not keep tested predictions running.",
+    "assistantInstead": "For a one-off look at a small donor spreadsheet or a first draft of an appeal letter, an assistant is enough."
+  },
+  "bestFor": "Charities with tens of thousands of donors that run regular postal, phone or monthly giving campaigns.",
+  "notFor": "Small charities with a few hundred donors, or those whose giving records are patchy.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Data can be held in the US, Canada, UK or Australia. The prospect research part covers the US only."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 1250,
+  "pricingNote": "Essentials is USD 15,000 a year (USD 1,250 a month when divided by 12) plus USD 0.10 per active donor; Growth USD 25,000 a year plus 0.12. Yearly contract. Checked 2026-12-20.",
+  "integrations": [
+    "Raiser’s Edge NXT",
+    "Blackbaud CRM",
+    "Salesforce Nonprofit Cloud",
+    "Virtuous CRM",
+    "Mailchimp",
+    "Raisely",
+    "Snowflake"
+  ],
+  "alternatives": [
+    "DonorSearch",
+    "Fundraise Up"
+  ],
+  "useCases": [
+    {
+      "slug": "grants-and-fundraising",
+      "fitScore": 87,
+      "bestFor": "Choosing who to mail, call or thank when the donor list is large.",
+      "limitations": "Costs too much for small charities and only works as well as the records it learns from.",
+      "implementationNote": "Split one appeal between your usual list and the scored list, then compare net income."
+    },
+    {
+      "slug": "predictive-modelling",
+      "fitScore": 68,
+      "bestFor": "Ready-made donor predictions for a charity with no data scientist.",
+      "limitations": "Covers fundraising questions only.",
+      "implementationNote": "Clean up duplicate and deceased records before the first sync."
+    }
+  ],
+  "evidence": "UK Fundraising reported 2020 side-by-side tests: Parkinson’s UK gained 411 extra gifts worth over £15,000 and Prostate Cancer UK 440 worth over £11,000, with less mail sent.",
+  "sources": [
+    "https://dataro.io/",
+    "https://dataro.io/pricing",
+    "https://dataro.io/integrations",
+    "https://fundraising.co.uk/2021/03/05/ai-boosts-charities-direct-mail-campaign-performance/"
+  ],
+  "checkedAt": "2026-12-20"
+}

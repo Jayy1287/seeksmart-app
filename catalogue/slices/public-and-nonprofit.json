@@ -1,0 +1,196 @@
+{
+  "slice": "public-and-nonprofit",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most where a public body or charity has more calls, forms, donors or hazards than staff can watch: answering routine lines, checking applications, ranking donors and spotting fires or floods early. It does not decide a benefit, dispatch an ambulance or replace a funder relationship. Most products need a quote and a pilot, and many results are still reported by the supplier or its customers.",
+  "useCases": [
+    {
+      "slug": "grants-and-fundraising",
+      "outcome": "Time goes to the funders and donors most likely to say yes, deadlines are met and fewer letters are wasted.",
+      "painPoints": [
+        "Hours are lost reading about grants the group cannot get",
+        "The same donors are mailed every time and others are forgotten",
+        "Funder reports are pieced together from paper registers at the last minute"
+      ],
+      "requiredInputs": [
+        "A short description of each project, area and budget",
+        "Past applications, awards and funder reports",
+        "Donor and gift records with consent and opt-outs up to date"
+      ],
+      "successMetrics": [
+        "Share of applications funded",
+        "Net income per appeal after costs",
+        "Staff hours per application or report"
+      ],
+      "implementationSteps": [
+        "Decide whether grants, regular donors or your website is the weakest point",
+        "Try one tool on one real project or appeal",
+        "Compare the result with your usual method",
+        "Have a fundraiser check every claim, figure and ask before it goes out"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-3 months",
+      "asks": [
+        "We run a food bank and need money but do not know who to ask",
+        "I spend every weekend looking for grants we can apply for",
+        "We missed another funding deadline",
+        "Which of our supporters should we write to this Christmas",
+        "People open our donate page and then leave without giving",
+        "Our monthly givers keep cancelling and we only notice afterwards",
+        "The funder wants a report and all I have is a box of sign-in sheets",
+        "How do small charities find grants without paying a consultant"
+      ]
+    },
+    {
+      "slug": "citizen-services",
+      "outcome": "People get a clear answer or a finished application sooner, and staff spend their time on the hard cases.",
+      "painPoints": [
+        "The phones ring all day with the same few questions",
+        "Forms arrive incomplete and go back and forth",
+        "People miss help they are entitled to because the rules are confusing"
+      ],
+      "requiredInputs": [
+        "Current, correct web pages, rules and forms",
+        "A list of the commonest requests and who handles each",
+        "A privacy assessment and a way to reach a person"
+      ],
+      "successMetrics": [
+        "Share of requests settled first time",
+        "Applications complete on first submission",
+        "Waiting time, split by people who use and avoid digital channels"
+      ],
+      "implementationSteps": [
+        "Count why people call or write for two weeks",
+        "Fix the pages and forms behind the top five reasons",
+        "Pilot on one service with an easy way to reach staff",
+        "Check wrong answers and complaints every week before adding more"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-4 months",
+      "asks": [
+        "The town hall phone never stops and there are only two of us",
+        "I have been on hold with the council for an hour",
+        "Do I need permission to build a fence",
+        "My mother does not know which government schemes she can get",
+        "People send in forms with half the papers missing",
+        "We asked residents what they think and got three thousand replies to read",
+        "Every department has its own number and people get lost",
+        "We need to answer people who do not speak our language"
+      ]
+    },
+    {
+      "slug": "emergency-response",
+      "outcome": "Control rooms learn of an incident sooner, see where it is worst and keep staff free for urgent calls.",
+      "painPoints": [
+        "Dispatchers are tied up with noise and parking calls",
+        "In the first hours nobody knows which areas are hit",
+        "Fires or floods in remote places are reported too late"
+      ],
+      "requiredInputs": [
+        "Agreed procedures and a named duty officer",
+        "Map layers of homes, roads and vital sites",
+        "Access to call, gauge, camera or alert feeds"
+      ],
+      "successMetrics": [
+        "Minutes from start of incident to confirmed alert",
+        "Urgent call answering time",
+        "False alerts and missed events per season"
+      ],
+      "implementationSteps": [
+        "Choose one hazard or one call type",
+        "Run the tool beside present methods through a drill or a season",
+        "Record false and missed alerts and who acted on them",
+        "Write it into procedures with a fallback for when it fails"
+      ],
+      "effortLevel": "HIGH",
+      "riskLevel": "HIGH",
+      "timeToValue": "3-9 months",
+      "asks": [
+        "Our 911 operators are worn out answering calls about barking dogs",
+        "The river comes up fast and we never know which streets to clear",
+        "A fire started in the hills and nobody saw it until morning",
+        "The caller does not speak English and I need to know where they are",
+        "After the earthquake we had no idea which roads were open",
+        "How can a small town know a storm is about to flood the school",
+        "We are short of dispatchers and people wait too long",
+        "Is there something that watches for forest fires at night"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "public-free-dispatchers-from-routine-calls",
+      "name": "Free dispatchers from routine calls",
+      "description": "Let a voice agent take the non-emergency line and pass anything urgent straight to a person.",
+      "painPoint": "Understaffed emergency centres spend much of the day on parking, noise and lost property.",
+      "expectedBenefit": "Shorter waits for routine callers and more dispatcher time for emergencies.",
+      "startingPoint": "Review a month of non-emergency calls, pick three simple types and test transfers to a person repeatedly before launch.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-4 months",
+      "successMetrics": [
+        "Non-emergency waiting time",
+        "Urgent callers transferred correctly",
+        "Dispatcher overtime hours"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "public-sector"
+      ],
+      "useCases": [
+        "emergency-response",
+        "phone-answering"
+      ]
+    },
+    {
+      "slug": "public-raise-more-from-existing-donors",
+      "name": "Raise more from the donors you already have",
+      "description": "Rank supporters by how likely they are to give or leave, then test a smaller and better chosen mailing.",
+      "painPoint": "Charities pay to write to people who will not reply and overlook others who would.",
+      "expectedBenefit": "Higher net income from each appeal with fewer letters printed and posted.",
+      "startingPoint": "Clean your donor records, then split the next appeal between your usual list and a scored list.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 months",
+      "successMetrics": [
+        "Net income per letter",
+        "Response rate",
+        "Monthly donors kept"
+      ],
+      "businessFunction": "marketing",
+      "industries": [
+        "nonprofits"
+      ],
+      "useCases": [
+        "grants-and-fundraising",
+        "predictive-modelling"
+      ]
+    },
+    {
+      "slug": "public-get-complete-applications-first-time",
+      "name": "Get complete applications first time",
+      "description": "Answer rule questions and check forms for missing papers before they reach a case officer.",
+      "painPoint": "Incomplete permit and benefit forms go back and forth while the person waits.",
+      "expectedBenefit": "Fewer returned forms, faster decisions and fewer repeat calls.",
+      "startingPoint": "Choose one form with a high return rate, list the five commonest faults and pilot checks on those.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "3-6 months",
+      "successMetrics": [
+        "Share complete on first submission",
+        "Days from submission to decision"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "public-sector",
+        "nonprofits"
+      ],
+      "useCases": [
+        "citizen-services",
+        "idp-forms-and-records"
+      ]
+    }
+  ],
+  "gaps": "No grant finder for Africa, Asia or Latin America was confirmed. Benefits casework tools for social workers are mostly consultancy projects or pilots. Brazilian city services on WhatsApp are lively, but the one checked was built by the city. Independent tests of alert accuracy, call handling and grant matching are rare. Several review and news sites refused automated reading. Funder Map, a free UK funder finder, is useful but uses no AI."
+}

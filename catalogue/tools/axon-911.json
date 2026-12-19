@@ -1,0 +1,68 @@
+{
+  "slug": "axon-911",
+  "name": "Axon 911",
+  "vendor": "Axon",
+  "websiteUrl": "https://www.prepared911.com/",
+  "slice": "public-and-nonprofit",
+  "categorySlug": "public-and-nonprofit",
+  "shortDescription": "Call platform for 911 centres that translates and transcribes live calls, takes video and answers non-emergency lines.",
+  "longDescription": "Axon 911 joins two products Axon bought: Carbyne, which carries emergency calls, and Prepared, which helps the person answering them. During a call it writes a live transcript, pulls out the address and key details, and translates both ways so a call-taker need not wait for an interpreter. Callers can send photos or live video. Other parts watch radio channels, review every call for quality and training, and handle non-emergency calls by voice agent. Incident details can pass on to Axon’s drone, evidence and records systems. It is meant for a whole dispatch centre and not a single desk. Call-takers still make every dispatch decision and should confirm translated addresses and injuries.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems",
+      "specialised-model"
+    ],
+    "why": "It works inside a live emergency call, translating, transcribing and bringing in the caller’s video while the dispatcher is still talking. An assistant cannot join a 911 call or feed the dispatch record.",
+    "assistantInstead": "For translating a leaflet or writing a training scenario for new call-takers, an assistant is enough."
+  },
+  "bestFor": "911 centres with many non-English callers, or those replacing old call equipment and wanting one supplier.",
+  "notFor": "Small agencies that only need a non-emergency line covered, or that want to avoid relying on one police technology supplier.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Sold mainly to United States 911 centres. Axon says some customers are in other countries."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; no prices published. Checked 2026-12-20.",
+  "integrations": [
+    "Axon records, evidence and drone systems"
+  ],
+  "alternatives": [
+    "Aurelian",
+    "Hyper"
+  ],
+  "useCases": [
+    {
+      "slug": "emergency-response",
+      "fitScore": 87,
+      "bestFor": "Helping call-takers understand callers in other languages and capture details faster.",
+      "limitations": "Best value comes from buying more of Axon’s range, and speed claims are the company’s own.",
+      "implementationNote": "Trial translation and transcription with bilingual staff listening in before changing call procedures."
+    },
+    {
+      "slug": "live-interpretation",
+      "fitScore": 70,
+      "bestFor": "Two-way translation during an emergency call without waiting for an interpreter.",
+      "limitations": "Only for emergency centres, and mistakes in an address or symptom can be serious.",
+      "implementationNote": "Keep a human interpreter line open and check a sample of translated calls every week."
+    }
+  ],
+  "evidence": "Officer.com reports Fort Worth using it for thousands of non-emergency calls a month and Baltimore relying on its translator. The Daily Camera reported Boulder’s launch in October 2026.",
+  "sources": [
+    "https://www.prepared911.com/",
+    "https://www.officer.com/command-hq/technology/communications/dispatch-technology/article/55391314/reimagining-911",
+    "https://www.govtech.com/artificial-intelligence/ai-will-answer-non-emergency-calls-in-boulder-colo"
+  ],
+  "checkedAt": "2026-12-20"
+}

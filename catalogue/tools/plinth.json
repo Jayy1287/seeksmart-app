@@ -1,0 +1,69 @@
+{
+  "slug": "plinth",
+  "name": "Plinth",
+  "vendor": "Time to Spare",
+  "websiteUrl": "https://www.plinth.org.uk/",
+  "slice": "public-and-nonprofit",
+  "categorySlug": "public-and-nonprofit",
+  "shortDescription": "Runs grants, bookings and case notes for UK charities, funders and councils, with funder reports drafted from records.",
+  "longDescription": "Plinth is a shared system for British charities and the bodies that fund them. A charity can track grant applications, check its eligibility against funder data, record sessions and bookings, and have case notes written up from a recorded conversation. Funder reports are then drafted from those registers. Funders use it to screen applications, check charity registers and documents, draft scorecards with the evidence linked, and follow payments and results. Councils use it for family hubs, holiday activity schemes and hardship payments. Because notes can contain sensitive details about families, staff need consent before recording and must correct each note. Grant officers should read the application itself and not only the drafted score.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "proprietary-data"
+    ],
+    "why": "It holds the live registers, cases, applications and payments, so reports and checks come from real records with sources attached. An assistant would need everything pasted in afresh and keeps no case history.",
+    "assistantInstead": "For polishing one funding bid or summarising a single meeting, an assistant is enough."
+  },
+  "bestFor": "UK community charities, grant-making trusts and councils that fund or run local programmes.",
+  "notFor": "Organisations outside the UK, or a charity that only needs a simple donor mailing list.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "nonprofits",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "uk-ireland"
+    ],
+    "note": "Built around UK registers, Gift Aid and council programmes. A separate US product covers foundation data."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 40,
+  "pricingNote": "Funding tracker is free. Fundraising plan £30 per user a month before VAT, about USD 40; Intelligence £100. Council programmes from £20,000 a year. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Beacon",
+    "Salesforce Nonprofit Cloud",
+    "Magic Notes"
+  ],
+  "useCases": [
+    {
+      "slug": "grants-and-fundraising",
+      "fitScore": 84,
+      "bestFor": "Tracking funding bids and reporting back to funders from the same records.",
+      "limitations": "Advanced prospecting needs the dearest plan, and the free plan caps funder research each month.",
+      "implementationNote": "Start on the free tracker with this year’s deadlines before moving case records in."
+    },
+    {
+      "slug": "citizen-services",
+      "fitScore": 76,
+      "bestFor": "Council family hubs and hardship funds run with local charity partners.",
+      "limitations": "A programme tool, not a general council contact centre.",
+      "implementationNote": "Agree who may see family data and complete a data protection assessment first."
+    }
+  ],
+  "evidence": "Vendor sources only: named customers include Westminster City Council’s family hubs, Steve Morgan Foundation and Point North Community Foundation, each with a published case study. No measured results found.",
+  "sources": [
+    "https://www.plinth.org.uk/",
+    "https://www.plinth.org.uk/pricing",
+    "https://www.plinth.org.uk/customers",
+    "https://www.plinth.org.uk/about/case-studies/steve-morgan-foundation"
+  ],
+  "checkedAt": "2026-12-20"
+}

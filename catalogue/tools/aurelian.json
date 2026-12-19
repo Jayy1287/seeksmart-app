@@ -1,0 +1,67 @@
+{
+  "slug": "aurelian",
+  "name": "Aurelian",
+  "vendor": "Aurelian",
+  "websiteUrl": "https://www.aurelian.com/",
+  "slice": "public-and-nonprofit",
+  "categorySlug": "public-and-nonprofit",
+  "shortDescription": "Answers the non-emergency line at 911 centres, takes the report and passes real emergencies to a dispatcher at once.",
+  "longDescription": "Aurelian runs a voice agent called AVA for emergency call centres. It picks up the non-emergency number, asks what happened, takes details of things like a noise complaint or stolen wallet, then files a report, texts information or routes the caller to the right office. It listens for signs of a real emergency and hands those calls to a person, and callers can ask for a human at any time. Newer modules give dispatchers prompts during 911 calls, follow radio traffic, score calls and help with training. It sits beside the phone and dispatch systems a centre already has and follows its procedures. Dispatch managers stay responsible for how calls are handled and should review transfers regularly.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It answers a live public phone line at any hour, follows the dispatch centre’s own procedures and transfers urgent callers to a person. An assistant has no phone line and no link to dispatch.",
+    "assistantInstead": "For drafting call scripts, training notes or a public notice about the non-emergency number, an assistant is enough."
+  },
+  "bestFor": "911 centres short of staff where most calls are about parking, noise, lost property or general questions.",
+  "notFor": "Centres that want to automate emergency calls themselves, or police forces outside the United States.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Built around United States 911 centres and their procedures; customers found are all American."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; no prices published. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Axon 911",
+    "Hyper"
+  ],
+  "useCases": [
+    {
+      "slug": "emergency-response",
+      "fitScore": 88,
+      "bestFor": "Clearing the non-emergency queue so dispatchers can stay on urgent calls.",
+      "limitations": "Serves calls, not field coordination, and published savings come mostly from the company and its customers.",
+      "implementationNote": "Start with a few call types, test emergency transfers hard, and tell the public before switching it on."
+    },
+    {
+      "slug": "phone-answering",
+      "fitScore": 74,
+      "bestFor": "Round-the-clock answering for a police or county non-emergency number.",
+      "limitations": "Not sold for ordinary offices or shops.",
+      "implementationNote": "List your twenty commonest reasons for calling and decide which ones must always reach a person."
+    }
+  ],
+  "evidence": "Police1 reported in December 2025 that La Crosse County, Wisconsin had handled more than 40,000 calls with it. TechCrunch named Chattanooga, Kalamazoo and Snohomish County as users.",
+  "sources": [
+    "https://www.aurelian.com/",
+    "https://www.aurelian.com/customers",
+    "https://www.police1.com/911-and-dispatch/wis-counties-turn-to-ai-to-manage-non-emergency-police-calls",
+    "https://techcrunch.com/2025/08/27/911-centers-are-so-understaffed-theyre-turning-to-ai-to-answer-calls"
+  ],
+  "checkedAt": "2026-12-20"
+}
