@@ -1,0 +1,76 @@
+{
+  "slug": "happyrobot",
+  "name": "HappyRobot",
+  "vendor": "HappyRobot",
+  "websiteUrl": "https://www.happyrobot.ai/",
+  "slice": "logistics",
+  "categorySlug": "logistics-and-supply-chain",
+  "shortDescription": "Voice, email and text agents that handle freight calls: carrier offers, check calls, bookings and collections.",
+  "longDescription": "HappyRobot runs agents that answer and place phone calls, emails and messages for freight brokers, carriers and forwarders. A typical job is a carrier ringing about a posted load: the agent checks the caller, gives the details, discusses a rate within set limits and writes the result into the company's systems. Others chase drivers for arrival times, handle cargo release questions or follow up unpaid invoices. Firms usually start with one or two tasks and add more. Customers include DHL, Uber Freight, Kuehne+Nagel and CMA CGM. It now sells to utilities, airlines and insurers too. Staff should review call audits and keep exceptions that need judgement.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It holds live phone conversations with drivers and carriers at any hour, checks them against load data and updates the job record. An assistant cannot answer a company's phone lines or carry a task through several calls.",
+    "assistantInstead": "If you only want a script for calling carriers, or help wording a rate email, ChatGPT or Claude is enough."
+  },
+  "bestFor": "Freight brokers, forwarders and large carriers with hundreds of routine calls a day and an existing transport system.",
+  "notFor": "Small hauliers with a few calls a day, or teams without someone to define call rules and check recordings.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "energy-and-utilities",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No published price; sold by demo and quote. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Vooma",
+    "Augment",
+    "Descartes MacroPoint OpsForce"
+  ],
+  "useCases": [
+    {
+      "slug": "freight-and-customs",
+      "fitScore": 86,
+      "bestFor": "Carrier sales calls, check calls and booking questions at scale",
+      "limitations": "Covers communication, not customs filing or rate data",
+      "implementationNote": "Scope one call type, set rate limits and escalation rules, and listen to a sample daily for the first month"
+    },
+    {
+      "slug": "phone-answering",
+      "fitScore": 78,
+      "bestFor": "High call volumes tied to loads, orders or accounts",
+      "limitations": "Built for enterprises; too heavy for a small office",
+      "implementationNote": "Connect the order or load system before launch so answers are accurate"
+    },
+    {
+      "slug": "supply-chain-visibility",
+      "fitScore": 66,
+      "bestFor": "Filling tracking gaps by phoning drivers who do not share location",
+      "limitations": "Supplements a tracking platform, does not replace one",
+      "implementationNote": "Trigger calls only for loads with no recent position"
+    }
+  ],
+  "evidence": "FreightWaves reported in August 2026 a $150 million Series C and agents running at more than 150 enterprise customers, with five to ten uses live at Austria's WALTER GROUP.",
+  "sources": [
+    "https://www.happyrobot.ai/",
+    "https://www.happyrobot.ai/customers",
+    "https://www.freightwaves.com/news/happyrobot-series-c-freighttech-unicorn"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,199 @@
+{
+  "slice": "logistics",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most where there is a hard calculation or a live feed: ordering hundreds of stops, forecasting when a container will land, matching shipment papers to a customs entry, or seeing what is really on a warehouse shelf. Agents that phone drivers and carriers are now in real use at large freight firms. It helps much less for a business with one van or a few shipments a year, and a qualified person still has to answer for every customs declaration.",
+  "useCases": [
+    {
+      "slug": "route-optimisation",
+      "outcome": "Each driver gets a workable round every morning, with less mileage, and customers know when to expect them.",
+      "painPoints": [
+        "One person plans every round from memory and nobody can cover for them",
+        "Vans cross each other's areas and come back late or half empty",
+        "Customers ring all day asking where their delivery is"
+      ],
+      "requiredInputs": [
+        "Delivery addresses with time windows and time needed at each stop",
+        "Vehicle sizes, driver shifts and depot locations",
+        "A few weeks of past routes to compare against"
+      ],
+      "successMetrics": [
+        "Miles or kilometres per delivery",
+        "Share of deliveries made inside the promised window",
+        "Planning time per day"
+      ],
+      "implementationSteps": [
+        "Clean addresses and write down the rules your planner keeps in their head",
+        "Replan a past week and compare with what happened",
+        "Run one depot or team live with driver feedback",
+        "Add customer messages and roll out to the rest"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "my drivers keep zigzagging across town and wasting fuel",
+        "what order should I do my deliveries in",
+        "I spend two hours every morning working out who goes where",
+        "customers keep ringing to ask when their order will turn up",
+        "our van planner is retiring and it is all in his head",
+        "how many vans do I actually need for these drops",
+        "a driver called in sick and I have to redo all the rounds",
+        "we deliver veg boxes to 80 houses and it takes forever"
+      ]
+    },
+    {
+      "slug": "freight-and-customs",
+      "outcome": "Shipments are quoted, booked and cleared with less retyping, fewer wrong codes and no surprise duty bills.",
+      "painPoints": [
+        "Staff copy the same invoice details into several systems",
+        "Goods sit at the border because a code or document is wrong",
+        "Carriers and drivers phone all day with the same questions"
+      ],
+      "requiredInputs": [
+        "Invoices, packing lists and waybills from real past shipments",
+        "Product list with materials, origin and any existing tariff codes",
+        "Access to the transport or customs software you already use"
+      ],
+      "successMetrics": [
+        "Minutes of staff time per declaration or booking",
+        "Share of entries corrected or queried by customs",
+        "Quote reply time"
+      ],
+      "implementationSteps": [
+        "Pick one job, such as import entries or carrier calls",
+        "Test on past shipments and have a qualified declarant score the results",
+        "Connect it to your customs or transport system with human sign-off",
+        "Review errors weekly before allowing more to run unattended"
+      ],
+      "effortLevel": "HIGH",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-3 months",
+      "asks": [
+        "my parcel is stuck in customs and they want a code I do not have",
+        "customers abroad refuse the package because of extra charges",
+        "what number do I put on the customs form for handmade candles",
+        "we type the same invoice into three different systems",
+        "how do I find the cheapest way to fly a pallet to Dubai",
+        "the phone never stops with truckers asking about loads",
+        "I am scared of getting a fine for putting the wrong thing on an import form",
+        "the new tariffs mean I do not know what my stock will cost me"
+      ]
+    },
+    {
+      "slug": "supply-chain-visibility",
+      "outcome": "You hear about late or missing goods early enough to act, and the stock record matches the shelf.",
+      "painPoints": [
+        "You learn a shipment is late when it does not arrive",
+        "Pallets go missing inside your own warehouse",
+        "Storage and late-return charges pile up at the port"
+      ],
+      "requiredInputs": [
+        "Container, booking or load numbers and a list of carriers",
+        "Stock records and a warehouse location list",
+        "Agreed contacts and rules for what happens when something is late"
+      ],
+      "successMetrics": [
+        "Days of warning before a late arrival",
+        "Stock record accuracy",
+        "Port storage and late-return charges per month"
+      ],
+      "implementationSteps": [
+        "Choose the problem first: goods in transit or stock in the building",
+        "Compare forecasts or counts with what really happened on past data",
+        "Go live on your busiest lanes or one building",
+        "Set who acts on each alert, then widen coverage"
+      ],
+      "effortLevel": "HIGH",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-4 months",
+      "asks": [
+        "where is my container and when will it really get here",
+        "the ship is late and nobody told us",
+        "the computer says we have twelve but the shelf is empty",
+        "we shut the warehouse for two days just to count everything",
+        "I keep getting charged by the port for leaving boxes there",
+        "how do I know if my order will arrive before Christmas",
+        "we lose pallets in our own building",
+        "I ring five haulage firms every morning to find out where the lorries are"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "plan-delivery-rounds-in-minutes",
+      "name": "Plan delivery rounds in minutes",
+      "description": "Let a route planner build each day's rounds from your order list, then send them to drivers' phones and arrival times to customers.",
+      "painPoint": "One person spends hours every morning sorting drops by hand, and nobody else can do it.",
+      "expectedBenefit": "Shorter planning time, fewer miles and fewer calls asking where an order is.",
+      "startingPoint": "Take last week's orders, run them through a planner with a free plan or trial, and compare mileage with what the vans did.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Planning time per day",
+        "Miles per delivery",
+        "Deliveries inside the promised window"
+      ],
+      "businessFunction": "production-and-field",
+      "industries": [
+        "manufacturing-and-logistics",
+        "retail-and-hospitality",
+        "ecommerce",
+        "agriculture-and-food"
+      ],
+      "useCases": [
+        "route-optimisation"
+      ]
+    },
+    {
+      "slug": "stop-retyping-shipment-papers",
+      "name": "Stop retyping shipment papers",
+      "description": "Have software read invoices and packing lists, suggest tariff codes and fill the customs entry, with a qualified person approving it.",
+      "painPoint": "Skilled customs staff spend the day copying line items and still find mistakes at the border.",
+      "expectedBenefit": "More shipments handled by the same team and fewer customs queries.",
+      "startingPoint": "Collect fifty past shipments with their final declarations and test how many lines the tool gets right.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-3 months",
+      "successMetrics": [
+        "Minutes per declaration",
+        "Share of lines corrected by the declarant",
+        "Customs queries per hundred entries"
+      ],
+      "businessFunction": "production-and-field",
+      "industries": [
+        "manufacturing-and-logistics",
+        "ecommerce"
+      ],
+      "useCases": [
+        "freight-and-customs",
+        "idp-forms-and-records"
+      ]
+    },
+    {
+      "slug": "spot-late-shipments-early",
+      "name": "Spot late shipments before customers do",
+      "description": "Feed container or load numbers into a tracking service that forecasts arrival and warns you when the date slips.",
+      "painPoint": "Delays come to light only when goods fail to turn up, too late to reroute or warn anyone.",
+      "expectedBenefit": "Time to reorder, rebook or warn customers, and lower port storage charges.",
+      "startingPoint": "List your ten most important shipments this month and compare the forecast with the carrier's date and the real arrival.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "4-8 weeks",
+      "successMetrics": [
+        "Days of warning before a late arrival",
+        "Port charges per month"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "manufacturing-and-logistics",
+        "retail-and-hospitality",
+        "agriculture-and-food"
+      ],
+      "useCases": [
+        "supply-chain-visibility"
+      ]
+    }
+  ],
+  "gaps": "No African, Middle Eastern or Indian-market tool was researched in depth, though Locus has Indian roots. Independent accuracy tests for arrival forecasts and tariff classification were not found; most figures come from vendors. We found no low-cost container tracker or customs tool with published prices that we could verify. Public transport planning, freight rate benchmarks (Xeneta), vessel intelligence (Windward) and European road visibility (Shippeo, site unreadable) were noted but not assessed."
+}

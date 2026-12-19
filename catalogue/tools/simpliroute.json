@@ -1,0 +1,69 @@
+{
+  "slug": "simpliroute",
+  "name": "SimpliRoute",
+  "vendor": "SimpliRoute",
+  "websiteUrl": "https://simpliroute.com/",
+  "slice": "logistics",
+  "categorySlug": "logistics-and-supply-chain",
+  "shortDescription": "Route planning and delivery tracking for Latin American fleets, with an agent that chases failed deliveries.",
+  "longDescription": "SimpliRoute is a Chilean route planner used by distributors, retailers and delivery fleets across Latin America. It builds daily routes, sends them to drivers and tracks visits. Its newer product, ADA, watches events during the day such as delays, detours, failed visits or a driver who does not answer. It then follows the company's own rules: calling the customer, contacting the driver, arranging another attempt or passing the case to a supervisor. ADA can also sit on top of another routing system. A third product, ForceField, balances territories for field sales teams. Buyers are mostly operations managers at consumer goods, retail and logistics firms.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It solves the daily routing problem and then reacts to live events by phoning customers or drivers and rescheduling, under the company's rules. An assistant has no live view of the fleet and cannot act on it all day.",
+    "assistantInstead": "If you only need to write messages to customers about a late order, or order a handful of stops, ChatGPT is enough."
+  },
+  "bestFor": "Distributors and retailers in Chile, Mexico, Peru, Colombia, Brazil, Argentina or Uruguay that want local-language support.",
+  "notFor": "Very small businesses that want to see a price and sign up online, or fleets outside the Americas.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "retail-and-hospitality",
+    "agriculture-and-food",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america"
+    ],
+    "note": "Operates in Chile, Mexico, Brazil, Peru, Colombia, Argentina and Uruguay; a US launch has been announced."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price on the site; sales conversation needed. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Locus",
+    "Routific",
+    "DispatchTrack"
+  ],
+  "useCases": [
+    {
+      "slug": "route-optimisation",
+      "fitScore": 84,
+      "bestFor": "Daily distribution rounds and failed-delivery handling in Latin America",
+      "limitations": "Pricing is hidden and most published results come from the company",
+      "implementationNote": "Write down your rules for late, refused and missed deliveries first, since the agent acts on them"
+    },
+    {
+      "slug": "latin-america-business",
+      "fitScore": 74,
+      "bestFor": "Consumer goods and retail distribution teams working in Spanish or Portuguese",
+      "limitations": "Covers delivery and field sales routing only, not wider operations",
+      "implementationNote": "Pilot in one city, then add the ADA agent once routes are stable"
+    }
+  ],
+  "evidence": "Ecosistema Startup reported in August 2026 that one ADA deployment cut operating losses by 76% in three months and lists seven countries of operation; the figures came from the company.",
+  "sources": [
+    "https://simpliroute.com/",
+    "https://ecosistemastartup.com/simpliroute-reduce-un-76-merma-operativa-con-ia-autonoma-en-latam/"
+  ],
+  "checkedAt": "2026-12-20"
+}

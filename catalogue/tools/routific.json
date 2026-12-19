@@ -1,0 +1,68 @@
+{
+  "slug": "routific",
+  "name": "Routific",
+  "vendor": "Routific",
+  "websiteUrl": "https://www.routific.com/",
+  "slice": "logistics",
+  "categorySlug": "logistics-and-supply-chain",
+  "shortDescription": "Plans delivery routes for small fleets, sends them to a driver app and gives customers live arrival times.",
+  "longDescription": "Routific takes a day's delivery orders from a spreadsheet, Shopify or an API and builds routes that respect time windows, vehicle capacities and driver shifts. A dispatcher can drag stops between routes, draw a preferred path for the engine to follow, then send the plan to the drivers' phones. Drivers get turn-by-turn navigation and record photos, signatures or barcode scans at the door. Customers receive an arrival window and a tracking link. It is used mainly by food and meal-prep firms, florists, farms and local couriers. Pricing is by order volume, so adding part-time drivers costs nothing extra.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "A vehicle routing engine works out which van takes which stop and in what order under time, load and shift limits, then pushes it to drivers and tracks them live. An assistant cannot reliably solve that arithmetic or follow the vans.",
+    "assistantInstead": "If one van makes ten or so stops a day with no fixed time windows, Google Maps or asking ChatGPT for a sensible order is enough."
+  },
+  "bestFor": "Local food, flower, farm and courier businesses with a few to a few dozen vans that want published pricing and a quick start.",
+  "notFor": "Long-haul trucking, engineers with skill-based appointments, or large networks that mix their own fleet with outside carriers.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "ecommerce",
+    "agriculture-and-food",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 150,
+  "pricingNote": "Free up to 100 orders a month, then a flat $150 a month up to 1,000 orders, with per-order rates falling from 15 cents above that. Text messages cost extra. Checked 2026-12-20.",
+  "integrations": [
+    "Shopify",
+    "Zapier",
+    "Google Maps",
+    "Waze",
+    "API and webhooks",
+    "MCP server"
+  ],
+  "alternatives": [
+    "OptimoRoute",
+    "Onfleet",
+    "Spoke Dispatch"
+  ],
+  "useCases": [
+    {
+      "slug": "route-optimisation",
+      "fitScore": 90,
+      "bestFor": "Planning daily multi-stop delivery rounds for a small or growing fleet",
+      "limitations": "Built for same-day local rounds; not for multi-day trips or tendering to carriers",
+      "implementationNote": "Import one past day's orders, compare the routes with what drivers actually did, then run one depot live"
+    }
+  ],
+  "evidence": "Vendor sources only: pricing is fully published, named food and event customers describe daily use, and the vendor cites benchmark work with MIT that we did not verify.",
+  "sources": [
+    "https://www.routific.com/",
+    "https://www.routific.com/pricing"
+  ],
+  "checkedAt": "2026-12-20"
+}

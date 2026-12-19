@@ -1,0 +1,73 @@
+{
+  "slug": "cargoai",
+  "name": "CargoAi",
+  "vendor": "CargoAi",
+  "websiteUrl": "https://www.cargoai.co/",
+  "slice": "logistics",
+  "categorySlug": "logistics-and-supply-chain",
+  "shortDescription": "Air cargo marketplace where forwarders compare live airline rates, book space and track shipments, with a quoting agent.",
+  "longDescription": "CargoAi's CargoMART lets freight forwarders search live airline capacity and rates, book directly with more than 115 airlines and ask for spot rates from several hundred. Paid plans add shipment tracking alerts, electronic air waybills, a store for contract rates, market data and shipper quotes. An agent reads quote requests from email or WhatsApp and drafts the reply using real rates. Airlines and sales agents use a version that answers their cargo mailbox. It also offers an API and a connector so other software, including AI assistants, can use its rates. Users are mainly air freight desks at small and mid-sized forwarders worldwide.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It has live airline capacity, rates and booking links, and can place the booking and transmit the air waybill. An assistant has no access to airline cargo inventory unless it is connected to a service like this.",
+    "assistantInstead": "For general questions on air freight rules, packaging or which documents you need, ask ChatGPT or Claude and check with your forwarder."
+  },
+  "bestFor": "Small and mid-sized freight forwarders that book air cargo and want a free start with published prices.",
+  "notFor": "Shippers wanting to send a parcel, or forwarders that only move ocean or road freight.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 169,
+  "pricingNote": "Free plan for searching and booking; Pro is $169, Premium $249 and the top plan $349 a month, all billed annually, with the rate covering the first branch per country. Checked 2026-12-20.",
+  "integrations": [
+    "API",
+    "MCP connector",
+    "Transport systems via CargoBridge",
+    "Email plugin",
+    "WhatsApp"
+  ],
+  "alternatives": [
+    "WebCargo",
+    "cargo.one",
+    "Freightos"
+  ],
+  "useCases": [
+    {
+      "slug": "freight-and-customs",
+      "fitScore": 87,
+      "bestFor": "Quoting and booking air freight across many airlines",
+      "limitations": "Air only; unlimited search, tracking and waybill transmission need a paid plan",
+      "implementationNote": "Run one week's air quotes beside your usual airline portals, then load your contract rates"
+    },
+    {
+      "slug": "supply-chain-visibility",
+      "fitScore": 62,
+      "bestFor": "Tracking air shipments and milestone alerts",
+      "limitations": "Air freight only, with no road or ocean tracking",
+      "implementationNote": "Turn on alerts for time-critical lanes first"
+    }
+  ],
+  "evidence": "Air Cargo Week reported in October 2026 that its agent had read 446,000 shipment requests in two years; the count comes from CargoAi's own production systems.",
+  "sources": [
+    "https://www.cargoai.co/",
+    "https://www.cargoai.co/pricing",
+    "https://aircargoweek.com/70-percent-of-email-enquiries-for-airlines-and-forwarders-of-cargoais-customer-base-handled-by-ai-agent/"
+  ],
+  "checkedAt": "2026-12-20"
+}

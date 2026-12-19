@@ -1,0 +1,72 @@
+{
+  "slug": "project44",
+  "name": "project44",
+  "vendor": "project44",
+  "websiteUrl": "https://www.project44.com/",
+  "slice": "logistics",
+  "categorySlug": "logistics-and-supply-chain",
+  "shortDescription": "Tracks shipments by road, sea, rail and air in one place, predicts arrivals and sends agents to chase carriers.",
+  "longDescription": "project44 connects shippers and logistics firms to a large network of carriers and shows where freight is across truckload, parcel, ocean, rail and air. It predicts arrival times, flags late loads, warns of port storage costs and includes yard and transport management modules. Its agents contact carriers when a location or arrival time is missing, resolve simple exceptions and run freight buying rounds, with limits set by the customer. Mo, its analyst feature, answers questions from the customer's own shipment data. Buyers are mainly manufacturers, retailers, food companies and third-party logistics providers with thousands of loads a month.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "Its value is the live connection to carriers' trucks, vessels and systems, and the history used to forecast arrivals. An assistant has none of that feed and cannot chase hundreds of carriers each day.",
+    "assistantInstead": "If you need one carrier's delay explained or a late-delivery email drafted, ChatGPT or Claude is enough."
+  },
+  "bestFor": "Large shippers and logistics firms moving freight by several modes across North America and Europe.",
+  "notFor": "Small businesses sending parcels, or firms whose carriers cannot or will not share tracking data.",
+  "audience": [
+    "enterprise",
+    "mid-market"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "retail-and-hospitality",
+    "automotive-and-mobility",
+    "agriculture-and-food",
+    "pharmaceutical-and-life-sciences"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; quote after a sales conversation. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "FourKites",
+    "Shippeo",
+    "Portcast",
+    "Descartes MacroPoint"
+  ],
+  "useCases": [
+    {
+      "slug": "supply-chain-visibility",
+      "fitScore": 91,
+      "bestFor": "Tracking and arrival forecasts across all transport modes",
+      "limitations": "Costly and slow to set up; quality depends on carriers connecting",
+      "implementationNote": "Connect your twenty busiest carriers first and measure the share of loads with live tracking"
+    },
+    {
+      "slug": "freight-and-customs",
+      "fitScore": 70,
+      "bestFor": "Rates, booking and freight buying with tracking in one system",
+      "limitations": "Does not prepare customs declarations",
+      "implementationNote": "Try the procurement agent on spot loads before contract lanes"
+    }
+  ],
+  "evidence": "FreightWaves reported that Gartner ranked it the leader among seven visibility platforms in 2024 for global reach and delivery, while faulting it for not yet being profitable.",
+  "sources": [
+    "https://www.project44.com/",
+    "https://www.freightwaves.com/news/freighttech-friday-gartner-critiques-real-time-visibility-market-players",
+    "https://www.freightwaves.com/news/project44-unveils-fleet-of-ai-agents-at-customer-event-decision44"
+  ],
+  "checkedAt": "2026-12-20"
+}

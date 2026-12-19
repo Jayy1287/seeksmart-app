@@ -1,0 +1,77 @@
+{
+  "slug": "altana",
+  "name": "Altana",
+  "vendor": "Altana Technologies",
+  "websiteUrl": "https://altana.ai/",
+  "slice": "logistics",
+  "categorySlug": "logistics-and-supply-chain",
+  "shortDescription": "Maps the suppliers behind a product and works out tariff code, origin, duty and forced-labour risk for importers.",
+  "longDescription": "Altana holds a map of global supply chains built from trade and company data and links each of an importer's products to the suppliers and raw materials behind it. On top of that it proposes tariff codes, country of origin, trade agreement eligibility and the net duty rate, and rechecks them when rules change. It flags sanctions and forced-labour links and contacts suppliers for evidence. In July 2026 it bought Cervo AI, which drafts US customs entries for brokers. Users are large importers, customs brokers and government agencies. Trade counsel or a licensed broker should review every origin, duty and forced-labour decision.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It can see links between companies several tiers below your direct supplier and keeps duty and origin decisions tied to that evidence. An assistant only sees public web pages and whatever documents you upload.",
+    "assistantInstead": "To understand what a tariff or forced-labour law says in general, ask ChatGPT or Claude, then read the official notice."
+  },
+  "bestFor": "Large importers and customs brokers, above all those bringing goods into the United States from complex supplier networks.",
+  "notFor": "Small importers with a few simple products, who can get codes from their broker for far less.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "retail-and-hospitality",
+    "automotive-and-mobility",
+    "pharmaceutical-and-life-sciences",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; enterprise contract after a demo. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Prewave",
+    "Exiger",
+    "Descartes"
+  ],
+  "useCases": [
+    {
+      "slug": "freight-and-customs",
+      "fitScore": 83,
+      "bestFor": "Tariff codes, origin and duty work for large importers and brokers",
+      "limitations": "Strongest on US rules; heavy for small volumes",
+      "implementationNote": "Start with the products that carry the most duty and have counsel check the reasoning"
+    },
+    {
+      "slug": "third-party-risk",
+      "fitScore": 82,
+      "bestFor": "Finding forced-labour or sanctions links deep in the supplier chain",
+      "limitations": "A flagged link is a lead to investigate, not proof",
+      "implementationNote": "Screen one high-risk material first and agree who contacts suppliers"
+    },
+    {
+      "slug": "supply-chain-visibility",
+      "fitScore": 68,
+      "bestFor": "Knowing who supplies your suppliers",
+      "limitations": "Shows who and what, not where a truck or container is",
+      "implementationNote": "Combine with a shipment tracking tool for delays"
+    }
+  ],
+  "evidence": "FreightWaves reported that US Customs and Border Protection awarded it a multi-year forced-labour screening contract and that Maersk offers the tool to customs clients.",
+  "sources": [
+    "https://altana.ai/solutions/trade-compliance",
+    "https://www.freightwaves.com/news/shippers-regulators-tap-into-technology-to-ferret-out-illicit-imports",
+    "https://www.dcvelocity.com/supply-chain/other-services/global-logistics/altana-says-acquisition-will-help-customs-brokers-keep-up-with-tariff-changes"
+  ],
+  "checkedAt": "2026-12-20"
+}

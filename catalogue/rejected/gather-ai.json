@@ -1,0 +1,8 @@
+{
+  "slug": "gather-ai",
+  "name": "Gather AI",
+  "websiteUrl": "https://www.gather.ai/",
+  "slice": "logistics",
+  "reason": "Near miss. Drones and forklift cameras count warehouse stock, with Geodis and NFI as named users, but it solves the same problem as Dexory. The results we found trace back to its own case studies, while Dexory had a customer deployment reported in trade press.",
+  "checkedAt": "2026-12-20"
+}

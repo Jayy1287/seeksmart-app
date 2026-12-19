@@ -1,0 +1,71 @@
+{
+  "slug": "portcast",
+  "name": "Portcast",
+  "vendor": "Portcast",
+  "websiteUrl": "https://www.portcast.io/",
+  "slice": "logistics",
+  "categorySlug": "logistics-and-supply-chain",
+  "shortDescription": "Predicts when ocean containers will really arrive and warns importers and forwarders about delays and port charges.",
+  "longDescription": "Portcast, based in Singapore, tracks ocean containers and air cargo and forecasts arrival and departure times from carrier events, vessel movements, port congestion and weather. Users see a list of shipments at risk, the reason for each delay and possible storage or late-return charges, or take the data by API into their own transport system. Agents send a ranked morning summary, compare routes and carriers, and draft next steps for a person to approve. It also checks freight invoices. Published users include APL Logistics, the Singapore forwarder Janio and an Asia-Pacific exporter of fresh produce that times its invoices to arrival.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It combines shipping line feeds covering most of the container market with vessel and port data to forecast each container every day. An assistant can look up one public tracking page but has no such feed or trained forecast.",
+    "assistantInstead": "If you ship a container or two a year, the shipping line's own tracking page is enough, with ChatGPT to explain the terms."
+  },
+  "bestFor": "Importers, exporters and forwarders in Asia-Pacific and elsewhere with regular ocean containers and costly delays.",
+  "notFor": "Companies whose freight is mostly domestic trucking, or who need live GPS location on lorries.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "agriculture-and-food",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; quote based on container volumes and lanes. Checked 2026-12-20.",
+  "integrations": [
+    "API"
+  ],
+  "alternatives": [
+    "project44",
+    "FourKites",
+    "Vizion"
+  ],
+  "useCases": [
+    {
+      "slug": "supply-chain-visibility",
+      "fitScore": 87,
+      "bestFor": "Forecasting ocean container arrivals and avoiding port charges",
+      "limitations": "Weak on domestic road freight; accuracy figures are the vendor's",
+      "implementationNote": "Load container numbers for past shipments and compare its forecast with the carrier's and the real date"
+    },
+    {
+      "slug": "freight-and-customs",
+      "fitScore": 66,
+      "bestFor": "Choosing sea routes and carriers on past reliability",
+      "limitations": "Does not file customs entries or issue bookings itself",
+      "implementationNote": "Use carrier reliability data before the next rate negotiation"
+    }
+  ],
+  "evidence": "Vendor sources only: named users include APL Logistics and Janio, and a sponsored FreightWaves article describes an exporter fixing invoice timing. No independent accuracy test was found.",
+  "sources": [
+    "https://www.portcast.io/",
+    "https://www.portcast.io/customers",
+    "https://www.freightwaves.com/news/how-portcast-turns-supply-chain-visibility-into-actionable-intelligence"
+  ],
+  "checkedAt": "2026-12-20"
+}

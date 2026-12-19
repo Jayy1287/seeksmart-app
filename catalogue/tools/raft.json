@@ -1,0 +1,68 @@
+{
+  "slug": "raft",
+  "name": "Raft",
+  "vendor": "Raft",
+  "websiteUrl": "https://raft.ai/",
+  "slice": "logistics",
+  "categorySlug": "logistics-and-supply-chain",
+  "shortDescription": "Automates the paperwork of freight forwarders: customs entry data, carrier invoices, quotes and shipment files.",
+  "longDescription": "Raft, formerly Vector.ai, is used by freight forwarders and customs brokers to clear the document load around each shipment. It collects requests from email, API and EDI, reads invoices, packing lists and bills of lading, and fills the customs entry or the forwarding system. Its accounts payable agents match carrier invoices against the shipment and expected cost. Other agents handle quotes, bookings and tracking updates. Teams set the rules, and exceptions come back to a person with an audit trail. Published customers include EMO Trans, Navia and Masterpiece International. A licensed broker should still approve classifications and entries.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It works inside the forwarder's transport system across thousands of shipments, matching documents to jobs and costs and recording each decision. An assistant handles one file at a time and has no link to the job record.",
+    "assistantInstead": "If you need one bill of lading summarised or a few invoice lines put in a table, ChatGPT or Claude does that well."
+  },
+  "bestFor": "Mid-sized and large forwarders and customs brokers whose staff retype documents and reconcile carrier invoices all day.",
+  "notFor": "Importers shipping a few containers a year, or brokers without a transport management system to connect.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price on the site; quote after a demo. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Digicust",
+    "KlearNow",
+    "Shipamax"
+  ],
+  "useCases": [
+    {
+      "slug": "freight-and-customs",
+      "fitScore": 89,
+      "bestFor": "Customs entry preparation and shipment files at forwarders and brokers",
+      "limitations": "Enterprise set-up and no public price; results depend on clean job data",
+      "implementationNote": "Begin with one document type, such as commercial invoices for customs entry, then add carrier invoices"
+    },
+    {
+      "slug": "accounts-payable-automation",
+      "fitScore": 72,
+      "bestFor": "Matching freight and carrier invoices to shipments",
+      "limitations": "Only for freight costs, not general supplier bills",
+      "implementationNote": "Load expected charges into the transport system so mismatches can be caught"
+    }
+  ],
+  "evidence": "TechCrunch reported its $30 million Series B in 2023 and named EMO Trans, OIA Global and NNR Global Logistics as customers; speed figures on the site are the vendor's own.",
+  "sources": [
+    "https://raft.ai/",
+    "https://raft.ai/customs",
+    "https://raft.ai/freight-forwarding",
+    "https://techcrunch.com/2023/07/11/raft-which-services-freight-forwarders-closes-30m-series-b-led-by-eight-roads-vc/"
+  ],
+  "checkedAt": "2026-12-20"
+}

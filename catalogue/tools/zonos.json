@@ -1,0 +1,78 @@
+{
+  "slug": "zonos",
+  "name": "Zonos",
+  "vendor": "Zonos",
+  "websiteUrl": "https://zonos.com/",
+  "slice": "logistics",
+  "categorySlug": "logistics-and-supply-chain",
+  "shortDescription": "Gives online sellers tariff codes and a guaranteed duty and tax total at checkout for parcels sent abroad.",
+  "longDescription": "Zonos helps shops and postal services send parcels across borders without surprise bills. Its Classify engine takes a product name, photo or web page and returns a tariff code for the destination country, with a confidence score, other possible codes and a written reason. Landed Cost then works out duty, tax and fees while the shopper is paying; if customs charges more than quoted, Zonos pays the difference, and it settles duty invoices and several countries' sales taxes. Products can be uploaded in bulk or sent by API. Australia Post uses it to collect duty on parcels to the US, EU, Canada and UK. Sellers stay responsible for correct codes, so check low-confidence results.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "proprietary-data"
+    ],
+    "why": "It calculates duty live at checkout, guarantees the figure and pays the customs bill. An assistant may suggest a code but cannot stand behind the amount or settle it with the authorities.",
+    "assistantInstead": "If you sell abroad only now and then, ask ChatGPT for a likely code and confirm it on your customs authority's free lookup."
+  },
+  "bestFor": "Online shops, marketplaces and postal operators sending many small parcels to buyers in other countries.",
+  "notFor": "Container importers, or firms that need a broker's full declaration and licences for controlled goods.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Pricing page leads to a sales form, so get a quote. The Classify page allows three free trial lookups. Checked 2026-12-20.",
+  "integrations": [
+    "Shopify",
+    "DHL",
+    "FedEx",
+    "UPS",
+    "API",
+    "CSV upload"
+  ],
+  "alternatives": [
+    "Avalara",
+    "Global-e",
+    "iCustoms"
+  ],
+  "useCases": [
+    {
+      "slug": "freight-and-customs",
+      "fitScore": 84,
+      "bestFor": "Parcel duties and tariff codes for cross-border online sales",
+      "limitations": "Made for parcels, not containers or trucks; prices not published",
+      "implementationNote": "Upload the product list, review low-confidence codes, then turn on duty at checkout for one country"
+    },
+    {
+      "slug": "product-catalogue-content",
+      "fitScore": 60,
+      "bestFor": "Adding tariff codes and customs descriptions to a product list",
+      "limitations": "Customs fields only, not sales copy",
+      "implementationNote": "Bulk upload by CSV and send uncertain items to a broker"
+    }
+  ],
+  "evidence": "Australia Post's customs page names Zonos as the service that calculates, collects and remits duty on parcels to the US, EU, Canada and UK; the accuracy rate is Zonos's own claim.",
+  "sources": [
+    "https://zonos.com/",
+    "https://zonos.com/classify",
+    "https://zonos.com/landed-cost",
+    "https://auspost.com.au/disruptions-and-updates/international-service-updates/global-customs-imports"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "digicust",
+  "name": "Digicust",
+  "vendor": "Digicust FlexCo",
+  "websiteUrl": "https://digicust.com/",
+  "slice": "logistics",
+  "categorySlug": "logistics-and-supply-chain",
+  "shortDescription": "Reads shipment papers, suggests tariff codes and prepares European customs declarations for a declarant to check.",
+  "longDescription": "Digicust, from Vienna, does the typing and checking that comes before a customs declaration. Staff forward invoices, packing lists and waybills by email, upload or API. It matches line items across the documents, flags conflicts in weight or quantity, proposes tariff codes with reasons, and outputs a declaration file for the customs software already in use. It has national formats for Germany, Switzerland, Austria, the UK, Ireland, Poland and others, plus transit, Intrastat, export control and carbon border work. Customers are customs brokers, forwarders and manufacturers. A qualified customs declarant must review the codes and the declaration before it is filed.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It carries national customs code lists, checks and file formats and hands a finished declaration to systems such as dbh, Dakosy or AEB, with review points logged. An assistant can guess a code but cannot produce or route a valid declaration.",
+    "assistantInstead": "For a first idea of the tariff code for one product, ask ChatGPT and confirm it in the official tariff database."
+  },
+  "bestFor": "European forwarders, customs brokers and manufacturers handling many declarations or invoices with dozens of lines.",
+  "notFor": "Firms with a handful of imports a year, or US importers who need entries filed with American customs.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "ecommerce",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "europe",
+      "uk-ireland"
+    ],
+    "note": "Built round European procedures; some formats such as ASYCUDA and Mexican tariff data are also supported, but check the exact country and procedure."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices shown: the pricing page is a savings calculator by service (per declaration, classification or page) and a demo request. Checked 2026-12-20.",
+  "integrations": [
+    "dbh",
+    "DAKOSY",
+    "AEB",
+    "Scope",
+    "BEO",
+    "E2open",
+    "ASYCUDA",
+    "API and email"
+  ],
+  "alternatives": [
+    "Raft",
+    "iCustoms",
+    "KlearNow"
+  ],
+  "useCases": [
+    {
+      "slug": "freight-and-customs",
+      "fitScore": 88,
+      "bestFor": "Preparing import, export and transit declarations in Europe",
+      "limitations": "Prepares data but relies on your customs software to file; a declarant remains responsible",
+      "implementationNote": "Forward a week of real shipments, compare proposed codes with past declarations, then switch on one procedure"
+    },
+    {
+      "slug": "idp-forms-and-records",
+      "fitScore": 66,
+      "bestFor": "Reading multi-page trade documents into structured data",
+      "limitations": "Only suited to customs and shipping papers",
+      "implementationNote": "Start by email forwarding before building an API link"
+    }
+  ],
+  "evidence": "Trade magazine Logistik Heute covered its entry into Germany and links with customs software firms; the Wackler figure of 16,000 automated declarations in three months comes from Digicust.",
+  "sources": [
+    "https://digicust.com/",
+    "https://digicust.com/en/pricing/",
+    "https://digicust.com/llms.txt",
+    "https://logistik-heute.de/news/zollsoftware-digicust-geht-auf-den-deutschen-markt-94272.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

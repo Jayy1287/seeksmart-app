@@ -1,0 +1,69 @@
+{
+  "slug": "loogia",
+  "name": "Loogia",
+  "vendor": "Optimind",
+  "websiteUrl": "https://loogia.jp/",
+  "slice": "logistics",
+  "categorySlug": "logistics-and-supply-chain",
+  "shortDescription": "Japanese dispatch planning system that assigns loads and stops to trucks, learning from recorded driving data.",
+  "longDescription": "Loogia is a Japanese route and dispatch planner from Optimind. A planner loads orders, depots, vehicle types and the working time needed at each stop by Excel, CSV or API, and the system decides which truck visits which customers and in what order. A separate driver app and delivery support product shows how plans compare with real runs. Optimind also sells consulting that uses the same engine to simulate changes to a distribution network, and extensions that capture a company's own dispatch rules. Japan Post, the bakery Pasco (Shikishima Baking) and trading house Yuasa are among the published customers.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data"
+    ],
+    "why": "The engine is trained on about ten million delivery runs and solves truck assignment under Japanese site, vehicle and contract rules. An assistant has neither the driving data nor a solver for hundreds of constraints.",
+    "assistantInstead": "For one or two fixed rounds that rarely change, a map app or a simple spreadsheet plan discussed with ChatGPT will do."
+  },
+  "bestFor": "Japanese shippers, wholesalers and carriers whose dispatch depends on one or two veteran planners and who need to pass that skill on.",
+  "notFor": "Operators outside Japan, overnight long-haul trips, or anyone who needs exact loading order inside the truck planned automatically.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "agriculture-and-food",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Covers all of Japan; interface, maps and support are Japanese."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price is published; you ask for documents and a quote. Checked 2026-12-20.",
+  "integrations": [
+    "Excel and CSV import",
+    "API"
+  ],
+  "alternatives": [
+    "Routific",
+    "Hacobu MOVO"
+  ],
+  "useCases": [
+    {
+      "slug": "route-optimisation",
+      "fitScore": 86,
+      "bestFor": "Automating truck dispatch for daily regional deliveries in Japan",
+      "limitations": "Calculates a window of up to 24 hours, so trips with an overnight stay are not covered; load stacking is not planned",
+      "implementationNote": "Expect a rule-gathering phase with experienced planners; start with one branch as Suntory Logistics did"
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 72,
+      "bestFor": "Japanese distribution teams facing driver shortages and ageing planners",
+      "limitations": "Logistics planning only, Japanese interface and support",
+      "implementationNote": "Order data can come by Excel or CSV before any system link is built"
+    }
+  ],
+  "evidence": "Trade paper LNEWS reported in October 2026 that Suntory Logistics is introducing it at its Saitama and Minami-Osaka branches to capture veteran planners' judgement.",
+  "sources": [
+    "https://loogia.jp/",
+    "https://www.lnews.jp/2026/10/s1007101.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

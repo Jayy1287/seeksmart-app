@@ -1,0 +1,69 @@
+{
+  "slug": "locus",
+  "name": "Locus",
+  "vendor": "Locus (Ingka Group)",
+  "websiteUrl": "https://locus.sh/",
+  "slice": "logistics",
+  "categorySlug": "logistics-and-supply-chain",
+  "shortDescription": "Enterprise dispatch system that plans deliveries across own fleets and outside carriers and checks their invoices.",
+  "longDescription": "Locus is a transport management and last-mile system for large retailers, consumer goods makers and parcel firms. It decides which depot, carrier, vehicle and time slot should serve each order, plans the routes, gives drivers an app and shows progress in a control tower. Agents carry the work through to checking carrier invoices against contracts. It connects to the order, warehouse and finance systems a company already runs. The firm started in India, says it serves more than 360 enterprises in over 30 countries, and was bought in October 2025 by Ingka Group, the largest IKEA retailer, while still selling to other companies.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It solves carrier choice, vehicle loading and routing together for thousands of orders a day and dispatches the result to real drivers and carriers. An assistant can discuss the plan but cannot compute or run it.",
+    "assistantInstead": "For advice on delivery policy, or a spreadsheet of last month's delivery costs, ChatGPT or Claude is enough."
+  },
+  "bestFor": "Large retailers, grocers and consumer goods firms mixing their own vans with several carriers, including in India and South-East Asia.",
+  "notFor": "Fleets of a few vans, or direct rivals of IKEA that would be uneasy with a retailer-owned supplier.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "manufacturing-and-logistics",
+    "ecommerce",
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No published price; enterprise quote after a demo. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Routific",
+    "SimpliRoute",
+    "FarEye",
+    "Onfleet"
+  ],
+  "useCases": [
+    {
+      "slug": "route-optimisation",
+      "fitScore": 88,
+      "bestFor": "High-volume delivery networks that combine own fleet and contracted carriers",
+      "limitations": "Long integration project and no public pricing",
+      "implementationNote": "Connect order and warehouse systems for one city first and compare cost per drop with the current plan"
+    },
+    {
+      "slug": "supply-chain-visibility",
+      "fitScore": 70,
+      "bestFor": "Seeing last-mile delivery status and exceptions in one place",
+      "limitations": "Strongest on road and last mile, not ocean or air",
+      "implementationNote": "Agree status codes with each carrier before going live"
+    }
+  ],
+  "evidence": "Supply Chain Dive reported that Ingka Group, the largest IKEA retailer, bought Locus in October 2025 to run its own deliveries, with Locus staying independent for other clients.",
+  "sources": [
+    "https://locus.sh/",
+    "https://www.supplychaindive.com/news/ikea-ingka-group-acquires-locus-ai-logistics-platform/802372/"
+  ],
+  "checkedAt": "2026-12-20"
+}

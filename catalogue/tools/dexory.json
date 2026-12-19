@@ -1,0 +1,69 @@
+{
+  "slug": "dexory",
+  "name": "Dexory",
+  "vendor": "Dexory",
+  "websiteUrl": "https://www.dexory.com/",
+  "slice": "logistics",
+  "categorySlug": "logistics-and-supply-chain",
+  "shortDescription": "Tall self-driving robots scan warehouse racking every day and report misplaced, missing or badly stored pallets.",
+  "longDescription": "Dexory, a British company, supplies a self-driving robot with a tall camera mast that moves through warehouse aisles and scans pallet locations up the racking. Its software compares what it saw with the stock system and gives each shift a ranked list of errors, with a photo and location. It also shows empty or half-used space, suggests where to consolidate stock or move fast sellers, and can check rack condition. The robot works while the site is running, so counts do not need a shutdown. Listed users include GXO, Maersk, DP World, Stellantis and DCL Logistics.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "runs-continuously",
+      "specialised-model"
+    ],
+    "why": "A robot physically sees every rack position daily and checks it against the stock record. An assistant can analyse a stock export but cannot know that a pallet is in the wrong place.",
+    "assistantInstead": "If your question is about stock figures already in a spreadsheet, such as slow movers, ChatGPT or Claude can analyse the file."
+  },
+  "bestFor": "Pallet-racked warehouses run by logistics firms, retailers or manufacturers with thousands of locations and frequent stock errors.",
+  "notFor": "Small stockrooms, floor-stacked or bin-only storage, or sites with aisles and layouts a robot cannot drive through.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "retail-and-hospitality",
+    "automotive-and-mobility"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price published for the robot and software; demo and quote needed. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Gather AI",
+    "Corvus Robotics",
+    "Verity",
+    "Vimaan"
+  ],
+  "useCases": [
+    {
+      "slug": "supply-chain-visibility",
+      "fitScore": 86,
+      "bestFor": "Daily stock checks and space use in large racked warehouses",
+      "limitations": "Needs suitable aisles, racking and a stock system to compare against",
+      "implementationNote": "Trial one building and record stock accuracy and counting hours before the robot arrives"
+    },
+    {
+      "slug": "visual-inspection",
+      "fitScore": 62,
+      "bestFor": "Spotting rack storage problems from images",
+      "limitations": "Covers storage locations, not product quality",
+      "implementationNote": "Agree who acts on each alert before switching it on"
+    }
+  ],
+  "evidence": "Modern Materials Handling reported that DCL Logistics counted stock ten times faster than by hand and saved 16 labour hours a day with one robot in one of its six sites.",
+  "sources": [
+    "https://www.dexory.com/",
+    "https://www.mmh.com/article/dcl_logistics_deploys_dexorys_inventory_data_capture_robots"
+  ],
+  "checkedAt": "2026-12-20"
+}
