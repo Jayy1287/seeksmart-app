@@ -2189,7 +2189,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 98,
     useCases: ["General assistant", "Writing assistant", "Code generation"],
     features: ["Chat interface", "Document upload", "Web browsing", "API access"],
     alternatives: ["Claude", "Gemini", "Perplexity"]
@@ -2206,7 +2205,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 94,
     useCases: ["General assistant", "Writing assistant", "Knowledge management"],
     features: ["Chat interface", "Document upload", "Team workspace"],
     alternatives: ["ChatGPT", "Gemini", "Perplexity"]
@@ -2223,7 +2221,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 90,
     useCases: ["General assistant", "Web research", "Writing assistant"],
     features: ["Chat interface", "Web browsing", "Document upload"],
     alternatives: ["ChatGPT", "Claude", "Perplexity"]
@@ -2240,7 +2237,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 92,
     useCases: ["Web research", "General assistant"],
     features: ["Citations", "Web browsing", "Chat interface"],
     alternatives: ["ChatGPT", "Gemini", "Claude"]
@@ -2257,7 +2253,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 78,
     useCases: ["Knowledge management", "Writing assistant", "Meeting summaries"],
     features: ["Document upload", "Team workspace", "Templates"],
     alternatives: ["ChatGPT", "Claude", "Mem"]
@@ -2274,7 +2269,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 86,
     useCases: ["Writing assistant", "Copywriting"],
     features: ["Browser extension", "Team workspace", "Integrations"],
     alternatives: ["QuillBot", "Jasper", "Copy.ai"]
@@ -2291,7 +2285,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 82,
     useCases: ["Copywriting", "SEO content", "Sales outreach"],
     features: ["Templates", "Brand kit", "Team workspace"],
     alternatives: ["Copy.ai", "Writesonic", "Grammarly"]
@@ -2308,7 +2301,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 74,
     useCases: ["Copywriting", "Sales outreach", "Workflow automation"],
     features: ["Templates", "Workflow builder", "Team workspace"],
     alternatives: ["Jasper", "Writesonic", "Grammarly"]
@@ -2325,7 +2317,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: false,
     isFeatured: false,
-    popularityScore: 67,
     useCases: ["Writing assistant", "SEO content", "Copywriting"],
     features: ["Templates", "SEO scoring", "Export options"],
     alternatives: ["Jasper", "Copy.ai", "Grammarly"]
@@ -2342,7 +2333,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: false,
     isFeatured: false,
-    popularityScore: 70,
     useCases: ["SEO content", "Writing assistant"],
     features: ["SEO scoring", "Templates", "Team workspace"],
     alternatives: ["Writesonic", "Jasper", "Copy.ai"]
@@ -2359,7 +2349,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 89,
     useCases: ["Design assets", "Presentation creation", "Image creation"],
     features: ["Brand kit", "Templates", "Export options"],
     alternatives: ["Adobe Firefly", "Gamma", "Midjourney"]
@@ -2376,7 +2365,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: false,
     isFeatured: true,
-    popularityScore: 87,
     useCases: ["Image creation", "Design assets"],
     features: ["Image generation", "Export options"],
     alternatives: ["Adobe Firefly", "Canva", "Leonardo AI"]
@@ -2393,7 +2381,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 79,
     useCases: ["Image creation", "Design assets"],
     features: ["Image generation", "Brand kit", "Export options"],
     alternatives: ["Midjourney", "Canva", "Leonardo AI"]
@@ -2410,7 +2397,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: false,
     isFeatured: false,
-    popularityScore: 71,
     useCases: ["Image creation", "Design assets"],
     features: ["Image generation", "Export options"],
     alternatives: ["Midjourney", "Adobe Firefly", "Canva"]
@@ -2427,7 +2413,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 84,
     useCases: ["Video generation", "Design assets"],
     features: ["Video editing", "Export options", "Templates"],
     alternatives: ["Synthesia", "Descript", "Canva"]
@@ -2444,7 +2429,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 76,
     useCases: ["Video generation", "Presentation creation", "Customer support"],
     features: ["Video editing", "Templates", "Export options"],
     alternatives: ["Runway", "Descript", "Canva"]
@@ -2461,7 +2445,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 81,
     useCases: ["Video generation", "Audio transcription", "Meeting summaries"],
     features: ["Transcription", "Video editing", "Export options"],
     alternatives: ["Runway", "Synthesia", "ElevenLabs"]
@@ -2478,7 +2461,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 83,
     useCases: ["Voice generation", "Video generation"],
     features: ["Text to speech", "API access", "Export options"],
     alternatives: ["Descript", "Otter.ai", "Fireflies.ai"]
@@ -2495,7 +2477,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 72,
     useCases: ["Meeting summaries", "Audio transcription"],
     features: ["Transcription", "Meeting notes", "Integrations"],
     alternatives: ["Fireflies.ai", "Descript", "Fathom"]
@@ -2512,7 +2493,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: false,
     isFeatured: false,
-    popularityScore: 69,
     useCases: ["Meeting summaries", "Sales outreach", "Audio transcription"],
     features: ["Meeting notes", "Transcription", "Integrations"],
     alternatives: ["Otter.ai", "Fathom", "Descript"]
@@ -2529,7 +2509,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: false,
     isFeatured: false,
-    popularityScore: 66,
     useCases: ["Meeting summaries", "Audio transcription"],
     features: ["Meeting notes", "Transcription", "Integrations"],
     alternatives: ["Otter.ai", "Fireflies.ai", "Descript"]
@@ -2546,7 +2525,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 91,
     useCases: ["Code generation", "Code review"],
     features: ["Code completion", "Repo awareness", "Chat interface"],
     alternatives: ["GitHub Copilot", "Replit", "Tabnine"]
@@ -2563,7 +2541,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 88,
     useCases: ["Code generation", "Code review"],
     features: ["Code completion", "Chat interface", "Integrations"],
     alternatives: ["Cursor", "Replit", "Tabnine"]
@@ -2580,7 +2557,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 73,
     useCases: ["Code generation", "Workflow automation"],
     features: ["Code completion", "Team workspace", "Integrations"],
     alternatives: ["Cursor", "GitHub Copilot", "Tabnine"]
@@ -2597,7 +2573,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: false,
     isFeatured: false,
-    popularityScore: 62,
     useCases: ["Code generation", "Code review"],
     features: ["Code completion", "Team workspace", "Integrations"],
     alternatives: ["Cursor", "GitHub Copilot", "Replit"]
@@ -2614,7 +2589,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 85,
     useCases: ["Workflow automation", "Sales outreach", "Customer support"],
     features: ["Workflow builder", "Integrations", "Templates"],
     alternatives: ["Make", "Copy.ai", "Notion AI"]
@@ -2631,7 +2605,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: false,
     isFeatured: false,
-    popularityScore: 68,
     useCases: ["Workflow automation", "Customer support"],
     features: ["Workflow builder", "Integrations", "Templates"],
     alternatives: ["Zapier", "Copy.ai", "Replit"]
@@ -2648,7 +2621,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 80,
     useCases: ["Presentation creation", "Design assets"],
     features: ["Templates", "Export options", "Brand kit"],
     alternatives: ["Canva", "Tome", "Beautiful.ai"]
@@ -2665,7 +2637,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: false,
     isFeatured: false,
-    popularityScore: 60,
     useCases: ["Presentation creation", "Design assets"],
     features: ["Templates", "Export options"],
     alternatives: ["Gamma", "Canva", "Beautiful.ai"]
@@ -2682,7 +2653,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: false,
     isFeatured: false,
-    popularityScore: 58,
     useCases: ["Presentation creation", "Design assets"],
     features: ["Templates", "Brand kit", "Team workspace"],
     alternatives: ["Gamma", "Canva", "Tome"]
@@ -2699,7 +2669,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 93,
     useCases: ["General assistant", "Meeting summaries", "Spreadsheet automation"],
     features: ["Chat interface", "Document upload", "Team workspace", "Integrations"],
     alternatives: ["ChatGPT", "Gemini", "Notion AI"]
@@ -2716,7 +2685,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 87,
     useCases: ["Web research", "Internal knowledge search", "Training content"],
     features: ["Source grounding", "Document upload", "Citations", "Export options"],
     alternatives: ["Perplexity", "Glean", "Notion AI"]
@@ -2733,7 +2701,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 86,
     useCases: ["Internal knowledge search", "Knowledge management", "Customer support"],
     features: ["Internal search", "Source grounding", "Integrations", "Team workspace"],
     alternatives: ["Notion AI", "NotebookLM", "Guru"]
@@ -2750,7 +2717,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: false,
     isFeatured: true,
-    popularityScore: 78,
     useCases: ["Meeting summaries", "Knowledge management", "CRM update automation"],
     features: ["Meeting notes", "Transcription", "Export options"],
     alternatives: ["Fathom", "Otter.ai", "Fireflies.ai"]
@@ -2767,7 +2733,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: false,
     isFeatured: false,
-    popularityScore: 70,
     useCases: ["Meeting summaries", "Sales outreach", "Customer feedback analysis"],
     features: ["Meeting notes", "Transcription", "Integrations", "Team workspace"],
     alternatives: ["Fireflies.ai", "Fathom", "Otter.ai"]
@@ -2784,7 +2749,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 88,
     useCases: ["Help desk automation", "Customer support", "Knowledge management"],
     features: ["AI agents", "Human handoff", "Ticket routing", "Integrations"],
     alternatives: ["Zendesk AI", "Gorgias AI Agent", "Ada"]
@@ -2801,7 +2765,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 84,
     useCases: ["Help desk automation", "Customer support", "Customer feedback analysis"],
     features: ["AI agents", "Ticket routing", "Human handoff", "Integrations"],
     alternatives: ["Intercom Fin", "Gorgias AI Agent", "Ada"]
@@ -2818,7 +2781,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 77,
     useCases: ["Help desk automation", "Customer support", "Workflow automation"],
     features: ["AI agents", "Human handoff", "Ticket routing", "Integrations"],
     alternatives: ["Intercom Fin", "Zendesk AI", "Ada"]
@@ -2835,7 +2797,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 82,
     useCases: ["CRM update automation", "Sales outreach", "Social media content"],
     features: ["CRM sync", "AI agents", "Templates", "Integrations"],
     alternatives: ["Clay", "Apollo", "Copy.ai"]
@@ -2852,7 +2813,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 85,
     useCases: ["Lead enrichment", "Sales email personalization", "CRM update automation"],
     features: ["Data enrichment", "Workflow builder", "CRM sync", "Integrations"],
     alternatives: ["Apollo", "Lavender", "HubSpot Breeze"]
@@ -2869,7 +2829,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 79,
     useCases: ["Lead enrichment", "Sales outreach", "Sales email personalization"],
     features: ["Data enrichment", "Lead scoring", "CRM sync", "Templates"],
     alternatives: ["Clay", "Lavender", "HubSpot Breeze"]
@@ -2886,7 +2845,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: false,
     isFeatured: false,
-    popularityScore: 68,
     useCases: ["Sales email personalization", "Sales outreach", "Copywriting"],
     features: ["Templates", "Lead scoring", "Browser extension", "CRM sync"],
     alternatives: ["Clay", "Apollo", "Copy.ai"]
@@ -2903,7 +2861,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 80,
     useCases: ["Workflow automation", "Document extraction", "CRM update automation"],
     features: ["Workflow builder", "AI agents", "Integrations", "API access"],
     alternatives: ["Zapier", "Make", "Gumloop"]
@@ -2920,7 +2877,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: false,
     isFeatured: true,
-    popularityScore: 76,
     useCases: ["Workflow automation", "CRM update automation", "Meeting summaries"],
     features: ["AI agents", "Workflow builder", "Integrations", "Human handoff"],
     alternatives: ["Zapier", "n8n", "Gumloop"]
@@ -2937,7 +2893,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: false,
     isFeatured: false,
-    popularityScore: 72,
     useCases: ["Workflow automation", "Document extraction", "Lead enrichment"],
     features: ["Workflow builder", "Document extraction", "Data enrichment", "No-code builder"],
     alternatives: ["Zapier", "n8n", "Lindy"]
@@ -2954,7 +2909,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: false,
     isFeatured: true,
-    popularityScore: 74,
     useCases: ["Data analysis", "Spreadsheet automation", "Document extraction"],
     features: ["Spreadsheet analysis", "Document upload", "Export options", "Chat interface"],
     alternatives: ["ChatGPT", "Microsoft 365 Copilot", "Airtable AI"]
@@ -2971,7 +2925,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 73,
     useCases: ["Spreadsheet automation", "Data analysis", "Workflow automation"],
     features: ["Spreadsheet analysis", "Workflow builder", "Integrations", "Team workspace"],
     alternatives: ["Julius AI", "Notion AI", "Zapier"]
@@ -2988,7 +2941,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: false,
     isFeatured: true,
-    popularityScore: 81,
     useCases: ["App prototyping", "Code generation", "Design assets"],
     features: ["App generation", "UI generation", "No-code builder", "Export options"],
     alternatives: ["v0", "Bolt.new", "Replit"]
@@ -3005,7 +2957,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 83,
     useCases: ["App prototyping", "Code generation", "Design assets"],
     features: ["UI generation", "Code completion", "Export options", "Chat interface"],
     alternatives: ["Lovable", "Bolt.new", "Cursor"]
@@ -3022,7 +2973,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: false,
     isFeatured: true,
-    popularityScore: 82,
     useCases: ["App prototyping", "Code generation", "Workflow automation"],
     features: ["App generation", "Code completion", "Export options", "Integrations"],
     alternatives: ["Lovable", "v0", "Replit"]
@@ -3039,7 +2989,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 87,
     useCases: ["Legal research", "Contract review", "Diligence document analysis"],
     features: ["Legal research", "Document upload", "Source grounding", "Diligence workflows"],
     alternatives: ["CoCounsel", "Ironclad AI", "Hebbia"]
@@ -3056,7 +3005,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 86,
     useCases: ["Legal research", "Contract review", "Compliance evidence collection"],
     features: ["Legal research", "Citations", "Source grounding", "Governance controls"],
     alternatives: ["Harvey", "Ironclad AI", "Perplexity"]
@@ -3073,7 +3021,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 82,
     useCases: ["Contract review", "Compliance evidence collection", "Document extraction"],
     features: ["Contract analysis", "Clause detection", "Workflow builder", "Governance controls"],
     alternatives: ["Harvey", "CoCounsel", "Airtable AI"]
@@ -3090,7 +3037,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 84,
     useCases: ["Diligence document analysis", "Market intelligence", "Research synthesis"],
     features: ["Diligence workflows", "Document upload", "Source grounding", "Market intelligence"],
     alternatives: ["AlphaSense", "Harvey", "Elicit"]
@@ -3107,7 +3053,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 85,
     useCases: ["Market intelligence", "Diligence document analysis", "Web research"],
     features: ["Market intelligence", "Citations", "Source grounding", "Enterprise search"],
     alternatives: ["Hebbia", "Perplexity", "Consensus"]
@@ -3124,7 +3069,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 79,
     useCases: ["Research synthesis", "Market intelligence", "Legal research"],
     features: ["Literature review", "Evidence synthesis", "Citations", "Source grounding"],
     alternatives: ["Consensus", "Perplexity", "NotebookLM"]
@@ -3141,7 +3085,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 78,
     useCases: ["Research synthesis", "Web research", "Market intelligence"],
     features: ["Evidence synthesis", "Literature review", "Citations", "Web browsing"],
     alternatives: ["Elicit", "Perplexity", "NotebookLM"]
@@ -3158,7 +3101,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 77,
     useCases: ["Learning and enablement", "Enterprise knowledge search", "Training content"],
     features: ["Enterprise search", "Learning paths", "AI agents", "Team workspace"],
     alternatives: ["Glean", "Guru", "Notion AI"]
@@ -3175,7 +3117,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 76,
     useCases: ["Enterprise knowledge search", "Internal knowledge search", "Learning and enablement"],
     features: ["Enterprise search", "Source grounding", "Governance controls", "Integrations"],
     alternatives: ["Glean", "Sana", "Notion AI"]
@@ -3192,7 +3133,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 73,
     useCases: ["Workflow automation", "Knowledge management", "Executive reporting"],
     features: ["Templates", "Workflow builder", "Team workspace", "AI agents"],
     alternatives: ["Notion AI", "Airtable AI", "Retool AI"]
@@ -3209,7 +3149,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 81,
     useCases: ["Internal tool generation", "Workflow automation", "AI customer service agents"],
     features: ["App generation", "Workflow builder", "Data warehouse connection", "Governance controls"],
     alternatives: ["Airtable AI", "Zapier", "n8n"]
@@ -3226,7 +3165,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 75,
     useCases: ["BI dashboard analysis", "Data analysis", "Executive reporting"],
     features: ["Data warehouse connection", "BI dashboards", "Source grounding", "Team workspace"],
     alternatives: ["Julius AI", "Power BI Copilot", "ThoughtSpot Spotter"]
@@ -3243,7 +3181,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 80,
     useCases: ["BI dashboard analysis", "Executive reporting", "Data analysis"],
     features: ["BI dashboards", "Semantic layer", "Source grounding", "Data warehouse connection"],
     alternatives: ["Power BI Copilot", "Hex", "Julius AI"]
@@ -3260,7 +3197,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 82,
     useCases: ["BI dashboard analysis", "Executive reporting", "Spreadsheet automation"],
     features: ["BI dashboards", "Semantic layer", "Integrations", "Team workspace"],
     alternatives: ["ThoughtSpot Spotter", "Microsoft 365 Copilot", "Julius AI"]
@@ -3277,7 +3213,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 88,
     useCases: ["Sales and service agents", "CRM update automation", "AI customer service agents"],
     features: ["AI agents", "CRM sync", "Agent builder", "Governance controls"],
     alternatives: ["HubSpot Breeze", "Ada", "Decagon"]
@@ -3294,7 +3229,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 83,
     useCases: ["AI customer service agents", "Help desk automation", "Customer support"],
     features: ["Customer service agents", "Human handoff", "Ticket routing", "Integrations"],
     alternatives: ["Intercom Fin", "Zendesk AI", "Sierra"]
@@ -3311,7 +3245,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 84,
     useCases: ["AI customer service agents", "Sales and service agents", "Customer support"],
     features: ["Customer service agents", "Agent builder", "Voice support", "Governance controls"],
     alternatives: ["Ada", "Decagon", "Intercom Fin"]
@@ -3328,7 +3261,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 82,
     useCases: ["AI customer service agents", "Help desk automation", "Customer feedback analysis"],
     features: ["Customer service agents", "Voice support", "Human handoff", "Integrations"],
     alternatives: ["Sierra", "Ada", "Zendesk AI"]
@@ -3345,7 +3277,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 79,
     useCases: ["Governed brand content", "Copywriting", "Social media content"],
     features: ["Brand governance", "Brand kit", "Templates", "Team workspace"],
     alternatives: ["Writer", "Jasper", "Canva"]
@@ -3362,7 +3293,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 81,
     useCases: ["Governed brand content", "Enterprise knowledge search", "Workflow automation"],
     features: ["Brand governance", "AI agents", "Governance controls", "Team workspace"],
     alternatives: ["Typeface", "Jasper", "Copy.ai"]
@@ -3379,7 +3309,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 84,
     useCases: ["Software engineering agents", "Code generation", "Code review"],
     features: ["Agentic coding", "Repo awareness", "Code completion", "Codebase automation"],
     alternatives: ["Cursor", "GitHub Copilot", "Sourcegraph Cody"]
@@ -3396,7 +3325,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 83,
     useCases: ["Software engineering agents", "Code generation", "Code review"],
     features: ["Agentic coding", "Repo awareness", "Automated testing", "Codebase automation"],
     alternatives: ["Windsurf", "Cursor", "GitHub Copilot"]
@@ -3413,7 +3341,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 76,
     useCases: ["Code review", "AI code security review", "Code generation"],
     features: ["Automated testing", "Code completion", "Repo awareness", "Integrations"],
     alternatives: ["GitHub Copilot", "Tabnine", "Snyk"]
@@ -3430,7 +3357,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 77,
     useCases: ["Code generation", "Code review", "Software engineering agents"],
     features: ["Repo awareness", "Code completion", "Internal search", "Source grounding"],
     alternatives: ["GitHub Copilot", "Cursor", "Windsurf"]
@@ -3447,7 +3373,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 85,
     useCases: ["AI code security review", "Code review", "Compliance automation"],
     features: ["Security scanning", "Vulnerability remediation", "Integrations", "Policy enforcement"],
     alternatives: ["Qodo", "Vanta", "GitHub Copilot"]
@@ -3464,7 +3389,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 84,
     useCases: ["Compliance automation", "Compliance evidence collection", "AI code security review"],
     features: ["Control monitoring", "Governance controls", "Integrations", "Policy enforcement"],
     alternatives: ["Snyk", "Glean", "Writer"]
@@ -3481,7 +3405,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 83,
     useCases: ["Data engineering assistance", "Data analysis", "BI dashboard analysis"],
     features: ["Data warehouse connection", "Code completion", "Source grounding", "Team workspace"],
     alternatives: ["Hex", "Power BI Copilot", "ThoughtSpot Spotter"]
@@ -3498,7 +3421,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 79,
     useCases: ["eDiscovery review", "Diligence document analysis", "Legal research"],
     features: ["eDiscovery review", "Document extraction", "Source grounding", "Governance controls"],
     alternatives: ["Harvey", "CoCounsel", "Hebbia"]
@@ -3515,7 +3437,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 78,
     useCases: ["Recruiting automation", "Recruiting support", "Talent intelligence"],
     features: ["ATS sync", "Candidate scheduling", "Templates", "Team workspace"],
     alternatives: ["Paradox", "Eightfold AI", "Notion AI"]
@@ -3532,7 +3453,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 80,
     useCases: ["Talent intelligence", "Recruiting automation", "Executive reporting"],
     features: ["Talent intelligence", "ATS sync", "Governance controls", "Integrations"],
     alternatives: ["Greenhouse AI", "Paradox", "Sana"]
@@ -3549,7 +3469,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 77,
     useCases: ["Recruiting automation", "Recruiting support", "Meeting summaries"],
     features: ["Candidate scheduling", "ATS sync", "AI agents", "Integrations"],
     alternatives: ["Greenhouse AI", "Eightfold AI", "Ada"]
@@ -3566,7 +3485,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 82,
     useCases: ["Spend policy review", "Accounts payable automation", "FP&A reporting"],
     features: ["Spend controls", "Invoice processing", "Policy enforcement", "Integrations"],
     alternatives: ["Vic.ai", "Datarails", "Power BI Copilot"]
@@ -3583,7 +3501,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 75,
     useCases: ["Accounts payable automation", "Document extraction", "Spend policy review"],
     features: ["Invoice processing", "Workflow builder", "Integrations", "Document extraction"],
     alternatives: ["Ramp Intelligence", "Datarails", "Power BI Copilot"]
@@ -3600,7 +3517,6 @@ const tools = [
     hasFreePlan: false,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 74,
     useCases: ["FP&A reporting", "Spreadsheet automation", "Executive reporting"],
     features: ["FP&A reporting", "Forecasting", "Spreadsheet analysis", "BI dashboards"],
     alternatives: ["Power BI Copilot", "Ramp Intelligence", "Hex"]
@@ -3617,7 +3533,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 88,
     useCases: ["Translation and localization", "Writing assistant", "Customer support"],
     features: ["Translation", "Document upload", "Team workspace", "API access"],
     alternatives: ["ChatGPT", "Claude", "HeyGen"]
@@ -3634,7 +3549,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: true,
-    popularityScore: 84,
     useCases: ["Video localization", "Video generation", "Voice dubbing"],
     features: ["Video editing", "Dubbing", "Translation", "Templates"],
     alternatives: ["Synthesia", "Runway", "Murf AI"]
@@ -3651,7 +3565,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 80,
     useCases: ["Video generation", "Social media content", "Governed brand content"],
     features: ["Video editing", "Templates", "Export options", "Brand kit"],
     alternatives: ["Runway", "Pika", "Adobe Firefly"]
@@ -3668,7 +3581,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 79,
     useCases: ["Video generation", "Social media content", "Video localization"],
     features: ["Video editing", "Templates", "Export options", "AI agents"],
     alternatives: ["Runway", "Luma Dream Machine", "Leonardo AI"]
@@ -3685,7 +3597,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 82,
     useCases: ["Music generation", "Social media content", "Governed brand content"],
     features: ["Music generation", "Export options", "Templates", "Team workspace"],
     alternatives: ["Murf AI", "ElevenLabs", "Runway"]
@@ -3702,7 +3613,6 @@ const tools = [
     hasFreePlan: true,
     isVerified: true,
     isFeatured: false,
-    popularityScore: 78,
     useCases: ["Voice dubbing", "Voice generation", "Video localization"],
     features: ["Text to speech", "Dubbing", "Translation", "Export options"],
     alternatives: ["ElevenLabs", "HeyGen", "Suno"]
@@ -4009,7 +3919,6 @@ async function upsertTool(
       hasFreePlan: tool.hasFreePlan,
       isVerified: tool.isVerified,
       isFeatured: tool.isFeatured,
-      popularityScore: tool.popularityScore,
       status: PublishStatus.PUBLISHED,
       publishedAt: new Date(),
       metaTitle,
@@ -4027,7 +3936,6 @@ async function upsertTool(
       hasFreePlan: tool.hasFreePlan,
       isVerified: tool.isVerified,
       isFeatured: tool.isFeatured,
-      popularityScore: tool.popularityScore,
       status: PublishStatus.PUBLISHED,
       publishedAt: new Date(),
       metaTitle,

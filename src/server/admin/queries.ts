@@ -55,7 +55,7 @@ export type AdminToolSummary = {
   pricingType: PricingType;
   isFeatured: boolean;
   isVerified: boolean;
-  popularityScore: number;
+  topFit: number;
   categoryName: string;
   updatedAt: Date;
 };
@@ -362,9 +362,12 @@ export async function getAdminToolCounts() {
   ) as Record<AdminToolStatus, number>;
 }
 
+export const ADMIN_TOOLS_PER_PAGE = 80;
+
 export async function listAdminTools(
   status: AdminToolStatus = "PUBLISHED",
-  query?: string
+  query?: string,
+  page = 1
 ): Promise<AdminToolSummary[]> {
   const tools = await prisma.tool.findMany({
     where: {
@@ -382,10 +385,10 @@ export async function listAdminTools(
     include: {
       category: true
     },
-    orderBy: {
-      updatedAt: "desc"
-    },
-    take: 80
+    // Imports touch many tools in the same instant; the id keeps pages stable.
+    orderBy: [{ updatedAt: "desc" }, { id: "asc" }],
+    skip: (page - 1) * ADMIN_TOOLS_PER_PAGE,
+    take: ADMIN_TOOLS_PER_PAGE
   });
 
   return tools.map((tool) => ({
@@ -397,7 +400,7 @@ export async function listAdminTools(
     pricingType: tool.pricingType,
     isFeatured: tool.isFeatured,
     isVerified: tool.isVerified,
-    popularityScore: tool.popularityScore,
+    topFit: tool.topFit,
     categoryName: tool.category.name,
     updatedAt: tool.updatedAt
   }));
@@ -430,7 +433,7 @@ export async function getAdminToolById(
     pricingType: tool.pricingType,
     isFeatured: tool.isFeatured,
     isVerified: tool.isVerified,
-    popularityScore: tool.popularityScore,
+    topFit: tool.topFit,
     categoryName: tool.category.name,
     updatedAt: tool.updatedAt,
     shortDescription: tool.shortDescription,

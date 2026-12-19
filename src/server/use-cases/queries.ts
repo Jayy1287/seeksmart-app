@@ -199,7 +199,7 @@ export async function listToolsForUseCase(
       },
       {
         tool: {
-          popularityScore: "desc"
+          topFit: "desc"
         }
       }
     ]

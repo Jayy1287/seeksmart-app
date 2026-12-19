@@ -36,7 +36,7 @@ export type PublicToolCard = {
   hasFreePlan: boolean;
   isVerified: boolean;
   isFeatured: boolean;
-  popularityScore: number;
+  topFit: number;
   category: PublicCategory;
 };
 
@@ -61,6 +61,15 @@ export type PublicToolDetail = PublicToolCard & {
   vendor: string | null;
   screenshotUrl: string | null;
   contentUpdatedAt: string | null;
+  edgeTypes: string[];
+  edgeWhy: string | null;
+  assistantInstead: string | null;
+  audience: string[];
+  regions: string[];
+  regionNote: string | null;
+  evidence: string | null;
+  sources: string[];
+  industries: Array<{ name: string; slug: string }>;
   features: PublicTaxonomyItem[];
   useCases: Array<
     PublicTaxonomyItem & {

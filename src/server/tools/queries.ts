@@ -68,7 +68,7 @@ export async function searchPublishedTools({
       include: toolCardInclude,
       orderBy: [
         { isFeatured: "desc" },
-        { popularityScore: "desc" },
+        { topFit: "desc" },
         { isVerified: "desc" },
         { publishedAt: "desc" }
       ],
@@ -107,7 +107,7 @@ export async function listFeaturedTools(
     },
     include: toolCardInclude,
     orderBy: [
-      { popularityScore: "desc" },
+      { topFit: "desc" },
       { isVerified: "desc" },
       { publishedAt: "desc" }
     ],
@@ -126,7 +126,7 @@ export async function listTrendingTools(
     },
     include: toolCardInclude,
     orderBy: [
-      { popularityScore: "desc" },
+      { topFit: "desc" },
       { isFeatured: "desc" },
       { isVerified: "desc" }
     ],
@@ -169,6 +169,34 @@ export async function getPublishedToolBySlug(
   return toPublicToolDetail(tool);
 }
 
+// Where an old link to a removed tool should lead: its category while that still
+// lists tools, otherwise the discovery page. Null means the tool never existed.
+export async function getArchivedToolDestination(
+  slug: string
+): Promise<string | null> {
+  const tool = await prisma.tool.findFirst({
+    where: { slug, status: PublishStatus.ARCHIVED },
+    select: {
+      category: {
+        select: {
+          slug: true,
+          _count: {
+            select: { tools: { where: { status: PublishStatus.PUBLISHED } } }
+          }
+        }
+      }
+    }
+  });
+
+  if (!tool) {
+    return null;
+  }
+
+  return tool.category._count.tools > 0
+    ? `/categories/${tool.category.slug}`
+    : "/discover";
+}
+
 // Lightweight list for the homepage logo marquee: top tools that have a logo.
 export async function listToolLogos(limit = 36) {
   const tools = await prisma.tool.findMany({
@@ -177,7 +205,7 @@ export async function listToolLogos(limit = 36) {
       logoUrl: { not: null }
     },
     select: { name: true, slug: true, logoUrl: true },
-    orderBy: [{ popularityScore: "desc" }, { name: "asc" }],
+    orderBy: [{ topFit: "desc" }, { name: "asc" }],
     take: Math.min(limit, 60)
   });
   return tools.map((tool) => ({ ...tool, logoUrl: resolveMediaUrl(tool.logoUrl) }));

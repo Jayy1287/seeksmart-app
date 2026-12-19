@@ -68,7 +68,7 @@ export async function GET(request: Request) {
       },
       orderBy: [
         { isFeatured: "desc" },
-        { popularityScore: "desc" },
+        { topFit: "desc" },
         { isVerified: "desc" }
       ],
       take: maxItemsPerGroup

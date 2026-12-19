@@ -155,7 +155,8 @@ model Tool {
   hasFreePlan      Boolean       @default(false) @map("has_free_plan")
   isVerified       Boolean       @default(false) @map("is_verified")
   isFeatured       Boolean       @default(false) @map("is_featured")
-  popularityScore  Int           @default(0) @map("popularity_score")
+  /// Best assessed fit over its use cases, 0 if none. Derived: see refreshTopFit.
+  topFit           Int           @default(0) @map("popularity_score")
   status           PublishStatus @default(DRAFT)
   metaTitle        String?       @map("meta_title")
   metaDescription  String?       @map("meta_description")
@@ -193,7 +194,7 @@ model Tool {
   @@index([categoryId])
   @@index([pricingType])
   @@index([status])
-  @@index([isFeatured, popularityScore])
+  @@index([isFeatured, topFit])
   @@map("tools")
 }
 

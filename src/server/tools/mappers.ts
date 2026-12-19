@@ -46,7 +46,22 @@ export const toolDetailInclude = {
       }
     }
   },
+  toolIndustries: {
+    where: {
+      industry: {
+        status: "PUBLISHED"
+      }
+    },
+    include: {
+      industry: true
+    }
+  },
   sourceTools: {
+    where: {
+      alternativeTool: {
+        status: "PUBLISHED"
+      }
+    },
     include: {
       alternativeTool: {
         include: toolCardInclude
@@ -77,7 +92,7 @@ export function toPublicToolCard(tool: ToolCardPayload): PublicToolCard {
     hasFreePlan: tool.hasFreePlan,
     isVerified: tool.isVerified,
     isFeatured: tool.isFeatured,
-    popularityScore: tool.popularityScore,
+    topFit: tool.topFit,
     category: {
       id: tool.category.id,
       name: tool.category.name,
@@ -101,6 +116,18 @@ export function toPublicToolDetail(tool: ToolDetailPayload): PublicToolDetail {
     vendor: tool.vendor,
     screenshotUrl: resolveMediaUrl(tool.screenshotUrl),
     contentUpdatedAt: tool.contentUpdatedAt?.toISOString() ?? null,
+    edgeTypes: tool.edgeTypes,
+    edgeWhy: tool.edgeWhy,
+    assistantInstead: tool.assistantInstead,
+    audience: tool.audience,
+    regions: tool.regions,
+    regionNote: tool.regionNote,
+    evidence: tool.evidence,
+    sources: tool.sources,
+    industries: tool.toolIndustries.map(({ industry }) => ({
+      name: industry.name,
+      slug: industry.slug
+    })),
     features: tool.toolFeatures.map(({ feature }) => ({
       id: feature.id,
       name: feature.name,

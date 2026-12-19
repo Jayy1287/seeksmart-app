@@ -113,7 +113,6 @@ async function updateAdminToolRecord(toolId: string, input: unknown) {
           update.pricingType === "FREEMIUM",
         isVerified: update.isVerified,
         isFeatured: update.isFeatured,
-        popularityScore: update.popularityScore,
         status: update.status,
         metaTitle: update.metaTitle,
         metaDescription: update.metaDescription,

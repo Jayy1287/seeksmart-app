@@ -67,7 +67,6 @@ export function SubmissionReviewActions({
       hasFreePlan: formData.get("hasFreePlan") === "on",
       isVerified: formData.get("isVerified") === "on",
       isFeatured: formData.get("isFeatured") === "on",
-      popularityScore: Number(formData.get("popularityScore") ?? 0),
       metaTitle: String(formData.get("metaTitle") ?? ""),
       metaDescription: String(formData.get("metaDescription") ?? ""),
       featureIds: formData.getAll("featureIds").map(String),
@@ -222,17 +221,6 @@ export function SubmissionReviewActions({
             Featured
           </label>
         </div>
-        <label className="block">
-          <span className="field-label">Popularity score</span>
-          <input
-            className="field"
-            defaultValue={0}
-            max={100}
-            min={0}
-            name="popularityScore"
-            type="number"
-          />
-        </label>
         <fieldset className="grid gap-3 rounded-2xl bg-ink/[0.04] p-4 md:p-5">
           <legend className="px-1 text-sm font-medium">Use cases</legend>
           <div className="grid gap-2 md:grid-cols-2">

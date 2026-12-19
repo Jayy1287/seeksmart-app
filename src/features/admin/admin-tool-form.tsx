@@ -36,7 +36,6 @@ export function AdminToolForm({ tool, taxonomy }: AdminToolFormProps) {
       hasFreePlan: formData.get("hasFreePlan") === "on",
       isVerified: formData.get("isVerified") === "on",
       isFeatured: formData.get("isFeatured") === "on",
-      popularityScore: Number(formData.get("popularityScore") ?? 0),
       status: statusOverride ?? String(formData.get("status") ?? ""),
       metaTitle: String(formData.get("metaTitle") ?? ""),
       metaDescription: String(formData.get("metaDescription") ?? ""),
@@ -229,17 +228,6 @@ export function AdminToolForm({ tool, taxonomy }: AdminToolFormProps) {
             defaultValue={tool.metaTitle ?? ""}
             maxLength={120}
             name="metaTitle"
-          />
-        </label>
-        <label className="block">
-          <span className="field-label">Popularity score</span>
-          <input
-            className="field"
-            defaultValue={tool.popularityScore}
-            max={100}
-            min={0}
-            name="popularityScore"
-            type="number"
           />
         </label>
       </div>

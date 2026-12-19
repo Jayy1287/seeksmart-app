@@ -12,6 +12,7 @@ import {
 } from "@/features/admin/admin-shell";
 import { isAdminAuthenticated } from "@/server/admin/auth";
 import {
+  ADMIN_TOOLS_PER_PAGE,
   getAdminToolCounts,
   listAdminTools,
   type AdminToolStatus
@@ -39,6 +40,7 @@ type AdminToolsPageProps = {
   searchParams: Promise<{
     status?: string;
     q?: string;
+    page?: string;
   }>;
 };
 
@@ -62,12 +64,17 @@ export default async function AdminToolsPage({
     redirect("/admin/login");
   }
 
-  const { status: rawStatus, q } = await searchParams;
+  const { status: rawStatus, q, page: rawPage } = await searchParams;
   const activeStatus = parseStatus(rawStatus);
   const query = q?.trim() || undefined;
+  const page = Math.max(1, Number.parseInt(rawPage ?? "1", 10) || 1);
+  const hrefForPage = (value: number) => ({
+    pathname: "/admin/tools" as const,
+    query: { status: activeStatus, ...(query ? { q: query } : {}), page: value }
+  });
   const [counts, tools] = await Promise.all([
     getAdminToolCounts(),
-    listAdminTools(activeStatus, query)
+    listAdminTools(activeStatus, query, page)
   ]);
 
   return (
@@ -99,7 +106,7 @@ export default async function AdminToolsPage({
 
       <section>
         <p className="eyebrow eyebrow-plain mb-4">
-          {tools.length} {activeStatus.replace(/_/g, " ").toLowerCase()}
+          {query ? "Matching" : counts[activeStatus]} {activeStatus.replace(/_/g, " ").toLowerCase()}, page {page}
         </p>
         <div className="row-list">
           {tools.length > 0 ? (
@@ -122,7 +129,7 @@ export default async function AdminToolsPage({
                   <span className="tag">{tool.pricingType}</span>
                 </div>
                 <div className="col-span-2 row-start-3 font-mono text-xs text-ink/45 md:col-span-1 md:col-start-3 md:row-start-1 md:text-right">
-                  <div>Score {tool.popularityScore}</div>
+                  <div>Top fit {tool.topFit || "none"}</div>
                   <div className="mt-1">{formatDate(tool.updatedAt)}</div>
                 </div>
                 <span className="row-arrow col-start-2 row-start-1 md:col-start-4">
@@ -137,6 +144,20 @@ export default async function AdminToolsPage({
             />
           )}
         </div>
+        <nav aria-label="Pages" className="mt-6 flex justify-between gap-3">
+          {page > 1 ? (
+            <Link className="btn btn-ghost" href={hrefForPage(page - 1)}>
+              Previous
+            </Link>
+          ) : (
+            <span />
+          )}
+          {tools.length === ADMIN_TOOLS_PER_PAGE ? (
+            <Link className="btn btn-ghost" href={hrefForPage(page + 1)}>
+              Next
+            </Link>
+          ) : null}
+        </nav>
       </section>
     </main>
   );

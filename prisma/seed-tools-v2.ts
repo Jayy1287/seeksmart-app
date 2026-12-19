@@ -31,7 +31,6 @@ type ResearchedTool = {
   featureSlugs: string[];
   useCases: ResearchedUseCase[];
   alternatives: string[];
-  popularityScore: number;
   vendor: string;
   sourceUrl: string;
   logoUrl?: string | null;
@@ -79,7 +78,6 @@ async function main() {
       integrations: tool.integrations.slice(0, 8),
       vendor: tool.vendor,
       sourceUrl: tool.sourceUrl,
-      popularityScore: Math.max(0, Math.min(100, tool.popularityScore)),
       metaTitle: `${tool.name} review, pricing, and alternatives (2026)`,
       metaDescription: tool.shortDescription.slice(0, 155),
       status: PublishStatus.PUBLISHED,

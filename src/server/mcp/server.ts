@@ -325,7 +325,7 @@ Use when the user names a tool type, budget, or integration ("free tools that wo
       description:
         "Full entry for one tool: what it does, who it is and is not for, pricing note with check date, integrations, fit score and limitations per use case, and alternatives.",
       inputSchema: z.strictObject({
-        tool: slugSchema.describe("Tool slug, e.g. 'chatgpt'. An exact tool name also works")
+        tool: slugSchema.describe("Tool slug, e.g. 'clay'. An exact tool name also works")
       }),
       outputSchema: toolDetailSchema,
       annotations: readOnly

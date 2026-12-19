@@ -259,8 +259,9 @@ async function loadTool(
     pricingNote: tool.pricingNote,
     integrations: tool.integrations,
     contentUpdatedAt: new Date(tool.checkedAt),
-    // The old popularity numbers had no source; nothing in catalogue/ replaces them.
-    popularityScore: 0,
+    topFit: Math.max(...tool.useCases.map(({ fitScore }) => fitScore)),
+    // The catalogue check is the editorial check that the badge stands for.
+    isVerified: true,
     status: "PUBLISHED" as const,
     metaTitle: `${tool.name} review, pricing, and alternatives`,
     metaDescription: tool.shortDescription.slice(0, 155)

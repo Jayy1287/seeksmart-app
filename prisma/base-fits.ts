@@ -97,7 +97,19 @@ export async function applyBaseToolFits(prisma: PrismaClient) {
   }
 
   await prisma.$transaction(writes);
+  await refreshTopFit(prisma);
   return { assessed, removed };
+}
+
+/** Call after changing fits: lists sort by this copy of the best score. */
+export async function refreshTopFit(prisma: Pick<PrismaClient, "$executeRaw">, toolId?: string) {
+  await prisma.$executeRaw`
+    UPDATE "tools"
+    SET "popularity_score" = COALESCE(
+      (SELECT MAX("fit_score") FROM "tool_use_cases" WHERE "tool_use_cases"."tool_id" = "tools"."id"),
+      0
+    )
+    WHERE ${toolId ?? null}::text IS NULL OR "id" = ${toolId ?? null}`;
 }
 
 /** The audit budget range a tool suits; scoring.ts matches on these words. */

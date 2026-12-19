@@ -213,7 +213,6 @@ export async function approveSubmission(
         isVerified: review.isVerified,
         isFeatured: review.isFeatured,
         status: PublishStatus.PUBLISHED,
-        popularityScore: review.popularityScore,
         metaTitle:
           review.metaTitle ??
           `${review.name} Review, Pricing, and Alternatives`,

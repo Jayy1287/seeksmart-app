@@ -21,7 +21,7 @@ type ToolRowProps = {
 };
 
 export function ToolRow({ tool, websiteSource }: ToolRowProps) {
-  const isTop = tool.popularityScore >= 90;
+  const isTop = tool.topFit >= 90;
 
   return (
     <article
@@ -76,13 +76,15 @@ export function ToolRow({ tool, websiteSource }: ToolRowProps) {
         ) : null}
       </div>
 
-      <ScoreDial
-        className="col-start-3 row-start-1 md:col-start-6"
-        label={`${tool.name} score`}
-        size={46}
-        tone={isTop ? "signal" : "ink"}
-        value={tool.popularityScore}
-      />
+      {tool.topFit > 0 ? (
+        <ScoreDial
+          className="col-start-3 row-start-1 md:col-start-6"
+          label={`${tool.name} top fit`}
+          size={46}
+          tone={isTop ? "signal" : "ink"}
+          value={tool.topFit}
+        />
+      ) : null}
 
       <span aria-hidden="true" className="row-arrow hidden group-hover:-rotate-45 group-hover:border-ink group-hover:bg-ink group-hover:text-paper md:col-start-7 md:inline-flex">
         <ArrowRight size={15} />
@@ -118,7 +120,7 @@ export function ToolList({
           <span>Category</span>
           <span>Pricing</span>
           <span />
-          <span className="text-center">Score</span>
+          <span className="text-center">Top fit</span>
           <span />
         </div>
       ) : null}
