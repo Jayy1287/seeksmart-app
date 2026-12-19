@@ -48,7 +48,7 @@ async function loadCatalogue(): Promise<Catalogue> {
     await Promise.all([
       prisma.tool.findMany({
         where: published,
-        orderBy: [{ popularityScore: "desc" }, { name: "asc" }],
+        orderBy: [{ topFit: "desc" }, { name: "asc" }],
         select: {
           name: true,
           slug: true,

@@ -11,6 +11,9 @@
 import { prisma } from "@/lib/prisma";
 import { discover } from "@/server/catalogue/discover";
 import { getCatalogue } from "@/server/catalogue/snapshot";
+import { getAuditDataset } from "@/server/recommendations/queries";
+import { scoreAudit } from "@/server/recommendations/scoring";
+import type { AuditInput } from "@/shared/recommendations/audit";
 
 const cases: Array<[problem: string, accepted: string[]]> = [
   // Office and online business.
@@ -52,6 +55,51 @@ const cases: Array<[problem: string, accepted: string[]]> = [
   ["translate court hearings into Hindi", ["indian-language-ai"]]
 ];
 
+// The boxes say "a small online shop that wants better marketing", so only the
+// typed problem can lead the audit to the right place.
+const misleadingBoxes: AuditInput = {
+  approvalMode: "owner-review",
+  budgetRange: "moderate",
+  businessFunctionSlug: "marketing",
+  companySize: "small-team",
+  dataReadiness: "accessible",
+  dataSensitivity: "low",
+  decisionOwner: "single-owner",
+  goals: ["save-time"],
+  industrySlug: "ecommerce",
+  integrationNeeds: [],
+  painPoints: ["manual-work"],
+  technicalComfort: "low",
+  urgency: "soon",
+  workflowMaturity: "documented",
+  workflowVolume: "weekly",
+  pilotTimeline: "2 weeks"
+};
+
+async function evalAudit() {
+  const dataset = await getAuditDataset();
+  const covered = new Set(
+    dataset.opportunities.flatMap(({ useCases }) => useCases.map(({ slug }) => slug))
+  );
+  let first = 0;
+  let topThree = 0;
+  let total = 0;
+
+  console.log("\nAudit, with boxes ticked for something else");
+  for (const [problem, accepted] of cases) {
+    if (!accepted.some((slug) => covered.has(slug))) continue;
+    total += 1;
+    const top = scoreAudit({ ...misleadingBoxes, problem }, dataset).topOpportunities;
+    const place = top.findIndex(({ useCases }) =>
+      useCases.some(({ slug }) => accepted.includes(slug))
+    );
+    if (place === 0) first += 1;
+    if (place >= 0) topThree += 1;
+    else console.log(`miss  ${problem}\n      got ${top.map(({ slug }) => slug).join(", ")}`);
+  }
+  console.log(`audit first ${first}/${total}, top three ${topThree}/${total}`);
+}
+
 async function main() {
   const catalogue = await getCatalogue();
   let first = 0;
@@ -74,6 +122,7 @@ async function main() {
   }
 
   console.log(`\nRight answer first: ${first}/${total}. In the top three: ${topThree}/${total}.`);
+  await evalAudit();
 }
 
 main()

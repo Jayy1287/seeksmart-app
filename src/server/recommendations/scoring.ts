@@ -1,5 +1,5 @@
 import { resolveMediaUrl } from "@/lib/media";
-import { buildSearchIndex, searchIndex } from "@/server/catalogue/search";
+import { buildSearchIndex, searchIndex, tokenize } from "@/server/catalogue/search";
 import { isOfferedIn } from "@/shared/catalogue";
 import {
   AUDIT_RULE_VERSION,
@@ -90,9 +90,12 @@ export type AuditDatasetToolFit = {
 
 const effortWeights = effortLevelWeights;
 const riskWeights = riskLevelWeights;
-const PROBLEM_POINTS = 40;
+/** Share of the final score that a described problem decides. */
+const PROBLEM_SHARE = 0.4;
+/** From here on a match is close enough to set the ticked function and industry aside. */
+const CLOSE_MATCH = 0.6;
 
-/** Scores every opportunity against the described problem; null if nothing can be matched. */
+/** Scores every opportunity 0-1 against the described problem; null if nothing can be matched. */
 function matchProblem(problem: string | undefined, dataset: AuditDataset) {
   if (!problem) {
     return null;
@@ -105,8 +108,15 @@ function matchProblem(problem: string | undefined, dataset: AuditDataset) {
     { text: opportunity.useCases.flatMap(({ asks }) => asks).join(" "), weight: 1 }
   ]);
   const hits = searchIndex(index, problem);
+  // One shared word out of several is a weak sign, even on the best hit.
+  const wordsNeeded = Math.min(new Set(tokenize(problem)).size, 2);
   return hits.length > 0
-    ? new Map(hits.map(({ item, score }) => [item.id, score / hits[0].score]))
+    ? new Map(
+        hits.map(({ item, matchedTerms, score }) => [
+          item.id,
+          (score / hits[0].score) * Math.min(1, matchedTerms.length / wordsNeeded)
+        ])
+      )
     : null;
 }
 
@@ -207,17 +217,16 @@ function scoreOpportunity({
       .join(" ")
   );
   const functionMismatch =
+    (problemMatch === null || problemMatch < CLOSE_MATCH) &&
     Boolean(selectedFunctionSlug) &&
     Boolean(opportunity.businessFunction?.slug) &&
     opportunity.businessFunction?.slug !== selectedFunctionSlug;
 
   let impactScore = 38;
   // What someone writes themselves says more than any box they tick.
-  if (problemMatch !== null) {
-    impactScore += Math.round(problemMatch * PROBLEM_POINTS);
-    if (problemMatch >= 0.6) {
-      reasons.push("Closely matches the problem you described.");
-    }
+  const closeMatch = problemMatch !== null && problemMatch >= CLOSE_MATCH;
+  if (closeMatch) {
+    reasons.push("Closely matches the problem you described.");
   }
   const industryMatch = opportunity.industries.find(
     (industry) => industry.slug === selectedIndustrySlug
@@ -228,7 +237,9 @@ function scoreOpportunity({
   } else if (opportunity.industries.length > 0) {
     // Mapped to other specific industries but not this one: still possible,
     // but it should not outrank a general or industry-matched opportunity.
-    impactScore -= 8;
+    if (!closeMatch) {
+      impactScore -= 8;
+    }
     cautions.push(
       `Usually seen in ${opportunity.industries
         .slice(0, 2)
@@ -424,6 +435,9 @@ function scoreOpportunity({
     ),
     99
   );
+  if (problemMatch !== null) {
+    score = Math.round(score * (1 - PROBLEM_SHARE) + problemMatch * 100 * PROBLEM_SHARE);
+  }
   if (functionMismatch) {
     score = Math.min(score, 84);
   }

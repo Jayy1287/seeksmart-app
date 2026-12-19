@@ -36,7 +36,7 @@ const weights = [
 ];
 
 const modifiers = [
-  { label: "Matches your own words", sign: "plus" as const },
+  { label: "Your own words decide 40%", sign: "plus" as const },
   { label: "Made for your industry", sign: "plus" as const },
   { label: "Fast payback", sign: "plus" as const },
   { label: "Specific keywords", sign: "plus" as const },

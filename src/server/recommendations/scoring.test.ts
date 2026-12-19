@@ -248,4 +248,20 @@ assert.deepEqual(
   [90, 60, null, undefined]
 );
 
+// What someone types outranks the boxes they tick.
+const typedProblem = scoreAudit(
+  { ...supportInput, problem: "Planning SEO content briefs takes too long" },
+  dataset
+);
+assert.equal(supportResult.topOpportunities[0]?.slug, "reduce-support-response-time");
+assert.equal(typedProblem.topOpportunities[0]?.slug, "create-seo-content-briefs");
+assert.ok(
+  typedProblem.topOpportunities[0]?.reasons.includes("Closely matches the problem you described.")
+);
+// Words that match nothing leave the ranking as it was.
+assert.deepEqual(
+  scoreAudit({ ...supportInput, problem: "zzz" }, dataset).topOpportunities,
+  supportResult.topOpportunities
+);
+
 console.log("Recommendation scoring tests passed.");
