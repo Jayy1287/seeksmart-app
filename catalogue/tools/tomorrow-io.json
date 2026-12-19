@@ -1,0 +1,75 @@
+{
+  "slug": "tomorrow-io",
+  "name": "Tomorrow.io",
+  "vendor": "The Tomorrow Companies",
+  "websiteUrl": "https://www.tomorrow.io/",
+  "slice": "energy-and-climate",
+  "categorySlug": "geospatial",
+  "shortDescription": "Watches your sites for lightning, ice, heat and wind using its own satellites, and says what to do and when.",
+  "longDescription": "Tomorrow.io turns weather into instructions for people running airports, railways, factories, lorries and events. You add your locations and your own limits, for example no crane work above a set wind speed, and the system watches forecasts around the clock and alerts staff when a limit will be crossed. Versions for each industry suggest actions such as calling de-icing crews early or moving a maintenance shift. Its forecasts draw on the company's own weather satellites as well as public data. A limited free plan covers one location, and developers can use a weather API. Safety managers must set the limits and keep following official storm warnings.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It owns weather satellites and checks every site against your own rules day and night. An assistant can read out a forecast when asked but will not wake the duty manager before lightning arrives.",
+    "assistantInstead": "For a single outdoor event next weekend, the national weather service and an assistant to write the wet-weather plan are enough."
+  },
+  "bestFor": "Operations teams with outdoor work or transport at many sites where an hour's notice of bad weather saves money.",
+  "notFor": "Long-range climate risk on buildings, or individuals who only want a daily forecast on their phone.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "travel-and-tourism",
+    "manufacturing-and-logistics",
+    "energy-and-utilities",
+    "construction-and-engineering",
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free plan: 5-day forecast, one monitored location and one alert. Enterprise plan by quote, with 14-day forecasts. Checked 2026-12-20.",
+  "integrations": [
+    "REST API"
+  ],
+  "alternatives": [
+    "DTN",
+    "Meteomatics",
+    "AccuWeather for Business"
+  ],
+  "useCases": [
+    {
+      "slug": "climate-risk",
+      "fitScore": 82,
+      "bestFor": "Day-to-day weather threats to staff, vehicles and sites.",
+      "limitations": "Covers days ahead, not decades, and the step from the free plan to a quoted contract is large.",
+      "implementationNote": "Write down the weather limits you already use for each task, then test alerts at one site for a season."
+    },
+    {
+      "slug": "vehicle-and-fleet-safety",
+      "fitScore": 64,
+      "bestFor": "Route weather warnings for lorry and rail operators.",
+      "limitations": "Gives no driver behaviour or vehicle data, and route weather is in the paid plan.",
+      "implementationNote": "Begin with the routes that lose most hours to snow or high wind."
+    }
+  ],
+  "evidence": "FOX Weather and Via Satellite reported in 2022 that JetBlue estimated savings of USD 50,000 a month per hub. JetBlue's venture arm had invested, so it is not a neutral customer.",
+  "sources": [
+    "https://www.tomorrow.io/",
+    "https://www.tomorrow.io/llms-full.txt",
+    "https://www.foxweather.com/lifestyle/jetblue-tomorrowio-weather-forecast-delays-cancellations",
+    "https://www.satellitetoday.com/technology/2022/11/08/jetblue-selects-tomorrow-io-for-weather-forecasting/"
+  ],
+  "checkedAt": "2026-12-20"
+}

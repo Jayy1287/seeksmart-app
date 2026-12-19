@@ -1,0 +1,59 @@
+{
+  "slug": "persefoni",
+  "name": "Persefoni",
+  "vendor": "Persefoni",
+  "websiteUrl": "https://www.persefoni.com/",
+  "slice": "energy-and-climate",
+  "categorySlug": "agriculture-and-environment",
+  "shortDescription": "Keeps a carbon ledger for firms and lenders, with a free self-serve plan for a company's first footprint.",
+  "longDescription": "Persefoni treats emissions like accounts: each figure sits in a ledger tied to the source entry and a version-controlled emission factor. A smaller firm can sign up for the free Pro plan, fill in forms on energy, travel and spending, and produce a footprint and reports to answer customer questionnaires. Larger firms use the Advanced plan for bulk uploads, integrations, approvals, reduction models and supplier requests. Banks and asset managers use it to measure the emissions behind loans and investments under the PCAF method. A built-in assistant answers accounting questions and unusual entries are flagged. A finance or sustainability lead should check totals before they are sent out.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "Every result is recorded against its entry, factor version and approval, so last year's figure can be reproduced for a customer or auditor. A chat with an assistant leaves no such ledger.",
+    "assistantInstead": "If a customer only asks whether you have a climate policy, or wants a short statement, an assistant can draft that without any carbon system."
+  },
+  "bestFor": "Small suppliers who must send a customer their footprint for free, and lenders or investors measuring financed emissions.",
+  "notFor": "Manufacturers whose main need is detailed product-by-product footprints or heavy factory energy monitoring.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Pro plan is free with no card, with several reports sold as add-ons. Advanced plan by quote only. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Watershed",
+    "Greenly",
+    "Normative",
+    "Sweep"
+  ],
+  "useCases": [
+    {
+      "slug": "carbon-accounting",
+      "fitScore": 87,
+      "bestFor": "A first footprint at no cost, or financed emissions for a bank or fund.",
+      "limitations": "The free plan has preset inventories, form entry and extra charges for some reports. Product footprints are not its main strength.",
+      "implementationNote": "Gather twelve months of energy bills, fuel and spending before signing up for the free plan."
+    }
+  ],
+  "evidence": "ESG News describes it as a leading choice for banks and investors, with over 500 enterprise customers and more than 9,000 organisations on the free tier.",
+  "sources": [
+    "https://www.persefoni.com/",
+    "https://www.persefoni.com/pricing",
+    "https://esgnews.com/persefoni-vs-watershed/"
+  ],
+  "checkedAt": "2026-12-20"
+}

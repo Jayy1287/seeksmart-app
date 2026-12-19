@@ -1,0 +1,67 @@
+{
+  "slug": "pano-ai",
+  "name": "Pano AI",
+  "vendor": "Pano",
+  "websiteUrl": "https://www.pano.ai/",
+  "slice": "energy-and-climate",
+  "categorySlug": "agriculture-and-environment",
+  "shortDescription": "Watches wide areas from mountaintop cameras, spots smoke with AI and alerts fire crews after a person confirms it.",
+  "longDescription": "Pano AI installs rotating cameras on towers and high ground and runs a round-the-clock watch for wildfire smoke. When its software sees something like smoke, human analysts rule out cloud and dust, then send confirmed alerts with images to utilities, fire agencies and landowners through its Pano 360 screen. Crews use the pictures to judge the location and how much to send. Arizona Public Service, Xcel Energy and state fire agencies use the cameras. The service suits remote, high-risk ground where nobody is likely to ring the emergency number early. It supports existing dispatch and evacuation decisions, which stay with the fire authority.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It supplies the cameras, the trained smoke detector and the people who verify each alert, every hour of the day. An assistant cannot see a hillside or wake a duty officer.",
+    "assistantInstead": "For a household fire plan or a list of what to pack for an evacuation, an assistant and your local fire service are enough."
+  },
+  "bestFor": "Power companies, fire agencies, forestry owners and counties with remote land and a high wildfire risk.",
+  "notFor": "Individual homeowners, or places with no clear line of sight, no tower sites or only a small budget.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "energy-and-utilities",
+    "public-sector",
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "north-america",
+      "australia-nz"
+    ],
+    "note": "Cameras are reported in the United States, Canada and Australia; coverage depends on installed stations."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. Press reports put it at about USD 50,000 per camera a year. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "ALERTCalifornia",
+    "Dryad Networks",
+    "Robotics Cats"
+  ],
+  "useCases": [
+    {
+      "slug": "climate-risk",
+      "fitScore": 80,
+      "bestFor": "Finding new wildfires early in remote country near power lines or forest.",
+      "limitations": "Covers one hazard only where cameras can see, and costs a great deal per camera.",
+      "implementationNote": "Map fire history against tower sites, then agree who receives alerts before any camera goes live."
+    },
+    {
+      "slug": "emergency-response",
+      "fitScore": 84,
+      "bestFor": "Giving dispatchers a confirmed location and live pictures before ground crews arrive.",
+      "limitations": "No independent study of missed fires or false alarms was found.",
+      "implementationNote": "Run joint drills with the dispatch centre and log alert times against first emergency calls."
+    }
+  ],
+  "evidence": "The Associated Press reported in May 2026 that a camera used by Arizona Public Service spotted the Diamond Fire, which crews held below seven acres. Xcel Energy has 126 cameras.",
+  "sources": [
+    "https://www.pano.ai/",
+    "https://www.adn.com/nation-world/2026/05/04/states-across-the-wildfire-prone-western-us-are-using-ai-for-early-detection/"
+  ],
+  "checkedAt": "2026-12-20"
+}

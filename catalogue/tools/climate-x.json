@@ -1,0 +1,73 @@
+{
+  "slug": "climate-x",
+  "name": "Climate X",
+  "vendor": "Climate X",
+  "websiteUrl": "https://www.climate-x.com/",
+  "slice": "energy-and-climate",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Puts a money figure on flood, fire, heat and other hazards for buildings and loan books, up to the year 2100.",
+  "longDescription": "Climate X estimates what extreme weather could cost a building or a whole portfolio. In its Spectra product a user searches an address, draws an outline or uploads a list, and receives scores and expected losses for 11 hazards under several climate futures. It draws on modelled data for about two billion buildings and pieces of infrastructure. Adapt then tests what measures such as flood barriers would cost and save. Carta links companies to their sites, so investors can see exposure they do not own directly. Reports support IFRS S2 and similar disclosures. Triodos Bank and CBRE are named users. Risk staff must review results, because models of this kind often disagree.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It holds hazard layers and building weaknesses for billions of addresses and calculates loss under each climate scenario. An assistant can describe flood risk in general but cannot run those models for your addresses.",
+    "assistantInstead": "For one property, use your government's free flood map and ask an assistant to explain what the result means."
+  },
+  "bestFor": "Banks, property investors and large occupiers that must report physical climate risk across many sites.",
+  "notFor": "A household checking one home, or a site needing an engineer's detailed drainage or structural study.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "real-estate",
+    "private-equity-and-investing",
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed through a demo; the site has no price page. Checked 2026-12-20.",
+  "integrations": [
+    "REST API"
+  ],
+  "alternatives": [
+    "MSCI (First Street)",
+    "Jupiter Intelligence",
+    "XDI",
+    "Mitiga Solutions"
+  ],
+  "useCases": [
+    {
+      "slug": "climate-risk",
+      "fitScore": 86,
+      "bestFor": "Screening hundreds or thousands of buildings for loss from several hazards.",
+      "limitations": "Vendors can differ widely on the same address, so one score should never decide a loan alone.",
+      "implementationNote": "Test it on 50 sites whose flood and storm history you know before using it on the full portfolio."
+    },
+    {
+      "slug": "underwriting",
+      "fitScore": 66,
+      "bestFor": "Adding physical hazard losses to property lending checks.",
+      "limitations": "It does not price policies or assess the borrower.",
+      "implementationNote": "Agree which hazard levels trigger a survey instead of an automatic refusal."
+    }
+  ],
+  "evidence": "FinTech Global reported that Triodos Bank is building Spectra and Adapt into its risk process. No independent accuracy test naming it was found; a GARP study of 13 vendors warns that outputs vary widely.",
+  "sources": [
+    "https://www.climate-x.com/",
+    "https://www.climate-x.com/spectra",
+    "https://fintech.global/2025/01/13/climate-x-links-with-triodos-bank-to-enhance-climate-resilience-for-smes/",
+    "https://www.garp.org/risk-intelligence/sustainability-climate/comparing-climate-risk-251023"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "google-flood-hub",
+  "name": "Google Flood Hub",
+  "vendor": "Google",
+  "websiteUrl": "https://sites.research.google/floods/",
+  "slice": "energy-and-climate",
+  "categorySlug": "geospatial",
+  "shortDescription": "Free map of AI river flood forecasts up to a week ahead, covering about 150 countries, many with few river gauges.",
+  "longDescription": "Flood Hub is a free public website from Google Research. You open the map, pick a river point near your town or project, and see whether the water is expected to pass warning or danger levels over the coming week. The forecasts come from a model trained on about 15,000 river basins, which lets it estimate rivers that have no gauge of their own. Expert layers show past flooding and the land that drains to each point. Aid groups and public agencies use it for planning: GiveDirectly used it to trigger cash payments in Kogi, Nigeria, before a flood peaked. National weather and water agencies remain the official source of warnings.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It runs a global river model and publishes fresh local forecasts for places with no gauge or local service. An assistant can look up news but cannot calculate next week's river level.",
+    "assistantInstead": "If your country has a good official flood warning service, sign up for that first and ask an assistant to help write a household plan."
+  },
+  "bestFor": "Aid workers, local officials, farmers' groups and residents near larger rivers where official forecasts are thin.",
+  "notFor": "Flash floods in towns, coastal surge, blocked drains, or pricing long-term flood risk for a building.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "nonprofits",
+    "public-sector",
+    "agriculture-and-food",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "River forecasts cover about 150 countries, but not every river or stretch within them."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free public website with no account needed to view the map. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "GloFAS",
+    "National flood warning services"
+  ],
+  "useCases": [
+    {
+      "slug": "climate-risk",
+      "fitScore": 84,
+      "bestFor": "A free early look at river flooding where local gauges are scarce.",
+      "limitations": "River floods only. Dams and fast flash floods are stated weak points, and it gives no loss figures.",
+      "implementationNote": "Compare its past warnings with local flood memory before choosing a trigger level."
+    },
+    {
+      "slug": "emergency-response",
+      "fitScore": 80,
+      "bestFor": "Deciding when to move people, stock or cash before a river peaks.",
+      "limitations": "It is not an official warning and sends no crews; local agencies must confirm.",
+      "implementationNote": "Write down who acts at warning level and at danger level, then rehearse it before the wet season."
+    }
+  ],
+  "evidence": "A three-year pilot with the World Meteorological Organization tested it beside national systems in four countries. GiveDirectly says all 53 Nigerian communities it targeted did flood in October 2024.",
+  "sources": [
+    "https://sites.research.google/floods/",
+    "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+    "https://www.givedirectly.org/flood-forecast-ai"
+  ],
+  "checkedAt": "2026-12-20"
+}

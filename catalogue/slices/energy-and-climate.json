@@ -1,0 +1,204 @@
+{
+  "slice": "energy-and-climate",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most here when it is fed by live meters, satellites, cameras or weather data: predicting power demand, running heating and cooling, spotting smoke or a rising river, and matching purchases to emission factors. It does not make weak data accurate, and models of long-term climate loss can disagree sharply about the same building. Savings and accuracy figures mostly come from sellers, so a side-by-side trial matters more than a brochure.",
+  "useCases": [
+    {
+      "slug": "carbon-accounting",
+      "outcome": "The company can state its emissions for a year, show where each figure came from and answer customers or regulators without starting again.",
+      "painPoints": [
+        "Customers ask for a carbon figure and nobody knows how to work it out",
+        "Bills, fuel cards and supplier data sit in dozens of files",
+        "Last year's number cannot be explained to an auditor"
+      ],
+      "requiredInputs": [
+        "Twelve months of energy, fuel and travel records",
+        "A purchase ledger with supplier names and amounts",
+        "A list of sites and companies to include"
+      ],
+      "successMetrics": [
+        "Share of emissions based on real use instead of spending",
+        "Days needed to finish the yearly footprint",
+        "Corrections raised by the auditor or customer"
+      ],
+      "implementationSteps": [
+        "Agree which sites, companies and year to include",
+        "Load energy and fuel first, then purchases",
+        "Have a person check the largest 20 lines and their factors",
+        "Ask the biggest suppliers for real figures and repeat each year"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-10 weeks",
+      "asks": [
+        "A big customer wants our carbon footprint and I don't know where to start",
+        "How do I work out how much pollution my business makes?",
+        "We have to fill in a form about our emissions to keep the contract",
+        "Our bank is asking about greenhouse gases",
+        "I have a pile of electricity and diesel bills, what do I do with them?",
+        "How much carbon goes into each thing we make?",
+        "The auditor wants proof of our green numbers",
+        "Our parent company in Japan wants CO2 figures every month"
+      ]
+    },
+    {
+      "slug": "energy-optimisation",
+      "outcome": "Less energy is wasted, more is used when it is cheap, and buyers know what demand or solar output to expect.",
+      "painPoints": [
+        "Heating and cooling run when the building is empty",
+        "Power costs jump at peak times without warning",
+        "Solar output changes faster than the plan does"
+      ],
+      "requiredInputs": [
+        "Half-hourly or hourly meter data for at least a year",
+        "Access to building controls, battery or charger",
+        "The tariff or supply contract, including peak charges"
+      ],
+      "successMetrics": [
+        "Energy used, adjusted for weather, against similar sites",
+        "Cost per unit at peak times",
+        "Forecast error by hour"
+      ],
+      "implementationSteps": [
+        "Find where the money goes by site and hour",
+        "Fix broken equipment and obvious schedules before adding AI",
+        "Trial on a few sites or one battery with a fair comparison",
+        "Set comfort, safety and reserve limits that people can override"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 months",
+      "asks": [
+        "Our electricity bill keeps going up and I can't see why",
+        "The shop's air conditioning runs all night",
+        "I've got solar panels and a battery, am I using them right?",
+        "When is the cheapest time to charge my car?",
+        "Our offices are freezing in summer and boiling in winter",
+        "How much power will our customers need next week?",
+        "Clouds keep wrecking our solar plan",
+        "We run 80 shops and each one sets its heating differently"
+      ]
+    },
+    {
+      "slug": "climate-risk",
+      "outcome": "People know which places are in danger from flood, fire, storm or heat, early enough to act or to change a decision.",
+      "painPoints": [
+        "Flooding or fire is noticed only when it has already arrived",
+        "Nobody knows which buildings are most exposed in future",
+        "Weather alerts are too broad to plan work around"
+      ],
+      "requiredInputs": [
+        "Exact locations of sites, homes or lines",
+        "Past flood, fire, storm and damage records",
+        "Agreed limits that trigger action and who is responsible"
+      ],
+      "successMetrics": [
+        "Hours of warning before damage",
+        "False alarms and missed events",
+        "Share of high-risk sites with a plan"
+      ],
+      "implementationSteps": [
+        "Decide whether you need warnings for this week or risk for future decades",
+        "Check official free warnings and maps first",
+        "Test a tool against past events you remember",
+        "Write down who acts at each alert level and rehearse it"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-12 weeks",
+      "asks": [
+        "Will our village flood this week?",
+        "I want to know if this house will flood in twenty years",
+        "How do we spot a bush fire before it reaches the farm?",
+        "Trees keep bringing down our power lines in storms",
+        "When should I send the crew home because of lightning?",
+        "The bank wants to know which of our buildings are in danger from the weather",
+        "It's getting too hot for my workers outside",
+        "Our river has no gauge and nobody warns us"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "answer-customer-carbon-requests",
+      "name": "Answer customers who ask for your carbon footprint",
+      "description": "Use a free or paid carbon ledger to turn bills, fuel and purchases into a figure you can explain and reuse for every questionnaire.",
+      "painPoint": "Suppliers lose days to each customer's carbon form and fear losing the contract over a number they cannot explain.",
+      "expectedBenefit": "One yearly figure that answers most requests, with the working kept for later questions.",
+      "startingPoint": "Gather a year of energy, fuel and purchase records and try Persefoni's free plan with one site.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-8 weeks",
+      "successMetrics": [
+        "Questionnaires answered on time",
+        "Hours spent per request",
+        "Share of figures backed by a bill"
+      ],
+      "businessFunction": "finance",
+      "industries": [
+        "manufacturing-and-logistics",
+        "agriculture-and-food",
+        "professional-services",
+        "technology-and-cybersecurity"
+      ],
+      "useCases": [
+        "carbon-accounting"
+      ]
+    },
+    {
+      "slug": "stop-heating-and-cooling-empty-buildings",
+      "name": "Stop heating and cooling empty buildings",
+      "description": "Let software adjust existing heating and cooling to weather, opening hours and power prices, after faults and schedules are put right.",
+      "painPoint": "Multi-site firms pay to run plant in empty shops and offices because nobody can watch every thermostat.",
+      "expectedBenefit": "Lower energy cost without new plant; one monitored university building saved about 10 percent.",
+      "startingPoint": "Pick five similar sites, record a baseline, fix faults and trial automatic control on them for one season.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "3-6 months",
+      "successMetrics": [
+        "Weather-adjusted energy use against control sites",
+        "Comfort complaints",
+        "Hours of plant running while closed"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "retail-and-hospitality",
+        "real-estate",
+        "education-and-training",
+        "healthcare-operations"
+      ],
+      "useCases": [
+        "energy-optimisation"
+      ]
+    },
+    {
+      "slug": "act-before-bad-weather-hits",
+      "name": "Act before floods, storms or fire arrive",
+      "description": "Link forecasts for your exact places to written limits, so that people, stock and vehicles move in time.",
+      "painPoint": "General warnings come too late or cover too wide an area, and staff are unsure who should decide.",
+      "expectedBenefit": "More hours to prepare and fewer arguments on the day, with a record of what was done.",
+      "startingPoint": "Choose three sites, look them up on Google Flood Hub and the official service, and write one trigger for each.",
+      "effortLevel": "LOW",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 weeks",
+      "successMetrics": [
+        "Hours between alert and arrival",
+        "Share of alerts acted on",
+        "Damage or stoppage per event"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "public-sector",
+        "nonprofits",
+        "energy-and-utilities",
+        "manufacturing-and-logistics",
+        "agriculture-and-food"
+      ],
+      "useCases": [
+        "climate-risk",
+        "emergency-response"
+      ]
+    }
+  ],
+  "gaps": "No affordable AI energy service for a single small shop or restaurant was found with checkable savings. Industrial energy tools in India and South-East Asia, and any product from Latin America, showed only seller claims or market reports. Independent accuracy tests are missing for wildfire cameras, tree-risk models and most climate loss scores. Home battery automation could be supported with evidence only in Australia. Rain forecasts by text for African farmers deserve another look: ignitia's site showed no content."
+}

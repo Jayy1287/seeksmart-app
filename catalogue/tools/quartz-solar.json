@@ -1,0 +1,64 @@
+{
+  "slug": "quartz-solar",
+  "name": "Quartz Solar",
+  "vendor": "Open Climate Fix",
+  "websiteUrl": "https://www.quartz.solar/",
+  "slice": "energy-and-climate",
+  "categorySlug": "agriculture-and-environment",
+  "shortDescription": "Forecasts solar output from minutes to days ahead using satellite cloud images, for grid operators and power traders.",
+  "longDescription": "Quartz Solar is made by Open Climate Fix, a non-profit. It combines live satellite pictures of cloud, several weather forecasts, terrain and recent panel readings to predict how much solar power will arrive, updating every few minutes. National forecasts are offered for Great Britain and the Netherlands, and forecasts can be made for individual sites. Results come through a web view or an API that feeds trading and balancing models. Control-room staff at Britain's grid operator use it when deciding how much back-up power to hold; Octopus Energy's trading desk is another user. Much of the code is open source, so technical teams can inspect it or test their own version.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It reads new satellite images and live solar readings every few minutes and turns them into megawatts. An assistant has no live feed and no model trained to follow cloud across a country.",
+    "assistantInstead": "For a rough yearly yield from a few rooftop panels, a free calculator such as PVGIS or an assistant is enough."
+  },
+  "bestFor": "Grid operators, energy suppliers, traders and solar portfolio owners whose costs depend on within-day solar output.",
+  "notFor": "Homeowners wanting advice on panels, or companies needing a forecast of total electricity demand.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "uk-ireland",
+      "europe"
+    ],
+    "note": "Ready-made national forecasts cover Great Britain and the Netherlands; work elsewhere, such as India, is by project."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Free trial offered on the product site; paid plans need a quote. Checked 2026-12-20.",
+  "integrations": [
+    "REST API"
+  ],
+  "alternatives": [
+    "Solcast",
+    "Amperon",
+    "Meteomatics"
+  ],
+  "useCases": [
+    {
+      "slug": "energy-optimisation",
+      "fitScore": 88,
+      "bestFor": "Within-day solar forecasts for balancing, reserve or trading decisions.",
+      "limitations": "Solar only as a ready product, and the halved-error figure comes from the maker.",
+      "implementationNote": "Run it beside your present forecast for a month that includes broken cloud, and compare the errors by hour."
+    }
+  ],
+  "evidence": "It is live in the control room of Britain's National Energy System Operator. The Energyst and pv magazine report savings of at least GBP 30 million a year, a figure supplied by Open Climate Fix.",
+  "sources": [
+    "https://www.quartz.solar/",
+    "https://openclimatefix.org/",
+    "https://theenergyst.com/national-energy-system-operator-adopts-ai-solar-forecasting-to-save-30m/",
+    "https://www.pv-magazine.com/2025/11/07/ai-powered-solar-forecasting-helps-uk-grid-operator-reduce-balancing-costs/"
+  ],
+  "checkedAt": "2026-12-20"
+}

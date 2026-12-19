@@ -1,0 +1,65 @@
+{
+  "slug": "overstory",
+  "name": "Overstory",
+  "vendor": "Overstory",
+  "websiteUrl": "https://www.overstory.com/",
+  "slice": "energy-and-climate",
+  "categorySlug": "geospatial",
+  "shortDescription": "Reads satellite images to show power companies which trees are most likely to cause outages or start fires.",
+  "longDescription": "Overstory studies satellite and aerial images along power lines and records tree height, health, distance from the wires and dry ground fuel. Planners see each stretch of line ranked by risk and can compare trimming budgets, schedules and likely results before sending crews. Models launched in April 2026 add a utility's own history of outages and ignitions to predict where the next ones may occur. Plans can be linked with work orders, weather stations and other sensors already in use. Hydro Ottawa, OG&E and Inland Power are named customers. Foresters and line crews still inspect trees on the ground and decide what to cut.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It turns fresh imagery of thousands of kilometres of line into a ranked list of individual trees, using models checked by arborists. An assistant has neither the imagery nor the network map.",
+    "assistantInstead": "For a few trees near one building, call a qualified tree surgeon or the power company; an assistant can help word the request."
+  },
+  "bestFor": "Electricity networks with long overhead lines through trees, large trimming budgets or wildfire exposure.",
+  "notFor": "Small landowners, underground networks, or utilities unwilling to share line locations and outage records.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; the site offers a demo but shows no price. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "AiDash",
+    "LiveEO",
+    "Sharper Shape"
+  ],
+  "useCases": [
+    {
+      "slug": "climate-risk",
+      "fitScore": 76,
+      "bestFor": "Finding where storms, trees and dry fuel threaten a power network.",
+      "limitations": "Covers power lines only, and results depend on trimming crews acting on the list.",
+      "implementationNote": "Start with the circuits that had the most tree-related faults in the past three years."
+    },
+    {
+      "slug": "geospatial-analysis",
+      "fitScore": 82,
+      "bestFor": "Regular tree-level mapping along thousands of kilometres of line.",
+      "limitations": "Not a general mapping tool; the output is built around utility vegetation work.",
+      "implementationNote": "Have arborists check a random sample of flagged trees on the ground before changing the plan."
+    }
+  ],
+  "evidence": "Vendor sources only: Overstory reports 48 percent fewer vegetation outages year over year at Hydro Ottawa and says six of North America's ten largest utilities use it.",
+  "sources": [
+    "https://www.overstory.com/",
+    "https://www.aap.com.au/aapreleases/cision20260421ae40056/"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "brainbox-ai",
+  "name": "BrainBox AI",
+  "vendor": "Trane Technologies",
+  "websiteUrl": "https://brainboxai.com/en/",
+  "slice": "energy-and-climate",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Adjusts a building's existing heating and cooling every few minutes using weather, tariff and occupancy forecasts.",
+  "longDescription": "BrainBox AI, now part of Trane Technologies, connects to the heating, ventilation and cooling controls a building already has. After a learning period it predicts how each zone will warm or cool, then sends small changes back to the equipment about every five minutes, taking account of weather, electricity prices and how clean the grid is. It links through a controls gateway, or through cloud thermostats in smaller shops. A companion called ARIA answers facility managers' questions about their sites. Retail chains such as Dollar Tree and Sleep Country, offices and a university use it. Facilities staff still set comfort limits and look after faults and repairs.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously",
+      "specialised-model"
+    ],
+    "why": "It writes new settings to real equipment day and night, based on a thermal model of that building. An assistant can suggest a schedule but cannot run the plant or react to this afternoon's weather.",
+    "assistantInstead": "For one small office with a basic thermostat, ask an assistant for a sensible heating schedule and set it yourself."
+  },
+  "bestFor": "Retail chains, offices and campuses with many heating and cooling units and controls that can accept remote commands.",
+  "notFor": "Homes, buildings with no controllable equipment, or sites whose main energy use is production machinery.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "real-estate",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; no price is shown. Checked 2026-12-20.",
+  "integrations": [
+    "Niagara Framework",
+    "BACnet",
+    "Project Haystack"
+  ],
+  "alternatives": [
+    "Schneider Electric Building Advisor",
+    "Johnson Controls OpenBlue",
+    "Honeywell Forge"
+  ],
+  "useCases": [
+    {
+      "slug": "energy-optimisation",
+      "fitScore": 87,
+      "bestFor": "Cutting heating and cooling bills across many similar buildings without replacing plant.",
+      "limitations": "The vendor advertises up to 25 percent lower energy cost, but a monitored project found about 10. Poorly maintained equipment limits gains.",
+      "implementationNote": "Pilot five sites against five similar ones left alone, and compare weather-adjusted bills after a full season."
+    }
+  ],
+  "evidence": "A year-long project at Loyola University Chicago, reported by Construction Dive, found 10 percent lower heating and cooling energy costs. The case study itself came from the vendor.",
+  "sources": [
+    "https://brainboxai.com/en/",
+    "https://brainboxai.com/en/solutions/ai-control",
+    "https://brainboxai.com/en/case-studies",
+    "https://www.constructiondive.com/news/loyola-university-cuts-hvac-costs-and-emissions-ai-algorithm/715984/"
+  ],
+  "checkedAt": "2026-12-20"
+}

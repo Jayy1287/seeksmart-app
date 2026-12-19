@@ -1,0 +1,70 @@
+{
+  "slug": "amber-smartshift",
+  "name": "Amber SmartShift",
+  "vendor": "Amber Electric",
+  "websiteUrl": "https://www.amber.com.au/",
+  "slice": "energy-and-climate",
+  "categorySlug": "personal-life",
+  "shortDescription": "Runs an Australian home battery or car charger around live wholesale prices, buying cheap power and selling at peaks.",
+  "longDescription": "Amber is an Australian electricity retailer that passes on the wholesale price, which changes through the day, for a monthly fee. SmartShift is its automation. After a household switches supplier and links a compatible battery, the software studies its solar output, usual use and the price forecast, then decides when to store, use, buy or export power. You can set a reserve for power cuts or take over by hand in the app. It can also delay car charging until prices fall. Results vary by state, battery size and habits, and some months will cost more. People who need a steady bill, or who cannot cope with a high one, should compare an ordinary fixed plan first.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It controls the battery in your garage through the day and trades at the live grid price under a licensed electricity account. An assistant can explain tariffs but cannot switch your battery on and off.",
+    "assistantInstead": "If you have no battery or electric car, paste your bill into an assistant and use the government's free Energy Made Easy comparison site."
+  },
+  "bestFor": "Australian homes with a battery and solar panels, or an electric car, whose owners accept a bill that moves each month.",
+  "notFor": "Homes without a battery or flexible use, tenants on tight budgets, and anyone outside Amber's Australian network areas.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "australia-nz"
+    ],
+    "note": "Sold only in parts of Australia on the national market: NSW, Victoria, South Australia, Queensland and the ACT. Not New Zealand."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 16,
+  "pricingNote": "AUD 25 a month (about USD 16 at 0.646) plus the wholesale price of power and network charges. Checked 2026-12-20.",
+  "integrations": [
+    "Tesla Powerwall",
+    "Sungrow SBR",
+    "SolarEdge Home Battery",
+    "Sigenergy SigenStor"
+  ],
+  "alternatives": [
+    "Octopus Energy",
+    "tado",
+    "Tibber"
+  ],
+  "useCases": [
+    {
+      "slug": "energy-optimisation",
+      "fitScore": 80,
+      "bestFor": "Letting a home battery earn from price swings without daily attention.",
+      "limitations": "Australia only, exposed to price spikes, and some battery owners report little or no saving.",
+      "implementationNote": "Compare your last twelve months of bills with a fixed plan, and set a battery reserve before switching."
+    },
+    {
+      "slug": "home-and-garden",
+      "fitScore": 70,
+      "bestFor": "Automatic timing of battery and car charging at home.",
+      "limitations": "Works only with listed equipment and does not control most household appliances.",
+      "implementationNote": "Check that your exact battery and charger models are supported before you change supplier."
+    }
+  ],
+  "evidence": "Gridly's June 2026 review says it is likely to save money for battery owners but is a poor fit for people who need predictable bills. Amber says more than 100,000 homes use it.",
+  "sources": [
+    "https://www.amber.com.au/",
+    "https://www.amber.com.au/solar-and-battery",
+    "https://www.gridly.com.au/blog/amber-electric-review-australia"
+  ],
+  "checkedAt": "2026-12-20"
+}

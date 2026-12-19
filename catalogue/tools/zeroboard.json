@@ -1,0 +1,70 @@
+{
+  "slug": "zeroboard",
+  "name": "Zeroboard",
+  "vendor": "Zeroboard Inc.",
+  "websiteUrl": "https://en.zeroboard.jp/",
+  "slice": "energy-and-climate",
+  "categorySlug": "agriculture-and-environment",
+  "shortDescription": "Calculates emissions for Japanese groups and their suppliers, with Japan's AIST-IDEA factors and local filings built in.",
+  "longDescription": "Zeroboard is a Japanese cloud service for emissions and wider environmental records. Group companies and suppliers enter energy, waste, water and purchasing data once, approval steps control what is accepted, and the system works out direct, energy and supply-chain emissions as well as footprints for single products. About 400 selected factors from the national AIST-IDEA database come as standard, with the full set available, and they update on their own. The same data can feed Energy Conservation Act reports and SSBJ or CSRD disclosures. In-house specialists help with set-up. The company says 16,000 firms, counting group companies, use its services. Figures should be approved by the environment team before filing.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It includes the licensed Japanese emission factors that local reporting relies on, and runs approvals across a whole corporate group. An assistant cannot supply that database or collect sign-off from subsidiaries.",
+    "assistantInstead": "If you only need a Japanese disclosure rule explained, or a supplier letter translated, an assistant does that well."
+  },
+  "bestFor": "Japanese companies and their Asian factories or suppliers that must report to Japanese rules or a Japanese parent company.",
+  "notFor": "Firms with no Japanese operations or customers, or anyone seeking a free tool or heavy automation by AI agents.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "automotive-and-mobility",
+    "energy-and-utilities",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia",
+      "southeast-asia"
+    ],
+    "note": "Built around Japanese rules and factor data, with sales in Japan and support for group sites in Asia."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; the product pages show no price. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Terrascope",
+    "Persefoni",
+    "Watershed"
+  ],
+  "useCases": [
+    {
+      "slug": "carbon-accounting",
+      "fitScore": 83,
+      "bestFor": "Group-wide and product footprints that must satisfy Japanese customers, parents or regulators.",
+      "limitations": "Narrow outside Japan, no public price, and the pages read offer little detail on what its AI does.",
+      "implementationNote": "Set up one factory and one subsidiary first so that approval steps are tested before the group roll-out."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 66,
+      "bestFor": "Japanese environmental filings that share data with the emissions record.",
+      "limitations": "Covers environmental and sustainability duties only.",
+      "implementationNote": "List the filings you make each year and confirm which report formats are included."
+    }
+  ],
+  "evidence": "Its 2023 funding round included Kansai Electric, Toyota Tsusho, Sumitomo and MUFG Bank as investors. The company reports 16,000 user firms in October 2026, a figure nobody else has checked.",
+  "sources": [
+    "https://en.zeroboard.jp/",
+    "https://en.zeroboard.jp/service/zeroboard",
+    "https://en.prnasia.com/story/394308-0.shtml"
+  ],
+  "checkedAt": "2026-12-20"
+}
