@@ -1,0 +1,72 @@
+{
+  "slug": "scanform",
+  "name": "ScanForm",
+  "vendor": "QED.ai",
+  "websiteUrl": "https://about.scanform.ai",
+  "slice": "document-processing",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Turns handwritten paper forms and clinic registers into checked data from a phone photo, including where power is unreliable.",
+  "longDescription": "ScanForm lets people keep writing on paper while the data still reaches a computer. The programme works with QED.ai to lay out its register or questionnaire as a scannable form with boundary lines and QR codes. Staff fill it in by pen, photograph the page on a cheap phone, and the photo uploads when there is a signal. Handwriting is read, uncertain or illogical entries are flagged, and the results come out as spreadsheets, summaries or reports for the DHIS2 health system. Ministries of health, aid programmes, clinical trials and school attendance projects use it, mainly in Africa. A trained data manager should check flagged records before health decisions are based on them.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It joins a printed form, a phone camera that works offline and recognition tuned to local handwriting, then feeds daily national reports. An assistant can read one photo, but does not track thousands of sites, missing pages or form logic.",
+    "assistantInstead": "For one survey of a few dozen forms, photograph them, ask an assistant for a table and check every row."
+  },
+  "bestFor": "Health, aid, census and school programmes collecting the same paper form at many sites with poor connectivity.",
+  "notFor": "Digitising old or existing forms as they are, since pages must be redesigned in the ScanForm layout first.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "nonprofits",
+    "public-sector",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Most deployments are in Sub-Saharan Africa, including Malawi, Cameroon, Kenya and Nigeria. Handwriting is checked locally before a new country starts."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public prices. Organisations fill in an enquiry form and get an offer based on forms and volume. Checked 20 December 2026.",
+  "integrations": [
+    "DHIS2",
+    "Excel"
+  ],
+  "alternatives": [
+    "SnapiForm",
+    "KoboToolbox"
+  ],
+  "useCases": [
+    {
+      "slug": "idp-forms-and-records",
+      "fitScore": 88,
+      "bestFor": "Routine registers and questionnaires filled in by hand at hundreds of remote sites.",
+      "limitations": "Cannot read your current forms unaltered, and starting needs a design and testing phase with the vendor.",
+      "implementationNote": "Convert one register, run it beside manual entry at a few sites, and compare both sets before expanding."
+    },
+    {
+      "slug": "africa-business-operations",
+      "fitScore": 70,
+      "bestFor": "Getting timely figures from clinics, schools and field teams that still work on paper.",
+      "limitations": "Built for programmes and ministries, not for ordinary company invoices or sales paperwork.",
+      "implementationNote": "Agree who owns the data and where it is hosted before any personal records are photographed."
+    }
+  ],
+  "evidence": "Vendor sources only: QED.ai reports national use in Malawi since 2022 with over 20 million HIV testing records digitised. MIT Solve made it a semi-finalist in its 2026 health challenge.",
+  "sources": [
+    "https://about.scanform.ai/",
+    "https://about.scanform.ai/faq",
+    "https://about.scanform.ai/programs",
+    "https://solve.mit.edu/solutions/107211"
+  ],
+  "checkedAt": "2026-12-20"
+}

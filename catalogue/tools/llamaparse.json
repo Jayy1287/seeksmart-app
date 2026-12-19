@@ -1,0 +1,76 @@
+{
+  "slug": "llamaparse",
+  "name": "LlamaParse",
+  "vendor": "LlamaIndex",
+  "websiteUrl": "https://www.llamaindex.ai/llamaparse",
+  "slice": "document-processing",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Developer service that turns complex PDFs, tables and scans into clean data, with a source and confidence for each value.",
+  "longDescription": "LlamaParse is a building block for teams making their own software. Code sends it a PDF, Office file or image, and it returns the text in reading order with tables and charts kept intact. A second service pulls out fields you define and gives each one a confidence score and a pointer to where it was found. Teams choose a cheap mode for plain pages and a dearer one for dense reports. It can run in the company's cloud account or on its own servers, and a simpler free version runs on a laptop. Finance, insurance and research software teams use it to feed search tools and assistants. Developers should build a review step for low-confidence values.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It processes whole libraries through its own page-reading models and returns data a program can use, with evidence for every field. An assistant handles one conversation at a time and gives no stable format for software.",
+    "assistantInstead": "To pull one table out of one report, upload it to an assistant and check the numbers."
+  },
+  "bestFor": "Developers building search, lending, insurance or research software on top of difficult documents.",
+  "notFor": "Offices without a developer that want an inbox, approval screen and ready accounting links.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "technology-and-cybersecurity",
+    "finance-and-accounting",
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Data can be kept in North America or the EU."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 500,
+  "pricingNote": "10,000 free credits a month, then $1.25 per 1,000; pages cost from 1 to 25 credits to parse. The Pro plan is $500 a month with 500,000 credits. Checked 20 December 2026.",
+  "integrations": [
+    "Python",
+    "TypeScript",
+    "REST API",
+    "MCP"
+  ],
+  "alternatives": [
+    "Reducto",
+    "Extend",
+    "Upstage Document AI"
+  ],
+  "useCases": [
+    {
+      "slug": "document-extraction",
+      "fitScore": 82,
+      "bestFor": "Feeding your own software with tables and fields from long, complex files.",
+      "limitations": "You must build the review screen, routing and system links around it.",
+      "implementationNote": "Compare the cheap and dear modes on thirty hard pages before choosing a default."
+    },
+    {
+      "slug": "agent-building",
+      "fitScore": 70,
+      "bestFor": "Giving an assistant or search tool accurate page content to work from.",
+      "limitations": "Covers document reading only; the rest of the agent is your own work.",
+      "implementationNote": "Keep the page reference with every extracted passage so users can check the source."
+    }
+  ],
+  "evidence": "Vendor sources only: a case study says life insurance firm Pathwork reads 40,000 pages a week with it. Its leading benchmark scores come from tests LlamaIndex ran itself, though an independent directory notes the data and code are public.",
+  "sources": [
+    "https://www.llamaindex.ai/llamaparse",
+    "https://www.llamaindex.ai/pricing",
+    "https://www.llamaindex.ai/customers",
+    "https://idp-software.com/vendors/llamaparse/"
+  ],
+  "checkedAt": "2026-12-20"
+}

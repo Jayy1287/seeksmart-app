@@ -1,0 +1,71 @@
+{
+  "slug": "transkribus",
+  "name": "Transkribus",
+  "vendor": "READ-COOP",
+  "websiteUrl": "https://www.transkribus.org",
+  "slice": "document-processing",
+  "categorySlug": "research",
+  "shortDescription": "Reads historical handwriting in archives, parish registers and letters, and lets you train a model on one hand or script.",
+  "longDescription": "Transkribus turns scans of old handwritten documents into searchable text. You upload page images, choose one of its recognition models and correct the result beside the original. If a clerk, dialect or script defeats the ready-made models, you transcribe a sample and train your own, then run it over the rest of the collection. It also reads tables and form fields, and collections can be published as a searchable site. Archives, museums, historians and family researchers use it. It belongs to a European cooperative whose members include heritage institutions, and data is held on servers in Europe. Expect to check names and dates by hand.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "You can train a recognition model on the exact handwriting in your collection and apply it to thousands of pages, keeping text linked to each line of the scan. An assistant cannot be trained this way and may quietly rewrite what it cannot read.",
+    "assistantInstead": "For a single letter or certificate, try an assistant first: one genealogist found ChatGPT read old Italian records better than the free Transkribus models."
+  },
+  "bestFor": "Archives, historians and local history groups with many pages in the same hand, period or script.",
+  "notFor": "Someone with one or two letters to read, or an office that needs data from modern business forms.",
+  "audience": [
+    "individual",
+    "small-team",
+    "enterprise"
+  ],
+  "industries": [
+    "science-and-academia",
+    "public-sector",
+    "nonprofits",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free plan with 50 credits a month; a page of text uses about 1 credit. Scholar is €99 a year and Team €449 a year for five people, including Austrian VAT. Monthly billing exists but its price was not read. Organisations need a quote. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Handwriting OCR",
+    "eScriptorium"
+  ],
+  "useCases": [
+    {
+      "slug": "idp-forms-and-records",
+      "fitScore": 90,
+      "bestFor": "Making large collections of historical handwriting searchable, with models trained on the hand.",
+      "limitations": "Results on unfamiliar hands can be poor until a model is trained, and training needs accurate sample transcriptions.",
+      "implementationNote": "Transcribe 50 to 100 pages of one hand first, train on those, then measure errors on pages it has not seen."
+    },
+    {
+      "slug": "document-extraction",
+      "fitScore": 66,
+      "bestFor": "Pulling names, dates and columns out of registers and other historical tables.",
+      "limitations": "Field and table reading costs extra credits and is aimed at heritage material, not invoices or live business paperwork.",
+      "implementationNote": "Mark up the columns on a few typical register pages before paying to process the whole series."
+    }
+  ],
+  "evidence": "Amsterdam's public algorithm register, updated December 2026, lists it in use since 2022 to make the city archive's notarial and civil records searchable, and warns that uncorrected text contains errors.",
+  "sources": [
+    "https://www.transkribus.org/pricing",
+    "https://www.transkribus.org/for-museums",
+    "https://algoritmes.overheid.nl/nl/algoritme/gm0363/68547699/transcriptieplatform-transkribus",
+    "https://projects.research-and-innovation.ec.europa.eu/en/horizon-magazine/machine-learning-and-big-data-are-unlocking-europes-archives",
+    "https://missiongenealogy.substack.com/p/is-transkribus-the-best-ai-for-handwritten"
+  ],
+  "checkedAt": "2026-12-20"
+}

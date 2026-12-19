@@ -1,0 +1,80 @@
+{
+  "slug": "dx-suite",
+  "name": "DX Suite",
+  "vendor": "AI inside",
+  "websiteUrl": "https://dx-suite.com/",
+  "slice": "document-processing",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Japanese service that reads handwritten and printed forms, checks the result and passes it to business systems.",
+  "longDescription": "DX Suite reads the paper, fax and PDF forms that still carry much Japanese office work. It handles handwriting, skewed scans, ruled boxes and tables that run over several pages, and sorts mixed piles by form type. Staff can have fields picked out without drawing boxes, or fix the positions for a standard form. A checking feature flags likely misreadings for a person. Higher plans add agents that compare an order or invoice with company records and wait for approval before registering it. Councils, manufacturers, insurers and back offices use it. The service, documents and support are in Japanese, and staff should confirm flagged fields before they reach a live system.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "Its models are trained on Japanese forms and handwriting, and it sorts, reads, flags doubtful characters and records approvals across thousands of pages. An assistant gives one answer at a time without that queue or audit record.",
+    "assistantInstead": "For a few Japanese receipts or a single application form, photograph them and ask an assistant, then check the characters."
+  },
+  "bestFor": "Japanese councils and companies that key in hundreds or thousands of handwritten or faxed forms each month.",
+  "notFor": "Organisations outside Japan, or small offices with too few pages to justify a fixed monthly fee.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "manufacturing-and-logistics",
+    "insurance-operations",
+    "finance-and-accounting"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Sold and supported in Japanese for the Japanese market."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 255,
+  "pricingNote": "Lite from 40,000 yen a month (about $255, converted) with 18,000 yen of use included and no setup fee. Standard is 100,000 and Pro 200,000 yen, each with 200,000 yen setup. Excludes tax; extra use is metered. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "SmartRead",
+    "Smart OCR",
+    "LINE WORKS OCR"
+  ],
+  "useCases": [
+    {
+      "slug": "idp-forms-and-records",
+      "fitScore": 90,
+      "bestFor": "High volumes of Japanese handwriting on applications, inspection sheets and faxed orders.",
+      "limitations": "Monthly minimums and Japanese-only service shut out small or foreign offices.",
+      "implementationNote": "Use the paid trial on one real form type and count how many characters staff still correct."
+    },
+    {
+      "slug": "document-extraction",
+      "fitScore": 82,
+      "bestFor": "Pulling fields from invoices, orders and quotes whose layouts differ by supplier.",
+      "limitations": "The agent steps that check company data need the dearer plans and more setup.",
+      "implementationNote": "Begin with field extraction to CSV, then add record matching once corrections are rare."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 80,
+      "bestFor": "Council and back-office work in Japan that still arrives by fax or paper.",
+      "limitations": "Covers Japan, not the wider region, and works best where forms repeat often.",
+      "implementationNote": "Ask a local reseller about private network access if you handle resident records."
+    }
+  ],
+  "evidence": "NTT East's case page for Chiba City reports a 2019 trial on resident tax forms with 96.25% of characters needing no correction and about 600 staff hours a year saved.",
+  "sources": [
+    "https://dx-suite.com/",
+    "https://dx-suite.com/price/",
+    "https://business.ntt-east.co.jp/case/chibacity-ai-ocr-rpa.html",
+    "https://it.impress.co.jp/articles/-/28414",
+    "https://boxil.jp/mag/a11078/",
+    "https://boxil.jp/mag/a8762/"
+  ],
+  "checkedAt": "2026-12-20"
+}

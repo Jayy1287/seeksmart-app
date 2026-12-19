@@ -1,0 +1,78 @@
+{
+  "slug": "docsumo",
+  "name": "Docsumo",
+  "vendor": "Docsumo",
+  "websiteUrl": "https://www.docsumo.com",
+  "slice": "document-processing",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Collects, sorts and cross-checks the many documents in a loan, insurance or claims file before anyone makes a decision.",
+  "longDescription": "Docsumo works on files made of several documents. For a small business loan it gathers bank statements, a tax return and an identity document from email or an upload page, splits and labels them, reads the figures, and checks that names match and deposits agree with reported income. Missing pages can be chased by email. Cases that pass go to the lending or claims system by API; the rest wait in a queue with the reason shown. It covers invoices, insurance certificates, rent rolls and freight bills too. Lenders, insurers, property firms and their service providers use it. A qualified underwriter or claims handler must still make and sign off the decision.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It keeps a case open until every document has arrived, compares them under your rules, scores its confidence field by field and posts approved data to the lending system. An assistant can read the pack but cannot chase, queue or post it.",
+    "assistantInstead": "For one loan pack or certificate, an assistant with file upload can list the figures and point out mismatches for you to check."
+  },
+  "bestFor": "Lenders, brokers and insurers handling hundreds of multi-document applications or claims each month.",
+  "notFor": "Very small offices, or anyone needing only one simple form turned into a spreadsheet.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "insurance-operations",
+    "real-estate",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 500,
+  "pricingNote": "5,000 free credits valid for 30 days, then pay-as-you-go at about 16 cents a standard page. Team is $500 a month with 25,000 credits; Business is $2,500 with 167,000. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Ocrolus",
+    "Nanonets",
+    "ABBYY Vantage"
+  ],
+  "useCases": [
+    {
+      "slug": "document-extraction",
+      "fitScore": 85,
+      "bestFor": "Bank statements, tax forms and certificates that must agree with each other.",
+      "limitations": "The plan limits live workflows to two on Team, and it relies on outside language models.",
+      "implementationNote": "Run fifty closed files through it and compare the flags with what your reviewers found at the time."
+    },
+    {
+      "slug": "underwriting",
+      "fitScore": 74,
+      "bestFor": "Preparing a checked set of figures before a person assesses a loan or policy.",
+      "limitations": "Gives figures and flags, not a credit or risk decision, which stays with your staff.",
+      "implementationNote": "Write your match rules down first, such as how far deposits may differ from stated income."
+    },
+    {
+      "slug": "claims-processing",
+      "fitScore": 68,
+      "bestFor": "Sorting claim packets and spotting missing pages or mismatched names.",
+      "limitations": "Not a claims system: payment, reserves and correspondence stay where they are.",
+      "implementationNote": "Choose one claim type with a fixed document list for the first workflow."
+    }
+  ],
+  "evidence": "Vendor sources only: Docsumo describes Indian lender PaySense, later part of PayU, using it on bank statements and IDs. An independent directory confirms prices, hosting regions and company details.",
+  "sources": [
+    "https://www.docsumo.com/",
+    "https://www.docsumo.com/pricing",
+    "https://www.docsumo.com/customers/case-studies/payu",
+    "https://idp-software.com/vendors/docsumo/"
+  ],
+  "checkedAt": "2026-12-20"
+}

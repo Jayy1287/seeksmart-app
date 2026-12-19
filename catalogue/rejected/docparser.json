@@ -1,0 +1,8 @@
+{
+  "slug": "docparser",
+  "name": "Docparser",
+  "websiteUrl": "https://docparser.com/",
+  "slice": "document-processing",
+  "reason": "Long-running tool that pulls fields from PDFs using rules you set for each layout, from $39 a month. It does the same job as Parseur, which adds AI reading for changing layouts and has a free tier, so a second listing would add little.",
+  "checkedAt": "2026-12-20"
+}

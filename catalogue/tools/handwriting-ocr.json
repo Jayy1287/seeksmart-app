@@ -1,0 +1,76 @@
+{
+  "slug": "handwriting-ocr",
+  "name": "Handwriting OCR",
+  "vendor": "Handwriting OCR",
+  "websiteUrl": "https://www.handwritingocr.com/",
+  "slice": "document-processing",
+  "categorySlug": "productivity",
+  "shortDescription": "Pay-as-you-go service that turns photographed or scanned handwriting into Word, Excel or searchable PDF files.",
+  "longDescription": "Handwriting OCR does one job for people who have no archive department or project budget. You upload photos or PDFs of letters, diaries, forms or ledgers, and it returns typed text in minutes, as a Word document, searchable PDF or spreadsheet. On the Pro plan you can name the fields on a repeated form, such as patient name and date, and get one row per form. It also works inside Google Drive and Gmail, and an edition for your own servers is sold to organisations. Family historians, small charities, lawyers and insurance agents use it. Files are deleted on a schedule you choose. Always compare names, dates and amounts with the original, especially on damaged pages.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It is tuned for cursive and damaged pages and runs hundreds or thousands at once into finished files or form rows. Assistants read single pages well, but in long batches they may skip sections or decline pages.",
+    "assistantInstead": "For a few legible pages, a current assistant may do just as well; recent tests show the best ones read handwritten forms respectably."
+  },
+  "bestFor": "Family historians, charities and small offices with tens to thousands of handwritten pages.",
+  "notFor": "Scholarly editions that need a model trained on one scribe, or offices needing approval steps and system links.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "nonprofits",
+    "legal-services",
+    "science-and-academia"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 19,
+  "pricingNote": "Free trial credits, then $15 for 100 pages valid for a year. Starter is $19 a month for 250 pages and Pro $59 for 1,000, which adds tables and custom forms. Checked 20 December 2026.",
+  "integrations": [
+    "Google Drive",
+    "Gmail",
+    "Google Docs",
+    "Google Sheets"
+  ],
+  "alternatives": [
+    "Transkribus",
+    "Google Pinpoint"
+  ],
+  "useCases": [
+    {
+      "slug": "idp-forms-and-records",
+      "fitScore": 84,
+      "bestFor": "A one-off box of letters, or a few hundred handwritten forms, without a contract.",
+      "limitations": "No trainable model for one hand, and reading errors are hard to spot without the original.",
+      "implementationNote": "Run your ten worst pages on the free credits and mark every wrong name, date and number."
+    },
+    {
+      "slug": "document-extraction",
+      "fitScore": 72,
+      "bestFor": "Repeated handwritten forms or tables that need to end up in a spreadsheet.",
+      "limitations": "Form fields need the Pro plan and a consistent page layout to work well.",
+      "implementationNote": "Build one extractor from a typical form, then test it on messy examples before the full batch."
+    }
+  ],
+  "evidence": "Vendor sources only: named customer stories include a foundation that transcribed nearly 10,000 damaged pages after testing eight other tools, and a Belize clinic charity using it for intake forms.",
+  "sources": [
+    "https://www.handwritingocr.com/",
+    "https://www.handwritingocr.com/transkribus-alternative",
+    "https://www.handwritingocr.com/customer-stories/ted-owens-archive",
+    "https://www.handwritingocr.com/customer-stories/project-belize",
+    "https://workspace.google.com/marketplace/app/handwriting_ocr_handwritten_notes_pdf_to/3010873286",
+    "https://arxiv.org/abs/2604.16504"
+  ],
+  "checkedAt": "2026-12-20"
+}

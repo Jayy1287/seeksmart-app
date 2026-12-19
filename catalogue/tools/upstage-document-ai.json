@@ -1,0 +1,83 @@
+{
+  "slug": "upstage-document-ai",
+  "name": "Upstage Document AI",
+  "vendor": "Upstage",
+  "websiteUrl": "https://www.upstage.ai/products/document-parse",
+  "slice": "document-processing",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Korean document reader for medical receipts, claims and financial papers, priced per page for developers and large firms.",
+  "longDescription": "Upstage sells the document reading engine behind claims work at several Korean insurers. Developers send PDFs, phone photos, spreadsheets or slides to its service and get back ordered text, tables or named fields, such as a hospital, treatment date and amount. Other parts sort files by type and check the result with the company's own language model. A browser studio lets staff build a document workflow without writing code, and large customers can install it on their own servers. Insurers, banks, manufacturers and tax firms use it, chiefly in South Korea. Claims handlers should still review low-confidence items and any figure that decides a payment.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "Its models are trained for Korean receipts and forms that vary by hospital, and return the same structured fields for millions of pages, if needed inside your network. An assistant answers in prose and cannot be tested and fixed at that scale.",
+    "assistantInstead": "For translating or summarising one Korean document, an assistant is enough and needs no setup."
+  },
+  "bestFor": "Korean insurers, banks and software teams that need reliable fields from scans, photos and tables.",
+  "notFor": "Non-technical offices outside Korea looking for a finished product with local support.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "insurance-operations",
+    "banking-and-payments",
+    "finance-and-accounting",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The service can be used from anywhere, but customers and support are concentrated in South Korea."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Charged per page: $0.01 to $0.03 to parse and about $0.03 to $0.06 to pull out fields, plus 10% VAT where it applies. Installed versions need a quote. Checked 20 December 2026.",
+  "integrations": [
+    "AWS",
+    "Microsoft Azure",
+    "Snowflake"
+  ],
+  "alternatives": [
+    "LlamaParse",
+    "Korea Deep Learning",
+    "ABBYY Vantage"
+  ],
+  "useCases": [
+    {
+      "slug": "document-extraction",
+      "fitScore": 83,
+      "bestFor": "Korean receipts, statements and forms whose layout changes from one issuer to the next.",
+      "limitations": "Most uses need a developer, and proven results are mainly in Korean finance.",
+      "implementationNote": "Send a few hundred real pages, then compare the fields with records your staff already keyed."
+    },
+    {
+      "slug": "claims-processing",
+      "fitScore": 77,
+      "bestFor": "Reading medical receipts and claim papers before a handler assesses them.",
+      "limitations": "Supplies the data, not the claim decision or the payment system.",
+      "implementationNote": "Set a confidence level below which every item goes to a handler, and review it monthly."
+    },
+    {
+      "slug": "east-asian-language-ai",
+      "fitScore": 79,
+      "bestFor": "Turning Korean scans, including some handwriting, into usable data.",
+      "limitations": "Less evidence was found for Chinese, and Japanese results were not checked.",
+      "implementationNote": "Test Korean and any second language separately, since accuracy can differ widely."
+    }
+  ],
+  "evidence": "Asia Business Daily reported in October 2023 that Samsung Life's tests averaged over 95 points, with staff correcting about 4% of items; a July 2026 Money Today article confirms continued insurer use.",
+  "sources": [
+    "https://www.upstage.ai/products/document-parse",
+    "https://www.upstage.ai/pricing/api",
+    "https://www.asiae.co.kr/en/article/2023102508572999325",
+    "https://www.mt.co.kr/en/future/2026/07/07/2026061413181646782",
+    "https://www.upstage.ai/customers/korean-tax-firm"
+  ],
+  "checkedAt": "2026-12-20"
+}

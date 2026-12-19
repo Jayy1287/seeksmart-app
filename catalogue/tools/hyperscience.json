@@ -1,0 +1,77 @@
+{
+  "slug": "hyperscience",
+  "name": "Hyperscience",
+  "vendor": "Hyperscience",
+  "websiteUrl": "https://www.hyperscience.ai",
+  "slice": "document-processing",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Reads handwritten and printed forms at government and insurer scale, sending only doubtful fields to staff.",
+  "longDescription": "Hyperscience runs the intake room of a large organisation. Claim forms, benefit applications, identity documents and letters are scanned or uploaded, sorted, read and passed to the case system. Its models are trained on handwriting and poor scans, and anything below the agreed confidence goes to a person, whose correction is used for training. It can redact personal details and keep long bundles together. A version for US food benefit programmes handles eligibility papers. Agencies, insurers, banks, laboratories and freight firms use it, in the cloud or on their own servers. It prepares data for a decision; caseworkers must still review eligibility and claim outcomes.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously",
+      "regulated"
+    ],
+    "why": "It reads millions of handwritten forms to an accuracy level you set, routes uncertain fields to staff and records each step, inside a US government environment authorised at FedRAMP High. A general assistant offers no such threshold or queue.",
+    "assistantInstead": "For a small batch of forms with no personal data, an assistant can produce a table that you check line by line."
+  },
+  "bestFor": "Agencies, insurers and banks processing very large volumes of handwritten or poor quality forms.",
+  "notFor": "Small organisations, or anyone wanting public prices and a same-week start without a project team.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "insurance-operations",
+    "banking-and-payments",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Government certifications listed are mainly for the United States, with Cyber Essentials Plus for the UK."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; contact sales for a quote based on your volumes and hosting. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "ABBYY Vantage",
+    "Tungsten TotalAgility",
+    "UiPath"
+  ],
+  "useCases": [
+    {
+      "slug": "idp-forms-and-records",
+      "fitScore": 92,
+      "bestFor": "Handwritten claims, benefit and application forms in very large numbers.",
+      "limitations": "Needs a project team, sample documents and steady volume before the cost makes sense.",
+      "implementationNote": "Agree the accuracy target per field, and measure it on a blind sample that staff have keyed twice."
+    },
+    {
+      "slug": "document-extraction",
+      "fitScore": 86,
+      "bestFor": "Mixed, messy documents where a wrong field has legal or financial consequences.",
+      "limitations": "Heavier than needed for clean digital invoices from a few suppliers.",
+      "implementationNote": "Begin with one form type and tune the point at which a person is asked to look."
+    },
+    {
+      "slug": "citizen-services",
+      "fitScore": 74,
+      "bestFor": "Clearing backlogs of benefit applications and supporting papers.",
+      "limitations": "Handles the paperwork only; it does not answer residents or decide entitlement.",
+      "implementationNote": "Map where each field goes in the case system before the first document is scanned."
+    }
+  ],
+  "evidence": "Everest Group and Gartner both place it among 2026 leaders per an independent directory, which also stresses that its accuracy and savings figures, including at US Veterans Affairs, are vendor-reported.",
+  "sources": [
+    "https://www.hyperscience.ai/",
+    "https://www.hyperscience.ai/solutions/public-sector/",
+    "https://www.hyperscience.ai/newsroom/miravista-diagnostics-selects-hyperscience-ai-platform-to-modernize-laboratory-requisition-processing/",
+    "https://idp-software.com/vendors/hyperscience/"
+  ],
+  "checkedAt": "2026-12-20"
+}

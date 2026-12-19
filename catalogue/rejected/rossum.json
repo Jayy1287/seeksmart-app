@@ -1,0 +1,8 @@
+{
+  "slug": "rossum",
+  "name": "Rossum",
+  "websiteUrl": "https://www.coupa.com/products/intelligent-document-processing/",
+  "slice": "document-processing",
+  "reason": "Strong invoice and order reading product, but Coupa bought it in May 2026 and plans to build it into its own platform. The Rossum site now redirects to a Coupa page that refuses automated reading, so price and stand-alone sale could not be confirmed. Recheck by hand.",
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "paperless-ngx",
+  "name": "Paperless-ngx",
+  "vendor": "Paperless-ngx community",
+  "websiteUrl": "https://docs.paperless-ngx.com",
+  "slice": "document-processing",
+  "categorySlug": "knowledge-management",
+  "shortDescription": "Free home or office archive that reads scanned letters, learns how you file them and stays on your own computer.",
+  "longDescription": "Paperless-ngx replaces the filing cabinet. Letters go through a scanner, or arrive by email or a watched folder, and it reads the text, finds the date and suggests the sender, type and tags. It learns from how you file, so after a few electricity bills it recognises the next one. Everything is then searchable by any word and stored in a long-term PDF format beside the original. Optional AI features can suggest details or answer questions about your papers, and are switched off until you choose a model. Households, landlords, clubs and small offices use it. It must be installed on a home server or small computer, and you are responsible for updates and backups.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It watches your scanner and inbox, files each new page the way you taught it and keeps the whole archive private on your own machine. An assistant can summarise a letter but will not store and file ten years of them.",
+    "assistantInstead": "To understand one confusing letter or find a figure in a single scan, an assistant is quicker."
+  },
+  "bestFor": "Households and small offices with someone comfortable installing software who want papers kept private.",
+  "notFor": "Anyone without technical help, or who needs exact fields pulled into accounting or business systems.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "nonprofits",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free open-source software. You pay for your own computer or server, and for any outside AI model you connect. Checked 20 December 2026.",
+  "integrations": [
+    "Email inboxes (IMAP)",
+    "Azure AI OCR"
+  ],
+  "alternatives": [
+    "Google Pinpoint",
+    "DocuWare"
+  ],
+  "useCases": [
+    {
+      "slug": "idp-forms-and-records",
+      "fitScore": 78,
+      "bestFor": "Turning household or small office paper into a private, searchable archive.",
+      "limitations": "The standard reader is poor with handwriting, and setup takes some technical skill.",
+      "implementationNote": "Scan the last year first, correct the tags, then let it file older boxes from what it learned."
+    },
+    {
+      "slug": "personal-knowledge",
+      "fitScore": 72,
+      "bestFor": "Finding a warranty, policy or tax letter years after it arrived.",
+      "limitations": "It stores documents, not notes or web pages, and has no built-in backup service.",
+      "implementationNote": "Set up an automatic backup to a second place before throwing away any paper."
+    }
+  ],
+  "evidence": "The project is very active: version 3.6.2 came out on 17 December 2026. An independent 2026 review by MakerStack scored it 8.3 out of 10 and praised its filing and search.",
+  "sources": [
+    "https://github.com/paperless-ngx/paperless-ngx",
+    "https://raw.githubusercontent.com/paperless-ngx/paperless-ngx/main/docs/index.md",
+    "https://makerstack.co/reviews/paperless-ngx-review/",
+    "https://blog.elest.io/go-paperless-in-2026-how-paperless-ngx-organizes-your-documents-better-than-dropbox/"
+  ],
+  "checkedAt": "2026-12-20"
+}

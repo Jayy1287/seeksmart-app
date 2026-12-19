@@ -1,0 +1,71 @@
+{
+  "slug": "abbyy-vantage",
+  "name": "ABBYY Vantage",
+  "vendor": "ABBYY",
+  "websiteUrl": "https://www.abbyy.com/vantage/",
+  "slice": "document-processing",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Ready-trained readers for over 150 business document types, run in the cloud or on your own servers.",
+  "longDescription": "ABBYY Vantage is a library of trained document readers, called skills, plus the tools to join them up. There are skills for invoices, bills of lading, bank statements, identity papers, tax forms and many more. A team picks one, tests it on its own files, trains it further on a small set if needed, and connects it to a robot, content store or ERP. Staff correct doubtful fields on a review screen. Since September 2026 it can also read unseen layouts without training examples. Large companies, shared service centres and system integrators use it, often across several languages. Results that feed payments or customs entries need a person to check exceptions.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It brings recognition models built up over decades in some 200 languages, ready-made readers for named document types, and the option to run on your own servers. An assistant starts from scratch on each file and cannot be installed inside your network.",
+    "assistantInstead": "If you only need text out of a few scanned PDFs, an assistant or a desktop PDF program will do."
+  },
+  "bestFor": "Larger organisations with many document types, several languages, or rules that keep files on their own servers.",
+  "notFor": "Small firms without IT support, or teams wanting a listed price and a card payment.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "banking-and-payments",
+    "insurance-operations",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Vantage is by quote only. The separate desktop program FineReader PDF Standard is about $99 a year according to an independent directory. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Hyperscience",
+    "Tungsten TotalAgility",
+    "Nanonets"
+  ],
+  "useCases": [
+    {
+      "slug": "document-extraction",
+      "fitScore": 89,
+      "bestFor": "Many document types and languages handled by one trained, reusable library.",
+      "limitations": "Setup usually needs a partner or trained staff, and the price is not public.",
+      "implementationNote": "List your ten commonest documents and check which have a ready skill before the first sales call."
+    },
+    {
+      "slug": "idp-forms-and-records",
+      "fitScore": 79,
+      "bestFor": "Printed forms with some handwriting, read inside your own network.",
+      "limitations": "An invoice user on PeerSpot wanted stronger machine learning, and handwriting is not its main strength.",
+      "implementationNote": "Include your worst handwritten pages in the trial and record how many fields staff change."
+    }
+  ],
+  "evidence": "IT Brief reported in September 2026 on its new model release. A named Autoliv executive on PeerSpot described stable use on supplier invoices, though that review dates from 2022.",
+  "sources": [
+    "https://www.abbyy.com/vantage/",
+    "https://itbrief.com.au/story/exclusive-abbyy-brings-zero-shot-document-ai-to-vantage",
+    "https://www.peerspot.com/products/abbyy-vantage-reviews/page-3",
+    "https://idp-software.com/vendors/abbyy/"
+  ],
+  "checkedAt": "2026-12-20"
+}

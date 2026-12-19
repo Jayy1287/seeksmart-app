@@ -1,0 +1,86 @@
+{
+  "slug": "nanonets",
+  "name": "Nanonets",
+  "vendor": "Nanonets",
+  "websiteUrl": "https://nanonets.com",
+  "slice": "document-processing",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Builds document workflows that read orders, invoices and claims, check them and post them to ERP or accounting software.",
+  "longDescription": "Nanonets lets an operations team join up the steps around a document. Files arrive by email, cloud folder or API; blocks then sort them, pull out the fields, check them against rules and send them on to systems such as SAP, NetSuite or QuickBooks. Newer agents handle bigger jobs from start to finish: matching payments to invoices, checking supplier tax forms, or holding a purchase order whose price is wrong. Corrections made by staff feed back into later results. Manufacturers, distributors, finance teams and claims offices use it, and private hosting is offered to large customers. Someone should own the exceptions queue and approve anything that moves money.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously",
+      "specialised-model"
+    ],
+    "why": "It runs its own document reading models inside a workflow that checks rules, holds mismatches and writes to ERP or accounting records with a log. An assistant returns an answer but leaves the matching and posting to you.",
+    "assistantInstead": "For an occasional stack of invoices, ask an assistant to make a table, then check it and import it yourself."
+  },
+  "bestFor": "Operations and finance teams with steady volumes of varied documents that end in an ERP or accounting entry.",
+  "notFor": "People who want a fixed monthly price, or who only need receipts read into bookkeeping software.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "finance-and-accounting",
+    "insurance-operations",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 100,
+  "pricingNote": "$50 of free credit, then $100 a month for 100 credits. Each step is charged per run: $0.02 to $0.30, with reading a document at $0.30. Larger plans by quote. Checked 20 December 2026.",
+  "integrations": [
+    "SAP",
+    "NetSuite",
+    "QuickBooks",
+    "Gmail",
+    "Salesforce",
+    "Oracle"
+  ],
+  "alternatives": [
+    "Docsumo",
+    "Parseur",
+    "ABBYY Vantage"
+  ],
+  "useCases": [
+    {
+      "slug": "document-extraction",
+      "fitScore": 84,
+      "bestFor": "Varied orders, invoices and claims that must be checked and then entered in a system.",
+      "limitations": "Charges add up per step, so a six-step workflow can cost far more than reading alone.",
+      "implementationNote": "Price one real workflow block by block at your monthly volume before building a second."
+    },
+    {
+      "slug": "accounts-payable-automation",
+      "fitScore": 78,
+      "bestFor": "Capturing supplier bills, matching them to orders and holding differences for review.",
+      "limitations": "Less complete than a dedicated payables suite for supplier payments and cards.",
+      "implementationNote": "Start with one supplier group and keep human approval on every posting for the first month."
+    },
+    {
+      "slug": "idp-forms-and-records",
+      "fitScore": 70,
+      "bestFor": "Scanned business forms with signatures, barcodes and mixed layouts.",
+      "limitations": "Not designed for archives or historical scripts, and barcode and signature checks need a quoted plan.",
+      "implementationNote": "Test with your worst scans, not clean samples, before agreeing a volume price."
+    }
+  ],
+  "evidence": "Everest Group's 2026 assessment of document processing products places it among ten Leaders, according to the independent directory idp-software.com, which notes most usage figures are the company's own.",
+  "sources": [
+    "https://nanonets.com/",
+    "https://nanonets.com/pricing",
+    "https://idp-software.com/vendors/nanonets/",
+    "https://idp-software.com/vendors/hyperscience/"
+  ],
+  "checkedAt": "2026-12-20"
+}

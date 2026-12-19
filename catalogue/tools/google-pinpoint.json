@@ -1,0 +1,69 @@
+{
+  "slug": "google-pinpoint",
+  "name": "Google Pinpoint",
+  "vendor": "Google",
+  "websiteUrl": "https://journaliststudio.google.com/pinpoint/about",
+  "slice": "document-processing",
+  "categorySlug": "media-and-journalism",
+  "shortDescription": "Free research tool that makes thousands of scans, handwritten notes, emails and recordings searchable in one collection.",
+  "longDescription": "Pinpoint is for people facing a mountain of documents instead of one file. You upload PDFs, scans, photographs of notes, emails and audio into a collection, and it reads or transcribes each one and lists the people, organisations and places named. You can then search for a phrase across everything, filter by name, label files, and turn similar forms into a spreadsheet. Gemini answers questions with links to the pages behind them. Collections stay private unless you share or publish them. Investigative reporters, academics, campaigners and local historians use it. Search results depend on how well the scan was read, so a missing word does not prove a document is silent on it.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "specialised-model"
+    ],
+    "why": "It holds and indexes far more files than a chat can take, with up to 200,000 documents per collection on professional accounts, and keeps names, audio and scans searchable for a team. A chat loses track of a pile that size.",
+    "assistantInstead": "For a handful of PDFs, upload them to an assistant and ask for the passages you need with page numbers."
+  },
+  "bestFor": "Reporters, researchers and volunteers searching public records, leaks, archives or inspection reports.",
+  "notFor": "Feeding live business systems, or confidential material your organisation bars from a consumer Google service.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "media-and-creators",
+    "science-and-academia",
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Some features depend on region, and work or school accounts need an administrator to switch it on."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free with a Google account and 1 GB of storage. Approved journalists, academics and content creators get 100 GB at no charge. Checked 20 December 2026.",
+  "integrations": [
+    "Google Drive"
+  ],
+  "alternatives": [
+    "Transkribus",
+    "DocumentCloud"
+  ],
+  "useCases": [
+    {
+      "slug": "idp-forms-and-records",
+      "fitScore": 76,
+      "bestFor": "Making a mixed box of scans, notes and recordings searchable at no cost.",
+      "limitations": "It offers no page-by-page correction screen or trainable model for difficult old handwriting.",
+      "implementationNote": "Upload a sample first and search for words you know are there to see what the reading misses."
+    },
+    {
+      "slug": "document-extraction",
+      "fitScore": 68,
+      "bestFor": "Turning a set of similar forms or reports into a spreadsheet for analysis.",
+      "limitations": "Suited to one-off research, with no routing to other systems or approval steps.",
+      "implementationNote": "Mark the fields on one typical document, then compare a random sample of rows with the originals."
+    }
+  ],
+  "evidence": "Bellingcat's investigation toolkit lists it as free, notes that basic access opened to any Google account in June 2026, and describes searching handwriting and extracting tables.",
+  "sources": [
+    "https://support.google.com/pinpoint/answer/17007004?hl=en",
+    "https://support.google.com/pinpoint/answer/17006598",
+    "https://bellingcat.gitbook.io/toolkit/more/all-tools/pinpoint.md"
+  ],
+  "checkedAt": "2026-12-20"
+}

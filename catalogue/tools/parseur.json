@@ -1,0 +1,75 @@
+{
+  "slug": "parseur",
+  "name": "Parseur",
+  "vendor": "Parseur",
+  "websiteUrl": "https://parseur.com",
+  "slice": "document-processing",
+  "categorySlug": "automation",
+  "shortDescription": "Reads the same kinds of emails, PDFs and scans as they arrive and sends the fields to a spreadsheet or business app.",
+  "longDescription": "Parseur gives you an inbox address for each kind of document. Orders, booking notices, delivery notes, leads or invoices are forwarded there, and it picks out the fields you named: supplier, date, total, line items, address. For varied layouts it uses AI; for a message that never changes you can fix a template instead. The fields are tidied into consistent dates and numbers, then sent to Excel, a webhook or another app, with alerts when something needs a look. Small property, logistics, retail and service firms use it to stop retyping. It can be set up without a developer. Check totals on a sample each week, since a wrong field passes through as quietly as a right one.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It sits behind an email address day and night, handles each document as it arrives and posts clean rows into your own apps with a log. An assistant has to be opened, given the file and asked every time.",
+    "assistantInstead": "If you get ten such documents a month, paste them into an assistant, ask for a table and copy it across."
+  },
+  "bestFor": "Small firms that receive hundreds of similar emails or PDFs a month and retype them into another system.",
+  "notFor": "Case files where several documents must be checked against each other, or collections of old handwriting.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "real-estate",
+    "manufacturing-and-logistics",
+    "ecommerce",
+    "local-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 49,
+  "pricingNote": "Free for 20 pages a month. Micro is $49 a month for 100 pages, Starter $129 for 1,000 and Pro $499 for 10,000; yearly billing is cheaper. Tax extra. Checked 20 December 2026.",
+  "integrations": [
+    "Microsoft Excel",
+    "Activepieces",
+    "Webhooks"
+  ],
+  "alternatives": [
+    "Docparser",
+    "Lido",
+    "Nanonets"
+  ],
+  "useCases": [
+    {
+      "slug": "document-extraction",
+      "fitScore": 86,
+      "bestFor": "Steady streams of similar emails, orders and PDFs at a small firm.",
+      "limitations": "The price per page is high at low volumes, and it does not compare one document with another.",
+      "implementationNote": "Forward a month of real messages to the free inbox and count the fields you had to fix."
+    },
+    {
+      "slug": "workflow-automation",
+      "fitScore": 72,
+      "bestFor": "Starting a process when an email or attachment lands, without anyone opening it.",
+      "limitations": "It reads and sends data on; approvals and later steps have to live in another tool.",
+      "implementationNote": "Send results to a test sheet for a week before connecting the live system."
+    }
+  ],
+  "evidence": "Vendor sources only: named customers include Preferental, with over 340,000 pages since 2017. Its published benchmark scores are self-reported, though one is on a test run by LlamaIndex.",
+  "sources": [
+    "https://parseur.com/",
+    "https://parseur.com/pricing",
+    "https://parseur.com/benchmarks",
+    "https://parseur.com/integrations"
+  ],
+  "checkedAt": "2026-12-20"
+}

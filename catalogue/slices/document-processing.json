@@ -1,0 +1,164 @@
+{
+  "slice": "document-processing",
+  "checkedAt": "2026-12-20",
+  "summary": "Current assistants read a single messy form surprisingly well: an April 2026 study found the best reached about 85% accuracy on hard handwritten medical forms. Specialised tools earn their place through volume, confidence checks, matching one document against another, posting to other systems, and models trained on one script or form. None removes the need to check names, dates and amounts, and poor scans or rare handwriting still defeat them.",
+  "useCases": [
+    {
+      "slug": "document-extraction",
+      "outcome": "The details people need from incoming documents land in the right system, with doubtful ones held for a person.",
+      "painPoints": [
+        "Staff retype orders, invoices and statements from email attachments",
+        "Every supplier or customer uses a different layout",
+        "Mistyped amounts are found only after a payment or delivery goes wrong"
+      ],
+      "requiredInputs": [
+        "Fifty or more real documents, including the worst ones",
+        "A written list of the fields needed and their format",
+        "A named person to review doubtful items"
+      ],
+      "successMetrics": [
+        "Share of fields that needed no correction",
+        "Minutes of staff time per document",
+        "Errors found after the data reached the final system"
+      ],
+      "implementationSteps": [
+        "Choose the one document type that takes the most typing",
+        "Test two tools on the same real files and count wrong fields",
+        "Send low-confidence items and all payments to a person",
+        "Connect the live system only after a month of clean samples"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "asks": [
+        "I spend every evening typing supplier bills into a spreadsheet",
+        "Orders come in as PDFs and someone has to key them all in again",
+        "I need the totals out of three years of bank statements",
+        "Our customers all send their paperwork in different layouts",
+        "Loan applicants send ten documents each and I check the names match by eye",
+        "The delivery notes pile up and nobody enters them until Friday",
+        "Somebody typed a wrong number from an invoice and we paid too much",
+        "Can a computer read these emails and fill in my list for me"
+      ]
+    },
+    {
+      "slug": "idp-forms-and-records",
+      "outcome": "Paper forms, handwriting and old files become searchable text or checked data, with the original image kept.",
+      "painPoints": [
+        "Handwritten forms wait days or weeks to be typed up",
+        "Old records can be found only by someone who knows the boxes",
+        "Faded ink, odd spellings and bad scans defeat ordinary scanning software"
+      ],
+      "requiredInputs": [
+        "Clear scans or photos of a representative sample",
+        "Permission to upload any personal or confidential pages",
+        "A hand-checked transcript of some pages to measure errors"
+      ],
+      "successMetrics": [
+        "Wrong names, dates and numbers per hundred fields",
+        "Pages processed and checked each week",
+        "Time taken to find a given record"
+      ],
+      "implementationSteps": [
+        "Sort pages by type, age and condition",
+        "Type up a small sample by hand as the answer key",
+        "Try the tool on easy and hard pages and compare",
+        "Process in batches, spot-check each one and keep the scans"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-8 weeks",
+      "asks": [
+        "I have boxes of my grandmother's letters and cannot read the handwriting",
+        "Our clinic still writes everything in a big register book",
+        "Volunteers sit up every night typing names from paper forms",
+        "The parish records go back 200 years and nobody can search them",
+        "We have a room full of old files and can never find anything",
+        "People fill in our form by hand and half of it is hard to read",
+        "I want to get rid of the filing cabinet but keep every letter",
+        "Our field workers have no internet so they write it all on paper"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "turn-paper-forms-into-data",
+      "name": "Turn handwritten forms into data the same day",
+      "description": "Photograph or scan forms as they are completed, let a tool read them, and have one person check only the doubtful entries.",
+      "painPoint": "Forms filled in by hand wait for typing, so reports are late and errors are found too late to fix.",
+      "expectedBenefit": "Figures are ready sooner, with less evening typing and an image behind every entry.",
+      "startingPoint": "Take one form used every day, read fifty completed copies with a trial, and compare them with typed versions.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-8 weeks",
+      "successMetrics": [
+        "Days from form to usable figure",
+        "Corrections per hundred fields",
+        "Hours of typing avoided"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "healthcare-operations",
+        "public-sector",
+        "nonprofits",
+        "insurance-operations"
+      ],
+      "useCases": [
+        "idp-forms-and-records",
+        "document-extraction"
+      ]
+    },
+    {
+      "slug": "stop-retyping-emailed-documents",
+      "name": "Stop retyping documents that arrive by email",
+      "description": "Forward orders, bills or delivery notes to a tool that reads them and fills in a spreadsheet or business system.",
+      "painPoint": "Someone opens each attachment and copies the same few details by hand, day after day.",
+      "expectedBenefit": "Fewer keying mistakes and same-day records, with staff looking only at the exceptions.",
+      "startingPoint": "Count last month's attachments by type, then try a free allowance on the commonest one.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Share of documents needing no correction",
+        "Staff minutes per document"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "manufacturing-and-logistics",
+        "real-estate",
+        "local-services",
+        "finance-and-accounting"
+      ],
+      "useCases": [
+        "document-extraction",
+        "workflow-automation"
+      ]
+    },
+    {
+      "slug": "open-up-handwritten-archives",
+      "name": "Make a handwritten archive searchable",
+      "description": "Scan letters, registers or minutes and use handwriting recognition so that people can search them by name, place or word.",
+      "painPoint": "Useful history sits in boxes that only a few experts can read, and full transcription by hand would take years.",
+      "expectedBenefit": "Researchers and families can find pages themselves, and volunteers correct text instead of typing it all.",
+      "startingPoint": "Pick one series in a single hand, transcribe fifty pages carefully, and measure the errors on the next fifty.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "4-12 weeks",
+      "successMetrics": [
+        "Pages searchable",
+        "Character errors on a checked sample"
+      ],
+      "businessFunction": "teaching-and-research",
+      "industries": [
+        "science-and-academia",
+        "public-sector",
+        "nonprofits",
+        "individuals-and-households"
+      ],
+      "useCases": [
+        "idp-forms-and-records"
+      ]
+    }
+  ],
+  "gaps": "No strong Latin American, Arabic handwriting or Southeast Asian product could be confirmed. CoreTechX in Saudi Arabia looks relevant but is new and its press coverage could not be read. TextIn in China was unreachable. Independent accuracy tests of commercial tools are scarce, so many accuracy figures remain vendor claims. Sites for Rossum, G2, Capterra and Trustpilot refused automated reading. No cheap, friendly tool for a small office with ordinary handwritten forms plus an approval step was found."
+}
