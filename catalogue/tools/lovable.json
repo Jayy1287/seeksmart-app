@@ -1,0 +1,71 @@
+{
+  "slug": "lovable",
+  "name": "Lovable",
+  "vendor": "Lovable",
+  "websiteUrl": "https://lovable.dev",
+  "slice": "app-building",
+  "categorySlug": "app-builders",
+  "shortDescription": "Turns a written description into a working web app with logins, a database and hosting, for people who do not code.",
+  "longDescription": "Lovable is a browser-based builder for web apps and sites. You describe what you want, it writes the code, shows a live version, and changes it as you reply. It sets up the parts that usually stop a beginner: user accounts, a database, payments, hosting and a public address. Plan mode talks through a change before building it. The code can be synced to Git and hosted elsewhere, and you own it. Founders use it to test an idea with real users, and product and marketing staff use it for prototypes, small sites and simple team tools. Built-in checks look for common security faults, but the owner stays responsible for what goes live.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It creates and keeps running the database, accounts, hosting and published address behind an app, then edits that live project as you ask. A chat assistant gives you code or a small page that you still have to host and connect.",
+    "assistantInstead": "For a calculator, a one-page mock-up or a toy for yourself, ChatGPT or Claude can make it in the chat without another subscription."
+  },
+  "bestFor": "People with an idea and no developer who want something real users can try within days.",
+  "notFor": "Health, school or financial records without a security professional, or native phone apps as the main product.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 25,
+  "pricingNote": "Free plan with 5 build credits a day, up to 30 a month. Pro from $25 a month for 100 credits, Business from $50. Priced by credits, not seats. Checked 20 December 2026.",
+  "integrations": [
+    "Git",
+    "Wiz",
+    "Aikido",
+    "Slack"
+  ],
+  "alternatives": [
+    "Replit",
+    "Bubble",
+    "Base44"
+  ],
+  "useCases": [
+    {
+      "slug": "app-prototyping",
+      "fitScore": 92,
+      "bestFor": "First versions of web products, booking sites and customer portals tested with real users.",
+      "limitations": "Credits go quickly on repeated fixes, and published apps have leaked data when access rules were left wrong.",
+      "implementationNote": "Use Plan mode first, then run the security view and test as a logged-out stranger before sharing the link."
+    },
+    {
+      "slug": "internal-tool-generation",
+      "fitScore": 74,
+      "bestFor": "Small team tools with a handful of users and little sensitive data.",
+      "limitations": "Wide controls sit on Business and Enterprise plans, and somebody must own each app after launch.",
+      "implementationNote": "Start with one form or tracker, require sign-in, and name an owner and a review date."
+    }
+  ],
+  "evidence": "TNW reported eight million users in April 2026, alongside three security incidents and a study in which 170 of 1,645 sampled Lovable apps exposed personal data: popular and capable, but it needs checking.",
+  "sources": [
+    "https://lovable.dev/pricing",
+    "https://docs.lovable.dev/introduction/subscription-plans",
+    "https://docs.lovable.dev/features/security",
+    "https://thenextweb.com/news/lovable-vibe-coding-security-crisis-exposed"
+  ],
+  "checkedAt": "2026-12-20"
+}

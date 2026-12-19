@@ -1,0 +1,67 @@
+{
+  "slug": "kintone",
+  "name": "Kintone",
+  "vendor": "Cybozu",
+  "websiteUrl": "https://www.kintone.com",
+  "slice": "app-building",
+  "categorySlug": "app-builders",
+  "shortDescription": "Lets office staff build shared record-keeping and approval apps, with AI suggesting the fields and steps.",
+  "longDescription": "Kintone, from the Japanese firm Cybozu, replaces spreadsheets, paper forms and email approvals with simple shared apps. Staff drag fields on to a form, set who approves what, and discuss each record beside the data. Its AI suggests an app's name, fields and approval steps from a chat, reviews settings against company guidelines, summarises long threads, and answers questions from stored records while respecting each person's access. It is widely used in Japan by non-technical departments such as property, manufacturing and local offices, often with help from a local partner. English versions serve North America and Southeast Asia.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "Records, approvals and discussion live in one permissioned system, and its AI answers only from what each person may see. An assistant has no shared record of who approved what.",
+    "assistantInstead": "If a form and a spreadsheet already cover the task and no approvals are involved, you do not need it."
+  },
+  "bestFor": "Non-technical departments, above all in Japan, moving paper and spreadsheet processes into shared apps.",
+  "notFor": "Public-facing products, polished customer apps, or teams below the minimum user count.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 24,
+  "pricingNote": "Japan: 1,000 or 1,800 yen a user a month, 10 users minimum; AI needs the 1,800 yen plan. International: $24 a user, 5 minimum, shown at $16 for first-time buyers. 30-day trial in Japan. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Airtable",
+    "Microsoft Power Apps",
+    "Zoho Creator"
+  ],
+  "useCases": [
+    {
+      "slug": "internal-tool-generation",
+      "fitScore": 85,
+      "bestFor": "Daily reports, request approvals and customer records run by the department itself.",
+      "limitations": "Screens are plain, AI is limited by monthly credits, and richer functions often need paid plug-ins.",
+      "implementationNote": "Let the AI propose fields for one paper form, trim them with the people who fill it in, then add approval steps."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 84,
+      "bestFor": "Japanese firms that want staff-led digitisation with local support.",
+      "limitations": "Accounting, payroll and deep stock control still need separate systems.",
+      "implementationNote": "Start with one department and a named internal helper, and set app-naming rules before others join."
+    }
+  ],
+  "evidence": "Cloud Watch reported the AI features' full release in June 2026. A sponsored ITmedia feature describes Tokyu's property arm supporting more than 60 staff-led projects and searching 560-plus records with Kintone AI.",
+  "sources": [
+    "https://www.kintone.com/en-us/features/ai/",
+    "https://www.kintone.com/en-us/pricing/",
+    "https://kintone.cybozu.co.jp/price/",
+    "https://cloud.watch.impress.co.jp/docs/news/2103794.html",
+    "https://www.itmedia.co.jp/business/articles/2606/08/news003.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

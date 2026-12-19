@@ -1,0 +1,74 @@
+{
+  "slug": "flutterflow",
+  "name": "FlutterFlow",
+  "vendor": "FlutterFlow",
+  "websiteUrl": "https://flutterflow.io",
+  "slice": "app-building",
+  "categorySlug": "app-builders",
+  "shortDescription": "Builds iPhone and Android apps from a description and submits them to both app stores.",
+  "longDescription": "FlutterFlow makes phone apps in two ways. In the newer FlutterFlow, you describe the app, an agent plans, builds and checks each screen, and you ask for changes before sending it to Apple and Google for review. Sign-in, data storage and usage figures are included. FlutterFlow Studio, the original visual builder, gives finer control: drag-and-drop screens, custom code, Firebase or Supabase as the database, branches and exportable projects. One subscription covers both. Founders use it for a first phone app, and larger companies use Studio for staff and customer apps with a small development team. You still need your own store accounts and must meet each store's rules.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "acts-in-systems"
+    ],
+    "why": "It produces one project that becomes real iPhone and Android apps, with sign-in and data behind them, and sends them through both stores' review. An assistant can write app code but leaves building, testing and submission to you.",
+    "assistantInstead": "If a website that works well on a phone would do, an assistant or a web builder is cheaper and avoids app store review."
+  },
+  "bestFor": "Founders and small teams whose product must be a real phone app in both stores.",
+  "notFor": "Websites, office dashboards, or anyone unwilling to handle store accounts and review rules.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 39,
+  "pricingNote": "Free plan. Basic $39 a month, Pro $80, Max $150; yearly billing saves 25%. Paid plans share a set AI allowance. App store fees are extra. Checked 20 December 2026.",
+  "integrations": [
+    "Firebase",
+    "Supabase",
+    "OpenAI",
+    "Anthropic",
+    "OneSignal",
+    "Algolia"
+  ],
+  "alternatives": [
+    "Bubble",
+    "Replit",
+    "Glide"
+  ],
+  "useCases": [
+    {
+      "slug": "app-prototyping",
+      "fitScore": 88,
+      "bestFor": "Phone apps that need the camera, alerts or a place in the app stores.",
+      "limitations": "The describe-it builder is new; detailed control means learning Studio, which suits people with some technical sense.",
+      "implementationNote": "Build the three main screens first, try them on your own phone, then add accounts and data."
+    },
+    {
+      "slug": "internal-tool-generation",
+      "fitScore": 70,
+      "bestFor": "Phone apps for drivers, shop staff or field crews.",
+      "limitations": "Connecting to company systems takes API work, and single sign-on and audit logs need the Enterprise plan.",
+      "implementationNote": "Prove one task with ten staff, and settle how phones will receive the app before adding features."
+    }
+  ],
+  "evidence": "Vendor sources only: named case studies include NTUC FairPrice's app for 13,000 employees in Singapore, and the vendor reports more than 50,000 apps shipped.",
+  "sources": [
+    "https://flutterflow.io/",
+    "https://flutterflow.io/pricing",
+    "https://flutterflow.io/customer-stories",
+    "https://docs.flutterflow.io/"
+  ],
+  "checkedAt": "2026-12-20"
+}

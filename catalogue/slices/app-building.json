@@ -1,0 +1,166 @@
+{
+  "slice": "app-building",
+  "checkedAt": "2026-12-20",
+  "summary": "AI now gets a person without coding skills to a working app in hours, and it helps office teams replace overloaded spreadsheets and paper approvals. The gain over a chat assistant is the hosting, sign-in, database and permissions around the app. It does not remove the need to check who can see the data, test with real users and name someone to look after the app.",
+  "useCases": [
+    {
+      "slug": "app-prototyping",
+      "outcome": "An idea becomes something real people can click, use and comment on before serious money is spent.",
+      "painPoints": [
+        "Developers quote months and large sums for an untested idea",
+        "Drawings and slides do not show whether people will really use it",
+        "A quick app may expose customer details because nobody checked access"
+      ],
+      "requiredInputs": [
+        "One sentence on who it is for and the single task it must do",
+        "Sample data with no real personal details",
+        "Five to ten people who will try it honestly"
+      ],
+      "successMetrics": [
+        "Days from idea to first real user",
+        "Share of testers who finish the main task unaided",
+        "Cost before deciding to continue or stop"
+      ],
+      "implementationSteps": [
+        "Write down the one task and what it must not do",
+        "Build the smallest version with made-up data",
+        "Test as a stranger who is not logged in, then with five real users",
+        "Get a security check before real customer data or payments go in"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I've got an idea for an app but I can't code",
+        "How much does it cost to get an app made, and can I do it myself?",
+        "I want to show investors something that actually works",
+        "Can I make a booking page for my salon with payments?",
+        "I need my app in the App Store and don't know where to start",
+        "A developer quoted me thousands, is there a cheaper way to test it first?",
+        "I'm a teacher and I want to make a little spelling game for my class",
+        "我想做一个微信小程序，但是不会写代码"
+      ]
+    },
+    {
+      "slug": "internal-tool-generation",
+      "outcome": "Staff work from one shared, controlled app in place of spreadsheets, paper forms and long email threads.",
+      "painPoints": [
+        "Several copies of the same spreadsheet and nobody knows which is right",
+        "Approvals get lost in email or wait on one person's desk",
+        "Staff on site write things down twice, on paper and then at the office"
+      ],
+      "requiredInputs": [
+        "The current spreadsheet or form, cleaned of duplicates",
+        "A list of who may see, change and approve each item",
+        "An owner in the department and a contact in IT"
+      ],
+      "successMetrics": [
+        "Hours a week spent retyping or chasing",
+        "Share of requests finished on time",
+        "Number of staff using the app in the fourth week"
+      ],
+      "implementationSteps": [
+        "Pick one process that hurts every week and draw its steps",
+        "Check what your existing Google, Microsoft or Zoho plan already includes",
+        "Build for one team and run it beside the old way for a month",
+        "Set access rules, backups and an owner before others join"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "Our whole business runs on one giant spreadsheet and it keeps breaking",
+        "My lads on site need to fill in job sheets on their phones",
+        "Clients keep emailing to ask where their order is, can they log in and look?",
+        "Holiday requests go round on paper and get lost",
+        "The software we pay for doesn't fit how we work",
+        "I need a simple stock list that the whole team can update",
+        "There's no signal in our warehouse but staff need to log things",
+        "IT says it'll take a year to build us a small system"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "replace-the-spreadsheet-everyone-depends-on",
+      "name": "Replace the spreadsheet everyone depends on",
+      "description": "Turn one overloaded spreadsheet into a shared app with sign-in, clear roles and a phone view, while keeping the same figures and steps people know.",
+      "painPoint": "Copies go out of date, formulas break, and site staff write things down twice.",
+      "expectedBenefit": "One current record, less retyping, and a clear view of who changed what.",
+      "startingPoint": "Choose the file with the most editors, clean it, and test an app version with one crew for a month.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "3-6 weeks",
+      "successMetrics": [
+        "Hours of retyping saved each week",
+        "Errors found when compared with the old file",
+        "Staff still using it after a month"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "construction-and-engineering",
+        "local-services",
+        "manufacturing-and-logistics",
+        "professional-services"
+      ],
+      "useCases": [
+        "internal-tool-generation",
+        "spreadsheet-automation"
+      ]
+    },
+    {
+      "slug": "test-an-app-idea-before-paying-to-build-it",
+      "name": "Test an app idea before paying to build it",
+      "description": "Build a small working version with an AI app builder, put it in front of real users, and decide with evidence whether a full build is worth paying for.",
+      "painPoint": "Founders and small firms spend heavily on development before learning whether anyone wants the product.",
+      "expectedBenefit": "An early yes or no for a small monthly fee, and a clearer brief if developers are hired later.",
+      "startingPoint": "Write the one task the app must do, build it with made-up data, and watch five people try it.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-3 weeks",
+      "successMetrics": [
+        "Testers who complete the main task",
+        "People willing to pay or sign up",
+        "Spend before the decision"
+      ],
+      "businessFunction": "product-and-engineering",
+      "industries": [
+        "saas-teams",
+        "individuals-and-households",
+        "education-and-training",
+        "local-services"
+      ],
+      "useCases": [
+        "app-prototyping",
+        "interface-design"
+      ]
+    },
+    {
+      "slug": "give-clients-one-place-to-log-in",
+      "name": "Give clients one place to log in",
+      "description": "Offer clients or members a simple portal showing their own documents, requests and progress, drawn from the records the team already keeps.",
+      "painPoint": "Staff answer the same status questions by email and send files one at a time.",
+      "expectedBenefit": "Fewer status emails and a more professional service without a custom development project.",
+      "startingPoint": "Build one client view, check it using three test accounts, then invite five friendly clients.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Status emails a week",
+        "Share of clients who log in monthly"
+      ],
+      "businessFunction": "customer-support",
+      "industries": [
+        "professional-services",
+        "consulting-and-agencies",
+        "nonprofits",
+        "real-estate"
+      ],
+      "useCases": [
+        "internal-tool-generation",
+        "customer-support"
+      ]
+    }
+  ],
+  "gaps": "No neutral head-to-head test of these builders was found; most comparisons come from vendors or affiliate sites, and several customer claims are vendor-published. Superblocks could not be read, so it was not judged. Limited searching found no builder made for Latin America, and the Arab world was not searched separately. Independent security testing by product is thin, though reports of exposed apps are common."
+}

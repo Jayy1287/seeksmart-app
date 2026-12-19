@@ -1,0 +1,69 @@
+{
+  "slug": "glide",
+  "name": "Glide",
+  "vendor": "Glide",
+  "websiteUrl": "https://www.glideapps.com",
+  "slice": "app-building",
+  "categorySlug": "app-builders",
+  "shortDescription": "Reads a working spreadsheet, formulas included, and turns it into an app for the office and for phones on site.",
+  "longDescription": "Glide starts from the spreadsheet a business already runs on. Its agent reads the sheets, formulas and notes, loads the data and builds an app that works on a computer and a phone. Crews can log a job or a stock count on site and the office sees it at once. Any calculated number can be opened to show how it was worked out. Sign-in, hosting, a database and row-level access are included, and scheduled workflows send summaries or updates. Construction, field service, property and wholesale firms use it. GlideOS, the AI builder, is sold separately from the older Glide builder, so check which one a guide or price refers to.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It converts the logic of a live workbook into a shared app with sign-in, so site and office staff change the same records. An assistant can explain or rewrite the spreadsheet but leaves everyone passing copies around.",
+    "assistantInstead": "If one person uses the spreadsheet, ask an assistant to tidy its formulas and keep it as it is."
+  },
+  "bestFor": "Trades, site and warehouse teams whose daily work depends on one overloaded spreadsheet.",
+  "notFor": "Public app store products, or very large data sets held in spreadsheets.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 25,
+  "pricingNote": "GlideOS is free to try with nothing published. Basic $25 a month for 2 published apps, Plus $50 for 5, Pro from $125 with 5 members. AI use is by credits. Checked 20 December 2026.",
+  "integrations": [
+    "Claude",
+    "ChatGPT",
+    "Gemini"
+  ],
+  "alternatives": [
+    "Softr",
+    "Google AppSheet",
+    "Airtable"
+  ],
+  "useCases": [
+    {
+      "slug": "internal-tool-generation",
+      "fitScore": 88,
+      "bestFor": "Job sheets, stock counts and inspections filled in on a phone.",
+      "limitations": "Single sign-on and audit logs need Enterprise, and the new builder has a short track record.",
+      "implementationNote": "Upload one busy workbook, compare ten calculated figures with the original, then try it with one crew."
+    },
+    {
+      "slug": "app-prototyping",
+      "fitScore": 67,
+      "bestFor": "Showing staff a working version of a process within a day.",
+      "limitations": "Made for private business apps rather than testing a product with the public.",
+      "implementationNote": "Use a copy of the spreadsheet so that trial entries never reach the live figures."
+    }
+  ],
+  "evidence": "UK fit-out contractor BW: Workplace Experts is a named case, with 24 Glide apps in use and work across about 35 sites at once; the case study is published by Glide and predates the new AI builder.",
+  "sources": [
+    "https://www.glideapps.com/",
+    "https://www.glideapps.com/pricing",
+    "https://www.glideapps.com/customers",
+    "https://www.glideapps.com/customers/bw-workplace-experts"
+  ],
+  "checkedAt": "2026-12-20"
+}

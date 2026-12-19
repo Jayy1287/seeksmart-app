@@ -39,6 +39,8 @@ it is settled.
 - testing-and-operations: Datadog, Freshservice; Tricentis's Forrester placing; Atera price
 - coding: Eigen, IBM Bob, GitHub Copilot, Sourcegraph, GAPVelocity, AWS Transform, Devin
 - data-and-ml-engineering: Snowflake CoCo price; FastLabel (site unreadable)
+- app-building: FlutterFlow, Zoho Creator, AppSheet; thin for Gebeya Dala; Unbounce and Miaoda prices
+- document-processing: ScanForm, Parseur, Docsumo, Handwriting OCR, LlamaParse, Expensify; Hyperscience, Nanonets and ABBYY lean on one directory
 - recruiting: LinkedIn Hiring Assistant
 - customer-insight: Appbot, Chattermill, Conjointly, Dovetail, Enterpret, Lyssna, Tastewise
 
@@ -62,7 +64,7 @@ social-and-influence.
 
 ## Candidates
 - First reserves: SuperAnnotate, CAST Imaging, TestGorilla, Moka AI (for the Asia areas), Entropik Decode, Nabla, HeartFlow, Track3D, Lorikeet
-- Site blocked, vet by hand: Happy Scribe, Leena AI, EvenUp, Jus AI (accepted from outside reviews), Drata (accepted from trade press), Vincent by Clio, Medallia (pricing page only), Riskified (rejected partly for this), Buildxact, Hand Talk, INDmoney, Envision
+- Site blocked, vet by hand: Superblocks, Rossum, Happy Scribe, Leena AI, EvenUp, Jus AI (accepted from outside reviews), Drata (accepted from trade press), Vincent by Clio, Medallia (pricing page only), Riskified (rejected partly for this), Buildxact, Hand Talk, INDmoney, Envision
 - Suggested for another slice: Scaleway and Nebius (region-europe, price pages blocked), ElevenLabs (voice-and-audio), Dify, UMU (region-east-asia), Synthesia (video-generation), Keeper and Basis (tax-and-audit), Botpress (ai-infrastructure)
 - Not vetted: ServiceNow, ManageEngine, Darwinbox, Buk, Flip, 7shifts (restaurants), Corsearch, CompuMark, MikeLegal, Rocket Lawyer, Klak, OpenCFO, Treasy, LeverPro, Abacum, Runway, Byron, Magnetic, 11x, Orum, Lusha, FullEnrich, Adobe LLM Optimizer, BrightLocal, Replicant, Level AI, Krisp, Bloomreach, Coveo, Inriver, Plytix, FASHN, Cognigy, Channel Talk, Zoho Desk, Lunit, Harrison.ai
 
@@ -73,3 +75,4 @@ social-and-influence.
 - Lesson planning; a simple proposal tool for very small firms; forecasting for small shops outside Shopify
 - A contract reader for individuals; legal tools for Australia and New Zealand
 - A low-cost HR question tool for small employers; African rota tools
+- Arabic handwriting; document and app tools for Latin America

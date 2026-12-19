@@ -1,0 +1,76 @@
+{
+  "slug": "retool-ai",
+  "name": "Retool",
+  "vendor": "Retool",
+  "websiteUrl": "https://retool.com",
+  "slice": "app-building",
+  "categorySlug": "app-builders",
+  "shortDescription": "Builds staff tools on top of a company's live databases and systems, with permissions and an audit trail.",
+  "longDescription": "Retool is for the screens a company's own staff use: refund desks, stock corrections, onboarding queues and operations dashboards. You connect databases, APIs and business software once, then describe the app or build it by hand, and the result reads from and writes to those live systems. Admins decide who can use each app and data source, keep staging apart from production, and review audit logs. Workflows run scheduled jobs, and RetoolOS, in public beta, adds an agent that works across connected tools. Operations, support and engineering teams use it so that routine changes no longer wait for a developer or touch the database directly.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "Staff can view and change records in live company databases through apps with sign-in, group permissions and audit logs. An assistant can draft the code, but not supply the controlled connection and the record of who did what.",
+    "assistantInstead": "For a one-off query or a chart from an exported file, ask an assistant; a tool platform is only worth it for repeated work by several people."
+  },
+  "bestFor": "Companies with their own databases and at least one technical person who supports operations staff.",
+  "notFor": "Teams with no database or technical help, or anyone making a public consumer app.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 10,
+  "pricingNote": "Free for up to 5 users. Team $10 per builder plus $5 per internal user a month, Business $50 plus $15, all on annual billing; monthly costs more. Audit logs start at Business. Checked 20 December 2026.",
+  "integrations": [
+    "PostgreSQL",
+    "BigQuery",
+    "Amazon Redshift",
+    "Google Sheets",
+    "Firebase",
+    "REST API",
+    "GraphQL",
+    "Asana"
+  ],
+  "alternatives": [
+    "Microsoft Power Apps",
+    "Softr",
+    "Airtable"
+  ],
+  "useCases": [
+    {
+      "slug": "internal-tool-generation",
+      "fitScore": 93,
+      "bestFor": "Admin panels and approval queues that write to several live systems.",
+      "limitations": "Custom groups and audit logs need Business, and custom single sign-on needs Enterprise; costs rise with every user.",
+      "implementationNote": "Connect a read-only copy first, rebuild one painful spreadsheet task, then allow edits for a small group."
+    },
+    {
+      "slug": "app-prototyping",
+      "fitScore": 66,
+      "bestFor": "Trying out an operations app against real company data.",
+      "limitations": "Suited to staff screens rather than the look of a customer product.",
+      "implementationNote": "Point it at a staging database and have the future users click through it in the first week."
+    }
+  ],
+  "evidence": "Case studies name DoorDash, Ramp, Komatsu and University of Texas Medical Branch. Audit logs, permission groups and self-hosting are documented; results quoted are the customers' and vendor's own.",
+  "sources": [
+    "https://retool.com/pricing",
+    "https://retool.com/customers",
+    "https://retool.com/integrations",
+    "https://docs.retool.com/permissions",
+    "https://docs.retool.com/apps"
+  ],
+  "checkedAt": "2026-12-20"
+}

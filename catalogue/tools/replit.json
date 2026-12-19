@@ -1,0 +1,72 @@
+{
+  "slug": "replit",
+  "name": "Replit",
+  "vendor": "Replit",
+  "websiteUrl": "https://replit.com",
+  "slice": "app-building",
+  "categorySlug": "app-builders",
+  "shortDescription": "An agent that writes, tests and hosts full apps in the browser, with the code and database open to inspect.",
+  "longDescription": "Replit joins an AI agent to a complete coding workspace in the browser. You describe an app, site or automation, the agent plans it, writes the code, opens it in a test browser and fixes what fails, then puts it online. A database, sign-in, secret storage, security scans and hosting are part of the same account, and checkpoints let you roll back. Unlike simpler builders, you can open every file, so a technical colleague can take over. Founders, analysts, operations staff and teachers use it for data tools, customer sites and staff apps. Larger companies add central sign-in, audit logs and private networking on the Enterprise plan.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It runs the code it writes, tests it in a browser, and keeps the app, database and sign-in online with rollback. A chat assistant can write similar code but does not give you a lasting server and database to run it on.",
+    "assistantInstead": "If you already work with a coding agent and have hosting, you gain little; for a small script, ask an assistant."
+  },
+  "bestFor": "Curious non-developers and mixed teams who want room to grow into real code.",
+  "notFor": "People who never want to see code, or anyone who needs a fixed monthly bill.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 20,
+  "pricingNote": "Core $20 a month with $20 of model use, Pro $100 with up to 15 collaborators, about 10% less if yearly; Enterprise by quote. Use beyond the allowance is charged by effort. Checked 20 December 2026.",
+  "integrations": [
+    "Stripe",
+    "OpenAI",
+    "Slack",
+    "Semgrep"
+  ],
+  "alternatives": [
+    "Lovable",
+    "Bubble",
+    "v0"
+  ],
+  "useCases": [
+    {
+      "slug": "app-prototyping",
+      "fitScore": 87,
+      "bestFor": "Data-heavy or unusual apps that outgrow simpler builders.",
+      "limitations": "Bills vary with effort, and reviewers found it easy to overspend; the workspace looks technical to a beginner.",
+      "implementationNote": "Set a spending limit on day one, ask for a plan before any build, and note which checkpoint last worked."
+    },
+    {
+      "slug": "internal-tool-generation",
+      "fitScore": 82,
+      "bestFor": "Company-specific dashboards and bots built by staff with IT setting the rules.",
+      "limitations": "You maintain the generated code yourself, and single sign-on and audit logs need Enterprise.",
+      "implementationNote": "Give builders a shared workspace, let IT approve data connections, and require a scan before each release."
+    }
+  ],
+  "evidence": "A beginner's hands-on test by Website Builder Expert got a working tracker with logins in about five minutes, and warned about overspending. Semgrep reports 50 staff-built apps across 8 departments.",
+  "sources": [
+    "https://replit.com/pricing",
+    "https://replit.com/products/agent",
+    "https://replit.com/customers/semgrep",
+    "https://www.websitebuilderexpert.com/vibe-coding/replit-review/"
+  ],
+  "checkedAt": "2026-12-20"
+}

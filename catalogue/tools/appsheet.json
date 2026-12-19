@@ -1,0 +1,70 @@
+{
+  "slug": "appsheet",
+  "name": "Google AppSheet",
+  "vendor": "Google",
+  "websiteUrl": "https://about.appsheet.com",
+  "slice": "app-building",
+  "categorySlug": "app-builders",
+  "shortDescription": "Turns Google Sheets and other tables into phone apps that capture photos, barcodes and locations, even offline.",
+  "longDescription": "AppSheet builds phone and web apps on tables you already keep, such as Google Sheets, or on its own database. You describe the process and Gemini proposes the tables and columns, then creates an app with starter screens and actions. Staff can scan barcodes, sign, take photos and record a location, and apps can work without a signal and send the data later. Automations send emails, texts or phone alerts. Most paid Google Workspace plans already include the Core edition, so many schools, charities and firms can start without a new purchase. It suits inspections, deliveries, stock checks and incident logs rather than designed customer products.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "real-world-input"
+    ],
+    "why": "It gives field staff a controlled phone app that captures scans, photos and locations straight into shared tables, including when offline. An assistant has no app on their phones and no place to collect the records.",
+    "assistantInstead": "If records are entered by one person at a desk, use the spreadsheet with Gemini or another assistant."
+  },
+  "bestFor": "Organisations on Google Workspace with people recording things away from a desk.",
+  "notFor": "Branded customer apps, complex calculations, or very large tables.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 5,
+  "pricingNote": "Free to build and test with up to 10 users. Starter $5 a user a month, Core $10 (in most paid Google Workspace plans), Enterprise Plus $20. Checked 20 December 2026.",
+  "integrations": [
+    "Google Sheets",
+    "Google Docs",
+    "Google Chat",
+    "Gemini"
+  ],
+  "alternatives": [
+    "Glide",
+    "Microsoft Power Apps",
+    "Zoho Creator"
+  ],
+  "useCases": [
+    {
+      "slug": "internal-tool-generation",
+      "fitScore": 86,
+      "bestFor": "Inspections, deliveries and stock counts where phone signal is poor.",
+      "limitations": "Layouts are standard, AI drafts only the structure, and sample data must be removed before use.",
+      "implementationNote": "Check whether your Workspace plan includes Core, build from one clean sheet, and test a full day in flight mode."
+    },
+    {
+      "slug": "app-prototyping",
+      "fitScore": 64,
+      "bestFor": "A quick phone version of a form or log to show colleagues.",
+      "limitations": "Looks like AppSheet whatever you do, so it will not test a brand or design.",
+      "implementationNote": "Share with ten test users free of charge, and collect a week of entries before paying."
+    }
+  ],
+  "evidence": "Vendor sources only: Airbus, Veolia and Pantechs Laboratories are quoted by name, with Veolia citing offline use and role-based access; licence terms are set out in Google's help pages.",
+  "sources": [
+    "https://about.appsheet.com/home/",
+    "https://about.appsheet.com/pricing/",
+    "https://support.google.com/appsheet/answer/14797537"
+  ],
+  "checkedAt": "2026-12-20"
+}

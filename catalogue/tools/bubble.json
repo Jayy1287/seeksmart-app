@@ -1,0 +1,69 @@
+{
+  "slug": "bubble",
+  "name": "Bubble",
+  "vendor": "Bubble",
+  "websiteUrl": "https://bubble.io",
+  "slice": "app-building",
+  "categorySlug": "app-builders",
+  "shortDescription": "Visual builder for web and phone apps where AI drafts the app and every rule stays editable without code.",
+  "longDescription": "Bubble builds complete web and native mobile apps through a visual editor. Its AI agent drafts a blueprint, generates the first version and helps with later edits, while the screens, data tables, workflows and privacy rules remain visible as settings that a non-coder can read and change. Hosting, the database and user accounts are included, and plugins and an API connector link to outside services. The result is an app that can go to the public or the app stores. Founders, agencies and small software businesses use it for marketplaces, portals and subscription products that will keep changing for years. It takes longer to learn than chat-only builders.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "It holds an app's data, logic and privacy rules in a visual editor and hosts the result, so a non-coder can inspect and change how it behaves. An assistant hands over code that the same person cannot safely maintain.",
+    "assistantInstead": "If you only need to show someone an idea, or you have a developer who prefers ordinary code, an assistant is quicker and leaves no lock-in."
+  },
+  "bestFor": "Founders and agencies building a public product they expect to change for years without hiring developers.",
+  "notFor": "People who need a tool by tomorrow, or teams that insist on taking the source code elsewhere.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 39,
+  "pricingNote": "Free to build. Starter $39 a month for web, $49 mobile, $69 both; $32, $42 and $59 if paid yearly. Heavy use is metered as workload. Each app needs its own plan. Checked 20 December 2026.",
+  "integrations": [
+    "Zapier",
+    "ChatGPT"
+  ],
+  "alternatives": [
+    "Lovable",
+    "FlutterFlow",
+    "Softr"
+  ],
+  "useCases": [
+    {
+      "slug": "app-prototyping",
+      "fitScore": 86,
+      "bestFor": "Marketplaces, portals and subscription products with several user types.",
+      "limitations": "Many options to learn, and an app cannot simply be exported as code to run elsewhere.",
+      "implementationNote": "Let the AI draft the blueprint, then review the data types and privacy rules before adding screens."
+    },
+    {
+      "slug": "internal-tool-generation",
+      "fitScore": 72,
+      "bestFor": "Admin areas that sit beside a customer-facing Bubble app.",
+      "limitations": "For staff-only tools, builders priced for that purpose reach existing databases more directly.",
+      "implementationNote": "Reuse the same project as the public app, and create separate roles for staff before adding pages."
+    }
+  ],
+  "evidence": "TechRadar's hands-on review found it suitable for simple through to sophisticated apps, while warning that the number of options can overwhelm first-time users.",
+  "sources": [
+    "https://www.techradar.com/pro/software-services/bubble-review",
+    "https://manual.bubble.io/account-and-marketplace/account-and-billing/pricing-plans",
+    "https://manual.bubble.io/help-guides/ai",
+    "https://bubble.io/pricing"
+  ],
+  "checkedAt": "2026-12-20"
+}

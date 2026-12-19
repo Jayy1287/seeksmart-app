@@ -1,0 +1,75 @@
+{
+  "slug": "softr",
+  "name": "Softr",
+  "vendor": "Softr",
+  "websiteUrl": "https://www.softr.io",
+  "slice": "app-building",
+  "categorySlug": "app-builders",
+  "shortDescription": "Builds client portals and staff apps on Airtable, Google Sheets or its own tables, with ready-made logins and roles.",
+  "longDescription": "Softr is for business apps that people sign in to: client portals, directories, simple customer records, intranets and request desks. You describe the app or start from a template, and it assembles pages from pre-built parts rather than writing new code each time. Data can stay in tools you already use or move into Softr's own database. You set what each role can see, then preview the app as that person before publishing. Workflows and agents handle routine steps such as chasing documents, with approval where you want it. Office managers, agencies and charities use it to give clients or members one tidy place to log in.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "Logins, roles and row-by-row visibility come as tested parts on top of live business data, so each client sees only their own records. Code from an assistant would leave you to build and check that yourself.",
+    "assistantInstead": "If nobody needs to log in, a shared document or a page made by an assistant will do the job for nothing."
+  },
+  "bestFor": "Service firms, agencies and charities that need a client or member portal and have no developer.",
+  "notFor": "Unusual interfaces, consumer products, or portals with thousands of users on a small budget.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 25,
+  "pricingNote": "Free for 3 builders and 5 app users. Basic $25 a month ($19 if yearly) and Pro $119 ($99). Pro includes 10 team and 50 client users; more cost extra. Checked 20 December 2026.",
+  "integrations": [
+    "Airtable",
+    "Google Sheets",
+    "Notion",
+    "HubSpot",
+    "Salesforce",
+    "Claude",
+    "ChatGPT"
+  ],
+  "alternatives": [
+    "Glide",
+    "Noloco",
+    "Airtable"
+  ],
+  "useCases": [
+    {
+      "slug": "internal-tool-generation",
+      "fitScore": 89,
+      "bestFor": "Client portals and request desks where each person sees only their own records.",
+      "limitations": "Fine-grained permissions start at Pro, a large jump from Basic, and app users are capped on every plan.",
+      "implementationNote": "Tidy the source table first, then build one client view and use the preview-as-user check on three accounts."
+    },
+    {
+      "slug": "app-prototyping",
+      "fitScore": 71,
+      "bestFor": "Testing a membership site, directory or booking service.",
+      "limitations": "Pages follow set building blocks, so a distinctive design or odd behaviour is hard to reach.",
+      "implementationNote": "Begin from the nearest template and real sample data, and change the look last."
+    }
+  ],
+  "evidence": "TNW's 2026 round-up of eight builders placed it first for business teams, citing record-level access rules and live data connections; the piece reads favourably to Softr, and no neutral test was found.",
+  "sources": [
+    "https://www.softr.io/",
+    "https://www.softr.io/pricing",
+    "https://docs.softr.io/",
+    "https://thenextweb.com/news/8-best-ai-app-builders-for-2026",
+    "https://www.softr.io/integrations"
+  ],
+  "checkedAt": "2026-12-20"
+}

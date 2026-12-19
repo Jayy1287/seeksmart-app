@@ -1,0 +1,71 @@
+{
+  "slug": "zoho-creator",
+  "name": "Zoho Creator",
+  "vendor": "Zoho",
+  "websiteUrl": "https://www.zoho.com/creator/",
+  "slice": "app-building",
+  "categorySlug": "app-builders",
+  "shortDescription": "Low-priced builder for staff systems and partner portals, with an AI agent that writes the specification first.",
+  "longDescription": "Zoho Creator makes business systems from forms, reports, approval steps and portals. Its Creator Agent asks about users, data and workflows, writes a requirements document for you to correct, then builds the app for web and phone. Staff can ask questions of the finished app in plain language within their access rights. It connects directly to other Zoho products and can be reached from assistants such as Claude and ChatGPT. Manufacturers, distributors, schools and service firms use it for purchasing, stock, field visits and vendor portals, and the named customers include Indian and UAE companies. Prices are lower in some regions, which suits firms that cannot pay for larger enterprise platforms.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It keeps records, staged approvals and outside portals in one controlled system that staff use on the web and phones. An assistant can write the requirements document, but cannot run the system described in it.",
+    "assistantInstead": "If you only need the process written down or one calculation sheet, an assistant is enough."
+  },
+  "bestFor": "Cost-conscious small and mid-sized firms that need real approval steps and supplier or customer portals.",
+  "notFor": "Highly designed consumer apps, or teams that will not learn a little of Zoho's own scripting.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 12,
+  "pricingNote": "Free edition with one app. Standard $12 a user a month ($8 if yearly), Professional $30 ($20), Enterprise $37 ($25), with lower lists for some regions. 15-day trial. Checked 20 December 2026.",
+  "integrations": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "Zoho apps"
+  ],
+  "alternatives": [
+    "Microsoft Power Apps",
+    "Kintone",
+    "Google AppSheet"
+  ],
+  "useCases": [
+    {
+      "slug": "internal-tool-generation",
+      "fitScore": 84,
+      "bestFor": "Purchasing, stock and vendor portals for firms watching every licence.",
+      "limitations": "Screens look functional rather than polished, and detailed logic relies on Zoho's own language.",
+      "implementationNote": "Correct the generated requirements document with the people who do the job before letting it build."
+    },
+    {
+      "slug": "india-business-operations",
+      "fitScore": 76,
+      "bestFor": "Indian firms replacing registers and spreadsheets in purchasing or field work.",
+      "limitations": "Accounting and tax filing need another product, such as Zoho Books.",
+      "implementationNote": "Run one branch on it for a month beside the old register, and compare totals weekly."
+    }
+  ],
+  "evidence": "Vendor sources only: BigBasket's head of procurement is quoted saying it saved almost INR 3 crore in six months, and a UAE services firm is also named. Zoho gives 40,000 business customers.",
+  "sources": [
+    "https://www.zoho.com/creator/",
+    "https://www.zoho.com/creator/pricing.html",
+    "https://www.zoho.com/creator/ai-app-builder.html",
+    "https://www.zoho.com/creator/customers.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

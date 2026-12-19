@@ -1,0 +1,72 @@
+{
+  "slug": "microsoft-power-apps",
+  "name": "Microsoft Power Apps",
+  "vendor": "Microsoft",
+  "websiteUrl": "https://www.microsoft.com/en-us/power-platform/products/power-apps",
+  "slice": "app-building",
+  "categorySlug": "app-builders",
+  "shortDescription": "Builds staff apps inside a Microsoft estate, with central rules on sharing, data use and who may publish.",
+  "longDescription": "Power Apps lets staff and developers build work apps on Microsoft's platform. People describe goals, roles and workflows in plain language and AI proposes a plan, data tables and screens, which are then refined by hand or in code. Data usually sits in Dataverse, Microsoft's own database, or comes through connectors, including to systems on company premises. IT sets policies for each environment, limits sharing and watches usage from one admin centre. Apps run on the web and on phones. Large firms, councils and hospitals already using Microsoft 365 choose it so that departmental apps stay within rules they have already approved.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "Apps read and write company data under the same identities and data-loss rules IT already applies, with central oversight of hundreds of apps. An assistant cannot grant or police that access.",
+    "assistantInstead": "For a personal tracker, a spreadsheet with Copilot or another assistant is simpler and avoids the licence question."
+  },
+  "bestFor": "Organisations on Microsoft 365 with an IT team willing to set rules and support staff builders.",
+  "notFor": "Small firms without Microsoft administrators, or a public product for customers.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 20,
+  "pricingNote": "Free for developers to try. Premium $20 a user a month, paid yearly; $12 with at least 2,000 seats; extra Dataverse storage $40 a GB a month. Checked 20 December 2026.",
+  "integrations": [
+    "Microsoft Dataverse",
+    "Power Automate",
+    "Microsoft Copilot Studio",
+    "Microsoft 365 Copilot",
+    "Dynamics 365",
+    "SAP"
+  ],
+  "alternatives": [
+    "Retool",
+    "Zoho Creator",
+    "Google AppSheet"
+  ],
+  "useCases": [
+    {
+      "slug": "internal-tool-generation",
+      "fitScore": 88,
+      "bestFor": "Inspections, requests and approvals across many departments under one set of controls.",
+      "limitations": "Licences add up, skills take time, and Microsoft replaces features often: its Vibe builder closes on 31 December 2026.",
+      "implementationNote": "Agree environments and data rules first, then have one department rebuild a single approval form."
+    },
+    {
+      "slug": "workflow-automation",
+      "fitScore": 66,
+      "bestFor": "Forms that start an approval or update Microsoft systems.",
+      "limitations": "The flows themselves are built in Power Automate, which has its own limits and licences.",
+      "implementationNote": "Keep the app to data entry and status, and hand the steps behind it to a flow owned by a service account."
+    }
+  ],
+  "evidence": "Microsoft's customer stories name Accenture, with more than 200,000 monthly users of Power Platform apps, plus EY and T-Mobile. Savings quoted are vendor-published. Its own pages confirm the Vibe closure.",
+  "sources": [
+    "https://www.microsoft.com/en-us/power-platform/products/power-apps",
+    "https://www.microsoft.com/en-us/power-platform/products/power-apps/pricing",
+    "https://learn.microsoft.com/en-us/power-apps/vibe/overview",
+    "https://learn.microsoft.com/en-us/power-platform/admin/managed-environment-overview"
+  ],
+  "checkedAt": "2026-12-20"
+}

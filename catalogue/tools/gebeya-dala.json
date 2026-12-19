@@ -1,0 +1,66 @@
+{
+  "slug": "gebeya-dala",
+  "name": "Dala Studio",
+  "vendor": "Gebeya",
+  "websiteUrl": "https://dala.gebeya.com",
+  "slice": "app-building",
+  "categorySlug": "app-builders",
+  "shortDescription": "Builds simple web apps from a prompt in African languages, paid for by the day in local currency.",
+  "longDescription": "Dala Studio, from the Ethiopian-founded company Gebeya, lets people describe an app, website or game by typing or speaking, including in Amharic, Swahili and Yoruba. It adds local context to the request, uses large models from other companies to write the code, and publishes the result. It was made for phones and slow connections, and can connect local payment services such as Flutterwave and M-Pesa. Passes are sold by the day, week or month, so nobody needs a dollar subscription. Traders, students, creators and first-time founders use it for delivery trackers, shop pages and small services. It also makes images, music and short videos.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It publishes working apps with African payment services built in, accepts requests in local languages, and can itself be bought by the day with local payment methods. General assistants leave hosting and payments to you.",
+    "assistantInstead": "If you write comfortably in English, have a bank card and only need text or a plan, a free assistant will do."
+  },
+  "bestFor": "First-time builders and small traders in Africa working from a phone on a limited budget.",
+  "notFor": "Larger company systems, sensitive records, or apps needing proven long-term support.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "sub-saharan-africa"
+    ],
+    "note": "Built for African languages, payment services and mobile networks; the price list also covers other countries."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Pay-as-you-go passes, for example $2.39 a day for a build pack with 15 web app credits, or $3.59 for all modules; weekly and monthly passes and local prices by country. Checked 20 December 2026.",
+  "integrations": [
+    "Flutterwave",
+    "M-Pesa"
+  ],
+  "alternatives": [
+    "Lovable",
+    "Google AppSheet"
+  ],
+  "useCases": [
+    {
+      "slug": "app-prototyping",
+      "fitScore": 72,
+      "bestFor": "Trying out a small service or shop idea from a phone, with mobile payments.",
+      "limitations": "Young product with no independent test of app quality or security found.",
+      "implementationNote": "Buy a one-day pass, build one simple page with a test payment, and ask ten customers to try it."
+    },
+    {
+      "slug": "africa-business-operations",
+      "fitScore": 66,
+      "bestFor": "Simple order, delivery or booking pages for a small trader.",
+      "limitations": "Not a stock or accounting system, and long-term reliability is unproven.",
+      "implementationNote": "Keep the paper record running for the first month, and store as little customer data as possible."
+    }
+  ],
+  "evidence": "Condia reported 85,000 users four months after the October 2025 launch, with 8% paying, based on an interview with the founder; Gebeya's site now states more than 131,000.",
+  "sources": [
+    "https://thecondia.com/how-an-african-ai-tool-gained-85000-users-in-4-months/",
+    "https://dala.gebeya.com/pricing",
+    "https://gebeya.com/",
+    "https://gebeya.com/kenya-ai-platform-builder-kenya/"
+  ],
+  "checkedAt": "2026-12-20"
+}
