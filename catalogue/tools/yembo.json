@@ -1,0 +1,62 @@
+{
+  "slug": "yembo",
+  "name": "Yembo",
+  "vendor": "Yembo",
+  "websiteUrl": "https://yembo.ai",
+  "slice": "local-and-field-services",
+  "categorySlug": "logistics-and-supply-chain",
+  "shortDescription": "Turns a phone video of a home into an itemised moving inventory with volume and weight, ready to price.",
+  "longDescription": "Yembo replaces the home visit that removal firms make before quoting. A customer films each room from a link, joins a live video call, or is visited by a surveyor holding a phone. The software recognises furniture and boxes, estimates volume and weight, and produces a numbered inventory with photographs. The firm's tariff can then price local, long-distance or international moves and send the estimate for signature. Crews use the same list to prepare, and it can help settle damage claims. A managed option supplies Yembo's own surveyors. Insurers use a related product to record home interiors.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input",
+      "professional-output"
+    ],
+    "why": "Its vision models are trained on annotated home videos to count and size household goods, then carry the list into a tariff-based estimate. An assistant shown a few photos will miss items and has no dependable volume figures.",
+    "assistantInstead": "For one small flat move, list the furniture yourself and ask an assistant for a rough volume and packing checklist."
+  },
+  "bestFor": "Removal companies carrying out many surveys a week, especially long-distance and international movers.",
+  "notFor": "One-van movers with simple hourly jobs, and other trades whose price depends on labour rather than contents.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "local-services",
+    "manufacturing-and-logistics",
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are published; the vendor asks you to request a demo and quote. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Jobber"
+  ],
+  "useCases": [
+    {
+      "slug": "job-quoting-and-dispatch",
+      "fitScore": 83,
+      "bestFor": "Pricing removals from video without sending an estimator to the house.",
+      "limitations": "Only suits moving work, and a person should check lofts, garages and anything the customer did not film.",
+      "implementationNote": "Run it beside 20 normal home surveys, compare volume and final weight, then offer self-filming for small moves first."
+    }
+  ],
+  "evidence": "United Van Lines announced in 2022 that it was offering Yembo to its movers; Two Men and a Truck Dallas reports 78% less survey time in a case study on the vendor's site.",
+  "sources": [
+    "https://yembo.ai/moving/surveys",
+    "https://yembo.ai/moving/estimates",
+    "https://yembo.ai/moving/case-studies/two-men-and-a-truck-dallas",
+    "https://www.unitedvanlines.com/newsroom/united-collaborates-with-yembo"
+  ],
+  "checkedAt": "2026-12-20"
+}

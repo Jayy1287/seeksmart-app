@@ -1,0 +1,63 @@
+{
+  "slug": "deep-lawn",
+  "name": "Deep Lawn",
+  "vendor": "Deep Lawn",
+  "websiteUrl": "https://deeplawn.com",
+  "slice": "local-and-field-services",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Measures lawns, buildings and driveways from aerial photos and gives householders an instant price on your website.",
+  "longDescription": "Deep Lawn prices outdoor work without a site visit. Staff or customers enter an address; its models mark out the lawn, house, driveway and paths on high-definition aerial imagery, and the firm's own price tables turn the areas into a quote. The same process can sit on the company website, where a householder picks a service and pays without speaking to anyone. Office staff can redraw any area before sending a price, and unfinished online orders are kept as leads. Lawn care and pest control companies are the main users, with extra measurements for snow clearing. Scheduling and crews are handled in other software.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It combines licensed aerial imagery with models trained to outline turf and paving, then applies your prices while the customer waits. An assistant cannot reach that imagery or measure a property reliably from an address.",
+    "assistantInstead": "If you quote a few gardens a week, measure them on a free map and ask an assistant to write the quote."
+  },
+  "bestFor": "North American lawn, pest control and snow firms that quote many ordinary houses and get leads through their website.",
+  "notFor": "Large commercial tenders, heavily wooded plots, or firms elsewhere that need coverage outside the United States and Canada.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "local-services",
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "The vendor describes its customers as lawn and pest firms in the United States and Canada."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 120,
+  "pricingNote": "Launch $120 a month with 40 property searches, then $2.50 each; Professional $200 with 100. Month to month with no set-up fee. Checked 20 December 2026.",
+  "integrations": [
+    "Zapier"
+  ],
+  "alternatives": [
+    "SiteRecon",
+    "Jobber",
+    "ServiceTitan"
+  ],
+  "useCases": [
+    {
+      "slug": "job-quoting-and-dispatch",
+      "fitScore": 84,
+      "bestFor": "Instant prices for standard home lawns, on the phone or on your website.",
+      "limitations": "Quotes only; it does not schedule crews, and tree cover or shaded beds can throw off the measured area.",
+      "implementationNote": "Compare its areas with 20 lawns you have already measured, then set a minimum charge before opening the website quote."
+    }
+  ],
+  "evidence": "AIToolsBakery, which says it takes nothing from either vendor, prefers it to SiteRecon for high-volume home lawn quotes but warns that the measurements are not checked by a person.",
+  "sources": [
+    "https://deeplawn.com/",
+    "https://deeplawn.com/pricing",
+    "https://aitoolsbakery.com/blog/siterecon-vs-deeplawn/"
+  ],
+  "checkedAt": "2026-12-20"
+}

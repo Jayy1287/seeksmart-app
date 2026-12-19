@@ -1,0 +1,72 @@
+{
+  "slug": "fresha",
+  "name": "Fresha",
+  "vendor": "Fresha",
+  "websiteUrl": "https://www.fresha.com",
+  "slice": "local-and-field-services",
+  "categorySlug": "productivity",
+  "shortDescription": "Salon and spa diary with a public booking marketplace and an AI assistant that answers clients and changes bookings.",
+  "longDescription": "Fresha gives salons, barbers, spas and similar businesses a diary, till, client records and online booking, and lists them on a marketplace where new clients search for appointments. Its optional AI Concierge, launched in May 2026, replies to messages and, where offered, phone calls. It uses the live diary and service list to book, move or cancel visits, and passes a conversation to staff when needed. Owners can choose its hours and voice, read transcripts and listen back to calls. Other paid extras prompt clients for Google reviews and add loyalty rewards. Single chairs and small teams can start without a sales call.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "real-world-input",
+      "proprietary-data"
+    ],
+    "why": "The assistant books directly into the salon's live diary with the right service length and staff member, and the marketplace brings in clients already searching nearby. An assistant has neither the diary nor that audience.",
+    "assistantInstead": "For rewriting your service menu, a cancellation policy or a polite no-show message, an ordinary assistant is enough."
+  },
+  "bestFor": "Independent stylists, barbers and small salons that want new clients as well as a tidy diary.",
+  "notFor": "Businesses unwilling to pay a fee on new marketplace clients, or chains needing detailed control across many branches.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "fitness-and-wellbeing",
+    "local-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The AI Concierge began in English-speaking markets, with other languages to follow. Prices and call answering differ by country."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 19.95,
+  "pricingNote": "Chatfuel, a rival, lists $19.95 a month for one person or $14.95 per team member, with the AI at $29.95 per location for messages or $99.95 with calls (October 2026). From India we saw free plans and no AI calls yet. New marketplace clients can carry a 20% fee. Checked 20 December 2026.",
+  "integrations": [
+    "Google Analytics",
+    "Xero"
+  ],
+  "alternatives": [
+    "AgendaPro",
+    "Zenoti",
+    "Booksy"
+  ],
+  "useCases": [
+    {
+      "slug": "appointment-businesses",
+      "fitScore": 88,
+      "bestFor": "Small salons filling gaps from a marketplace and answering booking messages at any hour.",
+      "limitations": "Marketplace fees and paid extras add up, and AI calls are not available everywhere.",
+      "implementationNote": "Load correct service lengths and deposits first, then let the AI answer messages outside opening hours for two weeks."
+    },
+    {
+      "slug": "phone-answering",
+      "fitScore": 70,
+      "bestFor": "Salon calls about availability, prices and moving a visit.",
+      "limitations": "Only useful if your diary is on Fresha, and call answering is missing in some countries.",
+      "implementationNote": "Set a transfer number and listen to the first 20 recordings before leaving it on all day."
+    }
+  ],
+  "evidence": "A competitor, Chatfuel, reports that more than 120,000 businesses use it and checked its prices in October 2026, while warning about the marketplace fee; we found no independent test of the AI Concierge.",
+  "sources": [
+    "https://www.fresha.com/pricing",
+    "https://www.fresha.com/for-business/features/ai-concierge",
+    "https://www.fresha.com/blog/fresha-ai-concierge-launch",
+    "https://chatfuel.com/blog/best-salon-booking-app"
+  ],
+  "checkedAt": "2026-12-20"
+}

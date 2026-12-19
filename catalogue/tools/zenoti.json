@@ -1,0 +1,69 @@
+{
+  "slug": "zenoti",
+  "name": "Zenoti",
+  "vendor": "Zenoti",
+  "websiteUrl": "https://www.zenoti.com",
+  "slice": "local-and-field-services",
+  "categorySlug": "hospitality-and-travel",
+  "shortDescription": "One system for salon, spa and aesthetic clinic chains, with AI that answers calls, refills gaps and flags lapsing clients.",
+  "longDescription": "Zenoti runs bookings, till, memberships, stock, staff pay and reporting for salon, spa, gym and aesthetic clinic groups. Its AI agents work on that shared record. One answers calls and books visits; another messages guests to confirm, rebook or move an appointment; others estimate which clients are about to stop coming, forecast demand for staff rotas and prepare evidence when a card payment is disputed. Head office can compare branches while each site manages its own day. The agents require the higher AI Plus package, and setting up a large group is done in stages with the vendor. It is a full replacement system, not an add-on.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It predicts lapsing clients and demand from each branch's booking history, then calls, messages or changes the diary itself. An assistant would need exports from every branch and still could not move an appointment.",
+    "assistantInstead": "For a single shop wanting reminder texts, a price list rewrite or a quick look at last month's bookings, use an assistant."
+  },
+  "bestFor": "Salon, spa and aesthetic clinic groups with several branches and busy phones.",
+  "notFor": "Independent stylists, one-room studios, and anyone who wants a published price or a light diary.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "fitness-and-wellbeing",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only. The AI agents need the AI Plus package, so ask for the price with and without it. Checked 20 December 2026.",
+  "integrations": [
+    "Reserve with Google"
+  ],
+  "alternatives": [
+    "Fresha",
+    "Phorest",
+    "Boulevard"
+  ],
+  "useCases": [
+    {
+      "slug": "appointment-businesses",
+      "fitScore": 84,
+      "bestFor": "Multi-branch groups that lose bookings to unanswered calls, late cancellations and clients who drift away.",
+      "limitations": "Large system change with no public price; the AI results quoted are the vendor's own figures.",
+      "implementationNote": "Pilot in two branches and compare missed calls, empty slots and return visits with two similar branches left as they are."
+    },
+    {
+      "slug": "phone-answering",
+      "fitScore": 74,
+      "bestFor": "Booking salon and spa visits by phone straight into the branch diary.",
+      "limitations": "Not worth buying for calls alone, as the whole business must run on Zenoti.",
+      "implementationNote": "Agree which treatments need a consultation first and make the agent pass those calls to staff."
+    }
+  ],
+  "evidence": "Vendor sources only: Zenoti says 30,000 businesses in over 50 countries use it and that its phone agent turns one in three missed calls into bookings; review sites blocked our checks.",
+  "sources": [
+    "https://www.zenoti.com/pricing-zenoti",
+    "https://www.zenoti.com/ai-for-salons-and-spas"
+  ],
+  "checkedAt": "2026-12-20"
+}

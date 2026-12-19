@@ -1,0 +1,76 @@
+{
+  "slug": "agendapro",
+  "name": "AgendaPro",
+  "vendor": "AgendaPro",
+  "websiteUrl": "https://agendapro.com",
+  "slice": "local-and-field-services",
+  "categorySlug": "productivity",
+  "shortDescription": "Booking system for Latin American salons and small clinics whose AI books, confirms and moves visits on WhatsApp.",
+  "longDescription": "AgendaPro is a diary, client record, till and marketing system for beauty salons, barbers, spas, physiotherapists and similar practices across Latin America. Every plan includes an assistant that confirms and reminds clients from the business's own WhatsApp number. Dearer AI plans and agents go further: they answer text, voice notes and photos on WhatsApp, Instagram and Messenger, check free slots, book the right service, ask for a deposit and contact clients who have not returned. Conversations outside the normal pattern pass to a person. The product, its sales pages and its support are mainly in Spanish, with local price pages for countries including Chile and Mexico.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It answers on the business's own WhatsApp number, reads the live diary and changes the booking when a client cannot come. An assistant cannot receive those messages or reserve the slot.",
+    "assistantInstead": "If you see a few clients a week, ask an assistant for reminder wording and send it from WhatsApp yourself."
+  },
+  "bestFor": "Spanish-speaking salons, barbers, spas and therapists whose clients book by WhatsApp or Instagram.",
+  "notFor": "English-speaking businesses, firms whose clients mostly phone, and clinics needing a full medical records system.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "fitness-and-wellbeing",
+    "local-services",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america",
+      "europe"
+    ],
+    "note": "Built for Latin America, chiefly Chile, Mexico, Colombia, Peru and Argentina; there is also a site for Spain."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 9,
+  "pricingNote": "$9 a month for one professional on the general Spanish-language site, $29 for two and $49 for Premium; Chile and Mexico have their own prices plus tax. The full set of AI agents is on Pro IA at $199 for up to 15 professionals. Checked 20 December 2026.",
+  "integrations": [
+    "WhatsApp",
+    "Instagram",
+    "Messenger"
+  ],
+  "alternatives": [
+    "Fresha",
+    "Booksy",
+    "Zenoti"
+  ],
+  "useCases": [
+    {
+      "slug": "appointment-businesses",
+      "fitScore": 87,
+      "bestFor": "Cutting missed visits and booking out of hours through WhatsApp at a low entry price.",
+      "limitations": "The cheap plans mainly confirm and remind; full conversations and win-back messages cost far more.",
+      "implementationNote": "Connect a dedicated business number, load services and prices, and have staff read every AI conversation for the first fortnight."
+    },
+    {
+      "slug": "latin-america-business",
+      "fitScore": 80,
+      "bestFor": "Small beauty and health businesses wanting local prices, payments and tax links in Spanish.",
+      "limitations": "Only suits appointment work, and features and prices vary by country.",
+      "implementationNote": "Check which payment and invoicing options are live in your country before moving client records."
+    }
+  ],
+  "evidence": "Chilean news site Emol reported in August 2025 that 135,000 professionals in 20,000 businesses had managed over 100 million appointments with it, alongside a $35 million investment led by Riverwood Capital.",
+  "sources": [
+    "https://agendapro.com/es/planes",
+    "https://agendapro.com/cl/planes",
+    "https://agendapro.com/cl/empleados-ia/belleza",
+    "https://agendapro.com/es/ia-para-agendar-citas",
+    "https://www.emol.com/noticias/Economia/2025/08/21/1175623/agendapro-levanta-financiamiento-america-latina.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

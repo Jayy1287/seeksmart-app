@@ -1,0 +1,70 @@
+{
+  "slug": "servicem8",
+  "name": "ServiceM8",
+  "vendor": "ServiceM8",
+  "websiteUrl": "https://www.servicem8.com",
+  "slice": "local-and-field-services",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Job cards, quotes, dispatch map and invoices for small trades firms, priced by jobs per month instead of per worker.",
+  "longDescription": "ServiceM8 runs short, frequent jobs for trades such as plumbing, electrical work, pest control and cleaning. The office sees staff on a map, gives an urgent job to the nearest free person and can have a worker's route put in a sensible order. On site, the phone app holds photos, forms, time and card payment. Its AI reads the job card and past jobs to draft a quote or invoice, answers spoken questions about the job, and can chase office tasks for approval. A separate phone agent takes calls and puts booking requests in the inbox for someone to accept. Plans allow unlimited staff and limit the number of new jobs.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It drafts quotes from the firm's own job cards and history, tracks staff by GPS and texts customers an arrival time from the live diary. An assistant holds none of that and cannot send a person to a job.",
+    "assistantInstead": "If you do a handful of jobs a month, ask an assistant to turn your notes into a quote and keep a phone calendar."
+  },
+  "bestFor": "Firms of up to about 20 people doing many short visits, especially where several workers need accounts.",
+  "notFor": "Long building projects, teams where field staff all use Android phones, and firms whose job count swings sharply each month.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "local-services",
+    "construction-and-engineering"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "English-language product with separate sites for Australia, New Zealand, the UK, Europe, North America and South Africa."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 29,
+  "pricingNote": "Free for one user and 30 jobs a month; Starter $29 for 50 jobs, Growing $79 for 150, with unlimited users. Office Agent Pro adds $39 a month and the phone service is charged separately. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Jobber",
+    "Housecall Pro",
+    "Tradify"
+  ],
+  "useCases": [
+    {
+      "slug": "job-quoting-and-dispatch",
+      "fitScore": 85,
+      "bestFor": "Small crews with lots of short jobs that want staff accounts included in one price.",
+      "limitations": "Busy months push you up a plan, drafted quantities need checking, and the Apple app is the main field version.",
+      "implementationNote": "Start on the free plan with one worker, enter your standard materials and prices, then check the first 20 drafted quotes line by line."
+    },
+    {
+      "slug": "phone-answering",
+      "fitScore": 68,
+      "bestFor": "Taking messages and booking requests while everyone is on site.",
+      "limitations": "Requests wait for you to accept them, and the phone service needs its own plan.",
+      "implementationNote": "Use it after hours first and write clear rules for leaks, power faults and other emergencies."
+    }
+  ],
+  "evidence": "The Apple store in Australia shows 4.5 from 5,900 ratings; an independent November 2026 guide for trades checked its AI quoting and phone prices and advises confirming the phone agent is offered on your account.",
+  "sources": [
+    "https://www.servicem8.com/pricing",
+    "https://www.servicem8.com/ai-job-management-software-for-trade-contractors",
+    "https://www.servicem8.com/updates/servicem8-phone-agent",
+    "https://apps.apple.com/au/app/servicem8-job-management-app/id378062736",
+    "https://sagnikbhattacharya.com/blog/tradies-ai-agent-office-handles"
+  ],
+  "checkedAt": "2026-12-20"
+}

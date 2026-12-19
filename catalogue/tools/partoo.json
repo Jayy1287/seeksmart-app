@@ -1,0 +1,77 @@
+{
+  "slug": "partoo",
+  "name": "Partoo",
+  "vendor": "Partoo",
+  "websiteUrl": "https://www.partoo.co/en/",
+  "slice": "local-and-field-services",
+  "categorySlug": "marketing",
+  "shortDescription": "Manages listings, reviews and customer messages for European store networks, with AI replies and complaint themes by branch.",
+  "longDescription": "Partoo is used by retail, restaurant, car dealer, bank and health chains that have a Google listing for every site. It updates opening hours and details across more than twenty services, brings Google, Facebook and Tripadvisor reviews into one place, and suggests or sends replies. It also sorts review comments by topic and compares branches with nearby competitors. Printed QR codes help staff ask for reviews. Its message agent, Jim, answers routine questions from WhatsApp, Messenger, Instagram and website chat in over thirty languages and hands harder ones to staff. Work can be run by head office, by branches, or split between them.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously",
+      "proprietary-data"
+    ],
+    "why": "It is connected to each branch's listings and inboxes, so it can post replies, correct opening hours and compare local rivals all day. An assistant can draft one reply but has no access across hundreds of sites.",
+    "assistantInstead": "With one or two sites, paste new reviews into an assistant, edit its replies and post them yourself."
+  },
+  "bestFor": "Store, restaurant and dealer networks in Europe that need central control with local managers replying.",
+  "notFor": "Single shops, and trades firms that mainly need a review request sent automatically after each job.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "automotive-and-mobility",
+    "banking-and-payments",
+    "local-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "French company with its strongest base in Europe; it says customers operate in more than 150 countries."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only, by product and size of network. Ask about renewal terms before signing. Checked 20 December 2026.",
+  "integrations": [
+    "Google",
+    "Facebook",
+    "Instagram",
+    "WhatsApp",
+    "Tripadvisor"
+  ],
+  "alternatives": [
+    "Birdeye",
+    "Uberall",
+    "Podium"
+  ],
+  "useCases": [
+    {
+      "slug": "local-reputation",
+      "fitScore": 86,
+      "bestFor": "Replying to reviews and keeping listings right across a large European network.",
+      "limitations": "No public price, and automatic replies can sound hollow on serious complaints.",
+      "implementationNote": "Automate replies to reviews with no text first; send anything about safety, staff or refunds to a named person."
+    },
+    {
+      "slug": "customer-support",
+      "fitScore": 66,
+      "bestFor": "Routine branch questions arriving by WhatsApp, Instagram or web chat.",
+      "limitations": "Not a full help desk, and answers depend on accurate branch information.",
+      "implementationNote": "Correct hours, services and common answers for ten branches, then test Jim there before wider use."
+    }
+  ],
+  "evidence": "French trade site Blog du Modérateur reports Partoo's own figures: 180,000 conversations analysed, 80% of messages automated and 97% of suggested review replies accepted unchanged when given the brand's tone.",
+  "sources": [
+    "https://www.partoo.co/en/pricing/",
+    "https://www.partoo.co/en/",
+    "https://www.blogdumoderateur.com/tools/partoo/",
+    "https://www.blogdumoderateur.com/automatisation-leads-gain-temps-partoo-bilan-jim/"
+  ],
+  "checkedAt": "2026-12-20"
+}

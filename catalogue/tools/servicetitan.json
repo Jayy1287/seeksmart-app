@@ -1,0 +1,62 @@
+{
+  "slug": "servicetitan",
+  "name": "ServiceTitan",
+  "vendor": "ServiceTitan",
+  "websiteUrl": "https://www.servicetitan.com",
+  "slice": "local-and-field-services",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Office and field system for larger trades firms that predicts job value and matches each call to the right technician.",
+  "longDescription": "ServiceTitan runs the whole operation of a heating, plumbing, electrical, roofing or similar contractor: call booking, dispatch board, price book, field app, invoices and reports. Its optional Dispatch Pro module estimates what each job is likely to be worth, then suggests or makes assignments using technician skill, recent results, location and drive time. Pricebook Pro compares a firm's service prices with regional averages. Atlas, its built-in assistant, answers questions and carries out tasks from typed or spoken requests. Dispatchers can keep control of assignments or let the system place jobs under goals they set. It is built for firms with a dispatcher and many technicians.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "proprietary-data"
+    ],
+    "why": "It scores incoming jobs from the firm's own history and technician results, changes the live dispatch board, and compares prices with a regional average drawn from other contractors. An assistant has none of those records.",
+    "assistantInstead": "For rewriting price book descriptions, replying to reviews or planning tomorrow for three vans, an assistant and a shared calendar are enough."
+  },
+  "bestFor": "Residential and commercial contractors with around ten or more technicians, a dispatcher and someone to own the set-up.",
+  "notFor": "Small crews, firms wanting monthly terms or a published price, and anyone without staff time for a set-up that can take months.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "local-services",
+    "construction-and-engineering"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Sold mainly to contractors in the United States and Canada; confirm availability elsewhere with the vendor."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only, priced per technician in packages, with Dispatch Pro and other Pro modules as additions. Reviewers report high cost and contracts that are hard to leave early. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Housecall Pro",
+    "Jobber",
+    "ServiceM8"
+  ],
+  "useCases": [
+    {
+      "slug": "job-quoting-and-dispatch",
+      "fitScore": 87,
+      "bestFor": "High call volumes where sending the right technician changes what the job earns.",
+      "limitations": "Costly and slow to set up, and value predictions need a good history of completed jobs.",
+      "implementationNote": "Clean up technician skills and job types first, then run dispatch suggestions beside your dispatcher for a month before automating."
+    }
+  ],
+  "evidence": "A November 2026 round-up by OneCrew, which sells rival software, records about 4.4 out of 5 from some 400 G2 reviews, but one star from about 30 customers at the Better Business Bureau.",
+  "sources": [
+    "https://www.servicetitan.com/features/pro/dispatch",
+    "https://www.contractormag.com/technology/news/55317927/servicetitan-brings-ai-automation-to-the-trades-with-atlas",
+    "https://www.getonecrew.com/post/servicetitan-reviews",
+    "https://sagnikbhattacharya.com/blog/servicetitan-ai-titan-intelligence-fit"
+  ],
+  "checkedAt": "2026-12-20"
+}

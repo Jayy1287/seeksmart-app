@@ -29,6 +29,7 @@ it is settled.
 - architecture-and-interiors: Autodesk Forma from outside sources; Planner 5D and Coohom converted from Indian rates
 - Fitbod (from a review, site blocked), Asken (approximate exchange rate)
 - Diagnocat (third-party guide), Overjet (undated partner offer)
+- Fresha (US dollar prices come from a rival's page)
 - video-editing: Premiere and Jumper prices are from a March 2026 guide; Vrew's phone-app closure from search results
 - legal-contracts-research: Beck-Noxtua price is from a comparison site; the Jus IA study was run by its maker
 - tax-and-audit: Optro's Forrester marks come from its own page; Avalara's starting price only applies to some sellers
@@ -68,6 +69,7 @@ it is settled.
 - fitness-and-nutrition: MacroFactor, Ochy, SwingVision
 - dental-and-veterinary: Scribenote
 - insurance: Inspektlabs, FurtherAI
+- local-and-field-services: Zenoti, NiceJob, Housecall Pro
 - recruiting: LinkedIn Hiring Assistant
 - customer-insight: Appbot, Chattermill, Conjointly, Dovetail, Enterpret, Lyssna, Tastewise
 
@@ -92,7 +94,7 @@ social-and-influence.
 - Rogervoice: conditional FCC certification ends 13 January 2027
 
 ## Candidates
-- First reserves: SkinVision, Rejoyn, Ravin AI (overlaps Tractable, Bdeo and Inspektlabs), Fitia (Peru), Keep (China): no independent checks found, Rowan, OptimoRoute, Casafari, Abnormal AI, SuperAnnotate, CAST Imaging, TestGorilla, Moka AI (for the Asia areas), Entropik Decode, Nabla, HeartFlow, Track3D, Lorikeet
+- First reserves: Kutikomi (Japan): reconsider in region-east-asia, SkinVision, Rejoyn, Ravin AI (overlaps Tractable, Bdeo and Inspektlabs), Fitia (Peru), Keep (China): no independent checks found, Rowan, OptimoRoute, Casafari, Abnormal AI, SuperAnnotate, CAST Imaging, TestGorilla, Moka AI (for the Asia areas), Entropik Decode, Nabla, HeartFlow, Track3D, Lorikeet
 - Site blocked, vet by hand: Canopy Connect (G2 rating seen in search results only), WebCeph, Insilico Pharma.AI (rejected from search extracts), D5 Render, Foyr, AiDash, ignitia, Shippeo, Hyro, Infinitus, Google Flow (Veo), NodeZero and McAfee (accepted from independent coverage), Tableau, Julius AI, Superblocks, Rossum, Happy Scribe, Leena AI, EvenUp, Jus AI (accepted from outside reviews), Drata (accepted from trade press), Vincent by Clio, Medallia (pricing page only), Riskified (rejected partly for this), Buildxact, Hand Talk, INDmoney, Envision
 - Suggested for another slice: Twin Health's 71% figure is company-reported; Wysa's trials conflict and its site was down (app-store pages used); deprexis and SleepioRx follow rules rather than generative AI and are kept for their evidence, hyperexponential (insurance) was bought by Guidewire in December 2026: recheck; DigitalOwl is being renamed ChartSwap Insights, No independent accuracy study for IDEXX inVue Dx, CoVet or Eko Vet+; several dental and veterinary journal sources read as abstracts only; SignalPET kept with a warning after a critical 2026 JAVMA pilot, Athletica and Sportsbox AI (fitness-and-nutrition) rest on press coverage, no test; Healthify kept for Indian food despite a poor 2026 accuracy result, Kosmos (academic-research), Tennsa (region-africa), Scaleway and Nebius (region-europe, price pages blocked), ElevenLabs (voice-and-audio), Dify, UMU (region-east-asia), Synthesia (video-generation), Keeper and Basis (tax-and-audit), Botpress (ai-infrastructure)
 - Not vetted: CCC Estimating, Cytora, Federato, Earnix, Nearmap, Chai Discovery, Medidata AI, Higharc, Cedreo, Hypar, Xeneta, Windward, Optibus, Adobe GenStudio, Dubverse, AudioStack, Narakeet, Veo (match camera), Clipchamp, Final Cut Pro, Mindbreeze, Stack Internal, Lark, ServiceNow, ManageEngine, Darwinbox, Buk, Flip, 7shifts (restaurants), Corsearch, CompuMark, MikeLegal, Rocket Lawyer, Klak, OpenCFO, Treasy, LeverPro, Abacum, Runway, Byron, Magnetic, 11x, Orum, Lusha, FullEnrich, Adobe LLM Optimizer, BrightLocal, Replicant, Level AI, Krisp, Bloomreach, Coveo, Inriver, Plytix, FASHN, Cognigy, Channel Talk, Zoho Desk, Lunit, Harrison.ai
@@ -118,3 +120,4 @@ social-and-influence.
 - Dental and veterinary tools from India, Latin America, Africa and China
 - Insurance tools for policyholders, small brokers outside the US, and East and Southeast Asia
 - Skin-check app good enough to list; public health apps with trials in Africa, Latin America and Southeast Asia; Japanese and Korean prescription apps, asthma, migraine, women's health
+- Pricing plumbing or electrical work from a photo; field service tools for Africa, the Middle East and Southeast Asia

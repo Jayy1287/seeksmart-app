@@ -1,0 +1,200 @@
+{
+  "slice": "local-and-field-services",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most where it is tied to the diary, the job record or the property itself: measuring a lawn from the air, listing a house's contents from video, choosing a technician, answering booking messages and keeping up with reviews. It does not replace a site visit for unusual work, set a fair price without your own price list, or put right the service problem behind a bad review.",
+  "useCases": [
+    {
+      "slug": "job-quoting-and-dispatch",
+      "outcome": "Customers get a sound price quickly and the right person turns up with the job details.",
+      "painPoints": [
+        "Quotes are typed up at night and arrive after a rival's",
+        "Urgent jobs wreck the day's plan and nobody knows who is nearest",
+        "Prices vary depending on who did the quote"
+      ],
+      "requiredInputs": [
+        "A current price list with labour, materials and minimum charges",
+        "Staff skills, working hours and the area you cover",
+        "Past jobs with the time they really took"
+      ],
+      "successMetrics": [
+        "Hours from enquiry to quote",
+        "Share of quotes accepted",
+        "Jobs finished per worker per day"
+      ],
+      "implementationSteps": [
+        "Tidy the price list and agree a minimum charge",
+        "Try one service and compare 20 AI quotes with your own",
+        "Let the system suggest who goes where while a person decides",
+        "Open online quotes only for simple, standard work"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "I spend every evening writing quotes instead of seeing my kids",
+        "By the time I send a price they have gone with someone else",
+        "I drive an hour to look at a garden and then they say no",
+        "My lads are criss-crossing town all day and wasting diesel",
+        "I never know who is closest when a burst pipe comes in",
+        "Two of us priced the same job and came out hundreds apart",
+        "I have to visit every house just to guess how big a van they need",
+        "Everything is on a whiteboard and bits of paper and jobs get forgotten"
+      ]
+    },
+    {
+      "slug": "local-reputation",
+      "outcome": "Every customer is asked for an honest review, and each review gets a prompt, sensible answer.",
+      "painPoints": [
+        "Happy customers rarely think to leave a review",
+        "A harsh review sits unanswered for weeks",
+        "Head office cannot see which branch keeps upsetting people"
+      ],
+      "requiredInputs": [
+        "Access to your Google and other review accounts",
+        "Customer contact details with permission to message them",
+        "Rules for which complaints a person must answer"
+      ],
+      "successMetrics": [
+        "New reviews each month",
+        "Average time to reply",
+        "Repeat complaints by branch or topic"
+      ],
+      "implementationSteps": [
+        "Claim and correct your listings",
+        "Ask every customer soon after the job, never just the pleased ones",
+        "Draft replies with AI and approve them yourself for a month",
+        "Read the complaints together each month and fix one cause"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "asks": [
+        "We do good work but hardly anyone leaves us a review",
+        "Someone left a nasty one star and I do not know what to say back",
+        "The shop down the road has hundreds of reviews and we have twelve",
+        "I keep forgetting to ask people to put a word in for us online",
+        "We have eight branches and no idea which one people moan about",
+        "Our opening hours are wrong on the map and customers get cross",
+        "I get tourists writing reviews in languages I cannot read",
+        "It takes me all Sunday to answer the comments about the restaurant"
+      ]
+    },
+    {
+      "slug": "appointment-businesses",
+      "outcome": "The diary stays full, clients turn up, and bookings are taken even when staff are busy or shut.",
+      "painPoints": [
+        "Clients fail to appear and the slot cannot be resold",
+        "Booking messages arrive while hands are full",
+        "Regulars quietly stop coming and nobody notices"
+      ],
+      "requiredInputs": [
+        "One accurate diary with services, lengths and staff hours",
+        "Client contact details and consent for messages",
+        "A clear deposit and cancellation policy"
+      ],
+      "successMetrics": [
+        "Missed appointment rate",
+        "Empty hours each week",
+        "Share of clients who rebook"
+      ],
+      "implementationSteps": [
+        "Put every booking into one diary",
+        "Turn on reminders with an easy way to move the visit",
+        "Let AI answer booking messages outside opening hours",
+        "Add deposits only for long or often missed services"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-4 weeks",
+      "asks": [
+        "People book and then just do not show up",
+        "I am halfway through a haircut and my phone will not stop buzzing",
+        "I lose an hour every night answering booking messages",
+        "Tuesdays are dead and Saturdays I turn people away",
+        "Clients cancel on the day and I cannot fill the gap",
+        "I double booked two ladies and it was so embarrassing",
+        "Some of my regulars have vanished and I only just noticed",
+        "I want people to be able to book when the shop is shut"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "price-routine-jobs-without-a-visit",
+      "name": "Price routine jobs without a site visit",
+      "description": "Use aerial measurement, customer video or past job records to prepare prices for standard work, and keep visits for unusual jobs.",
+      "painPoint": "Owners lose days driving to look at work they do not win, while customers wait for a price.",
+      "expectedBenefit": "Faster quotes and fewer wasted journeys, with a person still checking anything out of the ordinary.",
+      "startingPoint": "Pick one standard service and compare 20 AI-assisted prices with ones you worked out in person.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "successMetrics": [
+        "Hours from enquiry to quote",
+        "Visits per job won",
+        "Difference between quoted and real cost"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "local-services",
+        "construction-and-engineering",
+        "manufacturing-and-logistics"
+      ],
+      "useCases": [
+        "job-quoting-and-dispatch"
+      ]
+    },
+    {
+      "slug": "fill-gaps-and-cut-no-shows",
+      "name": "Fill empty slots and cut missed appointments",
+      "description": "Let an assistant tied to your diary confirm visits, move them when plans change and answer booking messages after closing.",
+      "painPoint": "An empty chair earns nothing, and staff cannot chase clients while serving someone.",
+      "expectedBenefit": "Fewer missed visits and more bookings taken outside opening hours.",
+      "startingPoint": "Count missed visits for a month, then turn on reminders with a one-message way to rebook.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-4 weeks",
+      "successMetrics": [
+        "Missed appointment rate",
+        "Bookings made outside opening hours",
+        "Empty hours per week"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "fitness-and-wellbeing",
+        "local-services",
+        "healthcare-operations",
+        "dental-and-veterinary"
+      ],
+      "useCases": [
+        "appointment-businesses"
+      ]
+    },
+    {
+      "slug": "ask-every-customer-for-a-review",
+      "name": "Ask every customer for a review and answer them all",
+      "description": "Send an honest review request after each job or visit, then draft replies for a person to approve.",
+      "painPoint": "Good work goes unseen online while the few unhappy customers are the ones who write.",
+      "expectedBenefit": "A steadier flow of real reviews and early warning of repeated complaints.",
+      "startingPoint": "Send requests for two weeks to everyone you serve and have the owner answer anything below four stars.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "New reviews per month",
+        "Average reply time",
+        "Repeat complaints by topic"
+      ],
+      "businessFunction": "marketing",
+      "industries": [
+        "local-services",
+        "retail-and-hospitality",
+        "automotive-and-mobility"
+      ],
+      "useCases": [
+        "local-reputation"
+      ]
+    }
+  ],
+  "gaps": "Independent tests are rare: many results are vendor figures or come from rivals, and large review sites blocked our checks. We found no mature tool that prices general plumbing or electrical work safely from a photo; the new ones (Tradespal, HomiWorks, Speqly and others) had little outside proof. Kutikomi.com in Japan is sound but was left out for want of outside evidence and space. Africa, the Middle East and Southeast Asia were not searched specifically, and searches touching India and Japan gave no tool strong enough to list. Tradify, Fergus, Uberall, MARA and Boulevard were seen only in comparisons."
+}
