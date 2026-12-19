@@ -20,7 +20,13 @@ it stopped, because every decided tool already has its file.
 > Work in the seeksmart-app repository. Read catalogue/STANDARD.md and follow it
 > exactly for the slice `<slice>`. Start with
 > `node scripts/catalogue.mjs brief <slice>`. Write only inside catalogue/tools,
-> catalogue/rejected and catalogue/slices. Do not commit. Do not read .env.
+> catalogue/rejected and catalogue/slices. Do not commit. Do not read .env. Save files
+> after every two or three tools. Load WebSearch; read pages with WebFetch or
+> curl. Spawn no other agents. Final reply under 120 words: counts, hardest calls,
+> gaps.
+
+Run about six to eight researchers at a time. One slice costs roughly 300,000
+tokens and 5 to 10 minutes.
 
 ## Plan
 1. [x] Standard, taxonomy, checker
