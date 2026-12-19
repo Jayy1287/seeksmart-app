@@ -1,6 +1,6 @@
 import { resolveMediaUrl } from "@/lib/media";
 import { buildSearchIndex, searchIndex, tokenize } from "@/server/catalogue/search";
-import { isOfferedIn } from "@/shared/catalogue";
+import { UNKNOWN_REGION_POINTS, isOfferedIn, mayNotBeOffered } from "@/shared/catalogue";
 import {
   AUDIT_RULE_VERSION,
   auditGoalOptions,
@@ -655,6 +655,9 @@ function adjustToolFitScore(
   input: AuditInput
 ) {
   let score = fit.fitScore;
+  if (mayNotBeOffered(fit.tool, input.region)) {
+    score -= UNKNOWN_REGION_POINTS;
+  }
   if (fit.tool.industrySlugs.includes(input.industrySlug)) {
     score += 6;
   }

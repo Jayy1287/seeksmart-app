@@ -45,3 +45,10 @@ export function keysOf<T extends string>(record: Record<T, unknown>) {
 export function isOfferedIn(tool: { regions: string[] }, region: string) {
   return tool.regions.length === 0 || tool.regions.includes("global") || tool.regions.includes(region);
 }
+
+/** Fit points taken off a tool sold only in some regions while the person's region is unknown. */
+export const UNKNOWN_REGION_POINTS = 12;
+
+export function mayNotBeOffered(tool: { regions: string[] }, region: string | undefined) {
+  return !region && tool.regions.length > 0 && !tool.regions.includes("global");
+}

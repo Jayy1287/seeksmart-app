@@ -258,6 +258,17 @@ assert.equal(typedProblem.topOpportunities[0]?.slug, "create-seo-content-briefs"
 assert.ok(
   typedProblem.topOpportunities[0]?.reasons.includes("Closely matches the problem you described.")
 );
+// A tool sold in one region ranks lower until the person says they are there.
+const localFit = {
+  ...reviewedFit,
+  tool: { ...reviewedFit.tool, id: "tool-local", name: "Local desk", slug: "local-desk", regions: ["south-asia"] }
+};
+const shortlist = (region?: AuditInput["region"]) =>
+  scoreAudit({ ...supportInput, region }, withSupportFits([localFit, reviewedFit]))
+    .topOpportunities[0]?.tools.map(({ fitScore, slug }) => [slug, fitScore]);
+assert.deepEqual(shortlist()?.[1]?.[0], "local-desk");
+assert.ok((shortlist("south-asia")?.find(([slug]) => slug === "local-desk")?.[1] ?? 0) > (shortlist()?.[1]?.[1] ?? 100));
+assert.ok(!shortlist("europe")?.some(([slug]) => slug === "local-desk"));
 // Words that match nothing leave the ranking as it was.
 assert.deepEqual(
   scoreAudit({ ...supportInput, problem: "zzz" }, dataset).topOpportunities,

@@ -1,4 +1,4 @@
-import { isOfferedIn } from "@/shared/catalogue";
+import { UNKNOWN_REGION_POINTS, isOfferedIn, mayNotBeOffered } from "@/shared/catalogue";
 import type { Catalogue, CatalogueTool, CatalogueUseCase } from "./catalogue";
 import { searchIndex } from "./search";
 
@@ -113,7 +113,8 @@ export function discover(catalogue: Catalogue, input: DiscoverInput): Discovered
         rank:
           (entry.fit.fitScore ?? 0) +
           WORD_POINTS * (wordMatch.get(entry.tool.slug) ?? 0) +
-          (entry.madeForIndustry ? INDUSTRY_POINTS : 0)
+          (entry.madeForIndustry ? INDUSTRY_POINTS : 0) -
+          (mayNotBeOffered(entry.tool, input.region) ? UNKNOWN_REGION_POINTS : 0)
       }))
       .sort((a, b) => b.rank - a.rank)
       .slice(0, input.toolLimit)
