@@ -1,0 +1,75 @@
+{
+  "slug": "browse-ai",
+  "name": "Browse AI",
+  "vendor": "Browse AI",
+  "websiteUrl": "https://www.browse.ai",
+  "slice": "knowledge-and-search",
+  "categorySlug": "automation",
+  "shortDescription": "Point-and-click robots that copy data from web pages into a sheet and tell you when something changes.",
+  "longDescription": "With Browse AI you show a robot which parts of a page matter by clicking on them, and it collects the same fields from every similar page. Robots can run on a schedule, compare the new result with the last one and send alerts, so a shop owner can watch rival prices or a researcher can follow new listings. Results go to a spreadsheet, another app or an AI assistant. If a site changes its layout, the robot tries to adapt. There is also a managed service where Browse AI's staff build and check the collection for you.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It checks chosen pages every day without you, keeps the history and flags what changed as structured rows. An assistant looks once, when asked, and may miss items on long or paged lists.",
+    "assistantInstead": "If you only need today's price or a one-off list from a few pages, ask an assistant with web search."
+  },
+  "bestFor": "Non-technical people who want regular data from a handful of websites.",
+  "notFor": "Very large or technical collection jobs, or pages behind logins you have no right to copy.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "ecommerce",
+    "real-estate",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 19,
+  "pricingNote": "Free plan has 50 credits a month and 2 websites. Personal is $19 a month billed annually ($228); the month-to-month price was not visible. Professional is $69 on the same basis; managed service from $500. Checked 20 December 2026.",
+  "integrations": [
+    "Google Sheets",
+    "Airtable",
+    "Zapier",
+    "Make",
+    "Amazon S3"
+  ],
+  "alternatives": [
+    "Apify",
+    "Visualping",
+    "Octoparse"
+  ],
+  "useCases": [
+    {
+      "slug": "web-research",
+      "fitScore": 84,
+      "bestFor": "Regular collection from a few sites by someone who does not code.",
+      "limitations": "Credits add up on protected sites, which cost more per page.",
+      "implementationNote": "Train one robot on one page type and check 50 rows by eye before scheduling."
+    },
+    {
+      "slug": "market-intelligence",
+      "fitScore": 77,
+      "bestFor": "Watching competitor prices, stock or job adverts.",
+      "limitations": "It reports changes; it does not explain them.",
+      "implementationNote": "Set alerts for meaningful changes only, such as a price drop above 5%."
+    }
+  ],
+  "evidence": "Geekflare tested the free plan in 2026: given only a web address, it found the product list and returned 50 rows with title, price, rating and stock.",
+  "sources": [
+    "https://www.browse.ai/",
+    "https://www.browse.ai/pricing",
+    "https://geekflare.com/guides/best-apify-alternatives/"
+  ],
+  "checkedAt": "2026-12-20"
+}

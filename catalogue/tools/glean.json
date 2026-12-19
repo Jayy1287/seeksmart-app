@@ -1,0 +1,69 @@
+{
+  "slug": "glean",
+  "name": "Glean",
+  "vendor": "Glean Technologies",
+  "websiteUrl": "https://www.glean.com",
+  "slice": "knowledge-and-search",
+  "categorySlug": "knowledge-management",
+  "shortDescription": "Company-wide search and assistant that indexes work apps and shows each person only what they may already open.",
+  "longDescription": "Glean connects to the apps a large company already uses, such as chat, file stores, ticket systems and the CRM, and keeps one index of their content, people and activity. Staff type a question and get a short answer with links to the files behind it, or a ranked list of results. Each connector also copies the access rules from the source, so results follow what that person can see there. Teams can build agents on the same index for repeated jobs. It is bought by IT or operations leaders in companies with hundreds or thousands of staff, and needs a project to connect systems and tidy permissions before launch.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It crawls a company's apps all day, keeps their access rules with each item and ranks results using who wrote and used them. An assistant with a few connectors searches each app on request and has no standing index of the whole company.",
+    "assistantInstead": "If your team works mostly in one suite, such as Google Workspace or Microsoft 365, the assistant and connectors you already pay for may be enough."
+  },
+  "bestFor": "Companies with several hundred staff or more whose knowledge is spread over dozens of cloud apps.",
+  "notFor": "Small teams, or anyone who wants a public price and a same-day start without a sales call.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only, per person per month, with extra usage credits. Third-party estimates are about $45 to $75 a seat with a possible 100-seat minimum; Vendr data puts the median contract at $98,890 a year. Glean has not confirmed these. Checked 20 December 2026.",
+  "integrations": [
+    "Slack",
+    "Gmail",
+    "Salesforce"
+  ],
+  "alternatives": [
+    "Onyx",
+    "Microsoft 365 Copilot",
+    "Guru"
+  ],
+  "useCases": [
+    {
+      "slug": "enterprise-knowledge-search",
+      "fitScore": 94,
+      "bestFor": "One search across many cloud apps where each person has different access.",
+      "limitations": "Price and set-up suit larger firms, and badly set permissions in the source apps will show up in search.",
+      "implementationNote": "Audit over-shared folders first, then pilot with two departments and test with a low-access account."
+    },
+    {
+      "slug": "internal-knowledge-search",
+      "fitScore": 86,
+      "bestFor": "Support, sales and engineering staff who lose time hunting across chat, tickets and files.",
+      "limitations": "It finds what exists; it will not tell you that a policy was never written down.",
+      "implementationNote": "Collect 50 real questions from staff and score the answers before signing."
+    }
+  ],
+  "evidence": "Vendr data quoted in a November 2026 pricing study shows a median contract of $98,890 a year, a sign of real large deployments; Glean names Booking.com, Zillow and Ericsson as customers.",
+  "sources": [
+    "https://www.glean.com/",
+    "https://docs.glean.com/connectors/about",
+    "https://docs.glean.com/glean-core-suite-pricing",
+    "https://www.activepieces.com/blog/glean-pricing-in-2026-cost-seats-and-minimums"
+  ],
+  "checkedAt": "2026-12-20"
+}

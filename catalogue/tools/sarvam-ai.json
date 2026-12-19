@@ -37,7 +37,8 @@
   "sources": [
     "https://docs.sarvam.ai/api/getting-started/pricing.md",
     "https://www.sarvam.ai/apis/speech-to-text/hindi",
-    "https://analyticsindiamag.com/ai-news/ai4bharat-josh-talks-benchmark-flags-55-error-rate-for-openai-in-indian-speech"
+    "https://analyticsindiamag.com/ai-news/ai4bharat-josh-talks-benchmark-flags-55-error-rate-for-openai-in-indian-speech",
+    "https://docs.sarvam.ai/doc-ai/getting-started/overview.md"
   ],
   "slice": "region-india",
   "checkedAt": "2026-12-19",
@@ -75,6 +76,13 @@
       "bestFor": "Dubbing lessons and videos into several Indian languages",
       "limitations": "The editing option costs twice the basic rate",
       "implementationNote": "Have a native speaker review names, numbers and tone before release"
+    },
+    {
+      "slug": "document-extraction",
+      "fitScore": 78,
+      "bestFor": "Reading scans and forms in 22 Indian languages and pulling out the fields you name",
+      "limitations": "No independent accuracy test of its document service was found, so check your own language",
+      "implementationNote": "Start in the no-code workspace with a ready-made template, then compare fields with the originals"
     }
   ]
 }

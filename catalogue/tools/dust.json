@@ -1,0 +1,86 @@
+{
+  "slug": "dust",
+  "name": "Dust",
+  "vendor": "Dust",
+  "websiteUrl": "https://dust.tt",
+  "slice": "ai-infrastructure",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Workspace where non-technical teams build shared AI agents on company data from Slack, Notion, Drive and CRM.",
+  "longDescription": "Dust, a French company, lets teams build AI agents without code and share them across a company. Each agent gets instructions, a choice of language model and access to chosen data, such as Slack channels, Notion pages, Drive folders or Salesforce records. Agents can answer questions, write reports, work on a schedule or react to an event, and hand work to one another. Administrators divide data into spaces, so an agent for finance cannot be used to read HR files. Data can be kept in the EU or the US. Sales, support and operations teams use it when many people need the same agent, with records of use and cost.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "Agents are shared, scheduled and governed across a whole company, with separate rules for what an agent may read and who may use it. A personal assistant project stays mostly with the person who built it.",
+    "assistantInstead": "If only two or three people need a custom helper, a shared project in ChatGPT or Claude is simpler and cheaper."
+  },
+  "bestFor": "Companies of 20 to 1,000 staff with someone in operations ready to build and look after agents.",
+  "notFor": "Teams that only want search, or who have nobody to maintain agents after launch.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "technology-and-cybersecurity",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 27,
+  "pricingNote": "Pro is EUR 24 a seat per month and Max EUR 120, before tax, converted to about $27; the page offers 20% off for yearly billing and did not make clear which rate was shown. Free has 500 lifetime credits. Enterprise by quote. Checked 20 December 2026.",
+  "integrations": [
+    "Slack",
+    "Notion",
+    "GitHub",
+    "Google Drive",
+    "Salesforce",
+    "Zendesk",
+    "Zapier",
+    "n8n"
+  ],
+  "alternatives": [
+    "Glean",
+    "n8n",
+    "Onyx"
+  ],
+  "useCases": [
+    {
+      "slug": "agent-building",
+      "fitScore": 85,
+      "bestFor": "Business teams building shared agents on company data without developers.",
+      "limitations": "Credits run out on heavy research tasks, and the Business plan suits up to 100 people.",
+      "implementationNote": "Start with one agent for one weekly task and name a person who keeps it up to date."
+    },
+    {
+      "slug": "internal-knowledge-search",
+      "fitScore": 76,
+      "bestFor": "Cited answers for a team from a chosen set of sources.",
+      "limitations": "It searches what each agent is given, not everything the company holds.",
+      "implementationNote": "Create one space per department and connect only the folders it needs."
+    },
+    {
+      "slug": "workflow-automation",
+      "fitScore": 72,
+      "bestFor": "Scheduled reports and triage that need reading and judgement.",
+      "limitations": "Exact, rule-based steps are safer in an automation tool.",
+      "implementationNote": "Keep a person approving anything that leaves the company."
+    }
+  ],
+  "evidence": "The Next Web reported in 2026 that 3,000 organisations use it by the company's own count, and that Vanta's 46-person revenue team estimates over 400 hours saved a week.",
+  "sources": [
+    "https://dust.tt/",
+    "https://dust.tt/home/pricing",
+    "https://dust.tt/customers",
+    "https://thenextweb.com/news/dust-series-b-40-million-multiplayer-ai-enterprise"
+  ],
+  "checkedAt": "2026-12-20"
+}

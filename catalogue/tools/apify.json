@@ -1,0 +1,74 @@
+{
+  "slug": "apify",
+  "name": "Apify",
+  "vendor": "Apify",
+  "websiteUrl": "https://apify.com",
+  "slice": "knowledge-and-search",
+  "categorySlug": "automation",
+  "shortDescription": "Marketplace of ready-made web collectors that gather posts, products, reviews and listings at scale on a schedule.",
+  "longDescription": "Apify rents out thousands of small programs, called Actors, each built to collect data from a particular site or type of page, such as maps listings, shop prices, social posts or job adverts. You pick one, fill in a form, run it once or on a schedule, and download a table or send it to another system. Apify supplies the servers, proxies and storage. Developers can write their own collectors, and assistants such as Claude and ChatGPT can call Actors through a connector. Market researchers, data teams and agencies use it when a question needs thousands of pages instead of ten.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It collects thousands of records from sites an assistant cannot open or page through, using proxies and scheduled runs, and returns a complete table. An assistant samples a few pages and summarises them.",
+    "assistantInstead": "For a question that ten or twenty public pages can answer, ask ChatGPT or Claude to search and cite them."
+  },
+  "bestFor": "Researchers, agencies and data teams who need large, repeatable datasets from public websites.",
+  "notFor": "People who want written findings instead of raw data, or who cannot judge a site's terms and privacy rules.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "consulting-and-agencies",
+    "ecommerce",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 19,
+  "pricingNote": "Free plan has $5 of use each month. Starter is $19 a month with $19 of use, then pay as you go; Scale is $199. Many Actors charge per result, for example $1.50 to $2.70 per 1,000 Instagram posts. Checked 20 December 2026.",
+  "integrations": [
+    "Claude",
+    "ChatGPT"
+  ],
+  "alternatives": [
+    "Browse AI",
+    "Firecrawl",
+    "Octoparse"
+  ],
+  "useCases": [
+    {
+      "slug": "web-research",
+      "fitScore": 86,
+      "bestFor": "Building a full dataset of listings, reviews or posts to analyse.",
+      "limitations": "You get data, not conclusions, and Actor quality varies by author.",
+      "implementationNote": "Check the Actor's rating and last update, run 100 records, then compare by hand."
+    },
+    {
+      "slug": "market-intelligence",
+      "fitScore": 76,
+      "bestFor": "Tracking prices, products or reviews across many competitors.",
+      "limitations": "Charts and interpretation need another tool.",
+      "implementationNote": "Schedule a weekly run to a spreadsheet and watch the cost for a month."
+    }
+  ],
+  "evidence": "Intercom engineers credit it with getting its Fin support agent trained on customer websites in under 15 minutes; Geekflare's 2026 guide calls it a strong platform but notes costs are hard to predict.",
+  "sources": [
+    "https://apify.com/pricing",
+    "https://apify.com/enterprise",
+    "https://apify.com/success-stories",
+    "https://geekflare.com/guides/best-apify-alternatives/"
+  ],
+  "checkedAt": "2026-12-20"
+}

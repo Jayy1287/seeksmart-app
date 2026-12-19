@@ -1,0 +1,77 @@
+{
+  "slug": "intrafind-ifinder",
+  "name": "IntraFind iFinder",
+  "vendor": "IntraFind Software",
+  "websiteUrl": "https://intrafind.com/en/ifinder",
+  "slice": "knowledge-and-search",
+  "categorySlug": "knowledge-management",
+  "shortDescription": "Search and cited answers for public bodies and regulated firms, installed on their own servers or a sovereign cloud.",
+  "longDescription": "iFinder searches file shares, intranets, document systems and archives from one place and checks each person's rights before showing a result. Its language analysis was built for German and handles long compound words, names that sound alike and scanned or mixed file types. The companion iAssistant writes answers with sources from the same index using a language model the customer controls. It can be installed on the organisation's own servers, in a sovereign cloud or as a managed service. Public administrations, police, the armed forces, banks, insurers and manufacturers use it, usually after a project with IntraFind or a partner.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model"
+    ],
+    "why": "It runs fully inside an authority's own network, checks rights on every result and uses a search engine tuned for German text. A public assistant cannot be pointed at classified file shares.",
+    "assistantInstead": "If your documents are not sensitive and already live in a cloud suite, an assistant with that suite's connector is quicker to start."
+  },
+  "bestFor": "German-speaking authorities, courts, banks and manufacturers with large file stores that may not leave the building.",
+  "notFor": "Small firms, English-only teams wanting a self-service sign-up, or anyone who needs public prices.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "banking-and-payments",
+    "insurance-operations",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "europe"
+    ],
+    "note": "Made in Germany with German as its strongest language; sales and delivery centre on German-speaking countries."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Price by quote; a free trial access is offered on the site. Checked 20 December 2026.",
+  "integrations": [
+    "Confluence",
+    "NetApp file services",
+    "SAP archive data",
+    "Outlook"
+  ],
+  "alternatives": [
+    "Mindbreeze",
+    "Sinequa",
+    "amber"
+  ],
+  "useCases": [
+    {
+      "slug": "enterprise-knowledge-search",
+      "fitScore": 88,
+      "bestFor": "Rights-checked search for public bodies whose files must stay on site.",
+      "limitations": "Needs an installation project and someone to own it.",
+      "implementationNote": "Start with one file share and have the data protection officer test with restricted accounts."
+    },
+    {
+      "slug": "internal-knowledge-search",
+      "fitScore": 80,
+      "bestFor": "Case workers and engineers searching long German documents.",
+      "limitations": "Less suited to teams living in US cloud apps.",
+      "implementationNote": "Agree a list of 30 hard searches, including names and compound words, as the acceptance test."
+    }
+  ],
+  "evidence": "Germany's Federal Archives built the search of its public digital reading room on iFinder, and its president is quoted on the project page; Audi uses it for its dealer portal.",
+  "sources": [
+    "https://intrafind.com/de",
+    "https://intrafind.com/en/ifinder",
+    "https://intrafind.com/en/ifinder-federal-armed-forces",
+    "https://intrafind.com/en/bundesarchiv-reference",
+    "https://intrafind.com/en/customers/audi",
+    "https://europeanpurpose.com/de/kategorie/europaeische-enterprise-search-software"
+  ],
+  "checkedAt": "2026-12-20"
+}

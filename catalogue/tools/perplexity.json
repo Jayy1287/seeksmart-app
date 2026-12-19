@@ -1,0 +1,75 @@
+{
+  "slug": "perplexity",
+  "name": "Perplexity",
+  "vendor": "Perplexity AI",
+  "websiteUrl": "https://www.perplexity.ai",
+  "slice": "knowledge-and-search",
+  "categorySlug": "research",
+  "shortDescription": "Web answer engine with sources on every claim and some access to paid data such as Statista, PitchBook and Wiley.",
+  "longDescription": "Perplexity answers questions from a live web search and puts a numbered source beside each claim. What sets it apart from a general assistant is licensed material: anyone can run a limited number of searches in Statista, PitchBook Essentials, CB Insights, Wiley books and journals and Midpage's US court opinions without a separate subscription. Firms that already pay for FactSet, Morningstar and similar services can connect them. Paid plans raise the limits and add longer research reports and a computer agent that carries out tasks. Students, analysts and small firms use it for background research, market sizes and company profiles.",
+  "edge": {
+    "types": [
+      "proprietary-data"
+    ],
+    "why": "It can search licensed sources that sit behind paywalls, including Statista figures, PitchBook company profiles and Wiley books. ChatGPT or Claude without those subscriptions can only see what is on the open web.",
+    "assistantInstead": "For ordinary web questions, ChatGPT, Claude or Gemini with search now give much the same answer, so you do not need a second subscription."
+  },
+  "bestFor": "People who need market figures, company profiles or published books now and then and cannot justify the full data subscriptions.",
+  "notFor": "Anyone needing full PitchBook or Statista exports, or facts that can be published without opening the source.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "consulting-and-agencies",
+    "private-equity-and-investing",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 17,
+  "pricingNote": "Free plan includes a small allowance of premium source searches. Pro is $17 a month when billed annually; the month-to-month price was not shown. Max is $167 on the same basis. Checked 20 December 2026.",
+  "integrations": [
+    "Statista",
+    "PitchBook",
+    "CB Insights",
+    "Wiley",
+    "FactSet",
+    "Morningstar"
+  ],
+  "alternatives": [
+    "Exa",
+    "ChatGPT search",
+    "AlphaSense"
+  ],
+  "useCases": [
+    {
+      "slug": "web-research",
+      "fitScore": 84,
+      "bestFor": "Quick cited background with market and company figures from licensed sources.",
+      "limitations": "Much of it overlaps with any assistant that searches, and citations can be wrong.",
+      "implementationNote": "Name the source in the question, such as Statista, and open every source before quoting it."
+    },
+    {
+      "slug": "market-intelligence",
+      "fitScore": 74,
+      "bestFor": "First look at a market size, competitor or funding history.",
+      "limitations": "Company data is the basic tier and the number of premium searches is capped.",
+      "implementationNote": "Use it to decide whether a full data subscription is worth buying."
+    }
+  ],
+  "evidence": "In a 2025 Columbia University test of AI search tools on news articles, reported by Fortune, it got 37% of queries wrong, against 94% for Grok 3: useful, but never to be quoted unchecked.",
+  "sources": [
+    "https://www.perplexity.ai/hub/pricing?p=enterprise",
+    "https://www.perplexity.ai/help-center/en/articles/12870803-premium-data-sources",
+    "https://fortune.com/2025/03/18/ai-search-engines-confidently-wrong-citing-sources-columbia-study/"
+  ],
+  "checkedAt": "2026-12-20"
+}

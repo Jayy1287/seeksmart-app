@@ -1,0 +1,8 @@
+{
+  "slug": "microsoft-365-copilot",
+  "name": "Microsoft 365 Copilot",
+  "websiteUrl": "https://www.microsoft.com/en-us/microsoft-365-copilot",
+  "slice": "knowledge-and-search",
+  "reason": "Treated by our taxonomy as a general assistant, so not listed as a tool. It is the natural first choice for firms wholly on Microsoft 365: a UK DWP evaluation estimated 26 minutes a day saved on searching for information.",
+  "checkedAt": "2026-12-20"
+}

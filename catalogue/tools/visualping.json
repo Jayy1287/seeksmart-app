@@ -1,0 +1,73 @@
+{
+  "slug": "visualping",
+  "name": "Visualping",
+  "vendor": "Visualping",
+  "websiteUrl": "https://visualping.io",
+  "slice": "knowledge-and-search",
+  "categorySlug": "research",
+  "shortDescription": "Watches chosen web pages, down to one section, and emails you a highlighted picture when something changes.",
+  "longDescription": "You paste in a web address, draw a box around the part you care about and choose how often to check it. Visualping then visits the page, compares it with the last version and sends an alert with the change highlighted, along with a short AI note on whether the change matters. The saved history shows what a page said on a given day. Reporters watch agency and court pages, lawyers follow regulators, buyers watch prices and stock, and job seekers watch careers pages. Business plans add shared workspaces, reports and Google Sheets, and it can also be reached from an AI assistant.",
+  "edge": {
+    "types": [
+      "runs-continuously"
+    ],
+    "why": "It visits the same pages every few minutes or hours for months, keeps each version and alerts you to the exact change. An assistant only sees a page at the moment you ask and has no earlier copy to compare.",
+    "assistantInstead": "If checking a page once a week by hand is enough, or the site offers its own email alerts, you do not need this."
+  },
+  "bestFor": "Reporters, librarians, compliance staff and shoppers who must know when a few specific pages change.",
+  "notFor": "Collecting large tables of data, or watching pages that need a login you may not share.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "legal-services",
+    "public-sector",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 14,
+  "pricingNote": "Free: 150 checks a month on 5 pages. Personal starts at $14 a month, or $10 a month billed annually; Business starts at $140 a month. Working journalists can claim a free plan with 1,000 checks. Checked 20 December 2026.",
+  "integrations": [
+    "Google Sheets"
+  ],
+  "alternatives": [
+    "Browse AI",
+    "Distill",
+    "Klaxon"
+  ],
+  "useCases": [
+    {
+      "slug": "web-research",
+      "fitScore": 80,
+      "bestFor": "Following a handful of pages that have no alerts of their own.",
+      "limitations": "It tells you a page changed; you still read and judge it.",
+      "implementationNote": "Select only the paragraph or table you need, which cuts false alerts."
+    },
+    {
+      "slug": "regulatory-monitoring",
+      "fitScore": 74,
+      "bestFor": "Small legal or compliance teams tracking named regulator pages.",
+      "limitations": "You must know which pages to watch; it does not map rules to your business.",
+      "implementationNote": "List the ten pages that matter, assign a reader for each, and review the list each quarter."
+    }
+  ],
+  "evidence": "A University of Wisconsin law librarian tried it beside Distill in December 2025; Distill sent no alerts in that test, so the library recommended Visualping.",
+  "sources": [
+    "https://visualping.io/",
+    "https://visualping.io/pricing",
+    "https://visualping.io/journalists",
+    "https://wisblawg.law.wisc.edu/2025/12/08/monitoring-webpage-changes-with-visualping/"
+  ],
+  "checkedAt": "2026-12-20"
+}

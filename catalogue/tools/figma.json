@@ -1,0 +1,68 @@
+{
+  "slug": "figma",
+  "name": "Figma",
+  "vendor": "Figma",
+  "websiteUrl": "https://www.figma.com",
+  "slice": "design-and-brand",
+  "categorySlug": "design",
+  "shortDescription": "Shared design canvas where AI turns a team's own designs and components into working, clickable prototypes.",
+  "longDescription": "Figma is where product teams draw screens, comment on them and hand them to developers. Figma Make adds a chat that turns a request, a screenshot or an existing Figma design into a working prototype or small web app. Teams can feed it their component library, styles and written rules so that results start nearer to the real product, then copy screens back to the canvas to adjust them. Supabase can supply sign-in and stored data, and a prototype can be published at its own web address. Designers, product managers and developers use it to settle how something should work before paying for a full build.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "It works on the team's live design files and component library, and gives back editable design layers as well as code. An assistant sees only a screenshot and returns a page cut off from the shared file.",
+    "assistantInstead": "If you have no design files and only want to see a rough idea, an assistant can draw a clickable page in the chat."
+  },
+  "bestFor": "Product teams that already design in Figma and want to test behaviour as well as appearance.",
+  "notFor": "Someone without design skills who needs a finished, maintained business app.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 16,
+  "pricingNote": "Free Starter plan with limited AI credits. Professional Full seat shown at $16 a month with 3,000 AI credits; Organization $55 and Enterprise $90, billed yearly. Monthly billing may cost more. Checked 20 December 2026.",
+  "integrations": [
+    "Supabase"
+  ],
+  "alternatives": [
+    "Framer",
+    "Lovable"
+  ],
+  "useCases": [
+    {
+      "slug": "app-prototyping",
+      "fitScore": 85,
+      "bestFor": "Clickable prototypes that look like the product you already have.",
+      "limitations": "It can stray from the design system, and prototypes are not a maintained back office or live product.",
+      "implementationNote": "Set up a kit with your components and rules, and attach the real screen instead of describing it."
+    },
+    {
+      "slug": "interface-design",
+      "fitScore": 92,
+      "bestFor": "Teams designing and agreeing screens together, from sketch to developer handover.",
+      "limitations": "Seats and AI credits add up, and the full tool takes time to learn.",
+      "implementationNote": "Tidy the shared component library before switching on AI, so that it copies good patterns."
+    }
+  ],
+  "evidence": "A product designer testing Make for LogRocket found it useful for exploring ideas and better prototypes, but still early. Ticketmaster and Affirm product leads are quoted by Figma on shorter cycles.",
+  "sources": [
+    "https://www.figma.com/make/",
+    "https://www.figma.com/pricing/",
+    "https://help.figma.com/hc/en-us/articles/31304412302231",
+    "https://blog.logrocket.com/ux-design/figma-make-review/"
+  ],
+  "checkedAt": "2026-12-20"
+}

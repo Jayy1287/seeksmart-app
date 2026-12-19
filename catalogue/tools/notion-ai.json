@@ -1,0 +1,87 @@
+{
+  "slug": "notion-ai",
+  "name": "Notion AI",
+  "vendor": "Notion Labs",
+  "websiteUrl": "https://www.notion.com/product/ai",
+  "slice": "knowledge-and-search",
+  "categorySlug": "knowledge-management",
+  "shortDescription": "AI inside the Notion workspace that answers from pages, databases and linked apps and can update them.",
+  "longDescription": "Notion combines documents, a wiki, project lists and small databases in one workspace. On the Business plan its AI answers questions from all of that, and from connected apps such as Slack, Google Drive, Jira, Teams and SharePoint, with a link to the source. The agent can also do the follow-up work, such as filling a database, drafting a page or keeping a status list current, and teams can set up their own agents for repeated jobs. Pages can carry a verified badge so people know which version to trust. It suits teams that already run their projects in Notion, or want one tool for notes and tasks.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It reads a team's linked pages, tasks and databases with their properties and permissions, then edits them in place. An assistant with a connector can look things up but is not where the team's work is kept.",
+    "assistantInstead": "If you only need writing help, or your team does not use Notion, a general assistant is better value."
+  },
+  "bestFor": "Small and mid-sized teams who want their wiki, projects and AI answers in one place.",
+  "notFor": "Companies whose knowledge sits mainly in network drives, or teams who find open-ended tools hard to keep tidy.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "media-and-creators",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 10,
+  "pricingNote": "Plus is $10 a seat per month but has only a trial of the AI; full AI search and agents need Business at $20 a seat. Yearly billing saves up to 20%, and the page did not make clear which rate was shown. Extra credits cost more. Checked 20 December 2026.",
+  "integrations": [
+    "Slack",
+    "Google Drive",
+    "Jira",
+    "Microsoft Teams",
+    "SharePoint",
+    "GitHub",
+    "Salesforce",
+    "Gmail"
+  ],
+  "alternatives": [
+    "Slite",
+    "Rovo",
+    "Guru"
+  ],
+  "useCases": [
+    {
+      "slug": "knowledge-management",
+      "fitScore": 84,
+      "bestFor": "Teams keeping documents, tasks and decisions together in one workspace.",
+      "limitations": "Freedom to build anything often leads to clutter without an owner.",
+      "implementationNote": "Agree one structure for pages before importing, and use the verified badge for policies."
+    },
+    {
+      "slug": "internal-knowledge-search",
+      "fitScore": 81,
+      "bestFor": "Asking what was decided or who owns something across Notion and linked apps.",
+      "limitations": "New content can take up to three hours to appear, and a first import up to 36 hours.",
+      "implementationNote": "Connect Slack and Drive first and test questions with known answers."
+    },
+    {
+      "slug": "enterprise-knowledge-search",
+      "fitScore": 68,
+      "bestFor": "A mid-sized company that already lives in Notion.",
+      "limitations": "App search is still marked as beta, and the list of connectors is short.",
+      "implementationNote": "Compare it with a dedicated search tool if most files sit elsewhere."
+    }
+  ],
+  "evidence": "Asian Efficiency's 2026 hands-on review found workspace search worth the Business plan for existing users, but said some queries miss and other writing tools are better.",
+  "sources": [
+    "https://www.notion.com/pricing",
+    "https://www.notion.com/help/enterprise-search",
+    "https://www.notion.com/help/notion-ai-connectors",
+    "https://www.asianefficiency.com/technology/notion-ai-review/"
+  ],
+  "checkedAt": "2026-12-20"
+}

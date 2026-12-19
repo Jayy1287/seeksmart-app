@@ -1,0 +1,76 @@
+{
+  "slug": "onyx",
+  "name": "Onyx",
+  "vendor": "Onyx (joining Zoom)",
+  "websiteUrl": "https://onyx.app",
+  "slice": "knowledge-and-search",
+  "categorySlug": "knowledge-management",
+  "shortDescription": "Open-source company search and chat that can run entirely on your own servers, with any language model.",
+  "longDescription": "Onyx, first released as Danswer, indexes a company's files, chats, code and tickets and answers questions with links to the source. The Community edition is free, MIT licensed and hosted by you; the Enterprise edition adds inherited permissions, role-based access, usage records and managed hosting. It can run in a private cloud, on physical servers or on a network with no internet link, and you choose the language model. Engineers usually install it with Docker or Kubernetes and then connect each source. In autumn 2026 the company announced it is joining Zoom, and says the product stays open source, separate and self-hosted.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "The index, document copies and even the model can stay inside your own network, and the code can be inspected. A hosted assistant needs your files or search results to pass through its own cloud.",
+    "assistantInstead": "If your documents may go to a cloud service and you have no engineer to run servers, use your assistant's built-in connectors."
+  },
+  "bestFor": "Technical teams and firms with confidential files that must stay on their own servers.",
+  "notFor": "Firms without someone to run servers, upgrades and connectors, or who need firm answers on Zoom's long-term plans.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "public-sector",
+    "science-and-academia"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Community edition is free to self-host, but you pay for servers and model use. Enterprise is priced by quote and is needed for inherited permissions. Checked 20 December 2026.",
+  "integrations": [
+    "Slack",
+    "Google Drive",
+    "Confluence",
+    "GitHub"
+  ],
+  "alternatives": [
+    "Glean",
+    "Dust",
+    "Sinequa"
+  ],
+  "useCases": [
+    {
+      "slug": "enterprise-knowledge-search",
+      "fitScore": 88,
+      "bestFor": "Permission-aware search where data cannot leave your own network.",
+      "limitations": "Inherited permissions and role controls are in the paid edition only.",
+      "implementationNote": "Get the self-hosting and open-source terms written into the contract, given the Zoom deal."
+    },
+    {
+      "slug": "internal-knowledge-search",
+      "fitScore": 84,
+      "bestFor": "A technical team that wants cited answers across code, chat and docs without a seat fee.",
+      "limitations": "On the free edition, do not index anything that not every user may read.",
+      "implementationNote": "Start with two sources everyone may see, and measure answers on 30 known questions."
+    }
+  ],
+  "evidence": "TechCrunch reported in March 2025 that Netflix, Ramp and Thales use it. Its own benchmark ranks it first, but that test was designed by Onyx.",
+  "sources": [
+    "https://onyx.app/",
+    "https://onyx.app/pricing",
+    "https://onyx.app/blog/onyx-joins-zoom",
+    "https://techcrunch.com/2025/03/12/why-onyx-thinks-its-open-source-solution-will-win-enterprise-search/",
+    "https://www.shashi.co/2026/09/zoom-takes-onyx-and-says-search-index.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

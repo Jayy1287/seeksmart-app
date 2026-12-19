@@ -1,0 +1,62 @@
+{
+  "slug": "unbounce",
+  "name": "Unbounce",
+  "vendor": "Unbounce",
+  "websiteUrl": "https://unbounce.com",
+  "slice": "advertising",
+  "categorySlug": "marketing",
+  "shortDescription": "Landing pages for paid adverts that learn which version suits each visitor and send them there.",
+  "longDescription": "Unbounce builds the pages people reach after clicking an advert. Marketers make several versions in a drag-and-drop editor, change the wording to match the search term, and run split tests without a developer. On the Optimize plan, Smart Traffic uses visitor details and past results to send each person to the version where they are most likely to sign up or buy. It also makes pop-ups and sticky bars, and reports how reliable each result is. Agencies and companies with steady advertising budgets use it to get more enquiries from the same spend. Small advertisers may not have enough visitors to learn anything from the tests.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It keeps learning from real visits and routes each new visitor to the page version most likely to convert. An assistant can write page versions but never sees the traffic or the results.",
+    "assistantInstead": "If you need one page and spend little on adverts, have an assistant write it and publish it on your existing site."
+  },
+  "bestFor": "Agencies and advertisers with many campaigns and steady paid traffic.",
+  "notFor": "Low-traffic sites, tight budgets, or anyone building a full website or app.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 29,
+  "pricingNote": "Reviews list Starter at $29 a month, Build $99, Experiment $149 and Optimize $249, less if yearly; Smart Traffic needs Optimize. The vendor's site could not be read. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Leadpages",
+    "Instapage"
+  ],
+  "useCases": [
+    {
+      "slug": "ad-spend-optimisation",
+      "fitScore": 72,
+      "bestFor": "Raising enquiries from paid clicks by matching visitors to page versions.",
+      "limitations": "It improves the page after the click, not bids or audiences, and needs the dearest standard plan.",
+      "implementationNote": "Choose one campaign with steady traffic, build three clearly different pages, and fix the goal before starting."
+    },
+    {
+      "slug": "app-prototyping",
+      "fitScore": 62,
+      "bestFor": "Campaign pages that must be live and measured this week.",
+      "limitations": "Only landing pages and pop-ups, with visitor caps that can push you to a higher plan.",
+      "implementationNote": "Check last month's visits against the plan limit before moving any live campaign."
+    }
+  ],
+  "evidence": "The vendor's site could not be read. Reviews by Crazy Egg and Dupple describe Smart Traffic as its main strength and cost as the main drawback; the 30% lift quoted is the vendor's claim.",
+  "sources": [
+    "https://www.crazyegg.com/blog/unbounce-review/",
+    "https://dupple.com/reviews/unbounce"
+  ],
+  "checkedAt": "2026-12-20"
+}

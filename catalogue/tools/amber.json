@@ -1,0 +1,78 @@
+{
+  "slug": "amber",
+  "name": "amber",
+  "vendor": "amber Tech",
+  "websiteUrl": "https://amber.de",
+  "slice": "knowledge-and-search",
+  "categorySlug": "knowledge-management",
+  "shortDescription": "German company search and assistant that reads network drives, Microsoft 365 and older systems with access rights kept.",
+  "longDescription": "amber, formerly sold as amberSearch, gives mid-sized European firms one search box across file servers, Microsoft 365, Confluence, Jira, mail and document systems. Staff see only what they may already open, and answers link back to the source file. A chat assistant and agents use the same index, including for jobs in connected tools. It is hosted in Germany or the EU by a German company and holds ISO 27001 certification. Network drives and other systems inside the building need the Business plan, which starts at 50 licences. Typical buyers are engineering offices, machine builders and manufacturers with years of project files.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It indexes network drives and on-site document systems that a general assistant cannot reach, and applies each person's access rights to every answer. Hosting stays with a German company.",
+    "assistantInstead": "If all your files already sit in Microsoft 365 or Google Drive and you are happy with a US provider, try that suite's own assistant first."
+  },
+  "bestFor": "European firms of 50 to 2,000 staff with project knowledge buried in network drives and several file systems.",
+  "notFor": "Very small teams, companies needing it on their own servers, or work outside Europe without local support.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "construction-and-engineering",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "europe"
+    ],
+    "note": "Sold and supported from Germany, with hosting in Germany or the EU; the interface comes in several European languages."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 15.0,
+  "pricingNote": "Starter EUR 12.99 a licence per month (about $15); company search adds EUR 250 a month for up to 50 users. Business EUR 17.99 from 50 licences, search included. Yearly billing saves up to 20%; unclear which rate was shown. 30-day trial. Checked 20 December 2026.",
+  "integrations": [
+    "Microsoft SharePoint",
+    "Microsoft Teams",
+    "Outlook",
+    "OneDrive",
+    "Confluence",
+    "Jira",
+    "OpenText Documentum"
+  ],
+  "alternatives": [
+    "Glean",
+    "IntraFind iFinder",
+    "Microsoft 365 Copilot"
+  ],
+  "useCases": [
+    {
+      "slug": "internal-knowledge-search",
+      "fitScore": 89,
+      "bestFor": "Finding past projects, drawings and offers across network drives and Microsoft 365.",
+      "limitations": "Search costs extra on the smallest plan and on-site drives need the Business plan.",
+      "implementationNote": "Use the 30-day trial on one team and one drive, and ask a new starter to test it."
+    },
+    {
+      "slug": "enterprise-knowledge-search",
+      "fitScore": 84,
+      "bestFor": "Mid-sized European groups that want access rights kept and EU hosting.",
+      "limitations": "Business covers up to 15 connectors; more needs an Enterprise quote.",
+      "implementationNote": "List your systems and check each has a deep connector, not only an action link."
+    }
+  ],
+  "evidence": "Vendor sources only: machinery group ENTECCO uses it across merged firms; before that, over 70% of its staff spent more than 15 minutes a day looking for information.",
+  "sources": [
+    "https://amber.de/",
+    "https://amber.de/preise/",
+    "https://amber.de/integrationen/",
+    "https://amber.de/case-studies/ki-im-maschinenbau/"
+  ],
+  "checkedAt": "2026-12-20"
+}

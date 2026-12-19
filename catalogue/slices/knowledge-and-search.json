@@ -1,0 +1,243 @@
+{
+  "slice": "knowledge-and-search",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most when answers are buried in many files, chats and systems, and when each person may see only some of them. It also helps collect or watch far more web pages than a person could. It does not fix missing or wrong documents, and for a few files or an ordinary web question a general assistant is enough.",
+  "useCases": [
+    {
+      "slug": "internal-knowledge-search",
+      "outcome": "Staff find the right rule, file or past decision in under a minute and can see where the answer came from.",
+      "painPoints": [
+        "The same questions go to the same few people every day",
+        "New starters do not know which folder or version to trust",
+        "Answers sit in old chats, tickets and network drives"
+      ],
+      "requiredInputs": [
+        "The folders, chats and manuals staff really use",
+        "A list of 50 real questions with known answers",
+        "Someone who can grant access to each system"
+      ],
+      "successMetrics": [
+        "Time taken to find an answer, before and after",
+        "Repeat questions reaching HR, IT or senior staff",
+        "Share of test questions answered correctly with the right source"
+      ],
+      "implementationSteps": [
+        "Collect a month of real questions",
+        "Connect one or two trusted sources only",
+        "Score the answers with people who know the work",
+        "Widen access and review wrong answers weekly"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "New starters keep asking me the same things over and over",
+        "I know we did a job like this years ago but nobody can find the drawings",
+        "Where is the latest version of our holiday policy?",
+        "Everything is in Dave's head and he retires in March",
+        "Our shop staff ring head office because the manual is too thick",
+        "I waste half my morning looking for files",
+        "Can staff just ask a question and get the answer from our own documents?",
+        "マニュアルが多すぎて必要な情報が見つからない"
+      ]
+    },
+    {
+      "slug": "enterprise-knowledge-search",
+      "outcome": "People across a large organisation search every system at once and see only what they are allowed to open.",
+      "painPoints": [
+        "Knowledge is split across dozens of apps after growth or mergers",
+        "Files shared too widely could surface pay, legal or patient details",
+        "Some documents may not leave the organisation's own network"
+      ],
+      "requiredInputs": [
+        "A list of systems with an owner for each",
+        "Current access groups and sign-on set-up",
+        "Agreement from security, data protection and staff representatives"
+      ],
+      "successMetrics": [
+        "Searches that end in an opened result",
+        "Access leaks found in testing, with a target of zero",
+        "Weekly active users after three months"
+      ],
+      "implementationSteps": [
+        "Find and close over-shared folders",
+        "Choose cloud or own-server hosting",
+        "Pilot with two departments and a low-access test account",
+        "Add systems in order of how often staff need them"
+      ],
+      "effortLevel": "HIGH",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 months",
+      "asks": [
+        "We bought three companies and nobody can find anything across them",
+        "People have to look in six different systems to answer one question",
+        "I'm worried staff will see salary files if we switch AI on",
+        "Our documents can't leave the building but we still want a smart search",
+        "Engineers keep repeating tests we already did ten years ago",
+        "Wie finden wir alte Projektunterlagen auf unseren Laufwerken wieder?",
+        "The council has millions of files and the search is useless",
+        "Is there a Google for all our own company stuff?"
+      ]
+    },
+    {
+      "slug": "knowledge-management",
+      "outcome": "Company know-how is written down, has an owner and stays correct, so staff and AI tools can rely on it.",
+      "painPoints": [
+        "The handbook is out of date and nobody trusts it",
+        "Two documents give different answers",
+        "Know-how leaves when people leave"
+      ],
+      "requiredInputs": [
+        "The 30 to 100 topics people ask about most",
+        "A named owner for each topic",
+        "Time each month for owners to review"
+      ],
+      "successMetrics": [
+        "Share of pages checked in the last six months",
+        "Searches that found nothing",
+        "Time for a new starter to work alone"
+      ],
+      "implementationSteps": [
+        "Delete or archive what nobody uses",
+        "Write the most asked topics first",
+        "Give each page an owner and review date",
+        "Use failed searches as the next writing list"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "3-8 weeks",
+      "asks": [
+        "Our staff handbook is years out of date",
+        "Two people gave a customer two different answers",
+        "How do I get what's in people's heads written down before they leave?",
+        "Nobody updates the instructions after we change something",
+        "Every branch does it differently",
+        "We've got a wiki but it's a mess and no one uses it",
+        "I need one place for how we do things here",
+        "When our manager is off nobody knows what to do"
+      ]
+    },
+    {
+      "slug": "web-research",
+      "outcome": "A question that needs hundreds of web pages, paid data or constant checking is answered with sources.",
+      "painPoints": [
+        "Copying prices or listings by hand takes days",
+        "Important page changes are noticed too late",
+        "AI answers sound sure but the source does not support them"
+      ],
+      "requiredInputs": [
+        "A precise question or list of conditions",
+        "The websites or pages that matter",
+        "A check of each site's terms and of privacy law for personal data"
+      ],
+      "successMetrics": [
+        "Hours of manual collecting saved",
+        "Share of sampled rows or claims that are correct",
+        "Time from a page changing to someone knowing"
+      ],
+      "implementationSteps": [
+        "Decide whether you need an answer, a table or an alert",
+        "Test on a topic where you know the truth",
+        "Open and check sources for anything you will publish",
+        "Schedule repeat runs and watch the cost"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-7 days",
+      "asks": [
+        "I spend every Monday copying competitor prices into a spreadsheet",
+        "Tell me when the council changes this web page",
+        "I need a list of every small bakery supplier in Spain",
+        "How big is the market for dog food in Poland?",
+        "I keep missing new flats because I check the site too late",
+        "I need facts for my report with proper sources",
+        "Can something read hundreds of reviews and put them in a table?",
+        "How do I know if what the AI found is actually true?"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "answer-repeat-staff-questions",
+      "name": "Answer repeat staff questions from your own documents",
+      "description": "Connect the few sources that hold most answers, let staff ask in plain words in their chat tool, and use failed questions to improve the documents.",
+      "painPoint": "A handful of experienced people lose hours each week answering questions that are already written down somewhere.",
+      "expectedBenefit": "Quicker answers for staff, fewer interruptions for experts and a clear list of what still needs writing.",
+      "startingPoint": "Gather 50 real questions from chat and email, then test two tools on one department's documents.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "3-6 weeks",
+      "successMetrics": [
+        "Repeat questions reaching experts",
+        "Correct answers on the test list",
+        "Average time to find an answer"
+      ],
+      "businessFunction": "knowledge-management",
+      "industries": [
+        "professional-services",
+        "manufacturing-and-logistics",
+        "retail-and-hospitality",
+        "saas-teams"
+      ],
+      "useCases": [
+        "internal-knowledge-search",
+        "knowledge-management"
+      ]
+    },
+    {
+      "slug": "search-old-projects-safely",
+      "name": "Find past projects without exposing private files",
+      "description": "Index network drives, document systems and work apps with access rights kept, hosted where your rules allow, so past work can be found and reused.",
+      "painPoint": "Years of reports, drawings and offers cannot be found, so teams repeat work or ask around.",
+      "expectedBenefit": "Less repeated work and faster offers, with the same access limits as before.",
+      "startingPoint": "Pick one drive, clean up its access groups and test searches with both a senior and a low-access account.",
+      "effortLevel": "HIGH",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-5 months",
+      "successMetrics": [
+        "Past projects reused in new work",
+        "Access leaks found in testing",
+        "Weekly active searchers"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "construction-and-engineering",
+        "manufacturing-and-logistics",
+        "public-sector",
+        "pharmaceutical-and-life-sciences"
+      ],
+      "useCases": [
+        "enterprise-knowledge-search",
+        "internal-knowledge-search"
+      ]
+    },
+    {
+      "slug": "stop-checking-websites-by-hand",
+      "name": "Stop checking and copying websites by hand",
+      "description": "Set up scheduled collection of prices, listings or notices, with alerts when a page changes and a person checking samples.",
+      "painPoint": "Someone copies the same web pages into a sheet every week, and changes in between are missed.",
+      "expectedBenefit": "A current table and prompt alerts, with staff time moved to deciding what to do.",
+      "startingPoint": "List the ten pages you check most, confirm their terms allow it, and automate one for two weeks.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Hours of copying saved each week",
+        "Delay between a change and an alert",
+        "Errors in a monthly sample of rows"
+      ],
+      "businessFunction": "data-and-analytics",
+      "industries": [
+        "ecommerce",
+        "real-estate",
+        "consulting-and-agencies",
+        "media-and-creators"
+      ],
+      "useCases": [
+        "web-research",
+        "market-intelligence"
+      ]
+    }
+  ],
+  "gaps": "Independent tests of answer quality are almost absent; several records rest on vendor case studies and say so. Outside Europe and Japan coverage is thin: one search covered India, China, Korea and Singapore, and none covered Arabic, African or Latin American products. Sinequa was left out while it is folded into ChapsVision's Argonos platform. Mindbreeze, Stack Internal and Lark need a fuller look, and the Starmind site did not load."
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "expensify",
+  "name": "Expensify",
+  "vendor": "Expensify",
+  "websiteUrl": "https://www.expensify.com/",
+  "slice": "bookkeeping-and-payables",
+  "categorySlug": "finance",
+  "shortDescription": "Reads staff receipts, checks them against spending rules, then repays people and updates the accounts.",
+  "longDescription": "Expensify handles the round trip of a staff expense. An employee photographs a receipt, forwards it by email or texts it, and the app reads the merchant, date and amount, picks a category and adds it to a report. Its assistant, Concierge, flags spending outside the rules, so a manager can look only at the exceptions. Approved costs are paid to the employee's bank account and posted to the accounting software. It also covers mileage, travel, company cards and bills. Small firms use the flat-price plan; larger ones pay more for layered approvals and links to ERP and HR systems. A manager or bookkeeper remains responsible for approving claims and tax treatment.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It collects receipts from every employee by phone, applies your policy, moves the repayment and writes the entry to the ledger. An assistant can read a receipt but cannot pay staff or hold the approval record.",
+    "assistantInstead": "For your own few receipts before a tax return, an assistant can make a list for you to check."
+  },
+  "bestFor": "Small and growing firms that repay staff expenses and want to keep their present bank cards.",
+  "notFor": "Firms happy to move all spending to company cards, where a card-led tool may cost less.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "professional-services",
+    "consulting-and-agencies",
+    "nonprofits",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Its own payment card and bank repayment depend on country."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 5,
+  "pricingNote": "Free for individuals. Collect is $5 per member a month. Control is $18 per member on an annual plan or $36 month to month, less if you use its card. Checked 20 December 2026.",
+  "integrations": [
+    "QuickBooks",
+    "NetSuite",
+    "Sage Intacct",
+    "Xero",
+    "Workday",
+    "Gusto",
+    "Uber",
+    "Lyft"
+  ],
+  "alternatives": [
+    "Ramp",
+    "Pleo",
+    "Dext"
+  ],
+  "useCases": [
+    {
+      "slug": "spend-policy-review",
+      "fitScore": 82,
+      "bestFor": "Flagging out-of-policy claims while staff keep using their own or existing cards.",
+      "limitations": "Advanced rules and multi-step approval need the dearer Control plan.",
+      "implementationNote": "Write three or four plain limits first, then review every flag for a month before trusting it."
+    },
+    {
+      "slug": "document-extraction",
+      "fitScore": 66,
+      "bestFor": "Reading staff receipts from a photo, email or text message.",
+      "limitations": "Made for receipts and bills, not for other forms, contracts or records.",
+      "implementationNote": "Ask staff to photograph receipts on the day, and check tips and foreign currency by hand."
+    }
+  ],
+  "evidence": "Vendor sources only: Expensify says the Brooklyn Nets run travel, cards and expenses on it across the organisation. The company is long established and publishes its full price table.",
+  "sources": [
+    "https://www.expensify.com/",
+    "https://help.expensify.com/articles/new-expensify/billing-and-subscriptions/explore-plans-subscriptions-and-pricing/Understand-Expensify-Pricing",
+    "https://help.expensify.com/articles/new-expensify/billing-and-subscriptions/explore-plans-subscriptions-and-pricing/Compare-Collect-and-Control-Plans"
+  ],
+  "checkedAt": "2026-12-20"
+}

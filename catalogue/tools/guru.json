@@ -1,0 +1,76 @@
+{
+  "slug": "guru",
+  "name": "Guru",
+  "vendor": "Guru Technologies",
+  "websiteUrl": "https://www.getguru.com",
+  "slice": "knowledge-and-search",
+  "categorySlug": "knowledge-management",
+  "shortDescription": "Company knowledge base where named experts verify answers, then staff get them in Slack, Teams or their AI tool.",
+  "longDescription": "Guru holds company knowledge as short cards and pages, each with an owner who is asked to confirm it is still right. Its agents answer staff questions with citations, respect who may see what, spot gaps and stale or conflicting entries, and can mark information verified or unverified. Answers appear inside Slack, Teams, the browser or an assistant such as Claude, so people do not need to open another site. It also searches connected apps. Support, sales and operations teams use it where a wrong answer is costly. Since its pricing change it is sold as a package that includes help from Guru's own engineers.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It keeps a record of who owns and last confirmed each answer, chases owners and logs what was given to whom. An assistant can summarise a document but cannot tell you whether anyone still stands behind it.",
+    "assistantInstead": "If you have a few dozen policies that rarely change, keep them in one shared folder and ask your assistant about them."
+  },
+  "bestFor": "Support and operations teams of 100 or more where staff must give the same, approved answer.",
+  "notFor": "Small teams wanting a cheap wiki they can buy online, or teams writing long technical manuals.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public prices. Sold as a package of software plus set-up help, scoped on a call. Checked 20 December 2026.",
+  "integrations": [
+    "Slack",
+    "Microsoft Teams",
+    "Claude"
+  ],
+  "alternatives": [
+    "Slite",
+    "Glean",
+    "Notion"
+  ],
+  "useCases": [
+    {
+      "slug": "knowledge-management",
+      "fitScore": 90,
+      "bestFor": "Keeping approved answers current with named owners and checks.",
+      "limitations": "Somebody in each team must accept ownership or the checks lapse.",
+      "implementationNote": "Load only the 100 most asked questions first and give each one an owner."
+    },
+    {
+      "slug": "internal-knowledge-search",
+      "fitScore": 87,
+      "bestFor": "Frontline staff who need one trusted answer while talking to a customer.",
+      "limitations": "The card format is awkward for long documents.",
+      "implementationNote": "Put it in the chat tool staff already use and review thumbs-down answers weekly."
+    },
+    {
+      "slug": "enterprise-knowledge-search",
+      "fitScore": 76,
+      "bestFor": "Searching connected apps beside the verified content.",
+      "limitations": "Broad search is second to its curated knowledge.",
+      "implementationNote": "Connect the one or two systems that hold most answers before adding more."
+    }
+  ],
+  "evidence": "Vendor sources only: Steno, a legal services firm, reports 48% fewer support tickets after giving field videographers one Guru agent.",
+  "sources": [
+    "https://www.getguru.com/",
+    "https://www.getguru.com/pricing",
+    "https://www.getguru.com/customers",
+    "https://www.getguru.com/customers/steno"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "exa-websets",
+  "name": "Exa Websets",
+  "vendor": "Exa",
+  "websiteUrl": "https://exa.ai/websets",
+  "slice": "knowledge-and-search",
+  "categorySlug": "research",
+  "shortDescription": "Builds checked lists of companies, people or pages from the web that match conditions you describe in plain words.",
+  "longDescription": "You describe what you want, such as Nordic firms with under 50 staff that make recycled packaging, and how many results you need. Websets searches Exa's own index of the web, tests each candidate against your conditions and keeps only those that match. You can then add columns, such as founder, funding or contact details, which it looks up for each row. It runs in a browser dashboard without code, or through an interface for developers. Analysts, recruiters, investors and sales teams use it when a normal search gives ten links but the task needs a table of two hundred names.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It searches its own web index by meaning and tests each candidate against every condition, returning a table of hundreds of rows. An assistant usually stops after a few dozen names from ordinary search results.",
+    "assistantInstead": "If you need ten or twenty well-known examples, ask an assistant with web search and check them yourself."
+  },
+  "bestFor": "Analysts, recruiters and investors who need long, niche lists of companies or people.",
+  "notFor": "Work that needs every single match, or anyone uneasy with pay-per-use billing.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "private-equity-and-investing",
+    "human-resources-and-staffing",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Pay per use: $0.10 per compute unit plus $5 per 1,000 searches, drawn from Exa credits. New accounts get $10 of credits a month free plus a $10 bonus, with no card. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Parallel FindAll",
+    "Clay",
+    "Perplexity"
+  ],
+  "useCases": [
+    {
+      "slug": "web-research",
+      "fitScore": 87,
+      "bestFor": "Turning a precise description into a long, checked table of names.",
+      "limitations": "It finds far from everything, so treat the list as a strong start.",
+      "implementationNote": "Test it on a topic where you already know 20 correct answers and count how many it finds."
+    },
+    {
+      "slug": "market-intelligence",
+      "fitScore": 79,
+      "bestFor": "Mapping suppliers, start-ups or competitors in a narrow field.",
+      "limitations": "Facts in added columns still need spot checks.",
+      "implementationNote": "Ask for 25 results first, tighten the conditions, then scale up."
+    },
+    {
+      "slug": "lead-enrichment",
+      "fitScore": 72,
+      "bestFor": "Building a target list and adding a few facts to each company.",
+      "limitations": "Not a verified contact database.",
+      "implementationNote": "Export to your CRM only after checking a sample and your privacy duties."
+    }
+  ],
+  "evidence": "A March 2026 NewsCatcher test, reported by rival Parallel, gave it 83.7% precision but only 19.6% recall on 32 event searches, against 5.5% recall for Parallel.",
+  "sources": [
+    "https://exa.ai/pricing",
+    "https://exa.ai/docs/websets/quickstart",
+    "https://exa.ai/customers",
+    "https://parallel.ai/articles/exa-vs-parallel-findall"
+  ],
+  "checkedAt": "2026-12-20"
+}

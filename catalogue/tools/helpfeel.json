@@ -1,0 +1,63 @@
+{
+  "slug": "helpfeel",
+  "name": "Helpfeel",
+  "vendor": "Helpfeel Inc.",
+  "websiteUrl": "https://www.helpfeel.com",
+  "slice": "knowledge-and-search",
+  "categorySlug": "knowledge-management",
+  "shortDescription": "Japanese help and staff FAQ system that finds the right answer from vague words, misspellings and different spellings.",
+  "longDescription": "Helpfeel runs question-and-answer sites for customers and, in its Back Office version, for a company's own staff. Its search was written for Japanese: it predicts the question behind a vague phrase, copes with kanji and kana variants and typing errors, and shows matches while the person is still typing. Staff use it for leave rules, expenses, passwords and manuals. The service includes building the first site, moving articles, drafting new ones with AI and a monthly review of failed searches with Helpfeel's own team. HR, IT and general affairs departments in medium and large Japanese companies are the main internal buyers.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "Its patented intent-prediction search is tuned to how Japanese staff phrase things, and a service team rewrites content each month from real failed searches. An assistant answers from what it is given and improves nothing afterwards.",
+    "assistantInstead": "If you have under 50 rules and forms, put them in one shared document and ask an assistant."
+  },
+  "bestFor": "Japanese companies whose HR, IT or general affairs desk answers the same questions all day.",
+  "notFor": "Small offices on a tight budget, or companies that work mainly in languages other than Japanese.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Built for Japanese and sold with Japanese-language support; an English site exists but prices here are for Japan."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Published FAQ prices start at JPY 380,000 a month for up to 400 articles, before tax, plus a set-up fee by quote. A smaller plan and the internal version are by quote. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Guru",
+    "Tettra"
+  ],
+  "useCases": [
+    {
+      "slug": "internal-knowledge-search",
+      "fitScore": 84,
+      "bestFor": "Staff self-service on rules, forms and IT problems in Japanese.",
+      "limitations": "Expensive for a small firm, and it serves written articles rather than searching every file.",
+      "implementationNote": "Export six months of help desk questions and write the top 100 answers first."
+    },
+    {
+      "slug": "knowledge-management",
+      "fitScore": 80,
+      "bestFor": "Turning scattered manuals into maintained answers with outside help.",
+      "limitations": "You depend on the vendor team for much of the upkeep.",
+      "implementationNote": "Name one owner per department to approve the monthly changes."
+    }
+  ],
+  "evidence": "The BOXIL software marketplace ranks it first for brochure requests in the first half of 2026 and lists over 1,000 sites; a claimed 70% cut in internal questions comes from the vendor.",
+  "sources": [
+    "https://www.helpfeel.com/ex",
+    "https://www.helpfeel.com/pricing",
+    "https://boxil.jp/service/7642/"
+  ],
+  "checkedAt": "2026-12-20"
+}

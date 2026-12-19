@@ -1,0 +1,68 @@
+{
+  "slug": "miaoda",
+  "name": "Miaoda (秒哒)",
+  "vendor": "Baidu",
+  "websiteUrl": "https://www.miaoda.cn",
+  "slice": "region-east-asia",
+  "categorySlug": "app-builders",
+  "shortDescription": "Baidu's Chinese-language builder that turns a sentence into a website, phone app or WeChat mini-program.",
+  "longDescription": "Miaoda is Baidu's app builder for people who do not code. You describe the app in Chinese, and it creates the screens, the logic and the database, then publishes the result as a website, mobile page, phone app or WeChat mini-program. WeChat Pay can be connected so that an app can charge customers. A public gallery lets you copy and adapt an app somebody else has made. Shop owners, teachers, students and small companies in China use it for ordering pages, quizzes, booking forms and small staff systems. Baidu also runs a marketplace that matches companies wanting an app with people who will build it. An English edition called MeDo is sold outside China.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "It builds and hosts apps for the channels Chinese customers really use, including WeChat mini-programs with WeChat Pay. Western assistants and builders do not publish to that system.",
+    "assistantInstead": "If your customers are outside China and a normal web page will do, a general assistant or a Western builder is simpler."
+  },
+  "bestFor": "Small firms, teachers and solo founders in China who need a mini-program without hiring a developer.",
+  "notFor": "Large company systems with many integrations, or European personal data.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "The product is in Chinese and built around WeChat and Alipay. Baidu sells an English edition, MeDo, elsewhere."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Credit-based. A March 2026 review reports 100 free credits a day and about 15 per build. Current paid prices in China could not be read; a directory lists the MeDo edition from $20 a month. Checked 20 December 2026.",
+  "integrations": [
+    "WeChat Pay",
+    "Alipay"
+  ],
+  "alternatives": [
+    "MeDo",
+    "Lovable"
+  ],
+  "useCases": [
+    {
+      "slug": "app-prototyping",
+      "fitScore": 82,
+      "bestFor": "Mini-programs, mobile pages and paid quizzes for customers in China.",
+      "limitations": "Better at quick first versions than complete business systems, and complex rules still need a person.",
+      "implementationNote": "Copy a similar app from the gallery, test it in WeChat with five customers, then connect payment."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 68,
+      "bestFor": "Simple ordering, booking and staff systems for a small Chinese business.",
+      "limitations": "Not a replacement for an accounting or stock system, and links to other software are limited.",
+      "implementationNote": "Choose one paper form to replace, and confirm mini-program registration requirements before launch."
+    }
+  ],
+  "evidence": "36Kr reported in August 2026, citing Baidu, more than 40 million users and a 33.4% share of China's AI no-code builders, while judging it better for quick prototypes than full business systems.",
+  "sources": [
+    "https://www.miaoda.cn/",
+    "https://eu.36kr.com/en/p/3948646487266949",
+    "https://www.woshipm.com/ai/6362785.html",
+    "https://www.drweb.de/baidu-no-code-app-marktplatz/",
+    "https://www.b12.io/ai-directory/medo-by-baidu/"
+  ],
+  "checkedAt": "2026-12-20"
+}

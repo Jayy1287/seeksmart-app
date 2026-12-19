@@ -1,0 +1,78 @@
+{
+  "slug": "slite",
+  "name": "Slite",
+  "vendor": "Slite",
+  "websiteUrl": "https://slite.com",
+  "slice": "knowledge-and-search",
+  "categorySlug": "knowledge-management",
+  "shortDescription": "Simple company handbook with owners and review dates, plus an agent that spots outdated pages and drafts fixes.",
+  "longDescription": "Slite is a shared handbook for policies, how-to guides and decisions. Each page can have an owner and a date when it must be checked, and a panel shows what is stale, unused or unowned. Staff ask a question and get an answer with its source, in Slite, Slack or the browser. On the Pro plan an agent also searches tools such as Slack, GitHub, Jira and SharePoint, compares pages with what those tools say, and proposes corrections for a person to approve. It can feed the same pages to ChatGPT, Claude or Microsoft Copilot. Teams of about 20 to a few hundred use it when a wiki has gone out of date.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It tracks an owner and review date for each page, checks pages against live work tools and queues corrections for approval. An assistant can rewrite a page you paste in but does not notice that it has gone out of date.",
+    "assistantInstead": "If your handbook is ten pages that one person looks after, a shared document and your assistant will do."
+  },
+  "bestFor": "Remote and growing teams that want a tidy handbook with public prices and little set-up.",
+  "notFor": "Large firms needing detailed access rules across dozens of systems, or teams who want databases and project tracking too.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "saas-teams",
+    "technology-and-cybersecurity",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 10,
+  "pricingNote": "Basic is $10 and Pro $20 per person per month, both billed yearly. Basic allows 30 AI questions a seat each month inside Slite only; search across other tools needs Pro. 14-day trial. Checked 20 December 2026.",
+  "integrations": [
+    "Slack",
+    "GitHub",
+    "Jira",
+    "SharePoint",
+    "HubSpot",
+    "Microsoft 365 Copilot",
+    "ChatGPT",
+    "Claude"
+  ],
+  "alternatives": [
+    "Guru",
+    "Notion",
+    "Tettra"
+  ],
+  "useCases": [
+    {
+      "slug": "knowledge-management",
+      "fitScore": 88,
+      "bestFor": "Keeping a company handbook current with owners, review dates and suggested fixes.",
+      "limitations": "The automatic checking against other tools is only on the dearer plan.",
+      "implementationNote": "Move 30 key pages first, give each an owner and a review date, and delete the rest."
+    },
+    {
+      "slug": "internal-knowledge-search",
+      "fitScore": 82,
+      "bestFor": "Answering everyday how-do-we questions in Slack with a source.",
+      "limitations": "The basic plan caps questions and looks only inside Slite.",
+      "implementationNote": "Try the Pro trial with your real Slack questions before choosing a plan."
+    }
+  ],
+  "evidence": "Vendor sources only: Dutch technology group Nedap, with over 1,200 staff, has used it since 2019 and now searches Slack, GitHub, Jira, HubSpot and in-house systems through it.",
+  "sources": [
+    "https://slite.com/pricing",
+    "https://slite.com/slite-agent",
+    "https://slite.com/customers/nedap",
+    "https://slite.com/changelog"
+  ],
+  "checkedAt": "2026-12-20"
+}

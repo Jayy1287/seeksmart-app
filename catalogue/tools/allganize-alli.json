@@ -1,0 +1,73 @@
+{
+  "slug": "allganize-alli",
+  "name": "Allganize Alli",
+  "vendor": "Allganize",
+  "websiteUrl": "https://www.allganize.ai",
+  "slice": "knowledge-and-search",
+  "categorySlug": "knowledge-management",
+  "shortDescription": "Company answers and ready-made AI apps for Japanese, Korean and US firms, in the cloud or on their own servers.",
+  "longDescription": "Alli answers staff questions from manuals, rules and other company documents, and highlights the passage each answer came from. It reads long and untidy Japanese and Korean files without anyone writing question-and-answer pairs first. The same platform offers more than 100 ready-made apps for office tasks and lets staff build their own without code. It can run as a cloud service, on the company's own servers or on a closed network. Allganize is listed on the Tokyo Stock Exchange and sells in Japan, Korea and the United States, directly and through partners such as Hitachi Solutions. Pharmacy chains, financial firms and manufacturers use it.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It indexes large sets of Japanese and Korean manuals, shows the exact source passage and can run on a closed network with staff permissions. An assistant works from the few files you upload and runs only in its own cloud.",
+    "assistantInstead": "For one or two manuals that may leave the company, upload them to ChatGPT or Claude and ask there."
+  },
+  "bestFor": "Mid-sized and large firms in Japan or Korea with thick manuals and strict rules on where data may go.",
+  "notFor": "Small offices wanting a public price, or companies without Japanese, Korean or English material.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "retail-and-hospitality",
+    "manufacturing-and-logistics",
+    "pharmaceutical-and-life-sciences"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia",
+      "north-america"
+    ],
+    "note": "Sold mainly in Japan, Korea and the United States, with sites and support in those languages."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Price by quote. A customer says it is not charged per user, unlike rivals it looked at. Checked 20 December 2026.",
+  "integrations": [
+    "Slack",
+    "Microsoft Teams"
+  ],
+  "alternatives": [
+    "Helpfeel",
+    "Onyx",
+    "IntraFind iFinder"
+  ],
+  "useCases": [
+    {
+      "slug": "internal-knowledge-search",
+      "fitScore": 86,
+      "bestFor": "Shop or branch staff finding the right rule in long Japanese or Korean manuals.",
+      "limitations": "Take-up needs steady promotion; head office staff adopted it before branch staff did.",
+      "implementationNote": "Run a three-month trial on one manual set and compare look-up times before and after."
+    },
+    {
+      "slug": "enterprise-knowledge-search",
+      "fitScore": 78,
+      "bestFor": "Firms that need answers inside a closed network.",
+      "limitations": "Sold as a project with a partner, not a quick sign-up.",
+      "implementationNote": "Confirm which source systems connect, and how access rights carry over, before the pilot."
+    }
+  ],
+  "evidence": "Pharmacy chain Qol, in a January 2026 case study by reseller Hitachi Solutions, cut manual look-ups from over five minutes to about 30 seconds; monthly use rose from 40 to 200 queries.",
+  "sources": [
+    "https://www.allganize.ai/",
+    "https://www.allganize.ai/ja/home",
+    "https://www.hitachi-solutions.co.jp/allganize/case02/"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "framer",
+  "name": "Framer",
+  "vendor": "Framer",
+  "websiteUrl": "https://www.framer.com",
+  "slice": "design-and-brand",
+  "categorySlug": "design",
+  "shortDescription": "Designs and publishes polished marketing sites, with an AI agent working on the same editable canvas.",
+  "longDescription": "Framer is a website builder for people who care how a site looks. An AI agent builds sections, components and content tables directly on a design canvas, and every change stays visible and adjustable by hand. Hosting, content management, search settings and visitor figures are built in, so a page can go live as soon as it is approved. Start-ups, agencies and marketing teams use it for company sites, launch pages and portfolios that colleagues can update without a developer. It is not meant for shops or web apps, and people new to design tools should expect to spend time learning it.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "The agent edits a live, hosted site on a professional canvas, so design, content and publishing stay in one place. A page from an assistant still needs hosting and has no visual editor for colleagues.",
+    "assistantInstead": "For a single plain page that rarely changes, an assistant can write it and free hosting will do."
+  },
+  "bestFor": "Start-ups, agencies and marketing teams that want a distinctive site they can update themselves.",
+  "notFor": "Online shops, web apps, or very large content libraries.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 10,
+  "pricingNote": "Free on a Framer address. Basic $10 a month and Pro $30, billed yearly; each additional editor $20 a month; Enterprise by quote. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Figma",
+    "Lovable"
+  ],
+  "useCases": [
+    {
+      "slug": "app-prototyping",
+      "fitScore": 78,
+      "bestFor": "Launch pages and company sites that must look finished.",
+      "limitations": "It makes sites and not apps, and the content system is basic beside WordPress.",
+      "implementationNote": "Design one page well by hand, then have the agent follow it for the rest."
+    },
+    {
+      "slug": "interface-design",
+      "fitScore": 74,
+      "bestFor": "Web designers who want to publish what they design.",
+      "limitations": "Meant for websites, so app screens and design systems belong in a tool such as Figma.",
+      "implementationNote": "Agree type, spacing and colours first, and review every page at phone width."
+    }
+  ],
+  "evidence": "TechRadar's review praised its AI tools, plug-ins and speed but noted a steep learning curve. Goodspeed, an agency that sells Framer work, rates it for marketing sites and advises against shops and apps.",
+  "sources": [
+    "https://www.framer.com/",
+    "https://www.framer.com/pricing",
+    "https://www.techradar.com/reviews/framer-website-builder",
+    "https://goodspeed.studio/blog/framer-review"
+  ],
+  "checkedAt": "2026-12-20"
+}

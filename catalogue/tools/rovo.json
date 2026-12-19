@@ -1,0 +1,83 @@
+{
+  "slug": "rovo",
+  "name": "Rovo",
+  "vendor": "Atlassian",
+  "websiteUrl": "https://www.atlassian.com/software/rovo",
+  "slice": "knowledge-and-search",
+  "categorySlug": "knowledge-management",
+  "shortDescription": "Search, chat and agents built into paid Jira and Confluence, reaching into Slack, Google Drive and other work apps.",
+  "longDescription": "Rovo is the search and assistant layer included with paid cloud plans of Jira, Confluence and other Atlassian products. It answers questions from tickets, pages and projects, and from outside apps once an administrator connects them. Results follow the permissions of each source. Staff can also use or build agents that act on tickets and pages, such as summarising a project or sorting requests. Searching inside Atlassian apps carries no extra charge, while chat and agents draw on a monthly credit allowance shared across the company. Software, IT and product teams that already plan their work in Jira get the most from it.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It reads live links between tickets, pages, people and projects in Atlassian and can act on them under each user's permissions. An assistant sees separate pages without knowing who is doing what.",
+    "assistantInstead": "If you do not use Jira or Confluence, skip it; your assistant with a file connector will do more for less effort."
+  },
+  "bestFor": "Teams already paying for Jira or Confluence Cloud who want search without another contract.",
+  "notFor": "Companies not on Atlassian Cloud, or whose main knowledge is in network drives.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 5.78,
+  "pricingNote": "Included in paid Atlassian cloud plans; Confluence Standard shows $5.78 a user per month and varies with team size. Chat and agents use a credit allowance, then $0.01 a credit if pay-as-you-go is on; charging began 3 December 2026. Checked 20 December 2026.",
+  "integrations": [
+    "Jira",
+    "Confluence",
+    "Slack",
+    "Google Drive",
+    "Microsoft Teams"
+  ],
+  "alternatives": [
+    "Microsoft 365 Copilot",
+    "Glean",
+    "Notion"
+  ],
+  "useCases": [
+    {
+      "slug": "internal-knowledge-search",
+      "fitScore": 85,
+      "bestFor": "Software and IT teams searching tickets, project history and documentation.",
+      "limitations": "Quality falls off outside Atlassian, and setting up some outside connectors needs an administrator.",
+      "implementationNote": "Turn on search first, then connect one outside source and check permissions with a test account."
+    },
+    {
+      "slug": "enterprise-knowledge-search",
+      "fitScore": 77,
+      "bestFor": "Firms whose centre of gravity is already Jira and Confluence.",
+      "limitations": "Credit charges can surprise heavy users of chat and agents.",
+      "implementationNote": "Set usage limits and alerts in administration before opening agents to everyone."
+    },
+    {
+      "slug": "knowledge-management",
+      "fitScore": 74,
+      "bestFor": "Keeping Confluence documentation easier to find and reuse.",
+      "limitations": "It does not force anyone to review out-of-date pages.",
+      "implementationNote": "Archive dead spaces before judging its answers."
+    }
+  ],
+  "evidence": "Vendor sources only: Pythian's head of enterprise apps says staff search Atlassian and Google tools together; we found no independent test of its search quality.",
+  "sources": [
+    "https://www.atlassian.com/software/rovo",
+    "https://www.atlassian.com/software/rovo/connectors",
+    "https://www.atlassian.com/licensing/rovo",
+    "https://www.atlassian.com/software/confluence/pricing",
+    "https://www.eesel.ai/blog/rovo-search"
+  ],
+  "checkedAt": "2026-12-20"
+}

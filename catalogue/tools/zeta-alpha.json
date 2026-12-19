@@ -1,0 +1,84 @@
+{
+  "slug": "zeta-alpha",
+  "name": "Zeta Alpha",
+  "vendor": "Zeta Alpha",
+  "websiteUrl": "https://www.zeta-alpha.com",
+  "slice": "knowledge-and-search",
+  "categorySlug": "knowledge-management",
+  "shortDescription": "Search and agents for research and engineering teams across internal reports, papers, patents and technical files.",
+  "longDescription": "Zeta Alpha, based in Amsterdam, is built for companies whose knowledge is technical: lab reports, product specifications, test data, scientific papers and patents. Researchers ask a question and get an answer that cites the passage, drawn from both internal archives and outside literature. The larger plan reads tables, images, video and 3D CAD files and connects to product data, quality and laboratory systems. It can be used from Word, Teams, Slack or its own site, and can be installed in the customer's private cloud or on site. Manufacturers and chemical firms use it to avoid repeating past work. A free account lets anyone try it on published AI papers.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It searches technical archives, patents and papers together and can read CAD files, tables and lab systems under document-level access rules. A general assistant handles a handful of uploaded reports.",
+    "assistantInstead": "For published papers alone, or a project with 20 PDFs, a general assistant or a free paper search engine is enough."
+  },
+  "bestFor": "Research, engineering and quality teams in chemicals, materials and manufacturing with decades of technical reports.",
+  "notFor": "General office knowledge such as HR policies, or teams of fewer than about 25 people.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "pharmaceutical-and-life-sciences",
+    "science-and-academia",
+    "construction-and-engineering"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free demo account on AI research papers. Team is from EUR 20 per user for roughly 25 to 200 users (billing period not stated); Enterprise with on-site installation is by quote. Checked 20 December 2026.",
+  "integrations": [
+    "SharePoint",
+    "Outlook",
+    "Word",
+    "Microsoft Teams",
+    "Slack",
+    "OneNote"
+  ],
+  "alternatives": [
+    "Sinequa",
+    "Glean",
+    "Onyx"
+  ],
+  "useCases": [
+    {
+      "slug": "enterprise-knowledge-search",
+      "fitScore": 84,
+      "bestFor": "Finding past experiments, specifications and patents in large technical firms.",
+      "limitations": "CAD, image and plant-system search need the Enterprise plan and a project.",
+      "implementationNote": "Pick one product line and have senior engineers grade 50 answers."
+    },
+    {
+      "slug": "research-synthesis",
+      "fitScore": 76,
+      "bestFor": "Combining internal reports with papers and patents on one question.",
+      "limitations": "Aimed at companies; a lone academic has cheaper choices.",
+      "implementationNote": "Try the free account on published papers before requesting a pilot."
+    },
+    {
+      "slug": "internal-knowledge-search",
+      "fitScore": 75,
+      "bestFor": "Technical teams that want cited answers inside Teams or Word.",
+      "limitations": "More than most offices need for everyday policies.",
+      "implementationNote": "Start with one SharePoint library that has clean access rights."
+    }
+  ],
+  "evidence": "Vendor sources only: automation maker Festo uses it as the base for staff and customer answers drawn from its own product and process documents.",
+  "sources": [
+    "https://www.zeta-alpha.com/",
+    "https://www.zeta-alpha.com/pricing",
+    "https://www.zeta-alpha.com/festo-unlocks-internal-knowledge-with-zeta-alpha",
+    "https://lab42.uva.nl/community/our-companies/zeta-alpha"
+  ],
+  "checkedAt": "2026-12-20"
+}
