@@ -1,0 +1,62 @@
+{
+  "slug": "soundraw",
+  "name": "Soundraw",
+  "vendor": "SOUNDRAW",
+  "websiteUrl": "https://soundraw.io",
+  "slice": "music",
+  "categorySlug": "audio",
+  "shortDescription": "Builds instrumental background tracks from its own in-house music, with length, energy and instruments adjustable by bar.",
+  "longDescription": "Soundraw makes instrumental tracks for videos, podcasts, games and beats. You choose genres, mood and length, pick from the versions it offers, then change the energy of each section or switch instruments on and off until it fits the edit. The company says its model learned only from music written by its own team, so there is no outside catalogue behind it. Creator plans give MP3 files for background use; the higher Artist plans add WAV and separate stems. The licence is narrower than it first looks: you may not register tracks with Content ID, must change a beat before releasing it on streaming services, and need permission for other people's films and adverts.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It generates finished instrumental audio whose sections and instruments can be reshaped to match a video's timing, from a model trained on music the company made itself. An assistant cannot hand over that licensed audio file.",
+    "assistantInstead": "If you only need suggestions for what kind of music suits a scene, or a search brief for a stock library, an assistant will do."
+  },
+  "bestFor": "Video makers, podcasters and small firms that need many plain background tracks with simple terms.",
+  "notFor": "Songs with vocals, distinctive themes, or music for a client's film or advert without first asking for a licence.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "media-and-creators",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 5.99,
+  "pricingNote": "The vendor page showed Creator at $5.99 and Artist Starter at $10.49 a month, probably on yearly billing. Other trackers list Creator at $16.99 to $19.99 month to month, so confirm at checkout. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Epidemic Sound",
+    "Eleven Music",
+    "AIVA"
+  ],
+  "useCases": [
+    {
+      "slug": "music-generation",
+      "fitScore": 79,
+      "bestFor": "Background music that must be cut to a set length and stay out of the way of speech.",
+      "limitations": "Instrumental only, and reviewers find it solid but not memorable. Stems need the Artist Pro plan or above.",
+      "implementationNote": "Place the track under the finished voice edit, then lower the energy of the sections where people speak."
+    }
+  ],
+  "evidence": "The video app Captions has built Soundraw into its editor, according to a named testimonial. An independent November 2026 review confirms the plan limits and licence restrictions.",
+  "sources": [
+    "https://soundraw.io",
+    "https://soundraw.io/pricing",
+    "https://soundraw.io/license",
+    "https://aumiqx.com/learn/soundraw-review-ai-music-for-creators/",
+    "https://costbench.com/software/ai-music-generators/soundraw/"
+  ],
+  "checkedAt": "2026-12-19"
+}

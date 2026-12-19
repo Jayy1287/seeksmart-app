@@ -1,0 +1,8 @@
+{
+  "slug": "ai-diagnostics-ostium",
+  "name": "AI Diagnostics Ostium",
+  "websiteUrl": "https://www.aidiagnostics.health",
+  "slice": "region-africa",
+  "reason": "AI stethoscope for TB screening, reported as SAHPRA approved. Public accuracy evidence is too early: a 2025 independent study of an unnamed commercial AI stethoscope found 50% specificity, and no stronger published results for Ostium were found.",
+  "checkedAt": "2026-12-19"
+}

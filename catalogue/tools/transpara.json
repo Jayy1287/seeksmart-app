@@ -1,0 +1,62 @@
+{
+  "slug": "transpara",
+  "name": "Transpara",
+  "vendor": "ScreenPoint Medical",
+  "websiteUrl": "https://screenpoint-medical.com/",
+  "slice": "medical-imaging",
+  "categorySlug": "healthcare",
+  "shortDescription": "Scores 2D and 3D mammograms for cancer risk and marks suspicious areas so breast readers can focus their time.",
+  "longDescription": "Transpara analyses breast X-rays from screening and clinic visits. It gives each exam a risk score, marks areas that look suspicious and can compare them with earlier images. Screening programmes can use the score to decide which exams need one reader and which need two; clinics can use it as a second pair of eyes. It works with mammography equipment from different makers and is used in more than 30 countries. The decision to recall a woman for more tests stays with a qualified breast radiologist, and the trial that supports it kept at least one human reader on every exam.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "regulated",
+      "acts-in-systems"
+    ],
+    "why": "Its detection model was tested in a randomised trial of more than 105,000 women, which no general assistant has been through. It is cleared by the FDA and CE marked for 2D and 3D mammograms.",
+    "assistantInstead": "A general assistant can explain what breast density or a recall letter means, and that needs no imaging software."
+  },
+  "bestFor": "Breast screening programmes and imaging centres short of readers, especially where two people now read every mammogram.",
+  "notFor": "Women wanting to check their own mammogram, or centres looking for breast ultrasound or MRI reading.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Used in more than 30 countries. Screening rules on single or double reading differ by country."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price. Sold directly and through imaging partners by quote. Checked 19 December 2026.",
+  "integrations": [
+    "Mammography PACS",
+    "MammoCloud"
+  ],
+  "alternatives": [
+    "Lunit INSIGHT MMG",
+    "iCAD ProFound AI"
+  ],
+  "useCases": [
+    {
+      "slug": "medical-imaging-analysis",
+      "fitScore": 94,
+      "bestFor": "Sorting mammograms by risk and cutting double-reading work in breast screening",
+      "limitations": "Trial results come from Sweden, where reading practice and recall rates differ from some countries",
+      "implementationNote": "Audit scores against past local cancers and recalls before changing who reads what"
+    }
+  ],
+  "evidence": "In the randomised MASAI trial, cancers found between screens were 1.55 versus 1.76 per 1,000 women (not inferior), and reading workload fell 44%.",
+  "sources": [
+    "https://screenpoint-medical.com/",
+    "https://ascopost.com/articles/2026/02-february/randomized-trial-shows-ai-supported-mammography-improves-sensitivity-and-lowers-interval-cancer-rate/",
+    "https://www.diagnosticimaging.com/view/large-mammography-study-adjunctive-ai-impact-reducing-interval-breast-cancer-rates"
+  ],
+  "checkedAt": "2026-12-19"
+}

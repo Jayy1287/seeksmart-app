@@ -1,0 +1,75 @@
+{
+  "slug": "leta",
+  "name": "Leta",
+  "vendor": "Leta",
+  "websiteUrl": "https://leta.ai",
+  "slice": "region-africa",
+  "categorySlug": "logistics-and-supply-chain",
+  "shortDescription": "Plans loads and delivery routes, assigns riders or trucks and tracks orders for African distributors and restaurants.",
+  "longDescription": "Leta replaces dispatching by phone call and WhatsApp. It takes orders from a company's stock, till or order system, chooses a suitable vehicle, groups the stops and plans the route. Riders and drivers follow the job on a phone while customers and managers see progress, and payment can be collected on delivery. Restaurant chains use it for quick home delivery, while drinks, bread and building-material firms use it for planned bulk rounds. Leta can also supply riders in some places. Managers use the reports to see cost, distance and late drops by branch.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It plans and dispatches real orders against live vehicles and riders, learning from past African delivery trips where map data and addresses can be unreliable.",
+    "assistantInstead": "For a single van with a few known stops, a map app or an assistant arranging the list is enough."
+  },
+  "bestFor": "Distributors, restaurant chains and online sellers with daily deliveries in Kenya, Ghana, Uganda, Nigeria or Zambia.",
+  "notFor": "A shop making a few drops a week, or fleets whose routes are mainly outside Leta's active countries.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "retail-and-hospitality",
+    "ecommerce",
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "sub-saharan-africa"
+    ],
+    "note": "Active in Kenya, Uganda, Nigeria, Zimbabwe, Zambia, Ghana and Mauritius."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Charged per delivery, according to TechCrunch in March 2025. No public rates found on 2026-12-19; request a demo and quote.",
+  "integrations": [
+    "ERP systems",
+    "Point of sale systems",
+    "Order management systems"
+  ],
+  "alternatives": [
+    "Locus",
+    "FarEye",
+    "OptimoRoute"
+  ],
+  "useCases": [
+    {
+      "slug": "route-optimisation",
+      "fitScore": 82,
+      "bestFor": "Multi-stop rounds and restaurant deliveries in East, West and southern African cities.",
+      "limitations": "Less proven outside its current countries than global routing products.",
+      "implementationNote": "Run one depot both ways for two weeks and compare distance, fuel and late drops."
+    },
+    {
+      "slug": "africa-business-operations",
+      "fitScore": 89,
+      "bestFor": "Firms still sending drivers out by phone and WhatsApp who need fewer trips and proof of delivery.",
+      "limitations": "Needs clean order data and drivers willing to use the app on every job.",
+      "implementationNote": "Begin with your busiest branch and connect the order system before adding more sites."
+    }
+  ],
+  "evidence": "Leta says it handled more than 3.4 million deliveries in 2025; named customers include Simbisa Brands, KFC Ghana and Phoenix Beverages, and Google's Africa fund is an investor.",
+  "sources": [
+    "https://leta.ai",
+    "https://leta.ai/2025-year-in-review/",
+    "https://leta.ai/how-leta-helped-simbisa-brands/",
+    "https://techcrunch.com/2025/03/18/google-speedinvest-back-kenyas-leta-which-uses-ai-to-make-logistics-cheaper"
+  ],
+  "checkedAt": "2026-12-19"
+}

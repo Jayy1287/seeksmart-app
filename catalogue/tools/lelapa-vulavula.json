@@ -1,0 +1,72 @@
+{
+  "slug": "lelapa-vulavula",
+  "name": "Lelapa Vulavula",
+  "vendor": "Lelapa AI",
+  "websiteUrl": "https://lelapa.ai",
+  "slice": "region-africa",
+  "categorySlug": "localization",
+  "shortDescription": "Transcription and translation service for isiZulu, Sesotho, Afrikaans and South African English, including mixed-language calls.",
+  "longDescription": "Vulavula converts South African speech into text and translates it into English, so a business can read and analyse calls it previously could not. It copes with speakers who change language part-way through a sentence. Developers connect to the hosted service, while telecoms and financial firms can run the full system inside their own cluster. Results include a confidence score that helps a team decide which passages need a person to listen again. It is a building block rather than a complete call-centre suite: you feed its transcripts into your existing quality, reporting or compliance software.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "It is a compact speech model made for South African languages and language switching, and it can be installed on a company's own servers, which a hosted general assistant cannot offer for recorded customer calls.",
+    "assistantInstead": "For one clear English recording or a short written translation, a general assistant or your phone's recorder will do."
+  },
+  "bestFor": "South African developers and contact centres that need local-language transcripts inside software they already run.",
+  "notFor": "Managers who want ready-made call scoring and dashboards, or anyone needing many languages beyond southern Africa.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "insurance-operations",
+    "banking-and-payments",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "sub-saharan-africa"
+    ],
+    "note": "Language coverage centres on South African languages."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 9.99,
+  "pricingNote": "Checked 2026-12-19: 100 free calls a month in the docs, $9.99 a month for 1,000 calls, $49.99 for 10,000. Enterprise is quoted.",
+  "integrations": [
+    "REST API",
+    "Kubernetes",
+    "OpenShift"
+  ],
+  "alternatives": [
+    "Callbi",
+    "Intron Sahara"
+  ],
+  "useCases": [
+    {
+      "slug": "african-language-ai",
+      "fitScore": 79,
+      "bestFor": "Getting isiZulu, Sesotho or Afrikaans calls into searchable text inside your own systems.",
+      "limitations": "Access keys are issued on request, and named customer results were hard to find.",
+      "implementationNote": "Use the free monthly calls on recordings where you already have a correct transcript."
+    },
+    {
+      "slug": "speech-and-vision-apis",
+      "fitScore": 71,
+      "bestFor": "Teams that must keep South African voice data on their own infrastructure.",
+      "limitations": "Voice output was still planned in September 2026, so this covers listening and translation only.",
+      "implementationNote": "Ask for the sizing guide for the self-hosted version before promising a date."
+    }
+  ],
+  "evidence": "ITWeb confirmed in September 2026 that the service is live and built for telecoms and financial contact centres; its documentation and prices are public.",
+  "sources": [
+    "https://lelapa.ai/pricing",
+    "https://lelapa.ai/enterprise",
+    "https://docs.lelapa.ai",
+    "https://www.itweb.co.za/article/itweb-tv-lelapa-ai-eyes-faster-ambitious-growth/VgZeyvJlpbXMdjX9"
+  ],
+  "checkedAt": "2026-12-19"
+}

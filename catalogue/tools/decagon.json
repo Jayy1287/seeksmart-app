@@ -1,0 +1,82 @@
+{
+  "slug": "decagon",
+  "name": "Decagon",
+  "vendor": "Decagon",
+  "websiteUrl": "https://decagon.ai",
+  "slice": "support-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Enterprise service agent for phone, chat and email, with its own speech models and plain-language procedures.",
+  "longDescription": "Decagon supplies large companies with one agent that answers calls, chats and emails and completes tasks such as refunds, cancellations and disputed payments. Support managers write its procedures in ordinary language, while engineers connect the systems it needs. Simulations and live A/B tests check changes before they reach everyone, and a monitoring tool reviews conversations afterwards. Phone calls use speech models built by Decagon to judge when to speak or wait. Banks, airlines, telecoms firms and large apps are typical customers.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It handles real telephone calls at very large scale with its own turn-taking models, remembers customers across channels and changes accounts. An assistant cannot answer your phone line or run controlled tests on live customers.",
+    "assistantInstead": "For summarising complaints or redrafting a support procedure, use a normal assistant and skip the enterprise contract."
+  },
+  "bestFor": "Large consumer companies with heavy call volume and staff who want to edit procedures themselves.",
+  "notFor": "Companies below tens of thousands of contacts a month, or buyers needing a published price and trial.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "travel-and-tourism",
+    "technology-and-cybersecurity",
+    "retail-and-hospitality",
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public prices; a demo and quote are required. Sacra describes a fixed rate per conversation or a higher rate per resolved conversation. Checked 19 December 2026.",
+  "integrations": [
+    "Zendesk",
+    "Salesforce"
+  ],
+  "alternatives": [
+    "Sierra",
+    "Intercom Fin",
+    "Gradient Labs"
+  ],
+  "useCases": [
+    {
+      "slug": "ai-customer-service-agents",
+      "fitScore": 90,
+      "bestFor": "High-volume phone and chat service where managers need to change procedures often.",
+      "limitations": "Sales-led and costly, and headline deflection rates are not the same as solved problems.",
+      "implementationNote": "Run it beside your current supplier on the same traffic and compare repeat contacts after seven days."
+    },
+    {
+      "slug": "phone-answering",
+      "fitScore": 82,
+      "bestFor": "Replacing phone menus with a spoken agent for national call volumes.",
+      "limitations": "Not designed or priced for a single office or a local business.",
+      "implementationNote": "Begin with one call reason, keep an immediate route to a person, and tell callers they are speaking to AI."
+    },
+    {
+      "slug": "customer-support",
+      "fitScore": 78,
+      "bestFor": "Spotting gaps in knowledge and recurring causes of contact across every conversation.",
+      "limitations": "It works alongside a help desk rather than replacing the place where staff reply.",
+      "implementationNote": "Give one support lead time each week to review suggested changes and approve them."
+    }
+  ],
+  "evidence": "Chime's published case study reports about 70% resolution across chat and more than one million calls a month; Futurum covered its November 2026 voice model as an analyst.",
+  "sources": [
+    "https://decagon.ai/",
+    "https://decagon.ai/case-studies/chime",
+    "https://futurumgroup.com/insights/decagons-alto-closes-the-voice-ai-reliability-gap/",
+    "https://sacra.com/c/decagon/"
+  ],
+  "checkedAt": "2026-12-19"
+}

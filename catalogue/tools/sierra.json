@@ -1,0 +1,80 @@
+{
+  "slug": "sierra",
+  "name": "Sierra",
+  "vendor": "Sierra",
+  "websiteUrl": "https://sierra.ai",
+  "slice": "support-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Custom service agents for large consumer brands that act across phone, chat, messaging and email.",
+  "longDescription": "Sierra builds a branded agent for a large company and connects it to the systems behind its service: accounts, orders, bookings, loans or memberships. The same agent can work by phone, chat, SMS, WhatsApp, email and inside ChatGPT. Business teams set goals and limits, test behaviour before release and review conversations afterwards. It can also listen to live calls and prompt human staff. Projects are run with Sierra's own team and priced on agreed outcomes. Customers it names include Rocket Mortgage, Singtel and Airtable.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It completes multi-step account work on live phone and chat channels under tested rules, at the volume of a national brand. An assistant has no access to those systems, phone lines or controls.",
+    "assistantInstead": "If the need is wording scripts or planning a contact centre, an assistant will help without a six-month purchase."
+  },
+  "bestFor": "Large consumer companies replacing phone menus and scripted bots across several channels at once.",
+  "notFor": "Small and mid-sized firms, or anyone wanting public prices, a trial and self-service setup.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "retail-and-hospitality",
+    "healthcare-operations",
+    "travel-and-tourism",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Sold through direct contracts; site available in English, Spanish, French, German, Japanese and Korean."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public prices. Sierra says customers pay for agreed outcomes; a quote and contract are needed. Checked 19 December 2026.",
+  "integrations": [
+    "ChatGPT",
+    "WhatsApp"
+  ],
+  "alternatives": [
+    "Decagon",
+    "Ada",
+    "Parloa"
+  ],
+  "useCases": [
+    {
+      "slug": "ai-customer-service-agents",
+      "fitScore": 91,
+      "bestFor": "National brands needing one agent to handle account changes by phone and in writing.",
+      "limitations": "Long sales process, no open pricing, and reliance on the vendor for design and tuning.",
+      "implementationNote": "Choose one journey with a clear finish, such as a plan change, and define a successful outcome in the contract."
+    },
+    {
+      "slug": "phone-answering",
+      "fitScore": 80,
+      "bestFor": "Very high call volumes where callers need something done, not just information.",
+      "limitations": "Far too large a project for an office that only misses a few calls.",
+      "implementationNote": "Replay recorded calls with accents and background noise before sending live callers to it."
+    },
+    {
+      "slug": "sales-and-service-agents",
+      "fitScore": 84,
+      "bestFor": "Combining service with renewals, retention or applications in one conversation.",
+      "limitations": "Outcome fees for sales need careful attribution, or you pay for buyers who would have bought anyway.",
+      "implementationNote": "Keep a control group of customers who do not meet the agent and compare results."
+    }
+  ],
+  "evidence": "Published case studies name Singtel, live in under ten weeks, and Airtable with an 80% resolution rate; Contrary Research's independent profile describes its market position.",
+  "sources": [
+    "https://sierra.ai/",
+    "https://sierra.ai/customers",
+    "https://research.contrary.com/company/sierra"
+  ],
+  "checkedAt": "2026-12-19"
+}

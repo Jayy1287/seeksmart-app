@@ -1,0 +1,77 @@
+{
+  "slug": "farmerchat",
+  "name": "FarmerChat",
+  "vendor": "Digital Green",
+  "websiteUrl": "https://www.farmer.chat",
+  "slice": "region-africa",
+  "categorySlug": "agriculture-and-environment",
+  "shortDescription": "Free farming assistant that answers by voice, photo or text in local languages for smallholder farmers.",
+  "longDescription": "FarmerChat is an Android app from the non-profit Digital Green. A farmer speaks, types or photographs a sick plant and hears advice in a language such as Hausa, Amharic, Afaan Oromoo or English. It considers the farm's location, the season and the local forecast, then suggests what to plant, when to spray or how to treat an animal. Extension workers also use it when visiting farms. It is available in Kenya, Ethiopia and Nigeria as well as India and Brazil. Advice about chemicals, or a disease spreading through a herd, should still be confirmed with an agronomist or vet.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "real-world-input"
+    ],
+    "why": "It combines farming guidance, local weather and spoken answers in languages low-literacy farmers use, through a free app designed around a field photo or a voice question.",
+    "assistantInstead": "If you read English well and farm at larger scale, a general assistant with web search can answer many basic questions."
+  },
+  "bestFor": "Smallholder farmers and extension workers in Kenya, Ethiopia and Nigeria who have an Android phone.",
+  "notFor": "Commercial farms needing field mapping, machinery control or certified agronomic plans, and farmers without a smartphone.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "agriculture-and-food",
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "sub-saharan-africa",
+      "south-asia",
+      "latin-america"
+    ],
+    "note": "Advice is localised for Kenya, Ethiopia, Nigeria, India and Brazil."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free to download and use from Google Play, checked 2026-12-19. Mobile data may still cost money.",
+  "integrations": [
+    "Android"
+  ],
+  "alternatives": [
+    "Darli AI",
+    "Plantix",
+    "PlantVillage+"
+  ],
+  "useCases": [
+    {
+      "slug": "africa-business-operations",
+      "fitScore": 86,
+      "bestFor": "Day-to-day crop and livestock questions from small farms, answered aloud in a familiar language.",
+      "limitations": "Needs an Android phone and data, and its effect on yields has not yet been proven.",
+      "implementationNote": "Have a trusted local extension worker help farmers ask their first five questions."
+    },
+    {
+      "slug": "crop-monitoring",
+      "fitScore": 66,
+      "bestFor": "Checking a worrying leaf or pest from a photo before deciding whether to call for help.",
+      "limitations": "It looks at what you photograph and does not scan whole fields or watch them over time.",
+      "implementationNote": "Photograph both a sick and a healthy plant in daylight, and confirm before buying chemicals."
+    },
+    {
+      "slug": "african-language-ai",
+      "fitScore": 65,
+      "bestFor": "Spoken farm advice in Hausa, Amharic and Afaan Oromoo.",
+      "limitations": "Only farming topics and ten languages in total, several of them not African.",
+      "implementationNote": "Check that the farmer understands the spoken dialect before recommending it widely."
+    }
+  ],
+  "evidence": "Digital Green reports 2.8 million users, and IFPRI-led researchers are running a randomised trial across 600 Kenyan villages; results are not yet available.",
+  "sources": [
+    "https://www.farmer.chat",
+    "https://www.socialscienceregistry.org/trials/17035"
+  ],
+  "checkedAt": "2026-12-19"
+}

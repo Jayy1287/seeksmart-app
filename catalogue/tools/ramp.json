@@ -1,0 +1,81 @@
+{
+  "slug": "ramp",
+  "name": "Ramp",
+  "vendor": "Ramp",
+  "websiteUrl": "https://ramp.com",
+  "slice": "bookkeeping-and-payables",
+  "categorySlug": "finance",
+  "shortDescription": "Company cards, expenses and bill payment with agents that check each purchase against your policy.",
+  "longDescription": "Ramp issues company cards and runs expenses, bills, purchasing and travel around them. Spending limits apply before the purchase, receipts are collected by text or Slack, and agents read the company policy to approve low-risk expenses and pass doubtful ones to a manager. Supplier bills are read, coded, matched to purchase orders and paid. A price comparison draws on anonymised spending by other Ramp customers. Finance teams at start-ups and larger US companies use it and sync the results to their accounting system. Finance should set the policy and sample what the agent approves.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It controls the card itself, so a purchase can be blocked or a card locked when a receipt is missing, and it can compare a software quote with prices other customers paid. An assistant only sees spending afterwards.",
+    "assistantInstead": "If you have a few expenses a month, paste the policy and the receipt list into an assistant and ask for exceptions."
+  },
+  "bestFor": "US-based companies ready to move cards, expenses and bills to one provider.",
+  "notFor": "Firms based outside the US, sole traders, or companies tied to another bank card programme.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Built around US accounts and cards. The Enterprise plan adds local-currency cards in more than 30 countries."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 15,
+  "pricingNote": "Free plan at $0; Plus is $15 per user a month plus a platform fee set by team size; Enterprise is quoted. AI expense review and full coding need Plus. Checked 19 December 2026.",
+  "integrations": [
+    "QuickBooks Online",
+    "Xero",
+    "NetSuite",
+    "Sage Intacct",
+    "Workday",
+    "Oracle Fusion",
+    "Slack"
+  ],
+  "alternatives": [
+    "Brex",
+    "Pleo",
+    "AppZen"
+  ],
+  "useCases": [
+    {
+      "slug": "spend-policy-review",
+      "fitScore": 93,
+      "bestFor": "Stopping or checking out-of-policy spending at the card, with managers seeing only the unclear cases.",
+      "limitations": "You must move spending to Ramp cards for the full effect, and it is mainly for US companies.",
+      "implementationNote": "Upload the written policy, let the agent recommend without approving for a month, then allow it to pass small routine items."
+    },
+    {
+      "slug": "accounts-payable-automation",
+      "fitScore": 82,
+      "bestFor": "Reading, coding and paying supplier bills beside card spending in a US company.",
+      "limitations": "Three-way matching is part of a paid purchasing add-on, and heavy invoice operations may want a specialist.",
+      "implementationNote": "Start with non-inventory bills and keep payment release with a named person."
+    },
+    {
+      "slug": "bookkeeping",
+      "fitScore": 66,
+      "bestFor": "Coding and syncing card and bill transactions so the close starts with clean spending data.",
+      "limitations": "It mostly covers money going out and is not a general ledger.",
+      "implementationNote": "Map spending categories to your ledger codes before inviting staff."
+    }
+  ],
+  "evidence": "Forrester included Ramp among 15 providers in its Q2 2026 evaluation of invoice automation, and Ramp states that more than 100,000 finance teams use it.",
+  "sources": [
+    "https://ramp.com/pricing",
+    "https://ramp.com/intelligence",
+    "https://www.forrester.com/blogs/announcing-the-forrester-wave-accounts-payable-invoice-automation-software-q2-2026/"
+  ],
+  "checkedAt": "2026-12-19"
+}

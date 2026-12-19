@@ -1,0 +1,73 @@
+{
+  "slug": "pylon",
+  "name": "Pylon",
+  "vendor": "Pylon",
+  "websiteUrl": "https://www.usepylon.com",
+  "slice": "support-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Help desk for business customers that turns shared Slack and Teams channels into tracked, AI-assisted tickets.",
+  "longDescription": "Pylon is for companies that support other companies in shared Slack channels, Microsoft Teams, Discord, email and chat. Messages become tickets linked to the customer account, with owners and response deadlines. AI agents can answer, investigate an issue or draft a reply for staff, while automations sort the rest. An optional account view combines conversations, usage and health scores for customer success managers. Software firms with fewer, larger customers are the natural users, because each account matters more than raw ticket numbers.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It watches hundreds of shared customer channels, creates tickets, tracks deadlines and ties each request to an account. An assistant can draft a reply but will not notice a question going unanswered.",
+    "assistantInstead": "With a few client channels, agree who checks them and use an assistant for difficult replies."
+  },
+  "bestFor": "Business software firms supporting named accounts in Slack or Teams.",
+  "notFor": "Consumer shops, high-volume call centres and teams that only need a cheap shared inbox.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 89,
+  "pricingNote": "Professional from $89 and Advanced from $139 per seat a month on an annual contract. AI credits and account intelligence cost extra. Checked 19 December 2026.",
+  "integrations": [
+    "Slack",
+    "Microsoft Teams",
+    "Discord",
+    "Telegram",
+    "WhatsApp"
+  ],
+  "alternatives": [
+    "Front",
+    "Zendesk AI",
+    "Intercom Fin"
+  ],
+  "useCases": [
+    {
+      "slug": "customer-support",
+      "fitScore": 88,
+      "bestFor": "Keeping track of requests from business clients across shared chat channels.",
+      "limitations": "Priced per seat with AI usage on top, so wide access for engineers becomes expensive.",
+      "implementationNote": "Connect your ten busiest client channels first and agree which messages should become tickets."
+    },
+    {
+      "slug": "help-desk-automation",
+      "fitScore": 81,
+      "bestFor": "Routing, drafting and investigating account issues with customer context attached.",
+      "limitations": "AI credit use varies with ticket difficulty, making the first few bills hard to predict.",
+      "implementationNote": "Set a credit budget and compare light drafting with full automatic replies on one topic."
+    }
+  ],
+  "evidence": "Its pricing page states more than 1,800 business customers and sets out HIPAA support terms; an independent review was sought to balance the vendor's claims.",
+  "sources": [
+    "https://www.usepylon.com/pricing",
+    "https://www.usepylon.com/"
+  ],
+  "checkedAt": "2026-12-19"
+}

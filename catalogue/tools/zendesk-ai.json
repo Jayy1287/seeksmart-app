@@ -1,0 +1,85 @@
+{
+  "slug": "zendesk-ai",
+  "name": "Zendesk AI",
+  "vendor": "Zendesk",
+  "websiteUrl": "https://www.zendesk.com",
+  "slice": "support-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Full help desk with AI agents, ticket sorting, staff reply help and quality scoring for larger support teams.",
+  "longDescription": "Zendesk collects email, chat, social and phone requests as tickets, then uses AI at several points. AI agents answer customers and complete permitted steps. Triage labels incoming tickets by topic, mood and language so they reach the right group. Copilot suggests replies and actions to staff, and a separate quality add-on scores conversations by people and bots. Permissions, reporting and a marketplace of more than 1,800 apps suit companies with several support groups. The AI works best for teams already on Zendesk.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It holds the ticket record itself, so it can sort, route, answer, escalate and score every request with permissions and history. An assistant sees only the single message you paste in.",
+    "assistantInstead": "For rewriting a tricky reply or drafting macros and help articles, an ordinary assistant does the job."
+  },
+  "bestFor": "Support teams of ten or more that need queues, permissions, reporting and AI in one system.",
+  "notFor": "Small shops wanting a simple shared inbox, and buyers who need a fixed bill: seats, add-ons and resolutions all add up.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 19,
+  "pricingNote": "Support Team from $19 and Suite Team from $55 per agent a month, billed annually. A few automated resolutions are included; more are listed at $2 each pay-as-you-go. Copilot and QA are extra. Checked 19 December 2026.",
+  "integrations": [
+    "Salesforce",
+    "Shopify",
+    "Slack",
+    "Microsoft Teams",
+    "Jira"
+  ],
+  "alternatives": [
+    "Intercom Fin",
+    "Freshdesk",
+    "Front"
+  ],
+  "useCases": [
+    {
+      "slug": "help-desk-automation",
+      "fitScore": 92,
+      "bestFor": "Sorting, routing and answering high ticket volume across several teams.",
+      "limitations": "Getting routing and roles right takes real administration, and some AI features need add-ons.",
+      "implementationNote": "Turn on topic labelling first and check a week of labels before letting them drive routing."
+    },
+    {
+      "slug": "customer-support",
+      "fitScore": 90,
+      "bestFor": "Larger teams that need one record of every contact, with reporting by topic and group.",
+      "limitations": "It is more system than a team of three needs, and the true cost sits above the entry plan.",
+      "implementationNote": "Move one channel at a time and delete old macros rather than importing them all."
+    },
+    {
+      "slug": "ai-customer-service-agents",
+      "fitScore": 86,
+      "bestFor": "Existing Zendesk customers adding automatic answers without another supplier.",
+      "limitations": "Extra resolutions cost more than some rivals charge, and billing rules changed in May 2026.",
+      "implementationNote": "Estimate monthly resolutions beyond the allowance and cap overage before launch."
+    },
+    {
+      "slug": "call-centre-quality",
+      "fitScore": 76,
+      "bestFor": "Scoring every conversation, by staff and bots, where tickets already live in Zendesk.",
+      "limitations": "Needs the paid quality add-on and only makes sense alongside the help desk.",
+      "implementationNote": "Copy your existing scorecard in and compare its marks with a supervisor's on fifty conversations."
+    }
+  ],
+  "evidence": "Named customers on its product page include Babbel and TeamSystem, with the latter reporting 80% automation of frequent email questions; these are vendor-published results.",
+  "sources": [
+    "https://www.zendesk.com/pricing/",
+    "https://www.zendesk.com/service/ai/ai-agents/",
+    "https://support.zendesk.com/hc/en-us/articles/5352026794010"
+  ],
+  "checkedAt": "2026-12-19"
+}

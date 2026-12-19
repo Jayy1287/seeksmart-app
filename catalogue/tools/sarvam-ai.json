@@ -1,0 +1,80 @@
+{
+  "slug": "sarvam-ai",
+  "name": "Sarvam AI",
+  "vendor": "Sarvam AI",
+  "websiteUrl": "https://www.sarvam.ai/",
+  "categorySlug": "localization",
+  "shortDescription": "Speech, translation, document reading and dubbing services built for Indian languages and mixed Hindi-English.",
+  "longDescription": "Sarvam trains its own models for Indian speech and text and sells them as services that developers plug into apps. You send a recording, a live call, a scanned page or a video, and get back a transcript, an English translation, text typed in English letters, a spoken voice or a dubbed version. The speech service is built to follow people who switch between Hindi and English mid-sentence and to write out rupee amounts and phone numbers properly. It is mainly used by software teams, call centres and media companies. Most services need a developer to set up. Someone who speaks the language should check anything that will be published.",
+  "bestFor": "Teams building voice, transcription, scanning or dubbing features for people who speak Indian languages",
+  "notFor": "Someone who wants a finished app with no developer, or work in languages from outside India",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "media-and-creators",
+    "banking-and-payments",
+    "public-sector"
+  ],
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Pay as you go, before GST: speech to text ₹0.49 a minute, translation ₹2 per 1,000 characters, dubbing ₹40 a minute. New accounts get ₹100 of credit. Optional monthly plans start at ₹9,999. Checked 19 December 2026.",
+  "integrations": [
+    "REST API",
+    "WebSocket streaming",
+    "MCP"
+  ],
+  "alternatives": [
+    "Bhashini",
+    "Gnani.ai",
+    "Reverie"
+  ],
+  "evidence": "The Voice of India benchmark by Josh Talks and AI4Bharat, covering 15 languages and over 35,000 speakers, reported far lower errors for Sarvam than OpenAI in Urdu.",
+  "sources": [
+    "https://docs.sarvam.ai/api/getting-started/pricing.md",
+    "https://www.sarvam.ai/apis/speech-to-text/hindi",
+    "https://analyticsindiamag.com/ai-news/ai4bharat-josh-talks-benchmark-flags-55-error-rate-for-openai-in-indian-speech"
+  ],
+  "slice": "region-india",
+  "checkedAt": "2026-12-19",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "Its speech models are trained on Indian voices and mixed-language talk. In the Voice of India benchmark it made 6.95% word errors in Urdu, where OpenAI's transcription models made 35.4%.",
+    "assistantInstead": "For translating a short letter or message into Hindi or Tamil, ChatGPT or Claude is usually good enough if a speaker checks it."
+  },
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Can be bought by developers anywhere, but the languages covered are Indian ones plus English."
+  },
+  "useCases": [
+    {
+      "slug": "indian-language-ai",
+      "fitScore": 93,
+      "bestFor": "Transcribing, translating and voicing Indian languages inside your own product",
+      "limitations": "Needs a developer, and accuracy still drops in some dialects",
+      "implementationNote": "Test on 50 of your own recordings, including noisy ones and the dialects you serve"
+    },
+    {
+      "slug": "speech-and-vision-apis",
+      "fitScore": 84,
+      "bestFor": "Speech services where most callers are Indian",
+      "limitations": "Little reason to choose it for European or East Asian languages",
+      "implementationNote": "Compare cost and errors with your current provider on the same files"
+    },
+    {
+      "slug": "voice-dubbing",
+      "fitScore": 76,
+      "bestFor": "Dubbing lessons and videos into several Indian languages",
+      "limitations": "The editing option costs twice the basic rate",
+      "implementationNote": "Have a native speaker review names, numbers and tone before release"
+    }
+  ]
+}

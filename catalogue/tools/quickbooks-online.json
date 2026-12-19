@@ -1,0 +1,75 @@
+{
+  "slug": "quickbooks-online",
+  "name": "QuickBooks Online",
+  "vendor": "Intuit",
+  "websiteUrl": "https://quickbooks.intuit.com",
+  "slice": "bookkeeping-and-payables",
+  "categorySlug": "finance",
+  "shortDescription": "Small-business ledger that pulls in bank transactions, suggests categories, reconciles, invoices and pays bills.",
+  "longDescription": "QuickBooks Online is a full set of books for small firms. It connects to bank and card accounts, sorts transactions into categories, records invoices and bills, and produces profit and loss, balance sheet and tax reports. Higher plans reconcile accounts, flag odd entries, track projects and stock, and answer questions about the numbers. Customers can pay from the invoice and get reminders. Many US bookkeepers already know it, so help is easy to find. A bookkeeper or accountant should still review categories and the close before figures are used for tax or lending.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It holds the actual ledger with live bank feeds, so categorising, matching and invoicing happen in the official record every day. An assistant can sort an exported statement but leaves no books behind it.",
+    "assistantInstead": "If you have a handful of transactions a month, a spreadsheet plus an assistant to suggest categories may be enough until tax time."
+  },
+  "bestFor": "US small businesses that want one ledger their outside accountant will already know.",
+  "notFor": "Groups with many entities or complex consolidation, or very small firms put off by steep steps between plans.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Sold in several countries with local versions. Prices and features described here are for the US version."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 38,
+  "pricingNote": "Free one-user plan; Simple Start $38, Essentials $85, Plus $140 and Advanced $340 a month before introductory discounts. Automated reconciliation is listed from Plus. Checked 19 December 2026.",
+  "integrations": [
+    "Dext",
+    "Ramp",
+    "Stampli",
+    "Claude"
+  ],
+  "alternatives": [
+    "Xero",
+    "Digits",
+    "Zoho Books"
+  ],
+  "useCases": [
+    {
+      "slug": "bookkeeping",
+      "fitScore": 88,
+      "bestFor": "Owner-run firms and their bookkeepers keeping one current set of US books.",
+      "limitations": "The stronger reconciliation and checking features sit in the Plus plan and above, and suggested categories still need review.",
+      "implementationNote": "Connect one bank account first, correct the first month of categories by hand, and have your accountant check the chart of accounts."
+    },
+    {
+      "slug": "accounts-receivable",
+      "fitScore": 74,
+      "bestFor": "Sending invoices with a pay button and automatic reminders from the same books.",
+      "limitations": "Reminders are simple; it has no collector worklist, credit checks or phone chasing.",
+      "implementationNote": "Turn on online payment and a polite reminder schedule, then review the overdue list weekly."
+    },
+    {
+      "slug": "accounts-payable-automation",
+      "fitScore": 70,
+      "bestFor": "Capturing and paying a modest number of bills without another subscription.",
+      "limitations": "Approval rules and purchase order matching are thin beside dedicated payables tools, and payments can carry fees.",
+      "implementationNote": "Forward supplier bills to one inbox and require a second person to release payments."
+    }
+  ],
+  "evidence": "NerdWallet's 2026 review gives it 5.0 for its range of accounting features, while warning of frequent price rises and unhappy customer service reviews.",
+  "sources": [
+    "https://quickbooks.intuit.com/pricing/",
+    "https://www.nerdwallet.com/business/software/reviews/quickbooks-online"
+  ],
+  "checkedAt": "2026-12-19"
+}

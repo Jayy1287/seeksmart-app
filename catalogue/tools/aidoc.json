@@ -1,0 +1,65 @@
+{
+  "slug": "aidoc",
+  "name": "Aidoc",
+  "vendor": "Aidoc",
+  "websiteUrl": "https://www.aidoc.com/",
+  "slice": "medical-imaging",
+  "categorySlug": "healthcare",
+  "shortDescription": "Reads hospital CT and other scans in the background and moves suspected emergencies to the top of the radiology list.",
+  "longDescription": "Aidoc runs inside a hospital imaging network and checks scans as they are taken, looking for problems such as brain bleeds, lung clots and acute abdominal findings. When it suspects one, the case is moved up the reading list and the relevant team can be alerted. Its aiOS platform also hosts algorithms from other makers, watches their performance and helps follow up incidental findings. Emergency departments, radiology groups and stroke or clot teams use it. It sorts and flags scans; a radiologist must still read every study and make the report.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "regulated",
+      "runs-continuously"
+    ],
+    "why": "It watches every eligible scan from the hospital system and reorders the live worklist. In January 2026 the FDA cleared a CT triage product covering 14 acute findings in one workflow.",
+    "assistantInstead": "A general assistant is enough to explain a radiology term or draft a teaching summary, but not to read patient scans."
+  },
+  "bestFor": "Hospitals with a busy emergency department and a scan backlog that want many urgent findings covered by one platform.",
+  "notFor": "Small clinics without a hospital imaging system, or anyone hoping to replace the radiologist who signs the report.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Cleared findings differ between the US, Europe and other markets, so confirm each one locally."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price. Hospitals need a quote based on sites, scan volume and algorithms. Checked 19 December 2026.",
+  "integrations": [
+    "PACS",
+    "Radiology worklists",
+    "EHR systems"
+  ],
+  "alternatives": [
+    "RapidAI",
+    "Viz.ai",
+    "Harrison.ai"
+  ],
+  "useCases": [
+    {
+      "slug": "medical-imaging-analysis",
+      "fitScore": 91,
+      "bestFor": "Pushing suspected bleeds, clots and acute abdominal findings to the front of the queue",
+      "limitations": "Misses and false alarms occur, and accuracy at your hospital may fall below the study figures",
+      "implementationNote": "Run it silently on past local scans first, then agree who responds to each alert"
+    }
+  ],
+  "evidence": "A peer-reviewed single-centre test on head CTs found 89% sensitivity and 96% specificity for brain haemorrhage, with 113 missed cases.",
+  "sources": [
+    "https://www.aidoc.com/solutions/radiology/",
+    "https://www.prnewswire.com/il/news-releases/aidoc-secures-fda-clearance-for-healthcares-first-comprehensive-foundation-model-ai-302666640.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11603421/"
+  ],
+  "checkedAt": "2026-12-19"
+}

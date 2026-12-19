@@ -1,0 +1,82 @@
+{
+  "slug": "gorgias-ai-agent",
+  "name": "Gorgias AI Agent",
+  "vendor": "Gorgias",
+  "websiteUrl": "https://www.gorgias.com",
+  "slice": "support-agents",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Help desk and AI agent for online shops that answers shoppers and edits or tracks their orders.",
+  "longDescription": "Gorgias puts a shop's email, chat, social and text messages in one inbox beside the customer's orders. Its AI agent learns from the store catalogue, policies and past conversations, then answers where-is-my-order and product questions and can handle order edits or cancellations you permit. Staff can test it against old tickets and see results by topic. Plans are priced by ticket volume rather than per staff member. It is most useful for brands on Shopify; other shop platforms are supported by the help desk in less depth.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It reads live orders, stock and customer history and can change an order within set limits while the shopper waits. An assistant would need each order looked up and every change made by hand.",
+    "assistantInstead": "A shop with a handful of messages a day can write replies with an assistant and saved templates."
+  },
+  "bestFor": "Shopify brands whose inbox is mostly order status, returns, product questions and address changes.",
+  "notFor": "Service businesses, software firms, and shops outside Shopify that expect the full set of AI actions.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 40,
+  "pricingNote": "From $40 a month for 50 tickets and 30 automated interactions; Basic $90, Pro $550, billed monthly. Extra usage is charged, and an AI-answered conversation may also count as a ticket. Checked 19 December 2026.",
+  "integrations": [
+    "Shopify",
+    "BigCommerce",
+    "Magento",
+    "WooCommerce",
+    "Loop Returns",
+    "Yotpo",
+    "Recharge",
+    "Klaviyo"
+  ],
+  "alternatives": [
+    "Tidio",
+    "Richpanel",
+    "Zendesk AI"
+  ],
+  "useCases": [
+    {
+      "slug": "ai-customer-service-agents",
+      "fitScore": 89,
+      "bestFor": "Handling order status, product and simple change requests for online brands.",
+      "limitations": "Best actions depend on Shopify, and busy seasons can push bills up sharply.",
+      "implementationNote": "Start with order status only, then add cancellations with a value limit once answers are reliable."
+    },
+    {
+      "slug": "customer-support",
+      "fitScore": 86,
+      "bestFor": "Letting shop staff see orders and messages side by side without switching tabs.",
+      "limitations": "Ticket-based plans punish brands with many low-value messages.",
+      "implementationNote": "Filter out marketing replies and automated emails so they do not use up paid tickets."
+    },
+    {
+      "slug": "store-search-and-personalisation",
+      "fitScore": 66,
+      "bestFor": "Answering sizing and product questions in chat while someone is deciding.",
+      "limitations": "It advises in conversation but does not replace proper site search or merchandising.",
+      "implementationNote": "Feed it size guides and product details, then compare orders from chats with and without it."
+    }
+  ],
+  "evidence": "The vendor publishes automation rates by topic across its users, about half of fashion conversations; Shopify's app store carries more than 600 merchant reviews, with cost a common complaint.",
+  "sources": [
+    "https://www.gorgias.com/pricing",
+    "https://www.gorgias.com/ai-agent",
+    "https://apps.shopify.com/helpdesk/reviews"
+  ],
+  "checkedAt": "2026-12-19"
+}

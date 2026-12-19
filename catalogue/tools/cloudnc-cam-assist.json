@@ -1,0 +1,67 @@
+{
+  "slug": "cloudnc-cam-assist",
+  "name": "CAM Assist",
+  "vendor": "CloudNC",
+  "websiteUrl": "https://cloudnc.com/",
+  "slice": "engineering-and-cad",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Generates milling strategies, toolpaths, feeds and speeds inside the CAM software a machine shop already uses.",
+  "longDescription": "CAM Assist plugs into a machine shop's existing programming software and drafts the cutting program for a milled part. The programmer sets the tools, material, workholding and machine, opens the part and chooses three-axis or 3+2 milling. The add-in flags stock or geometry problems, then proposes operations with feeds and speeds. These appear as normal editable toolpaths, which the programmer reviews before posting code to the machine. It also estimates cycle time for quotes and reads thread callouts from a drawing. CloudNC, the developer, aims it mainly at shops making many different parts in small batches.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output",
+      "acts-in-systems"
+    ],
+    "why": "It computes toolpaths and cutting parameters for your own tools and writes them into the CAM project. An assistant can advise on feeds but cannot see the solid model or produce a safe machining program.",
+    "assistantInstead": "For a feeds and speeds sanity check or a short hand-written program, an assistant plus the tool maker's data is enough."
+  },
+  "bestFor": "Job shops milling many different parts in small batches, where programming holds up the machines.",
+  "notFor": "Turning, full five-axis work or long production runs where a program is written once and tuned for months.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "automotive-and-mobility"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Tiers run from a single-machine hobbyist plan to unlimited seats, mostly with a 12-month minimum, but no amounts were shown on the page. Ask for a quote. Checked 2026-12-19.",
+  "integrations": [
+    "Autodesk Fusion",
+    "Mastercam",
+    "Siemens NX",
+    "GibbsCAM",
+    "SolidCAM"
+  ],
+  "alternatives": [
+    "Toolpath",
+    "hyperMILL"
+  ],
+  "useCases": [
+    {
+      "slug": "production-optimisation",
+      "fitScore": 80,
+      "bestFor": "Cutting the hours spent programming one-off and small-batch milled parts.",
+      "limitations": "Three-axis and 3+2 milling only. A programmer must still finish and check the remaining operations.",
+      "implementationNote": "Run it on five recent jobs, compare programming hours and cycle time with your own, then decide on a plan."
+    }
+  ],
+  "evidence": "Robotics 24/7 carried the company's count of more than 1,000 machine shops using it, and named shops appear in case studies. The 80% time saving is CloudNC's own figure.",
+  "sources": [
+    "https://cloudnc.com/",
+    "https://cloudnc.com/pricing",
+    "https://www.robotics247.com/article/cloudnc_announces_camassist_is_now_used_by_over_1k_machine_shops_to_accelerate_cnc_programming_with_ai"
+  ],
+  "checkedAt": "2026-12-19"
+}

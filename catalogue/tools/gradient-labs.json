@@ -1,0 +1,77 @@
+{
+  "slug": "gradient-labs",
+  "name": "Gradient Labs",
+  "vendor": "Gradient Labs",
+  "websiteUrl": "https://gradient-labs.ai",
+  "slice": "support-agents",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Service and back-office agents for banks, fintechs and insurers, covering disputes, collections and identity checks.",
+  "longDescription": "Gradient Labs, founded by former Monzo staff in London, builds agents only for financial services. A front-line agent answers customers by chat, email or phone and passes work to specialist agents for card disputes, missed payments, account transfers and customer checks. Each reply passes financial-services rules covering sensitive topics and unsuitable advice. Operations teams turn written procedures into agent steps, test them and approve each release. It can sit on Intercom, Zendesk or Freshdesk. Complaints, vulnerable customers and credit decisions still need trained staff to review them.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "regulated",
+      "runs-continuously",
+      "real-world-input"
+    ],
+    "why": "It carries a dispute or repayment plan from first message through investigation to the account update, with financial rules tested on each turn. An assistant has no account access, controls or approval record.",
+    "assistantInstead": "For explaining a rule or drafting a customer letter that compliance will check, a general assistant is enough."
+  },
+  "bestFor": "UK, European and US fintechs, banks and insurers automating regulated service work, not just common questions.",
+  "notFor": "Firms outside finance, or small brokers with few enquiries and no operations team to review cases.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "finance-and-accounting",
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "uk-ireland",
+      "europe",
+      "north-america"
+    ],
+    "note": "Named clients are in the UK, Europe and the US, and its rules are built around financial regulation there."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Outcome-based pricing by quote; no figures are published. Checked 19 December 2026.",
+  "integrations": [
+    "Intercom",
+    "Zendesk",
+    "Freshdesk"
+  ],
+  "alternatives": [
+    "Lorikeet",
+    "Decagon",
+    "Sierra"
+  ],
+  "useCases": [
+    {
+      "slug": "ai-customer-service-agents",
+      "fitScore": 89,
+      "bestFor": "Regulated financial support where a wrong or careless answer has legal consequences.",
+      "limitations": "Finance only, and the deeper tasks need connections to core banking or card systems.",
+      "implementationNote": "Start with low-risk questions in your help desk, then add one specialist task after compliance signs off."
+    },
+    {
+      "slug": "help-desk-automation",
+      "fitScore": 76,
+      "bestFor": "Clearing routine account questions from a fintech's existing ticket queue.",
+      "limitations": "The vendor says out-of-the-box coverage is typically 20 to 50% until systems are connected.",
+      "implementationNote": "Sort a month of tickets by risk and let it answer only the lowest group at first."
+    }
+  ],
+  "evidence": "FinTech Global names Wise, Monzo, Zego and Pockit as clients and reports 32 million end users served; Pockit's published case study claims 70% resolution.",
+  "sources": [
+    "https://gradient-labs.ai/",
+    "https://gradient-labs.ai/pricing",
+    "https://gradient-labs.ai/customers",
+    "https://fintech.global/2026/06/02/gradient-labs-raises-26m-to-build-ai-agents-for-banks/"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "rocket-money",
+  "name": "Rocket Money",
+  "vendor": "Rocket Companies",
+  "websiteUrl": "https://www.rocketmoney.com",
+  "slice": "personal-money-and-admin",
+  "categorySlug": "personal-life",
+  "shortDescription": "Watches US bank accounts for forgotten subscriptions and rising bills, then cancels or renegotiates them when told.",
+  "longDescription": "Rocket Money links to your bank, card and investment accounts and finds every recurring payment. The free version shows subscriptions, spending by category and credit score. Premium adds a service that cancels subscriptions for you, plus budgets, net worth and shared accounts. The Premium+ tier adds Rowan, an AI agent launched in August 2026 that works by text message: it warns you about a free trial about to charge, offers to cancel an unused service, asks providers for a lower bill, and moves small amounts into savings once you reply yes. More than 10 million people are members.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It has live access to your accounts, watches them every day, and then carries out the cancellation, bill negotiation or savings transfer. An assistant sees only the statements you paste in and cannot act on them.",
+    "assistantInstead": "For a one-off look at your spending, export a bank statement and ask an assistant to list the recurring payments."
+  },
+  "bestFor": "US households who suspect they pay for things they no longer use and want someone else to cancel them.",
+  "notFor": "People outside the US, or those who want detailed long-range planning instead of bill cutting.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Built for US bank accounts and billers."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 7,
+  "pricingNote": "Free plan. Premium is pay-what-you-choose, usually $7 to $14 a month; Premium+ with Rowan and bill negotiation is $15 a month. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Pine AI",
+    "Copilot Money",
+    "Snoop"
+  ],
+  "useCases": [
+    {
+      "slug": "personal-finance",
+      "fitScore": 88,
+      "bestFor": "Finding and stopping wasted subscriptions and overpriced bills.",
+      "limitations": "The AI agent and bill negotiation need the dearest tier; the free plan mainly reports.",
+      "implementationNote": "Link accounts on the free plan first, count the unwanted subscriptions, then decide if a paid month is worth it."
+    },
+    {
+      "slug": "consumer-rights-and-admin",
+      "fitScore": 70,
+      "bestFor": "Cancelling memberships that make leaving difficult.",
+      "limitations": "Handles subscriptions and bills only, not refunds or complaints.",
+      "implementationNote": "Keep the cancellation confirmation and check the next two statements."
+    }
+  ],
+  "evidence": "The Paypers independently reported the August 2026 launch of Rowan and its cancel, renegotiate and transfer actions; the vendor counts over 10 million members.",
+  "sources": [
+    "https://www.rocketmoney.com/",
+    "https://www.rocketmoney.com/rowan",
+    "https://www.rocketmoney.com/learn/personal-finance/how-much-does-rocket-money-cost",
+    "https://thepaypers.com/fintech/news/rocket-money-launches-rowan-ai-agent-for-personal-finance"
+  ],
+  "checkedAt": "2026-12-19"
+}

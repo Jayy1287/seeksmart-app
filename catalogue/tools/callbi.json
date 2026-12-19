@@ -1,0 +1,72 @@
+{
+  "slug": "callbi",
+  "name": "Callbi",
+  "vendor": "Callbi",
+  "websiteUrl": "https://callbi.io",
+  "slice": "region-africa",
+  "categorySlug": "customer-support",
+  "shortDescription": "Checks every contact-centre call in South African languages for quality, compliance, sentiment and repeat problems.",
+  "longDescription": "Callbi takes recordings from a contact centre's existing phone system, transcribes them and scores every call against the questions its managers set. It handles South African English, Afrikaans, isiZulu, Sesotho and Setswana, including calls that mix them, and also has Swahili. Quality teams see silent time, people talking over each other, missed compliance wording and the reasons customers call again. Debt collectors, insurers and lenders use it to replace hand-picked samples with full coverage and to settle disputes over agent scores. Managers then listen to the flagged calls and coach the agent.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It processes every recording from the phone system unattended and has speech models for South African mixed-language calls, so managers see patterns across tens of thousands of conversations.",
+    "assistantInstead": "To review a handful of English transcripts you already have, paste them into a general assistant with your scorecard."
+  },
+  "bestFor": "South African contact centres with enough daily calls that supervisors can only listen to a small sample.",
+  "notFor": "Very small teams with a few calls a day, or centres that work mainly in West African languages.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "insurance-operations",
+    "legal-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Strongest for South African languages; English packs and offices also cover other markets."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Month-to-month subscription described on the site, but no figures published; quote needed. Checked 2026-12-19.",
+  "integrations": [
+    "Contact-centre call recorders",
+    "WhatsApp"
+  ],
+  "alternatives": [
+    "Botlhale Vela",
+    "Lelapa Vulavula",
+    "CallMiner"
+  ],
+  "useCases": [
+    {
+      "slug": "call-centre-quality",
+      "fitScore": 85,
+      "bestFor": "Scoring all calls in a multilingual South African centre, especially collections and insurance.",
+      "limitations": "Analysis arrives after the call in the core product, and live guidance is a separate purchase.",
+      "implementationNote": "Agree the scorecard first, then compare machine and human scores on the same 200 calls."
+    },
+    {
+      "slug": "african-language-ai",
+      "fitScore": 77,
+      "bestFor": "Understanding why customers call when they speak isiZulu, Sesotho, Setswana or Afrikaans.",
+      "limitations": "isiXhosa and several other official languages were not on the list checked, so confirm coverage.",
+      "implementationNote": "Measure the language mix of one week of calls before requesting a pilot."
+    }
+  ],
+  "evidence": "Named case studies include vehicle finance firm Mobalyz, with about 100 agents and 120,000 calls a month, and collections firm Debt-IN.",
+  "sources": [
+    "https://callbi.io",
+    "https://callbi.io/why-callbi/",
+    "https://callbi.io/resources/case-studies/",
+    "https://callbi.io/case_studies/case-study-how-mobalyz-uses-callbi-to-turn-voice-into-strategy-improve-accountability-and-reduce-repeat-calls/"
+  ],
+  "checkedAt": "2026-12-19"
+}

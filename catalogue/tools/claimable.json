@@ -1,0 +1,57 @@
+{
+  "slug": "claimable",
+  "name": "Claimable",
+  "vendor": "Claimable",
+  "websiteUrl": "https://www.getclaimable.com",
+  "slice": "personal-money-and-admin",
+  "categorySlug": "healthcare",
+  "shortDescription": "Builds, posts and faxes an evidence-based appeal when a US health insurer refuses to pay for a treatment.",
+  "longDescription": "Claimable is for people in the United States whose health insurer has refused a treatment, most often a prescribed medicine. You upload the denial notice and insurance details, then answer questions about your health history. The service combines that story with clinical research, the insurer's policy and appeal rules to write a full appeal, then posts and faxes it for you, including to offices beyond the normal appeals department. It covers more than 85 medicines across migraine, rheumatology, asthma, eczema, diabetes and weight loss, plus immunoglobulin for PANS and PANDAS. Read the draft with your prescribing doctor before it goes out.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It holds condition-specific evidence, insurer policies and appeal routes for over 85 medicines, and physically files the appeal by post and fax. An assistant can only draft a letter from what you find yourself.",
+    "assistantInstead": "For a small billing error or a simple query to your insurer, an assistant can draft a good letter from your denial notice."
+  },
+  "bestFor": "US patients refused a specialist medicine such as a biologic, migraine drug or GLP-1.",
+  "notFor": "Anyone outside the US, or people disputing the price of a hospital bill instead of a refusal to cover care.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "United States only, because it relies on US insurance appeal law."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Flat $39.95 per appeal plus shipping, no success fee; no cost for some medicines through partners. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Counterforce Health",
+    "Pine AI"
+  ],
+  "useCases": [
+    {
+      "slug": "consumer-rights-and-admin",
+      "fitScore": 90,
+      "bestFor": "Overturning an insurer's refusal to cover a listed medicine.",
+      "limitations": "Covers a set list of conditions and medicines, and cannot promise approval.",
+      "implementationNote": "Gather the denial letter, insurance card and past treatment record first, then check the deadline printed on the letter."
+    }
+  ],
+  "evidence": "A Bloomberg Businessweek feature of April 2026 covered the company; an earlier IBTimes report gave 85% of appeals won. The vendor now states 80%, a figure not independently audited.",
+  "sources": [
+    "https://www.getclaimable.com/",
+    "https://www.ibtimes.co.uk/claimable-uk-ceo-uses-ai-help-americans-overturn-health-claim-denials-85-success-rate-1729525"
+  ],
+  "checkedAt": "2026-12-19"
+}

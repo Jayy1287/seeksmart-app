@@ -1,0 +1,78 @@
+{
+  "slug": "vic-ai",
+  "name": "Vic.ai",
+  "vendor": "Vic.ai",
+  "websiteUrl": "https://www.vic.ai",
+  "slice": "bookkeeping-and-payables",
+  "categorySlug": "finance",
+  "shortDescription": "Reads, codes, matches and routes supplier invoices for finance teams, with a confidence signal on every field.",
+  "longDescription": "Vic.ai takes supplier invoices from an inbox, reads them without templates, proposes ledger codes, matches them to purchase orders and sends them for approval. Each field carries a confidence signal, and invoices above the level you set can pass without anyone touching them. Corrections teach it your coding habits. Payments, company cards and spending analysis are sold alongside. It sits on top of an existing ERP instead of replacing it. Controllers and payables managers in construction, logistics, manufacturing and private equity-backed groups are typical users, and they decide which invoices may skip review.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It learns ledger coding from your own past invoices and posts results to the ERP with approvals and a record of each step. An assistant can read one invoice but does not match, route and post thousands.",
+    "assistantInstead": "For a few dozen simple invoices a month, an assistant can pull the fields into a spreadsheet for you to check."
+  },
+  "bestFor": "Finance teams with thousands of invoices a month and an ERP they intend to keep.",
+  "notFor": "Small firms, since the listed entry contract is $25,000 a year, or teams wanting a tool running this week.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "construction-and-engineering",
+    "manufacturing-and-logistics",
+    "retail-and-hospitality",
+    "private-equity-and-investing"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Sold mainly in the United States, and its card is for US companies. Confirm local tax and payment support elsewhere."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "AWS Marketplace lists the payables module at $25,000 for 12 months, with $2 for each invoice over the commitment. Direct pricing needs a quote. Checked 19 December 2026.",
+  "integrations": [
+    "Oracle",
+    "Microsoft Dynamics",
+    "Sage",
+    "Workday",
+    "Coupa",
+    "Vista"
+  ],
+  "alternatives": [
+    "Stampli",
+    "Basware",
+    "Tipalti"
+  ],
+  "useCases": [
+    {
+      "slug": "accounts-payable-automation",
+      "fitScore": 91,
+      "bestFor": "High volumes of non-standard invoices where coding takes most of the time.",
+      "limitations": "Accuracy builds over months, and the cost makes little sense at low volume.",
+      "implementationNote": "Load a year of coded invoices, run it beside the current process, and raise the no-touch limit by supplier."
+    },
+    {
+      "slug": "document-extraction",
+      "fitScore": 66,
+      "bestFor": "Pulling header and line details from supplier invoices with no template for each layout.",
+      "limitations": "It handles invoices and related payables documents only.",
+      "implementationNote": "Test it with your twenty worst supplier layouts before signing."
+    }
+  ],
+  "evidence": "Names Milwaukee Tool and Higher Ground Education as users, and states up to 85% of invoices need no human touch and 99% coding accuracy within six months; these are vendor figures.",
+  "sources": [
+    "https://www.vic.ai/request-demo",
+    "https://www.vic.ai/erp-integrations",
+    "https://aws.amazon.com/marketplace/pp/prodview-ybov55vta6eiy",
+    "https://www.vic.ai/news/vic-ai-emerges-as-the-platform-of-choice-for-private-equity-backed-companies"
+  ],
+  "checkedAt": "2026-12-19"
+}

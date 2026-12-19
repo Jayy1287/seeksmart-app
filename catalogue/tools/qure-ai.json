@@ -1,0 +1,69 @@
+{
+  "slug": "qure-ai",
+  "name": "Qure.ai",
+  "vendor": "Qure.ai",
+  "websiteUrl": "https://www.qure.ai/",
+  "slice": "medical-imaging",
+  "categorySlug": "healthcare",
+  "shortDescription": "Reads chest X-rays and CT scans for tuberculosis, lung nodules and other findings, then tracks patients needing follow-up.",
+  "longDescription": "Qure.ai makes a family of scan-reading products. qXR checks chest X-rays for signs of tuberculosis and other lung or heart problems, while its CT tools measure lung nodules and coronary calcium. Results return to the imaging system with the suspect area marked, and qTrack keeps a list of patients who still need a follow-up test. Public TB programmes use it with portable X-ray machines in places with few radiologists, and hospitals use it to speed up reading. A clinician must review the output, and suspected TB needs a laboratory test.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "regulated",
+      "real-world-input",
+      "acts-in-systems"
+    ],
+    "why": "Its models are trained on chest images at scale and carry regulatory clearance in 92 countries by its own count, including more than 40 FDA-cleared findings. They can screen X-rays where no radiologist is available.",
+    "assistantInstead": "If you only want a written X-ray report put into plain words, a general assistant can do that."
+  },
+  "bestFor": "TB programmes, district hospitals and lung cancer pathways that need chest scans read quickly and patients followed up.",
+  "notFor": "Sites whose main need is breast, pathology or MRI reading, or UK urgent care teams wanting routine fracture detection.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "public-sector",
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Each product has its own national clearances; not every finding is available everywhere."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price. Hospitals and health programmes request a quote. Checked 19 December 2026.",
+  "integrations": [
+    "PACS",
+    "Portable digital X-ray",
+    "qTrack"
+  ],
+  "alternatives": [
+    "CAD4TB",
+    "Harrison.ai",
+    "Lunit INSIGHT"
+  ],
+  "useCases": [
+    {
+      "slug": "medical-imaging-analysis",
+      "fitScore": 92,
+      "bestFor": "Chest X-ray screening and lung nodule follow-up where radiologists are scarce",
+      "limitations": "Accuracy for TB shifts with the chosen threshold, age group and HIV rate",
+      "implementationNote": "Set the score threshold on your own population and book confirmatory sputum tests before launch"
+    }
+  ],
+  "evidence": "In a 2025 peer-reviewed comparison of 12 chest X-ray products in South Africa, qXR performed within the range of the human radiologists.",
+  "sources": [
+    "https://www.qure.ai/",
+    "https://www.biospace.com/press-releases/qure-ai-adds-two-fda-clearances-making-its-platform-the-industrys-most-comprehensive-ai-for-chest-care",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12215708/",
+    "https://www.nice.org.uk/guidance/htg739/chapter/1-recommendations"
+  ],
+  "checkedAt": "2026-12-19"
+}

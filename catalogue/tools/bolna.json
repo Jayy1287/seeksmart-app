@@ -1,0 +1,85 @@
+{
+  "slug": "bolna",
+  "name": "Bolna",
+  "vendor": "Bolna AI",
+  "websiteUrl": "https://www.bolna.ai/",
+  "categorySlug": "customer-support",
+  "shortDescription": "Makes and answers business phone calls in Hindi, Tamil and other Indian languages, then logs each result.",
+  "longDescription": "Bolna lets a business build a phone agent from a script and a set of common questions, then use it to answer calls or ring a list of people. Typical jobs are confirming cash-on-delivery orders, recovering abandoned carts, screening job applicants and reminding customers of payments. It follows callers who move between Hindi and English, retries people who did not pick up, and gives you a recording, transcript and outcome for each call. You can choose which speech and language models it uses, which changes the price. Indian rules on consent, calling hours and commercial calls still apply, and a person should handle complaints and hardship.",
+  "bestFor": "Indian sellers, recruiters and lenders making hundreds or thousands of short, similar calls in several languages",
+  "notFor": "Sensitive conversations, very low call volumes, or firms without consent to call the people on their list",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "human-resources-and-staffing",
+    "banking-and-payments",
+    "education-and-training"
+  ],
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Pay as you go from ₹3.68 (about 4 US cents) a minute, depending on the models chosen, with $5 of free credit. Larger volume plans are available. Checked 19 December 2026.",
+  "integrations": [
+    "Twilio",
+    "Plivo",
+    "Vobiz",
+    "SIP trunking",
+    "REST API",
+    "MCP"
+  ],
+  "alternatives": [
+    "Ringg AI",
+    "Gnani.ai",
+    "Smallest.ai"
+  ],
+  "evidence": "Named customer stories include GoKwik, Hyreo, Awign and Rocket Learning, and it is a Y Combinator company that raised $6.3 million led by General Catalyst in January 2026.",
+  "sources": [
+    "https://www.bolna.ai/pricing",
+    "https://www.bolna.ai/customers",
+    "https://www.ycombinator.com/companies/bolna-ai"
+  ],
+  "slice": "region-india",
+  "checkedAt": "2026-12-19",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It places and answers real phone calls by the thousand over Indian phone lines, picks speech models suited to the caller's language, retries missed calls and records the outcome of each one.",
+    "assistantInstead": "If you make a handful of calls a day, ask ChatGPT or Claude to write a good call script and ring people yourself."
+  },
+  "regions": {
+    "availability": [
+      "south-asia"
+    ],
+    "note": "Built and priced around Indian languages and phone networks, though accounts can be opened from elsewhere."
+  },
+  "useCases": [
+    {
+      "slug": "indian-language-ai",
+      "fitScore": 84,
+      "bestFor": "Phone conversations in Hindi, Tamil and mixed Hindi-English",
+      "limitations": "Quality varies by language and by the speech model you pick",
+      "implementationNote": "Listen to 30 test calls in each language before a wide launch"
+    },
+    {
+      "slug": "india-business-operations",
+      "fitScore": 80,
+      "bestFor": "Order confirmation, applicant screening and payment reminder calls",
+      "limitations": "Does not replace your customer records or handle calling-rule compliance for you",
+      "implementationNote": "Start with one short call type and pass unclear calls to a person"
+    },
+    {
+      "slug": "phone-answering",
+      "fitScore": 74,
+      "bestFor": "Answering routine calls for Indian customers at any hour",
+      "limitations": "Outbound calling is its stronger side",
+      "implementationNote": "Set a clear route to a human and test it from a poor mobile line"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "handoff",
+  "name": "Handoff",
+  "vendor": "Handoff",
+  "websiteUrl": "https://www.handoff.ai/",
+  "slice": "construction",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Builds priced estimates for US home builders and remodellers from a voice note, room scan, file or house plans.",
+  "longDescription": "Handoff is an estimating and job management app for residential contractors. You describe the work by voice or text, scan a room with an iPhone or iPad LiDAR sensor, or upload files, and it produces a line-item estimate with local material and labour costs. It then turns that into a proposal, change order, invoice and schedule. The top plan measures full house plans up to 7,000 square feet, usually in under two hours, and sends the quantities into the estimate. Remodellers, home builders and small trade firms use it to quote on the day they walk the job. The owner still needs to check scope and their own rates.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It prices work from a localised US construction cost database and has its own residential takeoff model. In the vendor's published test that model scored 81.6, against 61.4 for the best general model on the same plans.",
+    "assistantInstead": "If you know your prices and just need a tidy quote letter for a small job, an assistant can write it from your notes."
+  },
+  "bestFor": "US remodellers and small home builders who lose evenings to quoting and want a priced estimate the same day.",
+  "notFor": "Commercial contractors, or builders outside the US whose labour and material prices are not in the database.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "construction-and-engineering",
+    "local-services"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "The published cost database covers US locations, so estimates elsewhere would need your own price catalogue."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 149,
+  "pricingNote": "Flex is $149 a month, or $119 billed annually, with 50 AI credits. Pro is $299 or $239. Scale, which includes plan takeoffs, is $899 or $719. 7-day trial. Checked 2026-12-19.",
+  "integrations": [
+    "Claude",
+    "ChatGPT",
+    "iPhone and iPad LiDAR"
+  ],
+  "alternatives": [
+    "Buildxact",
+    "Togal.AI",
+    "Houzz Pro"
+  ],
+  "useCases": [
+    {
+      "slug": "construction-takeoff",
+      "fitScore": 86,
+      "bestFor": "Pricing kitchens, bathrooms, extensions and new houses in the US.",
+      "limitations": "Plan takeoffs need the most expensive plan and stop at 7,000 square feet.",
+      "implementationNote": "Load your own price catalogue first, then compare three past jobs with what it produces."
+    },
+    {
+      "slug": "job-quoting-and-dispatch",
+      "fitScore": 78,
+      "bestFor": "Sending a professional quote from a site visit on the same day.",
+      "limitations": "It is built round building projects, not short service calls with technician dispatch.",
+      "implementationNote": "Start with the voice-to-estimate flow on one common job type."
+    }
+  ],
+  "evidence": "Its November 2026 benchmark covers 10 house plan sets and 2,009 answer-key items with public scoring code; the vendor ran it, and human estimators still measured the items they found more precisely.",
+  "sources": [
+    "https://www.handoff.ai/",
+    "https://www.handoff.ai/pricing",
+    "https://www.handoff.ai/takeoff-benchmark",
+    "https://www.handoff.ai/construction-costs"
+  ],
+  "checkedAt": "2026-12-19"
+}

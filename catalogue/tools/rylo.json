@@ -1,0 +1,61 @@
+{
+  "slug": "rylo",
+  "name": "Rylo",
+  "vendor": "Rylo (formerly Nagish)",
+  "websiteUrl": "https://rylo.com",
+  "slice": "accessibility",
+  "categorySlug": "accessibility",
+  "shortDescription": "Captions phone calls and speaks typed replies for deaf, hard-of-hearing and non-speaking US callers.",
+  "longDescription": "Rylo, called Nagish until 2026, is a phone app for people who cannot hear or speak comfortably on a call. The other person's words appear as text, and the user answers by voice or by typing, in which case the app speaks the typed words aloud. Users may keep their own number or take a new one, and transcripts are stored on the device. It also captions conversations in the room, handles more than 50 languages, and pairs with hearing aids and cochlear implants. There is no human relay operator at any point. Eligible US residents pay nothing because a federal relay fund pays the provider.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "regulated"
+    ],
+    "why": "It carries a real two-way phone call, turning speech into text and typing into speech. In June 2026 the FCC gave it full five-year certification for both captioned calls and text relay on a fully automated basis.",
+    "assistantInstead": "For reading what someone says in the same room now and then, a free phone transcription feature or assistant voice mode may do."
+  },
+  "bestFor": "US residents with hearing loss or a speech disability who want to type or talk on calls without an operator listening.",
+  "notFor": "People outside the United States, and callers who need a trained human captioner for hard-to-hear conversations.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "The free federally funded service is for eligible people in the United States."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free to eligible US residents with hearing loss or a speech disability, paid for by a federal fund. Checked 19 December 2026.",
+  "integrations": [
+    "iOS",
+    "Android",
+    "Hearing aids",
+    "Cochlear implants"
+  ],
+  "alternatives": [
+    "InnoCaption",
+    "Rogervoice"
+  ],
+  "useCases": [
+    {
+      "slug": "hearing-and-speech-assistance",
+      "fitScore": 92,
+      "bestFor": "Two-way phone calls by text, voice or a mix of both",
+      "limitations": "US only, and no human captioner to switch to",
+      "implementationNote": "Keep the existing number through call forwarding, then test with a friend and a bank line"
+    }
+  ],
+  "evidence": "The FCC granted full certification to the company, then named Nagish, on 9 June 2026, after two years of conditional operation.",
+  "sources": [
+    "https://rylo.com",
+    "https://docs.fcc.gov/public/attachments/DA-26-566A1.txt"
+  ],
+  "checkedAt": "2026-12-19"
+}

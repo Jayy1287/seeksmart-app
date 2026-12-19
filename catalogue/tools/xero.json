@@ -1,0 +1,77 @@
+{
+  "slug": "xero",
+  "name": "Xero",
+  "vendor": "Xero",
+  "websiteUrl": "https://www.xero.com",
+  "slice": "bookkeeping-and-payables",
+  "categorySlug": "finance",
+  "shortDescription": "Cloud accounting for small firms whose assistant reconciles the bank lines it is confident about.",
+  "longDescription": "Xero is small-business accounting software used across New Zealand, Australia, the UK and the US. Bank lines arrive daily and its JAX assistant reconciles the ones it is confident about, leaving the rest with a suggestion for a person. Invoicing, bills, receipt capture, short-term cash flow and reporting sit on the same ledger, and more than 1,000 apps connect to it. Reconciled items can be filtered for checking, with the reason each match was made. Owners and their accountants work in the same file, and the accountant should review automatic matches before filing anything.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It reconciles live bank lines in the ledger using each organisation's own history, and leaves doubtful ones for a person. An assistant can compare two spreadsheets but cannot keep the books matched every day.",
+    "assistantInstead": "For a one-off match between a bank export and an invoice list, upload both to an assistant and check the result."
+  },
+  "bestFor": "Small firms and their accountants, especially in the UK, Australia and New Zealand.",
+  "notFor": "New businesses expecting full automation at once, since matching improves only with history, or larger multi-entity groups.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Tax filing, payroll and plan prices vary by country."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 27,
+  "pricingNote": "US plans: Early $27, Growing $59 and Established $97 a month before introductory offers. Early is limited to 20 invoices and 5 bills. Automatic reconciliation and payment chasing come in AI Automate, included in higher plans and otherwise a $5 add-on. Checked 19 December 2026.",
+  "integrations": [
+    "Gusto",
+    "Dext",
+    "Chaser",
+    "Ramp"
+  ],
+  "alternatives": [
+    "QuickBooks Online",
+    "Digits",
+    "Zoho Books"
+  ],
+  "useCases": [
+    {
+      "slug": "bookkeeping",
+      "fitScore": 90,
+      "bestFor": "Keeping bank reconciliation current in small firms that share books with an accountant.",
+      "limitations": "Xero says it reconciles a little over 60% of the lines it sees, so a person still handles the rest and samples the matches.",
+      "implementationNote": "Switch automatic reconciliation on for one established account, then check every match for the first month."
+    },
+    {
+      "slug": "accounts-receivable",
+      "fitScore": 73,
+      "bestFor": "Online invoices, payment links and planned follow-ups for straightforward customers.",
+      "limitations": "No credit control worklist or payment risk scoring; firms with many late payers add a tool such as Chaser.",
+      "implementationNote": "Set reminder timings by customer type and exclude sensitive accounts."
+    },
+    {
+      "slug": "cash-flow-forecasting",
+      "fitScore": 67,
+      "bestFor": "A quick 60 or 180 day view built from bills and invoices already in the ledger.",
+      "limitations": "It works from recorded items, so seasonal swings and unsigned work are missed.",
+      "implementationNote": "Enter due dates accurately and add expected payroll and tax before relying on the chart."
+    }
+  ],
+  "evidence": "NerdWallet rates it 5.0. Xero itself publishes a measured figure: over 60% of bank lines reconciled automatically at about 96% accuracy.",
+  "sources": [
+    "https://www.xero.com/us/pricing-plans/",
+    "https://www.xero.com/id/campaign/auto-bank-reconciliation/",
+    "https://blog.xero.com/us/product-updates/auto-bank-rec-updates/",
+    "https://www.nerdwallet.com/business/software/reviews/quickbooks-online"
+  ],
+  "checkedAt": "2026-12-19"
+}

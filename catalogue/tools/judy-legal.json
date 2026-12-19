@@ -1,0 +1,76 @@
+{
+  "slug": "judy-legal",
+  "name": "JUDY",
+  "vendor": "judy.legal",
+  "websiteUrl": "https://www.judy.legal",
+  "slice": "region-africa",
+  "categorySlug": "legal",
+  "shortDescription": "Searchable case law and statutes for Ghana, Nigeria and Kenya, with cited AI answers and case summaries.",
+  "longDescription": "JUDY is a legal research library for Ghana, Nigeria and Kenya. It holds more than 48,000 cases and 2,700 statutes, with editor-prepared notes on many judgments. A lawyer can search in the usual way, or ask a question and receive an answer linked to the judgments used. Mobile apps allow cases to be saved for reading offline in court. Subscribers on the Plus plan can connect the library to Claude, ChatGPT and similar assistants, which then search JUDY instead of relying on memory. A qualified lawyer must open the cited judgment, check it is still good law and take responsibility for the advice.",
+  "edge": {
+    "types": [
+      "proprietary-data"
+    ],
+    "why": "It supplies a maintained collection of Ghanaian, Nigerian and Kenyan judgments that general assistants often lack, with a link to the full case so each point can be checked.",
+    "assistantInstead": "For a plain-language explanation of a legal idea, or a first draft that cites no cases, a general assistant is enough."
+  },
+  "bestFor": "Lawyers, in-house teams, judges and law students researching the law of Ghana, Nigeria or Kenya.",
+  "notFor": "Members of the public seeking legal advice, or work under francophone or South African law.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services",
+    "public-sector",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "sub-saharan-africa"
+    ],
+    "note": "Legal content covers Ghana, Nigeria and Kenya only."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Plans include one country, with others added for a fee; figures did not display on 2026-12-19. Free trial through sales.",
+  "integrations": [
+    "Claude",
+    "ChatGPT",
+    "Notion",
+    "iOS",
+    "Android",
+    "MCP"
+  ],
+  "alternatives": [
+    "LawPavilion",
+    "LexisNexis",
+    "vLex"
+  ],
+  "useCases": [
+    {
+      "slug": "legal-research",
+      "fitScore": 80,
+      "bestFor": "Finding and checking Ghanaian, Nigerian or Kenyan authority for an opinion or court case.",
+      "limitations": "Three countries only, with Ghana the original strength, so confirm depth in your practice area.",
+      "implementationNote": "Test it with ten questions you have already researched and look for missed leading cases."
+    },
+    {
+      "slug": "africa-business-operations",
+      "fitScore": 67,
+      "bestFor": "In-house teams trading between Ghana, Nigeria and Kenya that need to compare local rules.",
+      "limitations": "It covers legal sources, not filings, licences or wider business operations.",
+      "implementationNote": "Subscribe to your main country first and add another only when work requires it."
+    }
+  ],
+  "evidence": "Its public documentation shows cited answers from real Ghanaian Supreme Court cases, and the site states a collection of 48,000+ cases and 2,700+ statutes.",
+  "sources": [
+    "https://judy.legal/",
+    "https://www.judy.legal/mcp",
+    "https://www.judy.legal/pricing"
+  ],
+  "checkedAt": "2026-12-19"
+}

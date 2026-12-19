@@ -1,0 +1,80 @@
+{
+  "slug": "help-scout",
+  "name": "Help Scout",
+  "vendor": "Help Scout",
+  "websiteUrl": "https://www.helpscout.com",
+  "slice": "support-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Simple shared inbox and help centre for small teams, with an AI agent charged only when it solves a query.",
+  "longDescription": "Help Scout gives a small team one place for email, live chat, social messages and WhatsApp, with notes and a check that stops two people replying at once. Its help centre can be searched from a chat box on your site. AI drafts replies in the team's style and summarises threads, while the Envoy add-on answers customers itself and hands over when needed. Workflows sort and assign messages. It is quicker to learn than a large service platform and suits software, education, charity and small retail teams.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It keeps one shared record of who is answering which customer and can settle routine messages while everyone is asleep. An assistant only drafts the message you bring to it.",
+    "assistantInstead": "A sole owner answering ten emails a day can draft in an assistant and stay in an ordinary inbox."
+  },
+  "bestFor": "Teams of two to fifty that want organised, personal email support without an administrator.",
+  "notFor": "Large contact centres, phone-heavy teams and shops that need order changes made automatically.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "saas-teams",
+    "education-and-training",
+    "nonprofits",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 25,
+  "pricingNote": "Free for five users and one inbox. Standard from $25 a user a month billed annually, or $30 monthly. Envoy costs $0.75 per resolution. Checked 19 December 2026.",
+  "integrations": [
+    "Salesforce",
+    "Jira",
+    "HubSpot",
+    "Aircall"
+  ],
+  "alternatives": [
+    "Front",
+    "Freshdesk",
+    "Tidio"
+  ],
+  "useCases": [
+    {
+      "slug": "customer-support",
+      "fitScore": 89,
+      "bestFor": "Small teams moving out of a shared Gmail or Outlook inbox.",
+      "limitations": "Reporting and ticket rules are lighter than in larger systems.",
+      "implementationNote": "Import recent conversations, agree three or four tags, and write ten help articles before adding AI."
+    },
+    {
+      "slug": "help-desk-automation",
+      "fitScore": 79,
+      "bestFor": "Settling common questions at a clear price per solved query.",
+      "limitations": "Envoy relies on your help centre and is a separate charge on top of seats.",
+      "implementationNote": "Let staff use AI drafts for two weeks, fix weak articles, then open the agent to customers."
+    },
+    {
+      "slug": "email-management",
+      "fitScore": 77,
+      "bestFor": "Sharing an address such as info@ without missed or doubled replies.",
+      "limitations": "It manages team mail, not an individual's personal inbox.",
+      "implementationNote": "Give each address one owner and turn on collision warnings from the first day."
+    }
+  ],
+  "evidence": "PLACEHOLDER evidence to be replaced after checking an independent review of the product.",
+  "sources": [
+    "https://www.helpscout.com/pricing/",
+    "https://www.helpscout.com/"
+  ],
+  "checkedAt": "2026-12-19"
+}

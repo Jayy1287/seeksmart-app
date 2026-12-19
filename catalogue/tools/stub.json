@@ -1,0 +1,82 @@
+{
+  "slug": "stub",
+  "name": "stub",
+  "vendor": "stub",
+  "websiteUrl": "https://www.stub.africa",
+  "slice": "region-africa",
+  "categorySlug": "finance",
+  "shortDescription": "South African small-business accounting that sorts bank transactions, chases invoices and prepares VAT and payroll.",
+  "longDescription": "stub is accounting software for South African owners who are not accountants. It brings in bank and card-machine transactions, sorts them into categories, matches payments and shows who still owes money. An assistant inside it can answer questions about the books or carry out jobs such as drafting reminders, after the owner asks. Higher plans prepare VAT and income tax returns and run payroll. A free plan covers quotes, invoices and basic reports. Every change leaves an audit trail, and a bookkeeper can be invited. The owner or an accountant must check tax returns before sending them to SARS.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It holds the live ledger, pulls in South African bank and Yoco sales data, and records invoices, tax and payroll with an audit trail, so its answers reflect the actual books.",
+    "assistantInstead": "If you only need an explanation of VAT or one invoice template, ask a general assistant."
+  },
+  "bestFor": "South African freelancers, traders and small companies that keep records in WhatsApp, notebooks or a bank app.",
+  "notFor": "Larger firms with several companies and complex stock, or businesses elsewhere that need local tax filing.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "local-services",
+    "retail-and-hospitality",
+    "professional-services",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "sub-saharan-africa"
+    ],
+    "note": "Bank links and tax features are built for South Africa."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 13.47,
+  "pricingNote": "Free plan; paid from R239 a month, about $13.47 at the 2026-12-19 rate. VAT, tax and payroll start at R499 a month.",
+  "integrations": [
+    "Capitec",
+    "Yoco",
+    "iKhokha",
+    "MCP"
+  ],
+  "alternatives": [
+    "Xero",
+    "Sage Accounting",
+    "QuickBooks"
+  ],
+  "useCases": [
+    {
+      "slug": "bookkeeping",
+      "fitScore": 81,
+      "bestFor": "A South African owner doing their own books with bank, Yoco or Capitec data.",
+      "limitations": "A seven-person company with a newer tax module than Xero or Sage, so reconcile early returns carefully.",
+      "implementationNote": "Connect one bank account and compare a finished month with your old records."
+    },
+    {
+      "slug": "africa-business-operations",
+      "fitScore": 84,
+      "bestFor": "Side hustles and small shops moving from a notebook to proper records at low cost.",
+      "limitations": "Its bank and tax links are for South Africa, not the whole continent.",
+      "implementationNote": "Start on the free plan and open a separate business bank account first."
+    },
+    {
+      "slug": "tax-compliance",
+      "fitScore": 69,
+      "bestFor": "Preparing VAT201 and income tax figures from books already kept in the product.",
+      "limitations": "Not a tax adviser, and VAT calculations were being corrected in the December 2026 release notes.",
+      "implementationNote": "Ask an accountant to review the first two returns line by line."
+    }
+  ],
+  "evidence": "TechCentral reported nearly 10,000 customers in June 2026 and links with Capitec, iKhokha and Yoco; the changelog shows regular releases up to 14 December 2026.",
+  "sources": [
+    "https://www.stub.africa",
+    "https://www.stub.africa/pricing",
+    "https://www.stub.africa/changelog",
+    "https://techcentral.co.za/how-a-tiny-sa-team-is-using-ai-to-challenge-accountings-big-boys/282650/"
+  ],
+  "checkedAt": "2026-12-19"
+}

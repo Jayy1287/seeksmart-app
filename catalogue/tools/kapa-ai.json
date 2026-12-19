@@ -1,0 +1,79 @@
+{
+  "slug": "kapa-ai",
+  "name": "Kapa",
+  "vendor": "Kapa",
+  "websiteUrl": "https://www.kapa.ai",
+  "slice": "support-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Support agent for technical products that answers developer and engineer questions from docs, code and past tickets.",
+  "longDescription": "Kapa answers hard product questions for software, hardware and developer-tool companies. It keeps a synchronised index of documentation, GitHub, websites and, on higher plans, private sources and past tickets. Customers can use it on a docs site, inside the product, on a support form, in chat communities or from their own coding assistant. Answers cite their source, and reports show which questions the documentation fails to cover. Support engineers use the same knowledge to investigate tickets that need device logs or code.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It keeps your private tickets, code and changing documentation in step and serves cited answers to thousands of users, then reports what the docs miss. An assistant relies on public pages that may be out of date.",
+    "assistantInstead": "If your documentation is small and public, point customers to an assistant, or paste the relevant page in yourself."
+  },
+  "bestFor": "Software, API, electronics and developer-tool firms whose support questions need real technical reading.",
+  "notFor": "Shops and service firms with simple questions, or teams whose documentation is thin or wrong.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "technology-and-cybersecurity",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Starter has a 14-day free trial; Growth and Enterprise prices need a quote and no figures are published. Checked 19 December 2026.",
+  "integrations": [
+    "GitHub",
+    "Claude",
+    "Cursor"
+  ],
+  "alternatives": [
+    "Intercom Fin",
+    "Pylon"
+  ],
+  "useCases": [
+    {
+      "slug": "help-desk-automation",
+      "fitScore": 87,
+      "bestFor": "Answering installation, integration and troubleshooting questions before a ticket is opened.",
+      "limitations": "It explains and investigates more than it changes accounts, orders or payments.",
+      "implementationNote": "Put it on the docs site first and use the unanswered-question report as a writing list."
+    },
+    {
+      "slug": "ai-customer-service-agents",
+      "fitScore": 80,
+      "bestFor": "Technical customers who will reject a vague chatbot answer and want a source.",
+      "limitations": "Poor choice for general consumer service, calls or complaints.",
+      "implementationNote": "Have two support engineers grade fifty old questions before it faces customers."
+    },
+    {
+      "slug": "internal-knowledge-search",
+      "fitScore": 71,
+      "bestFor": "Helping support engineers find the answer across code, docs and old tickets.",
+      "limitations": "It covers product knowledge, not company-wide files and policies.",
+      "implementationNote": "Separate public and private sources so internal notes never reach customers."
+    }
+  ],
+  "evidence": "Named customers on its site include Logitech, Raspberry Pi, Silicon Labs and ClickHouse; Tailscale reports deflection on complex tickets rising from 33% to 55%.",
+  "sources": [
+    "https://www.kapa.ai/",
+    "https://www.kapa.ai/pricing"
+  ],
+  "checkedAt": "2026-12-19"
+}

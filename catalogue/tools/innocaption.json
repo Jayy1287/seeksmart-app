@@ -1,0 +1,62 @@
+{
+  "slug": "innocaption",
+  "name": "InnoCaption",
+  "vendor": "InnoCaption",
+  "websiteUrl": "https://www.innocaption.com/",
+  "slice": "accessibility",
+  "categorySlug": "accessibility",
+  "shortDescription": "Phone call captions for US users who can switch between automatic captions and a live stenographer.",
+  "longDescription": "InnoCaption shows the words of a phone call as text on a mobile phone for people with hearing loss. Its main distinction is choice: before or during a call the user can move from automatic speech recognition to a trained stenographer, who is available at any hour. Calls to an existing mobile number can be forwarded into the app, voicemails are transcribed, and transcripts can be saved or emailed. People who prefer not to speak can type, use stored phrases, or have a few words expanded into a full sentence that is then spoken. The service costs eligible US users nothing.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "regulated",
+      "real-world-input"
+    ],
+    "why": "A trained human captioner can take over in the middle of a live call when automatic captions struggle with an accent or a bad line. The FCC certifies the service, so its cost to eligible users is covered.",
+    "assistantInstead": "If you have a saved voicemail or recording rather than a live call, a general transcription tool or assistant can type it out."
+  },
+  "bestFor": "US residents with hearing loss who make medical, legal or banking calls where a wrong word matters.",
+  "notFor": "People outside the United States, or anyone who does not want another person able to hear the call in stenographer mode.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Offered to eligible people with hearing loss or speech disabilities in the United States."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free to eligible US users through the federal relay fund. Checked 19 December 2026.",
+  "integrations": [
+    "iOS",
+    "Android",
+    "Web"
+  ],
+  "alternatives": [
+    "Rylo",
+    "Rogervoice"
+  ],
+  "useCases": [
+    {
+      "slug": "hearing-and-speech-assistance",
+      "fitScore": 90,
+      "bestFor": "Important calls where automatic captions are not good enough",
+      "limitations": "US only; stenographer mode means a person hears the call",
+      "implementationNote": "Set up number forwarding and learn how to switch caption mode before an important call"
+    }
+  ],
+  "evidence": "The FCC lists the service as fully certified from December 2022 to December 2027, and hearing-sector press covered its March 2026 typing features.",
+  "sources": [
+    "https://www.innocaption.com/",
+    "https://hearinghealthmatters.org/hearing-technologies/2026/innocaption-ai-text-speech/",
+    "https://www.fcc.gov/document/fcc-certifies-innocaption-provide-ip-cts"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "autodesk-fusion",
+  "name": "Autodesk Fusion",
+  "vendor": "Autodesk",
+  "websiteUrl": "https://www.autodesk.com/products/fusion-360/",
+  "slice": "engineering-and-cad",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "CAD, machining and circuit board software with generative design that grows light parts from loads and limits.",
+  "longDescription": "Fusion combines part design, simulation, machining and circuit board work in one program. Its generative design feature works backwards from the job: you mark where the part bolts on, which areas must stay clear, the loads, the materials and how it will be made. The software then returns several shapes that meet those limits, ready to refine and test. NASA's Goddard centre uses the method for instrument mounts and brackets, which are then checked with its normal stress analysis and milled by outside suppliers. Small manufacturers, product designers and students use the wider program every day. Generative design needs a higher paid tier than basic Fusion.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It solves for shape under real loads, materials and manufacturing limits and returns solid geometry that can be analysed and machined. A chat assistant can suggest ribs and cut-outs but cannot compute a load-bearing shape.",
+    "assistantInstead": "An assistant is enough to explain how to set up a study, pick a material or estimate a simple beam by hand."
+  },
+  "bestFor": "Small and mid-size engineering teams that need lighter brackets, mounts or fixtures and also want CAD and machining in one place.",
+  "notFor": "Parts where weight does not matter, or hobby users: the free personal licence leaves out generative design and simulation.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "construction-and-engineering",
+    "automotive-and-mobility"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 85,
+  "pricingNote": "Base Fusion is $85 a month or $680 a year. Generative design costs more: search listings show Fusion for Design near $2,190 a year. Plans change on 28 January 2027. Vendor site could not be read. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "nTop",
+    "PTC Creo",
+    "Altair Inspire"
+  ],
+  "useCases": [
+    {
+      "slug": "generative-design",
+      "fitScore": 90,
+      "bestFor": "Finding a lighter shape for a bracket or mount when the loads and fixing points are known.",
+      "limitations": "Organic shapes can be costly to make, and the algorithm sometimes leaves sections too thin.",
+      "implementationNote": "Start with one heavy bracket, set the manufacturing method you really have, and run a separate stress check on the result."
+    },
+    {
+      "slug": "engineering-simulation",
+      "fitScore": 70,
+      "bestFor": "Basic stress and thermal checks during design without buying a separate analysis package.",
+      "limitations": "Not a replacement for a specialist solver on fluid flow, crash or certification work.",
+      "implementationNote": "Compare one study with a hand calculation or a physical test before you rely on the numbers."
+    }
+  ],
+  "evidence": "NASA reports Goddard parts made this way save up to two-thirds of the weight of traditional components and are used in several missions. Its engineer also says the results need a human eye.",
+  "sources": [
+    "https://www.nasa.gov/science-research/nasa-turns-to-ai-to-design-mission-hardware/",
+    "https://vagon.io/blog/fusion-360-pricing"
+  ],
+  "checkedAt": "2026-12-19"
+}

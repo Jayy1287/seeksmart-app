@@ -1,0 +1,64 @@
+{
+  "slug": "eleven-music",
+  "name": "Eleven Music",
+  "vendor": "ElevenLabs",
+  "websiteUrl": "https://elevenlabs.io/music",
+  "slice": "music",
+  "categorySlug": "audio",
+  "shortDescription": "Generates songs and instrumentals for commercial projects, with rights set out plan by plan.",
+  "longDescription": "Eleven Music creates songs or instrumental tracks from a description, in many styles and languages, and can rework a chosen section or follow a reference track. It sits inside the ElevenLabs audio platform, next to voices and sound effects, and is also offered through an API for apps. The company has licensing deals with Believe, Merlin and the publisher Kobalt. What sets it apart for business use is a published table showing which uses each plan allows. Starter, Creator and Pro are for individuals only, and firms start at Scale. Self-serve plans exclude film, television, radio and larger games, and have monthly download limits in minutes. Larger companies need an enterprise agreement. You still have to check each track before publishing it.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It produces full vocal and instrumental recordings from a dedicated music model, with a written table of permitted uses for each plan. An assistant cannot generate the recording or grant a music licence.",
+    "assistantInstead": "An assistant is enough for writing a jingle's words, a music brief or a list of reference styles."
+  },
+  "bestFor": "Small businesses, agencies and app makers that want online advert or video music with clear written usage terms.",
+  "notFor": "Film, television and radio on a self-serve plan, companies of 50 or more staff without a contract, or building a stock music library.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "consulting-and-agencies",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 6,
+  "pricingNote": "Free plan has no music downloads. Starter is $6 a month with 30 minutes of downloads; Creator is $22 with 250 minutes and allows streaming release. These are for individuals; firms start at Scale, $299. Enterprise by quote. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Suno",
+    "Stable Audio",
+    "Soundraw"
+  ],
+  "useCases": [
+    {
+      "slug": "music-generation",
+      "fitScore": 87,
+      "bestFor": "Music for online adverts, branded video and apps where someone will ask about usage rights.",
+      "limitations": "Film, TV, radio and larger games need an enterprise deal, and you may not prompt with artist or song names.",
+      "implementationNote": "Match your company size and planned use to the rights table in the music terms before choosing a plan."
+    }
+  ],
+  "evidence": "Decrypt reported the second version of the model in 2026 and its licensing deals with Believe, Kobalt and Merlin. The vendor publishes plan-by-plan music rights, last updated 9 October 2026.",
+  "sources": [
+    "https://elevenlabs.io/music",
+    "https://elevenlabs.io/pricing",
+    "https://elevenlabs.io/music-terms",
+    "https://decrypt.co/369237/elevenlabs-stability-ai-new-music-models-suno"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "intron-sahara",
+  "name": "Intron Sahara",
+  "vendor": "Intron",
+  "websiteUrl": "https://www.intron.io",
+  "slice": "region-africa",
+  "categorySlug": "localization",
+  "shortDescription": "Speech recognition and voice agents for African languages, accents and mixed-language speech in clinics, courts and call centres.",
+  "longDescription": "Sahara turns African speech into text and speaks back, including conversations that move between a local language and English. Version 2.5 handles 12 bilingual pairs, such as Hausa with English and Zulu with English, plus Kinyarwanda, English and French together. Hospitals use it to draft clinical notes from a consultation, courts use it to record proceedings, and lenders use its voice agents to phone customers. Teams buy it as a ready-made product for their sector or as speech models to build on. The output is a transcript, a structured note or a completed call that a person then checks.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "Its speech models were trained on recordings from more than 53,000 African speakers, so they follow accents and mid-sentence language switching that general speech systems often drop or mistake for errors.",
+    "assistantInstead": "If your recordings are in clear English or French with one speaker, the voice and file tools in a general assistant will usually be good enough."
+  },
+  "bestFor": "Hospitals, courts, lenders and contact centres that work in African languages or strong regional accents every day.",
+  "notFor": "Anyone who needs a verbatim record without checking it, or a single person wanting a cheap app with a published price.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "legal-services",
+    "banking-and-payments",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "sub-saharan-africa"
+    ],
+    "note": "Models and sales effort are aimed at African languages, accents and institutions."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public prices found on 2026-12-19; sales are through a demo and quote.",
+  "integrations": [],
+  "alternatives": [
+    "Addis AI",
+    "Lelapa Vulavula",
+    "Sunbird AI"
+  ],
+  "useCases": [
+    {
+      "slug": "african-language-ai",
+      "fitScore": 91,
+      "bestFor": "Transcribing and answering calls or consultations where people mix English with Hausa, Swahili, Yoruba, Zulu and others.",
+      "limitations": "Published average word error rate is still 34.3% across 12 tested languages, so important transcripts need a human check.",
+      "implementationNote": "Collect 50 real recordings in your own languages and score them before agreeing a contract."
+    },
+    {
+      "slug": "clinical-documentation",
+      "fitScore": 80,
+      "bestFor": "Clinics in Kenya, Nigeria or South Africa that want draft notes from accented or Swahili-English consultations.",
+      "limitations": "The doctor must review every note, and the vendor evidence for time saved is stronger than the independent evidence.",
+      "implementationNote": "Start with one outpatient department and compare corrected notes with handwritten ones for two weeks."
+    },
+    {
+      "slug": "speech-and-vision-apis",
+      "fitScore": 76,
+      "bestFor": "Product teams adding African speech input to an app or phone line that their own developers maintain.",
+      "limitations": "Pricing and service limits are not published, which makes early budgeting slower than with self-serve speech providers.",
+      "implementationNote": "Ask for trial access and test noisy mobile phone audio, not studio clips."
+    }
+  ],
+  "evidence": "ITWeb Africa reported in August 2026 that nine Ogun State courts and more than 40 enterprise customers use it, and that tests for the Gates Foundation and CLEAR Global put it ahead in five of seven Nigerian languages.",
+  "sources": [
+    "https://www.intron.io",
+    "https://itweb.africa/article/intron-launches-african-speech-model/JBwEr7n3WzlM6Db2"
+  ],
+  "checkedAt": "2026-12-19"
+}

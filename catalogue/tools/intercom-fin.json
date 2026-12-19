@@ -1,0 +1,85 @@
+{
+  "slug": "intercom-fin",
+  "name": "Fin",
+  "vendor": "Intercom",
+  "websiteUrl": "https://fin.ai",
+  "slice": "support-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Customer service agent that answers and acts on queries by chat, email, phone and social, inside your help desk.",
+  "longDescription": "Fin answers customers from your help articles, policies and account data, then carries out steps such as checking an order or changing a subscription when you allow it. It runs inside Intercom or on top of Zendesk, Salesforce, Freshdesk and others, so human staff keep their current queue. Managers test it against past questions, read its answers and fix gaps in the knowledge behind them. Anything it cannot settle goes to a person with the conversation attached. Software, online retail, gaming and financial firms with steady message volume are typical users.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It runs on Intercom's own service models, reads live customer records, takes permitted actions and hands over inside the help desk. A chat assistant cannot sit in your support queue and answer thousands of customers unattended.",
+    "assistantInstead": "If you get a few dozen messages a week, paste each one into an assistant with your policy and edit the reply yourself."
+  },
+  "bestFor": "Teams with a decent help centre that want to start in days without replacing their help desk.",
+  "notFor": "Very low volume, or firms whose answers live in staff heads; per-outcome fees also climb quickly at high volume.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "ecommerce",
+    "finance-and-accounting",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "$0.99 per outcome and $1.99 per voice outcome, with at most one charge per conversation. Intercom's own help desk adds from $19 a seat a month. Checked 19 December 2026.",
+  "integrations": [
+    "Intercom",
+    "Zendesk",
+    "Salesforce",
+    "Freshdesk",
+    "HubSpot",
+    "Slack"
+  ],
+  "alternatives": [
+    "Zendesk AI",
+    "Decagon",
+    "Gradient Labs"
+  ],
+  "useCases": [
+    {
+      "slug": "ai-customer-service-agents",
+      "fitScore": 93,
+      "bestFor": "Resolving common and account-specific queries while keeping an existing help desk.",
+      "limitations": "Quality follows the help content, and a customer who leaves without asking again can count as a paid outcome.",
+      "implementationNote": "Run it on one topic first, set a spending limit, and read a sample of conversations it marked as resolved."
+    },
+    {
+      "slug": "help-desk-automation",
+      "fitScore": 87,
+      "bestFor": "Removing repeated questions from a busy queue and passing the rest on with context.",
+      "limitations": "Deeper ticket rules and reporting still depend on whichever help desk sits underneath.",
+      "implementationNote": "List your twenty most frequent questions and correct those articles before turning it on."
+    },
+    {
+      "slug": "customer-support",
+      "fitScore": 84,
+      "bestFor": "Giving human staff fewer, harder conversations with the history already gathered.",
+      "limitations": "Teams outside Intercom manage the agent and their inbox in two separate places.",
+      "implementationNote": "Agree which topics always go to a person, such as complaints, refunds over a limit and legal threats."
+    }
+  ],
+  "evidence": "Stripe, which runs its billing, reports more than one million conversations resolved each week; the vendor's claim of 76% average resolution is not independently audited.",
+  "sources": [
+    "https://fin.ai/pricing",
+    "https://fin.ai/",
+    "https://stripe.com/customers/fin-ai"
+  ],
+  "checkedAt": "2026-12-19"
+}

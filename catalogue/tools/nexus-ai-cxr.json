@@ -1,0 +1,77 @@
+{
+  "slug": "nexus-ai-cxr",
+  "name": "Nexus AI CXR",
+  "vendor": "Nexus Intelligence",
+  "websiteUrl": "https://nexus-health.ai",
+  "slice": "region-africa",
+  "categorySlug": "healthcare",
+  "shortDescription": "CE-certified chest X-ray screening for tuberculosis and abnormal lungs that can run offline in clinics and mines.",
+  "longDescription": "Nexus AI CXR reads a chest X-ray in under a minute and marks areas that do not look like a normal lung, with a separate score for signs of tuberculosis. It runs two models side by side, accepts ordinary X-ray files and can work in the cloud or on a local computer with no internet. Mobile screening teams, public clinics and mining health services use it to decide who needs a sputum test or specialist review first. Coloured maps show the clinician what drew attention. A trained clinician must interpret every image and confirm TB with a laboratory test.",
+  "edge": {
+    "types": [
+      "regulated",
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It is a CE MDR Class IIb medical device built on Google's chest X-ray model and works offline beside a portable X-ray unit; a general assistant is not cleared to screen patients.",
+    "assistantInstead": "An assistant can explain terms in a finished report, but must not be used to read the X-ray."
+  },
+  "bestFor": "TB programmes, rural hospitals and occupational health teams screening many chests with few radiologists.",
+  "notFor": "Patients seeking their own diagnosis, or departments wanting one tool for CT, MRI and every kind of X-ray.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "public-sector",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "sub-saharan-africa",
+      "europe",
+      "southeast-asia"
+    ],
+    "note": "CE marked; used mainly in Africa. Confirm local medical-device approval. US clearance was still being pursued."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; the vendor also lists availability through the PFSCM Wambo procurement route. Checked 2026-12-19.",
+  "integrations": [
+    "DICOM",
+    "JPEG",
+    "PNG",
+    "CloudX"
+  ],
+  "alternatives": [
+    "Qure.ai qXR",
+    "Delft Imaging CAD4TB",
+    "Lunit INSIGHT CXR"
+  ],
+  "useCases": [
+    {
+      "slug": "medical-imaging-analysis",
+      "fitScore": 82,
+      "bestFor": "Finding likely TB and abnormal lungs in mobile or mine screening with poor internet.",
+      "limitations": "Chest X-rays only, and naming specific conditions was still a beta feature outside the certified product.",
+      "implementationNote": "Set the TB score threshold with local clinicians and audit missed cases monthly."
+    },
+    {
+      "slug": "africa-business-operations",
+      "fitScore": 79,
+      "bestFor": "Clinics, mines and health programmes that cannot get a radiologist to read every film quickly.",
+      "limitations": "Needs X-ray equipment, confirmatory tests and a referral route, so software alone changes little.",
+      "implementationNote": "Map who acts on a positive result before the first screening day."
+    }
+  ],
+  "evidence": "Google Research confirms CE MDR Class IIb certification, ISO 13485 and use in about 40 facilities, with more than 25,000 X-rays read.",
+  "sources": [
+    "https://nexus-health.ai/",
+    "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening",
+    "https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/meet-the-pretoria-team-using-ai-to-spot-lung-disease-in-as-little-as-45-seconds/",
+    "https://tech.africa/nexus-ai-lung-disease-screening/"
+  ],
+  "checkedAt": "2026-12-19"
+}

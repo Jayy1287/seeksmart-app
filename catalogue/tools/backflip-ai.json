@@ -1,0 +1,65 @@
+{
+  "slug": "backflip-ai",
+  "name": "Backflip AI",
+  "vendor": "Backflip AI",
+  "websiteUrl": "https://www.backflip.ai/",
+  "slice": "engineering-and-cad",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Rebuilds 3D scans, old drawings or photos of a part as an editable CAD model with a feature tree.",
+  "longDescription": "Backflip takes a mesh from a 3D scanner, an engineering drawing or a few photos of an object and rebuilds it as a parametric CAD model. The output has sketches, constraints and a feature tree, or can be saved as a STEP file, so an engineer can correct a dimension or change a hole. It runs as a web app and as an add-in for Autodesk Fusion. A fast mode handles ordinary shapes and a slower mode spends longer on difficult ones. The company says it works best on parts made by three-axis milling or turning. Maintenance teams use this kind of tool to replace worn parts that have no drawings.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "Its model was trained to rebuild geometry as ordered CAD operations, so a scan of a worn part becomes a model you can edit and machine. Assistants cannot read a dense scan and return a native feature tree.",
+    "assistantInstead": "If the part is a simple block with a few holes, measure it with calipers and ask an assistant to write a short CAD script."
+  },
+  "bestFor": "Maintenance, repair and machining teams that must remake milled or turned parts with no CAD file.",
+  "notFor": "Sheet metal, moulded plastic or sculpted shapes, and safety-critical parts where nobody will check dimensions against the original.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "automotive-and-mobility",
+    "construction-and-engineering"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 20,
+  "pricingNote": "Free plan with limited weekly use. Builder is $20, Pro $40 and Pro Max $200 a month; business plans are separate. Checked 2026-12-19.",
+  "integrations": [
+    "Autodesk Fusion"
+  ],
+  "alternatives": [
+    "Geomagic Design X",
+    "Zoo Design Studio"
+  ],
+  "useCases": [
+    {
+      "slug": "generative-design",
+      "fitScore": 85,
+      "bestFor": "Recreating a broken or discontinued machined part from a scan, photo or paper drawing.",
+      "limitations": "Strongest on three-axis milled and turned parts. Photos need one known dimension to set the scale.",
+      "implementationNote": "Try a part you already have a drawing for and compare every critical dimension before using it on unknown parts."
+    }
+  ],
+  "evidence": "VoxelMatters reported general release in August 2026 and use at a large, unnamed car maker. The claim that digitising a part falls from $1,500 to $10 is the company's.",
+  "sources": [
+    "https://www.backflip.ai/",
+    "https://www.backflip.ai/pricing",
+    "https://www.voxelmatters.com/backflip-ai-launches-cad-copilot-that-turns-3d-scans-into-editable-models/",
+    "https://develop3d.com/cad/backflip-introduces-mesh-to-cad/"
+  ],
+  "checkedAt": "2026-12-19"
+}

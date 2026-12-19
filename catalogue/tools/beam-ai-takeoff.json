@@ -1,0 +1,64 @@
+{
+  "slug": "beam-ai-takeoff",
+  "name": "Beam AI",
+  "vendor": "Attentive.ai",
+  "websiteUrl": "https://www.ibeam.ai/",
+  "slice": "construction",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Done-for-you construction takeoffs: send plans and receive person-checked quantities in 24 to 72 hours.",
+  "longDescription": "Beam AI, made by Attentive.ai, works more like an outsourced estimating desk than a drawing tool. You upload plans and specifications, say which quantities you need, and its software extracts them before a person checks the result. Finished takeoffs come back in 24 to 72 hours, with an Excel estimate in your layout if you want one. HVAC, plumbing, steel, electrical, concrete, landscaping and paving contractors can also run takeoffs themselves. A separate service measures lawns, car parks and pavements from aerial imagery for snow and grounds maintenance bids. Subcontractors, suppliers and general contractors in the US and Canada use it to bid more work without hiring.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It combines trade-specific extraction models with a human quality check, and returns a bid-ready quantity file. Its aerial service also measures real sites from current imagery, which a chat assistant has no access to.",
+    "assistantInstead": "If you bid a few small jobs a year, measuring by hand and using an assistant to tidy the spreadsheet will cost far less."
+  },
+  "bestFor": "Subcontractors and suppliers turning down bids because nobody has time to measure the plans.",
+  "notFor": "Small firms with few bids, or estimators who need same-hour changes on bid day from the checked service.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "construction-and-engineering",
+    "local-services"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "The vendor describes its customers as businesses across the US and Canada."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Annual licences: self-service from $8,000 per trade; done-for-you from $25,000 depending on trade and volume; aerial measurement listed at $10,000 depending on acreage. Checked 2026-12-19.",
+  "integrations": [
+    "Microsoft Excel"
+  ],
+  "alternatives": [
+    "Togal.AI",
+    "Kreo",
+    "STACK"
+  ],
+  "useCases": [
+    {
+      "slug": "construction-takeoff",
+      "fitScore": 87,
+      "bestFor": "Handing off whole takeoffs across many trades and getting checked quantities back.",
+      "limitations": "High annual commitment, and a one to three day turnaround on the checked service.",
+      "implementationNote": "Send a project you have already priced and compare scope as well as quantities before signing a year."
+    }
+  ],
+  "evidence": "Insight Partners led a $30.5 million Series B in November 2025, when the company reported over 1,100 customers; its 99% accuracy figure covers output after human checking and is not independently tested.",
+  "sources": [
+    "https://www.ibeam.ai/",
+    "https://www.ibeam.ai/pricing",
+    "https://www.constructiondive.com/press-release/20251111-attentiveai-secures-305-million-series-b-to-accelerate-ai-innovation-in/",
+    "https://www.handoff.ai/takeoff-benchmark"
+  ],
+  "checkedAt": "2026-12-19"
+}

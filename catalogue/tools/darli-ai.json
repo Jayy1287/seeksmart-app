@@ -1,0 +1,70 @@
+{
+  "slug": "darli-ai",
+  "name": "Darli AI",
+  "vendor": "Farmerline",
+  "websiteUrl": "https://darli.ai",
+  "slice": "region-africa",
+  "categorySlug": "agriculture-and-environment",
+  "shortDescription": "Farm advice by ordinary phone call, chat or crop photo in African languages including Twi, Hausa, Dioula and Bemba.",
+  "longDescription": "Darli AI is the advice service of Ghanaian company Farmerline. A farmer can phone a number and talk, use chat, or send a picture of a crop for a likely diagnosis. The call route matters for people who have a basic handset or do not read comfortably. Languages shown when checked included Twi, Bemba, Dioula, Hausa, Swahili, French and English, with more listed. Agribusinesses and development programmes also use it to reach growers and gather information remotely, beside Farmerline's wider Mergdata platform. A local agronomist should confirm serious disease or pesticide decisions.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "It answers a normal telephone call in languages such as Twi and Dioula, so a farmer with no smartphone, data plan or reading confidence can still get crop advice.",
+    "assistantInstead": "An extension officer with a smartphone and good English can ask a general assistant for background reading instead."
+  },
+  "bestFor": "West African farmers who prefer a phone call, and buyers or NGOs supporting them through the season.",
+  "notFor": "Farm managers needing satellite maps or yield forecasts, and anyone who needs a guaranteed diagnosis.",
+  "audience": [
+    "individual",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "agriculture-and-food",
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Offered widely, but the local-language service is strongest in West Africa."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Farmers can try calls, chat and diagnosis free on the site; programmes for organisations need a quote. Checked 2026-12-19.",
+  "integrations": [
+    "Phone calls",
+    "Mergdata"
+  ],
+  "alternatives": [
+    "FarmerChat",
+    "Plantix",
+    "Viamo AVA"
+  ],
+  "useCases": [
+    {
+      "slug": "africa-business-operations",
+      "fitScore": 80,
+      "bestFor": "Reaching growers in Ghana and neighbours who use basic phones, for a buyer or farm programme.",
+      "limitations": "User numbers come from the company, and independent evidence of better harvests is missing.",
+      "implementationNote": "Trial it with one farmer group and have an agronomist review a sample of answers."
+    },
+    {
+      "slug": "african-language-ai",
+      "fitScore": 70,
+      "bestFor": "Voice advice in Twi, Dioula and Bemba, which few services support.",
+      "limitations": "It is built for farming, so it cannot serve as a general translation or call system.",
+      "implementationNote": "Ask three native speakers to judge both understanding and pronunciation on real calls."
+    }
+  ],
+  "evidence": "The working service is open to test by phone or photo; Farmerline has operated since 2013 and reports over one million Darli users and 8.5 million interactions.",
+  "sources": [
+    "https://darli.ai",
+    "https://farmerline.co"
+  ],
+  "checkedAt": "2026-12-19"
+}

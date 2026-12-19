@@ -1,0 +1,78 @@
+{
+  "slug": "vyapar-taxone",
+  "name": "Vyapar TaxOne",
+  "vendor": "Vyapar TaxOne (formerly Suvit)",
+  "websiteUrl": "https://taxone.vyapar.com/",
+  "categorySlug": "finance",
+  "shortDescription": "Turns bank statements and bills into Tally entries and matches GST records for Indian accountants.",
+  "longDescription": "Vyapar TaxOne, known as Suvit until its recent rename, takes the paperwork clients send to an Indian accountant and prepares it for Tally. It reads bank statements in PDF, scanned or Excel form, sales and purchase bills, and data from the GST network, suggests the right ledgers, and posts the entries once you approve them. It also matches purchase records with GSTR-2A and GSTR-2B to show missing or mismatched tax credit, and collects client documents. It is made for chartered accountants and tax practices with many small clients. A qualified accountant must check ledger choices and tax credit before filing.",
+  "bestFor": "Small and medium Indian accounting practices that keep many clients' books in Tally and file their GST",
+  "notFor": "Large companies needing SAP or Oracle links, or firms outside India",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "finance-and-accounting"
+  ],
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 6,
+  "pricingNote": "A competitor's review in November 2026 saw one plan at ₹7,000 a year plus GST (about $6 a month), half its ₹14,000 list price. The vendor now shows prices only after sign-up. 7-day trial. Checked 19 December 2026.",
+  "integrations": [
+    "TallyPrime",
+    "Vyapar",
+    "Busy",
+    "GST network",
+    "WhatsApp"
+  ],
+  "alternatives": [
+    "AI Accountant",
+    "ClearTax",
+    "Tally Prime"
+  ],
+  "evidence": "India's Institute of Chartered Accountants lists it among its member benefit offers at a discount, though the institute says it does not endorse quality.",
+  "sources": [
+    "https://taxone.vyapar.com/pricing",
+    "https://www.aiaccountant.com/blog/vyapar-taxone-pricing",
+    "https://bs.icai.org/suvit-2/"
+  ],
+  "slice": "region-india",
+  "checkedAt": "2026-12-19",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It writes vouchers straight into Tally and pulls returns data from the GST network, so hundreds of statement lines and bills become ledger entries and credit checks without retyping.",
+    "assistantInstead": "To sort one short bank statement into categories, upload it to ChatGPT or Claude and paste the result into a spreadsheet."
+  },
+  "regions": {
+    "availability": [
+      "south-asia"
+    ],
+    "note": "Built for Indian GST, Indian banks and Tally."
+  },
+  "useCases": [
+    {
+      "slug": "india-business-operations",
+      "fitScore": 87,
+      "bestFor": "Tally data entry and GST matching across many clients",
+      "limitations": "Does not replace Tally, and renewal prices are unclear",
+      "implementationNote": "Run one client's month beside your usual method and compare every ledger"
+    },
+    {
+      "slug": "bookkeeping",
+      "fitScore": 78,
+      "bestFor": "Indian books kept in Tally",
+      "limitations": "Little use with other accounting software",
+      "implementationNote": "Clean up ledger names first so that suggestions are right"
+    },
+    {
+      "slug": "tax-compliance",
+      "fitScore": 74,
+      "bestFor": "Checking GST credit before a return is filed",
+      "limitations": "Covers Indian GST rather than wider tax work",
+      "implementationNote": "Have the accountant clear every mismatch before filing"
+    }
+  ]
+}

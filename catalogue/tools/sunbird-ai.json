@@ -1,0 +1,82 @@
+{
+  "slug": "sunbird-ai",
+  "name": "Sunbird AI",
+  "vendor": "Sunbird AI",
+  "websiteUrl": "https://sunbird.ai",
+  "slice": "region-africa",
+  "categorySlug": "localization",
+  "shortDescription": "Open translation, transcription and speech models for Ugandan and wider African languages, with a free API tier.",
+  "longDescription": "Sunbird AI is a Kampala organisation that builds open language models for communities large vendors rarely serve. Its API translates and chats in 67 African languages, transcribes 51 and speaks 19, with the deepest work on Ugandan languages such as Luganda, Acholi, Ateso, Lugbara and Runyankole. Developers, researchers, NGOs and ministries use it to translate notices, transcribe interviews or add speech to a service. The models can also be downloaded and run locally, which helps where connections or data rules are difficult. It also offers a connector so that tools such as Claude Code can call its translation and speech functions.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data"
+    ],
+    "why": "Its team collected parallel text and speech for Ugandan languages and tuned models on it, which gives coverage of small languages that general assistants handle poorly or not at all.",
+    "assistantInstead": "For Swahili or widely written languages, try a general assistant first and compare the result with a native speaker."
+  },
+  "bestFor": "NGOs, researchers, public bodies and developers working with Ugandan and East African languages on a small budget.",
+  "notFor": "Non-technical teams that want a polished finished app, or work that needs a contractual accuracy promise.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "nonprofits",
+    "public-sector",
+    "science-and-academia"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free tier for developers and researchers; professional and enterprise limits need a quote. Checked 2026-12-19.",
+  "integrations": [
+    "REST API",
+    "Hugging Face",
+    "MCP",
+    "WhatsApp"
+  ],
+  "alternatives": [
+    "Addis AI",
+    "Intron Sahara"
+  ],
+  "useCases": [
+    {
+      "slug": "african-language-ai",
+      "fitScore": 84,
+      "bestFor": "Translating or transcribing Luganda, Acholi, Lugbara and other languages of Uganda at little or no cost.",
+      "limitations": "Quality differs sharply between languages, and Luo speech output was temporarily unavailable when checked.",
+      "implementationNote": "Pick your three languages and have native speakers grade 100 sentences each."
+    },
+    {
+      "slug": "translation-and-localization",
+      "fitScore": 74,
+      "bestFor": "Public information and research material going into several Ugandan languages at once.",
+      "limitations": "It gives raw translation without the review workflow, glossaries or file handling of a localisation platform.",
+      "implementationNote": "Export drafts to a spreadsheet and pay community reviewers to correct them."
+    },
+    {
+      "slug": "audio-transcription",
+      "fitScore": 70,
+      "bestFor": "Field interviews in East African languages where no commercial transcription service exists.",
+      "limitations": "You must state the language yourself, and only the first ten minutes of files over 100 MB are transcribed.",
+      "implementationNote": "Split long recordings by speaker and language before uploading."
+    }
+  ],
+  "evidence": "Its models and language test sets are public, and its SALT-31 benchmark for 31 Ugandan languages was published at the AfricaNLP 2026 workshop.",
+  "sources": [
+    "https://sunbird.ai",
+    "https://docs.sunbird.ai/languages.md",
+    "https://docs.sunbird.ai/guides/speech-to-text.md",
+    "https://docs.sunbird.ai/support/faq.md",
+    "https://aclanthology.org/2026.africanlp-main.21/"
+  ],
+  "checkedAt": "2026-12-19"
+}

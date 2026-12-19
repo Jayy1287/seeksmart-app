@@ -1,0 +1,62 @@
+{
+  "slug": "zoo-design-studio",
+  "name": "Zoo Design Studio",
+  "vendor": "Zoo Corporation",
+  "websiteUrl": "https://zoo.dev/",
+  "slice": "engineering-and-cad",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "CAD program with a built-in agent, Zookeeper, that builds and edits solid parts from typed instructions.",
+  "longDescription": "Zoo Design Studio is a CAD program that runs on the desktop or in a browser. You can sketch by hand, write the model as code in Zoo's open language, KCL, or tell the Zookeeper agent what you want. The agent builds the part, takes snapshots from several angles to check its own changes, and can work on faces or edges you have clicked. Results are solid, parametric models, so a hole or wall thickness can be changed later. It imports STEP and STL files, and the company also offers an API. It suits engineers, makers and developers who need brackets, plates, fixtures and similar single parts.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "The agent drives Zoo's own geometry engine and measures and views the part as it works, so the result is an editable solid model. An assistant can write CAD scripts, but you must run, inspect and repair them yourself.",
+    "assistantInstead": "If you already use OpenSCAD or CadQuery and need one simple part, Claude or ChatGPT can write a script that you render yourself."
+  },
+  "bestFor": "Makers, start-ups and engineers who want a first editable model of a simple mechanical part quickly and at low cost.",
+  "notFor": "Large assemblies, styled surfaces or companies tied to SOLIDWORKS, NX or Creo files with full feature history.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "construction-and-engineering",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 20,
+  "pricingNote": "CAD modelling is free, with a monthly allowance for the agent. Zoo's February 2026 post gave Plus at $20 and Pro at $99 a month. The live price table did not load, so confirm amounts. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Adam",
+    "Autodesk Fusion",
+    "Onshape"
+  ],
+  "useCases": [
+    {
+      "slug": "generative-design",
+      "fitScore": 86,
+      "bestFor": "Getting an editable first model of a bracket, plate or fixture from a written description.",
+      "limitations": "Vague prompts give poor parts, and long or complex assemblies are still hard work for it.",
+      "implementationNote": "Give dimensions, hole sizes and standards in the prompt, then measure the model before you print or machine it."
+    }
+  ],
+  "evidence": "Vendor sources only: Zoo documents the agent, its limits and a research note, and runs a public gallery of user models. No independent hands-on test was found.",
+  "sources": [
+    "https://zoo.dev/",
+    "https://zoo.dev/zookeeper",
+    "https://zoo.dev/pricing",
+    "https://zoo.dev/blog/announcing-zookeeper"
+  ],
+  "checkedAt": "2026-12-19"
+}

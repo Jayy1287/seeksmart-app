@@ -1,0 +1,69 @@
+{
+  "slug": "suno",
+  "name": "Suno",
+  "vendor": "Suno",
+  "websiteUrl": "https://suno.com",
+  "slice": "music",
+  "categorySlug": "audio",
+  "shortDescription": "Makes complete songs with sung vocals, lyrics and backing from a description, a hummed idea or an uploaded clip.",
+  "longDescription": "Suno turns a written description, lyrics, a recording, or even an image or video into a finished song with vocals and instruments. Version 6, released in September 2026, also lets you rewrite one section of a song, combine several sources and pull out single instruments. Paid plans add downloads, commercial use rights and stem separation, and Premier includes Suno Studio, a browser workstation with MIDI and effects. It is used by hobbyists, social video makers and songwriters sketching demos. Free songs can be played and shared but not downloaded, and paid plans cap downloads each month. Anyone planning to release or license a song should read the terms and check the copyright position in their country first.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "Its music models sing lyrics and play a full arrangement as audio, then let you change one section or split the song into stems. A text assistant can write lyrics and chords but a writing plan alone does not produce this recording.",
+    "assistantInstead": "Use ChatGPT or Claude if you only need lyrics, a chord progression or a song title and will play it yourself."
+  },
+  "bestFor": "People who cannot play or sing but want a whole song, and songwriters who want to hear a rough demo quickly.",
+  "notFor": "Brands that need a clean legal record, or anyone who wants exact control over every note. Germany is a particular risk.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "media-and-creators",
+    "games-and-entertainment",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "A Munich court ruled for the collecting society GEMA against Suno on 31 July 2026. The judgment was not final when checked, so German users should take advice before commercial use."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 10,
+  "pricingNote": "Free: 50 credits a day, no downloads or commercial rights. Pro $10 a month with 20 song downloads, Premier $30 with 60, Platinum $120. Cheaper if billed yearly. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Eleven Music",
+    "Stable Audio",
+    "Soundraw"
+  ],
+  "useCases": [
+    {
+      "slug": "music-generation",
+      "fitScore": 90,
+      "bestFor": "Full songs with convincing vocals in almost any style, from a one-line idea.",
+      "limitations": "Downloads are capped each month, results vary between tries, and some long-time users preferred the retired models.",
+      "implementationNote": "Try ideas on the free plan, then pay for a month only when you have songs worth downloading."
+    },
+    {
+      "slug": "music-production",
+      "fitScore": 66,
+      "bestFor": "Turning a generated idea into stems and MIDI that can be finished in other software.",
+      "limitations": "Separation and Studio need a paid plan, and it is not a tool for mixing or mastering a recorded band.",
+      "implementationNote": "Export stems, then replace the weakest parts with real playing before you mix."
+    }
+  ],
+  "evidence": "Warner Music, BMG and Believe signed up as partners for version 6 in September 2026, as reported by The Next Web. A Munich court ruled against Suno in July 2026 over older models, and that ruling is not final.",
+  "sources": [
+    "https://suno.com/pricing",
+    "https://thenextweb.com/news/suno-v6-warner-bmg-believe-licensed-models",
+    "https://www.eesel.ai/blog/en/suno-v6-review.md",
+    "https://cms.law/en/deu/legal-updates/ai-music-generators-suno-judgment-strengthens-rights-holders-position"
+  ],
+  "checkedAt": "2026-12-19"
+}

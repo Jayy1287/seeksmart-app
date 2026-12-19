@@ -1,0 +1,77 @@
+{
+  "slug": "addis-ai",
+  "name": "Addis AI",
+  "vendor": "Addis AI",
+  "websiteUrl": "https://addisassistant.com",
+  "slice": "region-africa",
+  "categorySlug": "localization",
+  "shortDescription": "Speech-to-text, natural voices and live voice APIs for Amharic, Afaan Oromo, Tigrinya, Swahili, Hausa, Sidama and Wolaytta.",
+  "longDescription": "Addis AI supplies the voice parts of an app, phone menu or recording in seven African languages. A user can paste text into Voice Lab and download narration in one of 56 voices, while developers call the same models for transcription, speech and real-time conversation. Amharic and Afaan Oromo also have a dedicated language model for chat and translation. Usage is metered by the minute or character, with no subscription. Banks, telecoms firms and public bodies that cannot send data out can ask for it on their own servers. It suits Ethiopian products above all, with Swahili and Hausa added for wider reach.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It trains its own speech models for Ethiopian languages with very little support elsewhere, such as Sidama and Wolaytta, and publishes test sets and error rates so a buyer can check the results.",
+    "assistantInstead": "For translating a short Amharic message or drafting text you can read yourself, a general assistant is enough."
+  },
+  "bestFor": "Ethiopian businesses, media teams and developers who need spoken Amharic, Afaan Oromo or Tigrinya in a product.",
+  "notFor": "Teams working mainly in southern or francophone African languages, or people who want a finished call-centre product.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Pay as you go, checked 2026-12-19: voices $0.032 a minute and transcription $0.022 per 1,000 characters. New accounts get about $3.17 of credit. Billed in Ethiopian birr.",
+  "integrations": [
+    "REST API",
+    "WebSocket",
+    "SDKs"
+  ],
+  "alternatives": [
+    "Intron Sahara",
+    "Sunbird AI"
+  ],
+  "useCases": [
+    {
+      "slug": "african-language-ai",
+      "fitScore": 88,
+      "bestFor": "Building or narrating in the main Ethiopian languages, with a small test budget and clear prices.",
+      "limitations": "Word error rates on its own tests range from about 8% to over 37% by language and test set.",
+      "implementationNote": "Read the benchmark page for your language, then run your own ten-minute sample on the free credit."
+    },
+    {
+      "slug": "voice-generation",
+      "fitScore": 80,
+      "bestFor": "Narration, phone menus and public notices in Amharic, Afaan Oromo, Tigrinya or Wolaytta.",
+      "limitations": "Seven languages only, and names or borrowed English words should be listened to before release.",
+      "implementationNote": "Have a native speaker approve two voices before generating a full script."
+    },
+    {
+      "slug": "speech-and-vision-apis",
+      "fitScore": 79,
+      "bestFor": "Developers who want streaming Ethiopian speech recognition without training a model.",
+      "limitations": "The combined real-time conversation service was still marked as beta, with pricing that may change.",
+      "implementationNote": "Use the separate transcription and voice services first, then test the beta alongside them."
+    }
+  ],
+  "evidence": "It publishes inputs, raw outputs and losses for its speech tests, including runs against Google and Azure, and Shega reported more than 100,000 users in February 2026.",
+  "sources": [
+    "https://addisassistant.com",
+    "https://addisassistant.com/pricing",
+    "https://addisassistant.com/benchmarks",
+    "https://www.shega.co/news/this-ethiopian-startup-has-taught-ai-to-listen-to-amharic-and-afaan-oromo"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "be-my-eyes",
+  "name": "Be My Eyes",
+  "vendor": "Be My Eyes",
+  "websiteUrl": "https://www.bemyeyes.com/",
+  "slice": "accessibility",
+  "categorySlug": "accessibility",
+  "shortDescription": "Free app that lets blind and low-vision people show a scene to AI or a live sighted volunteer.",
+  "longDescription": "Be My Eyes gives a blind or low-vision person two ways to get an answer about what is in front of the phone camera. Be My AI describes a photo, such as a label, menu, screen or room, and takes follow-up questions. If the description is not enough, the same app places a live video call to a sighted volunteer, or to the support desk of a participating company. It also runs on a desktop computer and on supported smart glasses for hands-free use. The answer comes back as speech or screen-reader text. Volunteers hear the caller and see the camera but are not told who is calling.",
+  "edge": {
+    "types": [
+      "real-world-input"
+    ],
+    "why": "When the AI is unsure or wrong, one tap puts a live person on the camera view. The site counts more than 11 million volunteers and over 180 languages, which a chatbot cannot call upon.",
+    "assistantInstead": "If you only need one photo described and are happy without human back-up, the camera in ChatGPT or Claude will do it."
+  },
+  "bestFor": "Blind and low-vision people who want free help with labels, screens, cooking, clothes or finding a dropped object.",
+  "notFor": "Crossing roads, checking medicine doses, or showing bank cards and private papers to an unknown volunteer.",
+  "audience": [
+    "individual",
+    "enterprise"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free for blind and low-vision users with no call limit; companies pay for the business service by quote. Checked 19 December 2026.",
+  "integrations": [
+    "iOS",
+    "Android",
+    "Desktop",
+    "Meta AI glasses"
+  ],
+  "alternatives": [
+    "Aira",
+    "Envision",
+    "Seeing AI"
+  ],
+  "useCases": [
+    {
+      "slug": "vision-assistance",
+      "fitScore": 94,
+      "bestFor": "Quick everyday questions about objects, text and surroundings",
+      "limitations": "AI descriptions can be wrong, and volunteers are untrained",
+      "implementationNote": "Practise with a screen reader first, and opt out of video use for AI training if you prefer"
+    }
+  ],
+  "evidence": "The company reported one million blind and low-vision users in March 2026, and its live counter now shows about 1.14 million.",
+  "sources": [
+    "https://www.bemyeyes.com/",
+    "https://www.bemyeyes.com/bme-ai/",
+    "https://www.bemyeyes.com/?p=21193995",
+    "https://www.bemyeyes.com/?p=21194051"
+  ],
+  "checkedAt": "2026-12-19"
+}

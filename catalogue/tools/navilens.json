@@ -1,0 +1,72 @@
+{
+  "slug": "navilens",
+  "name": "NaviLens",
+  "vendor": "NaviLens",
+  "websiteUrl": "https://www.navilens.com/en",
+  "slice": "accessibility",
+  "categorySlug": "accessibility",
+  "shortDescription": "Coloured codes on signs and packs that a phone finds from afar and reads aloud to blind people.",
+  "longDescription": "NaviLens is a printed colour code paired with a free phone app. A blind person sweeps the phone around without aiming, the app picks up the code from many metres away, then says what it marks, how far it is and in which direction. Transport operators use it for platforms, stops, lifts and live arrival times; food and medicine makers print it on packs to read out ingredients and instructions. The organisation that owns the place or product pays, places the codes and writes the content. Sighted visitors can use the same codes for translated information.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "Its detector reads a code at up to 100 feet, at wide angles and while the person is walking, then gives distance and direction. The spoken text comes from the station or manufacturer, so it is not a guess from a photo.",
+    "assistantInstead": "For a one-off sign or packet with no NaviLens code, photographing it and asking ChatGPT or Claude is the practical route."
+  },
+  "bestFor": "Transport operators, museums, hospitals and packaged-goods makers that want blind visitors to find and read things alone.",
+  "notFor": "Individuals hoping for help in places that have not installed the codes, or owners who cannot maintain sign content.",
+  "audience": [
+    "individual",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "travel-and-tourism",
+    "retail-and-hospitality",
+    "agriculture-and-food",
+    "pharmaceutical-and-life-sciences"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Useful only where codes are installed; the vendor lists deployments in more than 30 countries."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "The app is free for the public. Organisations request a demo and quote for codes and content. Checked 19 December 2026.",
+  "integrations": [
+    "iOS",
+    "Android"
+  ],
+  "alternatives": [
+    "Aira",
+    "Be My Eyes"
+  ],
+  "useCases": [
+    {
+      "slug": "vision-assistance",
+      "fitScore": 82,
+      "bestFor": "Finding platforms, stops, rooms and products in equipped places",
+      "limitations": "No help where there are no codes",
+      "implementationNote": "Plan code positions with blind users and an orientation specialist before printing"
+    },
+    {
+      "slug": "accessible-content",
+      "fitScore": 74,
+      "bestFor": "Making printed signs and packaging readable by phone in many languages",
+      "limitations": "Does nothing for websites or PDFs",
+      "implementationNote": "Name an owner who updates the content behind each code"
+    }
+  ],
+  "evidence": "New York MTA, Barcelona TMB and Kellogg's with the sight-loss charity RNIB are named deployments, and RNIB staff describe the packaging trial on record.",
+  "sources": [
+    "https://www.navilens.com/en",
+    "https://www.navilens.com/en/case-studies"
+  ],
+  "checkedAt": "2026-12-19"
+}

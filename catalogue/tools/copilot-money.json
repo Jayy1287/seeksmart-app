@@ -1,0 +1,61 @@
+{
+  "slug": "copilot-money",
+  "name": "Copilot Money",
+  "vendor": "Copilot Money",
+  "websiteUrl": "https://www.copilot.money",
+  "slice": "personal-money-and-admin",
+  "categorySlug": "personal-life",
+  "shortDescription": "Links US bank, card and investment accounts and uses AI to sort spending, fix errors and rebalance a budget.",
+  "longDescription": "Copilot Money brings checking, savings, credit card and investment accounts from over 16,000 US institutions into one view on iPhone, iPad, Mac and the web. A learning model files each transaction and improves as you correct it. A money assistant then spots mismatched refunds and wrong categories, suggests moving budget between headings when your habits change, and follows standing instructions such as tagging everything spent on a trip. You can ask about any charge or why a bill rose. It asks before making changes. Partners and families can share an account. It is unrelated to Microsoft Copilot.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It keeps a live feed from thousands of banks, learns your own categories from corrections and tidies new transactions every day. With an assistant you would be exporting and pasting statements each month.",
+    "assistantInstead": "If you review money once or twice a year, an assistant can sort an exported statement and build a budget sheet."
+  },
+  "bestFor": "US iPhone and Mac users who want a tidy budget without filing every transaction by hand.",
+  "notFor": "Android users, people outside the US, or anyone who wants a free app.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "US financial accounts. Phone app is for Apple devices only; there is a lighter web version."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 13,
+  "pricingNote": "$13 a month or $95 a year, as reported by The Penny Hoarder; the pricing page text did not show the figure. Checked 19 December 2026.",
+  "integrations": [
+    "Apple Card",
+    "Venmo",
+    "Amazon"
+  ],
+  "alternatives": [
+    "Monarch",
+    "Rocket Money",
+    "YNAB"
+  ],
+  "useCases": [
+    {
+      "slug": "personal-finance",
+      "fitScore": 89,
+      "bestFor": "Day-to-day budgeting where the filing is done for you.",
+      "limitations": "No Android app, and the web version has fewer functions than the phone app.",
+      "implementationNote": "Correct categories for the first two or three weeks so the model learns, then check it weekly."
+    }
+  ],
+  "evidence": "The Penny Hoarder's 2026 review found its categorisation learns from corrections within weeks; it was an Apple Design Awards finalist and shows 4.8 stars from over 31,000 ratings.",
+  "sources": [
+    "https://www.copilot.money/",
+    "https://www.thepennyhoarder.com/budgeting/budgeting-copilot-money-review/"
+  ],
+  "checkedAt": "2026-12-19"
+}

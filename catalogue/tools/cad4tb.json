@@ -1,0 +1,68 @@
+{
+  "slug": "cad4tb",
+  "name": "CAD4TB+",
+  "vendor": "Delft Imaging",
+  "websiteUrl": "https://delft.care/cad4tb/",
+  "slice": "medical-imaging",
+  "categorySlug": "healthcare",
+  "shortDescription": "Scores chest X-rays for signs of tuberculosis in seconds, online or on a battery-powered box with no internet.",
+  "longDescription": "CAD4TB+ analyses digital chest X-rays of people aged four and over and returns a tuberculosis score, a heatmap and a heart size measurement. It can run in the cloud or on a portable box that works offline for mobile screening camps, then sends results to a central map when a connection returns. Ministries of health, charities and prison or mining health services use it to decide who needs a sputum test. Modules for other lung problems and silicosis were still investigational in November 2026. The score is a screening aid and a health worker must arrange confirmatory testing.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input",
+      "regulated"
+    ],
+    "why": "It turns an X-ray taken in a village into a TB risk score in under five seconds without a radiologist or internet. Version 8 is certified in Europe as a Class IIb medical device.",
+    "assistantInstead": "A general assistant can help draft a screening plan or patient leaflet, but should not be used to score X-rays."
+  },
+  "bestFor": "National TB programmes and charities in lower-income countries that screen people in mobile or remote clinics.",
+  "notFor": "General hospitals that want many chest conditions read from one cleared product, or US hospitals.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "public-sector",
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The negotiated price covers public and non-profit buyers in 138 low- and middle-income countries."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Agreements announced in July 2026 set an annual fee of $2,500-$2,850 per X-ray unit for public and non-profit buyers in low- and middle-income countries, with unlimited scans. Others need a quote. Checked 19 December 2026.",
+  "integrations": [
+    "DICOM X-ray systems",
+    "DHIS",
+    "LabXpert",
+    "PACS"
+  ],
+  "alternatives": [
+    "Qure.ai",
+    "DeepTek Genki",
+    "Lunit INSIGHT"
+  ],
+  "useCases": [
+    {
+      "slug": "medical-imaging-analysis",
+      "fitScore": 86,
+      "bestFor": "Deciding who needs a TB test during mobile or community screening",
+      "limitations": "Cleared use centres on TB; modules for other lung disease were investigational when checked",
+      "implementationNote": "Use the offline box for remote sites and secure sputum testing capacity before you start screening"
+    }
+  ],
+  "evidence": "The World Health Organization recommends this type of software for people aged 15 and over, and a 2025 peer-reviewed comparison placed CAD4TB within the radiologists' range.",
+  "sources": [
+    "https://delft.care/cad4tb/",
+    "https://www.clintonhealthaccess.org/news/unitaid-and-chai-cut-cost-of-ai-screening-software-unlocking-affordable-tb-detection-in-communities-without-radiologists/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12215708/"
+  ],
+  "checkedAt": "2026-12-19"
+}

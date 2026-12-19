@@ -1,0 +1,66 @@
+{
+  "slug": "airhelp",
+  "name": "AirHelp",
+  "vendor": "AirHelp",
+  "websiteUrl": "https://www.airhelp.com",
+  "slice": "personal-money-and-admin",
+  "categorySlug": "hospitality-and-travel",
+  "shortDescription": "Claims cash compensation from airlines for delayed, cancelled or overbooked flights, going to court if needed.",
+  "longDescription": "AirHelp pursues airlines for the compensation that passenger rights laws owe you after a long delay, cancellation, missed connection or denied boarding. You enter the flight, the system checks whether the claim qualifies, and the company handles the letters, documents and negotiation. Its software agents sort new claims, ask for missing papers and judge whether a refused claim is worth taking to court, using flight status, airport and weather records and past cases from about 30 jurisdictions. Lawyers then bring the action. You can include the people who travelled with you. Support is offered in more than 19 languages.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It tests your flight against flight, airport and weather records plus thousands of past claims, then negotiates and sues the airline in your name. An assistant can explain the law but cannot run the case.",
+    "assistantInstead": "If the airline has a simple claim form and the delay is clear cut, an assistant can help you write the claim and you keep all the money."
+  },
+  "bestFor": "Travellers whose airline has ignored or refused a claim on a route covered by European or similar rules.",
+  "notFor": "Simple claims you would send yourself, or US domestic delays where no fixed compensation law applies.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Depends on the route: cover is strongest for flights under EU, UK and Brazilian passenger rules."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "The check is free. If it wins, the fee is 35% of the compensation, plus a further 15% when legal action is needed. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Flightright",
+    "Pine AI"
+  ],
+  "useCases": [
+    {
+      "slug": "consumer-rights-and-admin",
+      "fitScore": 87,
+      "bestFor": "Flight compensation an airline has refused or ignored.",
+      "limitations": "Up to half the payout goes in fees if the case reaches court, and some claims take months.",
+      "implementationNote": "Claim directly from the airline first, keep boarding passes and receipts, and hand it over if refused."
+    },
+    {
+      "slug": "trip-planning",
+      "fitScore": 60,
+      "bestFor": "Putting a disrupted trip right after the event.",
+      "limitations": "Deals with claims after a problem, not with planning or rebooking.",
+      "implementationNote": "Photograph the departure board and ask staff for the reason for the delay."
+    }
+  ],
+  "evidence": "More than 248,000 Trustpilot reviews average 4.5 out of 5 as shown on its site. Wikipedia documents its court cases clarifying passenger rights and its four claim-handling bots.",
+  "sources": [
+    "https://www.airhelp.com/en/",
+    "https://www.airhelp.com/en-int/price-list/",
+    "https://en.wikipedia.org/wiki/AirHelp",
+    "https://www.airhelp.com/en/press/airhelp-continues-ai-expansion-launch-artificially-intelligent-lawyer-power-court-viability-assessments-flight-delay-compensation-claims/"
+  ],
+  "checkedAt": "2026-12-19"
+}

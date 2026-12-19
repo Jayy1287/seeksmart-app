@@ -1,0 +1,81 @@
+{
+  "slug": "viamo-ava",
+  "name": "Viamo AVA",
+  "vendor": "Viamo",
+  "websiteUrl": "https://viamo.io",
+  "slice": "region-africa",
+  "categorySlug": "public-and-nonprofit",
+  "shortDescription": "Toll-free phone service that lets people without internet ask questions and hear spoken answers in their own language.",
+  "longDescription": "Viamo runs national phone information lines with mobile networks and adds an AI voice service called Ask Viamo Anything, or AVA. A person calls from any handset, asks a question aloud and hears a reply. Governments, health programmes and charities pay to place their approved guidance on the line, run spoken surveys and training, or pass callers to a human service. Reports show what callers ask and where interest is growing. It is a programme an organisation sets up with Viamo, with network, language and content work, rather than an app an individual buys.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems"
+    ],
+    "why": "It has the mobile-network connections that let a basic phone reach an AI voice service with no data, plus surveys, call transfers and reporting, which an assistant on the internet cannot provide.",
+    "assistantInstead": "If your audience already has smartphones and data, a general assistant or simple WhatsApp line may reach them for less."
+  },
+  "bestFor": "Governments, NGOs and health programmes that must reach rural people with basic phones at national scale.",
+  "notFor": "Small businesses wanting a receptionist, or projects that need to start this week on a tiny budget.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "nonprofits",
+    "public-sector",
+    "healthcare-operations",
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "sub-saharan-africa",
+      "south-asia"
+    ],
+    "note": "Depends on agreements with mobile networks in each country; confirm yours."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Programme pricing by quote; no public figures found on 2026-12-19.",
+  "integrations": [
+    "Mobile networks",
+    "Voice menus",
+    "SMS"
+  ],
+  "alternatives": [
+    "Darli AI",
+    "Intron Sahara"
+  ],
+  "useCases": [
+    {
+      "slug": "african-language-ai",
+      "fitScore": 81,
+      "bestFor": "Giving people with no internet spoken answers and surveys in local languages.",
+      "limitations": "Language and network coverage vary by country, so a national launch takes preparation.",
+      "implementationNote": "Choose one topic and one region, and set the rule for handing a caller to a person."
+    },
+    {
+      "slug": "africa-business-operations",
+      "fitScore": 72,
+      "bestFor": "Health, farming and public information programmes whose users have only basic phones.",
+      "limitations": "It is built for programmes with partners, not for running a company's daily work.",
+      "implementationNote": "Write approved answers for the 50 most common questions before turning on open questions."
+    },
+    {
+      "slug": "citizen-services",
+      "fitScore": 74,
+      "bestFor": "Ministries that need a public information line reachable from any handset.",
+      "limitations": "It informs and refers callers, but does not process permits or payments by itself.",
+      "implementationNote": "Connect it to an existing staffed helpline for urgent or personal cases."
+    }
+  ],
+  "evidence": "Viamo reports 20 active national platforms, and the GSMA published a case study of the AVA pilot that began in Zambia in May 2023.",
+  "sources": [
+    "https://viamo.io",
+    "https://viamo.io/ask-viamo-anything/",
+    "https://viamo.io/our-2025-impact/",
+    "https://www.benton.org/headlines/voice-first-generative-ai-impact-insights-viamo%E2%80%99s-ask-viamo-anything-pilot-zambia"
+  ],
+  "checkedAt": "2026-12-19"
+}

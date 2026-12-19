@@ -1,0 +1,82 @@
+{
+  "slug": "smile-id",
+  "name": "Smile ID",
+  "vendor": "Smile ID",
+  "websiteUrl": "https://smile.id",
+  "slice": "region-africa",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Checks African IDs, faces and businesses against official records to stop fake sign-ups and account takeovers.",
+  "longDescription": "Smile ID confirms that a new customer is real. A bank, lender or online seller sends an ID number, document or selfie, and the service compares it with a government or institutional record where one is available, checks that a live person is present and looks for repeat faces or devices. Number checks cover countries including Nigeria, Kenya, Ghana, South Africa, Uganda, Zambia, Zimbabwe and Côte d'Ivoire. It also checks businesses, screens for money-laundering risk and re-verifies returning users. Results go to your system with a reason code. Compliance staff should decide unclear cases and offer another route for wrongly refused people.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "regulated"
+    ],
+    "why": "It connects to African government ID records and runs face and liveness checks tested to ISO 30107-3, neither of which an assistant can access or perform.",
+    "assistantInstead": "An assistant can help you draft a customer-checking policy, but not confirm that somebody is who they claim to be."
+  },
+  "bestFor": "Banks, lenders, payment firms and marketplaces signing up customers in several African countries.",
+  "notFor": "A small shop checking a few customers a month, or firms whose customers are nearly all outside Africa.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "insurance-operations",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Documents are supported worldwide, but direct ID-number checks are limited to listed African countries."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price list found on 2026-12-19; contact sales for a quote.",
+  "integrations": [
+    "REST API",
+    "Mobile SDKs",
+    "Webhooks"
+  ],
+  "alternatives": [
+    "Youverify",
+    "Dojah",
+    "Sumsub"
+  ],
+  "useCases": [
+    {
+      "slug": "identity-and-aml",
+      "fitScore": 88,
+      "bestFor": "Opening accounts in Nigeria, Kenya, Ghana or South Africa with checks against official sources.",
+      "limitations": "Official record services can be slow or unavailable, and coverage differs by ID type.",
+      "implementationNote": "List the IDs your customers actually hold, then test each country separately with a manual fallback."
+    },
+    {
+      "slug": "fraud-detection",
+      "fitScore": 75,
+      "bestFor": "Catching copied faces, fake selfies and repeat sign-ups before an account is opened.",
+      "limitations": "It focuses on identity, so payment behaviour after sign-up needs another monitoring system.",
+      "implementationNote": "Record every refusal and review a sample weekly for genuine customers turned away."
+    },
+    {
+      "slug": "africa-business-operations",
+      "fitScore": 87,
+      "bestFor": "Online firms that must accept African customers remotely without flooding themselves with fraud.",
+      "limitations": "Integration and data-protection work are needed, and prices are not public.",
+      "implementationNote": "Register your lawful basis and storage period with your data-protection adviser before launch."
+    }
+  ],
+  "evidence": "Published case studies include Flutterwave, Paga and FairMoney, and it lists ISO 30107-3 Level 2, ISO 27001 and SOC 2 Type II certifications.",
+  "sources": [
+    "https://smile.id",
+    "https://smile.id/certifications",
+    "https://smile.id/case-studies",
+    "https://docs.usesmileid.com/id-coverage/verify-with-id-number.md",
+    "https://www.biometricupdate.com/202603/87-of-failed-biometric-verifications-in-southern-africa-due-to-ai-spoofing-smile-id"
+  ],
+  "checkedAt": "2026-12-19"
+}

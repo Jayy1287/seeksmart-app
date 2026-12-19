@@ -1,0 +1,71 @@
+{
+  "slug": "leo-ai",
+  "name": "Leo AI",
+  "vendor": "Leo AI, Inc.",
+  "websiteUrl": "https://www.getleo.ai/",
+  "slice": "engineering-and-cad",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Engineering copilot that searches a company's own CAD, PLM and vendor parts, and runs cited calculations.",
+  "longDescription": "Leo AI connects to the places a hardware company keeps its work: PLM or PDM systems, shared drives and CAD files. It indexes the geometry itself as well as the paperwork, so an engineer can ask for a part that fits, and see matches from past projects beside parts from vendor catalogues. It also answers technical questions with links to the page it used, works through sizing calculations, and inspects an assembly against house standards before release. Custom connections are built for larger customers. It is aimed at mechanical teams whose knowledge is spread across old drawings, reports and people.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It reads the shape data inside thousands of company CAD files and a catalogue of over 120 million vendor parts, then answers with your own approved parts. An assistant sees only the few files you upload and cannot search geometry.",
+    "assistantInstead": "For a one-off formula, unit conversion or explanation of a standard, ChatGPT or Claude will do, as long as you check the source."
+  },
+  "bestFor": "Mechanical engineering teams with years of parts and reports in a PLM system that nobody can search properly.",
+  "notFor": "Solo designers without a parts library, or anyone wanting finished production geometry from a prompt.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "automotive-and-mobility",
+    "construction-and-engineering"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price page was found on the vendor's site. Team deployments with PLM connection need a quote. Checked 2026-12-19.",
+  "integrations": [
+    "SOLIDWORKS"
+  ],
+  "alternatives": [
+    "CoLab",
+    "Siemens Teamcenter Copilot",
+    "Zoo Design Studio"
+  ],
+  "useCases": [
+    {
+      "slug": "internal-knowledge-search",
+      "fitScore": 82,
+      "bestFor": "Finding an existing part, drawing or test report before someone designs it again.",
+      "limitations": "Only as good as the files it may read, and connecting an old PLM system can need custom work.",
+      "implementationNote": "Connect one product line first and ask it ten questions your senior engineers can already answer."
+    },
+    {
+      "slug": "generative-design",
+      "fitScore": 72,
+      "bestFor": "Choosing parts and sizing them while a new assembly is being laid out.",
+      "limitations": "Its main strength is reuse and calculation. Do not expect finished parts ready for manufacture.",
+      "implementationNote": "Use it at concept stage, open every cited source, and keep the normal design review before release."
+    }
+  ],
+  "evidence": "Machine Design magazine saw a demonstration and named Scania, HP and Mobileye as clients. The 96% accuracy figure and time savings come from the company.",
+  "sources": [
+    "https://www.getleo.ai/",
+    "https://machinedesign.com/automation-iiot/article/55330891/leo-ai-leo-ai-how-cad-aware-ai-is-changing-mechanical-design-and-engineering-workflows"
+  ],
+  "checkedAt": "2026-12-19"
+}

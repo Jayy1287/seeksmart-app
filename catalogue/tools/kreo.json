@@ -1,0 +1,68 @@
+{
+  "slug": "kreo",
+  "name": "Kreo",
+  "vendor": "Kreo Software",
+  "websiteUrl": "https://www.kreo.net/",
+  "slice": "construction",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Cloud takeoff and cost planning for quantity surveyors, measuring PDF, CAD and BIM files with AI detection.",
+  "longDescription": "Kreo is a cloud measuring and cost planning tool with a strong following among UK quantity surveyors. It opens PDF, CAD, image and BIM files, detects rooms, walls, doors and windows, counts repeated symbols and outlines an area in one click. Measurements stay linked to the estimate and can feed an Excel cost plan, so a drawing change can be traced through to cost. An in-product agent called Caddie runs measuring steps from written instructions, and teams can save their own repeatable steps. Cost consultants, contractors and specialist trades use it to produce measured quantities and priced cost plans.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "Its measuring model draws scaled outlines on the sheet and links each one to a cost line, with IFC and Excel export. An assistant can read a drawing but does not give you a measured, auditable file.",
+    "assistantInstead": "If you already have the quantities and only need a cost plan explained or reformatted, an assistant and Excel are enough."
+  },
+  "bestFor": "Quantity surveyors and cost consultants, especially in the UK, who need measurements tied to their own cost plans.",
+  "notFor": "Teams wanting someone else to do the takeoff, or users who only need manual measuring at the lowest price.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "construction-and-engineering",
+    "professional-services",
+    "architecture-and-design"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 100,
+  "pricingNote": "Essential is $100 per user a month without AI; Pro with AI takeoff is $175; Business is $250 with five seats included. All are billed annually, with a 7-day trial. Checked 2026-12-19.",
+  "integrations": [
+    "Microsoft Excel",
+    "IFC / BIM files",
+    "CAD files"
+  ],
+  "alternatives": [
+    "Togal.AI",
+    "Beam AI",
+    "STACK",
+    "On-Screen Takeoff"
+  ],
+  "useCases": [
+    {
+      "slug": "construction-takeoff",
+      "fitScore": 88,
+      "bestFor": "Measuring and cost planning in one place from PDF, CAD or BIM drawings.",
+      "limitations": "AI features need the Pro plan, and every plan is paid a year at a time.",
+      "implementationNote": "Load your own cost plan template during the trial and test on a noisy, real tender drawing."
+    }
+  ],
+  "evidence": "Named UK users include Cast Consultancy, K2 Consultancy and CPC Project Services in case studies on its site; the vendor reports outlines 94% accurate on busy plans, a figure nobody independent has tested.",
+  "sources": [
+    "https://www.kreo.net/",
+    "https://www.kreo.net/pricing",
+    "https://www.kreo.net/case-studies",
+    "https://www.handoff.ai/takeoff-benchmark"
+  ],
+  "checkedAt": "2026-12-19"
+}

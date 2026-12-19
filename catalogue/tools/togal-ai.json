@@ -1,0 +1,66 @@
+{
+  "slug": "togal-ai",
+  "name": "Togal.AI",
+  "vendor": "Togal.AI",
+  "websiteUrl": "https://www.togal.ai/",
+  "slice": "construction",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Detects, measures and counts rooms, walls, openings and fixtures on PDF building plans for commercial estimators.",
+  "longDescription": "Togal.AI is a browser-based takeoff tool for commercial estimators. You upload a plan set, run the detection step, and it outlines rooms, walls, doors and fixtures and returns areas, lengths and counts for you to correct. You can draw a box round a symbol to find every other instance in the set, apply one classification across repeated rooms, view wall heights in 3D and compare a revised drawing with the last issue. Quantities go out to Excel or to estimating products such as Ediphi. General contractors and trades such as drywall, painting, flooring and electrical use it before pricing a bid. It measures; it does not supply the prices.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "Its detection model is trained on construction drawings and returns scaled, editable geometry on the sheet, so an estimator can check and correct each measured area instead of trusting a number in a chat reply.",
+    "assistantInstead": "If you only need to understand a drawing note, list the rooms on one sheet or check your arithmetic, an ordinary assistant is enough."
+  },
+  "bestFor": "Commercial estimators who measure floor plans every week and want to review quantities in place instead of tracing them.",
+  "notFor": "One-off domestic jobs, or anyone expecting finished prices, since labour rates and material costs come from elsewhere.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "construction-and-engineering",
+    "architecture-and-design"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 299,
+  "pricingNote": "Growth plan is $299 per user a month, billed yearly; Business for four or more users is by quote. The pricing page does not print the billing unit, which a review listing gives as monthly. Checked 2026-12-19.",
+  "integrations": [
+    "Ediphi",
+    "ServiceTitan",
+    "Zebel",
+    "Microsoft Excel"
+  ],
+  "alternatives": [
+    "Kreo",
+    "Beam AI",
+    "STACK",
+    "On-Screen Takeoff"
+  ],
+  "useCases": [
+    {
+      "slug": "construction-takeoff",
+      "fitScore": 89,
+      "bestFor": "Measuring floor areas, wall runs and fixture counts across full commercial plan sets.",
+      "limitations": "Complex or unusual plans need a lot of manual correction, and pricing happens in another product.",
+      "implementationNote": "Re-run two finished bids first and compare the quantities line by line with your own takeoff."
+    }
+  ],
+  "evidence": "A paper by University of Kansas, Simplar Foundation, UNC Charlotte and Arizona State authors found about 70% time saved and quantities within 5% of On-Screen Takeoff, using one first-time user.",
+  "sources": [
+    "https://www.togal.ai/",
+    "https://www.togal.ai/pricing",
+    "https://www.togal.ai/case-study/peer-reviewed-study-togal-ai-vs-on-screen-takeoff"
+  ],
+  "checkedAt": "2026-12-19"
+}

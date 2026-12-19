@@ -1,0 +1,66 @@
+{
+  "slug": "pine-ai",
+  "name": "Pine AI",
+  "vendor": "19Pine",
+  "websiteUrl": "https://pine.im",
+  "slice": "personal-money-and-admin",
+  "categorySlug": "personal-life",
+  "shortDescription": "Phones, emails and fills in websites to lower bills, cancel subscriptions and chase refunds on your behalf.",
+  "longDescription": "Pine takes over the customer service jobs people put off. You describe the problem and share the bill or order details; it plans the steps, then rings the company, waits on hold, argues the case, sends emails and works through web forms. Typical tasks are asking an internet provider for a lower rate, cancelling a membership, claiming a hotel or car hire refund, or following up a disputed charge. It tells the company it is a virtual assistant acting for you, and reports the outcome. The maker built its own voice model for long calls. Read what you are authorising before sharing account details.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems"
+    ],
+    "why": "It makes and takes real phone calls with its own voice model, sits on hold, and follows a dispute across calls, email and web forms until it ends. A chat assistant leaves you to make the call.",
+    "assistantInstead": "If you are happy to make the call yourself, an assistant can write the script and look up competitor prices for nothing."
+  },
+  "bestFor": "People with several overpriced bills or an unresolved refund who cannot face another hour on hold.",
+  "notFor": "Anyone unwilling to share account details, or with a legal dispute that needs a solicitor.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Works in English and Japanese. The examples it publishes are mostly US companies, so expect weaker results elsewhere."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free tier with a 25% fee on confirmed bill savings and a temporary card hold. Plus is shown at $99.90 a month billed annually; a May 2026 report gave plans from $30 a month. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Rocket Money",
+    "AirHelp"
+  ],
+  "useCases": [
+    {
+      "slug": "consumer-rights-and-admin",
+      "fitScore": 87,
+      "bestFor": "Refunds, cancellations and complaints that need a phone call and follow-up.",
+      "limitations": "Subscription plans are costly for occasional use, and plans paid in credits are charged even when a negotiation fails.",
+      "implementationNote": "Start with one bill on the free tier and write down the lowest offer you would accept."
+    },
+    {
+      "slug": "personal-finance",
+      "fitScore": 76,
+      "bestFor": "Lowering internet, phone, insurance and utility bills.",
+      "limitations": "Does not track spending or budgets; savings depend on the provider.",
+      "implementationNote": "Photograph the latest bill and note your contract end date before starting."
+    }
+  ],
+  "evidence": "SiliconANGLE reported on the product in May 2026, including its own voice model, a $25 million raise and a customer who saved $1,900 on car insurance. The 93% success rate is the vendor's own.",
+  "sources": [
+    "https://www.19pine.ai/",
+    "https://pine.im/pricing",
+    "https://www.19pine.ai/blog/pine-bill-negotiation",
+    "https://siliconangle.com/2026/05/06/pine-ai-aims-consumer-ai-agent-complex-customer-service-interactions/"
+  ],
+  "checkedAt": "2026-12-19"
+}

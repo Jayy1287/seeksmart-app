@@ -1,0 +1,64 @@
+{
+  "slug": "rogervoice",
+  "name": "Rogervoice",
+  "vendor": "Rogervoice",
+  "websiteUrl": "https://rogervoice.com/",
+  "slice": "accessibility",
+  "categorySlug": "accessibility",
+  "shortDescription": "Captions live phone calls on your own mobile, with no human listener, in the US, France and beyond.",
+  "longDescription": "Rogervoice shows a live transcript of what the other person says during an ordinary phone call. It was founded in France in 2014 by a deaf entrepreneur and is used by deaf and hard-of-hearing people who can no longer follow a voice on the line. Callers keep their own number, read captions as the conversation runs, and can look back at a transcript saved on the phone. Voicemails are transcribed too, and a separate mode captions face-to-face talk at no charge. The other party needs no app. French organisations can also buy it to make their phone lines accessible.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model"
+    ],
+    "why": "It sits inside the phone call itself, on a real number, and captions speech as it arrives. A chatbot cannot join an ordinary call, and the US regulator lets it draw on public relay funding for eligible callers.",
+    "assistantInstead": "If you only need a recording or voicemail typed up afterwards, an assistant that accepts audio files may be enough."
+  },
+  "bestFor": "Deaf and hard-of-hearing people in the US or France who want private captions on normal mobile calls.",
+  "notFor": "People who want a trained human captioner on difficult calls, or anyone relying on captions alone in an emergency.",
+  "audience": [
+    "individual",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Federal funding covers eligible US residents only, under a conditional FCC certification that runs to 13 January 2027; people elsewhere use a paid plan, with the strongest presence in France."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free for eligible US residents with hearing loss, and in-person captions are free. Other users are told to ask for a paid plan. Checked 19 December 2026.",
+  "integrations": [
+    "iOS",
+    "Android"
+  ],
+  "alternatives": [
+    "InnoCaption",
+    "Rylo"
+  ],
+  "useCases": [
+    {
+      "slug": "hearing-and-speech-assistance",
+      "fitScore": 85,
+      "bestFor": "Private captions on everyday phone calls",
+      "limitations": "Accuracy drops with poor lines and strong accents; no human fallback",
+      "implementationNote": "Make test calls to family and a bank line before relying on it"
+    }
+  ],
+  "evidence": "An FCC National Test Lab report cited by the company measured average caption delay of 1.2 seconds against a 2.4 second average.",
+  "sources": [
+    "https://rogervoice.com/",
+    "https://rogervoice.com/pricing",
+    "https://rogervoice.com/fr/",
+    "https://docs.fcc.gov/public/attachments/DA-26-728A1.txt"
+  ],
+  "checkedAt": "2026-12-19"
+}
