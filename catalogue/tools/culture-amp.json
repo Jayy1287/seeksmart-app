@@ -1,0 +1,62 @@
+{
+  "slug": "culture-amp",
+  "name": "Culture Amp",
+  "vendor": "Culture Amp",
+  "websiteUrl": "https://www.cultureamp.com",
+  "slice": "people-operations",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Staff surveys and performance reviews with outside benchmarks, comment analysis and coaching for managers.",
+  "longDescription": "Culture Amp runs employee surveys, performance reviews, goals and one-to-one notes. HR chooses a tested questionnaire for engagement, joining, leaving or inclusion, and staff answer in their own language. The system groups written comments into themes, compares scores with other employers and suggests where each manager should act. Its AI Coach helps managers to plan a response, practise a hard conversation or draft a fair review. A newer product, Enso, gathers short confidential check-ins between surveys in Slack and is due for North American release in January 2027. The company is Australian and has customers of every size.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "Scores are compared with a benchmark drawn from more than 8,900 organisations and 21 million employees, and confidential replies are collected at scale. An assistant can summarise comments but has no such comparison.",
+    "assistantInstead": "With thirty staff, a free form and an assistant to group the comments gives most of the value, if you remove names first."
+  },
+  "bestFor": "Employers of 200 or more who want comparable engagement scores and will act on the results.",
+  "notFor": "Very small teams, where replies cannot stay anonymous, and firms wanting a published price.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price. Engage and Perform are quoted separately, with AI Coach included in both. Checked 19 December 2026.",
+  "integrations": [
+    "Slack",
+    "Microsoft Teams"
+  ],
+  "alternatives": [
+    "Lattice",
+    "Perceptyx",
+    "Workday Peakon"
+  ],
+  "useCases": [
+    {
+      "slug": "engagement-and-performance",
+      "fitScore": 91,
+      "bestFor": "Measuring engagement against other employers and helping managers to act on it.",
+      "limitations": "Surveys show what people will admit to, and scores fall if leaders ask and then do nothing.",
+      "implementationNote": "Run one short survey, share the results within two weeks, and ask each manager for a single action before surveying again."
+    }
+  ],
+  "evidence": "IT Brief (November 2026) reports a data set from over 8,900 organisations, as stated by the company; its site shows ratings of 4.5 on G2 and 4.6 on Capterra.",
+  "sources": [
+    "https://www.cultureamp.com/",
+    "https://www.cultureamp.com/platform/plans-and-pricing",
+    "https://www.cultureamp.com/platform/ai",
+    "https://itbrief.co.uk/story/culture-amp-launches-enso-ai-for-managers-in-slack"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "visier",
+  "name": "Visier",
+  "vendor": "Visier",
+  "websiteUrl": "https://www.visier.com",
+  "slice": "people-operations",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Joins HR, pay and hiring records to show who is likely to leave, what it costs and how you compare.",
+  "longDescription": "Visier is people analytics for large employers whose staff data is split across many systems. It builds one history for each employee, corrects for reorganisations, and applies more than 2,000 defined measures for turnover, pay equity, headcount and cost. Leaders can see which groups are at risk of leaving and compare rates with outside benchmarks. Its assistant, Vee, turns a plain question into a query on that data and returns a chart or short answer, limited to what the person asking may see. Other AI agents can draw on the same governed data. HR analysts use it for workforce plans, and managers use it for their own teams.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It calculates from defined measures over a full employee history, with permissions for every viewer and benchmarks from over 250 million HR data points. Uploading a staff file to an assistant gives none of those controls.",
+    "assistantInstead": "For one clean, anonymised spreadsheet of leavers, an assistant can produce the turnover rates and a chart."
+  },
+  "bestFor": "Employers with thousands of staff, several HR systems and someone responsible for people data.",
+  "notFor": "Small companies, or teams wanting a survey tool rather than analysis of existing records.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; sold by demonstration and quote. Checked 19 December 2026.",
+  "integrations": [
+    "Workday",
+    "Slack",
+    "Microsoft Teams"
+  ],
+  "alternatives": [
+    "One Model",
+    "Crunchr",
+    "Workday People Analytics"
+  ],
+  "useCases": [
+    {
+      "slug": "engagement-and-performance",
+      "fitScore": 88,
+      "bestFor": "Explaining turnover, predicting who may leave and testing whether retention spending works.",
+      "limitations": "Needs a data project and careful access rules; a risk score is a probability and must not decide anyone's job.",
+      "implementationNote": "Start with one costly turnover problem, check the figures against payroll, and agree who may see risk scores before launch."
+    },
+    {
+      "slug": "data-analysis",
+      "fitScore": 66,
+      "bestFor": "HR leaders who want to question governed staff data in plain language.",
+      "limitations": "Limited to workforce data, and Vee can misread an ambiguous question.",
+      "implementationNote": "Give analysts access first and keep a list of questions with known answers to test it."
+    }
+  ],
+  "evidence": "VKTR reported that its assistant was trained on 25 million anonymised records and 250 million benchmarks; Visier says Sunstate Equipment halved regretted departures.",
+  "sources": [
+    "https://www.visier.com/",
+    "https://www.visier.com/trust/ai-faqs/",
+    "https://www.vktr.com/talent-management/visier-moves-its-people-analytics-ai-assistant-vee-to-general-availability/",
+    "https://www.visier.com/resources/customers/vee-customer-stories/"
+  ],
+  "checkedAt": "2026-12-19"
+}

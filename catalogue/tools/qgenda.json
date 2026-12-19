@@ -1,0 +1,60 @@
+{
+  "slug": "qgenda",
+  "name": "QGenda",
+  "vendor": "QGenda",
+  "websiteUrl": "https://www.qgenda.com",
+  "slice": "people-operations",
+  "categorySlug": "healthcare",
+  "shortDescription": "Builds fair duty and on-call schedules for doctors, nurses and residents across a hospital or practice group.",
+  "longDescription": "QGenda schedules clinical staff, whose rotas depend on speciality, credentials, clinic sessions, leave and fair shares of nights. Schedulers set rules for each department and the software generates a balanced draft, which they adjust. On-call lists for every service sit in one place, so a ward can find the right doctor. Swaps are made on a phone and worked time feeds pay calculations. Linked products cover nurse scheduling, credentialing, residency management and exam-room use. Newer AI features answer questions about workforce data and help to produce reports. It is sold mainly to US hospitals, academic centres and physician groups.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It solves department rules, credentials, leave and night-shift fairness together, then keeps one live on-call list that the whole hospital uses. An assistant can draft a rota but cannot guarantee the rules or keep swaps in step.",
+    "assistantInstead": "A small practice with three or four doctors can ask an assistant for a draft on-call rotation and check it by hand."
+  },
+  "bestFor": "US hospitals, academic medical centres and large physician groups with many specialities and on-call lists.",
+  "notFor": "Small clinics, and retail-style shift work where customer demand matters more than credentials.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Pay, credentialing and residency functions follow US practice; the vendor has an international page, so ask about support elsewhere."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; sold by demonstration and quote. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Lightning Bolt (PerfectServe)",
+    "symplr",
+    "UKG"
+  ],
+  "useCases": [
+    {
+      "slug": "workforce-scheduling",
+      "fitScore": 91,
+      "bestFor": "Rules-based rotas and on-call lists for doctors across many departments.",
+      "limitations": "Rules need careful set-up, some complex teams still schedule by hand, and a clinical lead must approve cover.",
+      "implementationNote": "Write down one department's unwritten fairness rules, build them in, and compare three months of generated rotas with the manual ones."
+    }
+  ],
+  "evidence": "A Forrester study of January 2026, paid for by QGenda, drew on eight decision-makers at six health organisations and modelled a 430 per cent three-year return.",
+  "sources": [
+    "https://www.qgenda.com/",
+    "https://www.qgenda.com/qgenda-intelligence/",
+    "https://www.qgenda.com/provider-scheduling-review-sites/",
+    "https://tei.forrester.com/go/QGenda/HealthcareWorkforceManagementEbook"
+  ],
+  "checkedAt": "2026-12-19"
+}

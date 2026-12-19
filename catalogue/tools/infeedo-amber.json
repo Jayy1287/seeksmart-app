@@ -1,0 +1,71 @@
+{
+  "slug": "infeedo-amber",
+  "name": "Amber by inFeedo",
+  "vendor": "inFeedo",
+  "websiteUrl": "https://www.infeedo.ai",
+  "slice": "people-operations",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Chats with every employee at set points in their job, flags who may leave and answers HR questions.",
+  "longDescription": "Amber replaces much of the yearly staff survey with short chats through the year. It contacts people at set moments, such as the first month, an anniversary or after leave, by email, text, Teams, Slack or WhatsApp in about 30 languages. Each reply shapes the next question. HR receives a mood score, the main themes and a ranked list of people to meet, including those who have gone quiet. A separate module answers questions about leave, payslips and policy, raises tickets and follows them up. It comes from India and is used by large employers with many young or spread-out staff, including Genpact.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It contacts thousands of people at the right point in their employment, remembers earlier replies and ranks who needs a conversation. An assistant waits to be asked and holds no history of your staff.",
+    "assistantInstead": "For a one-off pulse, write five questions with an assistant and send them with a free form."
+  },
+  "bestFor": "Large employers in services, banking and technology, especially in India and Asia, with high early turnover.",
+  "notFor": "Small teams, where a manager can simply talk to everyone, or staff groups who distrust monitoring.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; listening and automation modules are quoted separately. Checked 19 December 2026.",
+  "integrations": [
+    "WhatsApp",
+    "Microsoft Teams",
+    "Slack",
+    "Google Chat"
+  ],
+  "alternatives": [
+    "Culture Amp",
+    "Leena AI",
+    "Perceptyx"
+  ],
+  "useCases": [
+    {
+      "slug": "engagement-and-performance",
+      "fitScore": 86,
+      "bestFor": "Catching unhappiness in the first months of employment across a large, scattered workforce.",
+      "limitations": "Replies may be traceable unless set as anonymous, and a risk flag is only a prompt for a conversation.",
+      "implementationNote": "Tell staff who sees their replies, train HR to respond within days, and compare flagged names with actual leavers after six months."
+    },
+    {
+      "slug": "employee-support",
+      "fitScore": 77,
+      "bestFor": "Answering leave, payslip and policy questions through WhatsApp or Teams.",
+      "limitations": "A separate paid module that depends on links to your HR system, with less public proof than the surveys.",
+      "implementationNote": "Load the twenty most common questions first and review unanswered ones each week with HR."
+    }
+  ],
+  "evidence": "Fortune (June 2023) reported that Genpact has used Amber since 2018 in place of regular surveys and tied leaders' bonuses to its results; inFeedo says 130,000 Genpact staff are covered.",
+  "sources": [
+    "https://www.infeedo.ai/",
+    "https://www.infeedo.ai/listening",
+    "https://www.infeedo.ai/pricing",
+    "https://fortune.com/2023/06/26/genpact-ai-employees-satisfaction-engagement-retention-bonuses/"
+  ],
+  "checkedAt": "2026-12-19"
+}

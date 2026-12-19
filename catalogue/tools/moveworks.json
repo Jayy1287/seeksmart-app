@@ -1,0 +1,71 @@
+{
+  "slug": "moveworks",
+  "name": "Moveworks",
+  "vendor": "ServiceNow",
+  "websiteUrl": "https://www.moveworks.com",
+  "slice": "people-operations",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "One assistant where staff of large companies ask HR and IT for help and get the request completed.",
+  "longDescription": "Moveworks gives employees of large organisations one place to ask for help, in chat, on the web or on a phone. It searches company documents and more than 50 connected systems, then carries out tasks such as opening a ticket or completing a request, within each person's permissions. Questions it cannot settle go to the right team. Administrators use analytics to find weak articles and can build further agents. It works in over 100 languages. ServiceNow completed its purchase of the company in December 2025, and the product now also powers ServiceNow's own employee assistant, so its future is tied to that platform.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It works through company systems with each employee's permissions, so a request is completed and logged rather than merely explained. A personal assistant account has no such access or audit trail.",
+    "assistantInstead": "If staff only need policies explained, put the handbook in a shared ChatGPT or Claude project and name an HR contact."
+  },
+  "bestFor": "Companies with thousands of staff, several HR and IT systems and a busy internal help desk.",
+  "notFor": "Small firms, or buyers who do not want a roadmap that depends on ServiceNow.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; sold by demonstration and quote. Checked 19 December 2026.",
+  "integrations": [
+    "ServiceNow",
+    "Slack",
+    "SharePoint",
+    "Google Drive",
+    "Confluence",
+    "Outlook"
+  ],
+  "alternatives": [
+    "Wisq",
+    "Leena AI",
+    "ServiceNow HR Service Delivery"
+  ],
+  "useCases": [
+    {
+      "slug": "employee-support",
+      "fitScore": 90,
+      "bestFor": "Large workforces that send HR and IT questions to several different desks.",
+      "limitations": "Expensive to set up, weaker when articles are out of date, and now closely linked to ServiceNow.",
+      "implementationNote": "Clean up the fifty most-used HR and IT articles, connect one ticket system, and measure requests that return within a week."
+    },
+    {
+      "slug": "it-service-management",
+      "fitScore": 84,
+      "bestFor": "Settling routine IT requests in chat before they become tickets.",
+      "limitations": "It sits on top of a service desk and does not replace one for complex work.",
+      "implementationNote": "Begin with password, access and software requests, and require approval for any change in access rights."
+    }
+  ],
+  "evidence": "Contrary Research counted over 350 enterprise customers in October 2024, including Salesforce and Pinterest; Broadcom's figure of 88 per cent of requests solved without staff is published by Moveworks.",
+  "sources": [
+    "https://www.moveworks.com/",
+    "https://www.moveworks.com/us/en/customers",
+    "https://insider.govtech.com/california/sponsored/servicenow-completes-acquisition-of-moveworks",
+    "https://research.contrary.com/company/moveworks"
+  ],
+  "checkedAt": "2026-12-19"
+}

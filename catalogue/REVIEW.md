@@ -33,6 +33,7 @@ it is settled.
 - legal-contracts-research: LegalOn, Qistas
 - compliance-and-risk: thin for RegASK, Comp AI; TeamLease RegTech usage figures
 - legal-disputes-ip: Solve Intelligence, Supio, Mary, MarqVision
+- people-operations: Quinyx
 - recruiting: LinkedIn Hiring Assistant
 - customer-insight: Appbot, Chattermill, Conjointly, Dovetail, Enterpret, Lyssna, Tastewise
 
@@ -51,9 +52,9 @@ social-and-influence.
 
 ## Candidates
 - First reserves: TestGorilla, Moka AI (for the Asia areas), Entropik Decode, Nabla, HeartFlow, Track3D, Lorikeet
-- Site blocked, vet by hand: EvenUp, Jus AI (accepted from outside reviews), Drata (accepted from trade press), Vincent by Clio, Medallia (pricing page only), Riskified (rejected partly for this), Buildxact, Hand Talk, INDmoney, Envision
+- Site blocked, vet by hand: Leena AI, EvenUp, Jus AI (accepted from outside reviews), Drata (accepted from trade press), Vincent by Clio, Medallia (pricing page only), Riskified (rejected partly for this), Buildxact, Hand Talk, INDmoney, Envision
 - Suggested for another slice: Keeper and Basis (tax-and-audit), Botpress (ai-infrastructure)
-- Not vetted: Corsearch, CompuMark, MikeLegal, Rocket Lawyer, Klak, OpenCFO, Treasy, LeverPro, Abacum, Runway, Byron, Magnetic, 11x, Orum, Lusha, FullEnrich, Adobe LLM Optimizer, BrightLocal, Replicant, Level AI, Krisp, Bloomreach, Coveo, Inriver, Plytix, FASHN, Cognigy, Channel Talk, Zoho Desk, Lunit, Harrison.ai
+- Not vetted: Darwinbox, Buk, Flip, 7shifts (restaurants), Corsearch, CompuMark, MikeLegal, Rocket Lawyer, Klak, OpenCFO, Treasy, LeverPro, Abacum, Runway, Byron, Magnetic, 11x, Orum, Lusha, FullEnrich, Adobe LLM Optimizer, BrightLocal, Replicant, Level AI, Krisp, Bloomreach, Coveo, Inriver, Plytix, FASHN, Cognigy, Channel Talk, Zoho Desk, Lunit, Harrison.ai
 
 ## Gaps found
 - Bangladesh, Nepal and Sri Lanka; Latin American and Arabic music and healthcare
@@ -61,3 +62,4 @@ social-and-influence.
 - Cheap invoice chasing for very small firms
 - Lesson planning; a simple proposal tool for very small firms; forecasting for small shops outside Shopify
 - A contract reader for individuals; legal tools for Australia and New Zealand
+- A low-cost HR question tool for small employers; African rota tools

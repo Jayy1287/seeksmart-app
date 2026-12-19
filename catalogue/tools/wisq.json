@@ -1,0 +1,64 @@
+{
+  "slug": "wisq",
+  "name": "Wisq Harper",
+  "vendor": "Wisq",
+  "websiteUrl": "https://www.wisq.com",
+  "slice": "people-operations",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "An AI HR generalist that handles leave, policy and conduct cases from first question to documented outcome.",
+  "longDescription": "Harper, made by Wisq, takes on the routine case work of an HR department. An employee or manager writes in Teams, Slack, email or text. Harper checks the policy, the person's role, location and length of service, then answers with the source or starts the process. For leave it checks eligibility and opens the request; for an attendance problem it guides the manager and drafts a warning for review. Sensitive matters are passed to a named person. HR can see every exchange and the subjects that are rising. Its customers include Breeze Airways and FICO, and it is designed mainly around US employment practice.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It applies your own policies to the employee's actual location, role and service record, then opens and documents the case in HR systems. An assistant can only give general advice based on what the person types.",
+    "assistantInstead": "For a general question about leave or how to phrase a warning, an assistant is enough; then check with HR or a lawyer."
+  },
+  "bestFor": "US employers with a thousand or more staff, spread-out teams and a small HR department.",
+  "notFor": "Small firms, or employers mainly governed by employment law outside the United States.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Examples and case handling centre on US rules such as FMLA leave; ask for proof before using it under other countries' laws."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; sold by demonstration and quote. Checked 19 December 2026.",
+  "integrations": [
+    "Slack",
+    "Microsoft Teams",
+    "Email",
+    "SMS"
+  ],
+  "alternatives": [
+    "Moveworks",
+    "Leena AI",
+    "Lattice"
+  ],
+  "useCases": [
+    {
+      "slug": "employee-support",
+      "fitScore": 88,
+      "bestFor": "HR cases that need policy, eligibility and paperwork handled together.",
+      "limitations": "A wrong answer on leave or discipline has legal effects, so HR or counsel must review those outcomes.",
+      "implementationNote": "Open with policy questions only, sample fifty answers a week with HR, then add leave; keep dismissals and complaints with people."
+    }
+  ],
+  "evidence": "Breeze Airways' people chief described daily use in a podcast run by another HR company; the airline's figure of 91 per cent of HR questions settled without a person is published by Wisq.",
+  "sources": [
+    "https://www.wisq.com/",
+    "https://www.wisq.com/harper",
+    "https://www.allvoices.co/podcast/building-a-people-first-airline-at-one-new-aircraft-a-month",
+    "https://www.prnewswire.com/news-releases/harper-by-wisq-named-a-2025-top-hr-product-of-the-year-by-hr-executive-302526491.html"
+  ],
+  "checkedAt": "2026-12-19"
+}

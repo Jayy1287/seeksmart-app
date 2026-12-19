@@ -1,0 +1,64 @@
+{
+  "slug": "sona",
+  "name": "Sona",
+  "vendor": "Sona",
+  "websiteUrl": "https://www.sona.ai",
+  "slice": "people-operations",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Rotas, HR and payroll for UK care providers and hospitality groups, with forecasting and agency-cost control.",
+  "longDescription": "Sona joins rostering, time records, HR files, absence and payroll for organisations whose staff work away from a desk. It is strongest in UK social care and hospitality. Care providers use it to see contracted hours against hours delivered, offer open shifts to their own staff before calling an agency, and handle several pay rates. Restaurants and hotels use its forecasts to set staffing by expected trade. An assistant named Raffy explains changes in cost or cover and suggests what a manager should do next. The output is a published rota, approved hours and payroll. A different product range is sold in the United States.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It holds live contracts, absence, pay rates and shift cover in one record, so it can offer a gap to the right staff and carry the hours into payroll. An assistant sees none of that and cannot publish a shift.",
+    "assistantInstead": "If you need wording for a staff message or a simple rota for one home, an assistant will do."
+  },
+  "bestFor": "UK care groups and restaurant or hotel companies with many sites, mixed contracts and high agency spend.",
+  "notFor": "Single-site businesses wanting a published price, and office-based employers with fixed hours.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "retail-and-hospitality",
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "uk-ireland",
+      "north-america"
+    ],
+    "note": "Payroll and care features are built for the UK; the US product range is different."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; the cost is set after a consultation. UK public bodies can buy through the G-Cloud 15 framework. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Quinyx",
+    "Deputy",
+    "Legion"
+  ],
+  "useCases": [
+    {
+      "slug": "workforce-scheduling",
+      "fitScore": 86,
+      "bestFor": "Filling care or hospitality shifts with own staff first and seeing the pay effect at once.",
+      "limitations": "Narrow sector focus, quote-only pricing, and most of the benefit comes from replacing several systems together.",
+      "implementationNote": "Record current agency spend and unfilled shifts, move one region across, and run payroll in parallel for two pay periods."
+    }
+  ],
+  "evidence": "Listed on the UK government G-Cloud 15 framework; named customers Salutem Healthcare and Liaise report savings of £1.3m in four months and £1m in a year, figures published by Sona.",
+  "sources": [
+    "https://www.sona.ai/",
+    "https://www.sona.ai/customer-stories",
+    "https://www.sona.ai/pricing",
+    "https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/647931223477276"
+  ],
+  "checkedAt": "2026-12-19"
+}

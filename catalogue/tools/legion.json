@@ -1,0 +1,60 @@
+{
+  "slug": "legion",
+  "name": "Legion",
+  "vendor": "Legion Technologies",
+  "websiteUrl": "https://legion.co",
+  "slice": "people-operations",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Plans labour and shifts for very large hourly workforces, with a separate demand forecast for every location.",
+  "longDescription": "Legion is workforce management for chains with thousands of hourly staff, such as grocers, convenience stores, restaurants and specialty retailers. It builds a separate forecast for each demand driver at each location, using weather, holidays and local events, and shows how far each forecast can be trusted. It then weighs budget, labour standards, employee preferences and union or fair-workweek rules together before producing a schedule. Managers review it and district managers see exceptions across sites. Time clocks, shift offers, messaging and early access to earned wages are available in the same product. Most of its named customers are North American chains.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It trains a forecast for each demand driver at each site and solves budget, preference and labour-law limits at once for thousands of shifts. An assistant cannot connect to those feeds or keep rotas updated every week.",
+    "assistantInstead": "For a one-off staffing plan or a handful of shifts, give an assistant your sales figures and opening hours."
+  },
+  "bestFor": "North American retail, grocery and restaurant chains with hundreds of sites and tight labour budgets.",
+  "notFor": "Independent shops and small groups; Homebase or Deputy cost less and can be set up without a project.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; sold by demonstration and quote. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Quinyx",
+    "Deputy",
+    "UKG"
+  ],
+  "useCases": [
+    {
+      "slug": "workforce-scheduling",
+      "fitScore": 90,
+      "bestFor": "Large chains that need labour budgets, forecasts and rotas decided together.",
+      "limitations": "A long roll-out that depends on clean labour standards, and store managers may resist handing over the rota.",
+      "implementationNote": "Agree labour standards first, pilot in one district, and track manager edits: frequent changes show where the model is wrong."
+    }
+  ],
+  "evidence": "Nucleus Research (April 2026) found users cut scheduling time by 57 per cent on average; Helzberg reports 66 per cent. A separate Forrester study was paid for by Legion.",
+  "sources": [
+    "https://legion.co/",
+    "https://legion.co/products/schedule-optimization/",
+    "https://nucleusresearch.com/research/single/how-legion-wfm-reduces-frontline-labor-costs-across-retail-and-food-service/"
+  ],
+  "checkedAt": "2026-12-19"
+}

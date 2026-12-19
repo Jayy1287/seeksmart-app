@@ -1,0 +1,66 @@
+{
+  "slug": "quinyx",
+  "name": "Quinyx",
+  "vendor": "Quinyx AB",
+  "websiteUrl": "https://www.quinyx.com",
+  "slice": "people-operations",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Forecasts staffing need and drafts compliant rotas for European retail, logistics and hospitality chains.",
+  "longDescription": "Quinyx plans shift work for employers with many sites, mostly in retail, warehousing, hospitality, facilities and healthcare. It turns sales, footfall and order data into an hour-by-hour estimate of the people needed, then proposes a schedule that respects skills, budgets and local working-time rules. Managers adjust and publish it, while staff use a phone app to swap shifts, clock in, read messages and complete tasks. Head office can compare stores and move people between them. The company is Swedish and offers its site in seven languages, so it suits groups that run the same process across several European countries.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It forecasts demand for each site from live trading data, then solves the rota against skills, budget and labour rules for thousands of people. An assistant has neither the feeds nor a scheduling engine of that scale.",
+    "assistantInstead": "If you only want a fair weekly rota for one shop, describe the shifts and availability to ChatGPT or Claude and check the result."
+  },
+  "bestFor": "Retail, warehouse and hospitality groups with hundreds of shift workers in several European countries.",
+  "notFor": "Single sites and small teams, which will find the quote process and consultant-led set-up too heavy.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "manufacturing-and-logistics",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price. Quinyx quotes after asking about headcount, locations and the features wanted. Checked 19 December 2026.",
+  "integrations": [
+    "Payroll systems",
+    "HR systems"
+  ],
+  "alternatives": [
+    "Deputy",
+    "Legion",
+    "Sona"
+  ],
+  "useCases": [
+    {
+      "slug": "workforce-scheduling",
+      "fitScore": 89,
+      "bestFor": "Forecast-led rotas across many stores or depots in more than one European country.",
+      "limitations": "Needs clean sales or volume data for each site, and the price is not published.",
+      "implementationNote": "Start with five to ten stores, compare forecast with actual sales for a month, and have local HR confirm each country's rules."
+    }
+  ],
+  "evidence": "Vendor sources only: Quinyx reports a Leader place in Gartner's 2026 workforce management report, and its trade-show notice names HMV, Mango and Sweaty Betty, with HMV staff completing over 99% of set tasks.",
+  "sources": [
+    "https://www.quinyx.com/",
+    "https://www.quinyx.com/workforce-management/retail",
+    "https://www.quinyx.com/pricing",
+    "https://www.retailtechnologyshow.com/exhibitor-news/quinyx-presents-next-gen-workforce-solutions-and-unveils-latest-research-on-retail-staff-s-peak-season-strain"
+  ],
+  "checkedAt": "2026-12-19"
+}

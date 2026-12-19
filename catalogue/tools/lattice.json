@@ -1,0 +1,74 @@
+{
+  "slug": "lattice",
+  "name": "Lattice",
+  "vendor": "Lattice",
+  "websiteUrl": "https://lattice.com",
+  "slice": "people-operations",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Reviews, goals, one-to-ones and surveys in one place, with AI drafts based on evidence from the year.",
+  "longDescription": "Lattice is performance and engagement software with published prices. Managers keep one-to-one notes, feedback and goals there through the year. At review time the AI agent drafts an assessment from those records, which the manager edits, and HR compares ratings between teams. Surveys for pulse, joining and leaving are sold as a separate module, with AI analysis of trends. Staff can also ask the agent about policy and growth, and managers can ask how to handle a difficult talk. Pay reviews and career plans are add-ons. It is used mostly by office-based companies, including GoCardless and LiveRamp, often beside a main HR system.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It drafts reviews from a year of dated notes, goals and peer feedback that it already holds, and runs the whole review cycle with permissions. An assistant only knows what one manager remembers to paste in.",
+    "assistantInstead": "If you write three reviews a year, paste your own notes without names into an assistant and edit the draft."
+  },
+  "bestFor": "Office-based companies of about fifty to a few thousand staff that want regular reviews and goals.",
+  "notFor": "Shift-based workforces without email, and firms that cannot meet the $4,000 yearly minimum.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "professional-services",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Billed in US dollars only."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 4,
+  "pricingNote": "Engagement $4, Goals $8 and Performance $10 per seat a month; pay reviews add $6 and career plans $4. Billed yearly, with a $4,000 minimum agreement. Checked 19 December 2026.",
+  "integrations": [
+    "Slack",
+    "Microsoft Teams",
+    "Jira",
+    "Salesforce",
+    "Workday"
+  ],
+  "alternatives": [
+    "Culture Amp",
+    "15Five",
+    "Leapsome"
+  ],
+  "useCases": [
+    {
+      "slug": "engagement-and-performance",
+      "fitScore": 87,
+      "bestFor": "Running reviews, goals and surveys together with less writing for managers.",
+      "limitations": "Drafts are only as fair as the notes behind them, and its survey benchmarks are less of a focus than at Culture Amp.",
+      "implementationNote": "Use one-to-one notes and feedback for a quarter before the first AI-drafted review, and have managers confirm each claim."
+    },
+    {
+      "slug": "employee-support",
+      "fitScore": 66,
+      "bestFor": "Answering policy and career questions for staff already using Lattice.",
+      "limitations": "It answers and coaches; it is not a full HR case system.",
+      "implementationNote": "Upload current policies only, remove old versions, and publish a contact for anything personal."
+    }
+  ],
+  "evidence": "Newsweek covered the launch of its HR agent; Lattice reports that GoCardless raised review completion from 62 to 100 per cent and cites over 3,300 five-star G2 reviews.",
+  "sources": [
+    "https://lattice.com/pricing",
+    "https://lattice.com/platform/ai-agent",
+    "https://www.newsweek.com/nw-ai/lattice-ceo-sarah-franklin-artificial-intelligence-ai-platform-enhancements-2051078"
+  ],
+  "checkedAt": "2026-12-19"
+}

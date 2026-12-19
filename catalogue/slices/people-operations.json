@@ -1,0 +1,202 @@
+{
+  "slice": "people-operations",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most where the rules are many and the facts change daily: matching shifts to demand, answering routine leave and pay questions, and spotting patterns in thousands of staff comments. It depends on correct rules, current policies and clean records. It should not decide discipline, pay or dismissal, and a risk score is only a reason to talk to someone. A small team with fixed hours rarely needs more than a spreadsheet, an assistant and a manager who listens.",
+  "useCases": [
+    {
+      "slug": "workforce-scheduling",
+      "outcome": "Each shift has the right number of qualified people, the rota is fair and legal, and staff know their hours well in advance.",
+      "painPoints": [
+        "Managers lose hours each week building the rota by hand",
+        "Too many staff on quiet days and too few when it is busy",
+        "Sickness and swaps leave gaps that cost agency fees or overtime"
+      ],
+      "requiredInputs": [
+        "Staff availability, skills, contracts and qualifications",
+        "Past sales, bookings or patient numbers by hour",
+        "Break, rest, overtime and notice rules checked by HR"
+      ],
+      "successMetrics": [
+        "Manager hours spent on each rota",
+        "Overtime and agency cost as a share of pay",
+        "Shifts changed within 48 hours of starting"
+      ],
+      "implementationSteps": [
+        "Write down the real rules, including the unwritten fairness ones",
+        "Load availability and at least three months of demand data",
+        "Run one site beside the old rota for a month",
+        "Review manager changes and staff complaints before adding sites"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "3-8 weeks",
+      "asks": [
+        "I spend every Sunday night doing next week's rota",
+        "Someone calls in sick and I have to ring ten people to cover",
+        "We are packed on Fridays and everyone is standing about on Tuesdays",
+        "The same nurses always end up with the bad nights and they are fed up",
+        "I never know if I am breaking the rules on breaks and overtime",
+        "Staff text me their days off and I lose track",
+        "Our agency bill is huge because we fill gaps at the last minute",
+        "Two people turned up for the same shift and nobody for the other"
+      ]
+    },
+    {
+      "slug": "employee-support",
+      "outcome": "Staff get a correct answer or a finished request at any hour, and personal or serious matters reach a named person.",
+      "painPoints": [
+        "HR answers the same leave and payslip questions every day",
+        "Night and field staff cannot reach the office when it is open",
+        "Policies sit in old documents that contradict each other"
+      ],
+      "requiredInputs": [
+        "Current policies with an owner and a review date",
+        "Safe access to leave, payroll and ticket systems",
+        "A list of topics that must always go to a person"
+      ],
+      "successMetrics": [
+        "Routine questions settled without HR",
+        "Wrong or disputed answers found in weekly samples",
+        "Time from request to completed action"
+      ],
+      "implementationSteps": [
+        "List the thirty most common questions from the last quarter",
+        "Correct the policy behind each one and remove old copies",
+        "Open to one department with HR reading every conversation",
+        "Add actions such as leave requests only after answers prove reliable"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "4-10 weeks",
+      "asks": [
+        "Everyone asks me how many holiday days they have left",
+        "I work nights and HR is never there when I need them",
+        "I do not know who to ask about my payslip being wrong",
+        "New starters message me all day with the same questions",
+        "The staff handbook is 80 pages and nobody reads it",
+        "I need to take time off for my mum and do not know what I am allowed",
+        "Managers keep giving different answers about the same rule",
+        "It takes a week to get a letter for my landlord from HR"
+      ]
+    },
+    {
+      "slug": "engagement-and-performance",
+      "outcome": "Leaders learn early what is driving people away, and managers give fair reviews based on evidence from the whole year.",
+      "painPoints": [
+        "Good people resign and the reasons only come out on their last day",
+        "The yearly survey produces a report and no change",
+        "Reviews depend on what the manager remembers from last month"
+      ],
+      "requiredInputs": [
+        "An up-to-date staff list with teams, managers and start dates",
+        "A clear promise about who can see replies",
+        "Notes, goals and feedback recorded through the year"
+      ],
+      "successMetrics": [
+        "Unwanted leavers in the first year",
+        "Managers who completed an agreed action after a survey",
+        "Reviews finished on time with written evidence"
+      ],
+      "implementationSteps": [
+        "Choose one question to answer, such as why new starters leave",
+        "Tell staff what is collected, who sees it and what it is not used for",
+        "Run a short survey or connect leaver records for one group",
+        "Publish the results, take one action and measure again"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-3 months",
+      "asks": [
+        "Good people keep leaving and I only find out why at the end",
+        "I think the team is unhappy but nobody will say it to my face",
+        "We did a staff survey and then nothing happened",
+        "Half of our new starters are gone in three months",
+        "I have twelve reviews to write and cannot remember what people did in spring",
+        "I want to know if we pay people fairly",
+        "I manage people now and nobody showed me how to have a hard talk",
+        "My boss only ever remembers my last mistake"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "stop-building-the-rota-on-sunday-night",
+      "name": "Stop building the rota on Sunday night",
+      "description": "Let software draft shifts from expected trade, staff availability and legal rules, so the manager only checks and adjusts.",
+      "painPoint": "The rota takes hours, pleases nobody and still leaves gaps on the busiest day.",
+      "expectedBenefit": "Less manager time on planning, fewer last-minute calls, and wage cost visible before the rota goes out.",
+      "startingPoint": "Pick your least complicated site. Try Homebase or Deputy for a small business, Rakushifu in Japan, and Quinyx, Sona or Legion for a large group.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "3-8 weeks",
+      "successMetrics": [
+        "Hours spent on each rota",
+        "Uncovered shifts each week",
+        "Overtime and agency cost"
+      ],
+      "businessFunction": "human-resources",
+      "industries": [
+        "retail-and-hospitality",
+        "healthcare-operations",
+        "manufacturing-and-logistics",
+        "local-services"
+      ],
+      "useCases": [
+        "workforce-scheduling"
+      ]
+    },
+    {
+      "slug": "answer-staff-questions-on-every-shift",
+      "name": "Answer staff questions on every shift",
+      "description": "Give employees one place, on chat or phone, to ask about leave, pay and policy and to start the request.",
+      "painPoint": "Night, field and shop staff wait days for answers the office gives in a minute.",
+      "expectedBenefit": "HR spends its time on people with real problems, while routine requests are finished the same day.",
+      "startingPoint": "Collect thirty real questions, correct the policies behind them, then test Moveworks, Wisq or Amber with one department and weekly checks by HR.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "4-10 weeks",
+      "successMetrics": [
+        "Questions settled without HR",
+        "Errors found in weekly samples",
+        "Time to complete a request"
+      ],
+      "businessFunction": "human-resources",
+      "industries": [
+        "retail-and-hospitality",
+        "travel-and-tourism",
+        "healthcare-operations",
+        "technology-and-cybersecurity"
+      ],
+      "useCases": [
+        "employee-support"
+      ]
+    },
+    {
+      "slug": "find-out-why-people-leave",
+      "name": "Find out why people leave before they resign",
+      "description": "Ask short questions at the moments when people usually decide to go, and compare the answers with who actually leaves.",
+      "painPoint": "Resignations come as a surprise and each one costs months of hiring and training.",
+      "expectedBenefit": "Managers hear about fixable problems while the person is still there, and spending goes to what keeps people.",
+      "startingPoint": "Work out your first-year leaver rate, choose one group, and try Amber or Culture Amp for listening or Visier if you already hold years of records.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-4 months",
+      "successMetrics": [
+        "First-year leavers",
+        "Share of flagged concerns answered within a week",
+        "Reply rate over time"
+      ],
+      "businessFunction": "human-resources",
+      "industries": [
+        "professional-services",
+        "technology-and-cybersecurity",
+        "finance-and-accounting",
+        "healthcare-operations"
+      ],
+      "useCases": [
+        "engagement-and-performance"
+      ]
+    }
+  ],
+  "gaps": "No low-cost HR question service for small employers was good enough; an assistant with the handbook covers most of it. Leena AI could not be verified because its site and most independent pages refused access. Good products left out only for lack of space, and worth a regional or sector look: Darwinbox (India, Southeast Asia and the Gulf), Buk (Chile, Peru, Colombia and Mexico), Flip (European frontline staff) and 7shifts (restaurants). TeamSpirit's AI shift agent in Japan is too new to judge. No strong African rota product was found, though it was not searched for separately. Most results in this field are published by vendors, and peer-reviewed evidence on fairness covers research systems, not the products listed."
+}

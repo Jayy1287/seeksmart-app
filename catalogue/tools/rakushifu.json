@@ -1,0 +1,65 @@
+{
+  "slug": "rakushifu",
+  "name": "Rakushifu",
+  "vendor": "Crossbit (SmartHR group)",
+  "websiteUrl": "https://rakushifu.jp",
+  "slice": "people-operations",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Japanese shift planning that collects staff requests through LINE, with automatic rotas for care and clinics.",
+  "longDescription": "Rakushifu (らくしふ) is a Japanese shift system for shops, restaurants, care homes and clinics. Staff send their preferred days through the LINE messaging app they already have, reminders go out before the deadline, and requests land in the rota without retyping. Managers see labour cost, hour limits and gaps as they adjust, and head office can view every branch. A related service, Rakushifu Automation, drafts care and medical rotas from night-shift limits, qualifications, skills and who works well together. When somebody is absent mid-month it proposes a repair that changes as few shifts as possible. SmartHR bought the maker in May 2026.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It gathers requests from each worker by LINE and solves night-shift, qualification and rest limits together, then repairs a published rota after an absence. An assistant has no link to staff and can miss rule conflicts.",
+    "assistantInstead": "A shop with five regular staff can paste their requests into an assistant and check the table it returns."
+  },
+  "bestFor": "Shops, restaurants, care homes and clinics in Japan whose staff use LINE and submit changing requests.",
+  "notFor": "Employers outside Japan, and teams that need contracts or support in English.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Built for Japan: Japanese interface, LINE messaging, Japanese labour rules and bank-transfer billing."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 45,
+  "pricingNote": "Monthly-payment plan ¥7,200 (about $45) for up to 20 people, then ¥360 each; annual payment ¥6,000. Both need a one-year contract, plus ¥10,000 per shop to start, before tax. Automatic rotas cost extra; care and medical prices differ. Checked 19 December 2026.",
+  "integrations": [
+    "LINE",
+    "LINE WORKS",
+    "SmartHR"
+  ],
+  "alternatives": [
+    "TeamSpirit AI Shift Agent",
+    "oplus"
+  ],
+  "useCases": [
+    {
+      "slug": "workforce-scheduling",
+      "fitScore": 87,
+      "bestFor": "Collecting requests from part-time staff in Japan and building rotas across shops or care homes.",
+      "limitations": "Japanese only; automatic creation is an added option and the repair feature was still labelled beta in September 2026.",
+      "implementationNote": "Run one branch for a full month, list qualification and rest rules first, and keep the manager responsible for the final rota."
+    }
+  ],
+  "evidence": "IT Leaders reported in June 2026 that Godiva Japan, with over 300 shops, cut monthly rota work per shop from four or five hours to one or two, based on the maker's announcement.",
+  "sources": [
+    "https://rakushifu.jp/",
+    "https://rakushifu.jp/price/",
+    "https://it.impress.co.jp/articles/-/29486",
+    "https://cloud.watch.impress.co.jp/docs/news/2139402.html"
+  ],
+  "checkedAt": "2026-12-19"
+}
