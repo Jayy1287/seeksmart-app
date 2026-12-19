@@ -1,0 +1,64 @@
+{
+  "slug": "ada-health",
+  "name": "Ada",
+  "vendor": "Ada Health",
+  "websiteUrl": "https://ada.com/",
+  "slice": "wellbeing-and-health",
+  "categorySlug": "healthcare",
+  "shortDescription": "Free symptom checker that asks tailored questions and suggests possible causes and how soon to seek care.",
+  "longDescription": "Ada interviews you about a symptom, choosing each next question from your earlier answers, age, sex and history. At the end it lists conditions that fit, how many people with similar answers had them, and whether to look after yourself, see a doctor or go to emergency care. You can export the assessment to show a clinician. It runs on a curated medical knowledge base and a probability model, so it asks about things you may not have thought to mention. Members of the public use it free; health systems and drug companies license it. It does not diagnose, and a health professional should confirm anything it raises.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "regulated"
+    ],
+    "why": "A probabilistic medical model chooses each question and is registered as a Class IIa medical device under EU rules. In one emergency department study it gave unsafe advice less often than ChatGPT 3.5.",
+    "assistantInstead": "To understand a diagnosis you already have or draft questions for your doctor, an assistant works well."
+  },
+  "bestFor": "Adults unsure whether a new symptom can wait, who want a careful set of questions and a summary to show the doctor.",
+  "notFor": "Emergencies, babies and young children, complex multiple illnesses, or judging a rash or mole by eye.",
+  "audience": [
+    "individual",
+    "enterprise"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Offered in several languages including English, German, Spanish, Portuguese, Romanian and Swahili."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free for individuals. Health systems and pharmaceutical companies pay by quote. Checked 20 December 2026.",
+  "integrations": [
+    "iOS",
+    "Android",
+    "Web"
+  ],
+  "alternatives": [
+    "Symptomate",
+    "Ubie"
+  ],
+  "useCases": [
+    {
+      "slug": "symptom-and-skin-checks",
+      "fitScore": 87,
+      "bestFor": "Working out how urgently a new symptom needs care",
+      "limitations": "14% of its advice was judged too risky by at least two doctors in a small hospital study, so trust your instinct if you feel very unwell",
+      "implementationNote": "Answer not sure where you are not sure, then take the exported report to your appointment"
+    }
+  ],
+  "evidence": "In a US emergency department study (2023) doctors judged 14% of Ada's triage advice unsafe, against 41% for ChatGPT 3.5 and 22% for ChatGPT 4; only 37 cases were rated.",
+  "sources": [
+    "https://ada.com/app/",
+    "https://ada.com/terms-and-conditions/",
+    "https://pubmed.ncbi.nlm.nih.gov/37788063/",
+    "https://pubmed.ncbi.nlm.nih.gov/36121688/"
+  ],
+  "checkedAt": "2026-12-20"
+}

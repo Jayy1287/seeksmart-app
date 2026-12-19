@@ -1,0 +1,66 @@
+{
+  "slug": "samsung-sleep-apnea-feature",
+  "name": "Samsung Sleep Apnea Feature",
+  "vendor": "Samsung Electronics",
+  "websiteUrl": "https://www.samsung.com/us/apps/samsung-health-monitor/",
+  "slice": "wellbeing-and-health",
+  "categorySlug": "healthcare",
+  "shortDescription": "Galaxy Watch check that looks for signs of moderate to severe sleep apnoea over two nights of wear.",
+  "longDescription": "This feature in the Samsung Health Monitor app uses the blood-oxygen sensor in a Galaxy Watch to look for repeated dips that happen when breathing stops during sleep. You switch it on, wear the watch for two nights within ten days, and receive a result saying whether signs of moderate to severe obstructive sleep apnoea were found. It is meant for adults who have never been diagnosed and who wonder whether snoring or daytime tiredness needs a doctor. It is a screening step only. A positive result needs a proper sleep study arranged by a doctor, and a negative one does not rule apnoea out if symptoms continue, particularly milder forms.",
+  "edge": {
+    "types": [
+      "regulated",
+      "real-world-input"
+    ],
+    "why": "It measures oxygen dips while you sleep and turns them into a yes or no flag authorised by the FDA for use without a prescription. An assistant can only work from what you remember.",
+    "assistantInstead": "If you only want to know the warning signs of sleep apnoea or fill in a risk questionnaire, an assistant is enough."
+  },
+  "bestFor": "Adults of 22 and over who snore or wake tired, already own a Galaxy Watch4 or later, and want a reason to see a doctor.",
+  "notFor": "People already diagnosed, children, iPhone owners, or checking whether CPAP treatment is working.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Checked against the US version. The feature is also offered elsewhere, but only where the local regulator has allowed it."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "No extra charge, but it needs a Galaxy Watch4 or later and a compatible Galaxy phone. Checked 20 December 2026.",
+  "integrations": [
+    "Galaxy Watch",
+    "Galaxy smartphones"
+  ],
+  "alternatives": [
+    "Apple Watch sleep apnea notifications"
+  ],
+  "useCases": [
+    {
+      "slug": "symptom-and-skin-checks",
+      "fitScore": 86,
+      "bestFor": "Deciding whether snoring or tiredness deserves a sleep study",
+      "limitations": "About a third of people without the condition were still flagged in the 2026 study, and mild apnoea is not covered",
+      "implementationNote": "Avoid alcohol and sleep medicines on the two test nights, then take any positive result to a doctor"
+    },
+    {
+      "slug": "sleep-and-chronic-conditions",
+      "fitScore": 74,
+      "bestFor": "A first screen for undiagnosed sleep apnoea",
+      "limitations": "Not for managing diagnosed apnoea or checking treatment",
+      "implementationNote": "Book a sleep study after a positive result, or if symptoms persist after a negative one"
+    }
+  ],
+  "evidence": "Stanford compared it with overnight sleep studies in 152 adults (2026): 94% sensitivity and 67% specificity for moderate to severe apnoea. Samsung funded the work.",
+  "sources": [
+    "https://www.samsung.com/us/apps/samsung-health-monitor/",
+    "https://www.news-medical.net/news/20261013/Consumer-smartwatch-helps-identify-adults-with-severe-sleep-apnea.aspx",
+    "https://pubmed.ncbi.nlm.nih.gov/42661136/"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "fibricheck",
+  "name": "FibriCheck",
+  "vendor": "Qompium",
+  "websiteUrl": "https://www.fibricheck.com/",
+  "slice": "wellbeing-and-health",
+  "categorySlug": "healthcare",
+  "shortDescription": "Checks heart rhythm in 60 seconds with a fingertip on the phone camera and flags possible atrial fibrillation.",
+  "longDescription": "FibriCheck turns the phone camera into a pulse sensor. You rest a finger on it for 60 seconds and an algorithm reads the pulse wave for irregular rhythms such as atrial fibrillation, which raises stroke risk and often comes and goes unnoticed. Each check gives a result, the recording, your heart rate and any symptoms you logged, in a report made to show a doctor. On the cheaper plan you can pay for a medical expert to look at an abnormal reading; the dearer plan includes those reviews. It gives a possible finding and never a diagnosis, so a doctor must confirm it, normally with an ECG. General lifestyle insights in the same app are not medical results.",
+  "edge": {
+    "types": [
+      "regulated",
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "It measures a live pulse signal through the camera and grades the rhythm with an algorithm the FDA cleared (K232804). A chatbot can only discuss a reading you already have.",
+    "assistantInstead": "To understand what atrial fibrillation is or prepare for a cardiology visit, an assistant is enough."
+  },
+  "bestFor": "Adults with on-and-off palpitations or a known rhythm problem who want to record the moment it happens without buying a device.",
+  "notFor": "Chest pain, fainting or breathlessness, which need emergency care; people with pacemakers; anyone who might change medicines on the result alone.",
+  "audience": [
+    "individual",
+    "enterprise"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "europe",
+      "uk-ireland",
+      "north-america",
+      "australia-nz",
+      "southeast-asia",
+      "east-asia"
+    ],
+    "note": "The company lists authorisation in the EU, UK, US, Australia, Singapore and Hong Kong. Some US access is through a doctor's prescription."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 7.48,
+  "pricingNote": "Essential is EUR 6.99 a month (about $7.48 at 1.07) and Premium, with expert reviews, EUR 24.99. Three-day free trial; some insurers pay. Prices vary by country. Checked 20 December 2026.",
+  "integrations": [
+    "iOS",
+    "Android"
+  ],
+  "alternatives": [
+    "KardiaMobile",
+    "Apple Watch ECG"
+  ],
+  "useCases": [
+    {
+      "slug": "symptom-and-skin-checks",
+      "fitScore": 84,
+      "bestFor": "Deciding whether palpitations need a doctor's attention",
+      "limitations": "Cannot detect a heart attack or stroke; poor signal from cold fingers; weaker in some people with darker skin or higher weight",
+      "implementationNote": "Measure at rest twice a day and whenever symptoms appear, then show the report to a doctor"
+    },
+    {
+      "slug": "sleep-and-chronic-conditions",
+      "fitScore": 80,
+      "bestFor": "Keeping a rhythm record between cardiology visits",
+      "limitations": "Spot checks miss episodes that happen between readings",
+      "implementationNote": "Agree with the cardiologist how often to measure and what should prompt a call"
+    }
+  ],
+  "evidence": "A 236-person study in npj Digital Medicine (2025) found 96.3% sensitivity and 99.3% specificity for atrial fibrillation against a 12-lead ECG across ten phone models.",
+  "sources": [
+    "https://www.fibricheck.com/pricing/",
+    "https://www.fibricheck.com/medical/",
+    "https://pubmed.ncbi.nlm.nih.gov/41266794/",
+    "https://api.fda.gov/device/510k.json?search=k_number:K232804",
+    "https://www.fibricheck.com/about-us/",
+    "https://www.fibricheck.com/for-providers/"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "deprexis",
+  "name": "deprexis",
+  "vendor": "GAIA",
+  "websiteUrl": "https://deprexis.com/",
+  "slice": "wellbeing-and-health",
+  "categorySlug": "healthcare",
+  "shortDescription": "Web-based self-help course for depression that adapts to your answers, on prescription in Germany.",
+  "longDescription": "deprexis is a 90-day online course for adults in a depressive episode, based on cognitive behavioural therapy. It runs as a written dialogue: you pick from possible replies, and the programme changes the next text, exercise and level of detail to suit. Topics include activity, unhelpful thoughts, acceptance, relationships and problem solving, with mood checks along the way. It is used alongside ordinary care from a doctor or therapist, and can fill the wait for a therapy place. In Germany the user hands in a prescription or a note of the diagnosis and receives an access code. The replies are pre-written and rule-driven, not free-form AI, which makes the content predictable and is the version that was tested.",
+  "edge": {
+    "types": [
+      "regulated"
+    ],
+    "why": "It is a listed digital health application in Germany, with a tailored course tested in twelve randomised trials. A chatbot improvises each reply and has no comparable trial record for depression.",
+    "assistantInstead": "To talk through a bad day or learn what cognitive behavioural therapy is, an assistant may do, but not to treat depression."
+  },
+  "bestFor": "Adults in Germany with a diagnosis of depression who are waiting for therapy or want structured work between visits.",
+  "notFor": "Anyone with recent suicidal thoughts, who needs urgent help, or with bipolar disorder or a psychotic illness such as schizophrenia: the maker says not to use it.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "europe"
+    ],
+    "note": "Offered by country, with German, English and French versions of the site. The free prescription route checked here is the German one."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 106.15,
+  "pricingNote": "Free on prescription with German statutory insurance. Self-payers pay EUR 297.50 once for 90 days, about $318, or $106 a month at 1.07, and still need a diagnosis. Checked 20 December 2026.",
+  "integrations": [
+    "Web"
+  ],
+  "alternatives": [
+    "HelloBetter",
+    "Selfapy"
+  ],
+  "useCases": [
+    {
+      "slug": "mental-wellbeing",
+      "fitScore": 91,
+      "bestFor": "A structured course for depression alongside a doctor's care",
+      "limitations": "Text-heavy, needs a diagnosis, and around a quarter of trial users drop out",
+      "implementationNote": "Ask your doctor for a prescription, then set two fixed half-hour sessions a week"
+    }
+  ],
+  "evidence": "A 2020 meta-analysis of twelve randomised trials with 2,901 people found a medium effect on depression (g = 0.51), with no sign that developer involvement changed the result.",
+  "sources": [
+    "https://deprexis.com/",
+    "https://de.deprexis.com/",
+    "https://pubmed.ncbi.nlm.nih.gov/31999743/",
+    "https://pubmed.ncbi.nlm.nih.gov/28686935/"
+  ],
+  "checkedAt": "2026-12-20"
+}

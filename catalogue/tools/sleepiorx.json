@@ -1,0 +1,67 @@
+{
+  "slug": "sleepiorx",
+  "name": "SleepioRx",
+  "vendor": "Big Health",
+  "websiteUrl": "https://www.bighealth.com/sleepio-rx",
+  "slice": "wellbeing-and-health",
+  "categorySlug": "healthcare",
+  "shortDescription": "Prescription app that treats chronic insomnia with a tailored course of cognitive behavioural therapy.",
+  "longDescription": "SleepioRx delivers cognitive behavioural therapy for insomnia, the treatment usually given by a sleep therapist, through a phone app. The person keeps a sleep diary, and the programme uses it to adapt sleep-window advice, relaxation exercises and work on worrying thoughts as the course goes on. Progress screens show how sleep is changing. A licensed US clinician prescribes it as an addition to usual care for adults of 18 and over, and the patient enters an access code to begin. It is a structured, rules-driven therapy programme rather than an open chat, so its content is the same content that was tested. The clinician remains in charge of the diagnosis and any medicines.",
+  "edge": {
+    "types": [
+      "regulated"
+    ],
+    "why": "It is an FDA-cleared treatment for chronic insomnia (K233577) with a fixed course tested in controlled trials and a diary that sets each next step. An assistant can describe the method but is not a cleared treatment.",
+    "assistantInstead": "For general sleep hygiene tips or help understanding what insomnia therapy involves, an assistant will do."
+  },
+  "bestFor": "US adults with insomnia lasting months who want a treatment without medicines and have a clinician willing to prescribe it.",
+  "notFor": "Suspected sleep apnoea, occasional bad nights, under-18s, or people who cannot safely cut their time in bed; ask a doctor first.",
+  "audience": [
+    "individual",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "SleepioRx is available only in the United States and on prescription."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price found. A clinician must order it, and Medicare billing codes exist for clinics but do not guarantee cover. Ask the clinic what you will pay. Checked 20 December 2026.",
+  "integrations": [
+    "iPhone"
+  ],
+  "alternatives": [
+    "Sleep Reset"
+  ],
+  "useCases": [
+    {
+      "slug": "sleep-and-chronic-conditions",
+      "fitScore": 90,
+      "bestFor": "Chronic insomnia in adults, alongside usual care",
+      "limitations": "US prescription only, no public price, and takes weeks of diary keeping and shorter nights at first",
+      "implementationNote": "Rule out sleep apnoea and review medicines with the clinician before starting"
+    },
+    {
+      "slug": "mental-wellbeing",
+      "fitScore": 66,
+      "bestFor": "Low mood or worry that is tied to long-term poor sleep",
+      "limitations": "Cleared for insomnia, not for depression or anxiety",
+      "implementationNote": "Treat it as sleep treatment and seek separate help for mood"
+    }
+  ],
+  "evidence": "FDA record K233577 confirms clearance in August 2024. The vendor cites 18 randomised trials, and NICE published guidance on the related Sleepio programme in 2022.",
+  "sources": [
+    "https://www.bighealth.com/sleepio-rx",
+    "https://apps.apple.com/us/app/sleepiorx/id6742593878",
+    "https://www.nice.org.uk/guidance/mtg70",
+    "https://api.fda.gov/device/510k.json?search=k_number:K233577"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "twin-health",
+  "name": "Twin Health",
+  "vendor": "Twin Health",
+  "websiteUrl": "https://usa.twinhealth.com/",
+  "slice": "wellbeing-and-health",
+  "categorySlug": "healthcare",
+  "shortDescription": "Sensor-led programme for type 2 diabetes that predicts how foods affect you and guides daily choices.",
+  "longDescription": "Twin Health sends members a glucose sensor, watch, body scales and, in some plans, a blood pressure cuff. The data feeds a model of the person's metabolism that predicts how their blood sugar will respond to particular foods, and the app turns that into daily advice on meals, activity, sleep and breathing. Doctors, nurses and coaches follow the same data and manage medicines as readings improve. Many US members join through an employer or health plan at no cost, and people in India can enrol directly. It suits adults with type 2 diabetes who can commit to wearing sensors and logging food. Medicines, above all insulin, must only be reduced by the treating clinician.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It learns from your own glucose, activity and sleep sensors to predict your response to a meal, with clinicians adjusting medicines on the same data. An assistant gives general diet advice and sees none of this.",
+    "assistantInstead": "For meal ideas or an explanation of HbA1c and common diabetes medicines, an assistant is enough."
+  },
+  "bestFor": "Adults with type 2 diabetes, in the US through a covered plan or in India directly, who want to cut medicines safely.",
+  "notFor": "Type 1 diabetes, pregnancy, a history of eating disorder, or anyone unwilling to wear sensors and log meals.",
+  "audience": [
+    "individual",
+    "enterprise"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "north-america",
+      "south-asia"
+    ],
+    "note": "Separate US and Indian services. US access is mostly through participating employers, unions and health plans."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Often free to US members whose employer or health plan covers it. No price is shown on the US member or Indian pages read; ask for a quote. Checked 20 December 2026.",
+  "integrations": [
+    "Continuous glucose monitor",
+    "Smart watch",
+    "Body composition scales"
+  ],
+  "alternatives": [
+    "Sugar.fit",
+    "Virta Health"
+  ],
+  "useCases": [
+    {
+      "slug": "sleep-and-chronic-conditions",
+      "fitScore": 86,
+      "bestFor": "Type 2 diabetes in someone ready to change daily habits",
+      "limitations": "Trials were company-linked, results come from sensors plus human coaching, and daily effort is high",
+      "implementationNote": "Bring your medicine list to the first visit and ask who will adjust insulin and how fast"
+    },
+    {
+      "slug": "nutrition-tracking",
+      "fitScore": 68,
+      "bestFor": "Seeing which meals push blood sugar up",
+      "limitations": "Only worthwhile as part of the diabetes programme",
+      "implementationNote": "Log meals honestly for the first weeks so predictions improve"
+    }
+  ],
+  "evidence": "In a 150-person Cleveland Clinic-led trial, 71% reached HbA1c below 6.5% on metformin at most after a year, against 2.4% with usual care, as reported by the company.",
+  "sources": [
+    "https://usa.twinhealth.com/for-members",
+    "https://usa.twinhealth.com/resources/cleveland-clinic-study",
+    "https://ind.twinhealth.com/about-program/",
+    "https://pubmed.ncbi.nlm.nih.gov/39372467/"
+  ],
+  "checkedAt": "2026-12-20"
+}

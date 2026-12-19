@@ -1,0 +1,61 @@
+{
+  "slug": "wysa",
+  "name": "Wysa",
+  "vendor": "Wysa (Touchkin)",
+  "websiteUrl": "https://www.wysa.com/",
+  "slice": "wellbeing-and-health",
+  "categorySlug": "healthcare",
+  "shortDescription": "Self-help chat app with exercises for stress, worry and low mood, with free chat and paid tools.",
+  "longDescription": "Wysa is a chat app with a penguin character that listens, asks short questions and then suggests an exercise from cognitive behavioural therapy, mindfulness or sleep routines. You can use it without giving your name. Talking to the chatbot is free; a subscription opens the whole exercise library, and a dearer one adds a human coach. An SOS section points to crisis resources, though the company states plainly that it is not a crisis app. Employers and health services also buy it for their staff and patients. It offers no diagnosis or treatment, and anyone whose low mood lasts more than two weeks or affects daily life should speak to a doctor or therapist.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "It leads you to a fixed library of exercises built for anxiety and low mood, and it has been put through randomised trials under its own name. General assistants follow no set programme and were not built for this.",
+    "assistantInstead": "For a one-off breathing exercise or help wording a difficult message, the assistant you already have is enough."
+  },
+  "bestFor": "Adults with everyday stress or mild low mood who want an anonymous, low-cost place to practise coping exercises.",
+  "notFor": "Crisis, self-harm, psychosis or moderate to severe depression; treat it as practice and not as treatment.",
+  "audience": [
+    "individual",
+    "enterprise"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 8.33,
+  "pricingNote": "Chat is free. US Premium is $99.99 a year ($8.33 a month, annual billing only); the plan with a coach is $99.99 a month. Checked on the App Store, 20 December 2026.",
+  "integrations": [
+    "iOS",
+    "Android"
+  ],
+  "alternatives": [
+    "Limbic Care",
+    "deprexis"
+  ],
+  "useCases": [
+    {
+      "slug": "mental-wellbeing",
+      "fitScore": 72,
+      "bestFor": "Anonymous daily practice for stress and mild low mood",
+      "limitations": "Trial results conflict, and some users found the conversation limited",
+      "implementationNote": "Use it daily for two weeks, then see a professional if mood has not lifted"
+    }
+  ],
+  "evidence": "Mixed: a 2024 trial (68 people with arthritis or diabetes) saw anxiety and depression fall against no treatment; a 2026 NHS trial of 76 found no evidence that it treats depression. The vendor's site could not be read.",
+  "sources": [
+    "https://apps.apple.com/us/app/wysa-mental-wellbeing-ai/id1166585565",
+    "https://play.google.com/store/apps/details?id=bot.touchkin",
+    "https://pubmed.ncbi.nlm.nih.gov/38814681/",
+    "https://pubmed.ncbi.nlm.nih.gov/41784284/"
+  ],
+  "checkedAt": "2026-12-20"
+}

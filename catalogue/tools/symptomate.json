@@ -1,0 +1,62 @@
+{
+  "slug": "symptomate",
+  "name": "Symptomate",
+  "vendor": "Infermedica",
+  "websiteUrl": "https://symptomate.com/",
+  "slice": "wellbeing-and-health",
+  "categorySlug": "healthcare",
+  "shortDescription": "Free web symptom checker in many languages that suggests likely causes and the right level of care.",
+  "longDescription": "Symptomate is the public version of the triage engine Infermedica licenses to insurers and health services. You enter age, sex, risk factors and symptoms, then answer a short interview. The result lists possible conditions and recommends self-care, a routine appointment or urgent help. It runs in a browser with no need to install anything, and its language list includes Polish, German, French, Spanish, Portuguese, Turkish, Russian, Arabic and Simplified Chinese as well as English. That makes it handy for someone living or travelling where they do not speak the language. It does not diagnose, and the terms say a licensed health professional's judgement comes first.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "regulated"
+    ],
+    "why": "It uses a clinical triage engine whose terms list it as a Class IIb medical device in the EU, a stricter risk class than most symptom checkers. A general assistant has no such registration.",
+    "assistantInstead": "If you want a conversation about a known condition or a letter to your doctor, an assistant is more flexible."
+  },
+  "bestFor": "People in Europe, or speakers of its other listed languages, who want a quick check without installing an app.",
+  "notFor": "Emergencies, users in Australia or Canada where it is not licensed, or anyone who needs to save a long history.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "europe",
+      "latin-america",
+      "middle-east-north-africa",
+      "north-america"
+    ],
+    "note": "Terms say it is not licensed in countries such as Australia and Canada and should not be used there. In the US it is offered as a wellness product."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free for individuals. Infermedica sells the underlying engine to organisations by quote. Checked 20 December 2026.",
+  "integrations": [
+    "Web"
+  ],
+  "alternatives": [
+    "Ada",
+    "Ubie"
+  ],
+  "useCases": [
+    {
+      "slug": "symptom-and-skin-checks",
+      "fitScore": 80,
+      "bestFor": "A fast check in your own language on whether to seek care",
+      "limitations": "Little independent testing of this product by name, and accuracy of symptom checkers as a group varies widely",
+      "implementationNote": "Have medicines and long-term conditions to hand, and call emergency services for severe symptoms"
+    }
+  ],
+  "evidence": "Its terms state EU Class IIb medical device registration. Independent reviews of symptom checkers as a group report mixed accuracy, so treat its result as a prompt and not an answer.",
+  "sources": [
+    "https://symptomate.com/",
+    "https://symptomate.com/terms-of-service/",
+    "https://pubmed.ncbi.nlm.nih.gov/35536633/"
+  ],
+  "checkedAt": "2026-12-20"
+}

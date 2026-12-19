@@ -1,0 +1,60 @@
+{
+  "slug": "ubie-symptom-checker",
+  "name": "Ubie Symptom Checker",
+  "vendor": "Ubie",
+  "websiteUrl": "https://ubiehealth.com/",
+  "slice": "wellbeing-and-health",
+  "categorySlug": "healthcare",
+  "shortDescription": "Free three-minute symptom questionnaire that lists possible causes and where to go, popular in Japan.",
+  "longDescription": "Ubie asks around three minutes of questions about your symptoms, age, sex and habits, changing the questions as you answer. It then produces a free report of possible causes with an indication of severity and care options, which you can take to a doctor. The company started in Japan, where its separate hospital product gathers patient histories before appointments, and it now runs a US site in English. Pages on symptoms and diseases are reviewed by named doctors. Drug companies pay Ubie to reach people with particular symptoms, so treat any product suggestion with care. The report is not a diagnosis, and a clinician should decide on tests and treatment.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data"
+    ],
+    "why": "Its question engine was built with doctors from published studies and use in Japanese clinics, and it links to local care options. An assistant must rely on you to raise the right details.",
+    "assistantInstead": "If you already know what you want to ask, or want a second explanation of test results, an assistant will serve."
+  },
+  "bestFor": "People in Japan or the US who want a short, free check and a tidy list to take to an appointment.",
+  "notFor": "Emergencies, people uneasy about a service partly funded by drug companies, or those wanting a regulated medical device.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia",
+      "north-america"
+    ],
+    "note": "Japanese and US English services. The company says it also serves other countries."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free for the public, with no card needed. Paid for by hospitals and drug companies. Checked 20 December 2026.",
+  "integrations": [
+    "Web"
+  ],
+  "alternatives": [
+    "Ada",
+    "Symptomate"
+  ],
+  "useCases": [
+    {
+      "slug": "symptom-and-skin-checks",
+      "fitScore": 78,
+      "bestFor": "A quick check before deciding whether to book a doctor",
+      "limitations": "No medical device clearance found, and the main accuracy figure comes from the company",
+      "implementationNote": "Finish the whole questionnaire and take the report with you, not the first suggestion alone"
+    }
+  ],
+  "evidence": "A 2026 JMIR study of Ubie users, part-authored by Ubie and Gilead staff, found 29% (280 of 964) who had not planned an HIV test said they would take one after the check.",
+  "sources": [
+    "https://ubiehealth.com/",
+    "https://ubiehealth.com/how-ubies-ai-works",
+    "https://pubmed.ncbi.nlm.nih.gov/42314158/"
+  ],
+  "checkedAt": "2026-12-20"
+}

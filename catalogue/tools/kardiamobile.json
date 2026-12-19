@@ -1,0 +1,70 @@
+{
+  "slug": "kardiamobile",
+  "name": "KardiaMobile",
+  "vendor": "AliveCor",
+  "websiteUrl": "https://kardia.com/",
+  "slice": "wellbeing-and-health",
+  "categorySlug": "healthcare",
+  "shortDescription": "Pocket ECG recorder that reads heart rhythm in 30 seconds and flags atrial fibrillation on your phone.",
+  "longDescription": "KardiaMobile is a small sensor you touch with both hands to record a 30-second electrocardiogram on a phone. Software labels the trace as normal, atrial fibrillation, slow or fast, or says it cannot tell. The 6-lead model adds a contact on the leg and shows more views of the heart. The trace can be downloaded and emailed to a doctor. An optional KardiaCare membership adds more rhythm labels, trend reports and a small number of reviews by a cardiologist each year. People with palpitations or known atrial fibrillation use it at home, and doctors use the tracings to decide on further tests. Labels are a prompt for a clinician to read the trace, not a diagnosis.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "regulated",
+      "specialised-model"
+    ],
+    "why": "It records a real electrical trace of the heart that a doctor can read, and its labels for atrial fibrillation, slow and fast rhythm are FDA-cleared. An assistant has no sensor and no cleared analysis.",
+    "assistantInstead": "If you already have a doctor's ECG report and want the terms explained in plain words, use an assistant."
+  },
+  "bestFor": "People with palpitations or diagnosed atrial fibrillation who want a trace their cardiologist will accept.",
+  "notFor": "Suspected heart attack, people with pacemakers or implanted defibrillators, or worried well people likely to be alarmed by unclear results.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Prices and clearances checked for the US store only. AliveCor sells in other countries through local stores with different features."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Device $79 for one lead or $129 for six leads, one-off, with basic readings included. KardiaCare membership is optional at $79.99 a year on offer, normally $99.99. Checked 20 December 2026.",
+  "integrations": [
+    "iOS",
+    "Android"
+  ],
+  "alternatives": [
+    "FibriCheck",
+    "Apple Watch ECG",
+    "Withings ScanWatch"
+  ],
+  "useCases": [
+    {
+      "slug": "sleep-and-chronic-conditions",
+      "fitScore": 88,
+      "bestFor": "Recording episodes of atrial fibrillation between appointments",
+      "limitations": "About a quarter of readings can be inconclusive, and spot checks miss silent episodes",
+      "implementationNote": "Send the cardiologist a few sample traces first and agree what should trigger a call"
+    },
+    {
+      "slug": "symptom-and-skin-checks",
+      "fitScore": 79,
+      "bestFor": "Catching the rhythm during a flutter or racing heart",
+      "limitations": "Does not check for heart attack; call emergency services for chest pain",
+      "implementationNote": "Keep the device within reach and record while the symptom is happening"
+    }
+  ],
+  "evidence": "Independent BASEL study of 201 patients: 79% sensitivity and 69% specificity for atrial fibrillation, with 26% of tracings inconclusive until a clinician read them by eye.",
+  "sources": [
+    "https://kardia.com/",
+    "https://kardia.com/products/kardiamobile",
+    "https://kardia.com/products/kardiacare-memberships",
+    "https://pubmed.ncbi.nlm.nih.gov/36858690/"
+  ],
+  "checkedAt": "2026-12-20"
+}

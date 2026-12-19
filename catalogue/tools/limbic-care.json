@@ -1,0 +1,64 @@
+{
+  "slug": "limbic-care",
+  "name": "Limbic Care",
+  "vendor": "Limbic",
+  "websiteUrl": "https://www.limbic.ai/care",
+  "slice": "wellbeing-and-health",
+  "categorySlug": "healthcare",
+  "shortDescription": "Therapy companion app that clinics give patients for guided exercises and chat between sessions.",
+  "longDescription": "Limbic Care is offered by a mental health service to its own patients. The clinic sets the app up, and a clinician can adjust it for each person. Patients use it between appointments, while waiting or after treatment ends, for guided cognitive behavioural therapy exercises and a chat feature that responds to what they write. Information the patient shares can be shown to the care team, so the next session starts from what has been happening. NHS talking therapy services and US behavioural health providers are among its customers. The company says it supports and does not replace professional care. A clinician should review what the app records and decide on any change of treatment.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model"
+    ],
+    "why": "It sits inside a person's actual care: the clinic configures it and the therapist sees what was shared. A private chatbot conversation reaches nobody who is responsible for you.",
+    "assistantInstead": "If you are not in treatment and only want to practise a breathing or thought exercise, an assistant or free NHS material is enough."
+  },
+  "bestFor": "People already under a talking therapy service that offers it, and services wanting patients to keep practising between sessions.",
+  "notFor": "People in crisis, anyone without a participating clinic, or those hoping an app alone will lower symptoms faster than a workbook.",
+  "audience": [
+    "individual",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "uk-ireland",
+      "north-america"
+    ],
+    "note": "Reached through a participating service, mainly NHS talking therapies in England and US behavioural health providers."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price published. Clinics buy it by quote; the app itself is a free download for their patients. Checked 20 December 2026.",
+  "integrations": [
+    "iPhone"
+  ],
+  "alternatives": [
+    "Wysa",
+    "deprexis"
+  ],
+  "useCases": [
+    {
+      "slug": "mental-wellbeing",
+      "fitScore": 76,
+      "bestFor": "Keeping up therapy exercises between appointments",
+      "limitations": "Trial showed more use but no greater drop in anxiety or depression than workbooks; needs a participating clinic",
+      "implementationNote": "Agree with the therapist who reads the notes, how often, and what to do in a crisis"
+    }
+  ],
+  "evidence": "A 540-person randomised trial (2026), with company-linked authors, found people used it 2.4 times as often as digital workbooks, with similar symptom change and no extra harm.",
+  "sources": [
+    "https://www.limbic.ai/care",
+    "https://www.limbic.ai/terms-uk",
+    "https://apps.apple.com/us/app/limbic/id1473071848",
+    "https://pubmed.ncbi.nlm.nih.gov/41540194/"
+  ],
+  "checkedAt": "2026-12-20"
+}

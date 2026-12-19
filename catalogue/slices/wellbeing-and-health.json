@@ -1,0 +1,169 @@
+{
+  "slice": "wellbeing-and-health",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most here when it measures something an assistant cannot, such as heart rhythm, seizures, oxygen dips in sleep or a urine strip, and passes a clear result to a doctor. Structured courses for insomnia and depression have real trial records, while chat companions for mental health mostly show good engagement and weak or mixed effects. No tool listed here makes a diagnosis, and no consumer skin-cancer app passed our bar.",
+  "useCases": [
+    {
+      "slug": "mental-wellbeing",
+      "outcome": "A steady, evidence-based routine for low mood, worry or stress, with a clear point at which you ask a professional for help.",
+      "painPoints": [
+        "Long waits for therapy with nothing to do in the meantime",
+        "Hard to tell tested programmes from friendly chatbots",
+        "Good intentions fade after the first few days"
+      ],
+      "requiredInputs": [
+        "An honest description of symptoms and how long they have lasted",
+        "Any diagnosis, medicines and past treatment",
+        "A named person or crisis line to contact if things get worse"
+      ],
+      "successMetrics": [
+        "Change in a standard mood or anxiety questionnaire after six weeks",
+        "Sessions completed each week",
+        "Professional help sought promptly if there is no improvement"
+      ],
+      "implementationSteps": [
+        "See a doctor first if low mood has lasted two weeks or affects daily life",
+        "Pick a structured course if you have a diagnosis, or a practice app for everyday stress",
+        "Set two or three fixed times a week",
+        "Review after four to six weeks and contact a professional if nothing has changed. In a crisis, call emergency services or a crisis line"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "HIGH",
+      "timeToValue": "4-8 weeks",
+      "asks": [
+        "I feel low all the time and the waiting list for therapy is months",
+        "I can't stop worrying at night",
+        "I need someone to talk to but I can't afford a counsellor",
+        "How do I calm down when I start to panic",
+        "My doctor said CBT, can I do it at home",
+        "I don't want anyone at work to know I'm struggling",
+        "I want something between my therapy sessions to keep me on track"
+      ]
+    },
+    {
+      "slug": "sleep-and-chronic-conditions",
+      "outcome": "A long-term condition watched between appointments, with records the doctor can use and early warning when something changes.",
+      "painPoints": [
+        "The doctor only sees a snapshot at each appointment",
+        "Symptoms never happen while you are at the clinic",
+        "Families worry at night about seizures or other sudden events"
+      ],
+      "requiredInputs": [
+        "A confirmed diagnosis or a doctor's advice on what to track",
+        "A compatible phone, watch or sensor",
+        "Agreed limits for when to call the clinic or an ambulance"
+      ],
+      "successMetrics": [
+        "Share of days with a usable reading",
+        "Clinician changes made on the basis of shared records",
+        "False alarms per week"
+      ],
+      "implementationSteps": [
+        "Ask your doctor which measure matters and whether they will look at the data",
+        "Check the tool covers your exact condition, age and country",
+        "Test readings and alerts for two weeks",
+        "Take the report to your next appointment and never change medicines on an app's say-so"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "My heart goes funny but it's always normal when I get to the doctor",
+        "I haven't slept properly for months and I don't want pills",
+        "I'm scared my daughter will have a fit in the night and I won't hear",
+        "I've got type 2 diabetes and want to come off some tablets",
+        "My husband stops breathing when he snores",
+        "How do I keep track of my blood pressure and sugar without a notebook",
+        "I keep forgetting my yearly kidney check"
+      ]
+    },
+    {
+      "slug": "symptom-and-skin-checks",
+      "outcome": "A sensible decision on whether to treat at home, book a doctor or get urgent help, with notes ready for the appointment.",
+      "painPoints": [
+        "Unsure whether a symptom is serious enough to bother the doctor",
+        "Searching online jumps straight to the worst case",
+        "Falsely reassuring results can delay care"
+      ],
+      "requiredInputs": [
+        "When the symptom started and what makes it better or worse",
+        "Age, medicines and existing conditions",
+        "A recording or reading taken while the symptom is happening, if there is one"
+      ],
+      "successMetrics": [
+        "Appointments booked at the right level of urgency",
+        "Time from first symptom to the right care",
+        "A written summary brought to the appointment"
+      ],
+      "implementationSteps": [
+        "For chest pain, stroke signs, trouble breathing or heavy bleeding, call emergency services at once and skip the app",
+        "Use a regulated symptom checker and answer honestly",
+        "Follow the more cautious advice if you are unsure",
+        "See a doctor for any new, changing or bleeding mole; do not rely on a photo app"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "HIGH",
+      "timeToValue": "Same day",
+      "asks": [
+        "Should I go to A&E or wait till Monday",
+        "I've got a weird pain in my side, what could it be",
+        "This mole looks different, is it something bad",
+        "My heart is fluttering, do I need to worry",
+        "I'm abroad and feel ill and can't speak the language",
+        "I'm always tired and I snore, is something wrong",
+        "I don't want to waste the doctor's time"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "bring-better-evidence-to-your-doctor",
+      "name": "Bring better evidence to your doctor",
+      "description": "Use a cleared home recorder or test to capture what happens between appointments, then hand the doctor a short report they can act on.",
+      "painPoint": "Palpitations, poor sleep and early kidney damage rarely show up during a ten-minute appointment.",
+      "expectedBenefit": "Quicker, better-informed decisions about which tests or treatment you need.",
+      "startingPoint": "Ask your doctor which single measure would help most and whether they accept phone or watch reports.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Usable readings captured while symptoms were present",
+        "Report reviewed at an appointment"
+      ],
+      "businessFunction": "personal",
+      "industries": [
+        "individuals-and-households",
+        "healthcare-operations"
+      ],
+      "useCases": [
+        "sleep-and-chronic-conditions",
+        "symptom-and-skin-checks"
+      ]
+    },
+    {
+      "slug": "start-a-tested-course-while-you-wait",
+      "name": "Start a tested course while you wait for therapy",
+      "description": "Begin a structured insomnia or depression programme with a clinical trial record instead of waiting months with no support.",
+      "painPoint": "Therapy waiting lists are long, and many popular chat apps have little proof that symptoms improve.",
+      "expectedBenefit": "Useful skills and some relief before a therapist is free, with your doctor kept informed.",
+      "startingPoint": "Ask your doctor whether a prescription programme is available and covered where you live.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "6-12 weeks",
+      "successMetrics": [
+        "Course sessions completed",
+        "Change in sleep or mood questionnaire score"
+      ],
+      "businessFunction": "personal",
+      "industries": [
+        "individuals-and-households",
+        "healthcare-operations"
+      ],
+      "useCases": [
+        "mental-wellbeing",
+        "sleep-and-chronic-conditions"
+      ]
+    }
+  ],
+  "gaps": "No consumer skin-check app was good enough: a 2026 trial of SkinVision and a 2026 test of ten apps both found missed cancers and false alarms. We found no publicly available symptom or mental health app in Africa, Latin America or Southeast Asia with a published trial. Strong prescription apps in Japan and Korea surfaced, but we did not check access for the public. Evidence for chat companions remains mixed, and several good tools are limited to the US. Asthma, migraine and women's health were not covered in depth."
+}

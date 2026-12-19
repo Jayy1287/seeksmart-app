@@ -1,0 +1,61 @@
+{
+  "slug": "epiwatch",
+  "name": "EpiWatch",
+  "vendor": "EpiWatch, Inc.",
+  "websiteUrl": "https://epiwatch.com/",
+  "slice": "wellbeing-and-health",
+  "categorySlug": "healthcare",
+  "shortDescription": "Apple Watch app that detects tonic-clonic seizures and alerts caregivers with the wearer's location.",
+  "longDescription": "EpiWatch runs on an ordinary Apple Watch and watches its sensor readings for the pattern of a tonic-clonic seizure. When it finds one it alerts the wearer and chosen caregivers, with GPS location. The wearer can also press a help button. A seizure diary for recording events, auras, duration and severity is free and needs no prescription. Automatic detection only works once a US clinician has prescribed it and the company has checked the form, which can take one to two working days. It is used by adults and children from age five with epilepsy, and by their parents, partners and carers.",
+  "edge": {
+    "types": [
+      "regulated",
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It reads watch sensors continuously and alerts caregivers without being asked. The FDA cleared it (K243515) as an adjunct to seizure monitoring, which no chatbot is.",
+    "assistantInstead": "To understand epilepsy, prepare questions for a neurologist or draft a seizure action plan to review with them, an assistant is enough."
+  },
+  "bestFor": "People aged five and over with tonic-clonic seizures who already wear an Apple Watch and have someone who can respond to an alert.",
+  "notFor": "Focal, absence or other non-convulsive seizures, anyone living outside the US, or as a replacement for treatment or emergency services.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "United States only. Detection and caregiver alerts need a prescription from a US clinician."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 19.99,
+  "pricingNote": "Seizure diary is free. Detection and alerts cost $19.99 a month with a prescription, and an Apple Watch is needed as well. Checked 20 December 2026.",
+  "integrations": [
+    "Apple Watch",
+    "iPhone"
+  ],
+  "alternatives": [
+    "Empatica EpiMonitor"
+  ],
+  "useCases": [
+    {
+      "slug": "sleep-and-chronic-conditions",
+      "fitScore": 90,
+      "bestFor": "Overnight and daytime alerts for convulsive epilepsy",
+      "limitations": "Tested in hospital, not at home; detects tonic-clonic seizures only and gives some false alarms",
+      "implementationNote": "Agree a seizure action plan with the neurologist, then send a test alert to every caregiver"
+    }
+  ],
+  "evidence": "In a 242-person trial published in May 2026 it caught 46 of 47 tonic-clonic seizures against video-EEG. The developer funded the study and it took place in hospital units.",
+  "sources": [
+    "https://epiwatch.com/",
+    "https://apps.apple.com/us/app/epiwatch-seizure-monitor/id6751776471",
+    "https://www.aan.com/PressRoom/Home/PressRelease/5342",
+    "https://api.fda.gov/device/510k.json?search=k_number:K243515"
+  ],
+  "checkedAt": "2026-12-20"
+}

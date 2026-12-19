@@ -1,0 +1,68 @@
+{
+  "slug": "minuteful-kidney",
+  "name": "Minuteful Kidney",
+  "vendor": "Healthy.io",
+  "websiteUrl": "https://minuteful.com/us/kidney",
+  "slice": "wellbeing-and-health",
+  "categorySlug": "healthcare",
+  "shortDescription": "Home urine test read by the phone camera to spot early signs of kidney disease in people at risk.",
+  "longDescription": "Minuteful Kidney is a kit posted to your home with a cup, a test strip and a colour board. You dip the strip, lay it on the board and photograph it with the phone. Software corrects for the lighting and camera, reads the colours and gives an albumin-to-creatinine result within minutes, the measure doctors use to find early kidney damage. You can share it with your doctor at once. It is aimed at adults with diabetes or high blood pressure, who are told to have this check each year and often miss it. US health plans and clinics send kits out, and a sponsored programme offers some people one free test. An abnormal result must be repeated and explained by a clinician.",
+  "edge": {
+    "types": [
+      "regulated",
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "It turns a phone photo of a urine strip into a measured kidney result under FDA clearance (K222921). An assistant cannot read a strip photo to a calibrated standard.",
+    "assistantInstead": "To understand a kidney result your laboratory has already sent, or to plan questions for the doctor, use an assistant."
+  },
+  "bestFor": "US adults with type 2 diabetes or high blood pressure who have not had a urine kidney check in the past year.",
+  "notFor": "People already diagnosed with kidney disease, anyone with symptoms such as swelling or blood in urine, or those outside supported US states.",
+  "audience": [
+    "individual",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "The public sign-up checked here is for the US only, and some states are excluded."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No shop price found. Kits usually come through a health plan or clinic; a Boehringer Ingelheim-sponsored scheme gives eligible US adults one free test while supplies last. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Standard laboratory uACR test"
+  ],
+  "useCases": [
+    {
+      "slug": "sleep-and-chronic-conditions",
+      "fitScore": 82,
+      "bestFor": "Yearly kidney check for people with diabetes or high blood pressure",
+      "limitations": "About a third of abnormal results were not confirmed by the laboratory, so a repeat test is needed",
+      "implementationNote": "Do the test on a day without illness or hard exercise and send the result to your doctor"
+    },
+    {
+      "slug": "symptom-and-skin-checks",
+      "fitScore": 70,
+      "bestFor": "Deciding whether at-risk people need kidney follow-up",
+      "limitations": "Screens one measure only and does not explain symptoms",
+      "implementationNote": "Ask your clinic whether it will accept the result before ordering"
+    }
+  ],
+  "evidence": "Against laboratory testing in 555 samples (2025) it had 96.4% sensitivity and 84.2% specificity. In a separate trial, posting kits raised testing from 21% to 53% of at-risk adults.",
+  "sources": [
+    "https://minuteful.com/us/kidney",
+    "https://healthy.io/services/kidney/",
+    "https://pubmed.ncbi.nlm.nih.gov/40643007/",
+    "https://pubmed.ncbi.nlm.nih.gov/41360254/",
+    "https://api.fda.gov/device/510k.json?search=k_number:K222921"
+  ],
+  "checkedAt": "2026-12-20"
+}
