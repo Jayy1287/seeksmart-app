@@ -1,0 +1,76 @@
+{
+  "slug": "cascadeur",
+  "name": "Cascadeur",
+  "vendor": "Nekki",
+  "websiteUrl": "https://cascadeur.com/",
+  "slice": "three-d-and-games",
+  "categorySlug": "3d-and-games",
+  "shortDescription": "Desktop 3D character animation program that suggests natural poses, fills in between key poses and corrects the physics.",
+  "longDescription": "Cascadeur is a desktop program for animating 3D characters by hand with AI help. You pose a character by moving a few control points and the software places the rest of the body, then it generates the movement between your key poses. A physics tool adjusts jumps, falls and weight, and another turns dense motion capture into a few editable keyframes so foot sliding and knee pops can be fixed. Recent versions also rig four-legged animals and creatures with many limbs. Finished motion goes out as FBX, USD or GLB, or streams live to Unreal Engine. It suits game animators, students and solo developers who want control over each pose rather than a one-click clip.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "Its posing, in-betweening and physics models work directly on a rigged skeleton and return keyframes an animator can edit and export to a game engine. A chat assistant can describe a good jump but cannot produce one.",
+    "assistantInstead": "An assistant is enough for learning animation principles, planning a shot list or writing a small Blender script."
+  },
+  "bestFor": "Game animators and solo developers making combat, jumps and other body movement, or cleaning up captured motion.",
+  "notFor": "Finished rendering, modelling or lip sync work, and anyone who wants a finished clip without learning to animate.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "games-and-entertainment",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 19,
+  "pricingNote": "Free plan is non-commercial and cannot export FBX. Indie is $19 a month or $96 a year for those earning under $100,000 a year; Pro is $49 a month or $396 a year. The same page shows regional prices that differ. Checked 2026-12-20.",
+  "integrations": [
+    "Unreal Engine",
+    "Maya",
+    "Blender",
+    "Unity",
+    "Roblox Studio",
+    "Daz Studio"
+  ],
+  "alternatives": [
+    "Autodesk Maya",
+    "Blender",
+    "iClone"
+  ],
+  "useCases": [
+    {
+      "slug": "motion-capture-and-animation",
+      "fitScore": 90,
+      "bestFor": "Hand-keyed action animation and repairing captured motion on one timeline.",
+      "limitations": "You still need to learn posing and timing. Its own video capture was only in a test phase in November 2026.",
+      "implementationNote": "Import one existing character on the free plan and animate a jump before paying for FBX export."
+    },
+    {
+      "slug": "game-development",
+      "fitScore": 70,
+      "bestFor": "Making the movement set for a game with one animator or none.",
+      "limitations": "Covers character movement only, not models, code or sound.",
+      "implementationNote": "Test the round trip into your engine with one walk cycle and one attack first."
+    }
+  ],
+  "evidence": "The vendor's own game, Shadow Fight 4: Arena, has its combat animation made in Cascadeur and lists over 50 million downloads; CG Channel carried a sponsored report of version 2026.3 in November 2026.",
+  "sources": [
+    "https://cascadeur.com/",
+    "https://cascadeur.com/payment/tariffs/",
+    "https://cascadeur.com/plans",
+    "https://www.cgchannel.com/2026/11/nekki-releases-cascadeur-2026-3-and-offers-40-off-for-black-friday/"
+  ],
+  "checkedAt": "2026-12-20"
+}

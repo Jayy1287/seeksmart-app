@@ -1,0 +1,78 @@
+{
+  "slug": "meshy",
+  "name": "Meshy",
+  "vendor": "Meshy",
+  "websiteUrl": "https://www.meshy.ai/",
+  "slice": "three-d-and-games",
+  "categorySlug": "3d-and-games",
+  "shortDescription": "Browser tool that turns a photo or description into a textured 3D model, then rigs, resizes and prepares it for print.",
+  "longDescription": "Meshy makes a 3D model from up to four photos of an object or a written prompt. You choose one of four previews, refine it, then repaint it, reduce the polygon count or add a skeleton and stock movements for a game. A separate set of tools checks for holes, repairs the mesh, splits large models and sends a multi-colour file to common 3D printing programs. It runs in a browser, with add-ons for Blender, Unity, Unreal, Godot and Roblox. Hobby makers, tabletop figure sellers and small game teams use it most. Lettering and hidden sides are often invented, and sizes are not measurements, so check and scale each model before use.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It produces textured, rigged 3D files and print-ready 3MF projects in about a minute from a photo. A chat assistant can only write scripts for simple solids, not rebuild a photographed object.",
+    "assistantInstead": "For a plain bracket, box or sign, ask ChatGPT or Claude to write an OpenSCAD or Blender script with exact sizes instead."
+  },
+  "bestFor": "Makers and small game teams who want figures, props and characters quickly, with rigging and print checks in the same place.",
+  "notFor": "Replacement parts that must fit, readable lettering, or complex mechanical shapes, where small parts tend to merge.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "games-and-entertainment",
+    "media-and-creators",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 20,
+  "pricingNote": "Free gives 100 credits a month, with public models that must credit Meshy. Pro is $20 a month, Premium $40 and Ultra $100, before tax. A textured model used about 35 credits in one review. The main pricing page blocked us; figures come from Meshy's help centre. Checked 2026-12-20.",
+  "integrations": [
+    "Blender",
+    "Unity",
+    "Unreal Engine",
+    "Godot",
+    "Roblox Studio",
+    "Bambu Studio"
+  ],
+  "alternatives": [
+    "Tripo",
+    "Hyper3D Rodin",
+    "KIRI Engine"
+  ],
+  "useCases": [
+    {
+      "slug": "3d-asset-creation",
+      "fitScore": 88,
+      "bestFor": "Figures, props and characters from a clean photo or sketch, including for 3D printing.",
+      "limitations": "Hidden sides are guessed, text turns to blobs and most files hold many loose pieces.",
+      "implementationNote": "Photograph one object alone on a plain background from three sides, then set the real height before export."
+    },
+    {
+      "slug": "motion-capture-and-animation",
+      "fitScore": 62,
+      "bestFor": "Giving a generated figure a skeleton and a ready-made walk or wave.",
+      "limitations": "Stock movements only go so far; acting or combat needs a proper animation tool.",
+      "implementationNote": "Test rigging on a simple two-legged figure with arms held away from the body."
+    }
+  ],
+  "evidence": "3Dnatives tested nine models in September 2026: every file opened in the slicer without repair warnings and a car body came within 7% of true proportions, but only two of nine were a single clean solid.",
+  "sources": [
+    "https://www.3dnatives.com/en/3dnatives-lab-meshy-ai-3d-model-generator-23092026/",
+    "https://help.meshy.ai/en/articles/12062933-which-meshy-plan-is-right-for-you-free-vs-pro-vs-premium-vs-ultra",
+    "https://docs.meshy.ai/en/api/pricing",
+    "https://hackernoon.com/how-i-stress-tested-3-ai-3d-generators-on-the-same-inputs-what-the-numbers-actually-show"
+  ],
+  "checkedAt": "2026-12-20"
+}

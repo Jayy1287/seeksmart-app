@@ -1,0 +1,8 @@
+{
+  "slug": "marble",
+  "name": "Marble",
+  "websiteUrl": "https://marble.worldlabs.ai/",
+  "slice": "three-d-and-games",
+  "reason": "World Labs is closing Marble and its API on 8 January 2027, according to its own documentation. The successor, Atlas, is a separate developer service documented mainly as an API, so it is not yet a simple replacement for artists.",
+  "checkedAt": "2026-12-20"
+}

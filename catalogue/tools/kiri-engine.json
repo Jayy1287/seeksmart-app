@@ -1,0 +1,65 @@
+{
+  "slug": "kiri-engine",
+  "name": "KIRI Engine",
+  "vendor": "KIRI Innovations",
+  "websiteUrl": "https://www.kiriengine.app/",
+  "slice": "three-d-and-games",
+  "categorySlug": "3d-and-games",
+  "shortDescription": "Phone and web app that turns photos or video of a real object or room into a 3D model, with unlimited free photo scans.",
+  "longDescription": "KIRI Engine builds a 3D copy of something that really exists. You walk round the object taking overlapping photos, the app processes them online, and you download a textured mesh. On recent iPhone Pro and iPad Pro models it can also use the depth sensor to scan rooms and draw a floor plan. The paid plan handles shiny and some see-through objects, captures whole scenes you can move through, and makes neater meshes, material maps and skeletons for animation. Makers use it to copy broken knobs and trim; game artists scan props and surfaces. Scans need good light and full coverage, and sizes should be checked against a real measurement before printing a part.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It reconstructs the actual object from your camera or depth sensor, including shape and surface colour. An assistant that sees one photo can describe the object or guess, but cannot measure or rebuild it.",
+    "assistantInstead": "If a similar model already exists in a free online library, or the part is a simple shape you can measure, you do not need to scan."
+  },
+  "bestFor": "Makers, artists and students who want to copy a real object or surface with a phone and little or no money.",
+  "notFor": "Objects that do not exist yet, moving subjects, or parts with tight tolerances that call for a proper scanner.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "games-and-entertainment",
+    "media-and-creators",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 6.67,
+  "pricingNote": "The Basic plan is free with unlimited photo scans and exports, up to 150 photos each. Pro is $79.99 a year, which is $6.67 a month when divided by 12; the monthly-billing price was not shown to us. Checked 2026-12-20.",
+  "integrations": [
+    "Blender",
+    "Adobe After Effects",
+    "Unreal Engine"
+  ],
+  "alternatives": [
+    "Polycam",
+    "RealityScan",
+    "Meshy"
+  ],
+  "useCases": [
+    {
+      "slug": "3d-asset-creation",
+      "fitScore": 84,
+      "bestFor": "Copying real props, textures and broken parts into 3D on a small budget.",
+      "limitations": "Thin, plain or shiny objects are hard on the free mode, and raw meshes are dense.",
+      "implementationNote": "Start with a matt object the size of a shoe, in even light, and take 60 to 100 overlapping photos."
+    }
+  ],
+  "evidence": "3Dnatives profiled the Shenzhen company in December 2026, showing a replica valve printed from a scan and noting research use for limb casts; the company reports 2.3 million registered users.",
+  "sources": [
+    "https://www.3dnatives.com/en/kiri-engine-story-14122026/",
+    "https://www.kiriengine.app/pricing"
+  ],
+  "checkedAt": "2026-12-20"
+}

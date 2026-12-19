@@ -20,6 +20,7 @@ it is settled.
 - ecommerce-growth: Photoroom price; Channable read through OMR and Shopify; Botika price is the yearly rate
 - sales-prospecting: Econodata price
 - voice-and-audio: WellSaid (quote-only on its site, $19 and $49 in a review); iZotope and Adobe Podcast prices partial
+- three-d-and-games: Flow Studio prices date from August 2025; Meshy, Tripo and Adobe pages blocked
 - video-editing: Premiere and Jumper prices are from a March 2026 guide; Vrew's phone-app closure from search results
 - legal-contracts-research: Beck-Noxtua price is from a comparison site; the Jus IA study was run by its maker
 - tax-and-audit: Optro's Forrester marks come from its own page; Avalara's starting price only applies to some sellers
@@ -46,6 +47,7 @@ it is settled.
 - data-and-bi: KNIME, Quick BI, Holistics, Databricks Genie, Power BI Copilot; Pecan and Zoho Analytics prices
 - knowledge-and-search: amber, Guru, Rovo, Slite, Zeta Alpha; amber, Notion and Dust prices may be yearly rates
 - cyber-security: Dropzone, Intruder; Aikido price has no currency on the page
+- three-d-and-games: Layer, Ludo.ai; thin for modl.ai
 - recruiting: LinkedIn Hiring Assistant
 - customer-insight: Appbot, Chattermill, Conjointly, Dovetail, Enterpret, Lyssna, Tastewise
 
@@ -81,3 +83,4 @@ social-and-influence.
 - A contract reader for individuals; legal tools for Australia and New Zealand
 - A low-cost HR question tool for small employers; African rota tools
 - Arabic handwriting; document and app tools for Latin America
+- A ready-made kit for talking game characters

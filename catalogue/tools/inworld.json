@@ -1,0 +1,70 @@
+{
+  "slug": "inworld",
+  "name": "Inworld",
+  "vendor": "Inworld AI",
+  "websiteUrl": "https://inworld.ai/",
+  "slice": "three-d-and-games",
+  "categorySlug": "3d-and-games",
+  "shortDescription": "Speech service that lets game characters listen and talk back to players in real time, in voices you design.",
+  "longDescription": "Inworld supplies the voices and listening for characters that hold a live conversation. A developer connects it to a game, chooses a library voice, designs one from a description or clones one from a recording, and sends it lines to speak as they are written. It can also hear the player, notice when they pause or interrupt, and pass the words to a language model of the studio's choice. Games already sold use it, including a virtual reality cafe played only by talking. It is a developer service, not a ready-made character kit: your team writes the personality, rules and safety limits, tests them, and needs consent for any cloned voice.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It streams expressive speech fast enough for a player to interrupt a character, for many players at once, inside your own game. An assistant's voice mode cannot be put into a game as a cast of characters.",
+    "assistantInstead": "For fixed lines, ask Claude or ChatGPT to draft the script and have actors or a simple voice tool record it once."
+  },
+  "bestFor": "Studios with a programmer whose game depends on players speaking freely with characters.",
+  "notFor": "Games with fixed scripts, offline play, or teams without a programmer; also any use of an actor's voice without consent.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "games-and-entertainment",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 25,
+  "pricingNote": "Pay as you go has no monthly fee and includes about 70 minutes of speech; then $15 to $20 per million characters. The first monthly plan is Creator at $25. Language model use is extra. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Convai",
+    "NVIDIA ACE",
+    "ElevenLabs"
+  ],
+  "useCases": [
+    {
+      "slug": "game-development",
+      "fitScore": 80,
+      "bestFor": "Characters that speak unscripted lines to each player.",
+      "limitations": "You pay for speech for as long as people play, and replies can repeat or drift off character.",
+      "implementationNote": "Build one character in one room, set a cost limit per player hour and test with people who try to break it."
+    },
+    {
+      "slug": "speech-and-vision-apis",
+      "fitScore": 74,
+      "bestFor": "Adding fast, expressive speech to other live apps.",
+      "limitations": "Compare with other speech services on your own language and accents first.",
+      "implementationNote": "Run the same 20 lines through two services and let target users choose blind."
+    }
+  ],
+  "evidence": "UploadVR's January 2026 review of Stellar Cafe, a game whose maker credits Inworld for its voices, found the characters more fully realised than in most VR games, though some phrases repeated.",
+  "sources": [
+    "https://inworld.ai/pricing",
+    "https://inworld.ai/games",
+    "https://inworld.ai/customers/astrobeam",
+    "https://inworld.ai/customers/latitude",
+    "https://www.uploadvr.com/stellar-cafe-review/"
+  ],
+  "checkedAt": "2026-12-20"
+}

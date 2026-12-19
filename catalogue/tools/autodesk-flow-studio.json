@@ -1,0 +1,73 @@
+{
+  "slug": "autodesk-flow-studio",
+  "name": "Autodesk Flow Studio",
+  "vendor": "Autodesk",
+  "websiteUrl": "https://www.autodesk.com/products/flow-studio/overview",
+  "slice": "three-d-and-games",
+  "categorySlug": "3d-and-games",
+  "shortDescription": "Replaces an actor in ordinary video with a 3D character, matching movement, camera and light, with editable files.",
+  "longDescription": "Flow Studio, once called Wonder Studio, puts computer-generated characters into filmed shots. You upload a clip and pick a character; it tracks the actor, removes them, animates the character in their place and matches the lighting. Besides the finished shot you can take away the pieces: motion data, camera track, masks and a clean background, or a whole scene for Maya, Blender or Unreal Engine. Independent film-makers and small effects teams use it to skip hours of repetitive tracking. A newer feature makes simple 3D props from text. Effects artists should expect to correct hands, hidden limbs and edges, and must have the actor's consent.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "From one filmed shot it returns body motion, camera track, masks and a clean plate as files an effects artist can edit. Assistants and video generators give at most a flat finished clip.",
+    "assistantInstead": "If you just want a quick funny clip and do not need to edit it, a general video generator is simpler."
+  },
+  "bestFor": "Independent film-makers and small effects teams adding a 3D character to live footage.",
+  "notFor": "Shots with many overlapping actors, work that cannot go to a cloud service, or animation made without any footage.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "media-and-creators",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 10,
+  "pricingNote": "CG Channel listed these in August 2025: Free with 300 credits (about 30 seconds of motion capture, watermarked video), Lite $10 a month, Standard $45, Pro $95. Autodesk's site could not be read, so confirm current prices. Checked 2026-12-20.",
+  "integrations": [
+    "Maya",
+    "Blender",
+    "Unreal Engine",
+    "USD"
+  ],
+  "alternatives": [
+    "Move AI",
+    "Rokoko Vision",
+    "Beeble"
+  ],
+  "useCases": [
+    {
+      "slug": "motion-capture-and-animation",
+      "fitScore": 84,
+      "bestFor": "Getting body motion and camera tracking from a shot you have already filmed.",
+      "limitations": "Lite leaves out scene export to USD and some tools; hidden limbs need manual repair.",
+      "implementationNote": "Try the free plan on a ten-second shot with one actor fully in frame and open the result in your 3D program."
+    },
+    {
+      "slug": "3d-asset-creation",
+      "fitScore": 61,
+      "bestFor": "Rough background props within a film project.",
+      "limitations": "CG Channel judged the models low to mid detail, better as a base than a finished asset.",
+      "implementationNote": "Use it only for background objects and check the mesh first."
+    }
+  ],
+  "evidence": "CG Channel, a trade news site, described the features and export formats in March 2026 and reported that many artists regard its core tools as a good use of AI. The vendor's site could not be read.",
+  "sources": [
+    "https://www.cgchannel.com/2026/03/autodesk-adds-generative-ai-capabilities-to-flow-studio/",
+    "https://www.cgchannel.com/2025/08/autodesk-cuts-prices-of-flow-studio-subscriptions/",
+    "https://www.cgchannel.com/2026/04/autodesk-acquires-core-tech-of-ai-motion-capture-firm-radical/"
+  ],
+  "checkedAt": "2026-12-20"
+}

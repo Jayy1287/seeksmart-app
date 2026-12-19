@@ -1,0 +1,71 @@
+{
+  "slug": "tripo",
+  "name": "Tripo",
+  "vendor": "VAST",
+  "websiteUrl": "https://www.tripo3d.ai/",
+  "slice": "three-d-and-games",
+  "categorySlug": "3d-and-games",
+  "shortDescription": "Generates 3D models from text or pictures, splits them into parts, rebuilds the mesh neatly and adds textures and a rig.",
+  "longDescription": "Tripo turns a picture, several views or a written prompt into a 3D model, then offers the clean-up steps a game artist would otherwise do by hand. It can split a model into separate parts, rebuild the surface in squares or triangles, make a low-polygon version, paint textures and add a skeleton. Artists use the browser workspace, called Tripo Studio; developers pay per model through an API and can connect it to coding agents. Files then go to Blender, Unity or a similar program. It suits small studios that need many props and will edit the results. An artist should still inspect joints, hidden sides and scale before a model enters a game.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "Its 3D models return a mesh with sensible edge flow, separate parts and textures that an artist can edit. A general assistant has no comparable shape model and can only script basic geometry.",
+    "assistantInstead": "If you want a mood board, a concept sketch or advice on modelling a part yourself, a normal assistant will do."
+  },
+  "bestFor": "Game artists who will edit the result and so need clean structure and separate parts more than the prettiest first preview.",
+  "notFor": "One-off hobby use where models must stay private for free, or parts that need exact engineering dimensions.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "games-and-entertainment",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 20,
+  "pricingNote": "Free gives 200 credits a month with public, non-commercial models. Pro is $20 a month, Max $90, Team $110 a seat. These come from a tracker that checked on 15 December 2026, as Tripo's own plan page blocked us. The API costs $0.10 to $1.10 a model. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Meshy",
+    "Hyper3D Rodin",
+    "Hunyuan3D"
+  ],
+  "useCases": [
+    {
+      "slug": "3d-asset-creation",
+      "fitScore": 90,
+      "bestFor": "Game props and characters that an artist will open, edit and rig.",
+      "limitations": "The newest model version lacks the neat square mesh and low-polygon options, so pick the version to suit the job.",
+      "implementationNote": "Run the same five reference pictures through Tripo and one rival, then time the clean-up each needs."
+    },
+    {
+      "slug": "game-development",
+      "fitScore": 66,
+      "bestFor": "Filling a prototype with usable props through the API or a coding agent.",
+      "limitations": "Makes assets only; it does not build or test the game.",
+      "implementationNote": "Agree a polygon limit and style sheet before generating in bulk."
+    }
+  ],
+  "evidence": "A technical artist at rival Meshy ran the same prompts through three tools in 2026 and reported that Tripo had the best shape accuracy in blind voting and the cleanest mesh structure.",
+  "sources": [
+    "https://hackernoon.com/how-i-stress-tested-3-ai-3d-generators-on-the-same-inputs-what-the-numbers-actually-show",
+    "https://developers.tripo3d.ai/en/pricing",
+    "https://developers.tripo3d.ai/en",
+    "https://toolradar.com/tools/tripo-ai/pricing",
+    "https://cgworld.jp/flashnews/01-202601-TripoStudio.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,8 @@
+{
+  "slug": "unity-ai",
+  "name": "Unity AI",
+  "websiteUrl": "https://unity.com/features/ai",
+  "slice": "three-d-and-games",
+  "reason": "Unity's in-editor assistant needs paid credits, while Unity offers a free connector and plugin that let Claude, Codex or Gemini control the same editor. A reader who already pays for an assistant gets roughly the same help, and the built-in generators make placeholder assets.",
+  "checkedAt": "2026-12-20"
+}

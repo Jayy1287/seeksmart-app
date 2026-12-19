@@ -1,0 +1,63 @@
+{
+  "slug": "ludo-ai",
+  "name": "Ludo.ai",
+  "vendor": "Ludo",
+  "websiteUrl": "https://ludo.ai/",
+  "slice": "three-d-and-games",
+  "categorySlug": "3d-and-games",
+  "shortDescription": "Makes animated sprite sheets, tiles, icons, 3D props and sounds in one style for small games, ready for Unity or Godot.",
+  "longDescription": "Ludo.ai is an art and idea workshop for people making small games. You give it a character picture and describe a movement, or pick from several hundred stock movements, and it returns a sprite sheet with a clear background that drops into the game. It also makes tiles, buttons, icons, 3D models, music and sound effects, and has tools for market research and writing a design document. Files can be created on the website, inside Unity or through a coding agent. Solo developers and tiny studios are its main users. Expect to redo some frames, and check store rules on disclosing generated art before release.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It returns looping, evenly spaced frame sheets with transparent backgrounds that a game engine can play. Assistants can draw a character but usually change its look from frame to frame.",
+    "assistantInstead": "Claude or ChatGPT can already write game code, rules and a design document, so use those if you are happy with placeholder art."
+  },
+  "bestFor": "Solo developers and hobbyists making 2D games who can code or use a coding agent but cannot draw or animate.",
+  "notFor": "Large studios with an established art style, or teams that need detailed 3D characters.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 20,
+  "pricingNote": "Indie is $20 a month or $180 a year with 4,800 credits. Pro is $50 a month or $420 a year and adds access for coding agents. Studio is $300 a month on yearly billing for 10 seats. New users get 30 free credits once. Checked 2026-12-20.",
+  "integrations": [
+    "Unity",
+    "Godot",
+    "Claude Code",
+    "Cursor"
+  ],
+  "alternatives": [
+    "Layer",
+    "Scenario",
+    "PixelLab"
+  ],
+  "useCases": [
+    {
+      "slug": "game-development",
+      "fitScore": 83,
+      "bestFor": "Animated characters, tiles and sounds for a 2D game by one person.",
+      "limitations": "Does not test the game, and credits go quickly when animations need several tries.",
+      "implementationNote": "Make one character idle, walk and attack with the free credits and play it in your engine before subscribing."
+    }
+  ],
+  "evidence": "Vendor sources only: its site links more than a dozen case studies with named small games, such as King's Well by FireBrick Games, which says each animation took two to three minutes.",
+  "sources": [
+    "https://ludo.ai/",
+    "https://ludo.ai/pricing"
+  ],
+  "checkedAt": "2026-12-20"
+}

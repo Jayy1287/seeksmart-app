@@ -1,0 +1,69 @@
+{
+  "slug": "rokoko-vision",
+  "name": "Rokoko Vision",
+  "vendor": "Rokoko",
+  "websiteUrl": "https://www.rokoko.com/products/vision",
+  "slice": "three-d-and-games",
+  "categorySlug": "3d-and-games",
+  "shortDescription": "Turns an ordinary video of a person moving into 3D character animation, with a free monthly allowance and clean-up software.",
+  "longDescription": "Rokoko Vision reads the movement of a person in a normal video and turns it into animation for a 3D character. You upload a clip in the browser, then open the result in the free Rokoko Studio program to smooth it, fix sliding feet and fit it to your own character before exporting an FBX or BVH file. The same website can make simple idles, walks and runs from a written description. Beginners, students and small teams use it to block out scenes; those who outgrow it can move to the company's sensor suits and gloves without changing software. Film the whole body with the feet in view, and expect to tidy floor contact by hand.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It recovers three-dimensional body movement from your own footage and saves it as skeleton animation. ChatGPT or Claude can describe a clip but cannot give you motion data for a character.",
+    "assistantInstead": "If you only need a common walk or wave, download a ready-made clip from a free motion library; an assistant can help you apply it."
+  },
+  "bestFor": "Students, hobbyists and small teams who want body animation from phone video at little cost.",
+  "notFor": "Contact-heavy fights, several actors at once, facial acting or final film-quality movement straight from the tool.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "games-and-entertainment",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 12,
+  "pricingNote": "Starter is free with 30 seconds of video a month and FBX export. Basic is $12 a month, or $10 billed yearly, with 600 seconds and custom characters. Plus is $28 a month with 3,000 seconds. Checked 2026-12-20.",
+  "integrations": [
+    "Blender",
+    "Maya",
+    "Cinema 4D",
+    "Houdini",
+    "Unity",
+    "Unreal Engine"
+  ],
+  "alternatives": [
+    "Move AI",
+    "QuickMagic",
+    "DeepMotion"
+  ],
+  "useCases": [
+    {
+      "slug": "motion-capture-and-animation",
+      "fitScore": 85,
+      "bestFor": "Cheap first-pass body movement from a single camera.",
+      "limitations": "Rokoko itself says single-camera capture struggles with floor contact and hidden limbs.",
+      "implementationNote": "Use the free 30 seconds on one full-body clip in good light, then time how long the clean-up takes."
+    }
+  ],
+  "evidence": "CG Channel covered the linked text-to-motion tool in April 2026, calling it suited to prototyping rather than final animation; no independent accuracy test of Vision was found.",
+  "sources": [
+    "https://www.rokoko.com/products/vision",
+    "https://www.rokoko.com/pricing",
+    "https://www.cgchannel.com/2026/04/rokoko-create-generates-full-body-animations-for-free/",
+    "https://www.rokoko.com/insights/the-future-of-motion-capture"
+  ],
+  "checkedAt": "2026-12-20"
+}

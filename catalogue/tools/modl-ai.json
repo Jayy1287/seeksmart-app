@@ -1,0 +1,67 @@
+{
+  "slug": "modl-ai",
+  "name": "modl.ai",
+  "vendor": "modl.ai",
+  "websiteUrl": "https://modl.ai/",
+  "slice": "three-d-and-games",
+  "categorySlug": "3d-and-games",
+  "shortDescription": "Plays your game build from the screen, follows plain-language test tasks and files bug reports with video for testers.",
+  "longDescription": "modl.ai plays through a game so testers do not have to repeat the same checks by hand. You upload a build and write tasks in ordinary words, such as finish the tutorial or open the inventory. An agent reads the screen and sends button presses, then a second step looks for crashes, missing art, broken menus, dead ends and slow frames. Testers get a recording, time stamps and a severity score for each suspected fault and decide which are real. No code has to be added to the game, and runs can start with each new build. It is aimed at studios and outside testing firms, and needs a person to judge whether the game is fun or fair.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It operates an actual game build for long sessions, records the evidence and can run on every new version. An assistant can write a test plan but is not set up to play and log hundreds of runs.",
+    "assistantInstead": "If you need a checklist, test cases or help reading a crash log, ChatGPT or Claude can do that from text."
+  },
+  "bestFor": "Studios and test providers with menu-heavy or slower games that repeat the same checks on every build.",
+  "notFor": "Fast action games, judging whether a game is enjoyable, and solo developers who need a listed price.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are published; you book a demo and ask for a quote. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "nunu.ai",
+    "GameDriver",
+    "WeTest"
+  ],
+  "useCases": [
+    {
+      "slug": "game-development",
+      "fitScore": 82,
+      "bestFor": "Repeated checks of tutorials, menus and stores after each new build.",
+      "limitations": "Its founder says it works best on slow-paced games such as puzzles, because larger models respond with a delay.",
+      "implementationNote": "Pick ten routine checks your testers dislike, run them alongside people for two weeks and count false alarms."
+    },
+    {
+      "slug": "test-automation",
+      "fitScore": 66,
+      "bestFor": "Testing software that only exists as moving pictures on a screen.",
+      "limitations": "Built for games; web and business apps have cheaper and more exact tools.",
+      "implementationNote": "Use it only where normal scripted tests cannot see the screen."
+    }
+  ],
+  "evidence": "Testing firm Side signed a six-month agreement for product work and commercial pilots in 2026 and is using it with several developers, reported by Expert Reviews after a demo at Gamescom.",
+  "sources": [
+    "https://modl.ai/",
+    "https://www.expertreviews.co.uk/technology/gaming/side-and-modl-ai-co-op-on-video-game-qa-quest",
+    "https://aigamechangers.substack.com/p/interview-christoffer-holmgard-on"
+  ],
+  "checkedAt": "2026-12-20"
+}

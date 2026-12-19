@@ -1,0 +1,72 @@
+{
+  "slug": "hyper3d-rodin",
+  "name": "Hyper3D Rodin",
+  "vendor": "Hyper3D (Deemos)",
+  "websiteUrl": "https://hyper3d.ai/",
+  "slice": "three-d-and-games",
+  "categorySlug": "3d-and-games",
+  "shortDescription": "Turns one or more pictures, or a text prompt, into a detailed textured 3D model with add-ons for common 3D programs.",
+  "longDescription": "Rodin builds a 3D model from a photo, sketch or written description. Giving it several views of the same object improves the sides a single picture hides. The result comes with surface textures and layout ready for further painting, and can be edited in the browser or sent to Blender, Unity, Unreal, Maya or 3ds Max through add-ons. Related tools make textures, lighting backdrops, talking avatars and small 3D scenes with separate objects. Artists use it for props, characters and product mock-ups; companies connect the API to make models in bulk. An artist should still check the mesh, because neat structure varies from one model to the next.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "A model trained on 3D shapes returns a textured mesh file with ready UVs that opens in Blender or a game engine. General assistants can write code for simple shapes but not a detailed sculpted object.",
+    "assistantInstead": "If you only need a flat concept picture or a simple box-like shape, ChatGPT or Claude can draw it or write the script."
+  },
+  "bestFor": "Artists who care most about fine surface detail on hero props, figures and product mock-ups.",
+  "notFor": "Anyone needing clean animation-ready structure every time, or occasional users: exports on the free plan are very limited.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "games-and-entertainment",
+    "media-and-creators",
+    "architecture-and-design"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 30,
+  "pricingNote": "Creator is $30 a month, or $24 a month billed yearly, for about 60 models. Business with API access is $120 a month. The free plan gives previews, with single credits at $1.50. Checked 2026-12-20.",
+  "integrations": [
+    "Blender",
+    "Unity",
+    "Unreal Engine",
+    "Godot",
+    "Maya",
+    "3ds Max",
+    "ComfyUI"
+  ],
+  "alternatives": [
+    "Meshy",
+    "Tripo",
+    "Hunyuan3D"
+  ],
+  "useCases": [
+    {
+      "slug": "3d-asset-creation",
+      "fitScore": 84,
+      "bestFor": "Detailed standalone objects from good reference pictures.",
+      "limitations": "Slowest of three in one 2026 test for text prompts, and weaker on textures than Meshy and Tripo there.",
+      "implementationNote": "Shoot or draw front, side and back views, and compare the mesh in your own 3D program before subscribing."
+    }
+  ],
+  "evidence": "In a 2026 test by a technical artist at rival Meshy, reviewers voting blind ranked Rodin Gen-2.5 second of three for shape accuracy and found it strong on fine detail, but variable in mesh structure.",
+  "sources": [
+    "https://hyper3d.ai/",
+    "https://hyper3d.ai/pricing",
+    "https://docs.hyper3d.ai/en",
+    "https://hackernoon.com/how-i-stress-tested-3-ai-3d-generators-on-the-same-inputs-what-the-numbers-actually-show"
+  ],
+  "checkedAt": "2026-12-20"
+}

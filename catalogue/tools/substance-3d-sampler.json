@@ -1,0 +1,65 @@
+{
+  "slug": "substance-3d-sampler",
+  "name": "Adobe Substance 3D Sampler",
+  "vendor": "Adobe",
+  "websiteUrl": "https://www.adobe.com/products/substance3d/apps/sampler.html",
+  "slice": "three-d-and-games",
+  "categorySlug": "3d-and-games",
+  "shortDescription": "Turns a photo of cloth, wood, stone or other surfaces into a full 3D material, and photo sets into 3D objects.",
+  "longDescription": "Substance 3D Sampler makes the surfaces that cover 3D models. Give it one picture of fabric, brick or leather and it works out the separate layers a game engine or renderer needs: colour, roughness, bumps, height and metal. It can remove shadows baked into the photo, enlarge small images and combine layers such as dust or snow. It also builds lighting backdrops and rebuilds objects from a set of photos, and supports a professional HP material scanner. Game artists, product designers and interior visualisers use it alongside Painter, its sister program. Check real-world scale and repeat patterns before applying a material across a large surface.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "A model trained on surface types splits one photo into matched material layers at chosen resolution, ready for a renderer. An assistant can make a picture of brick but not a consistent set of physical maps.",
+    "assistantInstead": "For a flat background pattern or a placeholder texture, an image made by ChatGPT or a free texture library will do."
+  },
+  "bestFor": "Texture artists and product or interior visualisers who need real-world surfaces to look right in 3D.",
+  "notFor": "Beginners wanting whole characters or props, or anyone who wants to buy the software outright.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "games-and-entertainment",
+    "architecture-and-design",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 24.99,
+  "pricingNote": "Sold by subscription only: Substance 3D Texturing is $24.99 a month or $249.99 a year, and the full Collection is $59.99 a month, as listed by CG Channel on 14 December 2026. Adobe's product pages blocked us. Checked 2026-12-20.",
+  "integrations": [
+    "Unreal Engine",
+    "Substance 3D Painter",
+    "HP Z Captis"
+  ],
+  "alternatives": [
+    "3DCoatTextura"
+  ],
+  "useCases": [
+    {
+      "slug": "3d-asset-creation",
+      "fitScore": 80,
+      "bestFor": "Building a library of matching materials from photos of real surfaces.",
+      "limitations": "Handles surfaces far better than shapes; photo-based objects still need clean-up.",
+      "implementationNote": "Photograph a flat sample in soft, even light with a ruler in frame so you can set its true size."
+    }
+  ],
+  "evidence": "CG Channel, an independent trade site, covered version 6.1 on 14 December 2026, confirming active development, support for HP's material scanner and an Unreal Engine 5 export preset.",
+  "sources": [
+    "https://www.cgchannel.com/2026/12/adobe-releases-substance-3d-sampler-6-1/",
+    "https://experienceleague.adobe.com/en/docs/substance-3d-sampler/using/release-notes/version-4-2",
+    "https://experienceleague.adobe.com/en/docs/substance-3d-sampler/using/home"
+  ],
+  "checkedAt": "2026-12-20"
+}

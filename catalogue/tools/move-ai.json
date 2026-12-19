@@ -1,0 +1,68 @@
+{
+  "slug": "move-ai",
+  "name": "Move AI",
+  "vendor": "Move AI",
+  "websiteUrl": "https://www.move.ai/",
+  "slice": "three-d-and-games",
+  "categorySlug": "3d-and-games",
+  "shortDescription": "Motion capture without suits or markers, from a single iPhone up to a permanent multi-camera studio system.",
+  "longDescription": "Move AI records how people move using cameras alone and turns it into animation for games, film, broadcast and live events. The small version is an iPhone app: film one person for up to 60 seconds and download the movement. The studio version, Genesis, uses several fixed cameras for a larger space and can be used live or processed afterwards for higher quality. Performers wear normal clothes, which shortens set-up and suits dancers and athletes. Ubisoft used it for Just Dance 2023, and Sony Music for a concert inside Fortnite. An animator still cleans hands, props and close contact, and a studio system needs planning, space and a specialist.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It measures real performers through calibrated cameras and outputs skeleton animation, including live into a game engine. An assistant has no way to capture a performance or produce that data.",
+    "assistantInstead": "For planning a shoot, writing a shot list or choosing between suits and cameras, an assistant is enough."
+  },
+  "bestFor": "Game, film and event teams that capture performers often and want to avoid suits, markers and long set-up.",
+  "notFor": "Occasional hobby clips, where the app costs more per minute than rivals, or Android users.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "games-and-entertainment",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 18,
+  "pricingNote": "Move One app: 30 free credits once, then $18 a month plus VAT for 60 credits; one second of one person costs 1 or 2 credits. Higher plans are $48, $225 and $490. Studio systems are by quote. Checked 2026-12-20.",
+  "integrations": [
+    "Unreal Engine",
+    "Blender",
+    "Maya",
+    "Cinema 4D"
+  ],
+  "alternatives": [
+    "Rokoko",
+    "Vicon Markerless",
+    "Captury"
+  ],
+  "useCases": [
+    {
+      "slug": "motion-capture-and-animation",
+      "fitScore": 88,
+      "bestFor": "Repeated studio capture of whole-body performance without suits.",
+      "limitations": "The studio system is priced by quote and needs several cameras; the app tracks one person.",
+      "implementationNote": "Ask the vendor to capture one of your own difficult moves, then have your animator time the clean-up."
+    }
+  ],
+  "evidence": "The vendor's case studies name Ubisoft (Just Dance 2023), Sony Music and Nike; CG Channel separately covered its live system in 2024 and noted strong interest from 3D artists.",
+  "sources": [
+    "https://move.ai/",
+    "https://move.ai/case-study",
+    "https://docs.move.ai/knowledge/move-one-pricing",
+    "https://www.cgchannel.com/2024/06/move-ai-launches-aaa-quality-real-time-mocap-solution-move-live/"
+  ],
+  "checkedAt": "2026-12-20"
+}

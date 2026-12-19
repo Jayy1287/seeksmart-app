@@ -1,0 +1,80 @@
+{
+  "slug": "layer",
+  "name": "Layer",
+  "vendor": "Layer AI",
+  "websiteUrl": "https://layer.ai/",
+  "slice": "three-d-and-games",
+  "categorySlug": "3d-and-games",
+  "shortDescription": "Shared workspace where game studios train their own art style and produce matching 2D art, 3D models, video and playable ads.",
+  "longDescription": "Layer is a production workspace for game art teams. A studio uploads its own artwork to train a style, and artists then make icons, backgrounds, skins, character poses, key art and 3D props that match the game. It passes each job to one of many image, video and 3D models, and adds game-specific steps such as rebuilding meshes, rigging, splitting art into layers and sending files to engines and advertising accounts. Managers get a record of who made what, which matters for legal review. Mobile and casino game companies are its main users. Art directors still choose and finish the work, and should agree rules on disclosure and rights first.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "acts-in-systems"
+    ],
+    "why": "Trains on a studio's own art and applies that style across a team, with meshes, layered files and a logged history of every asset. A chat assistant makes single pictures and drifts from one request to the next.",
+    "assistantInstead": "For a handful of concept sketches or one store icon, the image tool in ChatGPT or Gemini is cheaper and quicker."
+  },
+  "bestFor": "Mobile and casino game studios that release new art every week and must keep one consistent style across many artists.",
+  "notFor": "Solo hobbyists, or studios and stores that do not allow generated art in the finished game.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 60,
+  "pricingNote": "From $60 a month for 1,000 units, roughly 67 meshes or 1,250 images; 2,000 units cost $120 and 3,000 cost $180. Seats are free and yearly billing is 10% less. Sign-up is free, but we saw no lasting free allowance. Checked 2026-12-20.",
+  "integrations": [
+    "Godot",
+    "Slack",
+    "Miro",
+    "AppLovin",
+    "Sensor Tower",
+    "Claude"
+  ],
+  "alternatives": [
+    "Scenario",
+    "Ludo.ai",
+    "Leonardo.Ai"
+  ],
+  "useCases": [
+    {
+      "slug": "game-development",
+      "fitScore": 85,
+      "bestFor": "Keeping a steady flow of on-style art for a live mobile game.",
+      "limitations": "Covers art and advertising, not game code or testing, and unit costs vary by model.",
+      "implementationNote": "Train on 20 to 50 approved pieces, then have the art director score a blind batch against hand-made work."
+    },
+    {
+      "slug": "3d-asset-creation",
+      "fitScore": 70,
+      "bestFor": "Trying several 3D generators on one brief without separate subscriptions.",
+      "limitations": "It relies on outside 3D models such as Tripo and Meshy, so quality tracks theirs and versions can lag.",
+      "implementationNote": "Compare two models on the same prop before choosing a studio default."
+    },
+    {
+      "slug": "ad-creative-production",
+      "fitScore": 72,
+      "bestFor": "Making short playable and video ads from existing game art.",
+      "limitations": "Ad performance claims are the vendor's own; test against your current ads.",
+      "implementationNote": "Start with one campaign and compare cost per install with a hand-made control."
+    }
+  ],
+  "evidence": "Vendor sources only: its site quotes named people at Take-Two, SciPlay, IGT, Wildlife, Huuuge and Tripledot; Tripledot's creative lead says art production speed tripled.",
+  "sources": [
+    "https://layer.ai/pricing",
+    "https://layer.ai/success-stories"
+  ],
+  "checkedAt": "2026-12-20"
+}

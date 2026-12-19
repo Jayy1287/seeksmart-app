@@ -1,0 +1,175 @@
+{
+  "slice": "three-d-and-games",
+  "checkedAt": "2026-12-20",
+  "summary": "AI now saves real time on first versions: a 3D prop from a photo, body movement from a phone video, a sprite sheet from a sentence, and routine checks of a game build. It does not finish the job. Artists still repair meshes, feet and hands, testers still judge whether a fault is real, and generated art can upset players or break store rules if it is not disclosed.",
+  "useCases": [
+    {
+      "slug": "3d-asset-creation",
+      "outcome": "You have a textured 3D file that opens in your own program, printer software or game engine and needs only light repair.",
+      "painPoints": [
+        "Modelling one prop by hand takes hours or days",
+        "Paying an outside artist for every small object is too dear",
+        "Downloaded free models do not match each other or the real object"
+      ],
+      "requiredInputs": [
+        "Clear photos or sketches of one object on a plain background, ideally from several sides",
+        "The size, polygon limit and file type you need",
+        "Rights to use the pictures or copy the object"
+      ],
+      "successMetrics": [
+        "Minutes of clean-up per finished model",
+        "Share of generated models good enough to keep",
+        "Cost per usable model, including failed tries"
+      ],
+      "implementationSteps": [
+        "Decide whether you are copying a real object, which needs scanning, or inventing one, which needs generating",
+        "Run the same three objects through two tools on their free plans",
+        "Open the files in your own software and time the repair work",
+        "Write down picture, size and licence rules before making more"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-3 days",
+      "asks": [
+        "Can I turn a photo of my dog into a little figure I can print?",
+        "I've got a drawing of a character and want it as a 3D model",
+        "The knob on my old cooker broke and nobody sells it, can I copy it with my phone?",
+        "I need loads of barrels, crates and trees for my game and I can't model",
+        "How do I make a brick wall look real in my 3D room design?",
+        "My customers want to turn my product round on the website",
+        "I sell tabletop miniatures and sculpting each one takes me a week",
+        "Is there a way to scan my sculpture without buying a scanner?"
+      ]
+    },
+    {
+      "slug": "motion-capture-and-animation",
+      "outcome": "A 3D character moves believably in your scene, using filmed or assisted movement that an animator has checked.",
+      "painPoints": [
+        "Animating a few seconds by hand can take days",
+        "Motion capture suits and studios cost too much for small projects",
+        "Captured movement has sliding feet, shaking hands and bent knees"
+      ],
+      "requiredInputs": [
+        "Video with the whole body and feet in view and steady light",
+        "A character with a skeleton that can receive the movement",
+        "Consent from the person filmed"
+      ],
+      "successMetrics": [
+        "Clean-up time per second of animation",
+        "Share of captured clips used in the final scene",
+        "Total cost per finished minute compared with hand animation"
+      ],
+      "implementationSteps": [
+        "List the moves you need and mark which have props, contact or several people",
+        "Film one easy and one hard move and test them on a free plan",
+        "Put both on your real character and fix the feet and hands",
+        "Pick single-camera, multi-camera or hand-keyed work for each type of move"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "Can I film myself dancing and make a cartoon character do the same moves?",
+        "I want to put a robot in my short film instead of the actor",
+        "My character walks like a plank, how do I fix it?",
+        "We can't afford one of those suits with the dots on",
+        "How do I make a fight scene for my student animation?",
+        "My animated person's feet keep sliding on the floor",
+        "I make VTuber videos and want my model to copy my body",
+        "Is there an easier way to animate a jump than doing every frame?"
+      ]
+    },
+    {
+      "slug": "game-development",
+      "outcome": "A small team ships a game with consistent art, voices and tested builds without hiring for every skill.",
+      "painPoints": [
+        "One person cannot draw, animate, code and test a whole game",
+        "Each new build has to be checked by hand for the same faults",
+        "Players expect new art and events every week"
+      ],
+      "requiredInputs": [
+        "A short design document and a set of approved art",
+        "A playable build and a list of checks to repeat",
+        "Store and publisher rules on generated content"
+      ],
+      "successMetrics": [
+        "Days from idea to playable version",
+        "Faults found before release compared with after",
+        "Hours of artist or tester time saved per update"
+      ],
+      "implementationSteps": [
+        "Name the one bottleneck that holds up your game: art, voices or testing",
+        "Trial one tool on a single character, level or test list",
+        "Have a person approve every asset and every reported fault",
+        "Record which assets were generated so you can disclose them"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "I have an idea for a game but I can't draw",
+        "My son wants to make his own computer game, what could help him with the pictures?",
+        "I can code but my game looks awful",
+        "How do I make my pixel character walk and swing a sword?",
+        "We keep releasing updates with silly bugs and only have one tester",
+        "I want players to actually talk to the shopkeeper in my game",
+        "Our phone game needs new pictures every week and the artists are worn out",
+        "Can something play my game over and over and tell me where it breaks?"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "test-every-game-build",
+      "name": "Test every game build before players see it",
+      "description": "Let an agent repeat the tutorial, menu and shop checks on each new version, so human testers spend their time on fun, fairness and unusual faults.",
+      "painPoint": "Testers repeat the same steps on each build, get tired and miss faults that then appear in player reviews.",
+      "expectedBenefit": "More builds get a basic check and recorded evidence, with testers free for harder work.",
+      "startingPoint": "Write down ten routine checks and run them by agent and by person side by side for two weeks.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "2-6 weeks",
+      "successMetrics": [
+        "Share of builds given the full routine check",
+        "False alarms per real fault",
+        "Faults reported by players after release"
+      ],
+      "businessFunction": "product-and-engineering",
+      "industries": [
+        "games-and-entertainment",
+        "technology-and-cybersecurity"
+      ],
+      "useCases": [
+        "game-development",
+        "test-automation"
+      ]
+    },
+    {
+      "slug": "turn-real-objects-into-3d",
+      "name": "Turn real objects into 3D files with a phone",
+      "description": "Scan products, props or broken parts with a phone and use the files for printing, shop pages or game scenes.",
+      "painPoint": "The exact object you need is in front of you but no 3D file exists, and modelling it by hand costs too much.",
+      "expectedBenefit": "A usable starting file the same day, at little or no cost for simple matt objects.",
+      "startingPoint": "Scan one shoe-sized matt object in even light and compare its measurements with the real thing.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-3 days",
+      "successMetrics": [
+        "Share of scans usable after light repair",
+        "Size error against a ruler",
+        "Cost per finished file"
+      ],
+      "businessFunction": "creative-production",
+      "industries": [
+        "games-and-entertainment",
+        "ecommerce",
+        "individuals-and-households"
+      ],
+      "useCases": [
+        "3d-asset-creation",
+        "product-catalogue-content"
+      ]
+    }
+  ],
+  "gaps": "No trustworthy ready-made kit for talking game characters: Convai has moved towards training and Inworld needs a programmer. We found no independent accuracy test of Move AI, Rokoko Vision or QuickMagic, and few named studios for game testing agents. Marble closes in January 2027 and Radical has closed. Open models such as Hunyuan3D need technical set-up and were not assessed. One search was run in Japanese; tools from China and Denmark are listed, but Africa, Latin America and South Asia were not searched directly. Meshy, Tripo, Adobe and Autodesk blocked some or all of their product pages, so prices there come from help pages or trade press."
+}
