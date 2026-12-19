@@ -1,0 +1,74 @@
+{
+  "slug": "amboss",
+  "name": "AMBOSS",
+  "vendor": "AMBOSS",
+  "websiteUrl": "https://www.amboss.com/",
+  "slice": "clinical-documentation",
+  "categorySlug": "healthcare",
+  "shortDescription": "Medical reference, drug database and cited AI search that residents and students can also use to study.",
+  "longDescription": "AMBOSS joins a physician-written medical library, a drug database, calculators and an exam question bank. Its AI Mode searches that library and a selected set of outside guidelines, then gives a short summary with links beside each statement. It says when sources disagree and is designed to say when it cannot find an answer. Residents use it on the ward and while preparing for exams; practising clinicians use it for drug doses, differential diagnosis and management steps. Articles also work offline in the phone app. A qualified clinician must verify the linked source before relying on an answer.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "professional-output"
+    ],
+    "why": "It answers from its own edited library, drug database and chosen guidelines, and shows where sources conflict, alongside offline articles and an exam question bank that a general assistant does not hold.",
+    "assistantInstead": "For a simple explanation of a disease or a set of practice questions, ChatGPT or Claude may be enough."
+  },
+  "bestFor": "Medical students, residents and early-career doctors who want one affordable subscription for wards and exams.",
+  "notFor": "Hospitals wanting guidance based mainly on non-US practice without first checking the content, or patients.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The international AI Mode page refers to US clinical guidelines, so check its fit with national guidance."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 19.99,
+  "pricingNote": "US membership is $19.99 a month billed monthly, with a cheaper annual rate and a five-day free trial. Checked 19 December 2026.",
+  "integrations": [
+    "Chrome",
+    "Anki",
+    "ChatGPT"
+  ],
+  "alternatives": [
+    "UpToDate Expert AI",
+    "OpenEvidence",
+    "DynaMedex"
+  ],
+  "useCases": [
+    {
+      "slug": "clinical-decision-support",
+      "fitScore": 88,
+      "bestFor": "Short, cited ward answers at a personal price",
+      "limitations": "Uses selected sources, so it is not a full literature search",
+      "implementationNote": "Try it on questions you already know well during the trial"
+    },
+    {
+      "slug": "learning-and-enablement",
+      "fitScore": 76,
+      "bestFor": "Medical exam preparation beside daily ward work",
+      "limitations": "Only useful for medical and related health training",
+      "implementationNote": "Choose the question-bank bundle only if an exam is coming up"
+    }
+  ],
+  "evidence": "AMBOSS reports the top score in the July 2026 NOHARM benchmark; the study paper confirms clinical tools as a group beat general models.",
+  "sources": [
+    "https://www.amboss.com/us/pricing",
+    "https://www.amboss.com/int/lisa",
+    "https://www.amboss.com/us/newsroom/noharm",
+    "https://arxiv.org/abs/2512.01241"
+  ],
+  "checkedAt": "2026-12-19"
+}

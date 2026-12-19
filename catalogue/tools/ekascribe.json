@@ -1,0 +1,67 @@
+{
+  "slug": "ekascribe",
+  "name": "EkaScribe",
+  "vendor": "Eka Care",
+  "websiteUrl": "https://ekascribe.ai/",
+  "slice": "clinical-documentation",
+  "categorySlug": "healthcare",
+  "shortDescription": "Listens to consultations in Indian languages and drafts structured notes and prescriptions for doctors.",
+  "longDescription": "EkaScribe records or accepts an uploaded consultation, recognises medical terms in English, Hindi, Tamil and other Indian languages, and returns a structured note or prescription draft. Patients can speak in the language they know while the record comes out in a standard clinical form. Doctors can use custom templates and copy the result into their own system, or use it with Eka Care's record software. The company has also been chosen to supply technology for a government scribe in public health facilities. A doctor must check drug names, doses and diagnoses before anything is given to a patient.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "Eka Care trains its own speech model on Indian medical conversations, including regional languages, and turns the recording into a structured prescription or note that follows Indian clinical habits.",
+    "assistantInstead": "If you consult in clear English and only want a typed, de-identified summary tidied up, ChatGPT or Claude will manage."
+  },
+  "bestFor": "Doctors and clinics in India whose patients speak Hindi, Tamil or another regional language during the visit.",
+  "notFor": "Clinics needing independently published accuracy figures, or hospitals outside India with complex record systems.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "south-asia"
+    ],
+    "note": "The site says it can be used elsewhere, but its language training, prescriptions and public-sector work are focused on India."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "A free trial is offered, but the pricing page could not be read, so confirm the current price with Eka Care. Checked 19 December 2026.",
+  "integrations": [
+    "Eka Care EMR"
+  ],
+  "alternatives": [
+    "Augnito",
+    "Heidi"
+  ],
+  "useCases": [
+    {
+      "slug": "clinical-documentation",
+      "fitScore": 83,
+      "bestFor": "Consultations in Indian languages that end in a prescription",
+      "limitations": "The accuracy benchmark is the company's own, and the private user base is still modest",
+      "implementationNote": "Test with your real language mix, and read back every medicine name and dose"
+    },
+    {
+      "slug": "indian-language-ai",
+      "fitScore": 72,
+      "bestFor": "Medical speech in Indian languages",
+      "limitations": "Useful only for clinical conversations",
+      "implementationNote": "Check that your particular language is supported before subscribing"
+    }
+  ],
+  "evidence": "India's National Health Authority selected Eka Care in November 2026 as a technology partner for a scribe in public health facilities.",
+  "sources": [
+    "https://ekascribe.ai/",
+    "https://analyticsindiamag.com/ai-news/nha-selects-ekacare-for-ai-voice-scribe-in-public-health-facilities"
+  ],
+  "checkedAt": "2026-12-19"
+}

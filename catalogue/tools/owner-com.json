@@ -1,0 +1,70 @@
+{
+  "slug": "owner-com",
+  "name": "Owner.com",
+  "vendor": "Owner",
+  "websiteUrl": "https://www.owner.com",
+  "slice": "hospitality-and-travel",
+  "categorySlug": "hospitality-and-travel",
+  "shortDescription": "Website, ordering, app and marketing for independent restaurants that want direct orders, not delivery-app fees.",
+  "longDescription": "Owner replaces the patchwork of website builder, ordering page and mailing tool that many independent restaurants use. It builds a site and menu designed to appear in local Google searches, takes pickup, delivery and catering orders, and gives the restaurant its own branded phone app with loyalty points. Automatic emails, texts and push messages bring past guests back. Newer parts include AI phone answering, a till system and an assistant for running the business. The owner sees orders, guests and repeat visits in one place. It is sold to restaurants in the United States and Canada.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It takes the orders, runs the loyalty app, tunes the website for search and sends follow-ups to past guests by itself. An assistant can write a menu description but cannot take payment or bring guests back.",
+    "assistantInstead": "If you only need menu wording, review replies or a poster, ask an assistant and keep your current ordering system."
+  },
+  "bestFor": "Independent restaurants and small groups losing margin to delivery apps and lacking marketing staff.",
+  "notFor": "Chains with their own digital team, or restaurants with very few takeaway orders.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Prices are shown in US and Canadian dollars only."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 249,
+  "pricingNote": "$249 a month plus 5 per cent of each order, or $499 a month with no restaurant order fee. Month to month. Checked 19 December 2026.",
+  "integrations": [
+    "Google Business Profile",
+    "Point of sale systems",
+    "Kitchen tablet"
+  ],
+  "alternatives": [
+    "Toast",
+    "ChowNow",
+    "BentoBox"
+  ],
+  "useCases": [
+    {
+      "slug": "restaurant-operations",
+      "fitScore": 85,
+      "bestFor": "Direct ordering, loyalty and guest marketing for independent restaurants.",
+      "limitations": "It does not cover stock, waste or recipe costs, and you give up control of a custom website.",
+      "implementationNote": "Export your guest list and menu first, compare fees with last quarter's delivery-app bills, then move the ordering link on Google."
+    },
+    {
+      "slug": "local-reputation",
+      "fitScore": 70,
+      "bestFor": "Prompting happy diners for Google reviews and keeping listings current.",
+      "limitations": "Review work is one feature inside a full platform, so it is poor value on its own.",
+      "implementationNote": "Turn on review requests after pickup orders and have a manager answer anything below four stars personally."
+    }
+  ],
+  "evidence": "Independent press reports a $240 million funding round in August 2026 led by Goldman Sachs; the company names restaurants such as Talkin Tacos with $7 million in direct online sales.",
+  "sources": [
+    "https://www.owner.com/",
+    "https://www.owner.com/pricing",
+    "https://siliconangle.com/2026/08/28/owner-raises-240m-for-its-restaurant-management-platform/"
+  ],
+  "checkedAt": "2026-12-19"
+}

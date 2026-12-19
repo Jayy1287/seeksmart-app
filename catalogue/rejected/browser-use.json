@@ -1,0 +1,8 @@
+{
+  "slug": "browser-use",
+  "name": "Browser Use",
+  "websiteUrl": "https://browser-use.com",
+  "slice": "workflow-automation",
+  "reason": "Popular open-source browser agent, but it sells mainly on getting past sites' bot checks and overlaps Browserbase for developers and Skyvern for finished workflows. Two choices are enough here.",
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "carbon-robotics-laserweeder",
+  "name": "LaserWeeder G2",
+  "vendor": "Carbon Robotics",
+  "websiteUrl": "https://carbonrobotics.com/laserweeder-g2",
+  "slice": "agriculture",
+  "categorySlug": "agriculture-and-environment",
+  "shortDescription": "Tractor-pulled machine that recognises weeds in vegetable beds and kills them with lasers, not chemicals.",
+  "longDescription": "The LaserWeeder is pulled over vegetable beds by a tractor. Cameras pick out weeds from the crop, and lasers burn the growing point of each weed without disturbing the soil. It can thin the crop in the same pass. The G2 range comes in widths from 2 to 6 metres, so it fits more than the largest farms. The operator runs it from a tablet, and a web dashboard records area and weed numbers. Growers of onions, carrots, leafy greens, herbs and brassicas use it to cut hand weeding, including on organic land. It works best on small weeds, so timing matters.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "It finds and kills individual weeds in the field in real time, using a plant model trained on images from its own machines. An assistant can advise on weeds but cannot remove one.",
+    "assistantInstead": "An assistant is enough for comparing weed control options or working out your present hand-weeding cost per acre."
+  },
+  "bestFor": "Larger vegetable growers with high hand-weeding bills, especially organic farms that cannot use herbicide.",
+  "notFor": "Low-value broadacre crops, small market gardens and fields where weeds are already large or the bed shape varies.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "north-america",
+      "europe",
+      "uk-ireland",
+      "australia-nz"
+    ],
+    "note": "The vendor says it has growers in 15 countries, mainly across North America, Europe and Australia. Service depends on local support."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Sold by quote with financing. No list price is published, and trade press puts this class of equipment at up to about 1 million US dollars. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Ecorobotix ARA",
+    "Verdant Robotics SharpShooter",
+    "FarmDroid"
+  ],
+  "useCases": [
+    {
+      "slug": "farm-automation",
+      "fitScore": 89,
+      "bestFor": "Replacing hand weeding in high-value vegetables without chemicals.",
+      "limitations": "The purchase price is very high, and it covers ground slowly compared with a sprayer.",
+      "implementationNote": "Ask for a demonstration on your own beds and base payback on your real weeding bill, not the brochure."
+    }
+  ],
+  "evidence": "The vendor quotes a Cornell and Rutgers peer-reviewed study: crop stunting under 1% and over 30% more biomass than with herbicide. Named users include Grimmway Farms and Hungenberg Produce.",
+  "sources": [
+    "https://carbonrobotics.com/laserweeder-g2",
+    "https://carbonrobotics.com/laser-weeding-results",
+    "https://www.thepacker.com/news/packer-tech/carbon-robotics-launches-faster-lighter-laserweeder-product-line",
+    "https://www.gadgetreview.com/optical-sensors-ai-sprayers-and-laser-weeders-are-replacing-blanket-herbicide-spraying-at-costs-up-to-1-million"
+  ],
+  "checkedAt": "2026-12-19"
+}

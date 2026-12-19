@@ -1,0 +1,61 @@
+{
+  "slug": "taranis",
+  "name": "Taranis",
+  "vendor": "Taranis",
+  "websiteUrl": "https://www.taranis.com/",
+  "slice": "agriculture",
+  "categorySlug": "agriculture-and-environment",
+  "shortDescription": "Drone scouting service that images row crops leaf by leaf and reports weeds, disease, insects and stand.",
+  "longDescription": "Taranis sends drone pilots over row-crop fields on a planned route and photographs them finely enough to see single leaves. Its software then counts plants and marks weeds, insect damage, disease and nutrient shortages, alongside wider satellite views. Advisers see the results on a map, share them with growers and use them to decide on replanting, spot spraying or fungicide. It is sold mainly through farm input retailers, co-operatives and crop advisers, who offer it as a paid scouting service to their customers. A season summary supports planning for the next year.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "proprietary-data"
+    ],
+    "why": "It supplies the pilots, flights and sub-millimetre images, then reads them with models trained on its own crop picture collection. An assistant cannot visit the field or inspect every acre.",
+    "assistantInstead": "If you have already walked the field and only need help interpreting your notes or a few photos, an assistant will do."
+  },
+  "bestFor": "Crop advisers and retailers scouting many row-crop fields, and larger growers who buy scouting through them.",
+  "notFor": "Small mixed farms, orchards, and growers with no participating retailer. It is also too much for one-off plant questions.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Flights depend on local pilots and retail partners. The retail customers I could confirm are in the United States, so ask about cover elsewhere."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price. Growers told Farm Journal in May 2024 to expect 10 to 15 US dollars an acre or more through a retailer. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "OneSoil",
+    "Agremo",
+    "Sentera"
+  ],
+  "useCases": [
+    {
+      "slug": "crop-monitoring",
+      "fitScore": 90,
+      "bestFor": "Finding weeds, disease and gaps in stand across thousands of acres without walking them all.",
+      "limitations": "Each flight is one moment in time, so threats that arrive between visits can still be missed.",
+      "implementationNote": "Ask your input retailer whether they offer it, and time the first flight for the replant decision."
+    }
+  ],
+  "evidence": "Ag Partners Cooperative in Kansas, Missouri and Nebraska told AgWeb it used the service to spot sulphur shortage in corn and to direct spot herbicide by weed type.",
+  "sources": [
+    "https://www.taranis.com/",
+    "https://www.taranis.com/service-plans/",
+    "https://www.taranis.com/acquisition/",
+    "https://www.agweb.com/news/business/technology/harvesting-insights-how-ai-crop-scouting-driving-decisions"
+  ],
+  "checkedAt": "2026-12-19"
+}

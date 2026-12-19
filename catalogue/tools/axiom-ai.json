@@ -1,0 +1,65 @@
+{
+  "slug": "axiom-ai",
+  "name": "Axiom.ai",
+  "vendor": "Axiom AI Limited",
+  "websiteUrl": "https://axiom.ai",
+  "slice": "workflow-automation",
+  "categorySlug": "automation",
+  "shortDescription": "Chrome extension that lets non-coders build website bots for data entry, downloads and scraping.",
+  "longDescription": "Axiom.ai is a browser extension for people who repeat the same clicks on websites. You choose steps such as click, type, scrape and loop, or describe the job and let its agent build and test the bot. Bots can read rows from a Google Sheet, enter them in a web form and write back the result. They run on your own computer or on Axiom's cloud at set times, and can be triggered from Zapier or Make. It suits a sole trader, administrator or researcher who has outgrown copy and paste but has no developer. The finished bot is a list of steps you can read and change.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It turns a website routine into a fixed, editable bot that repeats the same steps for each spreadsheet row on a schedule. Assistant browser agents decide afresh each time and need watching.",
+    "assistantInstead": "For a web task you do once a month, ask the browser agent in ChatGPT or Claude to do it while you watch."
+  },
+  "bestFor": "Individuals and small offices with one or two repetitive website jobs and a small budget.",
+  "notFor": "Desktop programs, changing websites, or large operations needing audit records and many simultaneous runs.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 15,
+  "pricingNote": "Two free hours of running time, then Starter at $15 a month for five hours and Pro at $50 for 30 hours. Checked 19 December 2026.",
+  "integrations": [
+    "Google Sheets",
+    "Zapier",
+    "Make",
+    "Webhooks",
+    "1Password",
+    "Claude"
+  ],
+  "alternatives": [
+    "Skyvern",
+    "Microsoft Power Automate",
+    "Browse AI"
+  ],
+  "useCases": [
+    {
+      "slug": "browser-and-desktop-automation",
+      "fitScore": 83,
+      "bestFor": "Simple repeated website entry and collection, built by the person who does the job.",
+      "limitations": "Bots follow set steps, so a redesigned page can stop them; cloud runs are limited to an hour each on Starter.",
+      "implementationNote": "Record the job with three test rows, add a wait after each page load, and check the site's terms before scaling up."
+    }
+  ],
+  "evidence": "The Chrome Web Store lists 100,000 users and a 4.1 rating from 247 reviews, with an update on 16 December 2026; an independent guide picks it for non-technical teams.",
+  "sources": [
+    "https://axiom.ai/",
+    "https://axiom.ai/pricing/",
+    "https://chromewebstore.google.com/detail/axiomai-browser-automatio/cpgamigjcbffkaiciiepndmonbfdimbb",
+    "https://resources.rework.com/tools/ai-agents/best-ai-browser-agents-2026"
+  ],
+  "checkedAt": "2026-12-19"
+}

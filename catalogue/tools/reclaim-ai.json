@@ -1,0 +1,68 @@
+{
+  "slug": "reclaim-ai",
+  "name": "Reclaim",
+  "vendor": "Dropbox",
+  "websiteUrl": "https://reclaim.ai",
+  "slice": "personal-productivity",
+  "categorySlug": "personal-life",
+  "shortDescription": "Defends focus time, habits and tasks in Google or Outlook calendars and moves them when meetings land.",
+  "longDescription": "Reclaim, owned by Dropbox, sits on top of your existing calendar. You tell it what matters each week, such as six hours of focused work, lunch, exercise or a list of tasks, and it finds places for them. When someone books over a slot it moves the item to another time without being asked. Recurring team meetings can shift to the best time for everyone, and booking links show only suitable gaps. Managers can see how much time teams lose to meetings. It is used by individuals with crowded diaries and by teams in product, sales and engineering.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It watches the calendar all day and reschedules flexible items the moment a clash appears. An assistant can suggest a plan for the week but does not keep repairing it.",
+    "assistantInstead": "For a one-time weekly plan or to find a free slot, an assistant connected to your calendar will do."
+  },
+  "bestFor": "People with meeting-heavy weeks who lose planned work time to new invitations.",
+  "notFor": "Shift workers, people who rarely use a calendar, or anyone needing full project management.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 10,
+  "pricingNote": "Free Lite plan. Starter listed at $10 per seat a month; a recent independent guide quotes $12, which may reflect monthly billing. Checked 19 December 2026.",
+  "integrations": [
+    "Google Calendar",
+    "Outlook Calendar",
+    "Slack",
+    "Asana",
+    "Jira",
+    "Linear",
+    "Todoist",
+    "ClickUp"
+  ],
+  "alternatives": [
+    "Motion",
+    "Clockwise",
+    "Calendly"
+  ],
+  "useCases": [
+    {
+      "slug": "calendar-and-time-planning",
+      "fitScore": 90,
+      "bestFor": "Protecting focus time, habits and tasks in a busy work calendar.",
+      "limitations": "An independent review notes there is no mobile app and that Outlook support is newer than Google.",
+      "implementationNote": "Begin with one focus goal and two habits, mark only true essentials as fixed, and review after a fortnight."
+    }
+  ],
+  "evidence": "Zapier's tested guide to scheduling assistants picks Reclaim for protecting habits and praises how quickly it resolves conflicts; the vendor reports 600,000 users in 70,000 companies.",
+  "sources": [
+    "https://reclaim.ai/",
+    "https://reclaim.ai/pricing",
+    "https://zapier.com/blog/best-ai-scheduling/"
+  ],
+  "checkedAt": "2026-12-19"
+}

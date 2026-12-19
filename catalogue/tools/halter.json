@@ -1,0 +1,70 @@
+{
+  "slug": "halter",
+  "name": "Halter",
+  "vendor": "Halter",
+  "websiteUrl": "https://www.halterhq.com/",
+  "slice": "agriculture",
+  "categorySlug": "agriculture-and-environment",
+  "shortDescription": "Solar cattle collars that move and contain herds by app, with grazing, heat and health information.",
+  "longDescription": "Halter puts a solar-powered collar on each animal and replaces much of the daily fence work. The farmer draws a break or paddock in the app, and the collars guide cattle with sound and vibration, followed by a small electric pulse if an animal ignores them. Cows can be sent to the milking shed on a schedule. The system also estimates pasture cover and growth, lists cows on heat and flags changes in behaviour that may mean illness. Dairy farms use on-site towers, and beef ranches can use collars that connect to satellites. Animals need a training period, and virtual fencing rules differ by state and country.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It physically moves and holds cattle through collars, adjusts cues to each animal and tracks them all day. An assistant can plan a grazing rotation but cannot shift a herd.",
+    "assistantInstead": "Use an assistant to sketch a grazing plan or compare fencing costs before you talk to a supplier."
+  },
+  "bestFor": "Pasture dairy farms and beef ranches that spend hours on breaks and shifting, or have land that is costly to fence.",
+  "notFor": "Housed herds, sheep or goats, boundaries beside busy roads, and places where virtual fencing is not permitted.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "australia-nz",
+      "north-america",
+      "latin-america"
+    ],
+    "note": "Sold in New Zealand, Australia, the United States and Canada, with local sites for Argentina and Uruguay. Confirm that your state allows electronic collars."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "The New Zealand dairy page says from $9.90 a cow a month, with higher tiers and installation on top. Beef and other countries by quote. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Nofence",
+    "Vence"
+  ],
+  "useCases": [
+    {
+      "slug": "livestock-monitoring",
+      "fitScore": 83,
+      "bestFor": "Knowing where pasture cattle are and which are on heat or behaving oddly.",
+      "limitations": "Health alerts come from behaviour, so it does not measure fever as an internal sensor would.",
+      "implementationNote": "Ask which health and breeding reports are in the basic package, as the fuller set costs more."
+    },
+    {
+      "slug": "farm-automation",
+      "fitScore": 86,
+      "bestFor": "Moving stock and setting grazing breaks without reels, posts or a quad bike.",
+      "limitations": "It handles cattle only, and a herd depends on the collars and subscription staying in service.",
+      "implementationNote": "Begin with one settled mob, keep the perimeter fence, and allow time for the animals to learn the cues."
+    }
+  ],
+  "evidence": "AgFirst and Transform Agri studied ten high-performing New Zealand dairy farms using Halter and reported 9% more pasture eaten on average. Halter publishes the study and the farms were not a random sample.",
+  "sources": [
+    "https://www.halterhq.com/dairy",
+    "https://www.halterhq.com/en-nz/dairy/pricing",
+    "https://www.halterhq.com/our-technology",
+    "https://www.halterhq.com/roi"
+  ],
+  "checkedAt": "2026-12-19"
+}

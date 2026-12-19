@@ -1,0 +1,71 @@
+{
+  "slug": "tandem-health",
+  "name": "Tandem Health",
+  "vendor": "Tandem Health",
+  "websiteUrl": "https://tandemhealth.ai/",
+  "slice": "clinical-documentation",
+  "categorySlug": "healthcare",
+  "shortDescription": "European medical scribe and guideline assistant, with decision support CE marked as a Class IIa device.",
+  "longDescription": "Tandem records a consultation, drafts the note in the clinic's own template and moves it into the patient record. During the visit the clinician can also ask a question and receive an answer linked to clinical guidelines chosen for that country, or to protocols the clinic has uploaded. It is used in primary care, specialist clinics and hospitals across several European countries, from single practitioners to groups such as Capio Ramsay Santé in Sweden. A free plan covers unlimited notes, and the paid plan adds one-click transfer to more than 100 record systems. The clinician remains responsible for checking the note and any suggested guidance.",
+  "edge": {
+    "types": [
+      "regulated",
+      "acts-in-systems",
+      "real-world-input"
+    ],
+    "why": "Its decision support is CE marked under EU MDR Class IIa, and it carries recorded visits into more than 100 European record systems, which a general assistant is neither certified nor connected to do.",
+    "assistantInstead": "If you want a general explanation of a condition with no patient data involved, ChatGPT or Claude is enough."
+  },
+  "bestFor": "European clinics and hospitals that need local record links and a medical-device certificate for their procurement file.",
+  "notFor": "US practices that need American billing codes, or clinics whose record system is not on the supported list.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "europe",
+      "uk-ireland"
+    ],
+    "note": "Sold mainly in European markets, with guidelines and record links chosen by country."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 134,
+  "pricingNote": "Free plan with unlimited notes. Pro is €125 per user a month billed yearly, about $134 at the December 2026 rate. Enterprise by quote. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Heidi",
+    "TORTUS",
+    "Nabla"
+  ],
+  "useCases": [
+    {
+      "slug": "clinical-documentation",
+      "fitScore": 91,
+      "bestFor": "Regulated visit notes in European languages and record systems",
+      "limitations": "One-click record transfer needs the paid plan; the main study had company co-authors",
+      "implementationNote": "Confirm your record system and language first, then pilot with one clinic"
+    },
+    {
+      "slug": "clinical-decision-support",
+      "fitScore": 79,
+      "bestFor": "Guideline questions asked during the visit, with the case as context",
+      "limitations": "Narrower than a full reference library, and coverage depends on the country",
+      "implementationNote": "Upload local protocols and have a senior clinician test known questions first"
+    }
+  ],
+  "evidence": "A study across Capio Ramsay Santé in Sweden found time per note fell from 6.69 to 4.72 minutes; company staff were among the authors.",
+  "sources": [
+    "https://tandemhealth.ai/pricing",
+    "https://tandemhealth.ai/product/clinical-decision-support",
+    "https://www.tandemhealth.ai/news-articles/capio-research-report-shows-tandems-ai-scribe-cuts-documentation-time-by-29-percent",
+    "https://www.euronews.com/2025/12/09/ai-note-taking-tool-significantly-reduces-doctors-paperwork-time-analysis-shows"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "homebase",
+  "name": "Homebase",
+  "vendor": "Homebase",
+  "websiteUrl": "https://www.joinhomebase.com",
+  "slice": "people-operations",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Rotas, time clock, hiring and payroll for small hourly teams, free for one site with up to ten staff.",
+  "longDescription": "Homebase is made for shops, cafes, salons and care providers whose staff are paid by the hour. The manager builds a rota, publishes it to phones and sees who wants to swap. Staff clock in on a tablet, till or phone, and hours, breaks and overtime flow into timesheets and, if bought, payroll. AI assistants build a draft rota, screen applicants and flag timecard errors before payday. It is designed for one or a few sites and needs no outside set-up. Payroll and tax features are for employers in the United States.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It knows who actually clocked in, who is available and what each shift costs, then publishes the rota to every phone. An assistant can draft a rota but has none of those records.",
+    "assistantInstead": "If you have four staff and fixed shifts, ask an assistant for a rota table and send it as a message."
+  },
+  "bestFor": "US independent shops, cafes and salons with one to five sites and no HR department.",
+  "notFor": "Larger chains needing demand forecasts, and employers outside the United States who need payroll.",
+  "audience": [
+    "small-team"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "local-services",
+    "fitness-and-wellbeing"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Payroll, tax and overtime rules are built for US employers."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 30,
+  "pricingNote": "Free for one location with up to ten employees. Essentials $30 per location a month; the AI scheduling assistant starts with Plus at $70. Payroll costs extra. Checked 19 December 2026.",
+  "integrations": [
+    "Point of sale systems",
+    "Homebase Payroll"
+  ],
+  "alternatives": [
+    "Deputy",
+    "When I Work",
+    "7shifts"
+  ],
+  "useCases": [
+    {
+      "slug": "workforce-scheduling",
+      "fitScore": 86,
+      "bestFor": "Small hourly teams that want a rota, time clock and payroll in one low-cost app.",
+      "limitations": "The AI rota needs the Plus plan, and forecasting is lighter than in Deputy.",
+      "implementationNote": "Enter availability and minimum cover first, use the free plan for a month, then judge if automatic rotas are worth paying for."
+    },
+    {
+      "slug": "recruiting-automation",
+      "fitScore": 68,
+      "bestFor": "Posting hourly jobs, screening applicants and booking interviews.",
+      "limitations": "Suited to high-turnover hourly roles only, and a manager must make each hiring decision.",
+      "implementationNote": "Write two or three lawful screening questions per role and review rejected applicants weekly for mistakes."
+    }
+  ],
+  "evidence": "The vendor reports 150,000 hourly teams and lists a 4.8 App Store rating from 94,000 reviews; named stories include Luxe Bites saving over ten hours a week across four kitchens.",
+  "sources": [
+    "https://www.joinhomebase.com/",
+    "https://www.joinhomebase.com/pricing",
+    "https://www.joinhomebase.com/customer-stories"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,8 @@
+{
+  "slug": "gusto",
+  "name": "Gusto",
+  "websiteUrl": "https://gusto.com",
+  "slice": "workflow-automation",
+  "reason": "US payroll and benefits software. Useful, but running payroll is conventional software, not a specialised AI capability, and no mapped use case is its core job. The site refused automated checks.",
+  "checkedAt": "2026-12-19"
+}

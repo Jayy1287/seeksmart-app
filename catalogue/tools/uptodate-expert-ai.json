@@ -1,0 +1,60 @@
+{
+  "slug": "uptodate-expert-ai",
+  "name": "UpToDate Expert AI",
+  "vendor": "Wolters Kluwer Health",
+  "websiteUrl": "https://www.wolterskluwer.com/en/solutions/uptodate/uptodate-expert-ai",
+  "slice": "clinical-documentation",
+  "categorySlug": "healthcare",
+  "shortDescription": "Answers clinical questions only from UpToDate's physician-written reference, showing the reasoning and source.",
+  "longDescription": "Expert AI adds a conversational layer to UpToDate, the subscription reference used in hospitals around the world. A clinician types a question and receives an answer drawn from UpToDate's own reviewed topics, with the assumptions, the steps of reasoning and links to the passages used. Hospitals can make it available to all staff and place it inside the patient record. It suits organisations that already rely on UpToDate and want staff to use an approved source instead of a public chatbot. Doctors, nurses and pharmacists still need to judge whether the answer fits the patient in front of them.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "Its answers come from a subscription library written and updated by physician editors, not from the open web, so a hospital can trace each recommendation to a reviewed topic.",
+    "assistantInstead": "If you want broad explanations or help comparing papers you already hold, a leading general assistant may answer more fully."
+  },
+  "bestFor": "Hospitals and clinicians already paying for UpToDate who want faster answers from the same trusted text.",
+  "notFor": "Anyone wanting a free tool, or answers that range beyond the topics UpToDate covers.",
+  "audience": [
+    "individual",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Expert AI is being released by market, so confirm it is included where you work."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Subscription. The vendor's price pages could not be opened, so confirm the individual or hospital price and whether Expert AI is included. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "OpenEvidence",
+    "AMBOSS",
+    "DynaMedex"
+  ],
+  "useCases": [
+    {
+      "slug": "clinical-decision-support",
+      "fitScore": 85,
+      "bestFor": "Organisation-wide answers from one editor-reviewed reference",
+      "limitations": "General models scored higher in a Nature Medicine comparison, and it can decline questions outside its content",
+      "implementationNote": "Check whether your hospital licence already includes it before buying a personal one"
+    }
+  ],
+  "evidence": "Independent tests exist but are mixed: a 2026 Nature Medicine study scored it below leading general models, so its case rests on editorial control.",
+  "sources": [
+    "https://hitconsultant.net/2025/09/24/wolters-kluwer-health-launches-uptodate-expert-ai-to-accelerate-clinical-decisions",
+    "https://heise.de/-11334580",
+    "https://arxiv.org/abs/2512.01191"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "winactor",
+  "name": "WinActor",
+  "vendor": "NTT Advanced Technology",
+  "websiteUrl": "https://winactor.biz",
+  "slice": "workflow-automation",
+  "categorySlug": "automation",
+  "shortDescription": "Japanese desktop automation tool that records Windows work, with local support and samples for Japanese systems.",
+  "longDescription": "WinActor was developed within NTT and records or scripts work on a Windows PC: typing into business software, copying between Excel and web systems, producing slips and sending mail. Scenarios appear as a flow chart that office staff can edit by dragging steps. It recognises images as well as screen elements, so it can drive in-house Japanese applications that foreign tools do not know. Version 7.7 added an AI help chat for questions about operation and errors. City offices, universities, banks and manufacturers in Japan use it, normally bought through a sales partner that also provides training.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It drives Japanese in-house Windows software on office PCs and ships with samples for local business processes. A chat assistant cannot operate those programs unattended.",
+    "assistantInstead": "For Japanese writing, translation or an Excel formula, a general assistant will do without a licence."
+  },
+  "bestFor": "Japanese companies and local authorities with paper-heavy work in domestic Windows applications.",
+  "notFor": "Firms outside Japan, Mac users, or teams whose systems are all modern web services.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "manufacturing-and-logistics",
+    "finance-and-accounting",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Support, samples and sales partners are centred on Japan; an English site exists."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Sold by partners. Version 7.7.0 list prices reported in an independent article: ¥1,098,680 for the full node-locked licence and ¥300,080 for run-only, tax included. Checked 19 December 2026.",
+  "integrations": [
+    "Microsoft Excel",
+    "Microsoft Outlook",
+    "DX Suite OCR",
+    "WinActor Manager on Cloud"
+  ],
+  "alternatives": [
+    "UiPath",
+    "Microsoft Power Automate",
+    "BizRobo!"
+  ],
+  "useCases": [
+    {
+      "slug": "browser-and-desktop-automation",
+      "fitScore": 86,
+      "bestFor": "Office data entry in Japanese Windows applications, maintained by the staff who do the work.",
+      "limitations": "Expensive for one person, tied to Windows, and limited outside Japan.",
+      "implementationNote": "Ask a partner for a trial, choose a process with fixed screens, and keep one trained member of staff responsible for scenarios."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 80,
+      "bestFor": "Japanese municipal, university and back-office administration with local support.",
+      "limitations": "Covers Japan best; its presence in China and Singapore is through a few partners.",
+      "implementationNote": "Reuse the published sample scenarios for slips and attendance before commissioning custom ones."
+    }
+  ],
+  "evidence": "The maker reports over 8,500 customer companies by March 2025; Yokohama city saved 500 overtime hours a month on childcare applications using it with a separate OCR product.",
+  "sources": [
+    "https://winactor.biz/",
+    "https://winactor.biz/rpa/winactor.html",
+    "https://winactor.com/",
+    "https://uravation.com/media/winactor-ver770-ai-help-guide-2026/"
+  ],
+  "checkedAt": "2026-12-19"
+}

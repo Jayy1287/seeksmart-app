@@ -1,0 +1,70 @@
+{
+  "slug": "rebuy",
+  "name": "Rebuy",
+  "vendor": "Rebuy",
+  "websiteUrl": "https://www.rebuyengine.com",
+  "slice": "ecommerce-growth",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Shopify app that suggests products in the cart, at checkout and after payment, using the shop's own sales data.",
+  "longDescription": "Rebuy adds product suggestions to the places in a Shopify store where shoppers decide: the product page, slide-out cart, checkout and thank-you page. A recommendation engine chooses items from order and browsing history, while the merchant can set rules such as hiding low-margin lines. It also offers bundles, search, collection sorting and A/B tests. Merchandising teams build and place the widgets without changing theme code in most cases. The result is measured in average order value and extra sales per widget. It is made for Shopify and Shopify Plus brands only.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It scores products for each visitor from live store data and shows them inside the cart and checkout within the page load. An assistant cannot run inside a shop's checkout.",
+    "assistantInstead": "To brainstorm bundle ideas from a sales export, give the spreadsheet to an assistant and set the bundles up by hand."
+  },
+  "bestFor": "Shopify brands with several complementary products and at least a few hundred orders a month.",
+  "notFor": "Shops on other platforms, or stores selling a single product.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 25,
+  "pricingNote": "Modules from $25 a month at the lowest order volume, rising with monthly orders; the cart module starts at $45. The post-purchase advertising module is free. Checked 19 December 2026.",
+  "integrations": [
+    "Shopify",
+    "Shopify Plus",
+    "Klaviyo",
+    "Recharge",
+    "Yotpo",
+    "Okendo",
+    "Tapcart"
+  ],
+  "alternatives": [
+    "Nosto",
+    "LimeSpot",
+    "Shopify Search & Discovery"
+  ],
+  "useCases": [
+    {
+      "slug": "store-search-and-personalisation",
+      "fitScore": 88,
+      "bestFor": "Personal suggestions and bundles in the Shopify cart and checkout.",
+      "limitations": "Shopify only, and paying for several modules adds up as orders increase.",
+      "implementationNote": "Launch the cart widget alone, run an A/B test for two full weeks, then add checkout offers if order value rises."
+    }
+  ],
+  "evidence": "The Shopify App Store shows 4.8 from 861 reviews; published case studies include MaryRuth Organics with order value up over 27 per cent and Olly up 25 per cent.",
+  "sources": [
+    "https://www.rebuyengine.com/",
+    "https://www.rebuyengine.com/pricing",
+    "https://www.rebuyengine.com/case-studies",
+    "https://apps.shopify.com/rebuy"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,8 @@
+{
+  "slug": "gumloop",
+  "name": "Gumloop",
+  "websiteUrl": "https://www.gumloop.com",
+  "slice": "workflow-automation",
+  "reason": "Now an enterprise agent workspace over general models and app connectors, comparing itself with ChatGPT and Claude. Too close to what assistants offer; Zapier, Make and n8n are better for fixed workflows.",
+  "checkedAt": "2026-12-19"
+}

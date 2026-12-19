@@ -1,0 +1,70 @@
+{
+  "slug": "medimo",
+  "name": "medimo",
+  "vendor": "medimo Inc.",
+  "websiteUrl": "https://medimo.ai/",
+  "slice": "clinical-documentation",
+  "categorySlug": "healthcare",
+  "shortDescription": "Japanese clinical scribe that drafts the chart from the consultation and transfers it to on-site record systems.",
+  "longDescription": "medimo turns the conversation in a Japanese consultation into a draft chart within seconds, in SOAP or another layout set by the clinic. It also drafts referral letters, certificates and records of informed-consent discussions, and can read scanned letters or test results. A patented transfer feature, SmartPaste, moves text into the record system even where that system sits on a closed hospital network. Clinics, rehabilitation providers and hospitals of more than 900 beds use it. Doctors must check the draft against what was said and correct it before it becomes part of the chart.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "real-world-input"
+    ],
+    "why": "It pairs speech recognition built for Japanese medical terms with a transfer method for closed, on-site hospital record systems, which an online chat assistant cannot reach.",
+    "assistantInstead": "If you need to translate or polish a Japanese letter that holds no patient details, a general assistant is enough."
+  },
+  "bestFor": "Clinics and hospitals in Japan, especially those whose patient records run on an in-house network.",
+  "notFor": "Anyone working outside Japanese, or buyers who want prices online before speaking to sales.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Made for Japanese-language care and Japanese record systems."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price was visible on the pages opened; request materials and a quote from the company. Checked 19 December 2026.",
+  "integrations": [
+    "BML record systems",
+    "EM Systems",
+    "Shimadzu Medical Systems"
+  ],
+  "alternatives": [
+    "Ubie",
+    "Heidi"
+  ],
+  "useCases": [
+    {
+      "slug": "clinical-documentation",
+      "fitScore": 88,
+      "bestFor": "Japanese outpatient notes, consent records and referral letters",
+      "limitations": "Public results come from the company and its customers, not from an independent trial",
+      "implementationNote": "Begin with one department and check the transfer into your record system on a test patient"
+    },
+    {
+      "slug": "east-asian-language-ai",
+      "fitScore": 70,
+      "bestFor": "Japanese medical speech",
+      "limitations": "Limited to healthcare conversations and documents",
+      "implementationNote": "Try it with the specialist terms and accents heard in your clinic"
+    }
+  ],
+  "evidence": "St. Marianna University Hospital adopted it in June 2026, aiming for about 200 doctors, and is first verifying results in one department.",
+  "sources": [
+    "https://digitalpr.jp/r/147826",
+    "https://prtimes.jp/main/html/rd/p/000000029.000124331.html"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "workato",
+  "name": "Workato",
+  "vendor": "Workato",
+  "websiteUrl": "https://www.workato.com",
+  "slice": "workflow-automation",
+  "categorySlug": "automation",
+  "shortDescription": "Governed integration platform linking enterprise systems such as Workday, NetSuite and Salesforce.",
+  "longDescription": "Workato joins up the main systems of a large company so that processes such as order-to-cash or employee onboarding run from start to finish. Automations, called recipes, are built in a low-code editor and can be reused, versioned and moved from test to live. Its controls cover who may build, what data may pass and how AI agents and MCP servers are allowed to act. IT and business systems teams are the usual buyers, with trained staff in finance, HR and sales building their own recipes under supervision. The result is synchronised records and completed steps in each system, with an audit log.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It keeps finance, HR and sales systems in step under role-based access, approvals and audit logs. Assistants can call such systems, but do not manage shared recipes, environments and errors for a whole company.",
+    "assistantInstead": "For light automation between a few cloud apps, an assistant with connectors, or Zapier, avoids an enterprise contract."
+  },
+  "bestFor": "Mid-size and large companies whose IT team wants one controlled place for integrations and AI agents.",
+  "notFor": "Small businesses, and work that depends mainly on clicking through old desktop screens.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; editions are quoted by sales and billed partly on usage. An independent guide reports contracts from about $10,000 a year. Checked 19 December 2026.",
+  "integrations": [
+    "Salesforce",
+    "Workday",
+    "NetSuite",
+    "ServiceNow",
+    "Slack",
+    "Marketo"
+  ],
+  "alternatives": [
+    "Make",
+    "MuleSoft",
+    "Boomi",
+    "Tray.ai"
+  ],
+  "useCases": [
+    {
+      "slug": "workflow-automation",
+      "fitScore": 89,
+      "bestFor": "Cross-department processes over large business systems where IT must control access and changes.",
+      "limitations": "Sales-led buying and usage-based quotes make costs hard to predict; excessive for a handful of simple automations.",
+      "implementationNote": "Choose one process with a clear owner, such as onboarding, and set up test and live environments before writing recipes."
+    },
+    {
+      "slug": "employee-support",
+      "fitScore": 70,
+      "bestFor": "Onboarding and access requests that touch HR, identity and IT systems.",
+      "limitations": "It supplies the plumbing, so you still need a help desk or chat front end for staff.",
+      "implementationNote": "List every account a new starter needs, then automate the creation steps before adding any AI agent."
+    }
+  ],
+  "evidence": "Named customers include Atlassian, Broadcom and Vodafone shared services unit VOIS, whose head of architecture describes Workato as the glue connecting its systems.",
+  "sources": [
+    "https://www.workato.com/",
+    "https://www.workato.com/pricing",
+    "https://www.workato.com/customers",
+    "https://resources.rework.com/tools/automation/best-uipath-alternatives"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "ecorobotix-ara",
+  "name": "Ecorobotix ARA",
+  "vendor": "Ecorobotix SA",
+  "websiteUrl": "https://ecorobotix.com/en/",
+  "slice": "agriculture",
+  "categorySlug": "agriculture-and-environment",
+  "shortDescription": "Tractor sprayer that treats single weeds or crop plants in 6 cm squares across vegetables and grassland.",
+  "longDescription": "ARA is a mounted sprayer for vegetables, sugar beet and grassland. Cameras under a hood look at each plant, and 156 closely spaced nozzles treat only the target, in squares of about 6 by 6 cm. It can hit weeds and leave the crop dry, or treat the crop and leave bare soil, so it also applies fungicide, insecticide and liquid feed. The operator picks the crop and treatment on a tablet. The 6.2 metre model covers up to 4 hectares an hour, day or night, and new widths were announced in late 2026. Growers and contractors use it on onions, carrots, lettuce, beans and docks in pasture.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "Its crop-specific models recognise and treat individual plants within a few centimetres while the tractor moves. An assistant may identify a weed from a photo but cannot apply anything.",
+    "assistantInstead": "An assistant will do if you need help reading a product label or planning a weed programme on paper."
+  },
+  "bestFor": "Vegetable and beet growers who want far less herbicide, less crop damage and one machine for several treatments.",
+  "notFor": "Very large grain farms that need wide booms, organic growers avoiding sprays, and crops without a finished model.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "europe",
+      "uk-ireland",
+      "north-america",
+      "australia-nz",
+      "latin-america"
+    ],
+    "note": "Sold through dealers in Europe, North America and Australia, with a first Brazilian distributor named in September 2026. Products must be approved locally for this use."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Dealer quote. Farmers Weekly reported about £106,000 plus £5,500 a year for software in July 2024, and a Canadian guide gives about $300,000. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "LaserWeeder G2",
+    "John Deere See & Spray",
+    "Verdant Robotics SharpShooter"
+  ],
+  "useCases": [
+    {
+      "slug": "farm-automation",
+      "fitScore": 88,
+      "bestFor": "Spot treating weeds and crops in vegetables, beet and grassland.",
+      "limitations": "Slower than a boom sprayer, and each crop needs its own model, which adds to the yearly fee.",
+      "implementationNote": "Check that your crop is on the finished model list, then book a contractor for a trial before buying."
+    }
+  ],
+  "evidence": "Farmers Weekly reported chemical savings of up to 96% from a UK agronomy firm that had covered 1,000 hectares with it. That firm also helps to sell the machine.",
+  "sources": [
+    "https://ecorobotix.com/en/",
+    "https://ecorobotix.com/crop-care/ara-620-uhp-sprayer/",
+    "https://ecorobotix.com/plant-detection-models/",
+    "https://www.fwi.co.uk/machinery/technology/ecorobotix-spot-sprayer-slashes-chemical-costs-by-over-90",
+    "https://sprayers101.com/?p=18753"
+  ],
+  "checkedAt": "2026-12-19"
+}

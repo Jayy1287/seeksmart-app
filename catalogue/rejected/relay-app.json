@@ -1,0 +1,8 @@
+{
+  "slug": "relay-app",
+  "name": "Relay.app",
+  "websiteUrl": "https://relay.app",
+  "slice": "workflow-automation",
+  "reason": "Shut down in September 2026. Its site states that all accounts, workflows and run history have been permanently deleted.",
+  "checkedAt": "2026-12-19"
+}

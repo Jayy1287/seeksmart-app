@@ -1,0 +1,77 @@
+{
+  "slug": "browserbase",
+  "name": "Browserbase",
+  "vendor": "Browserbase",
+  "websiteUrl": "https://www.browserbase.com",
+  "slice": "workflow-automation",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Cloud browsers for developers whose AI agents must log in, click through and collect data from websites.",
+  "longDescription": "Browserbase runs real browsers in the cloud so that software agents can use websites that have no API. Developers connect with Playwright or with Stagehand, its open-source framework, which mixes written code with plain-language instructions. The service keeps login sessions alive, records each session for replay, and scales to many browsers at once. Product teams use it to verify business records, file forms with government portals, fetch statements, or move a new customer out of an old system. The output is data, files or completed submissions returned to the developer's own product.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It supplies hundreds of recorded, signed-in browser sessions that your own product can call by API. An assistant can write the script, but does not host, scale or replay the browsers it needs.",
+    "assistantInstead": "If you want a web task done for yourself, use the browser agent in your assistant; if you only need a script, ask a coding assistant."
+  },
+  "bestFor": "Software teams building a product or internal service that depends on other companies' websites.",
+  "notFor": "Non-developers, and teams looking for finished portal workflows with support.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams",
+    "banking-and-payments"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 20,
+  "pricingNote": "Free plan with one browser hour. Developer $20 a month with 100 hours, Startup $99 with 500; extra hours and proxy data are charged. Checked 19 December 2026.",
+  "integrations": [
+    "Playwright",
+    "Puppeteer",
+    "Stagehand",
+    "Vercel",
+    "MCP"
+  ],
+  "alternatives": [
+    "Browser Use",
+    "Skyvern",
+    "Steel",
+    "Hyperbrowser"
+  ],
+  "useCases": [
+    {
+      "slug": "browser-and-desktop-automation",
+      "fitScore": 86,
+      "bestFor": "Developers adding dependable website actions to their own software.",
+      "limitations": "You write and maintain the workflow, and proxy data and overage hours can outgrow the plan price.",
+      "implementationNote": "Write fixed steps in code and keep AI instructions for the parts that vary, then review session replays for every failure."
+    },
+    {
+      "slug": "agent-building",
+      "fitScore": 75,
+      "bestFor": "Giving an AI agent a browser as one of its tools.",
+      "limitations": "Covers web access only; planning, memory and evaluation come from elsewhere.",
+      "implementationNote": "Limit the agent to named sites and store each login as a separate context so that customers' sessions never mix."
+    }
+  ],
+  "evidence": "Browserbase says more than 10,000 companies build on it, and an independent November 2026 guide pairs it with Stagehand as the choice for developers wanting Playwright precision with AI.",
+  "sources": [
+    "https://www.browserbase.com/",
+    "https://www.browserbase.com/pricing",
+    "https://docs.browserbase.com/",
+    "https://resources.rework.com/tools/ai-agents/best-ai-browser-agents-2026"
+  ],
+  "checkedAt": "2026-12-19"
+}

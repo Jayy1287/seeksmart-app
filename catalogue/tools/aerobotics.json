@@ -1,0 +1,61 @@
+{
+  "slug": "aerobotics",
+  "name": "Aerobotics TrueFruit",
+  "vendor": "Aerobotics",
+  "websiteUrl": "https://www.aerobotics.com/",
+  "slice": "agriculture",
+  "categorySlug": "agriculture-and-environment",
+  "shortDescription": "Measures fruit size, colour and blemishes from phone photos and forecasts size at harvest for growers.",
+  "longDescription": "Aerobotics TrueFruit replaces callipers and paper in fruit orchards. Workers photograph fruit on the tree, from about 10 mm across, and the app records size, colour and quality. Each round updates a size forecast for harvest, shown by block on a shared dashboard. A separate scan reads the top layer of a picked bin before it reaches the packhouse. The company also offers drone tree scans and pest trap records. Growers, packers and fruit marketers use the figures to decide when to pick, which market to promise and how much to thin. It began in South African citrus and now covers apples and grapes for grading.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input",
+      "proprietary-data"
+    ],
+    "why": "It measures thousands of real fruit to a consistent scale from phone photos and projects their growth to harvest. A general assistant cannot give dependable millimetre sizes or keep a block-by-block growth record.",
+    "assistantInstead": "If you already have calliper readings in a spreadsheet, an assistant can chart them and fit a simple growth curve."
+  },
+  "bestFor": "Citrus, apple and table grape growers and packers who are paid by fruit size and need to commit volumes early.",
+  "notFor": "Arable crops, very small orchards, and growers selling all fruit for juice, where size hardly affects the price.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only, priced per acre by volume and by product chosen. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Semios",
+    "Taranis"
+  ],
+  "useCases": [
+    {
+      "slug": "crop-monitoring",
+      "fitScore": 84,
+      "bestFor": "Forecasting fruit size and quality by block before harvest.",
+      "limitations": "It measures fruit rather than finding every pest, and a poor sample of trees gives a poor forecast.",
+      "implementationNote": "Keep calliper checks on a few marked trees for the first season to test the forecast."
+    }
+  ],
+  "evidence": "FreshPlaza reported in February 2026 that grading had expanded from citrus to apples and grapes. Unifrutti in South Africa says it now measures thousands of fruit in the time hundreds took.",
+  "sources": [
+    "https://www.aerobotics.com/",
+    "https://aerobotics.com/true-fruit-size",
+    "https://aerobotics.com/pricing",
+    "https://www.freshplaza.com/africa/article/9807302/ai-smartphone-grading-expands-to-apples-and-grapes/"
+  ],
+  "checkedAt": "2026-12-19"
+}

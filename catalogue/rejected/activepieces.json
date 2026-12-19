@@ -1,0 +1,8 @@
+{
+  "slug": "activepieces",
+  "name": "Activepieces",
+  "websiteUrl": "https://www.activepieces.com",
+  "slice": "workflow-automation",
+  "reason": "Capable MIT-licensed workflow builder, but it does the same job as n8n, Make and Zapier with a smaller catalogue of about 770 integrations. Near miss: reconsider if a fully open licence becomes a need.",
+  "checkedAt": "2026-12-19"
+}

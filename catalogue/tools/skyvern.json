@@ -1,0 +1,78 @@
+{
+  "slug": "skyvern",
+  "name": "Skyvern",
+  "vendor": "Skyvern",
+  "websiteUrl": "https://www.skyvern.com",
+  "slice": "workflow-automation",
+  "categorySlug": "automation",
+  "shortDescription": "AI agent that logs in to websites and portals, fills in forms and downloads files, by API or no-code workflow.",
+  "longDescription": "Skyvern reads web pages with computer vision and a language model, so it can work through portals it has not been scripted for. You describe the workflow or build it in blocks, store the logins, and trigger it by schedule or API. It handles two-factor codes, downloads documents and returns data in a format you define. Each run has a recording and a written account of what the agent did and why. Operations teams use it for insurance carrier portals, supplier invoices and government forms; developers embed it in products. The core is open source and can be self-hosted.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It keeps logins in a vault, passes two-factor checks and runs many browser sessions at once without a person present. Assistant browser agents are designed for one supervised session at a time.",
+    "assistantInstead": "For an occasional form or search, the browser agent in ChatGPT or Claude in Chrome is enough, with you watching."
+  },
+  "bestFor": "Teams that visit dozens of different supplier, carrier or government portals every week.",
+  "notFor": "Desktop programs, sites whose terms forbid automation, and steps where a wrong click cannot be undone.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "insurance-operations",
+    "healthcare-operations",
+    "finance-and-accounting",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 29,
+  "pricingNote": "Hobby $29 a month, with two-factor support from Pro at $149; both have a 14-day trial. HIPAA terms are on Enterprise, by quote. Open-source version is free to self-host under AGPL. Checked 19 December 2026.",
+  "integrations": [
+    "1Password",
+    "Azure Key Vault",
+    "Webhooks",
+    "Playwright",
+    "Python SDK"
+  ],
+  "alternatives": [
+    "Browserbase",
+    "Axiom.ai",
+    "UiPath",
+    "Browser Use"
+  ],
+  "useCases": [
+    {
+      "slug": "browser-and-desktop-automation",
+      "fitScore": 88,
+      "bestFor": "Form filling and document collection across many portals that differ from one another.",
+      "limitations": "Agents sometimes click the wrong thing, and its own published benchmark score is 64.4 per cent, so checks are essential.",
+      "implementationNote": "Use accounts created for the bot, confirm each site permits it, and compare the first 100 results with manual work."
+    },
+    {
+      "slug": "accounts-payable-automation",
+      "fitScore": 66,
+      "bestFor": "Collecting invoices from supplier portals before they enter your payables system.",
+      "limitations": "It fetches invoices only; matching, approval and payment need accounting software.",
+      "implementationNote": "Begin with the ten portals that take the most time and send the files to the inbox your payables tool already watches."
+    }
+  ],
+  "evidence": "The source code is public with 23,700 GitHub stars, the maker publishes its WebBench accuracy of 64.4 per cent, and an independent guide rates its login handling the most explicit of 11 tools.",
+  "sources": [
+    "https://www.skyvern.com/",
+    "https://www.skyvern.com/pricing",
+    "https://github.com/Skyvern-AI/skyvern",
+    "https://resources.rework.com/tools/ai-agents/best-ai-browser-agents-2026"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "visualdx",
+  "name": "VisualDx",
+  "vendor": "VisualDx",
+  "websiteUrl": "https://www.visualdx.com/",
+  "slice": "clinical-documentation",
+  "categorySlug": "healthcare",
+  "shortDescription": "Helps clinicians narrow down skin and other visible conditions using photos and a curated medical image library.",
+  "longDescription": "VisualDx is a diagnosis aid for conditions that can be seen. A clinician enters symptoms, history and body location, or takes a photograph for image analysis, and receives possible diagnoses with comparison pictures across different skin tones. Each condition has guidance on tests, treatment and warning signs, plus patient handouts on the higher plan. Family doctors, emergency staff, nurse practitioners and teaching programmes use it when a dermatologist is not at hand. It supports a trained clinician and does not confirm a diagnosis; doubtful or worrying lesions still need specialist review or biopsy.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It compares a patient's photograph and findings with a clinician-checked image collection that deliberately covers darker skin, using a model trained to recognise types of skin lesion.",
+    "assistantInstead": "If you only want to read about a named skin condition, a general assistant or a public health site is enough."
+  },
+  "bestFor": "Primary care, urgent care and rural clinicians who see rashes and lesions without a dermatologist nearby.",
+  "notFor": "Patients checking their own skin, or specialists who need a cleared device to rule out melanoma.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 39.99,
+  "pricingNote": "Core, aimed at medical education, is $39.99 monthly or $249.99 a year. Elite, for practising clinicians, is $49.99 monthly or $299.99 a year. Seven-day trial. Checked 19 December 2026.",
+  "integrations": [
+    "EHR systems",
+    "VisualDx API"
+  ],
+  "alternatives": [
+    "OpenEvidence",
+    "UpToDate Expert AI"
+  ],
+  "useCases": [
+    {
+      "slug": "clinical-decision-support",
+      "fitScore": 84,
+      "bestFor": "Rashes, lesions and other visible signs across skin tones",
+      "limitations": "Strongest for visible conditions, and the main published study is from 2020",
+      "implementationNote": "Take a clear photograph in good light and treat the list as prompts, not a verdict"
+    }
+  ],
+  "evidence": "In a 2020 journal study summarised by the vendor, the tool identified lesion type correctly 68% of the time against 36% for unaided non-specialists.",
+  "sources": [
+    "https://www.visualdx.com/",
+    "https://www.visualdx.com/pricing/",
+    "https://www.visualdx.com/blog/jid-visualdx-plus-dermexpert-improves-diagnostic-accuracy-among-non-dermatology-clinicians/",
+    "https://www.managedhealthcareexecutive.com/view/ceo-of-visualdx-touches-on-a-decades-old-blind-spot-in-diagnosing-skin-of-color-fall-clinical-derm-2026"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "soundtalks",
+  "name": "SoundTalks",
+  "vendor": "SoundTalks NV",
+  "websiteUrl": "https://www.soundtalks.com/en/",
+  "slice": "agriculture",
+  "categorySlug": "agriculture-and-environment",
+  "shortDescription": "Barn microphones that listen for pig coughs all day and warn when respiratory disease may be starting.",
+  "longDescription": "SoundTalks hangs monitors in pig housing that pick up coughing, temperature and humidity around the clock. A gateway sends the sound to the cloud, where software separates coughs from other barn noise and gives each area a respiratory score from 0 to 100. Lights on the monitor turn yellow or red when the score falls, and the same status appears on a dashboard and phone app. Staff then inspect the pens, check ventilation and call the vet for samples. It is used by pig producers and veterinary teams in more than 25 countries. It signals a breathing problem but does not name the infection.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It listens to the barn day and night and scores cough levels against earlier days, including when nobody is there. An assistant cannot hear the pigs or keep that record.",
+    "assistantInstead": "An assistant can help draft a ventilation checklist or explain a lab report once the vet has sampled."
+  },
+  "bestFor": "Nursery and finishing units where respiratory outbreaks are costly and staff visit each room only briefly.",
+  "notFor": "Outdoor pigs, very small herds, and problems without coughing, such as lameness, scour or tail biting.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "UK price reported in June 2024: £472.50 for each gateway or monitor plus £160 a year per monitor. Ask for current local prices. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Fancom"
+  ],
+  "useCases": [
+    {
+      "slug": "livestock-monitoring",
+      "fitScore": 85,
+      "bestFor": "Early warning of respiratory disease in indoor pigs.",
+      "limitations": "Each monitor hears about 10 m around it, and the alert does not say which disease is present.",
+      "implementationNote": "Place monitors with the supplier, then agree with your vet who samples pigs after a yellow or red light."
+    }
+  ],
+  "evidence": "A 2024 study in Viruses, led by LMU Munich, ran two monitors through two pig batches: they worked without error and raised alerts in both. The distributor, Boehringer Ingelheim, funded it and co-wrote it.",
+  "sources": [
+    "https://www.soundtalks.com/en/",
+    "https://www.mdpi.com/1999-4915/16/10/1575",
+    "https://www.fwi.co.uk/livestock/pigs/pig-tech-promises-5-day-advantage-detecting-coughs"
+  ],
+  "checkedAt": "2026-12-19"
+}

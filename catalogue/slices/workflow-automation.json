@@ -1,0 +1,139 @@
+{
+  "slice": "workflow-automation",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most at the edges of a process: reading a messy request, choosing a route, or coping with a web page that has changed. The dependable part is still the plain automation underneath, with stored logins, schedules and a record of each run. It helps least where the process itself is unclear, where exceptions outnumber normal cases, or where a wrong click moves money or health records without a person checking.",
+  "useCases": [
+    {
+      "slug": "workflow-automation",
+      "outcome": "Routine handoffs between systems happen on their own, with exceptions sent to a named person.",
+      "painPoints": [
+        "Staff retype the same details into two or three systems",
+        "Requests sit unseen in inboxes when someone is away",
+        "Nobody can tell which step failed or who has the work now"
+      ],
+      "requiredInputs": [
+        "A written list of the steps, including the common exceptions",
+        "Admin access or API keys for each app involved",
+        "A named owner who receives failed runs"
+      ],
+      "successMetrics": [
+        "Hours of manual entry removed each week",
+        "Time from request to completion",
+        "Share of runs finished without a person stepping in"
+      ],
+      "implementationSteps": [
+        "Pick one frequent handoff and count how often it happens",
+        "Build the normal path and test it with ten real examples",
+        "Add an error route and an approval step for anything costly",
+        "Run beside the manual process for two weeks, then switch over"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I keep typing the same customer details into three different places",
+        "When someone fills in our website form, nobody notices until the next day",
+        "I want an invoice to go out by itself when a job is finished",
+        "My staff spend Fridays copying numbers from emails into a spreadsheet",
+        "Things get forgotten when I pass work to the next person",
+        "Can my booking system talk to my accounts so I do not have to",
+        "I need someone to approve orders over a certain amount without chasing them"
+      ]
+    },
+    {
+      "slug": "browser-and-desktop-automation",
+      "outcome": "Repeated clicking in websites and old programs is done by a supervised bot, with results checked.",
+      "painPoints": [
+        "Suppliers, insurers or government sites offer only a login page and no connection",
+        "Old desktop software cannot export or import data",
+        "Skilled staff lose hours to copying, downloading and form filling"
+      ],
+      "requiredInputs": [
+        "Separate logins for the bot, with only the access it needs",
+        "A screen recording or step list of the task",
+        "Confirmation that each site's terms allow automated use"
+      ],
+      "successMetrics": [
+        "Tasks completed correctly compared with a manual sample",
+        "Staff minutes per case",
+        "Number of runs stopped by page or login changes"
+      ],
+      "implementationSteps": [
+        "Check first whether an API, export or email feed would avoid the clicking",
+        "Record the task and list every variation staff meet",
+        "Start with reading and downloading before letting the bot submit anything",
+        "Review recordings weekly and keep a manual fallback"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "I log in to twenty supplier websites every month just to download the bills",
+        "Our old computer program does not connect to anything so we type it all in by hand",
+        "I fill in the same government form over and over with different names",
+        "Every morning I check the same websites for updates and copy them into Excel",
+        "I spend half my shift on insurance websites checking if patients are covered",
+        "We are moving to a new system and have thousands of records to copy across",
+        "Is there something that can click through these screens for me overnight"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "stop-retyping-between-apps",
+      "name": "Stop retyping details between apps",
+      "description": "Connect the form, inbox or booking page where work arrives to the systems where it is recorded, billed and answered.",
+      "painPoint": "The same customer details are typed several times, with delays and mistakes at each step.",
+      "expectedBenefit": "Fewer errors and quicker replies, with staff time returned to customers.",
+      "startingPoint": "Count how many times one enquiry is typed in a week, then automate the most common route only.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Minutes of typing per enquiry",
+        "Time to first reply"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "professional-services",
+        "local-services",
+        "ecommerce",
+        "nonprofits"
+      ],
+      "useCases": [
+        "workflow-automation",
+        "crm-update-automation"
+      ]
+    },
+    {
+      "slug": "hand-portal-work-to-a-bot",
+      "name": "Hand routine portal work to a supervised bot",
+      "description": "Use a browser agent or recorded bot to collect documents, check statuses and fill in forms on sites with no other connection.",
+      "painPoint": "Staff spend hours logging in to supplier, insurer or government websites one at a time.",
+      "expectedBenefit": "Portal checks finish overnight and staff deal only with the cases that need judgement.",
+      "startingPoint": "List every portal, how often it is visited and whether its terms allow automation. Begin with downloads, not submissions.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "3-6 weeks",
+      "successMetrics": [
+        "Cases handled per staff hour",
+        "Error rate against a manual sample",
+        "Runs needing human help"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "insurance-operations",
+        "healthcare-operations",
+        "finance-and-accounting",
+        "public-sector",
+        "manufacturing-and-logistics"
+      ],
+      "useCases": [
+        "browser-and-desktop-automation",
+        "accounts-payable-automation",
+        "prior-authorisation"
+      ]
+    }
+  ],
+  "gaps": "No Mac desktop automation tool with AI had enough depth and evidence. Affordable, openly sold agents for old Windows programs are still young: Cyberdesk has a waitlist for self-service. Regional searches found little independent evidence for Latin American, Indian or Korean vendors, so WinActor is the only regional pick. Most browser agent results are published by the vendors themselves. SS&C Blue Prism and Zoho RPA were noted but not assessed in depth."
+}

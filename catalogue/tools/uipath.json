@@ -1,0 +1,93 @@
+{
+  "slug": "uipath",
+  "name": "UiPath",
+  "vendor": "UiPath",
+  "websiteUrl": "https://www.uipath.com",
+  "slice": "workflow-automation",
+  "categorySlug": "automation",
+  "shortDescription": "Enterprise platform that runs fleets of software robots, AI agents and human approvals in one controlled process.",
+  "longDescription": "UiPath began with software robots that click and type through business applications as a clerk would. It now also runs AI agents, document reading and human review steps, coordinated by a layer called Maestro. Central controls decide which robot may use which login, and every action is recorded for audit. Banks, insurers, hospitals and public bodies use it for work such as claims, invoice processing, loan files and SAP data entry. A trained developer or partner normally builds the automations. Staff then see finished cases and a queue of exceptions that need a decision.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It operates SAP, mainframe, desktop and web screens at volume, with managed credentials, scheduling and audit records. A general assistant has no comparable way to run and govern hundreds of robots.",
+    "assistantInstead": "For a single person with a few repetitive web tasks, an assistant with a browser agent or a simple recorder is far cheaper."
+  },
+  "bestFor": "Large organisations with several high-volume processes across older systems and a team to own automation.",
+  "notFor": "Small firms, or anyone who wants a useful result this week without a developer.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "insurance-operations",
+    "healthcare-operations",
+    "public-sector",
+    "banking-and-payments",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 25,
+  "pricingNote": "Free Community plan. Basic from $25 a month, limited in scale and hosted in Europe; the vendor says a replacement is coming. Standard and Enterprise need a quote. Checked 19 December 2026.",
+  "integrations": [
+    "SAP",
+    "Salesforce",
+    "Microsoft 365",
+    "ServiceNow",
+    "Workday",
+    "Citrix"
+  ],
+  "alternatives": [
+    "Automation Anywhere",
+    "Microsoft Power Automate",
+    "SS&C Blue Prism"
+  ],
+  "useCases": [
+    {
+      "slug": "browser-and-desktop-automation",
+      "fitScore": 93,
+      "bestFor": "High-volume work across desktop, SAP, Citrix and web systems that must be controlled and audited.",
+      "limitations": "Needs trained builders and upkeep; robots still fail when a target application changes its screens.",
+      "implementationNote": "Choose one stable, rule-based process with measured volumes, and name an owner for exceptions before building the first robot."
+    },
+    {
+      "slug": "workflow-automation",
+      "fitScore": 84,
+      "bestFor": "Long processes that mix robots, AI agents, documents and staff approvals.",
+      "limitations": "Heavy and costly if your systems all have modern APIs; an integration platform would be simpler.",
+      "implementationNote": "Draw the process with every handoff first, then decide step by step whether a robot, an API call or a person should do it."
+    },
+    {
+      "slug": "document-extraction",
+      "fitScore": 78,
+      "bestFor": "Reading invoices and forms as one step in a larger automated process.",
+      "limitations": "Dedicated document tools may reach good accuracy sooner if extraction is all you need.",
+      "implementationNote": "Send low-confidence fields to a human check screen and measure correction rates by document type."
+    },
+    {
+      "slug": "test-automation",
+      "fitScore": 76,
+      "bestFor": "Testing SAP and other packaged business applications with the same robot skills.",
+      "limitations": "Priced and shaped for enterprises; web-only product teams have lighter choices.",
+      "implementationNote": "Start with the regression tests for one SAP release and compare effort with the current manual cycle."
+    }
+  ],
+  "evidence": "UiPath cites 2026 analyst reports, including first place among Leaders in the Everest Group automation platform assessment; an independent guide calls its document and orchestration tools the most mature in the category.",
+  "sources": [
+    "https://www.uipath.com/pricing",
+    "https://www.uipath.com/resources/automation-analyst-reports",
+    "https://www.uipath.com/customers",
+    "https://resources.rework.com/tools/automation/best-uipath-alternatives"
+  ],
+  "checkedAt": "2026-12-19"
+}

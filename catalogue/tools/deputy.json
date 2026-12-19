@@ -1,0 +1,69 @@
+{
+  "slug": "deputy",
+  "name": "Deputy",
+  "vendor": "Deputy",
+  "websiteUrl": "https://www.deputy.com",
+  "slice": "people-operations",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Builds shift rotas from expected demand and checks breaks, overtime and pay rules across many sites.",
+  "longDescription": "Deputy plans shifts for businesses where demand changes by the hour, such as restaurants, shops, clinics and warehouses. It forecasts how busy each period will be, proposes staffing to match, and shows wage cost before the rota is published. Rules on breaks, overtime, penalty rates and fair notice are applied automatically. Staff swap shifts and clock in through an app, and approved hours go to payroll. Head office can set standards and compare locations. It began in Australia and is sold there, in the UK and in the United States, to single sites and large franchise groups.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "real-world-input"
+    ],
+    "why": "It forecasts demand from your own trading data and applies local pay and break rules to each shift. An assistant can arrange names in a table but cannot verify live hours, costs and legal limits.",
+    "assistantInstead": "For one small site with steady hours, a rota drafted by an assistant or a spreadsheet is enough."
+  },
+  "bestFor": "Multi-site hospitality, retail and healthcare employers with changing demand and strict pay rules.",
+  "notFor": "Office teams with fixed hours, or a single tiny site that can use a free product.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "healthcare-operations",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "australia-nz",
+      "uk-ireland",
+      "north-america"
+    ],
+    "note": "Pay and labour rule support is strongest in Australia, the UK and the United States; check others first."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 5,
+  "pricingNote": "Lite $5 per user a month; Core at $6.50 adds automatic rotas and demand forecasting; Pro $9. Minimum spend $30 a month on monthly billing. HR and payroll are extra. Checked 19 December 2026.",
+  "integrations": [
+    "Paycor",
+    "Point of sale systems",
+    "Payroll software"
+  ],
+  "alternatives": [
+    "Homebase",
+    "When I Work",
+    "Quinyx",
+    "Planday"
+  ],
+  "useCases": [
+    {
+      "slug": "workforce-scheduling",
+      "fitScore": 90,
+      "bestFor": "Matching staff to forecast demand across sites while keeping to pay and break rules.",
+      "limitations": "Forecasts need good sales history, and per-person pricing costs more than per-site tools for large casual teams.",
+      "implementationNote": "Connect three months or more of sales data, check the pay rules with your payroll adviser, and test at one site."
+    }
+  ],
+  "evidence": "The vendor cites 390,000 workplaces and shows ratings of 4.6 from over 700 reviews on independent review sites; time savings of 75 per cent are customer-reported.",
+  "sources": [
+    "https://www.deputy.com/",
+    "https://www.deputy.com/pricing"
+  ],
+  "checkedAt": "2026-12-19"
+}

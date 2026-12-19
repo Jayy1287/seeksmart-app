@@ -1,0 +1,70 @@
+{
+  "slug": "voa-health",
+  "name": "Voa Health",
+  "vendor": "Voa Health",
+  "websiteUrl": "https://voa.health/",
+  "slice": "clinical-documentation",
+  "categorySlug": "healthcare",
+  "shortDescription": "Portuguese-language scribe for Brazilian doctors that also prepares signed prescriptions and insurer forms.",
+  "longDescription": "Voa transcribes consultations in Brazilian Portuguese and drafts the clinical record in the doctor's own template. From the same visit the doctor can prepare reports, certificates and prescriptions and sign them digitally through VIDaaS. Its assistant, Charcot, searches the patient history, answers clinical questions with references and helps fill in Brazilian paperwork such as LME requests and SP/SADT guides. The higher clinic plan adds WhatsApp messages, scheduling and payments. It suits private consulting rooms and clinics. The doctor must review every document, prescription and cited answer before using or signing it.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "It produces Brazil-specific paperwork from a recorded visit, including digitally signed prescriptions, LME requests and TISS insurer guides, which a general assistant cannot issue or sign.",
+    "assistantInstead": "If you just need patient advice rewritten in plain Portuguese, with no personal data, a general assistant is enough."
+  },
+  "bestFor": "Brazilian doctors in private practice who want notes, prescriptions and insurer forms handled from one recording.",
+  "notFor": "Doctors outside Brazil, or hospitals that want published independent evidence before buying.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america"
+    ],
+    "note": "The prescriptions, insurer forms and professional rules it supports are Brazilian; the site is also offered in Spanish and English."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 62,
+  "pricingNote": "Free plan with 10 visits a month. Pro is R$349 a month, or R$3,468 a year; R$349 is about $62 at the December 2026 rate. Clinic plan from R$2,490 a month on annual billing. Checked 19 December 2026.",
+  "integrations": [
+    "VIDaaS",
+    "WhatsApp"
+  ],
+  "alternatives": [
+    "Heidi",
+    "Tandem Health"
+  ],
+  "useCases": [
+    {
+      "slug": "clinical-documentation",
+      "fitScore": 87,
+      "bestFor": "Brazilian consultations and the forms that follow them",
+      "limitations": "Accuracy and time-saving figures come from the company; no independent trial was found",
+      "implementationNote": "Use the 10 free visits to test your specialty, background noise and regional accents"
+    },
+    {
+      "slug": "clinical-decision-support",
+      "fitScore": 66,
+      "bestFor": "A referenced answer while the patient history is open",
+      "limitations": "Secondary to the scribe, with no published evaluation found",
+      "implementationNote": "Follow the link to the guideline or study before changing treatment"
+    }
+  ],
+  "evidence": "The company reports over 4 million visits handled, and published prices and a free tier make it easy to check; no independent accuracy study was found.",
+  "sources": [
+    "https://voa.health/precos",
+    "https://www.voahealth.com/",
+    "https://medicinasa.com.br/voa-health-ia/"
+  ],
+  "checkedAt": "2026-12-19"
+}

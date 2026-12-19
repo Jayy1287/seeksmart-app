@@ -1,0 +1,78 @@
+{
+  "slug": "automation-anywhere",
+  "name": "Automation Anywhere",
+  "vendor": "Automation Anywhere",
+  "websiteUrl": "https://www.automationanywhere.com",
+  "slice": "workflow-automation",
+  "categorySlug": "automation",
+  "shortDescription": "Cloud-first robot and AI agent platform for large firms, with ready-made finance, IT and claims processes.",
+  "longDescription": "Automation Anywhere runs software robots and AI agents in the cloud to carry out repeatable work across business applications. Alongside the builder tools it sells pre-built solutions for IT service desks, procure-to-pay, banking and healthcare, which is its main difference from buying a toolkit. A document module reads invoices and forms, and an orchestrator passes cases between robots, agents and people. Large enterprises use it, often with an implementation partner. A free Community Edition lets a small business try real automations on up to five machines before talking to sales.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It carries out processes inside ERP, claims and service desk systems unattended, under enterprise access controls and with a record of each action, which an assistant conversation cannot provide.",
+    "assistantInstead": "If you want to understand or redesign a process, or automate one personal task, an assistant is the better first step."
+  },
+  "bestFor": "Large companies that want a packaged starting point for finance, IT or claims automation and a UiPath alternative.",
+  "notFor": "Mid-size teams needing a published price, or businesses without staff to run an automation programme.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "healthcare-operations",
+    "insurance-operations",
+    "banking-and-payments",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Community Edition is free for small businesses on up to five machines with 100 document pages a month. Paid plans need a quote. Checked 19 December 2026.",
+  "integrations": [
+    "SAP",
+    "Salesforce",
+    "ServiceNow",
+    "Workday",
+    "Microsoft 365"
+  ],
+  "alternatives": [
+    "UiPath",
+    "Microsoft Power Automate",
+    "SS&C Blue Prism"
+  ],
+  "useCases": [
+    {
+      "slug": "browser-and-desktop-automation",
+      "fitScore": 87,
+      "bestFor": "Enterprise robot fleets run from the cloud, with a free edition for small trials.",
+      "limitations": "No public prices, and cost at scale is similar to UiPath, so switching for savings alone may disappoint.",
+      "implementationNote": "Use the Community Edition to prove one process, then ask for a written quote based on your real robot and page volumes."
+    },
+    {
+      "slug": "workflow-automation",
+      "fitScore": 80,
+      "bestFor": "Packaged procure-to-pay, IT service and claims processes across several systems.",
+      "limitations": "The packaged processes still need fitting to your systems, usually with a partner.",
+      "implementationNote": "Ask for a reference customer on the same ERP, and agree which exceptions stay with people before signing."
+    }
+  ],
+  "evidence": "The company says Gartner named it a Leader for robotic process automation in 2026 for the eighth year running; Petrobras reports $120 million in savings found in three weeks.",
+  "sources": [
+    "https://www.automationanywhere.com/",
+    "https://www.automationanywhere.com/customers",
+    "https://www.automationanywhere.com/products/community-edition",
+    "https://resources.rework.com/tools/automation/best-uipath-alternatives"
+  ],
+  "checkedAt": "2026-12-19"
+}

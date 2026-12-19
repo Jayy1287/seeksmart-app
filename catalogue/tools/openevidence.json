@@ -1,0 +1,72 @@
+{
+  "slug": "openevidence",
+  "name": "OpenEvidence",
+  "vendor": "OpenEvidence",
+  "websiteUrl": "https://www.openevidence.com/",
+  "slice": "clinical-documentation",
+  "categorySlug": "healthcare",
+  "shortDescription": "Free medical search for verified clinicians, answering from licensed journals with full citations.",
+  "longDescription": "OpenEvidence answers clinical questions in plain language and shows the papers and guidelines behind each answer. It has content agreements with NEJM, JAMA, Nature, Cochrane and the US cancer network NCCN, so it can draw on full text and figures that are normally behind subscriptions. Doctors use it on the web or phone, and US hospitals can connect it to their patient record at no charge. It helps with treatment choices, drug questions and finding recent studies. Answers support a qualified clinician and need checking against the source, the patient and local guidance. It is not for patients diagnosing themselves.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It searches licensed full text, figures and tables from NEJM, JAMA, Cochrane and NCCN guidelines, most of which a general assistant cannot open, and can read a patient's record in connected US hospitals.",
+    "assistantInstead": "For background medical knowledge a leading assistant is often as good: in one Nature Medicine study, general models beat this tool."
+  },
+  "bestFor": "US doctors, nurses and pharmacists who want a free, cited answer between patients.",
+  "notFor": "Clinicians in the UK or EU, where access was withdrawn in April 2026, and patients seeking personal advice.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "pharmaceutical-and-life-sciences"
+  ],
+  "regions": {
+    "availability": [
+      "north-america",
+      "sub-saharan-africa",
+      "latin-america",
+      "middle-east-north-africa",
+      "south-asia"
+    ],
+    "note": "Trade press reported withdrawal from the UK and EU in April 2026. A free version for about 100 low and middle-income countries was announced in September 2026, so check your own country."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free for clinicians. Connection to US hospital record systems also carries no licence fee. Checked 19 December 2026.",
+  "integrations": [
+    "US hospital EHRs"
+  ],
+  "alternatives": [
+    "UpToDate Expert AI",
+    "AMBOSS",
+    "Doximity Ask"
+  ],
+  "useCases": [
+    {
+      "slug": "clinical-decision-support",
+      "fitScore": 90,
+      "bestFor": "Free cited answers from licensed journals in US practice",
+      "limitations": "Studies disagree on whether it beats general assistants, and the one favouring it was co-developed with the company",
+      "implementationNote": "Open at least one cited source for any decision that changes treatment"
+    }
+  ],
+  "evidence": "NOHARM, a Stanford and Harvard-linked safety benchmark, found the four clinical AI tools tested did better than general models.",
+  "sources": [
+    "https://www.openevidence.com/about",
+    "https://www.healthcaredive.com/news/openevidence-free-hospital-ehr-integrations/876440/",
+    "https://arxiv.org/abs/2512.01241",
+    "https://arxiv.org/html/2606.28960",
+    "https://telecareaware.com/b/AoM",
+    "https://heise.de/-11334580",
+    "https://thenextweb.com/news/anthropic-openevidence-free-medical-ai"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,8 @@
+{
+  "slug": "mindstudio",
+  "name": "MindStudio",
+  "websiteUrl": "https://www.mindstudio.ai",
+  "slice": "workflow-automation",
+  "reason": "Builds agents by arranging prompts over the same models people reach in ChatGPT or Claude. Custom assistants cover simple cases, while n8n and Zapier are stronger for work inside live systems.",
+  "checkedAt": "2026-12-19"
+}

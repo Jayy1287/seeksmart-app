@@ -1,0 +1,73 @@
+{
+  "slug": "microsoft-power-automate",
+  "name": "Microsoft Power Automate",
+  "vendor": "Microsoft",
+  "websiteUrl": "https://www.microsoft.com/en-us/power-platform/products/power-automate",
+  "slice": "workflow-automation",
+  "categorySlug": "automation",
+  "shortDescription": "Automates approvals and data entry across Microsoft 365, and records clicks in older Windows programs.",
+  "longDescription": "Power Automate covers two kinds of work. Cloud flows move information between Outlook, SharePoint, Teams, Dynamics and other services. Desktop flows record or script clicks and typing in Windows programs, websites and terminal screens that offer no other way in. You can describe a flow in words and let Copilot draft it, then edit the steps. Process mining, sold separately, shows where a process slows down. IT departments and confident office staff use it for approvals, invoice entry and report gathering, governed by the same accounts and policies as the rest of Microsoft 365.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It can operate Windows desktop programs and terminal screens unattended under your company logins and policies, which Copilot or ChatGPT chat does not do on a schedule.",
+    "assistantInstead": "If the work is drafting, summarising or a one-off spreadsheet, Microsoft 365 Copilot or ChatGPT will do it without a flow."
+  },
+  "bestFor": "Organisations already on Microsoft 365 that want approvals and desktop data entry automated under existing IT control.",
+  "notFor": "Companies built on Google Workspace or a Mac fleet, since desktop flows need Windows.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 15,
+  "pricingNote": "Premium $15 per user a month, paid yearly. Unattended bots $150 a month each, or $215 hosted by Microsoft. Basic cloud flows come with many Microsoft 365 plans. Checked 19 December 2026.",
+  "integrations": [
+    "Outlook",
+    "SharePoint",
+    "Microsoft Teams",
+    "Dynamics 365",
+    "Excel",
+    "SAP"
+  ],
+  "alternatives": [
+    "UiPath",
+    "Zapier",
+    "Automation Anywhere"
+  ],
+  "useCases": [
+    {
+      "slug": "workflow-automation",
+      "fitScore": 87,
+      "bestFor": "Approvals, reminders and document routing inside Microsoft 365.",
+      "limitations": "Connections outside the Microsoft world are less polished, and licence rules for premium connectors confuse many buyers.",
+      "implementationNote": "Check which connectors your current licences include before building, and create flows under a shared service account."
+    },
+    {
+      "slug": "browser-and-desktop-automation",
+      "fitScore": 88,
+      "bestFor": "Desktop data entry in older Windows software at a published price per user or bot.",
+      "limitations": "Recorded clicks break when a screen changes, and unattended running needs the dearer bot licence and a spare machine.",
+      "implementationNote": "Use element selectors and not screen positions, then test on the same Windows build and resolution that the bot will use."
+    }
+  ],
+  "evidence": "Microsoft names Nsure, whose automation lead says carrier data work that once took over 100 people is now managed by a few; an independent buyer guide ranks it second among UiPath alternatives.",
+  "sources": [
+    "https://www.microsoft.com/en-us/power-platform/products/power-automate",
+    "https://www.microsoft.com/en-us/power-platform/products/power-automate/pricing",
+    "https://learn.microsoft.com/en-us/power-automate/desktop-flows/introduction",
+    "https://resources.rework.com/tools/automation/best-uipath-alternatives"
+  ],
+  "checkedAt": "2026-12-19"
+}

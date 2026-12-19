@@ -1,0 +1,62 @@
+{
+  "slug": "smaxtec",
+  "name": "smaXtec",
+  "vendor": "smaXtec",
+  "websiteUrl": "https://www.smaxtec.com/en/",
+  "slice": "agriculture",
+  "categorySlug": "agriculture-and-environment",
+  "shortDescription": "Sensor swallowed by dairy cows that tracks temperature, rumination and drinking to flag illness early.",
+  "longDescription": "smaXtec places a sensor capsule, called a bolus, in a cow's second stomach. It continuously records internal temperature, rumination, water intake and activity, and a base station in the barn sends the readings to the cloud. Software compares each cow with her own normal pattern and raises alerts for possible mastitis, milk fever, heat and approaching calving. Staff see a daily list of animals to check on a phone or computer, and advisers help to set up routines. A version that also measures stomach acidity is available. Dairy farms use it from about 70 cows upwards. Alerts are prompts to examine the cow, and a vet should guide treatment.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It reads temperature from inside each cow all day and compares it with her own baseline, which can show a fever before signs are visible. An assistant has no access to the animal.",
+    "assistantInstead": "An assistant can help you write a fresh-cow checklist or understand a vet report without any sensors."
+  },
+  "bestFor": "Dairy herds where mastitis and fresh-cow illness are the main loss and staff will act on alerts each morning.",
+  "notFor": "Beef on open range away from a base station, or herds that only want basic heat detection at the lowest price.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only, with no price on the site. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "SenseHub Dairy",
+    "CowManager",
+    "Nedap CowControl"
+  ],
+  "useCases": [
+    {
+      "slug": "livestock-monitoring",
+      "fitScore": 92,
+      "bestFor": "Catching fever, mastitis and calving early in housed or regularly gathered dairy cows.",
+      "limitations": "The capsule stays in the cow for good, so it cannot be moved to another animal if it fails or she leaves.",
+      "implementationNote": "Agree with your vet what staff should check for each alert before switching the alerts on."
+    }
+  ],
+  "evidence": "Feedstuffs reported a Journal of Dairy Science study on a 500-cow Michigan herd in which the boluses gave fever alerts up to a week before visible signs of H5N1 flu.",
+  "sources": [
+    "https://www.smaxtec.com/en/system/how-smaxtec-works/",
+    "https://www.smaxtec.com/en/areas-of-application/health/",
+    "https://informamarkets.turtl.co/story/feedstuffs-may-2025/page/13",
+    "https://www.fwi.co.uk/livestock/dairy/wearable-tech-for-cows-how-do-farmers-rate-the-options"
+  ],
+  "checkedAt": "2026-12-19"
+}

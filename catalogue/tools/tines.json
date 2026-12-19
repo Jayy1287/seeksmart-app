@@ -1,0 +1,77 @@
+{
+  "slug": "tines",
+  "name": "Tines",
+  "vendor": "Tines",
+  "websiteUrl": "https://www.tines.com",
+  "slice": "workflow-automation",
+  "categorySlug": "automation",
+  "shortDescription": "Workflow platform for security and IT teams, with guarded credentials and strict limits on what AI may do.",
+  "longDescription": "Tines grew up in security operations, where alerts arrive faster than analysts can read them. Its workflows, called stories, collect evidence from security and IT tools, decide or ask a person, then act: block, reset, open a ticket or notify. Any service with an API can be added by pasting in a request. A newer environment, Tines 3B, lets staff build internal apps and agents with AI under permissions set by IT. Credentials stay hidden from the AI, and runs are logged. It can be hosted by Tines or by the customer. Security and IT teams are the main users, with HR and finance following.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It acts in live security and identity systems around the clock while keeping credentials away from the model and logging each step. A general assistant is not built for unattended response with those safeguards.",
+    "assistantInstead": "To interpret one alert or draft a response plan, paste the details into an assistant; you do not need a platform."
+  },
+  "bestFor": "Security and IT teams with steady alert or request volumes and tools that have APIs.",
+  "notFor": "Marketing or sales teams wanting ready-made app recipes, and systems that can only be reached by screen.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "finance-and-accounting",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free edition with unlimited users and three live workflows, plus a one-time $50 AI allowance. Paid editions need a quote. Checked 19 December 2026.",
+  "integrations": [
+    "Splunk",
+    "CrowdStrike",
+    "Okta",
+    "Jira",
+    "Slack",
+    "Any HTTP API"
+  ],
+  "alternatives": [
+    "Torq",
+    "n8n",
+    "Workato"
+  ],
+  "useCases": [
+    {
+      "slug": "workflow-automation",
+      "fitScore": 84,
+      "bestFor": "Security, IT and compliance workflows where credentials and approvals matter.",
+      "limitations": "Fewer ready-made business app recipes than Zapier, and beyond three live workflows you must ask for a price.",
+      "implementationNote": "Use the free edition for one noisy process, such as reported phishing emails, and keep a person approving any block action."
+    },
+    {
+      "slug": "threat-detection",
+      "fitScore": 77,
+      "bestFor": "Gathering evidence and responding to alerts raised by other security tools.",
+      "limitations": "It does not detect threats itself; it depends on the alerts your existing tools send.",
+      "implementationNote": "Rank alert types by time spent, automate the evidence gathering first, and add automatic response once results are trusted."
+    }
+  ],
+  "evidence": "Mars moved 200 playbooks from Splunk and covered 80 to 90 per cent of its sources for true positives within weeks, according to a named case study.",
+  "sources": [
+    "https://www.tines.com/pricing",
+    "https://www.tines.com/",
+    "https://www.tines.com/case-studies/mars/",
+    "https://www.tines.com/docs/"
+  ],
+  "checkedAt": "2026-12-19"
+}

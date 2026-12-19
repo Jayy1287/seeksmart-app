@@ -1,0 +1,64 @@
+{
+  "slug": "prof-valmed",
+  "name": "Prof. Valmed",
+  "vendor": "validated medical information GmbH",
+  "websiteUrl": "https://profvalmed.com/",
+  "slice": "clinical-documentation",
+  "categorySlug": "healthcare",
+  "shortDescription": "German clinical question assistant CE marked as a Class IIb device for diagnosis and treatment support.",
+  "longDescription": "Prof. Valmed lets health professionals ask a question in ordinary language and returns recommendations on diagnosis, treatment or monitoring with references from a curated medical knowledge base. It runs in a browser or inside other clinical software. Its main distinction is legal: the language-model product itself is certified as a medical device for this purpose, with published instructions for use. German hospitals including Frankfurt and Jena university hospitals are listed as references. It is for doctors and trained medical staff, who remain responsible for the decision and should read the cited evidence first.",
+  "edge": {
+    "types": [
+      "regulated",
+      "proprietary-data"
+    ],
+    "why": "It is CE marked as a Class IIb medical device for diagnosis and treatment recommendations, a purpose for which general chat assistants carry no European medical-device certificate.",
+    "assistantInstead": "For study or general reading a general assistant is enough: a 60-case rheumatology comparison found no significant difference from ChatGPT."
+  },
+  "bestFor": "European hospitals and practices whose legal or procurement team requires a certified device for clinical questions.",
+  "notFor": "Clinicians expecting clearly better answers than leading assistants, or heavy users who dislike token limits.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "europe"
+    ],
+    "note": "The CE mark covers the European market. The vendor lists distributors in a few other countries; check local approval there."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 95,
+  "pricingNote": "Basic is €89 per seat a month before VAT, about $95 at the December 2026 rate. Premium is €289, with pay-as-you-go and enterprise options. Seven-day trial renews unless cancelled. Checked 19 December 2026.",
+  "integrations": [
+    "tomedo (planned)"
+  ],
+  "alternatives": [
+    "Tandem Health",
+    "AMBOSS",
+    "UpToDate Expert AI"
+  ],
+  "useCases": [
+    {
+      "slug": "clinical-decision-support",
+      "fitScore": 82,
+      "bestFor": "Certified decision support in European care",
+      "limitations": "The certificate shows regulatory conformity, not better answers, and plans have monthly token limits",
+      "implementationNote": "Read the instructions for use and cancel before the trial ends if it does not suit"
+    }
+  ],
+  "evidence": "It holds a Class IIb CE mark, and peer-reviewed tests in neurology and rheumatology are listed openly, including one with no significant advantage.",
+  "sources": [
+    "https://profvalmed.com/",
+    "https://profvalmed.com/pricing/",
+    "https://profvalmed.com/press-science/",
+    "https://www.hardianhealth.com/insights/valmed-ai-medical-device-regulatory-clearance"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,83 @@
+{
+  "slug": "asteroid",
+  "name": "Asteroid",
+  "vendor": "Asteroid",
+  "websiteUrl": "https://asteroid.ai",
+  "slice": "workflow-automation",
+  "categorySlug": "healthcare",
+  "shortDescription": "Runs US healthcare portal and record-system tasks: eligibility checks, prior authorisation, referrals, claims.",
+  "longDescription": "Asteroid supplies browser and desktop agents for the healthcare systems that offer no usable connection. Ready-made workflows cover eligibility checks, prior authorisation, referral intake, claim status, provider enrolment and moving data in and out of patient record systems. Staff describe changes to a builder called Astro; developers can call each workflow like an API. It can work through Citrix and Windows environments, keeps recordings of each run, and lets a clinician or administrator step in. Care providers, billing firms and health software companies in the United States use it. Submissions should be checked by trained clinical or billing staff.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously",
+      "regulated"
+    ],
+    "why": "It signs in to payer portals and patient record systems under a HIPAA agreement and completes the submission, including attachments. A general assistant should not hold those logins or patient data on a personal plan.",
+    "assistantInstead": "To understand a payer policy or draft an appeal letter without patient details, a general assistant is enough."
+  },
+  "bestFor": "US providers and health technology firms repeating the same payer portal work thousands of times a month.",
+  "notFor": "Practices with a few requests a week, or health systems outside the United States.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "The catalogue of payer portals, Medicaid and Medicare workflows is specific to the United States."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 300,
+  "pricingNote": "Pay as you go with free start credit. Startup $300 a month adds the HIPAA agreement and Citrix; Scale $1,000 adds Windows environments. Checked 19 December 2026.",
+  "integrations": [
+    "Payer portals",
+    "Electronic health records",
+    "Citrix",
+    "Slack",
+    "MCP",
+    "REST API"
+  ],
+  "alternatives": [
+    "Skyvern",
+    "UiPath",
+    "CloudCruise"
+  ],
+  "useCases": [
+    {
+      "slug": "browser-and-desktop-automation",
+      "fitScore": 85,
+      "bestFor": "Healthcare portal and record-system work, including Citrix and Windows screens.",
+      "limitations": "A small, young company focused on one sector and country; most results are self-reported.",
+      "implementationNote": "Sign the HIPAA agreement before using any real record, and run the first weeks with staff approving each submission."
+    },
+    {
+      "slug": "prior-authorisation",
+      "fitScore": 82,
+      "bestFor": "Submitting requests with attachments and checking status across payer portals.",
+      "limitations": "It does not decide medical necessity; a clinician must review the clinical answers it submits.",
+      "implementationNote": "Start with one payer and one procedure group, and compare approval and error rates with your own staff."
+    },
+    {
+      "slug": "medical-coding-and-billing",
+      "fitScore": 72,
+      "bestFor": "Checking eligibility, claim status and denial reasons on payer websites.",
+      "limitations": "It does not assign codes, so a coding tool or qualified coder is still needed.",
+      "implementationNote": "Feed it the day's claims list and return the results to the billing queue, with unclear cases marked for staff."
+    }
+  ],
+  "evidence": "A named case study says cancer-care company Thyme Care runs over 30,000 care tasks a month on it; Y Combinator lists the firm as active. Performance figures come from the vendor.",
+  "sources": [
+    "https://asteroid.ai/",
+    "https://asteroid.ai/pricing/",
+    "https://asteroid.ai/blog/thyme-care-case-study/",
+    "https://www.ycombinator.com/companies/asteroid"
+  ],
+  "checkedAt": "2026-12-19"
+}

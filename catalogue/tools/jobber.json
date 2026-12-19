@@ -1,0 +1,74 @@
+{
+  "slug": "jobber",
+  "name": "Jobber",
+  "vendor": "Jobber",
+  "websiteUrl": "https://www.getjobber.com",
+  "slice": "local-and-field-services",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Quoting, scheduling, invoicing and an AI phone receptionist for small home service businesses.",
+  "longDescription": "Jobber is the office system for trades and home services such as cleaning, lawn care, plumbing and electrical work. Enquiries become quotes that customers approve online, then jobs on a drag-and-drop calendar that crews see on their phones. Photos, forms and time are recorded on site, and invoices can be paid by card. If a worker is off sick, their day can be moved to someone else and customers told. An AI receptionist answers calls and messages when nobody is free. Owner-operators and firms with a few crews are the main users.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It connects the phone, crew calendar, customer record and card payment, so a call can become a booked job. An assistant can draft a quote but cannot dispatch a crew or collect the money.",
+    "assistantInstead": "For wording a quote, pricing a one-off job or writing terms, an assistant is enough if you have only a few customers."
+  },
+  "bestFor": "Sole traders and small crews moving off paper, whiteboards and text messages.",
+  "notFor": "Large contractors needing deep reporting, or a two-person firm sensitive to the price jump from solo to team plans.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "local-services",
+    "construction-and-engineering"
+  ],
+  "regions": {
+    "availability": [
+      "north-america",
+      "uk-ireland",
+      "australia-nz"
+    ],
+    "note": "English-language product; separate price pages exist for the UK and Australia."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 49,
+  "pricingNote": "Core from $49 a month billed annually and team plans from $199, as reported by TechRadar in June 2026. The vendor site blocked our check and its prices change often, so confirm before buying. Checked 19 December 2026.",
+  "integrations": [
+    "QuickBooks",
+    "Stripe",
+    "Zapier"
+  ],
+  "alternatives": [
+    "Housecall Pro",
+    "ServiceTitan",
+    "Tradify"
+  ],
+  "useCases": [
+    {
+      "slug": "job-quoting-and-dispatch",
+      "fitScore": 89,
+      "bestFor": "Turning enquiries into quotes, booked visits and paid invoices for small crews.",
+      "limitations": "Adding a first employee moves you to a much dearer plan, and reports are basic.",
+      "implementationNote": "Load your price list and regular customers first, then run one crew on it for a week before moving everyone."
+    },
+    {
+      "slug": "phone-answering",
+      "fitScore": 72,
+      "bestFor": "Catching calls while the owner is on a job and placing them in the same system.",
+      "limitations": "The receptionist costs extra or needs the top plan, and specialist phone agents handle complex calls better.",
+      "implementationNote": "Write down your service area, prices you will quote and emergencies, then listen to the first 20 calls."
+    }
+  ],
+  "evidence": "TechRadar's 2026 review calls it the gold standard for home service firms leaving paper, while criticising the price jump for teams; the app listing states 250,000 professionals use it.",
+  "sources": [
+    "https://www.techradar.com/pro/software-services/jobber-crm-review",
+    "https://play.google.com/store/apps/details?id=com.getjobber.jobber",
+    "https://www.activepieces.com/blog/jobber-pricing-2026-plans-add-ons-and-total-cost"
+  ],
+  "checkedAt": "2026-12-19"
+}

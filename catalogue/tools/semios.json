@@ -1,0 +1,67 @@
+{
+  "slug": "semios",
+  "name": "Semios",
+  "vendor": "Semios Group",
+  "websiteUrl": "https://semios.com/",
+  "slice": "agriculture",
+  "categorySlug": "agriculture-and-environment",
+  "shortDescription": "Camera traps, orchard sensors and timed pheromone release for pest, frost and water control in fruit and nuts.",
+  "longDescription": "Semios installs a network of sensors in orchards and vineyards and runs it for the grower. Camera traps photograph their sticky liners each day, and software counts the moths caught, with people checking insects it cannot identify. Those counts feed pest models for the site, so growers get an alert when pressure passes the level they set. The same network can release pheromone to disrupt mating, warn of frost, track soil moisture and control irrigation. Field staff install and maintain the equipment. Typical users are almond, pistachio, walnut and apple growers and their pest control advisers.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "Physical cameras in the orchard count target moths every day and drive site-specific spray timing and pheromone release. An assistant has no eyes in the trees and cannot run equipment.",
+    "assistantInstead": "An assistant is enough to explain a pest's life cycle or work out degree days from temperatures you already have."
+  },
+  "bestFor": "Commercial nut, apple and grape growers losing yield or grade to codling moth, navel orangeworm or similar pests.",
+  "notFor": "Arable farms, home orchards and growers on a fixed spray calendar, who may not act on the daily counts.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Most traps are in the United States and the service relies on regional field crews. Ask the company about other countries."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only. An option to service lures and liners yourself has been offered alongside full service. A California dealer said cost may decide it for growers. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Trapview",
+    "FMC Arc farm intelligence"
+  ],
+  "useCases": [
+    {
+      "slug": "crop-monitoring",
+      "fitScore": 88,
+      "bestFor": "Timing sprays against moths in orchards without driving round to check traps.",
+      "limitations": "Covers only the pests its traps and lures attract, and needs sensors installed across the site.",
+      "implementationNote": "Run it beside your existing traps for one season and compare counts before changing the spray plan."
+    },
+    {
+      "slug": "farm-automation",
+      "fitScore": 71,
+      "bestFor": "Automating pheromone release and irrigation across orchard blocks.",
+      "limitations": "It does not spray, weed or harvest. Control is limited to pheromones and water.",
+      "implementationNote": "Start with the blocks that had the worst damage at last harvest, then extend if grade improves."
+    }
+  ],
+  "evidence": "West Coast Nut reports more than 10,000 automated traps in use and a California farm supplier who trialled them and found clear images and useful counts. The 99% accuracy claim is the vendor's.",
+  "sources": [
+    "https://semios.com/",
+    "https://www.semios.com/solutions/insect-pest-management/",
+    "https://www.wcngg.com/2024/12/08/a-smarter-way-to-track-automated-camera-traps-help-boost-navel-orangeworm-monitoring-efficiency-in-almond/",
+    "https://www.progressivecrop.com/2026/08/01/adding-aerial-intelligence-to-pest-monitoring/"
+  ],
+  "checkedAt": "2026-12-19"
+}

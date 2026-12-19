@@ -1,0 +1,76 @@
+{
+  "slug": "klaviyo",
+  "name": "Klaviyo",
+  "vendor": "Klaviyo",
+  "websiteUrl": "https://www.klaviyo.com",
+  "slice": "ecommerce-growth",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Sends email, SMS and WhatsApp to shoppers based on what each one browsed, bought and is likely to do next.",
+  "longDescription": "Klaviyo gathers order, browsing and message history from an online store into one profile per shopper. Shops use those profiles to send welcome, abandoned basket, restock and win-back messages that differ by person. It estimates figures such as future spend, and its Composer agent plans campaigns from the store's own data, then waits for approval. A separate Customer Agent answers shoppers' questions. Sales are traced back to each message, so the owner sees revenue by campaign. It is used mainly by online retailers on Shopify and similar platforms, and increasingly by restaurants and hotels.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It holds each shopper's live behaviour and consent, sends at the right moment and ties sales to each message. An assistant can write the email but cannot see the basket or send to thousands lawfully.",
+    "assistantInstead": "For writing one newsletter or a set of subject lines, ask ChatGPT or Claude and paste the text into your present mailer."
+  },
+  "bestFor": "Online shops with regular repeat customers and enough orders for behaviour-based messages to pay off.",
+  "notFor": "Service firms and clubs sending a monthly newsletter; a simpler mailer costs less as lists grow.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 20,
+  "pricingNote": "Free up to 250 active profiles and 500 emails a month. Email from $20 a month, rising with the number of active profiles; mobile messages cost extra. Checked 19 December 2026.",
+  "integrations": [
+    "Shopify",
+    "WooCommerce",
+    "Recharge",
+    "Yotpo",
+    "ChatGPT and Claude via MCP"
+  ],
+  "alternatives": [
+    "Omnisend",
+    "Mailchimp",
+    "Attentive"
+  ],
+  "useCases": [
+    {
+      "slug": "sales-email-personalization",
+      "fitScore": 86,
+      "bestFor": "Store messages shaped by each shopper's orders and browsing.",
+      "limitations": "Built for consumer brands, not one-to-one business sales outreach, and cost climbs with list size.",
+      "implementationNote": "Switch on welcome, abandoned basket and post-purchase messages first, and remove inactive profiles before the bill grows."
+    },
+    {
+      "slug": "store-search-and-personalisation",
+      "fitScore": 70,
+      "bestFor": "Product suggestions inside email and text messages.",
+      "limitations": "It does not change search or product pages on the shop itself.",
+      "implementationNote": "Sync the full product feed, exclude out-of-stock lines, and hold back a control group to measure extra sales."
+    }
+  ],
+  "evidence": "The Shopify App Store shows a 4.7 rating from 3,530 reviews since 2012, and the company reports over 200,000 brands; ThirdLove reports 15 times return on SMS spending.",
+  "sources": [
+    "https://www.klaviyo.com/",
+    "https://www.klaviyo.com/pricing",
+    "https://www.klaviyo.com/customers",
+    "https://apps.shopify.com/klaviyo-email-marketing"
+  ],
+  "checkedAt": "2026-12-19"
+}

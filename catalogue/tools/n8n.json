@@ -1,0 +1,74 @@
+{
+  "slug": "n8n",
+  "name": "n8n",
+  "vendor": "n8n GmbH",
+  "websiteUrl": "https://n8n.io",
+  "slice": "workflow-automation",
+  "categorySlug": "automation",
+  "shortDescription": "Workflow builder for technical teams that can run on your own servers, with code and AI agent steps on one canvas.",
+  "longDescription": "n8n combines a visual workflow canvas with the option to drop into JavaScript or Python at any step. It has over 500 native integrations and can call any service with an API. The community version runs free on your own server, so customer data need not leave your network, while a hosted cloud version is sold by subscription. Teams use it for alert triage, onboarding, lead routing and AI agents that need human approval before acting. Each run can be opened and replayed to see what the agent or step did. It is bought mainly by IT, security and engineering teams, and by technical people at small firms.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It can run unattended inside your own network, reaching internal databases and APIs that a hosted assistant cannot touch, and it charges per completed run and not per step.",
+    "assistantInstead": "If you only need a script written or a single API call explained, a coding assistant is enough and leaves you nothing to maintain."
+  },
+  "bestFor": "Teams with at least one technical person who want control over hosting, data and running costs.",
+  "notFor": "Non-technical teams with nobody to maintain servers, credentials and updates.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 21.41,
+  "pricingNote": "Self-hosted community edition is free for internal use under a fair-code licence. Cloud Starter €20 a month billed annually for 2,500 runs, about $21.41 at the ECB rate of 18 December 2026. Checked 19 December 2026.",
+  "integrations": [
+    "Slack",
+    "Jira",
+    "Notion",
+    "PostgreSQL",
+    "HTTP and webhooks",
+    "OpenAI",
+    "Anthropic"
+  ],
+  "alternatives": [
+    "Make",
+    "Zapier",
+    "Activepieces"
+  ],
+  "useCases": [
+    {
+      "slug": "workflow-automation",
+      "fitScore": 91,
+      "bestFor": "Technical teams that want self-hosting, code steps and predictable cost for long workflows.",
+      "limitations": "Self-hosting means you own backups, security patches and scaling; the licence also bars reselling it as a hosted service.",
+      "implementationNote": "Begin on the cloud trial, then move to your own server with a shared credential store and a test copy of each workflow."
+    },
+    {
+      "slug": "agent-building",
+      "fitScore": 74,
+      "bestFor": "Putting AI agents inside wider workflows with approval steps and visible logs.",
+      "limitations": "It is a workflow tool first, so complex agent memory and evaluation need other frameworks.",
+      "implementationNote": "Give the agent a few narrow tools, require structured output, and place a human approval step before anything is sent or paid."
+    }
+  ],
+  "evidence": "Named case studies include Trendyol, with 700 active workflows in under a year, and StepStone; the public GitHub repository shows over 214,000 stars.",
+  "sources": [
+    "https://n8n.io/pricing/",
+    "https://n8n.io/case-studies/",
+    "https://docs.n8n.io/sustainable-use-license/",
+    "https://github.com/n8n-io/n8n"
+  ],
+  "checkedAt": "2026-12-19"
+}

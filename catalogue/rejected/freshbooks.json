@@ -1,0 +1,8 @@
+{
+  "slug": "freshbooks",
+  "name": "FreshBooks",
+  "websiteUrl": "https://www.freshbooks.com",
+  "slice": "workflow-automation",
+  "reason": "Sound invoicing and bookkeeping software, but the AI shown is a connection to Claude. It has no specialised AI edge, and bookkeeping needs are better met by tools chosen in that slice.",
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "upheal",
+  "name": "Upheal",
+  "vendor": "Upheal",
+  "websiteUrl": "https://www.upheal.io/",
+  "slice": "clinical-documentation",
+  "categorySlug": "healthcare",
+  "shortDescription": "Drafts therapy progress notes and treatment plans from recorded or dictated counselling sessions.",
+  "longDescription": "Upheal is made for counsellors, psychologists and other therapists. It records an in-person or video session, or takes a dictated summary, and drafts a progress note in formats such as SOAP, DAP, BIRP or EMDR. Treatment goals stay linked to later notes, and a checker points out missing items before signing. Therapists can keep their existing record system and paste the note across, or move scheduling, billing and client messages into Upheal. The therapist must obtain client consent, then read the draft closely, because it can add content for sections that the session did not cover.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems"
+    ],
+    "why": "It captures therapy sessions, including couples and families, links each note to the client's treatment plan and checks it for gaps, with consent records and a health-data agreement in place.",
+    "assistantInstead": "If you write a few notes a week from memory, a de-identified outline in ChatGPT or Claude may be enough."
+  },
+  "bestFor": "Solo therapists and small counselling practices that want affordable notes while keeping their present record system.",
+  "notFor": "Medical clinics, large community mental health agencies, or therapists unwilling to have sessions recorded.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "fitness-and-wellbeing"
+  ],
+  "regions": {
+    "availability": [
+      "north-america",
+      "uk-ireland",
+      "europe",
+      "australia-nz"
+    ],
+    "note": "Site versions serve the US, Canada, UK, EU, Australia and New Zealand; insurance billing features are for US practices."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 39,
+  "pricingNote": "Free plan makes notes from typed, dictated or uploaded material for individual therapy. Unlimited AI Notes costs $39 a month; the full record system is $1 a session. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Blueprint",
+    "Mentalyc",
+    "Eleos Health"
+  ],
+  "useCases": [
+    {
+      "slug": "clinical-documentation",
+      "fitScore": 85,
+      "bestFor": "Talking-therapy notes linked to a treatment plan",
+      "limitations": "An independent reviewer notes it may invent content, and data sharing for AI training is on by default",
+      "implementationNote": "Turn off training use if your plan allows, get written consent, and compare early drafts with your memory"
+    }
+  ],
+  "evidence": "A licensed therapist's November 2026 review at Choosing Therapy scored it 4 out of 5, while warning about invented content and default data use.",
+  "sources": [
+    "https://www.upheal.io/pricing",
+    "https://www.upheal.io/",
+    "https://www.choosingtherapy.com/upheal-review/"
+  ],
+  "checkedAt": "2026-12-19"
+}

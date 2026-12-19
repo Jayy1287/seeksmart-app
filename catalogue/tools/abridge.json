@@ -1,0 +1,62 @@
+{
+  "slug": "abridge",
+  "name": "Abridge",
+  "vendor": "Abridge AI",
+  "websiteUrl": "https://www.abridge.com/",
+  "slice": "clinical-documentation",
+  "categorySlug": "healthcare",
+  "shortDescription": "Turns patient visits into draft notes inside the hospital record, built for large US health systems using Epic.",
+  "longDescription": "Abridge records the conversation between clinician and patient and places a draft note in the electronic record for review. It covers outpatient, emergency and inpatient work, and carries the same conversation into coding and billing checks. Health systems buy it centrally and roll it out by specialty, with Kaiser Permanente, Johns Hopkins and Duke Health among the named customers. Its speech and note models are developed partly in-house for clinical talk. Doctors, advanced practitioners and revenue teams use the output, but the treating clinician must still read, correct and sign each note.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "real-world-input"
+    ],
+    "why": "It combines speech models trained on clinical conversations with a direct link into Epic, so the draft appears in the right patient record, ready to edit and sign, across thousands of clinicians.",
+    "assistantInstead": "If you only need to rephrase a de-identified note or learn how to structure one, a general assistant will do."
+  },
+  "bestFor": "US hospitals and health systems on Epic that want one scribe across many specialties and have staff to run the rollout.",
+  "notFor": "Solo clinicians, small clinics and most buyers outside the US, because it is sold by contract to large organisations.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Sales, named customers and billing features centre on US health systems."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; sold by quote to health systems. Checked 19 December 2026.",
+  "integrations": [
+    "Epic"
+  ],
+  "alternatives": [
+    "Microsoft Dragon Copilot",
+    "Ambience Healthcare",
+    "Nabla"
+  ],
+  "useCases": [
+    {
+      "slug": "clinical-documentation",
+      "fitScore": 93,
+      "bestFor": "System-wide notes for a large US hospital group",
+      "limitations": "Needs a contract, integration work and change management; no self-service route",
+      "implementationNote": "Start with a few willing specialties and measure time in notes and after-hours work before extending"
+    }
+  ],
+  "evidence": "A randomised trial of 66 practitioners at UW Health found less work exhaustion and less documentation time, though no significant gain in fulfilment.",
+  "sources": [
+    "https://www.abridge.com/",
+    "https://www.abridge.com/press-release/best-in-klas-2026-press",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12858090/",
+    "https://www.healthcaredive.com/news/Abridge-Microsoft-earn-top-spots-for-revenue-cycle-tech/883665/"
+  ],
+  "checkedAt": "2026-12-19"
+}

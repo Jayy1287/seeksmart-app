@@ -1,0 +1,59 @@
+{
+  "slug": "plantix",
+  "name": "Plantix",
+  "vendor": "PEAT GmbH",
+  "websiteUrl": "https://plantix.net/en/",
+  "slice": "agriculture",
+  "categorySlug": "agriculture-and-environment",
+  "shortDescription": "Free phone app that names crop pests, diseases and deficiencies from a photo and suggests treatment.",
+  "longDescription": "Plantix lets a farmer photograph a sick leaf and get a likely cause, such as a pest, disease or nutrient shortage, with chemical and biological treatment options. It was built for field crops grown by smallholders and has its largest following in India. Growers can also post a problem to a community of farmers and plant specialists, read a disease library and calculate fertiliser. The company earns money by selling its diagnosis engine and regional demand data to agribusinesses, and the app carries adverts. Treatment advice should be checked against the product label and local rules, ideally with an extension officer.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data"
+    ],
+    "why": "Its image model was trained on a large private library of farmers' crop photos, and the result is linked to crop-specific treatments and a local growers' community. A general assistant has no comparable field collection.",
+    "assistantInstead": "A general assistant can read a clear photo too, so use it for a second opinion, for garden plants, or when the crop is not covered by Plantix."
+  },
+  "bestFor": "Smallholders and field advisers in South Asia and other warm regions who need a quick first diagnosis at no cost.",
+  "notFor": "Large farms wanting whole-field surveillance, and crops outside its list. Reviewers report gaps on coconut and plum.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Usable in many countries, but crop coverage, languages and the shop links are strongest in India."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "The farmer app is free with adverts. The diagnosis API for businesses is sold by quote. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Agrio",
+    "Tumaini"
+  ],
+  "useCases": [
+    {
+      "slug": "crop-monitoring",
+      "fitScore": 80,
+      "bestFor": "Working out what is wrong with a single sick plant, with nothing but a phone.",
+      "limitations": "It is a first guess from one photo. Poor light, mixed problems and unlisted crops lead to wrong answers.",
+      "implementationNote": "Photograph several leaves close up and confirm with a local adviser before buying any chemical."
+    }
+  ],
+  "evidence": "An FAO registry entry describes coverage of over 500 plant threats on about 50 crops. Google Play shows over 10 million downloads and 148,000 reviews averaging 4.1.",
+  "sources": [
+    "https://plantix.net/en/",
+    "https://plantix.net/en/plantix-intelligence",
+    "https://play.google.com/store/apps/details?id=com.peat.GartenBank",
+    "https://agritechobservatory.review.fao.org/en/plantix-crop-doctor"
+  ],
+  "checkedAt": "2026-12-19"
+}

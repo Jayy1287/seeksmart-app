@@ -1,0 +1,71 @@
+{
+  "slug": "airtable-ai",
+  "name": "Airtable",
+  "vendor": "Airtable",
+  "websiteUrl": "https://www.airtable.com",
+  "slice": "app-building",
+  "categorySlug": "app-builders",
+  "shortDescription": "Shared database that non-developers turn into team apps, with AI agents working on every record.",
+  "longDescription": "Airtable keeps a team's working records, such as campaigns, products, assets or requests, in linked tables that many people can edit at once. From those tables you build screens, forms and automations. Omni, its AI builder, creates the tables and screens from a description. Field Agents then work down a column: reading attachments, researching companies, sorting requests or drafting text for every row and storing the answer beside the source. Permissions control who sees and changes what. Marketing, product and operations teams use it where a spreadsheet has become too fragile.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It stores shared, permissioned records and runs AI on each new row as it arrives. A chat assistant works on a copy of your data and leaves no common system for the team.",
+    "assistantInstead": "For a one-off analysis or a small list used by one person, a spreadsheet and an assistant are enough."
+  },
+  "bestFor": "Teams of 5 to 200 whose shared spreadsheet has become a system people depend on.",
+  "notFor": "Public-facing apps, heavy accounting, or large teams of light editors, since each editor is charged.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 20,
+  "pricingNote": "Free plan. Team $20 per editor a month and Business $45, both billed annually; viewers are free. Checked 19 December 2026.",
+  "integrations": [
+    "Slack",
+    "Google Drive",
+    "Salesforce",
+    "Jira",
+    "Zendesk"
+  ],
+  "alternatives": [
+    "Notion",
+    "Softr",
+    "Microsoft Power Apps"
+  ],
+  "useCases": [
+    {
+      "slug": "internal-tool-generation",
+      "fitScore": 84,
+      "bestFor": "Trackers, request desks and content calendars built by the team that uses them.",
+      "limitations": "Per-editor prices mount up, and complex logic or public apps need a proper development platform.",
+      "implementationNote": "Agree the tables and their links on paper first, then ask Omni to build, and lock key fields before inviting others."
+    },
+    {
+      "slug": "workflow-automation",
+      "fitScore": 70,
+      "bestFor": "Routing and updating work that already lives in Airtable.",
+      "limitations": "Best within its own records; joining many outside systems needs Zapier, Make or Workato.",
+      "implementationNote": "Trigger on a status change, limit AI to one column at first, and spot-check 50 rows."
+    }
+  ],
+  "evidence": "Airtable reports use by more than 500,000 organisations and publishes its plans openly; the core database predates its AI features, so the records remain useful without them.",
+  "sources": [
+    "https://www.airtable.com/",
+    "https://www.airtable.com/platform/ai",
+    "https://www.airtable.com/pricing"
+  ],
+  "checkedAt": "2026-12-19"
+}

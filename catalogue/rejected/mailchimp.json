@@ -1,0 +1,8 @@
+{
+  "slug": "mailchimp",
+  "name": "Mailchimp",
+  "websiteUrl": "https://mailchimp.com",
+  "slice": "workflow-automation",
+  "reason": "General email marketing with AI writing as an extra. Klaviyo goes deeper on shopper data, an assistant writes the copy as well, and bulk sending alone is not a specialised AI capability.",
+  "checkedAt": "2026-12-19"
+}

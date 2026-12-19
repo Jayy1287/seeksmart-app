@@ -1,0 +1,8 @@
+{
+  "slug": "bardeen",
+  "name": "Bardeen",
+  "websiteUrl": "https://www.bardeen.ai",
+  "slice": "workflow-automation",
+  "reason": "Has moved from browser automation to lead scraping and contact enrichment. For general browser tasks Axiom.ai and Skyvern are clearer choices, and it does not lead the lead-data field either.",
+  "checkedAt": "2026-12-19"
+}

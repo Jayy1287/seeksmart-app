@@ -1,0 +1,75 @@
+{
+  "slug": "microsoft-dragon-copilot",
+  "name": "Microsoft Dragon Copilot",
+  "vendor": "Microsoft",
+  "websiteUrl": "https://www.microsoft.com/en-us/health-solutions/clinical-workflow/dragon-copilot",
+  "slice": "clinical-documentation",
+  "categorySlug": "healthcare",
+  "shortDescription": "Combines medical dictation, visit recording and nurse flowsheet charting in one licensed hospital product.",
+  "longDescription": "Dragon Copilot brings Dragon medical dictation together with recording of visits. Physicians can dictate, record a consultation, and receive a specialty note, referral letter or after-visit summary to edit. Nurses in the US speak their observations in Epic Rover and review the suggested flowsheet entries before filing them. It can also answer questions from the transcript and from third-party medical references with citations. Hospitals license it per user, or pay a base fee for dictation plus usage for recording. Clinicians must review every note and flowsheet value before it enters the record.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "real-world-input"
+    ],
+    "why": "It fills structured nursing flowsheets from speech inside Epic Rover and offers mature medical dictation across the hospital, neither of which a chat assistant can do against a live patient record.",
+    "assistantInstead": "For drafting a policy, a teaching handout or a de-identified letter, Microsoft 365 Copilot, ChatGPT or Claude is enough."
+  },
+  "bestFor": "Hospitals that already dictate with Dragon, or US nursing teams on Epic that want spoken charting.",
+  "notFor": "A solo clinician wanting an instant sign-up, or a team expecting proven time savings from recording alone.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "north-america",
+      "uk-ireland",
+      "europe"
+    ],
+    "note": "Physician features are offered in the US, Canada, UK, Ireland, France, Germany, Austria, Belgium, the Netherlands and Switzerland. Nurse features are US only."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Per-user licence, or a Flex licence for dictation plus metered use of recording features. Bought from Microsoft or a partner; get a quote. Checked 19 December 2026.",
+  "integrations": [
+    "Epic",
+    "MEDITECH",
+    "athenahealth",
+    "PowerScribe One"
+  ],
+  "alternatives": [
+    "Abridge",
+    "Nabla",
+    "Suki"
+  ],
+  "useCases": [
+    {
+      "slug": "clinical-documentation",
+      "fitScore": 86,
+      "bestFor": "Dictation plus recording for doctors, and flowsheets for US nurses",
+      "limitations": "In a randomised trial of its earlier DAX product, time spent on notes did not fall significantly",
+      "implementationNote": "Decide first who mainly dictates and who needs recording, since that determines the licence"
+    },
+    {
+      "slug": "dictation",
+      "fitScore": 84,
+      "bestFor": "Clinical dictation into record systems",
+      "limitations": "Built and priced for healthcare, not for general office use",
+      "implementationNote": "Set up specialty vocabulary and saved phrases before judging accuracy"
+    }
+  ],
+  "evidence": "In a 238-physician UCLA randomised trial, DAX users reported better burnout scores, but their documentation time did not fall significantly.",
+  "sources": [
+    "https://www.microsoft.com/en-us/health-solutions/clinical-workflow/dragon-copilot",
+    "https://learn.microsoft.com/en-us/industry/healthcare/dragon-admin-center/concepts/dragon-copilot-licenses",
+    "https://support.microsoft.com/en-us/dragon-copilot/nurses/overview-of-the-dragon-copilot-experience-for-nurses",
+    "https://www.uclahealth.org/news/release/ucla-study-finds-ai-scribes-may-reduce-documentation-time"
+  ],
+  "checkedAt": "2026-12-19"
+}

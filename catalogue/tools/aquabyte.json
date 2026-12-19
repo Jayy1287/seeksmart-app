@@ -1,0 +1,65 @@
+{
+  "slug": "aquabyte",
+  "name": "Aquabyte",
+  "vendor": "Aquabyte AS",
+  "websiteUrl": "https://aquabyte.ai/",
+  "slice": "agriculture",
+  "categorySlug": "agriculture-and-environment",
+  "shortDescription": "Underwater cameras that weigh salmon, count sea lice and score welfare in the pen without handling fish.",
+  "longDescription": "Aquabyte lowers a camera into a fish pen and analyses the salmon that swim past. The software estimates average weight, growth and the spread of sizes, counts lice by life stage and records welfare signs such as condition. Farmers see daily figures for each pen, can open the pictures behind a lice count, and get lice and growth forecasts up to two weeks ahead. A newer camera also covers feeding and includes sonar. Site managers and fish health teams use the results to time lice treatment, plan harvest volumes and adjust feed, with far less netting and handling of fish. Fish health staff should confirm treatment decisions.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "Its pen cameras examine thousands of live fish a day and turn the images into weights and lice counts. An assistant has no underwater view and no calibrated way to weigh a swimming fish.",
+    "assistantInstead": "If you already have weekly sample weights, an assistant can calculate growth and feed conversion from them."
+  },
+  "bestFor": "Salmon and trout sea farms that need daily lice and biomass figures to plan treatment and harvest.",
+  "notFor": "Pond farms, shrimp, warm-water species and small sites, where cameras per pen would be hard to justify.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "europe",
+      "uk-ireland",
+      "north-america",
+      "latin-america",
+      "australia-nz"
+    ],
+    "note": "Built for salmon farming, so it is useful only where salmonids are farmed at sea. Official acceptance of camera lice counts varies by country and site."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only, with a demo on request. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Tidal",
+    "OptoScale",
+    "CreateView"
+  ],
+  "useCases": [
+    {
+      "slug": "livestock-monitoring",
+      "fitScore": 91,
+      "bestFor": "Daily lice counts and biomass in salmon pens without netting fish.",
+      "limitations": "Murky water and fish that avoid the camera can skew the sample, and other species are not its focus.",
+      "implementationNote": "Run manual counts alongside it and ask your regulator what is needed before relying on camera counts alone."
+    }
+  ],
+  "evidence": "Fish Farming Expert reported in 2021 that the Norwegian food safety authority had let three salmon farmers, starting with Kvarøy and Seløy, use automatic counts in place of manual ones.",
+  "sources": [
+    "https://aquabyte.ai/",
+    "https://www.aquabyte.ai/products/lice",
+    "https://www.aquabyte.ai/products/weight",
+    "https://www.fishfarmingexpert.com/article/third-salmon-farmer-gets-green-light-for-automatic-lice-counting"
+  ],
+  "checkedAt": "2026-12-19"
+}

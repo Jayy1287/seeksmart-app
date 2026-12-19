@@ -1,0 +1,61 @@
+{
+  "slug": "john-deere-see-and-spray",
+  "name": "John Deere See & Spray",
+  "vendor": "John Deere",
+  "websiteUrl": "https://www.deere.com/en-us/products-solutions/sprayers-and-applicators/see-spray",
+  "slice": "agriculture",
+  "categorySlug": "agriculture-and-environment",
+  "shortDescription": "Cameras on a John Deere field sprayer that spot weeds and open only the nozzles above them.",
+  "longDescription": "See & Spray fits cameras along the boom of a large self-propelled sprayer. As it drives, software tells weeds from crop or bare ground and switches on only the nozzles needed, so less herbicide goes on clean areas. The second generation, for model year 2027 machines in the 400 and 600 series, joins the earlier versions into one system and can vary the rate. It began with corn, soybean and cotton and now lists wheat, barley, canola, sugar beet and peanuts. Large arable farms and spraying contractors use it. A residual herbicide programme is still needed, and label rules apply as usual.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It decides nozzle by nozzle, at field speed, whether a weed is present and sprays it at once. An assistant can discuss a herbicide plan but cannot see or treat the ground.",
+    "assistantInstead": "Use an assistant to estimate whether your acres and herbicide bill would cover the fee before you see a dealer."
+  },
+  "bestFor": "Large corn, soybean and cotton farms or contractors already running, or about to buy, a John Deere sprayer.",
+  "notFor": "Small farms, vegetable beds, and owners of other sprayer makes, who should look at retrofit kits instead.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "The crops, dollar fees and field results I could confirm are for North America. Ask a dealer about other markets."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Sprayer or hardware through a dealer, plus $1 per unsprayed fallow acre or $5 per unsprayed in-crop acre (2025 terms), or an annual licence. Checked 2026-12-19.",
+  "integrations": [
+    "John Deere 400 and 600 series sprayers"
+  ],
+  "alternatives": [
+    "Greeneye Technology",
+    "Ecorobotix ARA"
+  ],
+  "useCases": [
+    {
+      "slug": "farm-automation",
+      "fitScore": 90,
+      "bestFor": "Cutting post-emergence herbicide across thousands of arable acres.",
+      "limitations": "Savings shrink where weeds are dense, and it ties you to one make of machine and a continuing fee.",
+      "implementationNote": "Compare a full season of your own spray records, including the fee, before judging the saving."
+    }
+  ],
+  "evidence": "AgWeb reports a Kentucky grower with 9,000 acres who saved about $100,000 in a season. Deere says it was used on over 5 million acres in 2025 with nearly 50% less non-residual herbicide.",
+  "sources": [
+    "https://www.agnavigator.com/Article/2026/01/27/john-deere-updates-model-year-2027-sprayers-see-spray-tech/",
+    "https://www.croplife.com/smart-tech/john-deere-customers-use-see--spray-technology-across-five-million-acres-in-2025/",
+    "https://www.agweb.com/news/machinery/how-two-farmers-are-making-smart-spraying-pay"
+  ],
+  "checkedAt": "2026-12-19"
+}

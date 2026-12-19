@@ -1,0 +1,62 @@
+{
+  "slug": "cattleeye",
+  "name": "CattleEye",
+  "vendor": "CattleEye",
+  "websiteUrl": "https://cattleeye.com/en-gb",
+  "slice": "agriculture",
+  "categorySlug": "agriculture-and-environment",
+  "shortDescription": "Overhead camera that scores every dairy cow for lameness and body condition as she leaves the parlour.",
+  "longDescription": "CattleEye uses one ordinary security-style camera above the parlour exit. Each time the herd walks out, software identifies the cows and scores how they walk and how much condition they carry. The farmer gets daily scores and a list of cows to look at, which can feed into herd software and the foot trimmer's list. Nothing is fitted to the animal. It suits farms that score mobility by eye only a few times a year, or need records for a milk buyer. The score shows that a cow may be lame, not the cause, so a trimmer or vet still has to examine the foot.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It watches every cow at every milking and turns her gait into a repeatable score, with no collar. An assistant cannot monitor a live camera or recognise each cow over months.",
+    "assistantInstead": "If you want to learn the mobility scoring method or plan a foot-bathing routine, an assistant can explain both."
+  },
+  "bestFor": "Dairy farms with a regular parlour exit route that want steady lameness scores at a low cost per cow.",
+  "notFor": "Beef, sheep, robot-milked herds without a suitable walkway, or farms mainly after heat and fever alerts.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The website runs in many languages with demos by request. Online purchase of the starter kit is limited to the UK."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "UK offer: 50p a cow a month in year one, then £1. Kit normally £650 plus VAT, cut to £99 until 24 December 2026. Other countries by quote. Checked 2026-12-19.",
+  "integrations": [
+    "Herd management software"
+  ],
+  "alternatives": [
+    "smaXtec",
+    "SenseHub Dairy"
+  ],
+  "useCases": [
+    {
+      "slug": "livestock-monitoring",
+      "fitScore": 87,
+      "bestFor": "Finding lame cows early without putting a device on them.",
+      "limitations": "Agreement with vets was only fair to moderate on one measure, and it does not detect fever or mastitis.",
+      "implementationNote": "Check that cows leave in single file under the camera, then compare its first list with your foot trimmer."
+    }
+  ],
+  "evidence": "A 2023 study in Frontiers in Veterinary Science found 0.52 sensitivity for painful foot lesions against 0.29 for a trained vet. CattleEye funded it but did not collect or analyse the data.",
+  "sources": [
+    "https://cattleeye.com/en-gb/what-we-do/what-is-cattleeye",
+    "https://cattleeye.com/en-gb/buy",
+    "https://www.frontiersin.org/articles/10.3389/fvets.2023.1111057/full"
+  ],
+  "checkedAt": "2026-12-19"
+}

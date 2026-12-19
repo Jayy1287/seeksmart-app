@@ -1,0 +1,8 @@
+{
+  "slug": "docusign",
+  "name": "Docusign",
+  "websiteUrl": "https://www.docusign.com",
+  "slice": "workflow-automation",
+  "reason": "Its core value is legally recorded signing, which is not an AI task and has no mapped use case. Its newer agreement AI overlaps contract review, where dedicated legal tools should be judged first.",
+  "checkedAt": "2026-12-19"
+}

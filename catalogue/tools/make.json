@@ -1,0 +1,67 @@
+{
+  "slug": "make",
+  "name": "Make",
+  "vendor": "Celonis",
+  "websiteUrl": "https://www.make.com",
+  "slice": "workflow-automation",
+  "categorySlug": "automation",
+  "shortDescription": "Visual canvas for building branching automations across 3,500+ apps, with live sight of each step and its data.",
+  "longDescription": "Make, formerly Integromat and owned by Celonis, lets you draw an automation as a map of connected apps. Data can be split, filtered, looped and merged, and each step shows exactly what went in and came out. Maia, its built-in assistant, drafts a scenario from a description, and AI agents can be placed inside a scenario for judgement calls. Scenarios run on a schedule or when an event arrives. Operations, marketing and finance teams use it when their process has branches and exceptions that a simple trigger-and-action tool handles badly. The output is completed records and messages in the connected apps, plus a run log.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It runs multi-branch processes on a schedule inside 3,500+ connected apps, with error handling and step-by-step records. An assistant can plan such a process but has nowhere to keep it running.",
+    "assistantInstead": "For a one-off clean-up or a single message between two apps, an assistant with connectors is quicker than building a scenario."
+  },
+  "bestFor": "Operations people who are happy to think in flow charts and want more logic per pound than Zapier.",
+  "notFor": "Anyone who wants a two-minute set-up, or who must host the software on their own servers.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 12,
+  "pricingNote": "Free plan with 1,000 credits a month. Core from $12 a month billed annually for 10,000 credits, as reported by two independent pricing guides; the vendor page blocked our check. Checked 19 December 2026.",
+  "integrations": [
+    "Salesforce",
+    "HubSpot",
+    "Slack",
+    "OpenAI",
+    "Google Workspace",
+    "Airtable"
+  ],
+  "alternatives": [
+    "Zapier",
+    "n8n",
+    "Workato"
+  ],
+  "useCases": [
+    {
+      "slug": "workflow-automation",
+      "fitScore": 91,
+      "bestFor": "Processes with branches, loops and data reshaping that non-developers need to see and adjust.",
+      "limitations": "The canvas takes longer to learn than Zapier, and credit use varies by step, so costs need watching in the first month.",
+      "implementationNote": "Map the normal path first, then add an error route that emails a person. Check credit use after the first hundred runs."
+    }
+  ],
+  "evidence": "Zapier, a direct competitor, credits Make with integrations for over 3,000 apps in its own comparison; Make states that more than 500,000 teams use it.",
+  "sources": [
+    "https://www.make.com/product",
+    "https://zapier.com/blog/make-com-pricing/",
+    "https://zapier.com/blog/n8n-vs-make/",
+    "https://www.withorb.com/pricing-atlas/make"
+  ],
+  "checkedAt": "2026-12-19"
+}

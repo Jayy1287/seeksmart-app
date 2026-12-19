@@ -1,0 +1,70 @@
+{
+  "slug": "onesoil",
+  "name": "OneSoil",
+  "vendor": "OneSoil",
+  "websiteUrl": "https://onesoil.ai/en",
+  "slice": "agriculture",
+  "categorySlug": "agriculture-and-environment",
+  "shortDescription": "Satellite crop monitoring, field scouting and variable-rate maps for arable farms, on phone and browser.",
+  "longDescription": "OneSoil watches arable fields from satellite imagery and shows where the crop is growing unevenly, so a farmer knows which corner to walk first. Fields can be picked from boundaries it has already drawn. The phone app holds vegetation and moisture images, field weather and geotagged scouting notes. The browser version, OneSoil Pro, splits fields into productivity zones and turns them into seeding, fertiliser and spraying maps that can be sent to John Deere or exported for other machinery. It also sets up strip trials and soil sampling plans. Farmers, agronomists and input suppliers use it, mostly on broadacre crops.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously",
+      "professional-output"
+    ],
+    "why": "It keeps processed satellite images and drawn boundaries for your actual fields through the season and writes rate maps that a tractor terminal can load. An assistant has neither the image history nor the machine file.",
+    "assistantInstead": "Use ChatGPT or Claude if you only need general advice on crop stages, or help reading a soil report you already have."
+  },
+  "bestFor": "Arable farmers who want a low-cost first look at field variation and a route to variable-rate seeding or fertiliser.",
+  "notFor": "Vegetable plots, orchards or anyone who needs the pest or disease named. Satellite images show that a patch is weak, not why.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Phone app is free for the latest image per field, weather and notes. Paid tiers depend on region and area and are shown only in the app stores. Pro needs a quote. Checked 2026-12-19.",
+  "integrations": [
+    "John Deere Operations Center"
+  ],
+  "alternatives": [
+    "Taranis",
+    "Cropin"
+  ],
+  "useCases": [
+    {
+      "slug": "crop-monitoring",
+      "fitScore": 86,
+      "bestFor": "Checking many arable fields from a phone and choosing where to scout.",
+      "limitations": "Cloud hides fields for days at a time, and the free version keeps only the last clear image.",
+      "implementationNote": "Add your fields, then walk the two weakest patches to learn what the colours mean on your land."
+    },
+    {
+      "slug": "farm-automation",
+      "fitScore": 70,
+      "bestFor": "Making seeding and fertiliser rate maps for equipment you already own.",
+      "limitations": "It prepares maps only. You still need a spreader, drill or sprayer that can vary its rate.",
+      "implementationNote": "Try one field with an untreated check strip before changing rates across the farm."
+    }
+  ],
+  "evidence": "The vendor reports over 140,000 farmers a year and names growers in Denmark, Hungary and Kazakhstan. I found no independent yield trial, so test it with check strips.",
+  "sources": [
+    "https://onesoil.ai/en",
+    "https://onesoil.ai/en/platform",
+    "https://blog.onesoil.ai/en/onesoil-mob-app-is-moving-to-freemium",
+    "https://help.onesoil.ai/en/articles/14885036-mobile-monitoring-subscription"
+  ],
+  "checkedAt": "2026-12-19"
+}

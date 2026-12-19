@@ -1,0 +1,79 @@
+{
+  "slug": "housecall-pro",
+  "name": "Housecall Pro",
+  "vendor": "Housecall Pro",
+  "websiteUrl": "https://www.housecallpro.com",
+  "slice": "local-and-field-services",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Runs bookings, dispatch, payments and review requests for US home service firms, with AI call answering.",
+  "longDescription": "Housecall Pro manages a home service firm from first call to payment. Customers can book online, often straight from Google; the office assigns a technician and can follow vehicles by GPS; the customer receives a message when the technician is on the way. Estimates, price books, invoices and card payments sit in the same app. Its AI Team answers calls and chats, explains business figures in plain words and drafts marketing messages. It is aimed at heating, plumbing, electrical and cleaning companies in the United States, from one person to over a hundred staff.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "Its call agent checks the firm's real schedule and customer records before booking a job, and dispatch uses vehicle positions. An assistant has neither the phone line nor the diary.",
+    "assistantInstead": "If you need advice on pricing or a marketing email, the assistant you already have does that as well as its Coach and Marketing features."
+  },
+  "bestFor": "US heating, plumbing, electrical and cleaning firms that want vehicle tracking and online booking from Google.",
+  "notFor": "Firms outside the United States, or sole traders with only a few jobs a week.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "local-services",
+    "construction-and-engineering"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Prices, tax and licence guidance are written for US states."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 59,
+  "pricingNote": "Basic for one user $59 a month billed annually, $79 monthly. The CSR AI call agent is sold separately and its price was not shown. Checked 19 December 2026.",
+  "integrations": [
+    "QuickBooks",
+    "Google booking",
+    "Vehicle GPS"
+  ],
+  "alternatives": [
+    "Jobber",
+    "ServiceTitan",
+    "Workiz"
+  ],
+  "useCases": [
+    {
+      "slug": "job-quoting-and-dispatch",
+      "fitScore": 86,
+      "bestFor": "Dispatching technicians with GPS, price books and online booking.",
+      "limitations": "US focus, and many useful parts are paid extras on top of the plan.",
+      "implementationNote": "Set up the price book and service zones first, then open online booking for one service only."
+    },
+    {
+      "slug": "phone-answering",
+      "fitScore": 76,
+      "bestFor": "After-hours calls for trades, booked into the live schedule.",
+      "limitations": "Sold separately, and text answering was still marked as coming soon when checked.",
+      "implementationNote": "Tell it which jobs need a person, such as gas leaks, and forward only out-of-hours calls for the first month."
+    },
+    {
+      "slug": "local-reputation",
+      "fitScore": 68,
+      "bestFor": "Asking for a review as soon as a job is marked complete.",
+      "limitations": "Collects and shares reviews, but is not a full tool for managing listings across sites.",
+      "implementationNote": "Send the request within an hour of completion and have the owner reply to complaints in person."
+    }
+  ],
+  "evidence": "The vendor states 250,000 professionals and over 100 million completed jobs; outside evidence we could open was limited, so ask for a reference in your trade.",
+  "sources": [
+    "https://www.housecallpro.com/pricing/",
+    "https://www.housecallpro.com/features/ai-team/"
+  ],
+  "checkedAt": "2026-12-19"
+}

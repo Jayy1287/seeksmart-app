@@ -1,0 +1,168 @@
+{
+  "slice": "agriculture",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most on farms where it can see, hear or act: cameras that find weeds, sensors that notice a sick animal, and images that show which field to walk first. It does not replace an agronomist or vet, and most equipment pays only at commercial scale. Small farms have good phone tools for a first diagnosis and satellite checks, but few affordable machines.",
+  "useCases": [
+    {
+      "slug": "crop-monitoring",
+      "outcome": "Problems in the crop are found early enough to treat, and scouting time goes to the fields that need it.",
+      "painPoints": [
+        "Disease or pests are noticed only after they have spread",
+        "There are too many fields to walk each week",
+        "Sprays go on by the calendar because nobody knows the real pest level"
+      ],
+      "requiredInputs": [
+        "Field or block boundaries",
+        "Crop type and planting dates",
+        "Someone who can visit and confirm what is flagged"
+      ],
+      "successMetrics": [
+        "Days from first sign to treatment",
+        "Area scouted per hour",
+        "Yield or grade lost to pests and disease"
+      ],
+      "implementationSteps": [
+        "Choose the one loss that costs you most, such as moths, weeds or patchy growth",
+        "Start on a few fields with a free app or a paid trial",
+        "Walk the flagged spots and note whether the alert was right",
+        "Extend only if it changed a decision"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-8 weeks",
+      "asks": [
+        "My maize leaves have brown spots and I do not know what it is",
+        "I cannot get round all my fields every week",
+        "Something is eating my apples and I always find out too late",
+        "How do I know when to spray instead of just guessing",
+        "Part of my wheat looks yellow and I want to see how big the patch is",
+        "I need to know how big my oranges will be at picking time",
+        "Can I check my fields without driving out there"
+      ]
+    },
+    {
+      "slug": "livestock-monitoring",
+      "outcome": "Sick, lame or ready-to-breed animals are picked out sooner, so they are treated or served in time.",
+      "painPoints": [
+        "Illness is spotted when the animal is already off its feed",
+        "Staff cannot watch every cow, pig or fish pen",
+        "Heats and lameness are missed on busy days"
+      ],
+      "requiredInputs": [
+        "Animal identification and health records",
+        "Power and internet in the barn or at the pen",
+        "A vet-agreed routine for alerts"
+      ],
+      "successMetrics": [
+        "Days between first alert and treatment",
+        "Deaths and forced culls",
+        "Antibiotic treatments per 100 animals"
+      ],
+      "implementationSteps": [
+        "Pick the main problem: fever, feet, heat, coughing or lice",
+        "Ask the supplier to survey the barn, parlour or pen",
+        "Run it beside your normal checks for one season",
+        "Review false and missed alerts with your vet"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-3 months",
+      "asks": [
+        "I keep finding cows with mastitis when it is already bad",
+        "I miss cows on heat because I am on my own",
+        "My pigs start coughing and by the time I notice half the shed is ill",
+        "I am tired of moving electric fences every day",
+        "Which of my cows are going lame",
+        "How can I count sea lice without netting the salmon",
+        "I want to know if a cow is calving at night without getting up"
+      ]
+    },
+    {
+      "slug": "farm-automation",
+      "outcome": "Weeding, spraying and stock moving take fewer hours and less chemical, with results as good as before.",
+      "painPoints": [
+        "Hand weeding crews are costly or cannot be found",
+        "Whole fields are sprayed to kill a few weeds",
+        "Repeated field jobs take the farmer away from other work"
+      ],
+      "requiredInputs": [
+        "Crop, row spacing and area",
+        "Present labour and chemical cost per acre",
+        "A suitable tractor or sprayer and a trained operator"
+      ],
+      "successMetrics": [
+        "Labour and chemical cost per acre",
+        "Share of weeds left after a pass",
+        "Hours of work saved each week"
+      ],
+      "implementationSteps": [
+        "Work out what the job costs you now",
+        "Ask for a demonstration or hire a contractor who has the machine",
+        "Leave an untreated or normally treated strip to compare",
+        "Buy only if payback holds in a poor year"
+      ],
+      "effortLevel": "HIGH",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "One growing season",
+      "asks": [
+        "I cannot find anyone to hand weed my onions",
+        "I am spending a fortune on weed killer",
+        "Is there a machine that only sprays the weeds and not the whole field",
+        "I farm organically and weeds are beating me",
+        "How can I put less fertiliser where it is not needed",
+        "I need to move my cattle without going out twice a day",
+        "The weed killer is setting my crop back"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "farm-cut-weeding-and-herbicide-cost",
+      "name": "Cut the cost of weeding",
+      "description": "Treat or remove single weeds with camera-guided equipment, not a whole field at a time.",
+      "painPoint": "Labour for hand weeding is scarce and blanket spraying is expensive.",
+      "expectedBenefit": "Lower chemical or labour cost per acre, with less damage to the crop.",
+      "startingPoint": "Hire a contractor with a spot sprayer or laser weeder for one field and compare it with your normal programme.",
+      "effortLevel": "HIGH",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "One growing season",
+      "successMetrics": [
+        "Weeding cost per acre",
+        "Herbicide used per acre",
+        "Weeds left after treatment"
+      ],
+      "businessFunction": "production-and-field",
+      "industries": [
+        "agriculture-and-food"
+      ],
+      "useCases": [
+        "farm-automation",
+        "crop-monitoring"
+      ]
+    },
+    {
+      "slug": "farm-catch-sick-animals-earlier",
+      "name": "Catch sick animals earlier",
+      "description": "Use sensors, cameras or microphones to point staff to the animals that need checking today.",
+      "painPoint": "Illness is often seen only when an animal is visibly unwell and has already lost production.",
+      "expectedBenefit": "Earlier treatment, fewer losses and better use of staff time.",
+      "startingPoint": "Choose the most costly health problem with your vet and trial one monitoring system in one group.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-3 months",
+      "successMetrics": [
+        "Days from alert to treatment",
+        "Deaths and forced culls",
+        "Share of alerts confirmed"
+      ],
+      "businessFunction": "production-and-field",
+      "industries": [
+        "agriculture-and-food"
+      ],
+      "useCases": [
+        "livestock-monitoring"
+      ]
+    }
+  ],
+  "gaps": "I did not find a poultry house monitor, a shrimp or pond-fish tool, or a picking robot with enough proof to list. Low-cost weeding machines for smallholders in India and Africa, sheep and goat monitoring, and independent yield trials of satellite apps were also thin. Trapview deserves a manual check for European orchards."
+}

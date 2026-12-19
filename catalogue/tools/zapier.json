@@ -1,0 +1,74 @@
+{
+  "slug": "zapier",
+  "name": "Zapier",
+  "vendor": "Zapier",
+  "websiteUrl": "https://zapier.com",
+  "slice": "workflow-automation",
+  "categorySlug": "automation",
+  "shortDescription": "Connects more than 10,000 web apps so that an event in one sets off work in the others, day and night.",
+  "longDescription": "Zapier watches the apps a business already uses and runs a set of steps when something happens: a form is filled in, an invoice arrives, a deal is marked won. You build each automation, called a Zap, by describing it or by choosing steps from menus. Steps can call an AI model to sort, summarise or draft before passing data on. The same connections can be lent to ChatGPT or Claude through Zapier MCP. The output is a logged run in the connected apps, such as a new CRM record, a message or a spreadsheet row. It is mostly used by office teams without developers.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It holds signed-in connections to over 10,000 apps and runs your steps each time the trigger fires, with a history of every run. An assistant chat does the job once, while you are there.",
+    "assistantInstead": "If you need the task done once, or only between two apps your assistant already connects to, ask ChatGPT or Claude directly."
+  },
+  "bestFor": "Small teams without a developer who want common cloud apps to pass work to each other.",
+  "notFor": "High-volume jobs where paying per task adds up, or old desktop software with no web connection.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 19.99,
+  "pricingNote": "Free for 100 tasks a month with two-step Zaps. Professional from $19.99 a month billed annually for 750 tasks; Team from $69. Checked 19 December 2026.",
+  "integrations": [
+    "Google Sheets",
+    "Slack",
+    "HubSpot",
+    "Salesforce",
+    "Notion",
+    "Microsoft Outlook",
+    "Webhooks"
+  ],
+  "alternatives": [
+    "Make",
+    "n8n",
+    "Microsoft Power Automate"
+  ],
+  "useCases": [
+    {
+      "slug": "workflow-automation",
+      "fitScore": 92,
+      "bestFor": "Passing leads, forms, orders and messages between everyday cloud apps without writing code.",
+      "limitations": "Every action counts as a task, so long workflows at high volume become costly compared with Make or self-hosted n8n.",
+      "implementationNote": "Start with one handoff you do daily, run it beside the manual process for a week, and set an alert for failed runs."
+    },
+    {
+      "slug": "crm-update-automation",
+      "fitScore": 76,
+      "bestFor": "Creating and updating CRM records from forms, calls and inboxes.",
+      "limitations": "It moves the data you map; it does not judge whether a record is right or merge duplicates well.",
+      "implementationNote": "Agree which app owns each field first, and add a lookup step so existing contacts are updated and not duplicated."
+    }
+  ],
+  "evidence": "Zapier publishes a named customer story of a dealer group running 109 Zaps into Salesforce across 74 locations and returning 2,394 hours to its CRM team in 2025.",
+  "sources": [
+    "https://zapier.com/pricing",
+    "https://zapier.com/customer-stories",
+    "https://zapier.com/blog/zapier-ai-guide/"
+  ],
+  "checkedAt": "2026-12-19"
+}

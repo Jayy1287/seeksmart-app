@@ -1,0 +1,136 @@
+{
+  "slice": "clinical-documentation",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most by listening to a visit and preparing a draft note, and randomised trials now show modest relief from paperwork and exhaustion. It helps less reliably with clinical answers: specialist tools offer licensed sources, traceable citations or certification, but studies disagree on whether they answer better than general assistants. Neither kind removes the clinician's duty to check, and omissions are the commonest serious error.",
+  "useCases": [
+    {
+      "slug": "clinical-documentation",
+      "outcome": "A reviewed, complete note is in the patient record soon after the visit, with less typing during it and less paperwork at home.",
+      "painPoints": [
+        "Clinicians type while the patient is talking",
+        "Notes pile up and are finished in the evening",
+        "Details are forgotten or left out when notes are written late"
+      ],
+      "requiredInputs": [
+        "Patient agreement to recording, following local rules",
+        "A phone, computer or microphone in the room",
+        "Your preferred note templates and access to the record system"
+      ],
+      "successMetrics": [
+        "Minutes spent on each note",
+        "Notes finished on the day of the visit",
+        "Corrections needed per draft, especially omissions"
+      ],
+      "implementationSteps": [
+        "Confirm consent wording, data agreement and device status with your governance lead",
+        "Pilot with a few clinicians on routine visits",
+        "Compare drafts with the conversation and log errors",
+        "Connect the record system and extend only if time and quality hold up"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "I spend every evening finishing my patient notes",
+        "I stare at the computer instead of looking at my patient",
+        "Can something listen to the appointment and write it up for me?",
+        "My patients speak Hindi but I have to write the notes in English",
+        "I'm a therapist and I'm weeks behind on session notes",
+        "Our nurses stay late after the shift just to finish charting",
+        "I need something to write the referral letter after I've seen someone",
+        "I can't type fast enough to keep up with the clinic"
+      ]
+    },
+    {
+      "slug": "clinical-decision-support",
+      "outcome": "A clinician finds a cited, checkable answer during the visit and knows which source it came from.",
+      "painPoints": [
+        "Searching guidelines takes longer than the appointment allows",
+        "Public chatbots may give confident answers without a reliable source",
+        "Guidance differs between countries and changes often"
+      ],
+      "requiredInputs": [
+        "A clear clinical question without needless patient details",
+        "Proof of professional status where the tool asks for it",
+        "Knowledge of the local guideline or formulary that applies"
+      ],
+      "successMetrics": [
+        "Time to find a verified answer",
+        "Share of answers where the cited source supports the statement",
+        "Unneeded referrals or calls for advice avoided"
+      ],
+      "implementationSteps": [
+        "Choose tools approved for your country and role",
+        "Test them on questions with known answers",
+        "Agree that the source is opened before treatment changes",
+        "Review errors and omissions every quarter"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I need to check the right dose quickly while the patient is sitting here",
+        "Where can I look up the latest treatment advice without reading ten papers?",
+        "I've got a rash here I don't recognise and the skin specialist is hours away",
+        "I'm a junior doctor on nights with nobody to ask",
+        "I don't trust ordinary chatbots with medical questions",
+        "What else could be causing these symptoms?",
+        "Is there a free way to read what the big medical journals say?",
+        "Our hospital says we can only use something officially approved"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "cut-after-hours-clinical-notes",
+      "name": "Cut after-hours clinical notes",
+      "description": "Record consultations with the patient's agreement and let a medical scribe prepare the draft, so the clinician edits a note instead of writing it from memory.",
+      "painPoint": "Clinicians finish records in the evening, after their paid hours and when details have faded.",
+      "expectedBenefit": "Shorter time per note, more notes closed the same day and more attention for the patient. Trial results suggest modest savings, so measure your own.",
+      "startingPoint": "Ask two or three willing clinicians to use a free or trial scribe on routine visits for two weeks.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 weeks",
+      "successMetrics": [
+        "Minutes per note",
+        "Share of notes closed on the same day",
+        "Omissions found in a weekly sample"
+      ],
+      "businessFunction": "clinical-care",
+      "industries": [
+        "healthcare-operations",
+        "dental-and-veterinary"
+      ],
+      "useCases": [
+        "clinical-documentation",
+        "dictation"
+      ]
+    },
+    {
+      "slug": "give-clinicians-approved-answer-source",
+      "name": "Give clinicians an approved place to ask",
+      "description": "Choose one or two clinical answer tools with traceable sources and tell staff when to use them, so they do not rely on whatever chatbot is on their phone.",
+      "painPoint": "Staff have urgent clinical questions and no agreed, quick and checkable place to ask them.",
+      "expectedBenefit": "Faster answers with a visible source, and clearer responsibility for how AI is used in care.",
+      "startingPoint": "Check whether your hospital's existing reference subscription already includes an AI search, then test it on 20 known questions.",
+      "effortLevel": "LOW",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-4 weeks",
+      "successMetrics": [
+        "Time to a verified answer",
+        "Share of citations that support the answer",
+        "Staff using the approved tool"
+      ],
+      "businessFunction": "clinical-care",
+      "industries": [
+        "healthcare-operations",
+        "education-and-training"
+      ],
+      "useCases": [
+        "clinical-decision-support",
+        "internal-knowledge-search"
+      ]
+    }
+  ],
+  "gaps": "I did not find a widely available Arabic scribe with strong independent evidence, an African-built scribe, or good evidence for scribes in care homes and home visits. Qure.ai's Aira, a Class IIb product for primary care in emerging economies, deserves a later look, but only a press release was found. Hospital early-warning tools such as Bayesian Health's sepsis alert monitor patients and do not give cited answers, so they belong in another slice."
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "wyllo",
+  "name": "Wyllo",
+  "vendor": "Wyllo, LLC",
+  "websiteUrl": "https://wyllo.ai",
+  "slice": "ecommerce-operations",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Screens online orders, returns and claims for fraud and abuse; formerly NoFraud, now joined with Yofi.",
+  "longDescription": "Wyllo is the new name, since March 2026, for NoFraud combined with the returns-abuse firm Yofi. It scores each order for stolen-card risk, with human review and a chargeback guarantee on higher plans. After the sale it looks for false refund claims, fake return tracking, resellers and bots, and shows a risk score to support staff inside their help desk. That lets a shop approve good customers quickly and question the few who abuse its policies. Online retailers use it, particularly in clothing, beauty and home goods.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It compares each buyer with behaviour seen across many merchants and scores the order as it arrives. An assistant has no such network, so it cannot recognise a repeat abuser.",
+    "assistantInstead": "To write a fairer returns policy or review a list of suspicious orders, an assistant and a spreadsheet are enough."
+  },
+  "bestFor": "Online retailers losing money to false refund claims as well as stolen cards.",
+  "notFor": "Very small shops whose payment provider's own fraud checks already keep losses low.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Public customer examples are mostly US brands, so test approval rates for other countries."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "The Shopify listing offers free screening of up to 100 orders a month after a 14-day trial. Manual review and guarantee plans need a quote. Checked 19 December 2026.",
+  "integrations": [
+    "Shopify",
+    "BigCommerce",
+    "Gorgias",
+    "Kustomer",
+    "Salesforce Service Cloud"
+  ],
+  "alternatives": [
+    "Signifyd",
+    "Riskified",
+    "Chargeflow"
+  ],
+  "useCases": [
+    {
+      "slug": "returns-and-order-fraud",
+      "fitScore": 87,
+      "bestFor": "Seeing payment fraud and refund abuse in one risk score.",
+      "limitations": "A recent merger and rename means some features are new; guarantee pricing is not public.",
+      "implementationNote": "Run it in watch-only mode for a month and compare its flags with refunds you later regretted."
+    }
+  ],
+  "evidence": "The Shopify App Store shows 4.7 from 166 reviews since 2016; Everlane is a named customer, reported as blocking $30,000 a month in return fraud.",
+  "sources": [
+    "https://wyllo.ai/",
+    "https://wyllo.ai/pricing",
+    "https://apps.shopify.com/nofraud-chargeback-prevention-and-protection",
+    "https://www.einpresswire.com/article/900283067/nofraud-rebrands-as-wyllo-introducing-a-cx-first-approach-to-ecommerce-risk-intelligence"
+  ],
+  "checkedAt": "2026-12-19"
+}

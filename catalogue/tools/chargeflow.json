@@ -1,0 +1,68 @@
+{
+  "slug": "chargeflow",
+  "name": "Chargeflow",
+  "vendor": "Chargeflow",
+  "websiteUrl": "https://www.chargeflow.io",
+  "slice": "ecommerce-operations",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Fights card chargebacks for online shops: gathers evidence, files the dispute and charges only when you win.",
+  "longDescription": "When a customer disputes a card payment, the shop has days to send the bank a convincing file. Chargeflow connects to the store, payment provider, delivery and support tools, gathers the proof, writes the response for that reason code and submits it. It can also warn of a dispute early, so the shop can refund before it counts against its rate, and screen orders for repeat offenders seen at other merchants. A dashboard shows disputes, wins and losses. It suits online shops and subscription firms that receive regular disputes and have nobody to answer them.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It receives disputes as they open, pulls order and delivery proof from connected systems, and files before the deadline. Its repeat-offender data from 20,000 merchants is not available to an assistant.",
+    "assistantInstead": "If you get a dispute every few months, ask an assistant to help write the reply and submit it yourself."
+  },
+  "bestFor": "Online shops with weekly chargebacks on Shopify, Stripe or PayPal and no disputes team.",
+  "notFor": "Shops with rare disputes, or those whose real problem is slow delivery or unclear billing.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "saas-teams"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No monthly fee for recovery: 25 per cent of each chargeback won. Early alerts $29 each. Order screening is free until 31 December 2026, then $0.10 a scan. Checked 19 December 2026.",
+  "integrations": [
+    "Shopify",
+    "Stripe",
+    "PayPal",
+    "Zapier"
+  ],
+  "alternatives": [
+    "Wyllo",
+    "Justt",
+    "Disputifier"
+  ],
+  "useCases": [
+    {
+      "slug": "returns-and-order-fraud",
+      "fitScore": 85,
+      "bestFor": "Recovering disputed payments without staff time.",
+      "limitations": "It acts mostly after the sale; taking a quarter of wins is dear for shops with high-value orders.",
+      "implementationNote": "Connect the payment account first, check its first ten responses for accuracy, then decide whether alerts are worth the fee."
+    }
+  ],
+  "evidence": "The Shopify App Store shows 4.4 from 435 reviews, 90 per cent of them five-star, since 2021; named customers include HexClad, Fanatics and The Beard Club.",
+  "sources": [
+    "https://www.chargeflow.io/",
+    "https://www.chargeflow.io/pricing",
+    "https://www.chargeflow.io/case-studies",
+    "https://apps.shopify.com/chargeflow"
+  ],
+  "checkedAt": "2026-12-19"
+}

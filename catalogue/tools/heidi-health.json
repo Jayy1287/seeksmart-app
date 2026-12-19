@@ -1,0 +1,69 @@
+{
+  "slug": "heidi-health",
+  "name": "Heidi",
+  "vendor": "Heidi Health",
+  "websiteUrl": "https://www.heidihealth.com/",
+  "slice": "clinical-documentation",
+  "categorySlug": "healthcare",
+  "shortDescription": "Records a consultation and drafts the note, letters and tasks, with a free plan that includes unlimited transcription.",
+  "longDescription": "Heidi listens to a visit through a phone, computer or its own clip-on microphone, then drafts a note in the template the clinician has chosen. From the same recording it can prepare letters and follow-up tasks, and a separate Evidence section answers clinical questions with citations. A clinician can start alone on the free plan, while practices and hospitals pay for shared templates, administration and record-system links. It is used by GPs, hospital teams and allied health staff, with its deepest footing in Australia and the UK. The clinician must check and correct every note before it is filed.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems"
+    ],
+    "why": "It captures a live consultation on a phone, desktop or wearable microphone and keeps patient sessions, templates and tasks together, under health-data controls that a general chat account does not carry.",
+    "assistantInstead": "If you already have your own anonymised jottings and only want them tidied into a letter, ChatGPT or Claude is enough."
+  },
+  "bestFor": "A single clinician or small practice, especially in Australia, New Zealand or the UK, who wants to try a scribe without a contract.",
+  "notFor": "UK or EU buyers who insist on independently assessed Class IIa software: the company described its UK registration as Class I.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free plan with unlimited transcription and limited advanced templates. Clinician has a 14-day trial; Practice and Enterprise are by enquiry. The pages opened showed no paid amounts. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Tandem Health",
+    "Lyrebird Health",
+    "Accurx Scribe"
+  ],
+  "useCases": [
+    {
+      "slug": "clinical-documentation",
+      "fitScore": 91,
+      "bestFor": "Starting alone for free, then extending to a practice or hospital",
+      "limitations": "Record-system integration is a paid add-on, and paid prices were not visible without enquiry",
+      "implementationNote": "Trial it on routine visits with patient agreement, and compare each draft with your own note before filing"
+    },
+    {
+      "slug": "clinical-decision-support",
+      "fitScore": 70,
+      "bestFor": "A quick cited answer inside the same app as the note",
+      "limitations": "Evidence is a companion feature; premium sources need a paid plan",
+      "implementationNote": "Open the cited source before acting, and check that it matches local guidance"
+    }
+  ],
+  "evidence": "NHS organisations in the Midlands chose Heidi after a competitive process for a framework covering about 70,000 clinicians in 15 trusts.",
+  "sources": [
+    "https://www.heidihealth.com/pricing",
+    "https://www.heidihealth.com/blog/uk-clinicians-using-heidi-satisfy-nhs-guidance",
+    "https://www.dgft.nhs.uk/newspost/nhs-launches-largest-ever-procurement-of-ai-clinical-documentation-covering-70000-midlands-clinicians/",
+    "https://www.iatrox.com/blog/heidi-class-iia-certification-nhs-buyers"
+  ],
+  "checkedAt": "2026-12-19"
+}
