@@ -1,0 +1,67 @@
+{
+  "slug": "runna",
+  "name": "Runna",
+  "vendor": "Strava",
+  "websiteUrl": "https://www.runna.com",
+  "slice": "fitness-and-nutrition",
+  "categorySlug": "personal-life",
+  "shortDescription": "Builds a running plan from your race, history and free days, sends sessions to your watch and adjusts paces.",
+  "longDescription": "Runna sets up a running plan for anything from a first 5k to an ultramarathon. You enter your recent running, the days you can train and your race date, and it lays out easy runs, intervals, long runs and optional strength work. Sessions go to your watch, which guides the pace, and the plan shifts as your results come in. The plans are designed by human coaches and tailored by software. Strava now owns it. Some physiotherapists and coaches say its pace and mileage can be too much for newer runners, so start with the gentler settings and see a professional about any pain that lasts.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It sends each session to your watch, reads what you actually ran and updates paces over months of training, which a one-off written plan cannot do.",
+    "assistantInstead": "If you only want a simple couch-to-5k schedule on paper, an assistant or a free public plan will do."
+  },
+  "bestFor": "Runners with a race date who already run regularly and want structure without paying a personal coach",
+  "notFor": "New or injury-prone runners who tend to obey an app over their own body, and people who want a person to talk to",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "fitness-and-wellbeing",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 19.99,
+  "pricingNote": "$19.99 month to month or $119.99 a year, with a one-week free trial. Strava also sells a joint subscription. Checked 20 December 2026.",
+  "integrations": [
+    "Garmin",
+    "Apple Watch",
+    "COROS",
+    "Fitbit",
+    "Strava"
+  ],
+  "alternatives": [
+    "Athletica",
+    "Garmin Coach",
+    "Nike Run Club"
+  ],
+  "useCases": [
+    {
+      "slug": "training-plans",
+      "fitScore": 86,
+      "bestFor": "Race plans from 5k to ultramarathon, guided on your watch",
+      "limitations": "Critics say its paces and weekly increases can be too hard for some runners",
+      "implementationNote": "Enter your true recent mileage, choose the easier difficulty and cut a session if soreness lasts more than two days"
+    }
+  ],
+  "evidence": "Loughborough University announced in August 2026 that it will review how the plans build pace, distance and recovery; a certified strength coach also tested it for six weeks.",
+  "sources": [
+    "https://www.runna.com/pricing",
+    "https://www.runna.com/",
+    "https://lboro.ac.uk/news-events/news/2026/august/loughborough-and-runna-partner/",
+    "https://www.aol.com/articles/inside-controversy-surrounding-strava-run-162700562.html",
+    "https://www.techradar.com/health-fitness/are-ai-training-apps-like-runna-putting-you-at-risk-of-injury-i-asked-a-real-life-running-coach"
+  ],
+  "checkedAt": "2026-12-20"
+}

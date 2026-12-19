@@ -1,0 +1,64 @@
+{
+  "slug": "sportsbox-ai",
+  "name": "Sportsbox AI",
+  "vendor": "Sportsbox.ai",
+  "websiteUrl": "https://www.sportsbox.ai",
+  "slice": "fitness-and-nutrition",
+  "categorySlug": "personal-life",
+  "shortDescription": "Turns one slow-motion phone video of a golf swing into a 3D model with turn, sway and tilt measurements.",
+  "longDescription": "Sportsbox AI measures a golf swing without sensors or a studio. You film the swing in slow motion on a phone, and it builds a 3D figure that can be viewed from any side, with figures for turn, sway, side bend and lift at each stage. Those are set beside ranges taken from elite golfers, and it suggests drills and checks whether the next swings moved the right way. Golfers use it between lessons, and coaches have their own plans for working with pupils. It measures the body, not ball flight, so it does not replace a launch monitor, and a coach should confirm which fault matters most.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "It rebuilds the swing in 3D from a single phone video and gives repeatable body measurements, where a general assistant can only comment loosely on still pictures.",
+    "assistantInstead": "For rules, course strategy or a warm-up routine before a round, a general assistant is enough."
+  },
+  "bestFor": "Golfers who practise often between lessons, and golf coaches who want body measurements without a motion studio",
+  "notFor": "Complete beginners without a coach, or golfers who mainly need ball speed and distance data",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "fitness-and-wellbeing",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 15.99,
+  "pricingNote": "Free plan covers five swings a month. 3D Player is $15.99 a month in the US App Store, or $109.99 a year ($9.17 a month); Player Plus is $399.99 a year. Coach plans cost more. Checked 20 December 2026.",
+  "integrations": [
+    "iOS",
+    "Web portal"
+  ],
+  "alternatives": [
+    "Onform",
+    "GolfFix",
+    "HackMotion"
+  ],
+  "useCases": [
+    {
+      "slug": "training-plans",
+      "fitScore": 84,
+      "bestFor": "Measuring and correcting golf body movement from phone video",
+      "limitations": "Golf only here, and we found no independent accuracy study",
+      "implementationNote": "Film from the same spot each time and work on one measurement for two weeks"
+    }
+  ],
+  "evidence": "A GOLF.com writer used it after every practice for months and described two swing faults it found; a group led by Bryson DeChambeau bought the company.",
+  "sources": [
+    "https://www.sportsbox.ai/",
+    "https://www.sportsbox.ai/pricing",
+    "https://golf.com/instruction/sportsbox-ai-exposed-flaws-golf-swing-play-smart/",
+    "https://apps.apple.com/us/app/sportsbox-3d-golf/id1578921026"
+  ],
+  "checkedAt": "2026-12-20"
+}

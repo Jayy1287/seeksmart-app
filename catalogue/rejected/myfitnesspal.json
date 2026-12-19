@@ -1,0 +1,8 @@
+{
+  "slug": "myfitnesspal",
+  "name": "MyFitnessPal",
+  "websiteUrl": "https://www.myfitnesspal.com",
+  "slice": "fitness-and-nutrition",
+  "reason": "Largest food diary, but many entries are added by users. A 2025 study found poor validity for energy, carbohydrate and protein, and a 2026 NIH test found its photo estimates about a third too low. Cronometer and MacroFactor are safer picks.",
+  "checkedAt": "2026-12-20"
+}

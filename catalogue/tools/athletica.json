@@ -1,0 +1,67 @@
+{
+  "slug": "athletica",
+  "name": "Athletica",
+  "vendor": "Athletica",
+  "websiteUrl": "https://athletica.ai",
+  "slice": "fitness-and-nutrition",
+  "categorySlug": "personal-life",
+  "shortDescription": "Plans swim, bike, run, row and Hyrox training together and reworks the week when you miss a session.",
+  "longDescription": "Athletica plans training for people doing more than one endurance sport. You choose an event and the days you have, connect your watch or Strava, and it builds a season of sessions from templates written by sports scientists, including physiologist Paul Laursen. As your data arrives it recalculates load, moves missed sessions and offers swaps when time is short. You can ask its chat coach why a session is there. Triathletes, cyclists, runners, rowers and Hyrox entrants use it alone or alongside a human coach. People with a heart condition, long illness or injury should get medical advice before starting.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It keeps one running account of training load across several sports from your device data and reshuffles the calendar itself, which is hard to manage in separate chats.",
+    "assistantInstead": "If you train for one short event with a simple weekly pattern, a free plan or an assistant is enough."
+  },
+  "bestFor": "Triathletes, duathletes and Hyrox entrants who train with a watch and have an unpredictable working week",
+  "notFor": "People new to exercise, gym lifters, and anyone who wants a polished app with a large community",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "fitness-and-wellbeing",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 19.9,
+  "pricingNote": "$19.90 month to month, $99 for six months or $189 a year, all with every feature. Two-week trial with no card needed. Checked 20 December 2026.",
+  "integrations": [
+    "Garmin",
+    "Strava",
+    "COROS",
+    "Wahoo"
+  ],
+  "alternatives": [
+    "Humango",
+    "TriDot",
+    "TrainerRoad"
+  ],
+  "useCases": [
+    {
+      "slug": "training-plans",
+      "fitScore": 82,
+      "bestFor": "Balancing swim, bike and run load in one changing plan",
+      "limitations": "Small user base, and few independent tests of its results",
+      "implementationNote": "Connect at least three months of past training, then use the two-week trial in a normal busy fortnight"
+    }
+  ],
+  "evidence": "Triathlete magazine profiled it and reported a partnership with the professional cycling team VF Group Bardiani-CSF Faizanè; this is coverage, not a test of results.",
+  "sources": [
+    "https://athletica.ai/",
+    "https://athletica.ai/pricing",
+    "https://www.triathlete.com/training/ai-triathlon-training-for-strength-training-nutrition-and-more/",
+    "https://apps.apple.com/us/app/athletica-ai-training-plans/id6737747559"
+  ],
+  "checkedAt": "2026-12-20"
+}

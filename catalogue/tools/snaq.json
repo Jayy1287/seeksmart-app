@@ -1,0 +1,75 @@
+{
+  "slug": "snaq",
+  "name": "SNAQ",
+  "vendor": "SNAQ",
+  "websiteUrl": "https://www.snaq.ai",
+  "slice": "fitness-and-nutrition",
+  "categorySlug": "personal-life",
+  "shortDescription": "Estimates the carbohydrate in a photographed meal and lays it over your glucose curve, for people with diabetes.",
+  "longDescription": "SNAQ is a food diary made for people who live with diabetes. You photograph a meal, and it names the foods and estimates carbohydrate, protein, fat, fibre and calories; newer iPhone Pro models also use their depth sensor to judge portion size. If you wear a glucose sensor, each meal appears on your glucose curve, so you can see which foods push you up. You can share reports with your care team. It is not designed to calculate insulin doses, and its makers say so. Check every estimate before acting on it, and agree any change to insulin, medicine or diet with your diabetes team.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input",
+      "acts-in-systems"
+    ],
+    "why": "It links portion estimates from photos to readings from your glucose sensor, and its effect on glucose control has been tested in a randomised trial.",
+    "assistantInstead": "To look up the carbohydrate in a packaged food or learn how carb counting works, an assistant or the label is enough."
+  },
+  "bestFor": "Adults with diabetes who count carbohydrate, above all those wearing a Dexcom or FreeStyle Libre sensor",
+  "notFor": "Working out insulin doses, people who want a general weight-loss diary, and anyone without a care team to check with",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Which glucose sensors connect varies by country."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 7.99,
+  "pricingNote": "The US App Store lists monthly premium at $7.99, three months from $23.99 and longer memberships from $47.99, after a 7-day trial. Prices vary by country. Checked 20 December 2026.",
+  "integrations": [
+    "Dexcom",
+    "FreeStyle Libre",
+    "Eversense",
+    "Ascensia Contour",
+    "Apple Health",
+    "Health Connect"
+  ],
+  "alternatives": [
+    "Cronometer",
+    "GoCoCo"
+  ],
+  "useCases": [
+    {
+      "slug": "nutrition-tracking",
+      "fitScore": 88,
+      "bestFor": "Carbohydrate estimates from a photo, shown beside glucose readings",
+      "limitations": "Estimates can be wrong, and the trial benefit faded once people stopped using it",
+      "implementationNote": "Compare its estimate with weighed portions for your ten usual meals before you rely on it"
+    },
+    {
+      "slug": "sleep-and-chronic-conditions",
+      "fitScore": 80,
+      "bestFor": "Day-to-day meal management for adults with diabetes",
+      "limitations": "Covers food and glucose patterns only, never dosing or treatment",
+      "implementationNote": "Bring a report to your next diabetes appointment and agree how you will use it"
+    }
+  ],
+  "evidence": "A 2025 randomised trial of 44 adults with type 1 diabetes in Bern found 6.6 points more time in target range after three weeks; the maker had no part in running it.",
+  "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/41127566/",
+    "https://www.snaq.ai/how-it-works",
+    "https://www.snaq.ai/research",
+    "https://apps.apple.com/us/app/snaq-diabetes-food-tracker/id1465916014"
+  ],
+  "checkedAt": "2026-12-20"
+}

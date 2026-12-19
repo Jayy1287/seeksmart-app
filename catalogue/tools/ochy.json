@@ -1,0 +1,66 @@
+{
+  "slug": "ochy",
+  "name": "Ochy",
+  "vendor": "Ochy",
+  "websiteUrl": "https://www.ochy.io",
+  "slice": "fitness-and-nutrition",
+  "categorySlug": "personal-life",
+  "shortDescription": "Analyses running form from a 10-second phone video and suggests exercises for the weakest part.",
+  "longDescription": "Ochy checks how you run. Someone films you for about ten seconds from the side or from behind, outdoors or on a treadmill, and in about a minute it marks your joint angles, foot landing, cadence, ground contact time and overstriding. Each part of the body is compared with a target range, and it points to one area to work on with matching exercises. Runners use the app, while shops, physiotherapists and coaches use a business version. The science on an ideal running form is not settled, so treat the score as a prompt. Anyone running with pain should see a physiotherapist.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "It has its own body-tracking model for running video, so it returns measured angles and timings from a clip rather than a general opinion on how you look.",
+    "assistantInstead": "If you want general tips on cadence, shoes or warm-ups, an assistant is enough."
+  },
+  "bestFor": "Runners curious about their form, and running shops or physiotherapists who want a quick check without a lab",
+  "notFor": "Diagnosing an injury, or runners who already get hands-on gait analysis from a clinician",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "fitness-and-wellbeing",
+    "individuals-and-households",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 19.99,
+  "pricingNote": "Free to download. The US App Store lists a Runner plan at $19.99 a month or $119.99 a year, plus packs of analyses; business prices need a quote. Checked 20 December 2026.",
+  "integrations": [
+    "iOS",
+    "API"
+  ],
+  "alternatives": [
+    "Onform",
+    "VueMotion",
+    "MotionMetrix"
+  ],
+  "useCases": [
+    {
+      "slug": "training-plans",
+      "fitScore": 76,
+      "bestFor": "Spotting overstriding, posture and foot landing from a phone video",
+      "limitations": "No independent accuracy study found, and changing form too fast can cause injury",
+      "implementationNote": "Film on flat ground with the camera level, then change one thing at a time over several weeks"
+    }
+  ],
+  "evidence": "Vendor sources only: Ochy reports that Runners Need uses it in more than 66 UK shops; we found no independent test of its accuracy.",
+  "sources": [
+    "https://www.ochy.io/",
+    "https://www.ochy.io/science",
+    "https://www.ochy.io/blog/runners-need-and-ochy-partner-to-bring-ai-powered-gait-analysis-to-stores-across-the-uk",
+    "https://apps.apple.com/us/app/running-gait-analysis-ochy/id1531481638"
+  ],
+  "checkedAt": "2026-12-20"
+}

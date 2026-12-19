@@ -1,0 +1,8 @@
+{
+  "slug": "snapcalorie",
+  "name": "SnapCalorie",
+  "websiteUrl": "https://www.snapcalorie.com",
+  "slice": "fitness-and-nutrition",
+  "reason": "Claims twice the accuracy of nutritionists, but we found no independent test of the current app, and a photo calorie guess alone is close to what a general assistant offers.",
+  "checkedAt": "2026-12-20"
+}

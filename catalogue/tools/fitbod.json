@@ -1,0 +1,62 @@
+{
+  "slug": "fitbod",
+  "name": "Fitbod",
+  "vendor": "Fitbod",
+  "websiteUrl": "https://fitbod.me",
+  "slice": "fitness-and-nutrition",
+  "categorySlug": "personal-life",
+  "shortDescription": "Builds each gym session from what you lifted last time, which muscles are tired and the kit you have.",
+  "longDescription": "Fitbod is a phone app for people lifting weights without a coach. You tell it your goal, experience and available equipment, and it sets the exercises, sets, repetitions and weights for the day. After you log what you managed, it adjusts the next session and spreads the work across muscles that have recovered. Short demonstrations show each movement, but it does not watch you through the camera. It suits home gyms, hotel gyms and busy commercial gyms where you need a swap quickly. People with an injury or health condition should have a physiotherapist or doctor check the exercises.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It tracks every set you log and the recovery of each muscle group, then sets the next session's loads using patterns from a very large base of logged workouts.",
+    "assistantInstead": "If you are happy to follow one fixed three-day programme and note weights yourself, an assistant can write it."
+  },
+  "bestFor": "Beginners and intermediate lifters who want to walk into any gym and be told what to do next",
+  "notFor": "Runners and cyclists, people who need their technique corrected, and advanced lifters with a coach",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "fitness-and-wellbeing",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 15.99,
+  "pricingNote": "$15.99 a month or $95.99 a year as reported by Garage Gym Reviews in September 2026; the App Store lists the same among several older prices. Free trial only. The vendor's site could not be read. Checked 20 December 2026.",
+  "integrations": [
+    "Apple Watch"
+  ],
+  "alternatives": [
+    "JuggernautAI",
+    "MacroFactor Workouts",
+    "Planfit"
+  ],
+  "useCases": [
+    {
+      "slug": "training-plans",
+      "fitScore": 85,
+      "bestFor": "Gym sessions that adapt to your lifts, recovery and equipment",
+      "limitations": "No technique checking, and little for cardio; some Android users report glitches",
+      "implementationNote": "Log real weights for the first two weeks, since the suggestions are only as good as the record"
+    }
+  ],
+  "evidence": "Garage Gym Reviews' certified testers, including an Olympic weightlifter, tested and recommended it in 2026. The vendor's own site could not be read.",
+  "sources": [
+    "https://www.garagegymreviews.com/fitbod-review",
+    "https://apps.apple.com/us/app/fitbod-workout-gym-planner/id1041517543",
+    "https://pubmed.ncbi.nlm.nih.gov/42638731/"
+  ],
+  "checkedAt": "2026-12-20"
+}

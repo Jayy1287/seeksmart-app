@@ -1,0 +1,64 @@
+{
+  "slug": "trainerroad",
+  "name": "TrainerRoad",
+  "vendor": "TrainerRoad",
+  "websiteUrl": "https://www.trainerroad.com",
+  "slice": "fitness-and-nutrition",
+  "categorySlug": "personal-life",
+  "shortDescription": "Chooses each day's cycling workout from your ride history, and eases the plan when you are tired.",
+  "longDescription": "TrainerRoad plans structured training for cyclists. It reads your past rides, estimates your threshold power, simulates many possible sessions and picks the one it expects to help most, then predicts how hard it will feel. You ride the session on an indoor trainer or send it to a bike computer outdoors, and the plan shifts after each ride, missed day or hard week. It needs a power meter, a smart trainer, or a classic trainer with a speed sensor. Riders training for road, gravel, cyclocross or mountain bike events use it in place of a coach. Anyone with a heart condition or returning from injury should see a doctor first.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "Its models learn from your own power data and from over 30 million completed workouts, then change tomorrow's session automatically and push it to the trainer or bike computer.",
+    "assistantInstead": "If you ride for fun without a power meter, an assistant can write a sensible weekly plan for free."
+  },
+  "bestFor": "Cyclists with a power meter or indoor trainer who have a few fixed hours a week and want to get faster",
+  "notFor": "Very long endurance events, riders who train by heart rate only, and people who mainly want entertainment indoors",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "fitness-and-wellbeing",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 21.99,
+  "pricingNote": "$21.99 month to month or $209.99 a year, with every feature in both. No free plan, but a 30-day money-back guarantee. Checked 20 December 2026.",
+  "integrations": [
+    "Zwift",
+    "Garmin",
+    "Wahoo",
+    "Hammerhead"
+  ],
+  "alternatives": [
+    "JOIN",
+    "Athletica",
+    "Zwift"
+  ],
+  "useCases": [
+    {
+      "slug": "training-plans",
+      "fitScore": 89,
+      "bestFor": "Structured cycling training that adjusts to each ride",
+      "limitations": "Leans towards intensity; a reviewer found it struggled to fit in a 600km ride",
+      "implementationNote": "Import your past rides first, set the hours you truly have, and accept the easier session when it suggests one"
+    }
+  ],
+  "evidence": "A road.cc reviewer scored it 8 out of 10 in May 2026 and reported clear gains, though its AI threshold prediction was wrong for them.",
+  "sources": [
+    "https://www.trainerroad.com/",
+    "https://www.trainerroad.com/pricing",
+    "https://road.cc/review_v2/trainerroad-subscription-monthly"
+  ],
+  "checkedAt": "2026-12-20"
+}

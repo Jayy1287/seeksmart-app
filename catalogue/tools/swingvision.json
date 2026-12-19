@@ -1,0 +1,60 @@
+{
+  "slug": "swingvision",
+  "name": "SwingVision",
+  "vendor": "SwingVision",
+  "websiteUrl": "https://swing.vision",
+  "slice": "fitness-and-nutrition",
+  "categorySlug": "personal-life",
+  "shortDescription": "Films a tennis or pickleball match on one phone and returns scores, shot speeds, placement and line calls.",
+  "longDescription": "SwingVision turns a phone or tablet mounted behind the court into a match tracker. It follows the ball and players, then gives shot speed, depth, rally length and a scoreboard laid over the video. Dead time is cut out, so a two-hour match becomes a short set of rallies to review. An Apple Watch can replay a close ball to challenge a call. Players use it to see where points are lost, and parents and coaches use it to follow juniors. It describes shots and patterns more than body technique, so a coach should still guide changes to your swing or serve.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "It tracks a fast ball through live video from a single phone and turns every shot into measurements, which a general assistant cannot do with a full match recording.",
+    "assistantInstead": "For tactics against a left-hander or ideas for drills, ask a general assistant."
+  },
+  "bestFor": "Club and junior tennis or pickleball players, and coaches who want match figures without a camera crew",
+  "notFor": "Players without a fence or tripod position behind the court, and anyone needing official match line calls",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "fitness-and-wellbeing",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Prices vary by country."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 14.99,
+  "pricingNote": "Free to start. The US App Store lists Plus at $14.99 a month, Pro at $24.99 a month or $179.99 a year, and Max at $39.99 a month. Automated scoring and line calling need a paid plan. Checked 20 December 2026.",
+  "integrations": [
+    "Apple Watch",
+    "Apple Health"
+  ],
+  "alternatives": [
+    "PlaySight"
+  ],
+  "useCases": [
+    {
+      "slug": "training-plans",
+      "fitScore": 80,
+      "bestFor": "Seeing shot speed, placement and patterns from your own matches",
+      "limitations": "Some users report wrong scores and unreliable calls when the view is blocked",
+      "implementationNote": "Mount the phone high and central behind the baseline, and check one set against your own score first"
+    }
+  ],
+  "evidence": "Vendor sources only: its listing says it is the official tracking app of Tennis Australia and the LTA; Apple gave it an Editors' Choice, and 5,100 users rate it 4.7.",
+  "sources": [
+    "https://swing.vision/",
+    "https://apps.apple.com/us/app/swingvision-tennis-pickleball/id989461317"
+  ],
+  "checkedAt": "2026-12-20"
+}

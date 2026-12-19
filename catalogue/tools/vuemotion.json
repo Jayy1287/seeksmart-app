@@ -1,0 +1,65 @@
+{
+  "slug": "vuemotion",
+  "name": "VueMotion",
+  "vendor": "VueMotion",
+  "websiteUrl": "https://www.vuemotion.com",
+  "slice": "fitness-and-nutrition",
+  "categorySlug": "personal-life",
+  "shortDescription": "Measures sprinting, jumping and change of direction from phone video, for coaches and sports teams.",
+  "longDescription": "VueMotion lets a coach test athletes' movement on the training ground. You set out cones, film a sprint, jump or change of direction on an iPhone from a tripod, and upload it. The system returns speed, step length, ground contact and flight times, body angles, side-by-side stride pictures and a PDF report. Coaches use it to compare athletes, track change over a season or follow a return from injury. Plans run from community coaches to professional teams in athletics, football codes and cricket. The measurements inform a coach or physiotherapist; they do not decide whether an injured athlete is fit to play.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "It turns ordinary panning video into sprint timings and joint angles that have been compared with laboratory equipment, which a chat assistant cannot measure.",
+    "assistantInstead": "For writing a sprint session or explaining a drill to young athletes, an assistant is enough."
+  },
+  "bestFor": "Sprint, field sport and strength coaches who test several athletes and cannot take them to a lab",
+  "notFor": "A casual runner who wants one quick check, and coaches who need unlimited videos on a small budget",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "fitness-and-wellbeing",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Starter is $249 a year for one community coach and includes six video analyses; extra analyses use paid credits. Academy and Enterprise need a quote. Checked 20 December 2026.",
+  "integrations": [
+    "iOS",
+    "CSV export",
+    "API"
+  ],
+  "alternatives": [
+    "Ochy",
+    "Onform"
+  ],
+  "useCases": [
+    {
+      "slug": "training-plans",
+      "fitScore": 82,
+      "bestFor": "Field testing of sprint and jump mechanics for a squad",
+      "limitations": "Small video allowance on the entry plan, and filming needs a careful set-up",
+      "implementationNote": "Agree two test dates a season, mark the filming position, and keep light and surface the same"
+    }
+  ],
+  "evidence": "A peer-reviewed study of 25 elite and sub-elite athletes reported errors of 0.19 m/s for peak speed and 0.01 seconds for ground contact time.",
+  "sources": [
+    "https://www.vuemotion.com/",
+    "https://www.vuemotion.com/pricing",
+    "https://www.citedrive.com/en/discovery/determining-the-accuracy-and-concurrent-validity-of-a-computer-vision-system-for-running-biomechanics-analysis/",
+    "https://pubmed.ncbi.nlm.nih.gov/42646884/"
+  ],
+  "checkedAt": "2026-12-20"
+}

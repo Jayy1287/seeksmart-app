@@ -1,0 +1,159 @@
+{
+  "slice": "fitness-and-nutrition",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps here when it keeps a record and reacts to it: what you lifted, ran, ate or weighed, or how your body moved on video. A one-off plan or calorie guess is something a general assistant already does well. Photo calorie counts remain rough, with a 2026 NIH test finding four popular apps about a third too low, and no app replaces a doctor, dietitian or physiotherapist.",
+  "useCases": [
+    {
+      "slug": "training-plans",
+      "outcome": "You know what to do at each session, the plan changes when life or tiredness gets in the way, and you can see whether your movement is improving.",
+      "painPoints": [
+        "Generic plans ignore missed days, tiredness and the kit you have",
+        "A personal coach costs more than most people can pay",
+        "It is hard to see your own running, lifting or swing faults"
+      ],
+      "requiredInputs": [
+        "Your goal, any race date and the days you can really train",
+        "Recent training from a watch, bike computer or gym log",
+        "A phone and tripod if you want your movement checked"
+      ],
+      "successMetrics": [
+        "Share of planned sessions completed each month",
+        "Change in a repeatable test such as 5k time, lift weight or cycling power",
+        "Weeks trained without pain or injury"
+      ],
+      "implementationSteps": [
+        "Check with a doctor first if you have a health condition, are pregnant or are coming back from injury",
+        "Pick the tool for your sport and load your past training",
+        "Start at the easier setting and train for two weeks before changing anything",
+        "Review after six weeks using the same test you did at the start"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-6 weeks",
+      "asks": [
+        "I signed up for a half marathon and have no idea how to train for it",
+        "I go to the gym but just wander between machines",
+        "my knees hurt when I run, am I running wrong",
+        "I keep missing sessions and then my whole plan falls apart",
+        "can't afford a personal trainer but need someone to tell me what to do",
+        "why does my golf swing go wrong every time",
+        "I only have dumbbells at home, what should I do today",
+        "I coach a school sprint team and want to see who is improving"
+      ]
+    },
+    {
+      "slug": "nutrition-tracking",
+      "outcome": "You can see what you are really eating over weeks, spot what is missing or too much, and change one thing at a time.",
+      "painPoints": [
+        "Writing down every meal is tedious, so people stop after a few days",
+        "Many apps hold wrong or missing entries, above all for local dishes",
+        "Portion sizes are hard to judge by eye"
+      ],
+      "requiredInputs": [
+        "A phone and a few minutes after each meal",
+        "A kitchen scale for the first couple of weeks",
+        "Your goal, plus any medical diet advice you have been given"
+      ],
+      "successMetrics": [
+        "Days logged each week",
+        "Weekly average against your target for energy, protein or a nutrient you lack",
+        "Trend in weight or glucose readings over a month"
+      ],
+      "implementationSteps": [
+        "Ask a doctor or dietitian first if you have diabetes, are pregnant or have had an eating disorder",
+        "Choose an app that knows the food you eat and log two ordinary weeks without dieting",
+        "Weigh your usual meals once and compare them with the app's photo estimate",
+        "Change one habit, then check the weekly average rather than single days"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "asks": [
+        "I eat healthy but I'm still putting on weight",
+        "how much protein am I actually getting",
+        "I'm vegetarian and always tired, am I missing something",
+        "I just want to take a picture of my dinner and know what's in it",
+        "none of these apps know what's in my mum's dal",
+        "I have diabetes and guess the carbs every time I eat out",
+        "I hate typing in every single thing I eat",
+        "how many calories should I be eating to lose weight slowly"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "train-without-a-personal-coach",
+      "name": "Train for an event without a personal coach",
+      "description": "Use a planner that reads your watch, bike or gym log and resets the week as you go, instead of following a fixed plan from the internet.",
+      "painPoint": "Fixed plans break at the first missed week, and one-to-one coaching costs more than many people can afford.",
+      "expectedBenefit": "A clear session each day, a plan that survives a busy week, and steadier progress towards the event.",
+      "startingPoint": "Pick one event at least ten weeks away, load your past training and use a free trial in a normal week.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-6 weeks",
+      "successMetrics": [
+        "Planned sessions completed each month",
+        "Weeks trained without pain",
+        "Change in a repeated fitness test"
+      ],
+      "businessFunction": "personal",
+      "industries": [
+        "individuals-and-households",
+        "fitness-and-wellbeing"
+      ],
+      "useCases": [
+        "training-plans"
+      ]
+    },
+    {
+      "slug": "learn-what-you-really-eat",
+      "name": "Learn what you really eat in two weeks",
+      "description": "Keep a short, honest food diary with an app that knows your local dishes, then use the averages to change one habit.",
+      "painPoint": "People guess at calories, protein or carbohydrate and change the wrong thing.",
+      "expectedBenefit": "A clear picture of weekly averages and the one or two meals that matter most, ready to show a dietitian or doctor.",
+      "startingPoint": "Log two ordinary weeks on a free plan and weigh your most common meals once.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Days logged out of fourteen",
+        "Weekly average against one chosen target"
+      ],
+      "businessFunction": "personal",
+      "industries": [
+        "individuals-and-households",
+        "fitness-and-wellbeing",
+        "healthcare-operations"
+      ],
+      "useCases": [
+        "nutrition-tracking"
+      ]
+    },
+    {
+      "slug": "show-athletes-their-movement",
+      "name": "Show athletes how they move",
+      "description": "Coaches and running shops film a short clip on a phone and give each person measured feedback they can compare next time.",
+      "painPoint": "Judging movement by eye is inconsistent, and a motion laboratory is out of reach for most clubs.",
+      "expectedBenefit": "Repeatable measurements, clearer conversations with athletes and a record of change across a season.",
+      "startingPoint": "Test five athletes with one drill, marked camera positions and the same surface.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Athletes tested twice in a season",
+        "Change in the chosen measurement",
+        "Share of clips usable first time"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "fitness-and-wellbeing",
+        "education-and-training",
+        "retail-and-hospitality"
+      ],
+      "useCases": [
+        "training-plans"
+      ]
+    }
+  ],
+  "gaps": "We found no camera app with good independent evidence for correcting squats or home workouts live: a 2021 trial found such an app weak at spotting bad form. No independent accuracy study was found for Ochy, Sportsbox AI or SwingVision. Fitia for Latin America and Keep for China were near misses for lack of independent checks. We did not find a strong choice for African or Middle Eastern foods."
+}

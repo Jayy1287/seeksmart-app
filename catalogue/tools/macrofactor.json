@@ -1,0 +1,61 @@
+{
+  "slug": "macrofactor",
+  "name": "MacroFactor",
+  "vendor": "Stronger By Science Technologies",
+  "websiteUrl": "https://macrofactor.com",
+  "slice": "fitness-and-nutrition",
+  "categorySlug": "personal-life",
+  "shortDescription": "Works out how much energy you really burn from your food log and weight, then resets your targets each week.",
+  "longDescription": "MacroFactor is a food diary with a built-in diet coach. You log meals by search, barcode, photo or speech, and weigh yourself most days. From those two records it estimates what your body is truly burning, rather than relying on an age and height formula, and adjusts your calorie, protein, carbohydrate and fat targets every week. It does not scold you for missing a target. People losing fat, gaining muscle or holding a weight use it, and a separate Workouts app covers lifting. Anyone who is pregnant, ill or has had an eating disorder should speak to a doctor or dietitian instead of following its targets.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It recalculates your energy use from weeks of your own food and weight entries, and draws on more than 1.3 million checked foods, so targets follow your body and not a formula.",
+    "assistantInstead": "For a one-off estimate of daily calories or a list of high-protein meals, an assistant is enough."
+  },
+  "bestFor": "People who will log food and weight steadily for months and want their targets adjusted without hiring a coach",
+  "notFor": "Casual users, anyone who wants a free app, and people for whom daily weighing is upsetting",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "fitness-and-wellbeing",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 11.99,
+  "pricingNote": "$11.99 month to month, $47.99 for six months or $71.99 a year. Seven-day free trial and no free plan. Checked 20 December 2026.",
+  "integrations": [
+    "Apple Health",
+    "Google Fit"
+  ],
+  "alternatives": [
+    "Cronometer",
+    "MyFitnessPal"
+  ],
+  "useCases": [
+    {
+      "slug": "nutrition-tracking",
+      "fitScore": 87,
+      "bestFor": "Weekly targets that follow your real weight trend",
+      "limitations": "Needs steady logging to work, and costs more than free diaries",
+      "implementationNote": "Log everything for three weeks before judging the targets, and use photo logging only as a starting point"
+    }
+  ],
+  "evidence": "Vendor sources only: the company claims 500,000 users; Apple's listing shows 4.8 out of 5 from about 25,500 US ratings.",
+  "sources": [
+    "https://macrofactor.com/macrofactor/",
+    "https://apps.apple.com/us/app/macrofactor-macro-tracker/id1553503471"
+  ],
+  "checkedAt": "2026-12-20"
+}

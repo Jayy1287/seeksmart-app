@@ -1,0 +1,67 @@
+{
+  "slug": "cronometer",
+  "name": "Cronometer",
+  "vendor": "Cronometer Software",
+  "websiteUrl": "https://cronometer.com",
+  "slice": "fitness-and-nutrition",
+  "categorySlug": "personal-life",
+  "shortDescription": "Food diary that counts up to 95 nutrients from checked food tables, with photo and voice logging on the paid plan.",
+  "longDescription": "Cronometer is a food diary for people who care about vitamins and minerals as well as calories. You search, scan a barcode, take a photo or speak, and each entry is matched to foods drawn from national food tables such as those of the USDA, Canada and the Netherlands. AI recognises the food and portion; the nutrient figures still come from those tables. The result is a daily breakdown of up to 95 nutrients against your targets, with charts over time. A separate Pro version lets dietitians, researchers and trainers view clients' diaries. Anyone changing diet for a medical condition should review the figures with a dietitian or doctor.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It holds over a million analysed or verified foods and keeps a running diary of up to 95 nutrients, so gaps in iron or calcium show up over weeks rather than being guessed from one description.",
+    "assistantInstead": "For a rough idea of the calories in one meal, or ideas for eating more iron, a general assistant is enough."
+  },
+  "bestFor": "People on plant-based, restricted or athletic diets who want to see vitamins and minerals, and dietitians reviewing client diaries",
+  "notFor": "People who want the quickest possible log and only care about calories, or anyone for whom counting food feeds an eating disorder",
+  "audience": [
+    "individual",
+    "small-team",
+    "enterprise"
+  ],
+  "industries": [
+    "fitness-and-wellbeing",
+    "individuals-and-households",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 10.99,
+  "pricingNote": "Free plan with adverts covers diary, barcodes and all nutrients. Gold, which adds photo and voice logging, is $10.99 month to month or $59.99 a year. Pro for professionals is $39.99 a month with 10 client seats. Checked 20 December 2026.",
+  "integrations": [
+    "Siri",
+    "ChatGPT (Gold)"
+  ],
+  "alternatives": [
+    "MacroFactor",
+    "MyFitnessPal",
+    "MyNetDiary"
+  ],
+  "useCases": [
+    {
+      "slug": "nutrition-tracking",
+      "fitScore": 91,
+      "bestFor": "Seeing vitamins and minerals as well as calories, from checked food tables",
+      "limitations": "Portions still need care, and fibre and vitamins A and D were weaker in one study",
+      "implementationNote": "Log honestly for two normal weeks on the free plan before changing your diet or paying for Gold"
+    }
+  ],
+  "evidence": "A 2025 peer-reviewed study of 43 Canadian endurance athletes' food records found good validity for most nutrients; a 2026 Turkish study was less favourable.",
+  "sources": [
+    "https://cronometer.com/gold/",
+    "https://cronometer.com/pro/",
+    "https://cronometer.com/features/photo-voice-logging.html",
+    "https://pubmed.ncbi.nlm.nih.gov/41133373/",
+    "https://pubmed.ncbi.nlm.nih.gov/42429442/"
+  ],
+  "checkedAt": "2026-12-20"
+}

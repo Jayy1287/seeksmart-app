@@ -1,0 +1,68 @@
+{
+  "slug": "healthify",
+  "name": "Healthify",
+  "vendor": "HealthifyMe Wellness",
+  "websiteUrl": "https://www.healthifyme.com",
+  "slice": "fitness-and-nutrition",
+  "categorySlug": "personal-life",
+  "shortDescription": "Indian calorie and diet app that logs meals from a photo, knows Indian dishes and can add a human coach.",
+  "longDescription": "Healthify, once called HealthifyMe, is a food and fitness diary that began in India. Its Snap feature reads a photo of the plate, names the dishes and logs calories, protein, fat, carbohydrate and fibre; you can also speak your meals. An assistant called Ria comments on the day's food, sleep, steps and workouts, and higher plans add a human coach. It suits thalis, dals and home-cooked dishes that Western apps tend to lack. In August 2026 it merged with the American dietitian service Berry Street. Estimates can run high, and people with diabetes or another condition should have a doctor or dietitian check any plan.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "Apple's editors credit it with nutrition data on over 20,000 Indian foods, and it keeps a running record of food, sleep and activity that a chat assistant does not hold.",
+    "assistantInstead": "If you want Indian vegetarian meal ideas or a rough calorie guess for one dish, an assistant is enough."
+  },
+  "bestFor": "People who eat mostly Indian food and want quick photo logging, with the choice of a human coach",
+  "notFor": "People who need precise nutrient figures for a medical diet, or who dislike being sold coaching upgrades",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "fitness-and-wellbeing",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Available widely, but the food data is strongest for Indian dishes; in the US, Berry Street keeps its own brand."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 14.99,
+  "pricingNote": "Free to download. The US App Store lists a monthly subscription at $14.99 and AI plus coach at $89.99; India's lists plans from ₹499, with the period not shown. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Cronometer",
+    "FITTR"
+  ],
+  "useCases": [
+    {
+      "slug": "nutrition-tracking",
+      "fitScore": 80,
+      "bestFor": "Photo logging of Indian home-cooked and restaurant dishes",
+      "limitations": "A 2026 Turkish study found it among the apps furthest from reference records",
+      "implementationNote": "Weigh a few regular dishes at home once and correct the portion in the app before trusting the photo"
+    },
+    {
+      "slug": "training-plans",
+      "fitScore": 60,
+      "bestFor": "Simple workouts alongside a diet plan",
+      "limitations": "General fitness only, with no checking of technique",
+      "implementationNote": "Use it for step and workout reminders, not for race or strength programmes"
+    }
+  ],
+  "evidence": "India's App Store shows 4.6 out of 5 from 67,000 ratings and an editors' note praising its Indian foods; a 2026 Turkish study found its estimates among the least accurate.",
+  "sources": [
+    "https://www.healthifyme.com/in/",
+    "https://apps.apple.com/in/app/healthify-ai-calorie-tracker/id943712366",
+    "https://apps.apple.com/us/app/healthify-ai-calorie-tracker/id943712366",
+    "https://pubmed.ncbi.nlm.nih.gov/42429442/",
+    "https://entrackr.com/snippets/healthify-merges-with-us-based-berry-street-12428572"
+  ],
+  "checkedAt": "2026-12-20"
+}

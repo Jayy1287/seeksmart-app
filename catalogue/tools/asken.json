@@ -1,0 +1,70 @@
+{
+  "slug": "asken",
+  "name": "Asken (あすけん)",
+  "vendor": "asken",
+  "websiteUrl": "https://www.asken.jp",
+  "slice": "fitness-and-nutrition",
+  "categorySlug": "personal-life",
+  "shortDescription": "Japanese food diary that recognises dishes from a photo and returns daily advice checked by dietitians.",
+  "longDescription": "Asken is a Japanese food diary for phone and web. You pick dishes from a menu list of over 150,000 entries, scan a barcode, or photograph the meal and let it name the dishes. Each day it shows calories and 14 nutrients as too much, too little or about right, with advice written under the supervision of registered dietitians. Courses cover weight loss, lower carbohydrate, muscle building, pregnancy and breastfeeding. Photo recognition and entry by plain description need the paid plan. The advice is automatic, so anyone with an illness, or who is pregnant, should confirm changes with a doctor or dietitian.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "Its menu data covers Japanese home cooking, shop products and restaurant dishes, and it scores every day against nutrient targets without you having to ask.",
+    "assistantInstead": "For a recipe idea or a general question about a food, a general assistant is enough."
+  },
+  "bestFor": "People in Japan who eat local dishes and want daily guidance on balance as well as calories",
+  "notFor": "Anyone who does not read Japanese or mostly eats food not sold in Japan",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "fitness-and-wellbeing",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "The app, food data and advice are in Japanese and made for Japan."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 3.75,
+  "pricingNote": "Free plan includes daily advice and 14 nutrients. Premium, with photo recognition, is listed at ¥580 a month (about $3.75, our approximate conversion) or ¥4,400 a year in Japan's App Store. Checked 20 December 2026.",
+  "integrations": [
+    "Apple Health"
+  ],
+  "alternatives": [
+    "Calomiru",
+    "CALO mama"
+  ],
+  "useCases": [
+    {
+      "slug": "nutrition-tracking",
+      "fitScore": 86,
+      "bestFor": "Logging Japanese meals and seeing daily nutrient balance",
+      "limitations": "A 2020 comparison found it overestimated energy and many nutrients; it needs a week of records, not a day",
+      "implementationNote": "Start free and log dishes by name; try the paid photo feature in the 7-day trial"
+    },
+    {
+      "slug": "east-asian-language-ai",
+      "fitScore": 66,
+      "bestFor": "Recognising Japanese dishes and plain-Japanese meal descriptions",
+      "limitations": "Only for food, and only in Japanese",
+      "implementationNote": "Correct the dish name after each photo, since it drives every nutrient figure"
+    }
+  ],
+  "evidence": "A 2020 study of 30 Japanese adults found its nutrient figures tracked paper records well (median correlation 0.80) but ran high for energy and many nutrients.",
+  "sources": [
+    "https://www.asken.jp/",
+    "https://apps.apple.com/jp/app/id687287242",
+    "https://www.appbank.net/2026/06/02/iphone-news/3013636.php",
+    "https://pubmed.ncbi.nlm.nih.gov/33138088/",
+    "https://mdpi.com/2072-6643/16/11/1742"
+  ],
+  "checkedAt": "2026-12-20"
+}
