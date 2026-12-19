@@ -1,0 +1,77 @@
+{
+  "slug": "tracxn",
+  "name": "Tracxn",
+  "vendor": "Tracxn Technologies",
+  "websiteUrl": "https://tracxn.com/",
+  "slice": "investing",
+  "categorySlug": "investing",
+  "shortDescription": "Tracks start-ups and private companies, their funding and owners, with strong coverage of India and a free tier.",
+  "longDescription": "Tracxn is an Indian database of start-ups and private companies worldwide. It sorts 8.4 million companies into detailed sectors and records funding rounds, acquisitions, investors and, for some firms, accounts and share ownership. You can filter by sector, place and stage, or ask its AI assistant in plain words for a list, then follow companies and receive updates. The same data can be used inside Claude, Gemini and other assistants through a connection. Venture investors, banks, company innovation teams, universities and founders use it. Valuations and revenue for private firms can be old or estimated, so check filings or ask the company before relying on them.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It keeps structured records of two million funding rounds and 109,000 share ownership tables, updated by analysts and software. An assistant finds scattered news stories and misses most unfunded or little-known firms.",
+    "assistantInstead": "To find who funded one well-known start-up, an assistant with web search is enough."
+  },
+  "bestFor": "Start-up investors, banks and company scouts, especially those looking at India and other emerging markets.",
+  "notFor": "Research on listed shares, or finding traditional owner-run firms to buy in the US or Europe.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "private-equity-and-investing",
+    "consulting-and-agencies",
+    "science-and-academia"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Lite is free with usage limits and is for personal use. The Premium team plan is by quote. Checked 20 December 2026.",
+  "integrations": [
+    "Google Sheets",
+    "Claude",
+    "Gemini",
+    "MCP",
+    "API"
+  ],
+  "alternatives": [
+    "Crunchbase",
+    "Harmonic",
+    "Dealroom",
+    "PitchBook"
+  ],
+  "useCases": [
+    {
+      "slug": "market-intelligence",
+      "fitScore": 82,
+      "bestFor": "Listing start-ups in a niche and seeing who has funded them.",
+      "limitations": "Data on small private firms can be dated or missing.",
+      "implementationNote": "Use the free Lite plan on a sector you know and check the gaps before talking to sales."
+    },
+    {
+      "slug": "india-business-operations",
+      "fitScore": 68,
+      "bestFor": "Checking Indian private companies, their backers and filed accounts.",
+      "limitations": "It is for research and not for compliance or credit checks.",
+      "implementationNote": "Compare five company profiles with their official filings."
+    }
+  ],
+  "evidence": "It is a listed company and publishes results: Quartr's summary for the quarter to June 2025 shows 2,030 customer accounts, up 44%, with 57% of revenue from outside India.",
+  "sources": [
+    "https://tracxn.com/",
+    "https://tracxn.com/pricing",
+    "https://quartr.com/events/tracxn-technologies-limited-tracxn-q1-25-26_FPEzpK9o"
+  ],
+  "checkedAt": "2026-12-20"
+}

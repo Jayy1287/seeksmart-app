@@ -1,0 +1,77 @@
+{
+  "slug": "daloopa",
+  "name": "Daloopa",
+  "vendor": "Daloopa",
+  "websiteUrl": "https://daloopa.com/",
+  "slice": "investing",
+  "categorySlug": "investing",
+  "shortDescription": "Fills and updates company models in Excel with reported figures, each linked to the page of the filing it came from.",
+  "longDescription": "Daloopa collects the figures that listed companies report, including business lines and unusual measures that standard data services skip, for more than 6,500 companies worldwide. Each number links to the filing or presentation it came from. Analysts download a ready data sheet, or use an Excel add-in that updates their own model after results are announced. An agent called Scout builds models from a written request, and a connection lets ChatGPT, Claude and similar tools use the same data. Hedge funds, fund managers and banks use it in results season. Analysts must still check restated figures, units and their own formulas before acting on a model.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "professional-output",
+      "specialised-model"
+    ],
+    "why": "It supplies checked figures, quarter by quarter, with a source link for each, and drops them into an existing Excel model. Assistants searching the web alone still pick wrong periods or values.",
+    "assistantInstead": "For a few headline figures from one company, upload the annual report to an assistant and check them yourself."
+  },
+  "bestFor": "Equity and credit analysts who maintain detailed Excel models on many listed companies.",
+  "notFor": "Casual investors, private company work, or teams that need news and opinion more than numbers.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "private-equity-and-investing",
+    "banking-and-payments"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free account allows up to 3 data sheets. Paid plans, with the Excel add-in, agent and connections, are by quote. Checked 20 December 2026.",
+  "integrations": [
+    "Excel",
+    "ChatGPT",
+    "Claude",
+    "MCP",
+    "API"
+  ],
+  "alternatives": [
+    "FactSet",
+    "Rogo",
+    "AlphaSense"
+  ],
+  "useCases": [
+    {
+      "slug": "portfolio-and-trading-research",
+      "fitScore": 86,
+      "bestFor": "Updating company models quickly when quarterly results come out.",
+      "limitations": "It supplies reported figures. Forecasts and judgement remain yours.",
+      "implementationNote": "Download a free data sheet for a company you model and compare ten figures."
+    },
+    {
+      "slug": "spreadsheet-automation",
+      "fitScore": 75,
+      "bestFor": "Refreshing financial history in existing Excel models with one click.",
+      "limitations": "Useful only for listed company figures in its coverage.",
+      "implementationNote": "List your covered companies and ask for gaps before signing."
+    }
+  ],
+  "evidence": "Vendor sources only: in Daloopa's published test of 500 finance questions, with open code and data, eight AI models were up to 13.4 points more accurate with its data than with web search.",
+  "sources": [
+    "https://daloopa.com/",
+    "https://daloopa.com/plans",
+    "https://daloopa.com/benchmark",
+    "https://docs.daloopa.com/docs/daloopa-mcp",
+    "https://www.bpc.com/insights/building-the-data-layer-for-agentic-finance-our-investment-in-daloopa"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "quantconnect",
+  "name": "QuantConnect",
+  "vendor": "QuantConnect",
+  "websiteUrl": "https://www.quantconnect.com/",
+  "slice": "investing",
+  "categorySlug": "investing",
+  "shortDescription": "Lets people who can code build, test and run trading strategies on years of market data, with AI agents helping each step.",
+  "longDescription": "QuantConnect is a cloud workshop for rule-based trading. You write a strategy in Python or C#, or have its AI agents draft one, then test it on historical data for shares, options, futures, currencies and crypto. The tests allow for trading costs and delays. A strategy that holds up can run on paper money and then go live through brokers such as Interactive Brokers. The engine underneath is open source, so you can read how a test was calculated or run it yourself. Independent coders, researchers and small funds use it. A strong past result may simply be luck, so insist on fresh data and paper trading, and have a qualified person review risk before trading client money.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It supplies cleaned historical data, realistic testing and live broker connections in one place. An assistant can write strategy code, but has no market data to test it on and nowhere to run it.",
+    "assistantInstead": "If you want help understanding a strategy or fixing a Python script you test elsewhere, an assistant is enough."
+  },
+  "bestFor": "Coders, researchers and small funds that want to test trading ideas properly before risking money.",
+  "notFor": "People who do not code, long-term savers, or strategies built on European share exchanges.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "private-equity-and-investing",
+    "individuals-and-households",
+    "science-and-academia"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 84,
+  "pricingNote": "Free plan covers testing. Researcher is $84 a month, or $844 a year, and is needed for live trading; extra computing and some data cost more. Checked 20 December 2026.",
+  "integrations": [
+    "Interactive Brokers",
+    "Charles Schwab",
+    "Alpaca",
+    "TradeStation",
+    "tastytrade",
+    "Binance",
+    "Kraken",
+    "Zerodha"
+  ],
+  "alternatives": [
+    "TrendSpider",
+    "Composer",
+    "Backtrader"
+  ],
+  "useCases": [
+    {
+      "slug": "portfolio-and-trading-research",
+      "fitScore": 90,
+      "bestFor": "Testing and running coded strategies across many asset types.",
+      "limitations": "It needs programming skill, and one review found no data for European share exchanges.",
+      "implementationNote": "Copy a public example, change one rule and compare results before writing your own."
+    },
+    {
+      "slug": "predictive-modelling",
+      "fitScore": 66,
+      "bestFor": "Training and testing price or risk models on supplied market data.",
+      "limitations": "Built for markets only, and extra computing power costs more.",
+      "implementationNote": "Hold back the latest two years of data and test on them once."
+    }
+  ],
+  "evidence": "NewTrading's 2026 review calls it the most established open-source platform of its kind, used by over 100 funds, while warning about stability and a steep learning curve.",
+  "sources": [
+    "https://www.quantconnect.com/",
+    "https://www.quantconnect.com/pricing.md",
+    "https://www.newtrading.io/quantconnect-review/"
+  ],
+  "checkedAt": "2026-12-20"
+}

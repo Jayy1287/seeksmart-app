@@ -1,0 +1,71 @@
+{
+  "slug": "speeda",
+  "name": "Speeda",
+  "vendor": "Uzabase",
+  "websiteUrl": "https://jp.ub-speeda.com/",
+  "slice": "investing",
+  "categorySlug": "investing",
+  "shortDescription": "Japanese business research service that answers questions on companies and industries from its own reports and data.",
+  "longDescription": "Speeda is a company and industry research service from Uzabase, widely used in Japan. It brings together accounts, industry reports written by its analysts, deal records, staff changes and comments from experts. The Speeda AI Agent gives quick answers with sources, or works longer on a question such as who competes in a market and how it is changing, then drafts company reports and account plans. It also links to Salesforce. Corporate planning, acquisition, research and sales teams use it. The service and its analyst reports are mainly in Japanese. Readers should check the cited source and date before relying on a market size or forecast.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "Its answers draw on paid analyst reports, company data and over 1.8 million deal records prepared for the Japanese market. An assistant works mostly from the open web, where Japanese industry data is scattered.",
+    "assistantInstead": "For a quick outline of a well-known Japanese company or market, an assistant with web search will do."
+  },
+  "bestFor": "Planning, acquisition and sales teams in Japan, or foreign firms with Japanese-speaking staff.",
+  "notFor": "Teams that work only in English, or private investors looking for share ideas.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "private-equity-and-investing",
+    "consulting-and-agencies",
+    "banking-and-payments"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "The product reviewed here is the Japanese-language service sold in Japan."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; quote needed, with a free trial offered on the Japanese site. Checked 20 December 2026.",
+  "integrations": [
+    "Salesforce",
+    "Agentforce"
+  ],
+  "alternatives": [
+    "AlphaSense",
+    "Nikkei",
+    "Bloomberg"
+  ],
+  "useCases": [
+    {
+      "slug": "market-intelligence",
+      "fitScore": 86,
+      "bestFor": "Researching Japanese industries, competitors and possible acquisitions.",
+      "limitations": "Works best in Japanese, and no price is published.",
+      "implementationNote": "Use the free trial on a market report your team wrote recently and compare the two."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 78,
+      "bestFor": "Preparing company briefings and account plans for Japanese customers.",
+      "limitations": "It informs sales work and does not run it.",
+      "implementationNote": "Try the Salesforce link with one sales team first."
+    }
+  ],
+  "evidence": "Consultancy TIMEWELL reports over 3,000 companies use Speeda and that NTT Data signed an agreement to sell it in December 2025; the vendor's own site says over 2,500.",
+  "sources": [
+    "https://jp.ub-speeda.com/",
+    "https://timewell.jp/columns/speedaa-agent"
+  ],
+  "checkedAt": "2026-12-20"
+}

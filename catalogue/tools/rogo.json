@@ -1,0 +1,84 @@
+{
+  "slug": "rogo",
+  "name": "Rogo",
+  "vendor": "Rogo",
+  "websiteUrl": "https://rogo.com/",
+  "slice": "investing",
+  "categorySlug": "investing",
+  "shortDescription": "Does junior banker work such as updating comparable company tables, checking models and drafting pitch slides in Office files.",
+  "longDescription": "Rogo is built for investment banks and deal teams. A banker types a request, such as refreshing a table of comparable companies or drafting a company profile, and Rogo pulls figures from filings, licensed data and the firm's own files. It works with Excel, PowerPoint and Word, so the result is an editable model or deck with sources attached. It can also explain and audit a large valuation model, take in a data room and track requests during a sale. Access follows each person's existing permissions. Every figure still needs checking by the banker who signs off the work, as errors in a model or pitch can be costly.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output",
+      "proprietary-data"
+    ],
+    "why": "It joins licensed market data, a bank's past deals and live Excel and PowerPoint files under the bank's access rules. An assistant can draft a slide, but lacks those data feeds and the firm's deal history.",
+    "assistantInstead": "If you build one model a quarter from public filings, an assistant with Excel support and your own checks is enough."
+  },
+  "bestFor": "Investment banks, advisory boutiques and private equity teams that produce models and pitch books every week.",
+  "notFor": "Private investors, or small firms without data subscriptions, templates and past deals to connect.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "private-equity-and-investing",
+    "banking-and-payments",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; multi-year contracts by quote. Sacra, an outside research firm, estimates roughly $3,300 per seat a year. Checked 20 December 2026.",
+  "integrations": [
+    "Excel",
+    "PowerPoint",
+    "Word",
+    "S&P Capital IQ",
+    "PitchBook",
+    "LSEG"
+  ],
+  "alternatives": [
+    "Hebbia",
+    "AlphaSense",
+    "Daloopa"
+  ],
+  "useCases": [
+    {
+      "slug": "diligence-document-analysis",
+      "fitScore": 85,
+      "bestFor": "Taking in a data room and turning it into models, tables and deal papers.",
+      "limitations": "Depth depends on the data feeds your firm licenses and how tidy its files are.",
+      "implementationNote": "Start with one recurring task, such as comparable company tables, and time it before and after."
+    },
+    {
+      "slug": "presentation-creation",
+      "fitScore": 78,
+      "bestFor": "Company profiles and pitch slides in a bank's own format with sources.",
+      "limitations": "Suited to finance decks only, and layouts still need a final check.",
+      "implementationNote": "Give it your approved template and three good past decks."
+    },
+    {
+      "slug": "market-intelligence",
+      "fitScore": 74,
+      "bestFor": "Earnings comparisons and meeting preparation on listed companies.",
+      "limitations": "Its own research library is thinner than that of a dedicated research service.",
+      "implementationNote": "Check which of your paid data services it can connect to."
+    }
+  ],
+  "evidence": "Sacra estimates $100 million in annual recurring revenue in November 2026, with more than 500 firms including seven of the eight largest global investment banks.",
+  "sources": [
+    "https://rogo.com/",
+    "https://rogo.com/customers",
+    "https://rogo.com/platform",
+    "https://sacra.com/c/rogo/"
+  ],
+  "checkedAt": "2026-12-20"
+}

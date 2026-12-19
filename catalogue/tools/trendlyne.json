@@ -1,0 +1,65 @@
+{
+  "slug": "trendlyne",
+  "name": "Trendlyne",
+  "vendor": "Giskard Datatech",
+  "websiteUrl": "https://trendlyne.com/",
+  "slice": "investing",
+  "categorySlug": "investing",
+  "shortDescription": "Scores and screens Indian and US shares, summarises company calls and reviews your holdings for a low monthly fee.",
+  "longDescription": "Trendlyne is a share research site built mainly for Indian investors. It gives each company scores for quality, valuation and price momentum, and lets you filter the market on more than a thousand measures, test a filter against past prices and set alerts. It also collects broker target prices, large investors' holdings and insider trades. The MarketMind assistant answers questions about Indian shares using this data, with a monthly credit limit, and there are short summaries of company calls. Dearer plans add US shares and frequent alerts. Scores and past test results do not predict returns, so check the company accounts and speak to a registered adviser before putting in significant money.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It holds daily prices, scores, broker targets and ownership changes for the Indian market and sends alerts when a rule is met. An assistant has no such live dataset and cannot screen every listed company reliably.",
+    "assistantInstead": "To have one company's annual report or a financial term explained, an assistant is enough."
+  },
+  "bestFor": "Private investors in India who pick their own shares and want screening, alerts and portfolio checks in one place.",
+  "notFor": "People who prefer index funds, traders who need instant prices, or investors outside India and the US.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "private-equity-and-investing"
+  ],
+  "regions": {
+    "availability": [
+      "south-asia",
+      "north-america"
+    ],
+    "note": "Built around Indian shares, with US shares on the dearer plans; the AI assistant covers India only."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 4.22,
+  "pricingNote": "GuruQ is ₹390 a month, about $4.22 at 92.47 rupees to the dollar. Plans with US shares start at ₹1,500 a month. Yearly plans cost less. Checked 20 December 2026.",
+  "integrations": [
+    "Excel",
+    "Google Sheets"
+  ],
+  "alternatives": [
+    "Tickertape",
+    "Screener.in",
+    "StockEdge"
+  ],
+  "useCases": [
+    {
+      "slug": "portfolio-and-trading-research",
+      "fitScore": 84,
+      "bestFor": "Screening Indian shares, testing a filter on past data and watching a portfolio.",
+      "limitations": "The AI assistant is capped at 7 to 40 credits a month and covers India only.",
+      "implementationNote": "Start on the free account, build one screen and follow it for a month before paying."
+    }
+  ],
+  "evidence": "A January 2026 hands-on review by rival site Strike rated its data accuracy and depth 5 out of 5, but reported complaints about slow customer support.",
+  "sources": [
+    "https://trendlyne.com/subscription/plans/",
+    "https://www.strike.money/reviews/trendlyne",
+    "https://tapetide.com/compare/stock-research-subscription-prices-india.md",
+    "https://help.trendlyne.com/support/solutions/articles/84000352549-what-types-of-trendlyne-subscriptions-are-available-"
+  ],
+  "checkedAt": "2026-12-20"
+}

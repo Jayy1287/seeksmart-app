@@ -1,0 +1,64 @@
+{
+  "slug": "simply-wall-st",
+  "name": "Simply Wall St",
+  "vendor": "Simply Wall St",
+  "websiteUrl": "https://simplywall.st/",
+  "slice": "investing",
+  "categorySlug": "investing",
+  "shortDescription": "Turns company accounts into simple pictures and checks a share portfolio for value, debt, dividends and spread.",
+  "longDescription": "Simply Wall St is for people who invest their own savings and find company reports hard going. Each company gets a chart that sums up value, growth, past results, financial health and dividends, followed by a plain report. It covers more than 120,000 shares in over 90 markets. You can link a broker or import trades to see returns, income and how spread out your money is, and get updates on your holdings. An AI helper named Charlie answers questions within plan limits. The scores follow fixed rules and can miss what is special about a bank or a young firm. They are general information, so speak to a licensed adviser about your own situation.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It applies the same checks to licensed S&P Global data on over 120,000 shares and keeps track of your actual holdings. An assistant works company by company and may use old or wrong figures.",
+    "assistantInstead": "To learn what a price to earnings ratio or a dividend is, or to talk through one annual report, use an assistant."
+  },
+  "bestFor": "Private long-term investors who hold individual shares, especially in several countries.",
+  "notFor": "Day traders, people who hold only funds, or professionals who need detailed models.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 10.95,
+  "pricingNote": "Free plan with 5 company reports a month. The vendor page did not show prices to us; a 2026 review lists Premium at $10.95 a month and Unlimited at $21.50, probably billed yearly. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Morningstar",
+    "Koyfin",
+    "Trendlyne"
+  ],
+  "useCases": [
+    {
+      "slug": "portfolio-and-trading-research",
+      "fitScore": 80,
+      "bestFor": "Checking shares and a personal portfolio without reading full accounts.",
+      "limitations": "Scores are simplified, and some users report slow data updates and trouble linking brokers.",
+      "implementationNote": "Add your holdings on the free plan and look first at debt and at how much sits in one company."
+    },
+    {
+      "slug": "personal-finance",
+      "fitScore": 66,
+      "bestFor": "Seeing dividends, returns and spread across several share accounts.",
+      "limitations": "It ignores cash, pensions and most funds, so it is only part of the picture.",
+      "implementationNote": "Import trades once, then review the portfolio monthly and not daily."
+    }
+  ],
+  "evidence": "Wall Street Survivor's 2026 review praised its global coverage and portfolio view but noted limited customisation and complaints about data updates; it uses affiliate links.",
+  "sources": [
+    "https://simplywall.st/plans",
+    "https://www.wallstreetsurvivor.com/simplywallst-review/"
+  ],
+  "checkedAt": "2026-12-20"
+}

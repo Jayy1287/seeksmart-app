@@ -1,0 +1,201 @@
+{
+  "slice": "investing",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most where the work is reading: filings, expert interviews, deal files and company records, especially when each answer links to its source. It also makes testing a trading idea far quicker. It does not predict prices reliably, and we found no independently audited live record for tools that claim to, so a person must still make and own each investment decision.",
+  "useCases": [
+    {
+      "slug": "market-intelligence",
+      "outcome": "You know who the competitors, suppliers and possible targets are, and hear about changes soon after they happen.",
+      "painPoints": [
+        "Useful facts are scattered across filings, paid reports, news and people's heads",
+        "Small private companies rarely show up in ordinary searches",
+        "Reports are out of date soon after they are finished"
+      ],
+      "requiredInputs": [
+        "A list of companies or a clear description of the market",
+        "The questions you need answered and how often",
+        "A list of research services you already pay for"
+      ],
+      "successMetrics": [
+        "Hours spent per company or market brief",
+        "Share of known companies the tool finds in a test list",
+        "Share of sampled facts that match the source"
+      ],
+      "implementationSteps": [
+        "Pick one market your team already knows well",
+        "Trial two tools with the same ten questions",
+        "Check a sample of facts against the original source",
+        "Set alerts only for companies you will act on"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "I want to know what my competitors are up to without checking their websites every day",
+        "How do I find all the small family firms that make this one part?",
+        "I have a meeting with a company on Thursday and know nothing about their industry",
+        "Is this market actually growing or is everyone just saying so?",
+        "I need a list of businesses we could buy in our area",
+        "Who has put money into companies like mine?",
+        "I want to hear what former staff and customers really think of this company",
+        "We keep finding out about big news in our trade a month late"
+      ]
+    },
+    {
+      "slug": "diligence-document-analysis",
+      "outcome": "Every file in a deal has been read against the same checklist, and each finding points to its page.",
+      "painPoints": [
+        "Thousands of files arrive with only days to read them",
+        "Risky clauses sit in contracts nobody had time to open",
+        "Different people read files in different ways and miss gaps"
+      ],
+      "requiredInputs": [
+        "Access to the data room and permission to use AI on its files",
+        "A checklist of questions and terms that matter",
+        "A lawyer, accountant or deal lead to review the findings"
+      ],
+      "successMetrics": [
+        "Share of files reviewed before the deadline",
+        "Missed issues found when a sample is checked by hand",
+        "Days from opening the room to a first findings list"
+      ],
+      "implementationSteps": [
+        "Confirm the confidentiality agreement allows AI tools",
+        "Test on a closed deal with known issues",
+        "Run the same checklist over every file",
+        "Have a qualified person check each important finding at its source"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-8 weeks",
+      "asks": [
+        "We are buying a business and they have sent us 4,000 files to read by Friday",
+        "I need to know if any of these contracts end when the owner changes",
+        "Can something read all these leases and tell me when each one runs out?",
+        "I am selling my company and need to share private papers safely with buyers",
+        "Our lawyers charge by the hour to read everything, can we narrow it down first?",
+        "How do I spot what is missing from the paperwork they gave us?",
+        "Buyers keep asking the same questions and we keep digging for the answer",
+        "I want to hide people's names in hundreds of documents before we share them"
+      ]
+    },
+    {
+      "slug": "portfolio-and-trading-research",
+      "outcome": "You choose and watch investments using checked figures and tested rules, with a written reason for each decision.",
+      "painPoints": [
+        "Company reports are long, technical and easy to misread",
+        "Trading ideas are tried with real money before being tested",
+        "Nobody notices when a holding changes until the price has moved"
+      ],
+      "requiredInputs": [
+        "A list of holdings or companies to follow",
+        "Your aim, time frame and the loss you can accept",
+        "A written rule or question to test"
+      ],
+      "successMetrics": [
+        "Share of decisions with a written, sourced reason",
+        "Gap between tested results and paper trading results after costs",
+        "Time taken to review each holding after results"
+      ],
+      "implementationSteps": [
+        "Write down the aim and the most you can afford to lose",
+        "Start with a free plan or a small watch list",
+        "Check figures against company filings and test rules on unseen data",
+        "Use pretend money first, then review with a licensed adviser where needed"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-3 months",
+      "asks": [
+        "I have some savings in shares and no idea if they are any good",
+        "Is this company in too much debt?",
+        "I have a rule for buying and selling, how do I find out if it would have worked?",
+        "Tell me when something important happens to the companies I own",
+        "I do not understand company accounts but want to pick my own shares",
+        "All my money seems to be in the same kind of company, is that bad?",
+        "I spend every results season typing numbers into spreadsheets",
+        "I want to invest in companies abroad but the reports are in another language",
+        "Can a computer watch the market while I am at work?"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "read-every-file-before-you-buy",
+      "name": "Read every file before you buy a business",
+      "description": "Run one checklist over the whole data room, then have the deal lead and lawyer check each important finding at its source.",
+      "painPoint": "Deal teams sample documents because there is no time to read them all, so problems surface after signing.",
+      "expectedBenefit": "Fewer surprises after completion and earlier decisions to walk away from weak deals.",
+      "startingPoint": "Take a deal you have already closed, rerun the checklist with the tool and compare it with what your advisers found.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-8 weeks",
+      "successMetrics": [
+        "Share of files reviewed before the deadline",
+        "Known issues found in the test deal",
+        "Adviser hours spent on first reading"
+      ],
+      "businessFunction": "finance",
+      "industries": [
+        "private-equity-and-investing",
+        "real-estate",
+        "legal-services"
+      ],
+      "useCases": [
+        "diligence-document-analysis",
+        "contract-review"
+      ]
+    },
+    {
+      "slug": "find-companies-others-miss",
+      "name": "Find private companies other buyers miss",
+      "description": "Describe the kind of business you want, build a list from company records and keep watch for changes in owners, size or funding.",
+      "painPoint": "Search engines favour firms with good websites, so small owner-run companies and early start-ups stay hidden.",
+      "expectedBenefit": "A longer and better matched list of targets, with less time lost on poor fits.",
+      "startingPoint": "Write down 50 companies you already know in one field and see how many each tool finds.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "2-6 weeks",
+      "successMetrics": [
+        "Share of known companies found",
+        "Share of listed companies that fit the brief",
+        "New conversations started each month"
+      ],
+      "businessFunction": "sales",
+      "industries": [
+        "private-equity-and-investing",
+        "consulting-and-agencies",
+        "banking-and-payments"
+      ],
+      "useCases": [
+        "market-intelligence",
+        "lead-enrichment"
+      ]
+    },
+    {
+      "slug": "test-trading-ideas-first",
+      "name": "Test a trading idea before risking savings",
+      "description": "Write the rule down, try it on past prices with costs included, then follow it with pretend money before using real funds.",
+      "painPoint": "People act on tips and hunches, and learn that a rule does not work only after losing money.",
+      "expectedBenefit": "Weak ideas are dropped cheaply, and expectations are more realistic. It does not guarantee a profit.",
+      "startingPoint": "Choose one simple rule, keep the latest two years of prices aside and test on them once.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-3 months",
+      "successMetrics": [
+        "Result on unseen data after costs",
+        "Largest fall in value during the test",
+        "Gap between test and paper trading"
+      ],
+      "businessFunction": "personal",
+      "industries": [
+        "individuals-and-households",
+        "private-equity-and-investing"
+      ],
+      "useCases": [
+        "portfolio-and-trading-research"
+      ]
+    }
+  ],
+  "gaps": "We found no independently audited live record for share-picking scores, so Danelfin was left out. Keye and ToltIQ, which analyse deal files, had no named customers we could check. Canoe Intelligence, which reads private fund statements, looks strong and won a Euromoney award in 2026, but its site refused automated access and no price note could be settled. Fiscal.ai and Nansen also blocked access, so crypto research is not covered. Two searches for Brazil, Saudi Arabia and Nigeria found no strong local product, though press reports say Brazil's exchange gives investors free share analysis from Bridgewise, which is worth checking next. Evidence for Drooms and Daloopa rests mainly on the vendors."
+}

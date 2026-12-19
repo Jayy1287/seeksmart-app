@@ -1,0 +1,85 @@
+{
+  "slug": "hebbia",
+  "name": "Hebbia",
+  "vendor": "Hebbia",
+  "websiteUrl": "https://www.hebbia.com/",
+  "slice": "investing",
+  "categorySlug": "investing",
+  "shortDescription": "Asks the same set of questions of thousands of deal documents at once and fills a grid with cited answers.",
+  "longDescription": "Hebbia's main tool, Matrix, looks like a spreadsheet. Each row is a document or company, each column is a question, and the cells fill with answers that link back to the source passage. Teams load data rooms, credit agreements, filings and expert call notes, or connect file stores and paid data services they already subscribe to. The results can then be turned into a memo or slides. Private equity, credit and banking teams use it to screen deals and compare contracts, and law firms use it on transactions. A deal professional or lawyer must check the cited passages before the output goes into a committee paper or contract advice.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It runs dozens of questions across thousands of files in one grid, keeps a citation for each cell and respects who may see what. An assistant handles a limited batch of files and gives no repeatable table at that size.",
+    "assistantInstead": "For ten or twenty documents, upload them to an assistant and ask for a comparison table with page references."
+  },
+  "bestFor": "Private equity, credit, banking and legal teams that review large document sets on every deal.",
+  "notFor": "Small investors, one-off reviews, or work where the main problem is messy spreadsheets and not documents.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "private-equity-and-investing",
+    "banking-and-payments",
+    "legal-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; quote after a demo. Sacra, an outside research firm, compares the cost with a yearly Bloomberg Terminal subscription. Checked 20 December 2026.",
+  "integrations": [
+    "SharePoint",
+    "Box",
+    "FactSet",
+    "S&P Capital IQ",
+    "PitchBook",
+    "Intralinks",
+    "Snowflake",
+    "Salesforce"
+  ],
+  "alternatives": [
+    "Rogo",
+    "AlphaSense",
+    "Keye",
+    "Harvey"
+  ],
+  "useCases": [
+    {
+      "slug": "diligence-document-analysis",
+      "fitScore": 92,
+      "bestFor": "Reading a full data room or a stack of credit agreements against one checklist.",
+      "limitations": "Answers depend on clear questions, and scanned or poorly labelled files need care.",
+      "implementationNote": "Build the grid from a closed deal first and compare it with what your team found."
+    },
+    {
+      "slug": "contract-review",
+      "fitScore": 73,
+      "bestFor": "Pulling the same terms from hundreds of agreements during a transaction.",
+      "limitations": "It is not a contract drafting or negotiation tool, and a lawyer must confirm the terms.",
+      "implementationNote": "Start with five clauses that always matter and check every cell in a sample of 30."
+    },
+    {
+      "slug": "market-intelligence",
+      "fitScore": 74,
+      "bestFor": "Comparing filings and calls across a whole group of companies.",
+      "limitations": "Paid research arrives only through subscriptions you hold elsewhere.",
+      "implementationNote": "List the data services you already pay for and confirm each connection before signing."
+    }
+  ],
+  "evidence": "Sacra, an outside research firm, reports customers at a third of the largest global asset managers, private equity firms and the US Air Force, and estimates $48 million in recurring revenue in August 2026.",
+  "sources": [
+    "https://www.hebbia.com/",
+    "https://www.hebbia.com/matrix/",
+    "https://sacra.com/c/hebbia/"
+  ],
+  "checkedAt": "2026-12-20"
+}

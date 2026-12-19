@@ -1,0 +1,60 @@
+{
+  "slug": "trendspider",
+  "name": "TrendSpider",
+  "vendor": "TrendSpider",
+  "websiteUrl": "https://trendspider.com/",
+  "slice": "investing",
+  "categorySlug": "investing",
+  "shortDescription": "Scans markets for chart patterns, tests trading rules on past prices and runs alerts or trading bots without code.",
+  "longDescription": "TrendSpider is for active traders who work from price charts. It marks patterns and trend lines automatically, scans many shares for a setup and lets you test a set of rules on past prices by filling in conditions, not writing code. You can train a small prediction model, then turn a tested idea into an alert or a bot that runs in the cloud. An assistant called Sidekick builds strategies and explains charts and filings on request. A good result on past prices often fails in live markets, and fees make that worse, so use small sums and stop limits. It is not financial advice, and you remain responsible for every trade.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously",
+      "proprietary-data"
+    ],
+    "why": "It works on live and historical market data, tests rules candle by candle and keeps watching after you log off. An assistant can describe a strategy, but has no price feed or unattended alerts of this kind.",
+    "assistantInstead": "If you only want a chart pattern or trading term explained, ask an assistant."
+  },
+  "bestFor": "Experienced private traders who already have rules in mind and want to test and automate them without programming.",
+  "notFor": "Beginners, long-term investors, or anyone who would find the yearly cost large compared with what they trade.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "private-equity-and-investing"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 82,
+  "pricingNote": "Standard plan is $82 a month when bought directly, or $89 after a $5 seven-day trial; yearly billing costs less and sales are frequent. No free plan. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "TradingView",
+    "Trade Ideas",
+    "QuantConnect"
+  ],
+  "useCases": [
+    {
+      "slug": "portfolio-and-trading-research",
+      "fitScore": 83,
+      "bestFor": "Testing chart-based trading rules and watching for setups all day.",
+      "limitations": "Every plan includes only 25 Sidekick messages, and the cheapest limits test history and scan speed.",
+      "implementationNote": "Write one rule down in plain words, test it, then run alerts for a month before letting a bot trade."
+    }
+  ],
+  "evidence": "StockBrokers.com tested it from idea to live bot and scored it 4 out of 5 in December 2026, praising features and marking it down on cost and complexity.",
+  "sources": [
+    "https://trendspider.com/pricing/",
+    "https://www.stockbrokers.com/review/tools/trendspider"
+  ],
+  "checkedAt": "2026-12-20"
+}

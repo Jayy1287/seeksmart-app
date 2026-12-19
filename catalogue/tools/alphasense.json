@@ -1,0 +1,82 @@
+{
+  "slug": "alphasense",
+  "name": "AlphaSense",
+  "vendor": "AlphaSense",
+  "websiteUrl": "https://www.alpha-sense.com/",
+  "slice": "investing",
+  "categorySlug": "investing",
+  "shortDescription": "Searches company filings, broker research and interviews with industry insiders, then writes a cited answer or comparison.",
+  "longDescription": "AlphaSense is a paid research library with AI search on top. It holds more than 500 million documents, including company filings, earnings calls, broker research and the Tegus collection of interviews with former staff, customers and suppliers. Ask a question and it returns an answer with links to the passages behind it, or a table comparing several companies. Alerts follow companies and topics, and firms can add their own files. Investment teams use it to test an idea or prepare for a deal, and strategy teams use it to follow competitors. Analysts should open the cited passage before relying on a figure, and it does not give personal investment advice.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It licenses broker research and expert interviews that are not on the open web, and searches them alongside filings. An assistant cannot read that material without a subscription of its own.",
+    "assistantInstead": "If public filings, news and one or two companies are enough, an assistant with web search and the uploaded reports will do."
+  },
+  "bestFor": "Investment, strategy and advisory teams that research companies or industries every week and need paid sources in one place.",
+  "notFor": "Private investors, occasional projects, or teams that only need share prices and basic accounts.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "private-equity-and-investing",
+    "consulting-and-agencies",
+    "pharmaceutical-and-life-sciences",
+    "banking-and-payments"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; quote needed. Sacra, an outside research firm, puts it at $10,000 to $20,000 per seat a year on annual contracts. Checked 20 December 2026.",
+  "integrations": [
+    "Excel",
+    "PowerPoint",
+    "MCP",
+    "API"
+  ],
+  "alternatives": [
+    "Hebbia",
+    "Rogo",
+    "Third Bridge"
+  ],
+  "useCases": [
+    {
+      "slug": "market-intelligence",
+      "fitScore": 94,
+      "bestFor": "Following companies, competitors and industries through research you cannot find by web search.",
+      "limitations": "The cost is hard to justify for light use, and broker coverage depends on what your firm may access.",
+      "implementationNote": "Trial it on a question your team has already answered and check what it adds or misses."
+    },
+    {
+      "slug": "portfolio-and-trading-research",
+      "fitScore": 86,
+      "bestFor": "Testing an investment idea against filings, calls and expert interviews.",
+      "limitations": "It is for fundamental research. It does not test trading rules or place orders.",
+      "implementationNote": "Set alerts for each holding and review the first two weeks for noise."
+    },
+    {
+      "slug": "diligence-document-analysis",
+      "fitScore": 78,
+      "bestFor": "Adding outside evidence, such as customer interviews, to a deal file.",
+      "limitations": "Dedicated deal tools go deeper into a seller's raw financial files.",
+      "implementationNote": "Check which deal documents may be uploaded under your confidentiality agreement."
+    }
+  ],
+  "evidence": "Sacra, an independent research firm, estimates $700 million in annual recurring revenue and over 7,000 enterprise customers in June 2026.",
+  "sources": [
+    "https://www.alpha-sense.com/",
+    "https://www.alpha-sense.com/pricing/",
+    "https://sacra.com/c/alphasense/"
+  ],
+  "checkedAt": "2026-12-20"
+}

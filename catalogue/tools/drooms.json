@@ -1,0 +1,70 @@
+{
+  "slug": "drooms",
+  "name": "Drooms",
+  "vendor": "Drooms",
+  "websiteUrl": "https://drooms.com/",
+  "slice": "investing",
+  "categorySlug": "investing",
+  "shortDescription": "Secure European data room that answers questions across a deal's files and pulls key terms from leases into a table.",
+  "longDescription": "Drooms is an online data room where a seller shares confidential files with buyers and advisers under strict access rules. Its AI sorts uploads into the right folders, hides personal details, translates documents and answers questions with links to the source page. A table view extracts facts from leases and energy certificates into a report that can be exported, which suits property portfolios. The Q&A section and activity reports record who asked and opened what. Property owners, advisers, law firms and companies selling a business use it. Lawyers and surveyors must check extracted terms before they enter a contract, report or price.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "The AI works inside the room where the deal happens, keeping permissions, an activity record and a certified archive. Files do not have to be copied into an outside assistant, which sellers often forbid.",
+    "assistantInstead": "If you are reviewing a few leases that you are allowed to upload, an assistant can build the same table."
+  },
+  "bestFor": "European property, law and M&A teams that must run a sale or purchase with data held in Europe.",
+  "notFor": "Buyers who do not control the data room, or analysis of large spreadsheets of sales data.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "real-estate",
+    "private-equity-and-investing",
+    "legal-services"
+  ],
+  "regions": {
+    "availability": [
+      "europe",
+      "uk-ireland"
+    ],
+    "note": "Data is hosted in Europe and sales and support centre on European deals."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 20.31,
+  "pricingNote": "Free for 2 users and 150 MB. The page shows paid plans from €19 a month, about $20.31, rising with storage and users; Enterprise by quote. Full AI needs the Business plan. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Datasite",
+    "Ansarada",
+    "Imprima"
+  ],
+  "useCases": [
+    {
+      "slug": "diligence-document-analysis",
+      "fitScore": 84,
+      "bestFor": "Running a property or company sale and finding terms across the whole room.",
+      "limitations": "The table view is aimed at leases and energy certificates, and other contracts need more manual work.",
+      "implementationNote": "Set up the free account with a closed deal and check 20 answers against the files."
+    },
+    {
+      "slug": "tenant-and-lease-management",
+      "fitScore": 66,
+      "bestFor": "Pulling lease dates, rents and clauses from a property portfolio.",
+      "limitations": "It does not collect rent or manage tenants day to day.",
+      "implementationNote": "Extract one building first and have the property manager correct the table."
+    }
+  ],
+  "evidence": "Vendor sources only: the company reports over 40,000 clients and 50,000 projects; a ProvenExpert page shows 4.5 out of 5 from just 24 Google reviews.",
+  "sources": [
+    "https://drooms.com/pricing-drooms/",
+    "https://drooms.com/drooms-intelligence/",
+    "https://www.provenexpert.com/de-de/drooms/"
+  ],
+  "checkedAt": "2026-12-20"
+}

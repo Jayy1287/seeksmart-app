@@ -1,0 +1,71 @@
+{
+  "slug": "linqalpha",
+  "name": "LinqAlpha",
+  "vendor": "LinqAlpha",
+  "websiteUrl": "https://linqalpha.com/",
+  "slice": "investing",
+  "categorySlug": "investing",
+  "shortDescription": "Researches listed companies across 139 countries by reading filings and earnings calls in their original languages.",
+  "longDescription": "LinqAlpha is a research platform for professional investors who hold shares outside the US. It reads company filings, earnings calls and investor presentations in more than 30 languages, then answers questions, screens companies, follows themes and compares competitors, with the source text attached. In Korea it covers stock exchange filings from 2,845 listed companies going back to 2001. Firms can use the platform directly or feed its prepared data into their own AI tools. Hedge funds, asset managers and securities firms use it. Translated or summarised statements can lose detail, so an analyst should check the original filing, and the output is research and not a trade recommendation.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It keeps millions of filings and call transcripts from over 100 countries cleaned, dated and linked to the source, and watches for new ones. An assistant finds foreign-language filings patchily and cannot monitor a whole market.",
+    "assistantInstead": "To understand one foreign company's annual report, upload the document to an assistant and ask for a translated summary."
+  },
+  "bestFor": "Hedge funds, asset managers and securities firms that follow companies in Asia, Europe and other non-English markets.",
+  "notFor": "Private investors, or funds that only follow large US companies already covered by cheaper services.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "private-equity-and-investing",
+    "banking-and-payments"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; request a demo for a quote. Checked 20 December 2026.",
+  "integrations": [
+    "API"
+  ],
+  "alternatives": [
+    "AlphaSense",
+    "Rogo",
+    "Quartr"
+  ],
+  "useCases": [
+    {
+      "slug": "portfolio-and-trading-research",
+      "fitScore": 87,
+      "bestFor": "Screening and following companies whose filings are not in English.",
+      "limitations": "It gives research signals and does not test or place trades.",
+      "implementationNote": "Pilot it on one market your team finds hard to read, such as Korea or Japan."
+    },
+    {
+      "slug": "market-intelligence",
+      "fitScore": 82,
+      "bestFor": "Comparing competitors and suppliers across several countries.",
+      "limitations": "It is centred on listed companies, so private firms are thinly covered.",
+      "implementationNote": "Write down the themes you follow now and set one monitor for each."
+    }
+  ],
+  "evidence": "The Asia Business Daily reported in September 2026 that Fidelity International built an in-house research agent on LinqAlpha's data, used by more than 200 analysts.",
+  "sources": [
+    "https://linqalpha.com/",
+    "https://en.sedaily.com/business/2026/07/02/financial-ai-agent-startup-linkalpha-raises-34-billion-won",
+    "https://view.asiae.co.kr/en/article/2026093008473087123"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "grata",
+  "name": "Grata",
+  "vendor": "Datasite",
+  "websiteUrl": "https://grata.com/",
+  "slice": "investing",
+  "categorySlug": "investing",
+  "shortDescription": "Finds private companies that fit a buyer's brief, including small owner-run firms, and shows signs that they may sell.",
+  "longDescription": "Grata is a search engine for private companies. A deal team describes the kind of business it wants, such as a regional firm that tests medical devices, and Grata returns companies based on what they do instead of a broad industry code. Each profile has size estimates, ownership, contacts and, for many European firms, filed accounts. Teams build target lists, map a market, see past deals and send results to their customer system. Private equity firms, investment banks and company acquisition teams use it. Headcount, revenue and ownership are often estimates, so confirm them with the company or official filings before making an approach or setting a price.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It keeps its own dataset of over 24 million companies, executives and deals, searchable by business activity. An assistant finds the firms with good websites and press coverage and misses many small private ones.",
+    "assistantInstead": "If you need a dozen known names in a sector, an assistant with web search can list them."
+  },
+  "bestFor": "Private equity, investment banking and acquisition teams that look for private companies every week.",
+  "notFor": "One-off searches, very early start-ups, or small firms that cannot justify a yearly contract.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "private-equity-and-investing",
+    "consulting-and-agencies",
+    "banking-and-payments"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price. Capterra lists a starting price of $15,000 a year, as reported by rival Landbase on 17 December 2026. Checked 20 December 2026.",
+  "integrations": [
+    "Excel",
+    "MCP",
+    "API"
+  ],
+  "alternatives": [
+    "PitchBook",
+    "Inven",
+    "Tracxn",
+    "Harmonic"
+  ],
+  "useCases": [
+    {
+      "slug": "market-intelligence",
+      "fitScore": 87,
+      "bestFor": "Mapping a fragmented industry and listing possible acquisitions.",
+      "limitations": "Company figures are partly estimated, and lists need cleaning by hand.",
+      "implementationNote": "Test it with 50 companies you know well and count how many it finds and gets right."
+    },
+    {
+      "slug": "lead-enrichment",
+      "fitScore": 70,
+      "bestFor": "Adding owners, size and contacts to a list of private companies.",
+      "limitations": "Made for deal teams and expensive as a general contact database.",
+      "implementationNote": "Check a sample of contacts and your privacy duties before sending anything."
+    }
+  ],
+  "evidence": "G2 showed 4.8 out of 5 from 79 reviews in December 2026, as reported by rival Landbase.",
+  "sources": [
+    "https://grata.com/our-data",
+    "https://grata.com/pricing",
+    "https://www.landbase.com/blog/grata-alternatives"
+  ],
+  "checkedAt": "2026-12-20"
+}
