@@ -1,0 +1,33 @@
+{
+  "slug": "optro",
+  "name": "Optro",
+  "vendor": "Optro (formerly AuditBoard)",
+  "websiteUrl": "https://optro.ai/",
+  "slice": "tax-and-audit",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Internal audit and controls platform, formerly AuditBoard, whose agents test evidence and build linked workpapers.",
+  "longDescription": "Optro is where an internal audit department keeps its controls, risks, audit plans and findings. It was called AuditBoard until its recent rebrand. Its autonomous testing reads evidence such as long PDFs and recorded walkthroughs, then runs attribute tests like user access reviews and bank reconciliations, recording each step. Results come out as Excel workpapers that link back to the source, and can be pushed into the audit record. Other modules cover operational audits, risk, cyber and supplier risk. Internal audit, controls and compliance teams at large organisations use it. An auditor must review every test result and make the final judgement.",
+  "edge": {
+    "types": ["acts-in-systems", "professional-output"],
+    "why": "It pulls controls and evidence from the company's audit record, runs each test with a logged trail and returns cited workpapers to the same place. An assistant can read one file but keeps no controls register, review state or history.",
+    "assistantInstead": "If you run a handful of checks a year, an assistant can help draft the test steps and a spreadsheet can hold the results."
+  },
+  "bestFor": "Internal audit teams in large companies that test hundreds of controls and report to an audit committee.",
+  "notFor": "Accounting firms doing client audits, or small companies without an internal audit function.",
+  "audience": ["mid-market", "enterprise"],
+  "industries": [],
+  "regions": {"availability": ["global"], "note": null},
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; you request a demo and a quote. Checked 19 December 2026.",
+  "integrations": ["Microsoft Excel"],
+  "alternatives": ["Fieldguide", "DataSnipper", "Workiva"],
+  "useCases": [
+    {"slug": "audit-automation", "fitScore": 85, "bestFor": "Testing internal controls from messy evidence, with workpapers linked to the source.", "limitations": "Built for internal audit, not external audit opinions, and the testing agents came with a 2026 acquisition.", "implementationNote": "Repeat last year's tests on a few controls and compare the agent's conclusions with your auditors' before relying on it."},
+    {"slug": "compliance-evidence-collection", "fitScore": 79, "bestFor": "Keeping controls, evidence and owners in one record across several frameworks.", "limitations": "Heavier than a small firm needs for a single security certificate.", "implementationNote": "Remove duplicate controls before you load them."}
+  ],
+  "evidence": "OCBC Bank's head of group audit said in June 2026 that it uses the platform to modernise internal audit; Optro reports top audit management marks in the Forrester Wave for Q2 2026.",
+  "sources": ["https://optro.ai/", "https://optro.ai/product/autonomous-testing", "https://optro.ai/blog/optro-named-a-leader-in-the-forrester-wave-governance-risk-and-compliance-platforms-q2-2026", "https://en.prnasia.com/releases/apac/optro-accelerates-global-growth-with-singapore-hub-delivering-agentic-grc-to-apac-enterprises-537950.shtml"],
+  "checkedAt": "2026-12-19"
+}

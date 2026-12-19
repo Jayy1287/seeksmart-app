@@ -1,0 +1,79 @@
+{
+  "slice": "tax-and-audit",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most where rules are fixed and the paperwork is heavy: reading tax documents, working out sales tax across places, matching audit samples to evidence and checking every ledger entry instead of a sample. It is weak on judgement, such as an unusual deduction, a disputed position or an audit opinion. The taxpayer, tax adviser or auditor who signs stays responsible and must review the work.",
+  "useCases": [
+    {
+      "slug": "tax-compliance",
+      "outcome": "Returns go in on time, figures trace back to records, and a qualified person spends time on the doubtful points instead of typing.",
+      "painPoints": ["Records are scattered and gathered in a rush before the deadline", "Rules and rates differ by state, region or country and keep changing", "People miss deductions, or claim ones they cannot support"],
+      "requiredInputs": ["Last year's return and any letters from the tax office", "Income, expense and sales records for the full period", "A list of every place where you live, sell or employ people"],
+      "successMetrics": ["Returns filed on time without penalties", "Hours spent preparing each return", "Corrections found at review or raised by the tax office"],
+      "implementationSteps": ["Write down which taxes you owe, where and when", "Connect or upload one past period and compare the result with what was filed", "Have a tax adviser review the differences and unusual items", "File the next period with a named person approving it, and keep the evidence"],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-6 weeks",
+      "asks": ["I drive for a delivery app and have no idea what I can claim back", "My tax return is due next week and my receipts are in a carrier bag", "I sell candles online and now they say I owe tax in other states", "I got a letter from the tax office and I am scared to open it", "I think I pay too much tax every year but cannot prove it", "How much of my pay should I put aside for tax", "We are a small accounting practice drowning in returns every spring", "I need to know whether this rule applies to my client, with proof"]
+    },
+    {
+      "slug": "audit-automation",
+      "outcome": "Auditors test more of the records with less copying, and every conclusion links to evidence a reviewer can open.",
+      "painPoints": ["Staff spend days ticking figures against invoices and bank statements", "Small samples can miss the one entry that matters", "Evidence arrives late, in the wrong form or without a clear trail"],
+      "requiredInputs": ["A complete ledger export that agrees to the trial balance", "Supporting documents such as invoices, contracts and bank statements", "An audit plan stating risks, tests and who reviews them"],
+      "successMetrics": ["Hours per test or engagement", "Share of transactions examined", "Review points raised after testing"],
+      "implementationSteps": ["Pick one repetitive test, such as matching invoices to payments", "Rerun a finished audit and compare the results with the original", "Agree how staff check and record what the tool did", "Use it on a live audit with full review before adding more tests"],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "4-12 weeks",
+      "asks": ["I spend all day matching invoices to a spreadsheet and ticking boxes", "We only check twenty payments out of thousands and I worry what we miss", "Our auditors are coming and I cannot find half the papers they want", "How can I spot odd entries someone made late at night", "The numbers in the annual report have to match and I check them by hand", "My boss wants proof of every check we did last year", "We cannot hire enough juniors to get through the busy season"]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "file-your-own-taxes-without-panic",
+      "name": "File your own taxes without the yearly panic",
+      "description": "Use an app built for your country to sort income and costs during the year, look for deductions you can support and file, with a tax professional checking where the plan includes one.",
+      "painPoint": "Self-employed and salaried people leave tax to the last week, miss deductions and worry about mistakes.",
+      "expectedBenefit": "Fewer missed deductions and late penalties, and a clear idea of what to set aside.",
+      "startingPoint": "Find last year's return, choose a service that covers your country, and compare its free estimate or trial result with that return.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": ["Return filed before the deadline", "Hours spent gathering records", "Deductions backed by a receipt"],
+      "businessFunction": "personal",
+      "industries": ["individuals-and-households", "media-and-creators", "local-services"],
+      "useCases": ["tax-compliance", "personal-finance"]
+    },
+    {
+      "slug": "stay-on-top-of-sales-tax",
+      "name": "Stay on top of sales tax as you sell in more places",
+      "description": "Connect your shop and billing system to a service that watches where you owe tax, registers you there and files each return.",
+      "painPoint": "Online sellers pass a threshold without noticing and find out when a tax office writes to them.",
+      "expectedBenefit": "Tax is charged correctly and filed on time, with less risk of back tax and penalties.",
+      "startingPoint": "Total your last twelve months of sales by state or country, then ask a tax adviser about any place you may already owe.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 weeks",
+      "successMetrics": ["Places registered on time", "Late filing penalties", "Hours spent on returns each month"],
+      "businessFunction": "finance",
+      "industries": ["ecommerce", "saas-teams", "retail-and-hospitality"],
+      "useCases": ["tax-compliance"]
+    },
+    {
+      "slug": "test-every-transaction",
+      "name": "Check every transaction, not just a sample",
+      "description": "Score the whole ledger for unusual entries, then match the risky ones to their documents with a link kept for the reviewer.",
+      "painPoint": "Auditors tick small samples by hand, so odd entries slip through and juniors lose weeks to copying.",
+      "expectedBenefit": "Testing effort goes to the entries most likely to be wrong, with a clearer evidence trail.",
+      "startingPoint": "Take one audit finished last year, rerun a single test on the full ledger and compare the findings.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "4-12 weeks",
+      "successMetrics": ["Share of entries examined", "Hours spent matching documents", "Exceptions confirmed on review"],
+      "businessFunction": "finance",
+      "industries": ["finance-and-accounting", "professional-services", "public-sector"],
+      "useCases": ["audit-automation", "fraud-detection"]
+    }
+  ],
+  "gaps": "Tax tools remain national. One search each for Brazil and Japan found mostly vendor articles; one broad search naming Mexico, Nigeria, Indonesia and the UAE returned only US products, so those markets are uncovered rather than shown to be empty. India is served by ClearTax and Vyapar TaxOne in another slice. Newer US return preparers such as Byron and Magnetic were seen but not vetted. EY, Deloitte and PwC have strong audit AI, but these are their own in-house platforms. Independent accuracy tests for any of these tools were not found, and firm-level tools rarely publish prices."
+}

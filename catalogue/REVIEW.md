@@ -19,6 +19,7 @@ it is settled.
 - advertising: Optmyzr rating came from a search summary
 - ecommerce-growth: Photoroom price; Channable read through OMR and Shopify; Botika price is the yearly rate
 - sales-prospecting: Econodata price
+- tax-and-audit: Optro's Forrester marks come from its own page; Avalara's starting price only applies to some sellers
 
 ## Vendor evidence only (look for an independent source)
 - search-visibility: OtterlyAI, Advanced Web Ranking
@@ -47,7 +48,7 @@ social-and-influence.
 - First reserves: Entropik Decode, Nabla, HeartFlow, Track3D, Lorikeet
 - Site blocked, vet by hand: Medallia (pricing page only), Riskified (rejected partly for this), Buildxact, Hand Talk, INDmoney, Envision
 - Suggested for another slice: Keeper and Basis (tax-and-audit), Botpress (ai-infrastructure)
-- Not vetted: 11x, Orum, Lusha, FullEnrich, Adobe LLM Optimizer, BrightLocal, Replicant, Level AI, Krisp, Bloomreach, Coveo, Inriver, Plytix, FASHN, Cognigy, Channel Talk, Zoho Desk, Lunit, Harrison.ai
+- Not vetted: Byron, Magnetic, 11x, Orum, Lusha, FullEnrich, Adobe LLM Optimizer, BrightLocal, Replicant, Level AI, Krisp, Bloomreach, Coveo, Inriver, Plytix, FASHN, Cognigy, Channel Talk, Zoho Desk, Lunit, Harrison.ai
 
 ## Gaps found
 - Bangladesh, Nepal and Sri Lanka; Latin American and Arabic music and healthcare

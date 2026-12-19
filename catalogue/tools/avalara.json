@@ -1,0 +1,33 @@
+{
+  "slug": "avalara",
+  "name": "Avalara",
+  "vendor": "Avalara",
+  "websiteUrl": "https://www.avalara.com/",
+  "slice": "tax-and-audit",
+  "categorySlug": "finance",
+  "shortDescription": "Works out sales tax and VAT inside shop and accounting systems, then files returns and keeps exemption papers.",
+  "longDescription": "Avalara calculates the tax on each sale as it happens, using its own rates for more than 12,000 US jurisdictions and tax content for over 190 countries. It connects to shops, accounting systems and ERPs. Its agents then help with product classification, exemption certificates, filing, tax notices, registrations and e-invoicing documents, and Avi, the lead agent, answers questions and builds reports. What comes out is tax on the invoice, filed returns and records kept for an audit. Finance teams with many states, countries or wholesale customers use it. It does not prepare income tax returns. A tax specialist should approve product codes and review returns.",
+  "edge": {
+    "types": ["proprietary-data", "acts-in-systems"],
+    "why": "It holds maintained tax rates and rules, applies them at the checkout or invoice in real time, and files the resulting returns. An assistant cannot sit in the sales system or keep thousands of local rates current.",
+    "assistantInstead": "If you sell in one state or country with one rate, your shop software and a tax authority guide are enough, with an assistant to explain terms."
+  },
+  "bestFor": "Companies with many US states, exempt wholesale customers, an ERP or sales in several countries.",
+  "notFor": "Small single-channel shops, where a simpler filing service costs less and takes less setting up.",
+  "audience": ["mid-market", "enterprise"],
+  "industries": ["ecommerce", "manufacturing-and-logistics", "retail-and-hospitality", "saas-teams"],
+  "regions": {"availability": ["global"], "note": "The published plans cover US sellers, including their sales into Canada. VAT, e-invoicing and other countries are quoted."},
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 69,
+  "pricingNote": "US sellers under $50 million revenue: $69 per state a month if you qualify for the Streamlined Sales Tax scheme, otherwise $79 with a three-state minimum ($237). Filing included. The rest is quoted; a June 2026 review cites a median contract of $16,784. Checked 19 December 2026.",
+  "integrations": ["Shopify", "QuickBooks", "NetSuite", "SAP", "Microsoft Dynamics", "Stripe", "WooCommerce", "Salesforce"],
+  "alternatives": ["Numeral", "Vertex", "TaxJar", "Fonoa"],
+  "useCases": [
+    {"slug": "tax-compliance", "fitScore": 86, "bestFor": "Sales tax and VAT across many places, systems and exempt customers.", "limitations": "Setup can take weeks, and reviewers report billing disputes and poorly rated connectors for QuickBooks and WooCommerce.", "implementationNote": "List where you owe tax first, get an itemised quote including renewal terms, and test your hardest products before going live."},
+    {"slug": "freight-and-customs", "fitScore": 62, "bestFor": "Assigning tariff codes to products sold across borders.", "limitations": "Covers classification and duty, not booking freight or acting as a customs broker.", "implementationNote": "Have a customs specialist check the codes for your best-selling items."}
+  ],
+  "evidence": "An independent CFO review of June 2026 calls it the most capable in its category, citing ratings of about 4 out of 5 on G2 and Capterra, while warning of cost, setup effort and weak connectors.",
+  "sources": ["https://avalara.com/ai", "https://www.avalara.com/us/en/products/sales-and-use-tax/pricing.html", "https://www.avalara.com/in/en-in/blog/avalara-introduces-agentic-ai.html", "https://eightx.co/blog/compare/reviews/avalara-for-ecommerce-review"],
+  "checkedAt": "2026-12-19"
+}

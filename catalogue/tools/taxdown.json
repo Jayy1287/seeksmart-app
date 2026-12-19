@@ -1,0 +1,33 @@
+{
+  "slug": "taxdown",
+  "name": "TaxDown",
+  "vendor": "TaxDown",
+  "websiteUrl": "https://taxdown.es/",
+  "slice": "tax-and-audit",
+  "categorySlug": "finance",
+  "shortDescription": "Spanish income tax service that imports your tax office data, looks for deductions and files once you approve.",
+  "longDescription": "TaxDown prepares the Spanish annual income tax return, the renta. You sign in with Cl@ve or a tax office reference number, it imports the data the Agencia Tributaria holds on you, asks about ten questions and checks them against a database of more than 250 national and regional deductions. The result is shown free. On a paid plan a tax adviser reviews the return, and TaxDown files it as a registered social collaborator after you confirm. Luz, its AI assistant, answers tax questions at any hour. Monthly plans for self-employed people add quarterly income tax and VAT returns. Employees, landlords, investors and freelancers in Spain use it, and a separate service runs in Mexico.",
+  "edge": {
+    "types": ["acts-in-systems", "regulated"],
+    "why": "It pulls your record from the Spanish tax office, runs it through a maintained deduction engine and submits the return under its social collaborator status. An assistant has no access to your tax record and cannot file for you.",
+    "assistantInstead": "If you only want a Spanish tax term explained, or your official draft is simple and you are happy to confirm it yourself, skip this."
+  },
+  "bestFor": "People taxed in Spain who suspect the official draft misses regional deductions, and want an adviser to check it before it goes in.",
+  "notFor": "Companies, people taxed outside Spain, and self-employed people in the Basque Country, Navarre, the Canaries, Ceuta or Melilla.",
+  "audience": ["individual"],
+  "industries": ["individuals-and-households"],
+  "regions": {"availability": ["europe", "latin-america"], "note": "The service described here is for Spanish tax only. A separate Mexican service runs at taxdown.com.mx; its terms and prices were not checked."},
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 3.1,
+  "pricingNote": "Free to calculate; filing from €35 a year (PRO), €45 (LIVE) or €65 (FULL), more for complex returns, renewing yearly. Monthly figure is €35 over 12 months at $1.07. Self-employed plans are €29.90 or €59.90 a month, three-month minimum. Checked 19 December 2026.",
+  "integrations": ["Agencia Tributaria", "Cl@ve"],
+  "alternatives": ["Accountable", "WISO Steuer", "Taxfix"],
+  "useCases": [
+    {"slug": "tax-compliance", "fitScore": 86, "bestFor": "Filing a personal Spanish return with deductions checked by region.", "limitations": "Spain's rules only, and the price rises with investments, crypto, rentals or foreign income.", "implementationNote": "Run the free calculation, compare it with the official draft, then decide whether to pay. Check the figures before you confirm."},
+    {"slug": "europe-business-operations", "fitScore": 66, "bestFor": "Spanish sole traders who want quarterly returns handled.", "limitations": "Personal tax and VAT only, with several territories excluded.", "implementationNote": "Confirm your region is covered and note the three-month minimum."}
+  ],
+  "evidence": "El Español reported in April 2026 that it has filed hundreds of thousands of returns as a social collaborator; the 4 million customers and EUR 383 average saving are the company's own figures.",
+  "sources": ["https://taxdown.es/precios", "https://taxdown.es/quienes-somos/", "https://www.elespanol.com/reportajes/20260408/ahorra-eur-declaracion-renta-sistema-millennials-alvaro-quique-joaquin/1003744198198_0.amp.html", "https://www.marketingdirecto.com/anunciantes-general/taxdown-consolida-apuesta-ia-lanzamiento-taxdown-ai"],
+  "checkedAt": "2026-12-19"
+}
