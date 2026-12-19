@@ -1,0 +1,174 @@
+{
+  "slice": "ai-infrastructure",
+  "checkedAt": "2026-12-20",
+  "summary": "These are building blocks for people who make software. They help most when a product needs its own adapted model, live speech, or an agent that acts for many users under control. They do not help someone who only wants a task done, and simple features are often cheaper with one ordinary model API and a database.",
+  "useCases": [
+    {
+      "slug": "model-hosting",
+      "outcome": "An open or self-trained model runs as a dependable service that your product can call, at a known cost per request.",
+      "painPoints": [
+        "The model works on a laptop but falls over when real customers arrive",
+        "Rented GPUs sit idle overnight while the bill keeps growing",
+        "One model supplier changes its prices or retires a model you rely on"
+      ],
+      "requiredInputs": [
+        "The model you want to run, or 50 to 100 real requests for choosing one",
+        "Expected requests an hour, including the busiest hour",
+        "Rules on where customer data may be processed"
+      ],
+      "successMetrics": [
+        "Cost per thousand requests",
+        "Delay at the busiest hour",
+        "Share of requests that fail"
+      ],
+      "implementationSteps": [
+        "Test two or three shared open models on your real requests",
+        "Compare price per use with renting a GPU at your true traffic",
+        "Deploy with a spending limit and alerts",
+        "Keep a second host ready for the day the first one fails"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-4 weeks",
+      "asks": [
+        "I trained a model for my project and need somewhere to run it",
+        "My app gets slow every time lots of people use the AI part",
+        "The AI bill went up again and I don't know how to bring it down",
+        "We want to use our own AI instead of sending everything to a big company",
+        "I need a computer with a strong graphics card, but only for a few hours",
+        "How do I put AI picture making inside my own app?",
+        "Our app breaks when the AI company has a bad day",
+        "自分で作ったAIモデルをお客さんに使ってもらうにはどうすればいい？"
+      ]
+    },
+    {
+      "slug": "agent-building",
+      "outcome": "A software agent finishes a defined job inside your systems, remembers what matters, and asks a person before risky steps.",
+      "painPoints": [
+        "The demo impressed everyone, but the agent gets stuck or repeats itself with real users",
+        "It forgets returning customers or repeats facts that are out of date",
+        "Nobody can say why the agent did something, or whose access it used"
+      ],
+      "requiredInputs": [
+        "One narrow job written as steps, with examples of good and bad results",
+        "Test accounts for each system the agent will touch",
+        "A named person who approves risky actions and reviews failures"
+      ],
+      "successMetrics": [
+        "Share of jobs finished without help",
+        "Wrong actions per hundred runs",
+        "Cost per finished job"
+      ],
+      "implementationSteps": [
+        "Write down what the agent may read, change and never touch",
+        "Build the plainest version and test it on 30 real cases",
+        "Add per-user permissions, approval steps and a log",
+        "Release to a few users and review every failure weekly"
+      ],
+      "effortLevel": "HIGH",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-3 months",
+      "asks": [
+        "I want my app's helper to actually book things, not just talk about it",
+        "Our chatbot forgets who the customer is every single time",
+        "How do I let AI send emails for my customers without giving it everyone's password?",
+        "It works when I show it to my boss and then fails with real people",
+        "I need it to check with me before it changes anything",
+        "The AI did something odd last night and I can't find out why",
+        "I'm a student making a robot helper and it loses track halfway through",
+        "Quero que o assistente do meu app faça tarefas sozinho, mas com segurança"
+      ]
+    },
+    {
+      "slug": "speech-and-vision-apis",
+      "outcome": "Your product can hear, speak or recognise what is in pictures and video, accurately enough for its users and setting.",
+      "painPoints": [
+        "Speech recognition fails on accents, noise and product names",
+        "A pause before each reply makes callers hang up or talk over the system",
+        "Hours of video cannot be searched because nobody has labelled them"
+      ],
+      "requiredInputs": [
+        "At least ten real recordings or clips, including difficult ones",
+        "A correct transcript or set of labels to score against",
+        "Consent to record, and rules on storing voices and faces"
+      ],
+      "successMetrics": [
+        "Wrong words per hundred, checked by a person",
+        "Seconds between a caller finishing and the reply starting",
+        "Share of test searches that find the right moment"
+      ],
+      "implementationSteps": [
+        "Collect hard examples from real use, with permission",
+        "Run the same examples through two or three services and score by hand",
+        "Add up the true price with every extra switched on",
+        "Launch with a fallback, such as a person or a typed option"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-4 weeks",
+      "asks": [
+        "I want people to be able to talk to my app instead of typing",
+        "It never understands our customers' accents",
+        "How can our system read messages out loud in a voice that sounds human?",
+        "We have years of match videos and nobody can find anything in them",
+        "The patients' recordings can't leave our building, but we need them written down",
+        "I want a camera to count things and tell my program",
+        "There's an awkward silence every time our phone robot has to think",
+        "मुझे ऐसा ऐप बनाना है जो बोलकर जवाब दे"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "add-voice-to-your-product",
+      "name": "Let customers talk to your product",
+      "description": "Join a speech-to-text service, a language model and a speech output service so that people can speak to your app or phone line and hear an answer. Start with one short job and an easy way to reach a person.",
+      "painPoint": "Typing is slow or impossible for callers, drivers, older people and anyone with busy hands.",
+      "expectedBenefit": "More people finish simple tasks without waiting, and staff keep the calls that need judgement.",
+      "startingPoint": "Pick one question you answer every day, collect ten recordings with consent, and test two speech services on them.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-8 weeks",
+      "successMetrics": [
+        "Share of callers who finish without help",
+        "Seconds before each reply",
+        "Callers who ask for a person"
+      ],
+      "businessFunction": "product-and-engineering",
+      "industries": [
+        "saas-teams",
+        "technology-and-cybersecurity",
+        "healthcare-operations"
+      ],
+      "useCases": [
+        "speech-and-vision-apis",
+        "agent-building"
+      ]
+    },
+    {
+      "slug": "cut-the-cost-of-repeated-ai-tasks",
+      "name": "Cut the cost of a repeated AI task",
+      "description": "Find one narrow job your product sends to an expensive model thousands of times, then test whether a smaller open model on a hosting service does it equally well.",
+      "painPoint": "Every sorting, tagging or rewriting request goes to a top-priced model because that was quickest to build.",
+      "expectedBenefit": "A lower cost per request for that job, with less reliance on one supplier.",
+      "startingPoint": "Export 100 real requests with the answers you were happy with and run them through three open models.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Cost per thousand requests",
+        "Share of answers judged as good as before"
+      ],
+      "businessFunction": "product-and-engineering",
+      "industries": [
+        "saas-teams",
+        "technology-and-cybersecurity",
+        "ecommerce"
+      ],
+      "useCases": [
+        "model-hosting"
+      ]
+    }
+  ],
+  "gaps": "No independent comparison of open-model hosts in Asia, Africa or Latin America was found, so hosting choices lean on US firms. Scaleway and Nebius looked promising for European data rules, but their price pages blocked automated reading; they are left for the European slice. ElevenLabs and Dify were not assessed. No neutral 2026 benchmark of general image-recognition APIs was found. Cheap agent tool access at high volume is thin after Composio's May 2026 breach."
+}

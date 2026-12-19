@@ -1,0 +1,72 @@
+{
+  "slug": "arcade",
+  "name": "Arcade",
+  "vendor": "Arcade AI",
+  "websiteUrl": "https://www.arcade.dev",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Lets AI agents act in Gmail, Slack, Salesforce and other systems using only the signed-in user's rights.",
+  "longDescription": "Arcade sits between an agent and the business systems it needs to use. When the agent wants to send an email or change a record, Arcade checks who the user is, whether that action is allowed, and then carries it out with that person's own access. It stores and refreshes the sign-ins so developers do not have to, and keeps a log that names the agent, the user and the system. Teams can pick from ready-made tools or connect their own through the MCP standard. It works with common agent frameworks and model makers. It can run in Arcade's cloud or on a company's own servers, including closed networks.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It checks permission and logs the named user on every action an agent takes for many different people. An assistant's connectors serve its own user, not the customers of software you build.",
+    "assistantInstead": "If you only want your own assistant to read your mail or calendar, switch on its built-in connectors."
+  },
+  "bestFor": "Product and platform teams whose agents act for many separate users and must pass a security review.",
+  "notFor": "Very high call volumes on a tight budget, and solo developers who need a tool for one account.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 25,
+  "pricingNote": "Free for 2,000 tool calls a month. Team is $25 a month plus $0.01 for each call, which soon outweighs the base fee. Enterprise needs a quote. Checked 20 December 2026.",
+  "integrations": [
+    "Gmail",
+    "Slack",
+    "GitHub",
+    "HubSpot",
+    "Google Drive",
+    "Jira",
+    "LangChain",
+    "CrewAI"
+  ],
+  "alternatives": [
+    "Nango",
+    "Composio",
+    "Merge Agent Handler",
+    "StackOne"
+  ],
+  "useCases": [
+    {
+      "slug": "agent-building",
+      "fitScore": 84,
+      "bestFor": "Giving an agent safe, per-user access to email, files and business software.",
+      "limitations": "At $0.01 a call it was the dearest per call in one 2026 comparison, and independent production reports are few.",
+      "implementationNote": "Start with read-only tools for two systems, then add one write action with a rule that blocks bulk changes."
+    }
+  ],
+  "evidence": "In one reviewer's ten-product hands-on test of agent gateways in 2026, it was the only one to complete the full multi-user setup within 60 minutes; reliability was not tested.",
+  "sources": [
+    "https://www.arcade.dev/",
+    "https://www.arcade.dev/pricing/",
+    "https://docs.arcade.dev/en/home",
+    "https://manveerc.substack.com/p/best-mcp-gateways",
+    "https://resources.rework.com/tools/ai-data-infra/best-composio-alternatives"
+  ],
+  "slice": "ai-infrastructure",
+  "checkedAt": "2026-12-20"
+}

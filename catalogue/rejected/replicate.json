@@ -1,0 +1,8 @@
+{
+  "slug": "replicate",
+  "name": "Replicate",
+  "websiteUrl": "https://replicate.com",
+  "slice": "ai-infrastructure",
+  "reason": "Useful community library, but its pricing page still leads with older image models and private models are charged while idle. For product teams fal covers media models more fully, and Modal suits custom code better.",
+  "checkedAt": "2026-12-20"
+}

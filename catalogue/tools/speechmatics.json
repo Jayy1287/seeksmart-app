@@ -1,0 +1,66 @@
+{
+  "slug": "speechmatics",
+  "name": "Speechmatics",
+  "vendor": "Speechmatics",
+  "websiteUrl": "https://www.speechmatics.com",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Speech-to-text for over 55 languages that can run in the cloud, on your own servers or on a device.",
+  "longDescription": "Speechmatics supplies speech recognition to companies that cannot always send audio to someone else's cloud. Developers call it over an API, install it on their own servers, or build it into software that works on a laptop without a connection. It handles live and recorded speech in more than 55 languages, and one model follows speakers who switch language mid-sentence. Separate models are tuned for medical speech and for voice agents that must sense when a caller has finished. The output is text with timings, ready for captions, records or analysis. Captioning firms, court reporting software and contact centres use it. Clinical and legal text must be checked by a qualified person.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "Its trained speech models can be installed on your own servers or inside an offline app, so recordings never leave the building. ChatGPT and Claude need the audio sent to their cloud.",
+    "assistantInstead": "If your recordings are not sensitive and few in number, upload them to an assistant or a ready-made transcription app."
+  },
+  "bestFor": "Captioning, medical, legal and contact centre products that need many languages or on-site processing.",
+  "notFor": "Teams chasing the lowest error rate on ordinary English in the cloud, or anyone without developers.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "healthcare-operations",
+    "legal-services",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Pay for use after $100 of credit: recorded audio from $0.16 an hour (Melia) to $0.50 (Enhanced), live from $0.20 to $0.54. On-site and on-device use needs a quote. Checked 20 December 2026.",
+  "integrations": [
+    "LiveKit"
+  ],
+  "alternatives": [
+    "AssemblyAI",
+    "Deepgram",
+    "Gladia",
+    "Soniox"
+  ],
+  "useCases": [
+    {
+      "slug": "speech-and-vision-apis",
+      "fitScore": 84,
+      "bestFor": "Private or offline speech recognition across many languages.",
+      "limitations": "Independent tests show rivals with lower error rates, and on-site use is sold only by quote.",
+      "implementationNote": "Decide first where audio may be processed, then compare the Melia and Enhanced models on accented samples of your own."
+    }
+  ],
+  "evidence": "Artificial Analysis independently measured 3.98% of words wrong for its Enhanced model. Speechmatics publishes case studies from Adobe, for offline use in Premiere, and AI-Media.",
+  "sources": [
+    "https://www.speechmatics.com/",
+    "https://www.speechmatics.com/pricing",
+    "https://artificialanalysis.ai/speech-to-text/non-streaming"
+  ],
+  "slice": "ai-infrastructure",
+  "checkedAt": "2026-12-20"
+}

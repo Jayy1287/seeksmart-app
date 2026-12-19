@@ -1,0 +1,82 @@
+{
+  "slug": "livekit",
+  "name": "LiveKit",
+  "vendor": "LiveKit",
+  "websiteUrl": "https://livekit.com",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Open-source framework and network for building AI agents that talk, listen and see in live calls.",
+  "longDescription": "LiveKit carries live sound and video between people and AI agents, and gives developers the code to build those agents. It handles the awkward parts of conversation: noticing when someone has finished speaking, stopping when interrupted, and linking to phone lines. Developers choose their own speech and language models, write the agent in Python or Node.js, then test it against simulated calls. They can run it on their own servers or on LiveKit's cloud in many regions, which adds recordings, transcripts and traces. A browser builder helps with first versions. Voice assistants, patient call lines, robots and drones use it. Agents on health calls need clinical oversight and a route to a person.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It connects live phone, microphone and camera streams to an agent you control, for many calls at once. ChatGPT's voice mode is a finished conversation for one user, not something you can put on your own line or device.",
+    "assistantInstead": "If you just want to talk to an AI yourself, use your assistant's voice mode. This is for building your own."
+  },
+  "bestFor": "Engineering teams building their own voice or video agent who want control over models and hosting.",
+  "notFor": "Small businesses that want calls answered next week, and teams without developers.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 50,
+  "pricingNote": "Code is free to self-host. The cloud has a free plan with 1,000 agent minutes a month, then Ship from $50 and Scale from $500; LiveKit's own example call costs about $0.048 a minute with models. Checked 20 December 2026.",
+  "integrations": [
+    "OpenAI",
+    "Google",
+    "Azure",
+    "AWS",
+    "Groq",
+    "Cerebras",
+    "Twilio",
+    "WhatsApp"
+  ],
+  "alternatives": [
+    "Pipecat",
+    "Vapi",
+    "Retell AI"
+  ],
+  "useCases": [
+    {
+      "slug": "agent-building",
+      "fitScore": 85,
+      "bestFor": "Agents that must hold a live spoken or video conversation.",
+      "limitations": "It covers live conversation well, but long-term memory and permissions for business systems need other tools.",
+      "implementationNote": "Replay 50 real calls as simulations and fix the failures before any customer reaches the agent."
+    },
+    {
+      "slug": "speech-and-vision-apis",
+      "fitScore": 80,
+      "bestFor": "Joining separate listening, thinking and speaking models into one live call.",
+      "limitations": "It connects other makers' speech models, so quality and much of the bill depend on those you pick.",
+      "implementationNote": "Swap one model at a time and compare delay, interruptions and cost on identical calls."
+    }
+  ],
+  "evidence": "LiveKit says OpenAI built ChatGPT's Advanced Voice on it, and an independent December 2026 comparison picks it for teams wanting network, code, phone numbers and hosting from one vendor.",
+  "sources": [
+    "https://livekit.com/",
+    "https://livekit.com/pricing",
+    "https://livekit.com/customers",
+    "https://docs.livekit.io/agents/",
+    "https://resources.rework.com/tools/ai-data-infra/livekit-vs-pipecat"
+  ],
+  "slice": "ai-infrastructure",
+  "checkedAt": "2026-12-20"
+}

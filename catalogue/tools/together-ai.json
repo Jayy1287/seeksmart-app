@@ -1,0 +1,66 @@
+{
+  "slug": "together-ai",
+  "name": "Together AI",
+  "vendor": "Together AI",
+  "websiteUrl": "https://www.together.ai",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "One account to call open models, adapt them with your own data, and rent the GPUs to run or train them.",
+  "longDescription": "Together AI hosts a wide list of openly published models for chat, code, images, video and transcription behind one API, charged by use. A team can start on shared capacity, upload its own examples to adapt a model, then move the result to dedicated GPUs as traffic grows. Overnight batch work can cost less than live requests. Larger groups can rent whole GPU clusters for training. The output is an API endpoint or an adapted model that a product calls. Developers use it to avoid depending on one closed model maker, or to cut the running cost of a narrow, repeated task.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model"
+    ],
+    "why": "It trains an open model on your own examples and then hosts that version for your software to call. ChatGPT and Claude subscriptions give you neither the model weights nor a serving API for them.",
+    "assistantInstead": "For everyday questions or low volumes, a chat plan or the model maker's own API is simpler and likely good enough."
+  },
+  "bestFor": "Teams that want to try many open models, then adapt and scale one without changing supplier.",
+  "notFor": "Non-technical users, and teams whose own unusual model code needs a fully custom environment.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Pay for use. DeepSeek V4.1 Flash 1017 costs $0.30 in and $1.20 out per million tokens; a dedicated H100 is $5.49 an hour. Fine-tuning is priced by the job. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Fireworks AI",
+    "Baseten",
+    "DeepInfra",
+    "Nebius Token Factory"
+  ],
+  "useCases": [
+    {
+      "slug": "model-hosting",
+      "fitScore": 87,
+      "bestFor": "Moving from a first test of open models to an adapted version on dedicated GPUs.",
+      "limitations": "Not the cheapest for every model, and dedicated GPUs cost money even when nobody calls them.",
+      "implementationNote": "Compare three models on 50 of your real requests before paying to adapt any of them."
+    }
+  ],
+  "evidence": "An independent December 2026 guide to 11 providers lists it first for breadth, and Higgsfield and Greptile describe production use in stories on Together's site.",
+  "sources": [
+    "https://www.together.ai/pricing",
+    "https://www.together.ai/customers",
+    "https://docs.together.ai/docs/fine-tuning/overview",
+    "https://resources.rework.com/tools/ai-data-infra/best-llm-inference-providers-2026",
+    "https://saturncloud.io/reports/inference-provider-comparison-report/"
+  ],
+  "slice": "ai-infrastructure",
+  "checkedAt": "2026-12-20"
+}

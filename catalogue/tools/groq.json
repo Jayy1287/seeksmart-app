@@ -1,0 +1,74 @@
+{
+  "slug": "groq",
+  "name": "Groq",
+  "vendor": "Groq",
+  "websiteUrl": "https://groq.com",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Runs a short list of open models on its own chips, for apps where waiting for an answer spoils the product.",
+  "longDescription": "Groq designs its own processors for running language models and sells access to them as an API. It hosts a small set of open models, plus Whisper for transcription, and returns text several times faster than typical GPU hosts. Developers usually switch by changing the address and key in code written for OpenAI's API. Common jobs are live voice agents, typing-speed assistants, content checks and agents that make many calls in a row. The output is ordinary model text, sooner. A batch option handles slower work. Some models, including Llama 3.3 70B, are now sold only through a sales conversation.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "Its purpose-built chips return hundreds of tokens a second to your own software, which chat plans do not offer. That changes what is possible when an agent makes many calls or a caller is waiting on the line.",
+    "assistantInstead": "If a person reads the answer at normal speed, the extra pace adds little; use your usual assistant or model API."
+  },
+  "bestFor": "Developers of voice, live search and multi-step agent features where each second of delay is felt.",
+  "notFor": "Teams needing a wide choice of models, their own custom model code, or the lowest price per token.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "An independent report lists hosting in the US, EU, Middle East and Asia-Pacific."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Pay for use: gpt-oss-120b costs $0.33 in and $0.71 out per million tokens, and Whisper Large V3 $0.111 per audio hour. Several models need a quote. Checked 20 December 2026.",
+  "integrations": [
+    "MCP",
+    "Prometheus"
+  ],
+  "alternatives": [
+    "Cerebras",
+    "SambaNova",
+    "Fireworks AI"
+  ],
+  "useCases": [
+    {
+      "slug": "model-hosting",
+      "fitScore": 82,
+      "bestFor": "Low-delay features built on one of the few open models it hosts.",
+      "limitations": "Artificial Analysis counted six models, and some production models can be bought only by contract.",
+      "implementationNote": "Keep the model address in a setting so that you can move to another host if a model is withdrawn."
+    },
+    {
+      "slug": "speech-and-vision-apis",
+      "fitScore": 68,
+      "bestFor": "Cheap, quick transcription of recorded files with Whisper.",
+      "limitations": "It offers stock Whisper models without speaker labels of its own, and English or Saudi Arabic voices are only in preview.",
+      "implementationNote": "Send short files through the Turbo model first and check names and numbers by ear."
+    }
+  ],
+  "evidence": "An independent June 2026 comparison recorded about 319 tokens a second for Groq on Llama 3.3 70B, roughly two to three times typical GPU hosts.",
+  "sources": [
+    "https://groq.com/",
+    "https://console.groq.com/docs/models",
+    "https://resources.rework.com/tools/ai-data-infra/best-llm-inference-providers-2026",
+    "https://saturncloud.io/reports/inference-provider-comparison-report/",
+    "https://artificialanalysis.ai/providers/groq"
+  ],
+  "slice": "ai-infrastructure",
+  "checkedAt": "2026-12-20"
+}

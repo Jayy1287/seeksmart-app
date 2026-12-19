@@ -1,0 +1,69 @@
+{
+  "slug": "twelvelabs",
+  "name": "TwelveLabs",
+  "vendor": "TwelveLabs",
+  "websiteUrl": "https://www.twelvelabs.io",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Video-understanding API that finds moments in large video libraries from a plain description.",
+  "longDescription": "TwelveLabs makes models that take in picture, speech and sound together, so software can search video by meaning. A team loads its footage, then asks for something like a goal celebration in the rain and receives matching clips with start and end times. A second model writes time-coded descriptions, chapters and tags that can feed an archive system. An agent called Jockey lets staff search and assemble clips by chat. Sports teams, broadcasters, shopping channels and public bodies use it to reuse footage nobody had labelled. Developers connect it through an API. Offices in Seoul and the US serve both markets. People should confirm matches before publication, especially who appears in a clip.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It indexes whole video libraries with models trained on moving pictures and sound, then returns exact clip times. An assistant can look at a short upload but cannot keep thousands of hours searchable.",
+    "assistantInstead": "For one short clip, upload it to an assistant that accepts video and ask your question there."
+  },
+  "bestFor": "Broadcasters, sports clubs, studios and app makers with large video libraries that are poorly labelled.",
+  "notFor": "Small teams with a few hours of video, and live safety monitoring that needs instant alerts.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "games-and-entertainment",
+    "public-sector",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 29,
+  "pricingNote": "Free plan capped at 10 hours per search index. Plus is $29 a month; pay-as-you-go describes video at $1.75 an hour of input plus output text. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Amazon Nova",
+    "Google Gemini API",
+    "Moments Lab"
+  ],
+  "useCases": [
+    {
+      "slug": "speech-and-vision-apis",
+      "fitScore": 86,
+      "bestFor": "Searching and describing long video by content, in your own software.",
+      "limitations": "Video only, with each index capped on smaller plans, and cloud giants now sell competing models.",
+      "implementationNote": "Index ten hours you know well and count how many of 20 test searches return the right moment."
+    },
+    {
+      "slug": "media-monitoring",
+      "fitScore": 64,
+      "bestFor": "Tagging broadcast or owned footage by what is seen and heard.",
+      "limitations": "It analyses video you supply and does not collect broadcasts or news coverage for you.",
+      "implementationNote": "Feed it recordings you have the right to process and store only the tags you need."
+    }
+  ],
+  "evidence": "Contrary Research's independent profile reports that Maple Leaf Sports & Entertainment cut a clip search from 16 hours to nine minutes, citing a published case study.",
+  "sources": [
+    "https://www.twelvelabs.io/pricing",
+    "https://research.contrary.com/company/twelvelabs"
+  ],
+  "slice": "ai-infrastructure",
+  "checkedAt": "2026-12-20"
+}

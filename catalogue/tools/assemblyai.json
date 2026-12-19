@@ -1,0 +1,75 @@
+{
+  "slug": "assemblyai",
+  "name": "AssemblyAI",
+  "vendor": "AssemblyAI",
+  "websiteUrl": "https://www.assemblyai.com",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Speech API that turns recordings or live audio into text with speakers, names and topics marked.",
+  "longDescription": "AssemblyAI lets developers add hearing to a product. Software sends a recording or a live audio stream and gets back text with timings and speaker labels. Extra switches add summaries, sentiment, topic tags, medical vocabulary or the removal of personal details. Hints such as product names or a description of the conversation can improve accuracy. Its main model covers 32 languages, with an older one covering 99. A newer speech output service can read replies aloud in 25 languages, so one supplier can handle both sides of a voice agent. Makers of note-takers, call analysis, recruiting and medical scribe products use it. Transcripts still need a human check before they go on a patient or legal record.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "Its speech models process live streams and thousands of recordings through an API, with speakers and timings marked. A chat plan handles single files for one person and cannot sit inside your product.",
+    "assistantInstead": "For a few recordings of your own, use a transcription app or your assistant's upload; an API needs a developer."
+  },
+  "bestFor": "Software teams building note-takers, call analysis or voice agents, mainly in widely spoken languages.",
+  "notFor": "People without a developer, and buyers whose audio may never leave their own hardware without a custom deal.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Pay for use after $50 of free credit: $0.21 per recorded hour, $0.30 to $0.45 per live hour, with extras such as speaker labels from $0.02 an hour. Speech output is $15 per million characters. Checked 20 December 2026.",
+  "integrations": [
+    "Amazon SageMaker"
+  ],
+  "alternatives": [
+    "Deepgram",
+    "Soniox",
+    "Speechmatics",
+    "Gladia"
+  ],
+  "useCases": [
+    {
+      "slug": "speech-and-vision-apis",
+      "fitScore": 90,
+      "bestFor": "Accurate transcripts with speaker labels inside a software product.",
+      "limitations": "Add-ons stack on the base rate, and live sessions are billed for as long as the connection stays open.",
+      "implementationNote": "Score ten of your own hardest recordings by hand, then add up the base rate and every extra you switch on."
+    },
+    {
+      "slug": "audio-transcription",
+      "fitScore": 70,
+      "bestFor": "Transcribing a large back catalogue of recordings by script.",
+      "limitations": "There is no finished editor for correcting text, so you must build or buy one.",
+      "implementationNote": "Process one day's files first and check names, numbers and who said what."
+    }
+  ],
+  "evidence": "Artificial Analysis, an independent tester, measured its model getting 2.44% of words wrong on recorded speech in December 2026, against 5.10% for Deepgram Nova-3.",
+  "sources": [
+    "https://www.assemblyai.com/pricing",
+    "https://www.assemblyai.com/customers",
+    "https://www.assemblyai.com/docs/getting-started/models",
+    "https://artificialanalysis.ai/speech-to-text/non-streaming"
+  ],
+  "slice": "ai-infrastructure",
+  "checkedAt": "2026-12-20"
+}

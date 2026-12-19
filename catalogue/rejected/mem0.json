@@ -1,0 +1,8 @@
+{
+  "slug": "mem0",
+  "name": "Mem0",
+  "websiteUrl": "https://mem0.ai",
+  "slice": "ai-infrastructure",
+  "reason": "A close call. Easy to add and open source, but the hosted service now has only a free plan and a quote, with linked-fact memory kept for the quote plan. Zep publishes its prices and handles facts that change over time, so it is listed and Mem0 is named as the alternative.",
+  "checkedAt": "2026-12-20"
+}

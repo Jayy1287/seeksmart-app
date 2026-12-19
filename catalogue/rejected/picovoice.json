@@ -1,0 +1,8 @@
+{
+  "slug": "picovoice",
+  "name": "Picovoice",
+  "websiteUrl": "https://picovoice.ai",
+  "slice": "ai-infrastructure",
+  "reason": "A real option for wake words and speech on small devices, but no named customers or independent tests were found, its own benchmark shows clearly higher error rates than large cloud models, and outside reporting puts the first paid plan at $6,000 a year.",
+  "checkedAt": "2026-12-20"
+}

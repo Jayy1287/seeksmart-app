@@ -1,0 +1,77 @@
+{
+  "slug": "fal",
+  "name": "fal",
+  "vendor": "fal",
+  "websiteUrl": "https://fal.ai",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "One API for over 1,000 image, video, audio and 3D models, for adding media generation to an app.",
+  "longDescription": "fal gives developers a single way to call image, video, sound and 3D models from many makers, so a product can offer media generation without a separate contract and setup for each one. A request goes in with text or reference files; a finished clip, picture, sound or model file comes back, usually through a queue for longer jobs. Teams can compare models in a playground, chain them into workflows, train a style on their own pictures, or deploy a private model on fal's GPUs. Spending limits and an audit log are available for organisations. Design apps, advertising tools and film teams build on it.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output",
+      "runs-continuously"
+    ],
+    "why": "It puts more than 1,000 media models behind one queue that a product can call at volume, returning real video, audio and 3D files. A chat assistant offers only its own few generators, inside its own window.",
+    "assistantInstead": "To make a handful of pictures yourself, use the image tool in your assistant or a design app; no API is needed."
+  },
+  "bestFor": "Software and creative technology teams adding image or video generation to their own product or pipeline.",
+  "notFor": "People wanting a finished design or video editor, and teams whose main need is text models.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "technology-and-cybersecurity",
+    "games-and-entertainment",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Pay per result, by model: for example Kling Video at $0.07 a second and FLUX 3 Max at $0.17 a second. H100 GPUs list at $4.50 an hour. Checked 20 December 2026.",
+  "integrations": [
+    "Python",
+    "JavaScript",
+    "MCP"
+  ],
+  "alternatives": [
+    "Replicate",
+    "Runpod",
+    "Together AI"
+  ],
+  "useCases": [
+    {
+      "slug": "model-hosting",
+      "fitScore": 88,
+      "bestFor": "Products that need many image, video and audio models without separate suppliers.",
+      "limitations": "Prices and licence terms differ by model, and long video runs add up quickly.",
+      "implementationNote": "Log cost per finished asset, set a spending cap, and check each model's commercial terms before launch."
+    },
+    {
+      "slug": "video-generation",
+      "fitScore": 70,
+      "bestFor": "Building video generation into your own software rather than using a ready app.",
+      "limitations": "It is an API with a basic playground, so editing, captions and review need other software.",
+      "implementationNote": "Run the same five prompts through three models and compare price per usable clip, not per second."
+    }
+  ],
+  "evidence": "Contrary Research's independent profile names Adobe, Canva, Shopify, Perplexity and Amazon MGM Studios as customers and counts over 1,000 models in September 2026.",
+  "sources": [
+    "https://fal.ai/",
+    "https://fal.ai/pricing",
+    "https://fal.ai/docs/documentation/model-apis/overview",
+    "https://research.contrary.com/company/fal-ai"
+  ],
+  "slice": "ai-infrastructure",
+  "checkedAt": "2026-12-20"
+}

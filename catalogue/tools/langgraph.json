@@ -1,0 +1,75 @@
+{
+  "slug": "langgraph",
+  "name": "LangGraph and LangSmith",
+  "vendor": "LangChain",
+  "websiteUrl": "https://www.langchain.com/langgraph",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Open-source framework for multi-step AI agents, plus a paid service to trace, test and host them.",
+  "longDescription": "LangGraph is a code library for building software agents that work through several steps, remember where they are and stop for a person's approval. Developers draw the job as a set of connected steps, some fixed and some decided by a model, and can return to a saved point after a failure. It works with models from different makers. LangSmith, the paid companion, records every step an agent took, scores its answers against test cases and can host the finished agent. What comes out is an agent running inside your own product, with a trail that shows why it did something. Engineering teams building support, hiring and operations agents use it.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It keeps the saved state, approval pauses and step-by-step records that let an agent run unattended inside your own product. An assistant can draft the code but does not store, watch or test each live run.",
+    "assistantInstead": "If one person needs a task done, use the agent built into ChatGPT or Claude; a framework only pays off in software for others."
+  },
+  "bestFor": "Engineering teams building agents with many steps, approvals and a need to explain each decision later.",
+  "notFor": "Non-developers, and simple jobs where one model call and a few lines of code would do.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 39,
+  "pricingNote": "LangGraph is free open-source code. LangSmith has a free one-seat plan with 5,000 traces a month; Plus is $39 a seat a month with 10,000 traces, then use is charged. Checked 20 December 2026.",
+  "integrations": [
+    "LangChain"
+  ],
+  "alternatives": [
+    "Pydantic AI",
+    "Mastra",
+    "CrewAI",
+    "Temporal"
+  ],
+  "useCases": [
+    {
+      "slug": "agent-building",
+      "fitScore": 87,
+      "bestFor": "Agents with branching steps, human approval and a saved history of each run.",
+      "limitations": "The graph style takes learning, and saved checkpoints do not restart a crashed run unless you host or build that part.",
+      "implementationNote": "Build the plainest version first, collect 30 real cases as tests, and add approval before any step that changes data."
+    },
+    {
+      "slug": "ml-monitoring",
+      "fitScore": 72,
+      "bestFor": "Tracing and scoring the answers of language-model features and agents.",
+      "limitations": "Made for language-model calls, not for classic prediction models, and trace volume adds to the bill.",
+      "implementationNote": "Trace a sample of live traffic and review the worst-scored answers each week."
+    }
+  ],
+  "evidence": "Thoughtworks' independent Technology Radar rated it Trial in April 2026, down from Adopt: still powerful, no longer the default. LangChain names Uber, LinkedIn and Klarna as users.",
+  "sources": [
+    "https://www.langchain.com/langgraph",
+    "https://www.langchain.com/pricing",
+    "https://www.langchain.com/built-with-langgraph",
+    "https://docs.langchain.com/oss/python/langgraph/overview",
+    "https://www.thoughtworks.com/radar/languages-and-frameworks/langgraph",
+    "https://www.diagrid.io/blog/checkpoints-are-not-durable-execution-why-langgraph-crewai-google-adk-and-others-fall-short-for-production-agent-workflows"
+  ],
+  "slice": "ai-infrastructure",
+  "checkedAt": "2026-12-20"
+}

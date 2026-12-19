@@ -1,0 +1,71 @@
+{
+  "slug": "zep",
+  "name": "Zep",
+  "vendor": "Zep",
+  "websiteUrl": "https://www.getzep.com",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Memory service that tells AI agents what is true about a customer now, and what used to be true.",
+  "longDescription": "Zep gives software agents a long-term memory. Developers send it chats, documents and business records; it works out the people, things and facts mentioned and links them in a graph with dates. When a customer changes plan or address, the old fact is marked as past instead of sitting beside the new one. Before replying, the agent asks Zep for the relevant facts and receives a short block of context. Teams use it for support, sales and personal assistants that meet the same people again and again. Access rules, retention periods and request logs are offered to larger buyers. Its graph engine, Graphiti, is open source; the hosted service is not.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It keeps a dated record of facts for every one of your users and serves it to your agent on request. An assistant's memory covers only its own account holder and cannot be used as a store inside your product.",
+    "assistantInstead": "For your own chats, the memory built into ChatGPT or Claude is enough; for small apps, a database table may be too."
+  },
+  "bestFor": "Teams whose agents meet the same customers repeatedly and must handle facts that change over time.",
+  "notFor": "Early prototypes with short chats, and teams that must run the whole service themselves for free.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 125,
+  "pricingNote": "Free for 10,000 credits a month. Flex is $125 a month for 50,000 credits and Flex Plus $375 for 200,000; each stored item uses at least one credit. Checked 20 December 2026.",
+  "integrations": [
+    "LangGraph",
+    "Google ADK",
+    "Mastra",
+    "Slack",
+    "Google Drive",
+    "SharePoint",
+    "Snowflake",
+    "MCP"
+  ],
+  "alternatives": [
+    "Mem0",
+    "Letta",
+    "Cognee"
+  ],
+  "useCases": [
+    {
+      "slug": "agent-building",
+      "fitScore": 82,
+      "bestFor": "Remembering customers across sessions when their details change.",
+      "limitations": "The free self-hosted edition ended in 2026, and charges grow with every message stored.",
+      "implementationNote": "Measure how often the agent gets a past fact wrong today, then test Zep on those same conversations."
+    }
+  ],
+  "evidence": "S&P Global Market Intelligence covered its dated-fact approach in April 2026, and an independent October 2026 guide ranks it among the two quickest managed options for teams.",
+  "sources": [
+    "https://www.getzep.com/",
+    "https://www.getzep.com/pricing/",
+    "https://help.getzep.com/overview",
+    "https://resources.rework.com/tools/ai-data-infra/best-agent-memory-tools-2026"
+  ],
+  "slice": "ai-infrastructure",
+  "checkedAt": "2026-12-20"
+}

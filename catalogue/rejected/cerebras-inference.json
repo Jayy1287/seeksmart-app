@@ -1,0 +1,8 @@
+{
+  "slug": "cerebras-inference",
+  "name": "Cerebras Inference",
+  "websiteUrl": "https://www.cerebras.ai",
+  "slice": "ai-infrastructure",
+  "reason": "Very fast, but its own pricing page says the self-serve Developer tier is for evaluation and not for production, with production capacity only by agreement. Groq covers the same need with self-serve production models.",
+  "checkedAt": "2026-12-20"
+}

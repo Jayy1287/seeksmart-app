@@ -1,0 +1,8 @@
+{
+  "slug": "e2b",
+  "name": "E2B",
+  "websiteUrl": "https://e2b.dev",
+  "slice": "ai-infrastructure",
+  "reason": "Good isolated machines for code written by agents, but it does one narrow part of the job and paid use starts at $150 a month plus compute. Modal offers the same kind of sandbox beside model hosting, with no monthly fee to start.",
+  "checkedAt": "2026-12-20"
+}

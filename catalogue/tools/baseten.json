@@ -1,0 +1,67 @@
+{
+  "slug": "baseten",
+  "name": "Baseten",
+  "vendor": "Baseten",
+  "websiteUrl": "https://www.baseten.co",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Hosts your own trained models for production use, tuned for speed and spread across several clouds.",
+  "longDescription": "Baseten runs models that a company has trained or adapted itself, and keeps them fast and available as traffic rises and falls. An engineer packages a model or picks an open one, chooses a GPU, and sets how many copies may run; unused copies can drop to zero. Baseten's own engineers help tune response times for larger customers. The result is a private API that a product calls, with logs, metrics and controlled releases. Popular open models are also offered ready to use, charged by the token, and training can be done on the same account. It can run in Baseten's cloud, a single-tenant setup or the customer's own environment.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It operates a company's own model as a monitored production service across clouds, with failover and tuning for response time. A chat assistant runs only its maker's models and cannot serve yours.",
+    "assistantInstead": "If a general model already does the job well, use it directly; hosting your own model adds cost and upkeep."
+  },
+  "bestFor": "Product companies whose own or fine-tuned models serve many customers and must respond quickly every time.",
+  "notFor": "Hobby projects, and buyers who need a fixed public price for reserved production capacity.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "An independent report lists hosting regions in the US, EU, UK and Australia."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Pay for use. Dedicated GPUs are billed by the minute, about $6.50 an hour for an H100; gpt-oss-120b costs $0.10 in and $0.50 out per million tokens. Reserved capacity needs a quote. Checked 20 December 2026.",
+  "integrations": [
+    "AWS"
+  ],
+  "alternatives": [
+    "Modal",
+    "Together AI",
+    "Fireworks AI"
+  ],
+  "useCases": [
+    {
+      "slug": "model-hosting",
+      "fitScore": 91,
+      "bestFor": "Custom models in a customer-facing product where delays and outages cost money.",
+      "limitations": "Reserved capacity is a sales conversation, and GPU minutes are charged while copies start and sit idle.",
+      "implementationNote": "Replay a real hour of traffic against one deployment and set the smallest and largest number of copies from what you see."
+    }
+  ],
+  "evidence": "OpenEvidence, Canva, Gamma and HubSpot leaders describe their use on Baseten's site, and an independent December 2026 guide found it cheapest of six hosts on one shared open model.",
+  "sources": [
+    "https://www.baseten.co/",
+    "https://www.baseten.co/pricing/",
+    "https://www.baseten.co/resources/customers/",
+    "https://docs.baseten.co/deployment/autoscaling/overview",
+    "https://resources.rework.com/tools/ai-data-infra/best-llm-inference-providers-2026",
+    "https://saturncloud.io/reports/inference-provider-comparison-report/"
+  ],
+  "slice": "ai-infrastructure",
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "modal",
+  "name": "Modal",
+  "vendor": "Modal Labs",
+  "websiteUrl": "https://modal.com",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Runs your Python code and AI models on cloud GPUs, billed by the second and switched off when idle.",
+  "longDescription": "Modal lets a developer describe a machine, its libraries and its GPU in ordinary Python, then run that code in the cloud with one command. Teams use it to serve their own fine-tuned or unusual models, transcribe or render large batches, train models, and give coding agents isolated places to run untrusted code. Containers start when work arrives and stop when it ends, so a job can spread over many GPUs for minutes. The output is a live web endpoint, a scheduled job or finished files. A separate set of ready-made model APIs covers popular open models, priced by the token. It suits product engineers who do not want to manage servers.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It supplies the GPUs, containers and scaling that keep a custom model or batch job running as a live service. An assistant can write the code but has nowhere to host it or keep it up.",
+    "assistantInstead": "If you only need answers from a well-known model, call that vendor's API or use your chat plan; there is nothing to host."
+  },
+  "bestFor": "Python developers with custom models, bursts of heavy processing, or agents that need safe places to run code.",
+  "notFor": "Teams without developers, and steady round-the-clock workloads where a reserved GPU would cost less.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams",
+    "science-and-academia"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 250,
+  "pricingNote": "Starter has no monthly fee and includes $30 of compute, then use is charged: an H100 GPU is $0.001192 a second, about $4.29 an hour. Team is $250 a month plus compute. Checked 20 December 2026.",
+  "integrations": [
+    "Okta",
+    "Microsoft Entra",
+    "Datadog",
+    "OpenTelemetry",
+    "Slack"
+  ],
+  "alternatives": [
+    "Runpod",
+    "Baseten",
+    "Replicate"
+  ],
+  "useCases": [
+    {
+      "slug": "model-hosting",
+      "fitScore": 89,
+      "bestFor": "Serving your own model code, or jobs that swing from nothing to many GPUs.",
+      "limitations": "You maintain the model server, and the first request after an idle spell waits for a container to start.",
+      "implementationNote": "Deploy one model, measure the first-request delay, then decide how many containers must stay warm."
+    },
+    {
+      "slug": "agent-building",
+      "fitScore": 73,
+      "bestFor": "Giving coding agents isolated machines, with GPUs close by.",
+      "limitations": "Sandbox compute costs about three times the ordinary function rate, and planning and memory come from elsewhere.",
+      "implementationNote": "Block outbound network access by default and set a workspace budget before letting an agent start its own machines."
+    }
+  ],
+  "evidence": "An independent sandbox guide recommends Modal when an agent's code also needs GPUs, and Modal names Runway and Ramp among teams running production work on it.",
+  "sources": [
+    "https://modal.com/pricing",
+    "https://modal.com/customers",
+    "https://modal.com/docs/guide/cold-start",
+    "https://resources.rework.com/tools/ai-data-infra/best-ai-agent-sandboxes-2026",
+    "https://saturncloud.io/reports/inference-provider-comparison-report/"
+  ],
+  "slice": "ai-infrastructure",
+  "checkedAt": "2026-12-20"
+}
