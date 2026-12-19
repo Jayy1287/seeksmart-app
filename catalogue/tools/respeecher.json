@@ -1,0 +1,70 @@
+{
+  "slug": "respeecher",
+  "name": "Respeecher",
+  "vendor": "Respeecher",
+  "websiteUrl": "https://www.respeecher.com",
+  "slice": "voice-and-audio",
+  "categorySlug": "audio",
+  "shortDescription": "Ukrainian studio service that turns one performance into another voice for film, games and documentaries.",
+  "longDescription": "Respeecher starts from acting, not typing. A performer records the line, and the software gives it another person's voice while keeping the timing and feeling. Film and game teams use it to correct accents, finish dialogue when an actor is away, keep a child character's voice the same age, or restore a historical voice with the estate's agreement. Larger jobs are handled by its own sound engineers over several rounds. Smaller creators can use the online marketplace, which has over 40 ready voices for speech conversion and typed scripts, plus a Pro Tools plug-in. The company requires explicit consent from the voice owner or estate. Plan for union rules, contracts and public disclosure before recording, because its use in a 2024 film drew heavy criticism.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It converts a real acted performance into a different, consented voice at cinema quality, with engineers refining each line. An assistant can only read text aloud and cannot carry an actor's delivery across.",
+    "assistantInstead": "Ask an assistant to draft the consent checklist or the line list; a lawyer should review any agreement."
+  },
+  "bestFor": "Film, television and game teams fixing accents, missing lines or archive voices with the owner's written consent.",
+  "notFor": "Everyday narration on a small budget, or any voice whose owner or estate has not agreed.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "games-and-entertainment",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 18,
+  "pricingNote": "Marketplace: typed scripts $18 a month, Creator with 90 minutes of voice conversion $89, or credits from $5 for 5 minutes. Custom film work needs a quote. Checked 20 December 2026.",
+  "integrations": [
+    "Pro Tools"
+  ],
+  "alternatives": [
+    "ElevenLabs",
+    "Altered"
+  ],
+  "useCases": [
+    {
+      "slug": "voice-generation",
+      "fitScore": 84,
+      "bestFor": "Acted lines that must sound like a particular person or keep one character's voice for years.",
+      "limitations": "Someone still has to perform each line well, and custom voices take time, contracts and a quote.",
+      "implementationNote": "Get signed consent covering the exact uses, then test with three difficult lines before booking the full job."
+    },
+    {
+      "slug": "voice-dubbing",
+      "fitScore": 70,
+      "bestFor": "Correcting an actor's foreign-language sounds, or keeping the original voice in a dub.",
+      "limitations": "It is not a one-click translator: you supply the translation, performance and language coach.",
+      "implementationNote": "Have a native speaker record the model pronunciation and approve every altered line."
+    }
+  ],
+  "evidence": "The Hollywood Reporter (January 2025) quotes the director of The Brutalist confirming it refined Hungarian vowels and letters in the film's dialogue.",
+  "sources": [
+    "https://www.respeecher.com/film-tv-production",
+    "https://www.respeecher.com/marketplace/pricing",
+    "https://www.respeecher.com/marketplace",
+    "https://www.hollywoodreporter.com/movies/movie-news/the-brutalist-ai-backlash-adrien-brody-1236113015/"
+  ],
+  "checkedAt": "2026-12-20"
+}

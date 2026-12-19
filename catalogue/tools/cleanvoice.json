@@ -1,0 +1,65 @@
+{
+  "slug": "cleanvoice",
+  "name": "Cleanvoice",
+  "vendor": "Cleanvoice AI",
+  "websiteUrl": "https://cleanvoice.ai",
+  "slice": "voice-and-audio",
+  "categorySlug": "audio",
+  "shortDescription": "Cuts ums, mouth clicks, loud breaths and long pauses from podcast and voiceover recordings.",
+  "longDescription": "Cleanvoice does the dull first pass of speech editing. Upload an audio or video file, or several guest tracks, and it finds filler words in more than 20 languages, lip smacks, breaths and dead air, then removes or softens them. It also lowers background noise and echo, evens out loudness and writes a transcript. You can restore a cut that went too far, or export the cuts as a timeline and finish the work in your own editor. An hour of sound takes around ten minutes, according to one editing agency. Podcasters, audiobook narrators and course makers use it most. It does not judge content: choosing which story to drop, adding music and shaping the conversation remain human work. Play the edited version before release, as some cuts can sound clipped.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It detects and cuts non-word sounds such as lip clicks and breaths in the audio itself and exports the edit points. An assistant works from a transcript, where most of those sounds never appear.",
+    "assistantInstead": "An assistant is enough for show notes, episode titles or deciding from a transcript which section to drop."
+  },
+  "bestFor": "Weekly podcasters, narrators and course makers who lose hours to removing ums, breaths and clicks by hand.",
+  "notFor": "Editing the story of an interview, film dialogue repair, or people who want to keep natural hesitations.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "media-and-creators",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 11,
+  "pricingNote": "$11 a month for 10 hours of audio, or $11 once for 5 hours valid for two years, before tax. The first 30 minutes are free. Checked 20 December 2026.",
+  "integrations": [
+    "Dropbox",
+    "Google Drive",
+    "Claude",
+    "ChatGPT"
+  ],
+  "alternatives": [
+    "Auphonic",
+    "Descript",
+    "Adobe Podcast"
+  ],
+  "useCases": [
+    {
+      "slug": "audio-cleanup",
+      "fitScore": 84,
+      "bestFor": "Removing filler words, breaths and mouth noise across a regular show.",
+      "limitations": "Some cuts sound abrupt, and heavy noise or damaged speech needs a specialist repair tool.",
+      "implementationNote": "Export the timeline for your first few episodes so you can undo poor cuts in your own editor."
+    }
+  ],
+  "evidence": "A video and podcast editing agency's July 2026 review found it fast and useful for cleaning, but said content editing, music and structure still need a person.",
+  "sources": [
+    "https://cleanvoice.ai",
+    "https://cleanvoice.ai/pricing/",
+    "https://vidpros.com/cleanvoice-review/"
+  ],
+  "checkedAt": "2026-12-20"
+}

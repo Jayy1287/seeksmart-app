@@ -1,0 +1,76 @@
+{
+  "slug": "murf-ai",
+  "name": "Murf AI",
+  "vendor": "Murf AI",
+  "websiteUrl": "https://murf.ai",
+  "slice": "voice-and-audio",
+  "categorySlug": "audio",
+  "shortDescription": "Voiceover studio that times narration against slides, images and video, at a fixed yearly price.",
+  "longDescription": "Murf is aimed at people who need a narrator for a slide deck, product tour or short video and do not want to learn audio software. You type or paste the script, choose from over 200 voices, set speed, pitch and pauses, and line the result up with pictures, clips and background music on a timeline. Add-ons place the voices inside PowerPoint, Google Slides, Canva and Adobe Captivate. Self-serve plans include a set number of hours of speech a year and unlimited downloads, so costs are easy to predict. Separate products cover dubbing and speech for developers. One tester found the reading clear but slightly synthetic, with abbreviations over-separated, so play the whole script back before it goes to staff or customers.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It generates licensed narration and places it on a timeline with slides and footage, including inside PowerPoint and Captivate. An assistant can write speaker notes but does not hand back a timed, narrated file.",
+    "assistantInstead": "If you only need speaker notes or a shorter script, ask an assistant and read it out yourself."
+  },
+  "bestFor": "Trainers, marketers and freelancers who narrate slides and short videos regularly and want a predictable yearly cost.",
+  "notFor": "Emotional storytelling, full audiobooks, or a single short job, since the free plan has no downloads.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training",
+    "consulting-and-agencies",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 19,
+  "pricingNote": "Creator is $228 a year, equal to $19 a month; the month-to-month price was not visible. Business is $792 a year. The free plan gives 10 minutes with no downloads or commercial use. Checked 20 December 2026.",
+  "integrations": [
+    "PowerPoint",
+    "Google Slides",
+    "Canva",
+    "Adobe Captivate",
+    "Zapier"
+  ],
+  "alternatives": [
+    "WellSaid",
+    "ElevenLabs",
+    "Speechify Studio"
+  ],
+  "useCases": [
+    {
+      "slug": "voice-generation",
+      "fitScore": 81,
+      "bestFor": "Narrating slide decks and product walkthroughs inside the software you already use.",
+      "limitations": "Self-serve plans cover one editor and a yearly cap of 24 or 96 hours, and some voices sound synthetic.",
+      "implementationNote": "Check which plan includes your slide add-on: PowerPoint needs Business, while Canva comes with Creator."
+    },
+    {
+      "slug": "voice-dubbing",
+      "fitScore": 70,
+      "bestFor": "Making a second-language version of a training or product video at a per-minute credit cost.",
+      "limitations": "Checked translation is reserved for enterprise contracts, so self-serve dubs need your own reviewer.",
+      "implementationNote": "Dub one two-minute clip and have a native speaker mark errors before you buy more credits."
+    }
+  ],
+  "evidence": "iSpring's November 2026 test found its reading intelligible and accurate on names and dates, though slightly synthetic; Nestlé and Air France are named users.",
+  "sources": [
+    "https://murf.ai",
+    "https://murf.ai/pricing",
+    "https://www.ispringsolutions.com/blog/ai-voiceover-tools"
+  ],
+  "checkedAt": "2026-12-20"
+}

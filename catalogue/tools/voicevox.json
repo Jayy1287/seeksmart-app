@@ -1,0 +1,72 @@
+{
+  "slug": "voicevox",
+  "name": "VOICEVOX",
+  "vendor": "Hiroshiba Kazuyuki",
+  "websiteUrl": "https://voicevox.hiroshiba.jp",
+  "slice": "voice-and-audio",
+  "categorySlug": "audio",
+  "shortDescription": "Free Japanese narration software with dozens of character voices and hand-adjustable intonation, run offline.",
+  "longDescription": "VOICEVOX is a free desktop program that reads Japanese text in the voices of dozens of named characters, including Zundamon, widely heard in Japanese explainer videos. You type a script, pick a character, then raise or lower the pitch of individual sounds until the accent is right, and save the audio. A dictionary stores the readings of names and unusual words. It runs on Windows, Mac and Linux and needs no internet connection once installed, so scripts stay on your computer. Commercial use is allowed, but each character has its own rules: most require a visible credit, and some bar political, religious or misleading uses. Teachers, video makers and small firms use it for lessons, guides and game characters. A Japanese speaker should check the accent before release.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It gives sound-by-sound control of Japanese pitch accent with licensed character voices, offline and without a usage limit. An assistant's spoken voice has no such accent editor, character cast or file licence.",
+    "assistantInstead": "Ask an assistant to write or simplify the Japanese script, or to suggest readings for difficult names."
+  },
+  "bestFor": "Japanese-language video makers, teachers and small firms happy to show a character credit in return for free narration.",
+  "notFor": "Brand narration without a credit line, other languages, or anyone who cannot judge Japanese accent by ear.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "media-and-creators",
+    "education-and-training",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Works anywhere, but the program, voices and character licences are in Japanese."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free, including commercial use with a credit. The owner of Zundamon and related characters charges 400,000 yen plus tax per character for commercial use without one. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Typecast",
+    "CoeFont",
+    "VOICEPEAK",
+    "ElevenLabs"
+  ],
+  "useCases": [
+    {
+      "slug": "voice-generation",
+      "fitScore": 80,
+      "bestFor": "Japanese explainer, lesson and game audio where a recognisable character voice is welcome.",
+      "limitations": "Japanese only, the voices sound like characters rather than newsreaders, and credits are compulsory.",
+      "implementationNote": "Read the chosen character's own terms first, then add the credit to your video description template."
+    },
+    {
+      "slug": "east-asian-language-ai",
+      "fitScore": 78,
+      "bestFor": "Getting Japanese pitch accent right by adjusting each sound, without sending text to a server.",
+      "limitations": "It speaks Japanese but does not translate, write or proofread it.",
+      "implementationNote": "Add staff names and place names to the reading dictionary before starting a series."
+    }
+  ],
+  "evidence": "Japanese software site Mado no Mori reported its January 2026 update; GitHub shows version 0.26.3 on 15 November 2026 and over 3,300 stars.",
+  "sources": [
+    "https://voicevox.hiroshiba.jp/",
+    "https://voicevox.hiroshiba.jp/qa/",
+    "https://zunko.jp/con_ongen_kiyaku.html",
+    "https://forest.watch.impress.co.jp/docs/news/2075807.html",
+    "https://crystal-method.com/blog/voicevox-commercial/",
+    "https://github.com/VOICEVOX/voicevox"
+  ],
+  "checkedAt": "2026-12-20"
+}

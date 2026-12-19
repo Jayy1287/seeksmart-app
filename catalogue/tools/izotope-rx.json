@@ -1,0 +1,72 @@
+{
+  "slug": "izotope-rx",
+  "name": "iZotope RX",
+  "vendor": "iZotope",
+  "websiteUrl": "https://www.izotope.com/en/products/rx.html",
+  "slice": "voice-and-audio",
+  "categorySlug": "audio",
+  "shortDescription": "Full audio repair workshop for clicks, hum, wind, microphone bleed, echo and single unwanted sounds.",
+  "longDescription": "RX shows a recording as a picture of sound, so an engineer can see a cough, phone ring or chair squeak and remove just that spot. Around it sits a large set of repair tools: clicks, clipping, hum, breaths, wind, clothing rustle, echo and one microphone leaking into another. Newer modules use machine learning to pull dialogue away from noise, or to split a finished film scene into speech, music and effects. It works as its own program or as plug-ins in other editors. Version 12 arrived in spring 2026 in three sizes: a small Elements set, Standard for music and speech, and Advanced for film and television. It takes time to learn and automatic modes can be overdone, so keep the untouched original and work in small passes.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It combines trained separation models with hand repair of individual sounds on a spectrogram, delivering finished studio files. An assistant can name the fault but cannot cut a cough out from behind a word.",
+    "assistantInstead": "If you only want to know what is causing a buzz or which repair to try, ask an assistant first."
+  },
+  "bestFor": "Sound engineers, archives and broadcasters who meet many kinds of fault and want precise control over each one.",
+  "notFor": "Occasional podcasters who want one button, or anyone whose only problem is ordinary background noise.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "One-off licence. The vendor's site refused automated reading; GearNews showed RX 12 Standard at $384 from one retailer. Elements costs less and Advanced far more. Checked 20 December 2026.",
+  "integrations": [
+    "Pro Tools"
+  ],
+  "alternatives": [
+    "Accentize dxRevive",
+    "Hush Pro",
+    "Steinberg SpectraLayers"
+  ],
+  "useCases": [
+    {
+      "slug": "audio-cleanup",
+      "fitScore": 89,
+      "bestFor": "Recordings with mixed faults, or one specific sound that must go without touching the rest.",
+      "limitations": "Its previous dialogue cleaner trailed newer rivals in a 2025 listening test, and the program takes practice.",
+      "implementationNote": "Fix clicks and hum first, then noise, then echo, saving a copy after each pass."
+    },
+    {
+      "slug": "music-production",
+      "fitScore": 76,
+      "bestFor": "Repairing bleed, breaths and clicks, or adjusting the parts inside a finished stereo mix.",
+      "limitations": "Separated parts can carry artefacts on dense songs, and it does not mix or master for you.",
+      "implementationNote": "Make small level changes to the separated parts; large ones expose the joins."
+    }
+  ],
+  "evidence": "Sound On Sound's July 2026 review of RX 12 Advanced judged it perhaps the most comprehensive audio repair tool available, having mostly caught up with newer AI rivals.",
+  "sources": [
+    "https://www.soundonsound.com/reviews/izotope-rx12-advanced",
+    "https://www.gearnews.com/?p=249425",
+    "https://www.musicradar.com/music-tech/izotope-upgrades-rx-with-a-film-focused-stem-separation-module-and-improved-machine-learning",
+    "https://www.production-expert.com/production-expert-1/dialogue-noise-reduction-shootout-2025-the-results"
+  ],
+  "checkedAt": "2026-12-20"
+}

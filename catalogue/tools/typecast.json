@@ -1,0 +1,70 @@
+{
+  "slug": "typecast",
+  "name": "Typecast",
+  "vendor": "Neosapience",
+  "websiteUrl": "https://typecast.ai",
+  "slice": "voice-and-audio",
+  "categorySlug": "audio",
+  "shortDescription": "Korean voice studio with 700 character voices and emotion settings, charging only for audio you download.",
+  "longDescription": "Typecast comes from Neosapience in Seoul and grew up around Korean video creators. You paste a script, cast one of more than 700 voices, from newsreaders to cartoon characters, and preview as often as you like, since credits are spent only when you download. Higher plans let you set the emotion of a line, or have the system infer it from the sentences before and after. There is also voice copying from your own recordings, a simple video editor, a phone app and an API. Korean broadcasters, telecoms firms and many YouTube channels use it. Plans are measured in minutes of finished audio: about 35 on the cheapest and 90 on the one with full emotion controls. Have a native speaker check each language, and copy only voices you have permission to use.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "Its own speech model acts a line with a chosen emotion across hundreds of cast characters, strong in Korean, and exports licensed audio. An assistant's reading voice offers no such casting or licence.",
+    "assistantInstead": "Use an assistant to write the dialogue, shorten a script or suggest the mood of each line."
+  },
+  "bestFor": "Creators and studios making Korean or character-led videos who try many takes before settling on one.",
+  "notFor": "Long audiobooks on a small budget, or buyers who need speed and emotion controls on the cheapest plan.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "media-and-creators",
+    "games-and-entertainment",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 5,
+  "pricingNote": "Basic is $5 a month for about 35 downloaded minutes, Pro with emotion controls $29, Business $69. The free plan gives about 5 minutes in total and requires a credit line. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "ElevenLabs",
+    "Murf AI",
+    "VOICEVOX"
+  ],
+  "useCases": [
+    {
+      "slug": "voice-generation",
+      "fitScore": 83,
+      "bestFor": "Short videos, dramas and adverts needing distinct characters, especially in Korean.",
+      "limitations": "Speed and emotion controls are kept for dearer plans, and monthly download minutes are modest.",
+      "implementationNote": "Settle the take with free previews, then download once so that credits go further."
+    },
+    {
+      "slug": "east-asian-language-ai",
+      "fitScore": 74,
+      "bestFor": "Korean-language narration with local voices and a supplier based in Seoul.",
+      "limitations": "It produces speech only and does not translate or check the Korean text for you.",
+      "implementationNote": "Ask a Korean speaker to check names, numbers and politeness level before you download."
+    }
+  ],
+  "evidence": "Korean press (September 2026) reports 3.2 million registered users and over 2,000 domestic business customers, as stated by the company while preparing its stock listing.",
+  "sources": [
+    "https://typecast.ai",
+    "https://typecast.ai/pricing/",
+    "https://www.newstopkorea.com/en-us/articles/47500",
+    "https://www.asiae.co.kr/en/article/2026042410332652337"
+  ],
+  "checkedAt": "2026-12-20"
+}

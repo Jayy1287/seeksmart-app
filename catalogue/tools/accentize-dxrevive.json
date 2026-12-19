@@ -1,0 +1,70 @@
+{
+  "slug": "accentize-dxrevive",
+  "name": "Accentize dxRevive",
+  "vendor": "Accentize",
+  "websiteUrl": "https://www.accentize.com/dxrevive/",
+  "slice": "voice-and-audio",
+  "categorySlug": "audio",
+  "shortDescription": "Plug-in that rebuilds thin, echoing or damaged speech recordings instead of only filtering the noise.",
+  "longDescription": "dxRevive is for a voice recording that cannot be made again: an interview taken over a video call, a phone clip, a distant camera microphone. It takes out noise and room echo, then fills in the parts of the voice that were lost, repairs clipped peaks and smooths the watery sound left by call software. You run it inside an editing program such as Pro Tools, Premiere, Final Cut or DaVinci Resolve, usually with one main dial. The Pro edition adds several styles of repair and lets you treat bands of sound separately. Processing happens on your own computer, so unreleased material is not uploaded. Dialogue editors in film and television use it, as do podcast producers. Because it recreates missing sound, do not use its output as evidence and compare every word with the original.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "A speech model running on your own machine restores frequencies that were never captured and returns broadcast-ready audio inside the editor. An assistant cannot listen to and rebuild a damaged voice track.",
+    "assistantInstead": "Ask an assistant how to avoid echo next time, or which settings in your recorder to change."
+  },
+  "bestFor": "Editors and serious podcasters rescuing call recordings, phone clips and distant microphones for a one-off price.",
+  "notFor": "Legal or forensic recordings, live sound, or people who do not use audio or video editing software.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "media-and-creators",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "One-off licence: dxRevive $99, dxRevive Pro $299, tax included, with a seven-day free trial. Checked 20 December 2026.",
+  "integrations": [
+    "Pro Tools",
+    "Premiere Pro",
+    "Final Cut Pro",
+    "DaVinci Resolve",
+    "Logic Pro",
+    "Reaper",
+    "Cubase",
+    "Nuendo"
+  ],
+  "alternatives": [
+    "Hush Pro",
+    "iZotope RX",
+    "Acon Digital Extract:Dialogue"
+  ],
+  "useCases": [
+    {
+      "slug": "audio-cleanup",
+      "fitScore": 91,
+      "bestFor": "Speech that sounds thin, metallic or far away as well as noisy.",
+      "limitations": "It can alter the character of a voice, needs a capable computer and did poorly on a vehicle alarm in one test.",
+      "implementationNote": "Start at half strength, compare with the original at the same loudness, and raise it only where words are lost."
+    }
+  ],
+  "evidence": "In Production Expert's 2025 shootout of eight dialogue tools it won the insect-noise test and was called a solid all-rounder; it took the most votes in the 2024 test.",
+  "sources": [
+    "https://www.accentize.com/product/dxrevive/",
+    "https://www.production-expert.com/production-expert-1/dialogue-noise-reduction-shootout-2025-the-results",
+    "https://www.production-expert.com/production-expert-1/results-dialogue-restoration-listening-test-noise-reduction"
+  ],
+  "checkedAt": "2026-12-20"
+}

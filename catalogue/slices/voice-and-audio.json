@@ -1,0 +1,139 @@
+{
+  "slice": "voice-and-audio",
+  "checkedAt": "2026-12-20",
+  "summary": "AI is now dependable at two jobs here: reading a script aloud well enough for courses and videos, and lifting a voice out of noise or echo. It still mispronounces names, flattens drama and can make a cleaned voice sound artificial, so someone must listen to the finished piece. Copying a real person's voice needs their written consent.",
+  "useCases": [
+    {
+      "slug": "voice-generation",
+      "outcome": "You have a finished spoken recording that says every name and number correctly and that you may lawfully publish.",
+      "painPoints": [
+        "Booking a narrator for every small script change costs time and money",
+        "Staff dislike recording themselves and the results sound uneven",
+        "Each new language or character needs another performer"
+      ],
+      "requiredInputs": [
+        "A final script with the sayings of names, figures and abbreviations noted",
+        "Where the audio will be used, so you can pick a plan with the right licence",
+        "Written consent if you copy a real person's voice"
+      ],
+      "successMetrics": [
+        "Days from approved script to finished audio",
+        "Mispronounced words found per finished minute",
+        "Cost per finished minute including retakes"
+      ],
+      "implementationSteps": [
+        "Pick the hardest page of your script and try it in three voices",
+        "Correct names and numbers, and save those corrections for next time",
+        "Have someone who speaks the language listen to the whole recording",
+        "Publish with any credit or disclosure the licence or shop requires"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-3 days",
+      "asks": [
+        "I hate the sound of my own voice on our training videos",
+        "We change one line and have to get the voiceover man back again",
+        "Can I turn the book I wrote into an audiobook without paying a studio",
+        "I need someone to read my slides out loud for the new starters",
+        "Our museum wants a spoken guide in five languages",
+        "I have lost my voice and still need to finish my lesson videos",
+        "We need different voices for the characters in our little game",
+        "The actor has gone home and one line in the film is wrong"
+      ]
+    },
+    {
+      "slug": "audio-cleanup",
+      "outcome": "Listeners can follow every word without strain, at an even volume, and the speaker still sounds like themselves.",
+      "painPoints": [
+        "Fans, traffic or room echo make a good interview hard to follow",
+        "Removing ums, clicks and long pauses by hand takes hours",
+        "Guests recorded on phones or calls sound thin and far quieter than the host"
+      ],
+      "requiredInputs": [
+        "The original recording in the best quality you have",
+        "Separate tracks for each speaker if they exist",
+        "Permission to upload it, or a tool that works on your own computer"
+      ],
+      "successMetrics": [
+        "Editing hours per finished episode",
+        "Listener complaints about sound",
+        "Share of damaged recordings saved without recording again"
+      ],
+      "implementationSteps": [
+        "Keep an untouched copy of the original",
+        "Name the main fault: noise, echo, thin sound, ums or uneven volume",
+        "Try one minute in a tool made for that fault at a gentle setting",
+        "Compare with the original at equal volume, then process the rest"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "Same day",
+      "asks": [
+        "I recorded an interview in a cafe and you can hardly hear her",
+        "There is a humming noise all the way through my recording",
+        "My guest sounds like they are talking from inside a bathroom",
+        "I say um far too much and it takes me all night to cut it out",
+        "One person is loud and the other is so quiet",
+        "I have an old tape of my grandad talking and it is full of hiss",
+        "The wind ruined the sound on our wedding speeches",
+        "Our sermon recordings sound echoey when we put them online"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "voice-keep-training-narration-current",
+      "name": "Keep training narration up to date",
+      "description": "Store scripts beside each course and regenerate only the lines that change, in the same voice and with agreed pronunciations.",
+      "painPoint": "Courses keep old names, prices and rules because recording the narration again is slow and awkward.",
+      "expectedBenefit": "Small policy changes reach learners in days, and the whole course still sounds like one narrator.",
+      "startingPoint": "Choose the course with the most outdated lines, re-voice one module and ask five learners whether it distracts them.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-3 weeks",
+      "successMetrics": [
+        "Days from a policy change to updated narration",
+        "Cost per changed minute of audio",
+        "Pronunciation errors reported by learners"
+      ],
+      "businessFunction": "teaching-and-research",
+      "industries": [
+        "education-and-training",
+        "insurance-operations",
+        "healthcare-operations",
+        "human-resources-and-staffing"
+      ],
+      "useCases": [
+        "voice-generation",
+        "training-content"
+      ]
+    },
+    {
+      "slug": "voice-rescue-recordings-before-rerecording",
+      "name": "Rescue bad recordings before booking a retake",
+      "description": "Run every faulty interview or on-location recording through a repair tool and a listening check before anyone is asked to record again.",
+      "painPoint": "Guests are asked back, or good material is dropped, because of echo, traffic or a poor phone line.",
+      "expectedBenefit": "Fewer repeat sessions and more usable interviews, with a clear rule for what cannot be saved.",
+      "startingPoint": "Collect your five worst recordings, clean one minute of each and let someone who was not there judge them.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Repeat recording sessions each month",
+        "Share of faulty recordings approved for use",
+        "Hours spent on repair per episode"
+      ],
+      "businessFunction": "creative-production",
+      "industries": [
+        "media-and-creators",
+        "education-and-training",
+        "nonprofits",
+        "games-and-entertainment"
+      ],
+      "useCases": [
+        "audio-cleanup"
+      ]
+    }
+  ],
+  "gaps": "No strong, independently tested voice studio was found for Arabic, African or Latin American broadcasters in a brief search; AudioStack, for automated radio adverts, deserves a proper look. Narakeet, with one-off payments and many languages, was left out because its prices could not be read. CoeFont and VOICEPEAK in Japan and Acon Digital's Extract:Dialogue 2 are further near misses. iZotope's site refused automated reading, as did Adobe's help pages, so those prices are partial. Independent blind tests of narration voices are scarce."
+}

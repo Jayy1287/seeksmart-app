@@ -1,0 +1,71 @@
+{
+  "slug": "wellsaid",
+  "name": "WellSaid",
+  "vendor": "WellSaid",
+  "websiteUrl": "https://www.wellsaid.io",
+  "slice": "voice-and-audio",
+  "categorySlug": "audio",
+  "shortDescription": "Produces training and product narration from licensed actors' voices, with review steps and shared pronunciations.",
+  "longDescription": "WellSaid is a voiceover workspace for companies that publish a steady stream of courses, help videos and product films. A writer pastes a script, picks one of about 300 voices and adjusts pace, pitch, loudness and pauses on chosen phrases. A shared pronunciation list means a drug name or product term is corrected once for everybody, and comments and approvals stay with the recording. When a policy changes, you edit the line and the same voice reads it again. Each voice was built from a professional actor who agreed and is paid for its use, and every file carries a licence record. Training, insurance and health education teams are typical buyers. A subject expert should still listen to each lesson before release, since figures and names can be stressed wrongly.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It supplies studio-quality audio in voices traced to consenting, paid actors, with a licence record on each file and one pronunciation list for the whole team. An assistant cannot give legal staff that paper trail.",
+    "assistantInstead": "An assistant is enough for writing the lesson script or cutting it to the right reading time."
+  },
+  "bestFor": "Learning, compliance and product teams that update the same narrated material for years and need clean voice rights.",
+  "notFor": "Novels, character acting or hobby projects, and buyers who want public prices for the full team product.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training",
+    "insurance-operations",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "The vendor's page asks you to book a quote, based on finished audio. iSpring's November 2026 test lists self-serve plans at $19 and $49 a month and a three-minute trial; confirm they still exist. Checked 20 December 2026.",
+  "integrations": [
+    "Adobe Express",
+    "Premiere Pro"
+  ],
+  "alternatives": [
+    "ElevenLabs",
+    "Murf AI"
+  ],
+  "useCases": [
+    {
+      "slug": "voice-generation",
+      "fitScore": 86,
+      "bestFor": "Corporate narration where one voice and one set of pronunciations must hold across hundreds of lessons.",
+      "limitations": "Delivery can sound flat next to the most expressive rivals, and full pricing needs a sales call.",
+      "implementationNote": "Load your product names and acronyms into the shared pronunciation list before the first project."
+    },
+    {
+      "slug": "training-content",
+      "fitScore": 72,
+      "bestFor": "Refreshing the spoken part of existing courses when a rule or product name changes.",
+      "limitations": "Audio only: slides, quizzes and tracking stay in your course-building software.",
+      "implementationNote": "Keep each slide's narration as its own file so a single policy change means replacing one clip."
+    }
+  ],
+  "evidence": "iSpring's hands-on test (November 2026) found its tools fixed a mispronounced name and an awkward sum of money; Microsoft is a published case study.",
+  "sources": [
+    "https://www.wellsaid.io",
+    "https://www.wellsaid.io/ai-voice-pricing",
+    "https://www.wellsaid.io/ai-voice-generator",
+    "https://www.ispringsolutions.com/blog/ai-voiceover-tools"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "hush-pro",
+  "name": "Hush Pro",
+  "vendor": "Hush Audio",
+  "websiteUrl": "https://hush.audio",
+  "slice": "voice-and-audio",
+  "categorySlug": "audio",
+  "shortDescription": "Mac tools that separate a voice from room echo and background noise, for Pro Tools or as a simple app.",
+  "longDescription": "Hush Pro gives a dialogue editor three faders: voice, echo and noise. Select a clip in Pro Tools, pull down what you do not want and print the result, or send each part to its own lane so a little natural room sound can be kept. It handles air conditioning, traffic, birdsong and reverberant rooms without first sampling the noise. A cheaper sister app, Hush, cleans single files or whole batches on a Mac without Pro Tools, which suits podcast and audiobook makers. Both run on the machine itself and are bought once. The limits are strict: Pro needs an Apple Silicon Mac and Pro Tools, there is no Windows version, and one developer stands behind it. Check the cleaned clip against the scene, since total silence around a voice can sound wrong.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "Its speech model splits a recording into voice, echo and noise layers at film post-production quality, on the editor's own Mac. An assistant cannot open a sound clip and hand back separated dialogue tracks.",
+    "assistantInstead": "For tips on quietening a room or placing a microphone, an assistant's advice is enough."
+  },
+  "bestFor": "Film, television and podcast editors on Apple Silicon Macs whose main trouble is echo or steady background noise.",
+  "notFor": "Windows users, live sound, electrical hum, or studios that need a large supplier behind every plug-in.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Hush Pro is a one-off $249, or $179 for owners of the Hush app, with a 21-day full trial. The price of the simpler Hush app was not shown on the pages read. Checked 20 December 2026.",
+  "integrations": [
+    "Pro Tools"
+  ],
+  "alternatives": [
+    "Accentize dxRevive",
+    "iZotope RX",
+    "Supertone Clear"
+  ],
+  "useCases": [
+    {
+      "slug": "audio-cleanup",
+      "fitScore": 88,
+      "bestFor": "Removing echo, air conditioning and traffic from on-set or location dialogue.",
+      "limitations": "Mac only, tied to Pro Tools, and it came last on electrical hum in a 2024 listening test.",
+      "implementationNote": "Use the split version so you can feed back some room sound where the silence feels unnatural."
+    }
+  ],
+  "evidence": "It led two of four tests in Production Expert's 2025 shootout of eight tools, and its maker received a Television Academy engineering Emmy in 2025.",
+  "sources": [
+    "https://hush.audio/products/hush-pro",
+    "https://hush.audio/support",
+    "https://hush.audio/press",
+    "https://www.production-expert.com/production-expert-1/dialogue-noise-reduction-shootout-2025-the-results",
+    "https://www.production-expert.com/production-expert-1/results-dialogue-restoration-listening-test-noise-reduction"
+  ],
+  "checkedAt": "2026-12-20"
+}

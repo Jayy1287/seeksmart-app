@@ -1,0 +1,82 @@
+{
+  "slug": "elevenlabs",
+  "name": "ElevenLabs",
+  "vendor": "ElevenLabs",
+  "websiteUrl": "https://elevenlabs.io",
+  "slice": "voice-and-audio",
+  "categorySlug": "audio",
+  "shortDescription": "Turns scripts and whole books into expressive speech, with cloned or library voices in dozens of languages.",
+  "longDescription": "ElevenLabs reads your text aloud in a voice you pick from a large library, design yourself or clone from your own recordings. You can mark up a script with cues for pauses, whispers or laughter, and the Studio workspace splits a long script or book into sections so one changed paragraph can be made again without redoing the rest. Authors can export the files or publish to Spotify and the company's own listening app, and a paid service adds human producers. Video makers, publishers, game studios and course writers use it. Every attempt uses credits, including the ones you throw away. Listen through the finished piece for names, abbreviations and foreign words, clone a voice only with the speaker's written consent, and tell listeners where a platform requires it.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "Its own speech models produce long, acted narration as finished audio files, keep one voice consistent across a whole book and carry a commercial licence on paid plans. An assistant's read-aloud voice is not a production file you can direct line by line.",
+    "assistantInstead": "Use an assistant to draft or tighten the script, or to have a document read to you once."
+  },
+  "bestFor": "Audiobooks, adverts, video narration and character voices where expression and choice of language matter most.",
+  "notFor": "Teams that need a fixed bill whatever the number of retakes, or anyone who cannot check the languages they publish in.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "education-and-training",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 6,
+  "pricingNote": "Free plan has 10,000 credits a month and no commercial licence. Starter is $6 a month, Creator $22 and Pro $99. One credit is about one character of text. Checked 20 December 2026.",
+  "integrations": [
+    "Zapier",
+    "Spotify"
+  ],
+  "alternatives": [
+    "WellSaid",
+    "Murf AI",
+    "Typecast"
+  ],
+  "useCases": [
+    {
+      "slug": "voice-generation",
+      "fitScore": 93,
+      "bestFor": "Long or expressive narration that must be exported as files and sold or broadcast.",
+      "limitations": "Failed takes use up credits, and names, dates and acronyms still need checking by ear.",
+      "implementationNote": "Test one page with your hardest names in three voices before converting a full script."
+    },
+    {
+      "slug": "book-and-script-writing",
+      "fitScore": 66,
+      "bestFor": "Authors turning a finished manuscript into an audiobook without hiring a studio.",
+      "limitations": "It voices the book and does not write or edit it; some shops restrict computer-read titles.",
+      "implementationNote": "Check each shop's rule on computer narration first, then produce one chapter and have a reader check it."
+    },
+    {
+      "slug": "voice-dubbing",
+      "fitScore": 88,
+      "bestFor": "Dubbing finished video or audio into other languages while keeping each speaker's own voice and the background sound.",
+      "limitations": "The newest dubbing model uses 13,500 credits a minute, so the $22 plan covers about nine minutes in one language.",
+      "implementationNote": "Dub a two-minute clip with your fastest speaker, then ask a native listener to mark wrong words before buying credits."
+    }
+  ],
+  "evidence": "Publishers Weekly (February 2026) details its three-level audiobook service; Spotify chose it in May 2026 for its own author tool, TechCrunch reports.",
+  "sources": [
+    "https://elevenlabs.io/pricing",
+    "https://elevenlabs.io/text-to-speech",
+    "https://publishersweekly.com/pw/by-topic/digital/content-and-e-books/article/99655-elevenlabs-valued-at-11b-doubles-down-on-audiobooks.html",
+    "https://techcrunch.com/2026/05/21/spotify-launches-an-elevenlabs-powered-audiobook-creation-tool/",
+    "https://www.ispringsolutions.com/blog/ai-voiceover-tools"
+  ],
+  "checkedAt": "2026-12-20"
+}

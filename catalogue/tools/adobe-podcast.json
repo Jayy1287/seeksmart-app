@@ -1,0 +1,61 @@
+{
+  "slug": "adobe-podcast",
+  "name": "Adobe Podcast",
+  "vendor": "Adobe",
+  "websiteUrl": "https://podcast.adobe.com",
+  "slice": "voice-and-audio",
+  "categorySlug": "audio",
+  "shortDescription": "Free browser tool that makes a noisy, echoing voice recording sound as if it was made in a studio.",
+  "longDescription": "Adobe Podcast is the easiest first try when a recording sounds bad. Drop a file into Enhance Speech in a browser and a few minutes later you get back a version with the fan, traffic and room echo taken out and the voice made fuller. A second part, Studio, records guests remotely on separate tracks and lets you cut the conversation by editing its transcript. The free level takes audio files of up to 30 minutes and an hour a day. Paying adds video files, batches and sliders to mix some of the original back in, which matters because the free version has one fixed strength. Testers praise the result but hear added bass and a slightly unnatural tone at times, so compare it with the original. Files go to Adobe's servers, so check permission before uploading private interviews.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "Its speech model repairs echo and noise in the sound file itself and returns a usable recording in minutes. An assistant cannot process the sound of an uploaded interview to this standard.",
+    "assistantInstead": "For deciding how to record better next time, or tidying a transcript's wording, use an assistant."
+  },
+  "bestFor": "Students, charities and new podcasters who need one poor voice recording made listenable at no cost.",
+  "notFor": "Clean studio voiceover, music, confidential recordings, or long files on the free level.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "media-and-creators",
+    "education-and-training",
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free: an hour a day, files up to 30 minutes. The paid level now comes with Adobe Firefly Pro, up to 4 hours a day; its price varies by region and was not readable. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Auphonic",
+    "Cleanvoice",
+    "Accentize dxRevive"
+  ],
+  "useCases": [
+    {
+      "slug": "audio-cleanup",
+      "fitScore": 85,
+      "bestFor": "Rescuing a single echoing or noisy recording without buying or learning software.",
+      "limitations": "The free level has no strength control, and the result can sound boomy or artificial.",
+      "implementationNote": "Lay the cleaned file over the original at low volume if the voice sounds too processed."
+    }
+  ],
+  "evidence": "ProVideo Coalition's hands-on test ranked version 2 first on a poor phone recording, though it preferred iZotope RX or Waves on two of the other noise samples.",
+  "sources": [
+    "https://podcast.adobe.com/en/plans",
+    "https://www.provideocoalition.com/adobe-enhance-speech-v2-tested/",
+    "https://gauravtiwari.org/adobe-podcast-review/"
+  ],
+  "checkedAt": "2026-12-20"
+}
