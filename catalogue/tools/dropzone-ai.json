@@ -1,0 +1,74 @@
+{
+  "slug": "dropzone-ai",
+  "name": "Dropzone AI",
+  "vendor": "Dropzone AI",
+  "websiteUrl": "https://www.dropzone.ai",
+  "slice": "cyber-security",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "AI agents that investigate every security alert a company's existing tools raise and write up what they found.",
+  "longDescription": "Dropzone AI is for organisations that already have security tools and too many alerts. It connects to those tools, takes each alert as it arrives and does what a junior analyst would: gathers evidence, checks related accounts and machines, reaches a view and records the steps. Other agents search for hidden attackers and turn news of fresh threats into checks on your systems. Human analysts own the final decision. It is sold to in-house security teams, companies that run security for others, and US federal agencies. Setup is said to take about an hour because data stays in the current tools. Review its closed cases regularly, since a wrongly dismissed alert is the real risk.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It pulls evidence from your own security systems for every alert, day and night, and keeps an audit trail. With an assistant, an analyst must copy in each piece of evidence by hand.",
+    "assistantInstead": "If you handle a few alerts a week, pasting the details into an assistant and asking what to check next is enough."
+  },
+  "bestFor": "Security teams and managed security providers with more alerts than their analysts can open.",
+  "notFor": "Small firms with no security tools or analysts, who need a managed service instead.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "By quote, sized on the number of employees; separate packages for security providers and US federal buyers. Checked 20 December 2026.",
+  "integrations": [
+    "Splunk",
+    "CrowdStrike",
+    "Microsoft Defender",
+    "SentinelOne",
+    "Cisco Secure Firewall",
+    "Censys"
+  ],
+  "alternatives": [
+    "Prophet Security",
+    "Tines",
+    "Torq"
+  ],
+  "useCases": [
+    {
+      "slug": "threat-detection",
+      "fitScore": 83,
+      "bestFor": "Investigating every alert instead of a sample.",
+      "limitations": "Needs alerts from other tools; it detects little by itself.",
+      "implementationNote": "Run it beside your analysts on one alert type for a month and compare conclusions before closing cases on its word."
+    },
+    {
+      "slug": "incident-response",
+      "fitScore": 70,
+      "bestFor": "Assembling the evidence and timeline at the start of a security incident.",
+      "limitations": "For security events, not general software outages.",
+      "implementationNote": "Keep containment steps behind human approval until you trust its findings."
+    }
+  ],
+  "evidence": "In a 2025 study Dropzone ran with the Cloud Security Alliance, 148 analysts worked faster and reached better conclusions with AI help; it was not independent of the vendor.",
+  "sources": [
+    "https://www.dropzone.ai/pricing",
+    "https://www.dropzone.ai/integrations",
+    "https://www.helpnetsecurity.com/2025/10/10/dropzone-report-soc-analysts-using-ai/"
+  ],
+  "checkedAt": "2026-12-20"
+}

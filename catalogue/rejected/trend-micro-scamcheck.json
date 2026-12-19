@@ -1,0 +1,8 @@
+{
+  "slug": "trend-micro-scamcheck",
+  "name": "Trend Micro ScamCheck",
+  "websiteUrl": "https://www.trendmicro.com/",
+  "slice": "cyber-security",
+  "reason": "KSL's January 2026 test found it missed the phishing sample, flagged a genuine Amazon order email and could not process a longer message. Better-performing scam checkers exist.",
+  "checkedAt": "2026-12-20"
+}

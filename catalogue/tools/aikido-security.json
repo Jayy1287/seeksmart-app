@@ -1,0 +1,75 @@
+{
+  "slug": "aikido-security",
+  "name": "Aikido Security",
+  "vendor": "Aikido Security",
+  "websiteUrl": "https://www.aikido.dev",
+  "slice": "cyber-security",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "One account that scans a small software firm's code, packages, cloud and live app, with AI penetration tests as an extra.",
+  "longDescription": "Aikido joins several checks that software firms usually buy separately: code, open-source packages, leaked passwords, containers, cloud settings and the running website. AI filters out likely false alarms and drafts code fixes. It can also run an AI penetration test, in which many agents attack a web application, confirm each weakness by exploiting it, and write a PDF report meant for SOC 2 or ISO 27001 auditors. Small teams use it because one login and flat fee cover most of what a customer's security questionnaire asks about. The company is Belgian. Have a developer check fixes, and ask your auditor beforehand whether an AI test report is acceptable.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It stays connected to your repositories, cloud accounts and live app, rescans them on a schedule, and its agents attack the running application and prove each finding, which a chat assistant will not do.",
+    "assistantInstead": "If you have one small app and no customers asking for proof, an assistant's review plus your code host's free alerts may do."
+  },
+  "bestFor": "Software firms of roughly 5 to 100 developers who need broad cover and audit paperwork without a security hire.",
+  "notFor": "Large security teams wanting the deepest tool in each area, or businesses that do not build software.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 300,
+  "pricingNote": "Free for 2 users. Basic is shown as 300 and Pro as 600 a month including 10 users, taken as US dollars. A typical AI penetration test is 4,000 dollars; scoped tests start at 50. Checked 20 December 2026.",
+  "integrations": [
+    "Jira",
+    "Linear",
+    "Drata",
+    "Vanta",
+    "Slack",
+    "Microsoft Teams"
+  ],
+  "alternatives": [
+    "Snyk",
+    "Semgrep",
+    "Intruder"
+  ],
+  "useCases": [
+    {
+      "slug": "ai-code-security-review",
+      "fitScore": 88,
+      "bestFor": "Covering code, packages, secrets and cloud from one place.",
+      "limitations": "Broad rather than deepest; some reviewers find the number of issues overwhelming at first.",
+      "implementationNote": "Connect your code host on the free plan, fix what it marks critical, then decide whether you need the paid tier."
+    },
+    {
+      "slug": "penetration-testing",
+      "fitScore": 83,
+      "bestFor": "A same-day web application test with a report for auditors or customers.",
+      "limitations": "The fixed-price test covers one application and its main interfaces, and reviewers at small firms call reports dear.",
+      "implementationNote": "Test a staging copy with realistic user roles, and agree the scope with your auditor first."
+    }
+  ],
+  "evidence": "G2 reviews shown on AWS Marketplace average 4.5 out of 5 across 271 ratings, with users praising having everything in one place and noting too many findings at first.",
+  "sources": [
+    "https://www.aikido.dev/pricing",
+    "https://www.aikido.dev/attack/aipentest",
+    "https://aws.amazon.com/marketplace/reviews/reviews-list/prodview-rnzja2qidsrwq"
+  ],
+  "checkedAt": "2026-12-20"
+}

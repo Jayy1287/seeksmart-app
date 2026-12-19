@@ -1,0 +1,62 @@
+{
+  "slug": "xbow",
+  "name": "XBOW",
+  "vendor": "XBOW",
+  "websiteUrl": "https://xbow.com",
+  "slice": "cyber-security",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Autonomous tester that breaks into web applications and reports only flaws it has proved with a working attack.",
+  "longDescription": "XBOW sends many AI agents against a company's web applications and interfaces to look for ways in. A finding is reported only after a separate check confirms the attack works, and it arrives with the request, response and steps to repeat it. Once the fix is live, XBOW tests again. It can run on demand or with each release, so large firms use it for applications that never get a manual test. It became known for reaching the top of a HackerOne bug-hunting board. Security staff should still review results and arrange human testing for business rules and high-risk systems. Only test applications you own or have written permission to attack.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It launches thousands of controlled attacks on a running application and proves each success with a repeatable exploit, with limits on what it may touch. A chat assistant has no such harness.",
+    "assistantInstead": "For a design review or a check of one code change, a coding assistant with access to the source is quicker and far cheaper."
+  },
+  "bestFor": "Companies with dozens or hundreds of web applications and a security team to act on the results.",
+  "notFor": "Small firms with a single app, who will find fixed-price tests from others simpler to buy.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams",
+    "banking-and-payments"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Usage-based and by quote only, directly or through the AWS, Google, Oracle and Microsoft marketplaces. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "NodeZero",
+    "Aikido Security",
+    "Ethiack"
+  ],
+  "useCases": [
+    {
+      "slug": "penetration-testing",
+      "fitScore": 89,
+      "bestFor": "Testing a large set of web applications that manual testers never reach.",
+      "limitations": "Outside experts say it has mostly shown strength on common flaws and may struggle with complex ones.",
+      "implementationNote": "Trial it on an application that has just had a manual test and compare the two reports."
+    }
+  ],
+  "evidence": "CSO Online reported it submitted nearly 1,060 vulnerabilities and led HackerOne's US board in June 2025; CyberScoop's experts cautioned that many were lower-impact bugs.",
+  "sources": [
+    "https://xbow.com/",
+    "https://xbow.com/pricing",
+    "https://www.csoonline.com/article/4012801/the-top-red-teamer-in-the-us-is-an-ai-bot.html",
+    "https://cyberscoop.com/is-xbows-success-the-beginning-of-the-end-of-human-led-bug-hunting-not-yet/"
+  ],
+  "checkedAt": "2026-12-20"
+}

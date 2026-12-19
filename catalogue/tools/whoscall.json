@@ -1,0 +1,62 @@
+{
+  "slug": "whoscall",
+  "name": "Whoscall",
+  "vendor": "Gogolook",
+  "websiteUrl": "https://whoscall.com",
+  "slice": "cyber-security",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Phone app that names unknown callers, blocks scam calls and checks suspicious texts, links and screenshots.",
+  "longDescription": "Whoscall compares an incoming call with a large shared database of numbers and shows who is likely to be ringing before you answer. Suspected scam and spam calls can be blocked. You can also paste a link, enter a number or share a screenshot to be told whether it looks like fraud. Members report new scam numbers, and Gogolook, the Taiwanese maker, shares data with police to track campaigns. It is used mainly in Taiwan, Thailand, the Philippines, Malaysia, Japan and other Asian countries, where its number records are strongest. A clean result does not prove a caller is honest, so ring the bank back on its published number.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "real-world-input"
+    ],
+    "why": "It checks a live incoming call against a constantly updated record of reported numbers in the second before you pick up. An assistant cannot see your calls or that database.",
+    "assistantInstead": "If you already have a suspicious message on screen and want to understand the trick, pasting it into an assistant works well."
+  },
+  "bestFor": "People in East and Southeast Asia who get frequent scam calls and texts, and those protecting older relatives.",
+  "notFor": "People in countries where its number database is thin, or anyone unwilling to share call data with an app.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia",
+      "southeast-asia"
+    ],
+    "note": "Downloadable more widely, but its number records and police partnerships are mainly in Asia."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 2.25,
+  "pricingNote": "Free with adverts. Premium for one person is 27 US dollars a year, which is 2.25 dollars a month; the monthly price was not readable. Checked 20 December 2026.",
+  "integrations": [
+    "iOS",
+    "Android"
+  ],
+  "alternatives": [
+    "ScamShield",
+    "Norton Genie",
+    "Truecaller"
+  ],
+  "useCases": [
+    {
+      "slug": "phishing-and-email-security",
+      "fitScore": 80,
+      "bestFor": "Stopping scam calls and checking odd texts or links on a personal phone.",
+      "limitations": "Not for email. On iPhone, overseas prefixes cannot be blocked in bulk as they can on Android.",
+      "implementationNote": "Install it on relatives' phones too, switch on automatic spam blocking, and on Android block overseas calls if none are expected."
+    }
+  ],
+  "evidence": "In October 2026 TechNews reported that Taiwan's Criminal Investigation Bureau cross-checks its intelligence with Whoscall's data to track overseas scam numbers.",
+  "sources": [
+    "https://web.whoscall.com/en",
+    "https://web.whoscall.com/en/premium",
+    "https://technews.tw/2026/10/12/whoscall-scam-call-ai-radar/"
+  ],
+  "checkedAt": "2026-12-20"
+}

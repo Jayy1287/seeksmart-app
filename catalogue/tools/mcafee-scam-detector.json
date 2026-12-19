@@ -1,0 +1,61 @@
+{
+  "slug": "mcafee-scam-detector",
+  "name": "McAfee Scam Detector",
+  "vendor": "McAfee",
+  "websiteUrl": "https://www.mcafee.com",
+  "slice": "cyber-security",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Flags scam texts, suspicious emails and dangerous websites on a family's phones and computers.",
+  "longDescription": "Scam Detector is part of McAfee's security app for phones and computers. It marks risky text messages, points out suspicious emails before you open them, explains what looks wrong, and blocks harmful websites if you tap a bad link by mistake. You can also paste in a message and ask about it. It comes with McAfee's paid plans rather than its free tier, alongside a private browsing connection and alerts when your details appear in a data breach. It is meant for ordinary households, including people helping an older parent. It can be wrong, so never send money on the strength of an all-clear; ring the organisation on a number you already know.",
+  "edge": {
+    "types": [
+      "runs-continuously"
+    ],
+    "why": "It watches texts, emails and web pages on the device as they arrive and blocks a bad site after a mistaken tap. An assistant only helps once you are suspicious enough to ask.",
+    "assistantInstead": "If you get a dodgy message now and then and tend to check first, pasting it into ChatGPT or Claude costs nothing extra and explains the trick well."
+  },
+  "bestFor": "Households, and relatives of older people, who want warnings to appear without having to ask.",
+  "notFor": "Firms that need managed protection, or people who mostly want to check screenshots of messages.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": true,
+  "startingPrice": 2.99,
+  "pricingNote": "The free app has no scam detection listed. Apple's US store shows a monthly Basic plan at 2.99 US dollars and Standard, Plus or Advanced plans from 2.99 to 19.99. Checked 20 December 2026.",
+  "integrations": [
+    "iOS",
+    "Android",
+    "Windows",
+    "macOS"
+  ],
+  "alternatives": [
+    "Norton Genie",
+    "Whoscall",
+    "Malwarebytes"
+  ],
+  "useCases": [
+    {
+      "slug": "phishing-and-email-security",
+      "fitScore": 82,
+      "bestFor": "Warning a household about scam texts, emails and websites as they arrive.",
+      "limitations": "In one hands-on test it missed a phishing email sample and could not read screenshots.",
+      "implementationNote": "Set it up on the phone of whoever is most at risk, and agree a family rule to call back before paying anyone."
+    }
+  ],
+  "evidence": "KSL's January 2026 hands-on test of four scam checkers rated McAfee the most reliable overall, though it missed a phishing email. The vendor's own site could not be read.",
+  "sources": [
+    "https://www.ksl.com/article/51440941/we-tested-4-popular-scam-detection-apps-heres-what-actually-worked",
+    "https://apps.apple.com/us/app/mcafee-stay-secure-private/id724596345"
+  ],
+  "checkedAt": "2026-12-20"
+}

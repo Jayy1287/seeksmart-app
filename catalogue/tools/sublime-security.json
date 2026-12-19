@@ -1,0 +1,69 @@
+{
+  "slug": "sublime-security",
+  "name": "Sublime Security",
+  "vendor": "Sublime Security",
+  "websiteUrl": "https://sublime.security",
+  "slice": "cyber-security",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Email protection for Microsoft 365 and Google Workspace that shows why it blocked a message, free under 100 mailboxes.",
+  "longDescription": "Sublime connects to a company's Microsoft 365 or Google Workspace mail and checks each message for fake invoices, impersonated bosses, stolen-login pages and malicious attachments. AI agents look into messages that staff report, remove copies from other inboxes, and write new detections when attacks change. Unlike most rivals it shows the rule behind each decision, so a technical team can adjust or write its own. Organisations with fewer than 100 mailboxes can start free. Larger customers include Snowflake. It suits firms with at least one technical person; everyone else should ask their IT supplier to run it. Keep a habit of confirming payment changes by phone.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It reads every message as it arrives, quarantines bad ones and pulls copies back out of other inboxes. An assistant only sees an email that someone forwards to it.",
+    "assistantInstead": "For a sole trader who wants a second opinion on the odd strange email, an assistant and the built-in Gmail or Outlook filter are enough."
+  },
+  "bestFor": "Small firms with a technical person, and security teams who want to see and change the detection logic.",
+  "notFor": "Businesses with nobody to look after it, or using a mail host other than Microsoft or Google.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free to start on Sublime Cloud for fewer than 100 mailboxes; larger organisations need a quote. Checked 20 December 2026.",
+  "integrations": [
+    "Microsoft 365",
+    "Google Workspace",
+    "Slack"
+  ],
+  "alternatives": [
+    "IRONSCALES",
+    "Abnormal AI",
+    "Microsoft Defender for Office 365"
+  ],
+  "useCases": [
+    {
+      "slug": "phishing-and-email-security",
+      "fitScore": 90,
+      "bestFor": "Catching targeted fraud emails with reasoning you can read and change.",
+      "limitations": "Writing your own rules takes skill, and some reviewers find parts of the screen hard to locate.",
+      "implementationNote": "Connect one Microsoft 365 or Google domain in watch-only mode for two weeks, then allow automatic quarantine."
+    },
+    {
+      "slug": "threat-detection",
+      "fitScore": 64,
+      "bestFor": "Hunting back through past mail for other messages from the same attacker.",
+      "limitations": "Covers email only, not laptops or servers.",
+      "implementationNote": "Feed its alerts into whatever your security team already watches."
+    }
+  ],
+  "evidence": "AWS Marketplace shows 4.8 out of 5 across 44 outside reviews, several saying it caught malicious mail that an existing filter had let through.",
+  "sources": [
+    "https://sublime.security/plans/",
+    "https://sublime.security/",
+    "https://aws.amazon.com/marketplace/reviews/reviews-list/prodview-ghnizcjbvcnb4"
+  ],
+  "checkedAt": "2026-12-20"
+}

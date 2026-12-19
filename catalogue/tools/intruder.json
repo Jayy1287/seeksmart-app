@@ -1,0 +1,67 @@
+{
+  "slug": "intruder",
+  "name": "Intruder",
+  "vendor": "Intruder",
+  "websiteUrl": "https://www.intruder.io",
+  "slice": "cyber-security",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Checks a firm's websites, servers and cloud accounts for openings an attacker could use and says which to fix first.",
+  "longDescription": "Intruder scans everything a company has on the internet, such as websites, servers and cloud accounts, for missing updates, open services and misconfigured settings. Scans run on a schedule, and again when a serious new flaw is announced. Results are ranked by how likely they are to be exploited, with steps to fix each one, and an AI analyst helps investigate and write up findings. A separate AI penetration test attacks a web application and produces a report for auditors. It is used by small and medium firms, including those preparing for SOC 2 or ISO 27001. Someone with technical skill, in the firm or at its IT supplier, still has to make the fixes.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "real-world-input"
+    ],
+    "why": "It probes your real internet addresses from outside, repeatedly, and rechecks them when a new flaw appears. An assistant can explain a weakness but will not find the server you forgot about.",
+    "assistantInstead": "If your firm only has a website on a hosted builder such as Wix or Shopify, the host handles most of this, and an assistant can talk you through the rest."
+  },
+  "bestFor": "Small and medium firms with their own servers, cloud accounts or web app and one technical person.",
+  "notFor": "Businesses with no systems of their own, or anyone wanting a deep test of complex application logic from scans alone.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "saas-teams",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free plan with weekly scans. Paid prices did not load on the vendor's page; a rival's guide lists Cloud at 299 and Pro at 499 US dollars a month. AI penetration tests start at 3,500 dollars each. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Aikido Security",
+    "Detectify",
+    "Astra Security"
+  ],
+  "useCases": [
+    {
+      "slug": "penetration-testing",
+      "fitScore": 86,
+      "bestFor": "Regular outside-in checks of a smaller firm's systems, with a one-off AI test when a customer asks.",
+      "limitations": "Scheduled scans find known weaknesses, not subtle flaws in how your application works.",
+      "implementationNote": "Use the free plan on your main domain, fix the top findings, then pay only if you need cloud and login checks."
+    },
+    {
+      "slug": "threat-detection",
+      "fitScore": 62,
+      "bestFor": "Early notice when a newly announced flaw affects your systems.",
+      "limitations": "It finds openings, not intruders already inside.",
+      "implementationNote": "Send urgent alerts to a shared inbox that someone reads at weekends."
+    }
+  ],
+  "evidence": "Vendor sources only: the vendor shows a G2 score of 4.8 out of 5 from over 150 reviews and names Yembo as a user of its AI penetration test; no independent lab test was found.",
+  "sources": [
+    "https://www.intruder.io/pricing",
+    "https://www.intruder.io/ai-pentesting",
+    "https://beaglesecurity.com/blog/article/intruder-pricing.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

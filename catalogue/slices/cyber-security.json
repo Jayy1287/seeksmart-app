@@ -1,0 +1,234 @@
+{
+  "slice": "cyber-security",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most where something must be watched all the time: inboxes, laptops, networks and websites. It sorts alerts, removes fraud emails and can now prove that a weakness is real by safely attacking it. It does not replace updates, backups, two-step sign-in or a phone call before changing bank details, and independent test results are still rare.",
+  "useCases": [
+    {
+      "slug": "ai-code-security-review",
+      "outcome": "Risky code and unsafe packages are caught before release, and each finding goes to someone who can fix it.",
+      "painPoints": [
+        "Security checks happen once a year, long after the code was written",
+        "Long lists of warnings that nobody trusts or reads",
+        "Coding assistants add packages that no one has looked at"
+      ],
+      "requiredInputs": [
+        "Read access to the code host",
+        "A list of which applications are public or hold personal data",
+        "An agreed rule for what must block a release"
+      ],
+      "successMetrics": [
+        "Days from finding to fix for critical flaws",
+        "Share of findings dismissed as false alarms",
+        "Risky packages blocked before install"
+      ],
+      "implementationSteps": [
+        "Connect two active repositories in report-only mode",
+        "Fix critical findings that already have a safe upgrade",
+        "Silence noisy rules, then block releases on a short list",
+        "Add a human review for login, payment and permission changes"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I built an app with AI and have no idea if it is safe",
+        "A big customer wants to know how we check our code",
+        "Someone left a password in our code and we only found out later",
+        "We use loads of free code from the internet and nobody checks it",
+        "How do I know hackers cannot get into my app before I launch it",
+        "Our developer left and I worry about what is hiding in there"
+      ]
+    },
+    {
+      "slug": "threat-detection",
+      "outcome": "Break-ins are spotted within minutes, the affected machine or account is cut off, and someone knows what to do next.",
+      "painPoints": [
+        "Nobody is watching at night or at weekends",
+        "Too many warnings and no one able to tell which matter",
+        "A stolen password goes unnoticed until money or files are gone"
+      ],
+      "requiredInputs": [
+        "A list of computers, phones, servers and accounts",
+        "A named person who can be reached out of hours",
+        "Permission in advance to isolate a machine"
+      ],
+      "successMetrics": [
+        "Time from first sign to containment",
+        "Share of devices covered",
+        "Alerts investigated out of alerts raised"
+      ],
+      "implementationSteps": [
+        "List every device and switch on two-step sign-in and backups",
+        "Cover servers, managers and finance staff first",
+        "Agree who may cut off a machine and who gets the call",
+        "Rehearse one pretend break-in every six months"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "I am scared we will come in one morning and all our files are locked",
+        "How would we even know if someone had got into our computers",
+        "Someone logged in to our email from another country",
+        "We are only a small office, do hackers bother with us",
+        "Our IT guy only works nine to five, who is watching at night",
+        "My insurer is asking what protection we have on our laptops",
+        "The computers are acting strange and I do not know who to ring",
+        "We get so many security warnings that we just ignore them"
+      ]
+    },
+    {
+      "slug": "phishing-and-email-security",
+      "outcome": "Fewer scam messages reach people, and those that do are easy to question, report and remove.",
+      "painPoints": [
+        "Fake invoices look exactly like the real supplier",
+        "Scam texts and calls reach older relatives every day",
+        "One person clicks and the thief writes to all your customers"
+      ],
+      "requiredInputs": [
+        "Access for the filter to the company's mail system",
+        "A rule for confirming new bank details by phone",
+        "For families, agreement from the person whose phone it is"
+      ],
+      "successMetrics": [
+        "Scam messages reported compared with clicked",
+        "Time to remove a bad email from every inbox",
+        "Payments stopped or checked before sending"
+      ],
+      "implementationSteps": [
+        "Turn on two-step sign-in and the mail filter you already pay for",
+        "Trial an added filter in watch-only mode beside it",
+        "Set a call-back rule for any change of bank details",
+        "Make reporting easy and thank people who do it"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-3 weeks",
+      "asks": [
+        "We nearly paid a fake invoice that looked just like our supplier's",
+        "My mum keeps getting texts about a parcel and she clicks on them",
+        "Someone pretended to be my boss and asked me to buy gift cards",
+        "How can I tell if this message from the bank is real",
+        "My dad gets scam calls every day and believes them",
+        "Our email got hacked and it sent rubbish to all our customers",
+        "Staff keep clicking on dodgy links whatever I tell them",
+        "I think I gave my password to a fake website"
+      ]
+    },
+    {
+      "slug": "penetration-testing",
+      "outcome": "You know which weaknesses a real attacker could use, with proof, and can show they were fixed.",
+      "painPoints": [
+        "A yearly test is out of date after the next release",
+        "Scanners list hundreds of problems without saying which are real",
+        "A customer wants a test report and a manual one costs too much"
+      ],
+      "requiredInputs": [
+        "Written permission from the owner of every system tested",
+        "A list of websites, addresses and test logins",
+        "Someone able to make the fixes, plus a recent backup"
+      ],
+      "successMetrics": [
+        "Proven ways in that remain open",
+        "Days from finding to confirmed fix",
+        "Share of systems tested in the last quarter"
+      ],
+      "implementationSteps": [
+        "Write down what may be tested, when, and who to call",
+        "Start with a test copy or one low-risk system",
+        "Fix the first proven way in, then test it again",
+        "Keep a human tester for payment, medical or other high-risk systems"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-4 weeks",
+      "asks": [
+        "Can someone try to break into my website and tell me what is wrong",
+        "A customer wants proof that we have been tested by hackers",
+        "We paid for a security test last year and everything has changed since",
+        "How easy would it be for somebody to get into our shop's system",
+        "I need a security report by next month to win a contract",
+        "I got a huge list of problems and do not know which are serious",
+        "We set up our own server and I am not sure we locked it properly"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "stop-fake-invoice-payments",
+      "name": "Stop fake invoice and boss emails before anyone pays",
+      "description": "Add a filter that reads each incoming message for signs of impersonation, removes bad ones from every inbox, and pair it with a phone check for any new bank details.",
+      "painPoint": "A convincing email from a supplier or the boss leads someone to send money to a thief.",
+      "expectedBenefit": "Fewer fraud emails in front of the people who pay bills, and a second check that still works when one gets through.",
+      "startingPoint": "Connect a free or trial email filter to the mailboxes of whoever pays bills, and write a one-line call-back rule.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Fraud emails removed before opening",
+        "Bank detail changes confirmed by phone",
+        "Reported messages compared with clicked ones"
+      ],
+      "businessFunction": "finance",
+      "industries": [
+        "professional-services",
+        "construction-and-engineering",
+        "legal-services",
+        "nonprofits"
+      ],
+      "useCases": [
+        "phishing-and-email-security",
+        "threat-detection"
+      ]
+    },
+    {
+      "slug": "cover-computers-overnight",
+      "name": "Have someone watch your computers at night",
+      "description": "Put monitoring on every laptop and server so that AI and human analysts can spot a break-in and cut off the machine while the office is closed.",
+      "painPoint": "Attackers often act when nobody is at work, and a small firm has no one on duty.",
+      "expectedBenefit": "An attack is contained on one machine rather than found on all of them in the morning.",
+      "startingPoint": "List every computer, then ask your IT supplier which monitoring service it already offers and what it does at 3 am.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Share of devices covered",
+        "Minutes from alert to containment",
+        "Incidents explained in plain words within a day"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "professional-services",
+        "healthcare-operations",
+        "manufacturing-and-logistics",
+        "education-and-training"
+      ],
+      "useCases": [
+        "threat-detection"
+      ]
+    },
+    {
+      "slug": "protect-family-from-scams",
+      "name": "Protect an older relative from scam calls and texts",
+      "description": "Set up an app that names suspicious callers and flags scam texts on a relative's phone, and agree a family habit of calling back before sending money.",
+      "painPoint": "Scam calls and messages arrive every day and sound believable.",
+      "expectedBenefit": "Warnings appear before a mistake is made, and there is a trusted person to ask.",
+      "startingPoint": "With their agreement, install one app on the phone together and practise what to do when a warning appears.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "Same day",
+      "successMetrics": [
+        "Scam calls blocked each week",
+        "Times the relative checked before paying"
+      ],
+      "businessFunction": "personal",
+      "industries": [
+        "individuals-and-households"
+      ],
+      "useCases": [
+        "phishing-and-email-security"
+      ]
+    }
+  ],
+  "gaps": "Few products have independent lab results; only SE Labs and the RealVuln benchmark gave usable figures, and most evidence is user reviews. No product from Latin America, Africa, the Middle East or India was confirmed: Lumu, founded by a Colombian, refused automated reading, Quick Heal AntiFraud had only vendor material, and one search each for Africa and the Gulf found names such as mirsv.io, Sendmarc and SoCMate but no strong proof; none was opened. Abnormal AI passed a first look for large firms but was left out to stay within target. Very small offices have few well-evidenced watched services without a 50-unit minimum. Horizon3.ai and McAfee also blocked automated reading."
+}

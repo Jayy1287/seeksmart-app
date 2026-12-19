@@ -1,0 +1,68 @@
+{
+  "slug": "darktrace",
+  "name": "Darktrace",
+  "vendor": "Darktrace",
+  "websiteUrl": "https://www.darktrace.com",
+  "slice": "cyber-security",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Learns how an organisation's network and people normally behave, then flags and contains activity that does not fit.",
+  "longDescription": "Darktrace watches traffic between machines, cloud services, user accounts and, where needed, factory equipment. Over time it builds a picture of normal behaviour, so it can notice a valid login used oddly or a machine contacting others it never speaks to. It groups related events into an investigation for the security team and, if allowed, takes limited action such as cutting one connection. Separate modules cover email and the use of AI tools. The company is British, and its customers include Banco Galicia in Argentina and Vulcan Steel. It needs time to learn and someone to tune it, and the automatic response protects only the devices where it has been fully set up.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "Its models are trained on your own live traffic and can interrupt one suspicious connection in the moment. An assistant has no view of what your machines are doing.",
+    "assistantInstead": "To understand an alert someone has already found, or to draft an incident plan, an assistant is enough."
+  },
+  "bestFor": "Medium and large organisations with mixed networks, including factories, campuses and several offices.",
+  "notFor": "Small offices without a security person, or buyers with a tight budget.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "energy-and-utilities",
+    "education-and-training",
+    "banking-and-payments"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "By quote only. Users reviewing it on AWS Marketplace commonly call it expensive. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Vectra AI",
+    "Huntress",
+    "Lumu"
+  ],
+  "useCases": [
+    {
+      "slug": "threat-detection",
+      "fitScore": 84,
+      "bestFor": "Seeing unusual movement inside a network that firewalls and antivirus do not show.",
+      "limitations": "Costly, and reviewers want better sight of laptops and desktops.",
+      "implementationNote": "Ask for a trial on one site, keep it in watch-only mode while it learns, then allow actions device by device."
+    },
+    {
+      "slug": "phishing-and-email-security",
+      "fitScore": 74,
+      "bestFor": "Adding email to the same behaviour model when you already use it for the network.",
+      "limitations": "Hard to justify on price for email alone.",
+      "implementationNote": "Compare a month of its catches with your present filter before adding the module."
+    }
+  ],
+  "evidence": "Verified users on AWS Marketplace say it shows machine-to-machine traffic their firewalls missed, while several name price as the main drawback.",
+  "sources": [
+    "https://www.darktrace.com/products/hybrid-network",
+    "https://aws.amazon.com/marketplace/reviews/reviews-list/prodview-lliz54wap4ihy"
+  ],
+  "checkedAt": "2026-12-20"
+}

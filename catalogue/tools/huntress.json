@@ -1,0 +1,69 @@
+{
+  "slug": "huntress",
+  "name": "Huntress",
+  "vendor": "Huntress",
+  "websiteUrl": "https://www.huntress.com",
+  "slice": "cyber-security",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Round-the-clock security team for small firms that watches computers and Microsoft 365 accounts and removes intruders.",
+  "longDescription": "Huntress puts a small program on each computer and watches for signs that someone has broken in. AI investigates alerts first, then analysts on shift day and night confirm them, isolate the machine or remove the attacker, and tell the customer in plain terms what happened. A separate service watches Microsoft 365 and Google Workspace accounts for stolen logins. Staff training is also sold. Many small firms buy it through their IT support company rather than directly. It runs beside an existing antivirus such as Microsoft Defender. It reduces the harm from a break-in but does not replace backups, updates and two-step sign-in.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "People and software watch your machines all night and can cut off an infected one at once. An assistant can explain an attack but cannot see or stop it.",
+    "assistantInstead": "To learn what basic precautions a small office needs, or to draft a security policy, an assistant is enough."
+  },
+  "bestFor": "Firms of about 50 to 1,000 computers with no security staff, often through their IT support company.",
+  "notFor": "Very small offices buying direct, because of the 50-unit minimum, and teams who want full control of every response.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "The vendor's page asks you to request a price. Two 2026 reviews report a list price of 8.99 US dollars per computer a month, one adding a 50-unit minimum and 12-month term. Checked 20 December 2026.",
+  "integrations": [
+    "Microsoft 365",
+    "Google Workspace",
+    "Microsoft Defender"
+  ],
+  "alternatives": [
+    "CrowdStrike Falcon Go",
+    "Microsoft Defender for Business",
+    "Guardz"
+  ],
+  "useCases": [
+    {
+      "slug": "threat-detection",
+      "fitScore": 90,
+      "bestFor": "Having trained people respond at night when a small firm has none.",
+      "limitations": "No independent lab results were found, and analysts rather than you decide some responses.",
+      "implementationNote": "Ask your IT support company whether they already resell it, then start with every server and the finance team's computers."
+    },
+    {
+      "slug": "phishing-and-email-security",
+      "fitScore": 66,
+      "bestFor": "Spotting a Microsoft 365 account taken over after someone gave away a password.",
+      "limitations": "It acts after a login is stolen; it is not an inbox filter.",
+      "implementationNote": "Add the account monitoring service if staff have fallen for fake login pages before."
+    }
+  ],
+  "evidence": "Daily Security Review rated it 3.5 out of 5 in December 2026, praising the included night-and-day team but noting no lab results and a 2026 leak of business contact data via a supplier.",
+  "sources": [
+    "https://www.huntress.com/platform/managed-edr",
+    "https://www.huntress.com/pricing",
+    "https://dailysecurityreview.com/product-reviews/huntress-managed-edr-review-features-pricing-and-limits/",
+    "https://underdefense.com/blog/huntress-pricing-guide/"
+  ],
+  "checkedAt": "2026-12-20"
+}

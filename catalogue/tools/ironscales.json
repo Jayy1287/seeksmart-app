@@ -1,0 +1,70 @@
+{
+  "slug": "ironscales",
+  "name": "IRONSCALES",
+  "vendor": "IRONSCALES",
+  "websiteUrl": "https://ironscales.com",
+  "slice": "cyber-security",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Email protection with built-in fake-phishing practice for staff, sold to small firms and the IT companies that serve them.",
+  "longDescription": "IRONSCALES links to Microsoft 365 or Google Workspace and looks for fraud emails that the standard filter lets through, such as a fake supplier or a message posing as the boss. Suspicious mail is removed from every inbox automatically or held with a warning banner, depending on how much control you choose. Staff can report a message with one button, and reports from other customers help spot the same attack elsewhere. Fake phishing emails and short lessons can be sent to see who needs help. Many buyers are IT support companies running it for their clients. Agree a separate rule for checking bank detail changes, since no filter catches everything.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "proprietary-data"
+    ],
+    "why": "It removes a fraud email from every inbox at once and learns from reports made across its other customers. An assistant has neither access to your mailboxes nor that shared record.",
+    "assistantInstead": "To write a short staff guide on spotting fake emails, or to judge one odd message, an assistant is fine."
+  },
+  "bestFor": "Firms of 50 or more mailboxes with a small IT team, and IT support companies protecting several clients.",
+  "notFor": "Offices under 50 users buying direct, or firms on mail systems other than Microsoft or Google.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 6,
+  "pricingNote": "AWS Marketplace lists 12-month contracts with a 50-user minimum: phishing practice free, Protect 3,600 US dollars and Email Protect 4,200, or about 6 and 7 dollars per user a month. Own site quotes only. Checked 20 December 2026.",
+  "integrations": [
+    "Microsoft 365",
+    "Google Workspace",
+    "Microsoft Teams",
+    "Outlook"
+  ],
+  "alternatives": [
+    "Sublime Security",
+    "Abnormal AI",
+    "Microsoft Defender for Office 365"
+  ],
+  "useCases": [
+    {
+      "slug": "phishing-and-email-security",
+      "fitScore": 87,
+      "bestFor": "Automatic clean-up of fraud emails plus staff practice in one product.",
+      "limitations": "Reviewers want better cover for outgoing mail and for systems beyond Microsoft and Google.",
+      "implementationNote": "Run the trial beside your current filter for two weeks and count what each one missed."
+    },
+    {
+      "slug": "training-content",
+      "fitScore": 61,
+      "bestFor": "Short security lessons tied to fake phishing emails.",
+      "limitations": "Covers security awareness only, not general staff training.",
+      "implementationNote": "Start with one gentle test email a month and never shame people who click."
+    }
+  ],
+  "evidence": "AWS Marketplace shows 4.8 out of 5 across 82 ratings, including IT support firms that run it for clients; reviewers ask for stronger outgoing email cover.",
+  "sources": [
+    "https://ironscales.com/pricing",
+    "https://aws.amazon.com/marketplace/pp/prodview-zmqaedoflbid4",
+    "https://aws.amazon.com/marketplace/reviews/reviews-list/prodview-zmqaedoflbid4"
+  ],
+  "checkedAt": "2026-12-20"
+}

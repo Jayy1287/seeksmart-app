@@ -1,0 +1,65 @@
+{
+  "slug": "semgrep",
+  "name": "Semgrep",
+  "vendor": "Semgrep",
+  "websiteUrl": "https://semgrep.dev",
+  "slice": "cyber-security",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Code scanner with readable, editable rules, plus AI triage and checks for risky packages and leaked passwords.",
+  "longDescription": "Semgrep searches source code for security mistakes using rules that look much like the code itself, so a team can read why something was flagged and write its own rules for house standards. Paid products trace problems across files, check open-source packages, and find passwords left in code. AI then sorts likely false alarms and drafts a fix. It runs in the build pipeline and in pull requests, and newer options check code as an AI assistant writes it. Security engineers use it to enforce the same rules across many repositories; smaller teams use the free edition. Findings and fixes need a developer's review.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "The same rules run on every change in every repository with the same result each time, and can block a merge. An assistant gives a different answer on each read and enforces nothing.",
+    "assistantInstead": "If you want a thoughtful review of one feature's design or login logic, a strong coding assistant reads intent better than a rule scanner."
+  },
+  "bestFor": "Teams that want to write their own security rules and apply them consistently across many repositories.",
+  "notFor": "Teams with nobody to tune rules, or those expecting a scanner to catch broken access control by itself.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 30,
+  "pricingNote": "Free for up to 10 contributors and 10 repositories. Teams: Code or Supply Chain 30 US dollars per contributor a month each, Secrets 15 dollars. Checked 20 December 2026.",
+  "integrations": [
+    "GitHub",
+    "GitLab"
+  ],
+  "alternatives": [
+    "Snyk",
+    "SonarQube",
+    "Aikido Security"
+  ],
+  "useCases": [
+    {
+      "slug": "ai-code-security-review",
+      "fitScore": 87,
+      "bestFor": "Enforcing your own and published security rules on every change.",
+      "limitations": "Rules miss flaws that are not a pattern; the best rule-based tool in the RealVuln test still trailed general AI models.",
+      "implementationNote": "Start with the default rules in report-only mode for two weeks, silence noisy ones, then block merges on a short list."
+    }
+  ],
+  "evidence": "The RealVuln paper (April 2026) ranked Semgrep the best of three rule-based scanners, though well behind general AI models at finding flaws in deliberately vulnerable Python apps.",
+  "sources": [
+    "https://semgrep.dev/pricing",
+    "https://arxiv.org/abs/2604.13764",
+    "https://semgrep.dev/blog/2026/semgrep-recognized-in-the-forrester-wave-agentic-development-security-tools-q4-2026/"
+  ],
+  "checkedAt": "2026-12-20"
+}

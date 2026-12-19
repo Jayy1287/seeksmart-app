@@ -1,0 +1,71 @@
+{
+  "slug": "socket",
+  "name": "Socket",
+  "vendor": "Socket",
+  "websiteUrl": "https://socket.dev",
+  "slice": "cyber-security",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Spots and blocks malicious open-source packages before developers or coding agents install them.",
+  "longDescription": "Socket examines what an open-source package does rather than only whether it has a published flaw. It looks at new releases for signs such as hidden code, unexpected network calls or install scripts, and AI helps its researchers judge suspicious ones. Teams connect it to their code host, where it comments on changes that add a risky package, or use its firewall so the package never reaches a laptop or build server. Paid tiers also show which known flaws your code can actually reach. It suits teams building on npm and similar registries, especially where AI assistants now choose packages. It does not review the code you write yourself.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It watches package registries as releases appear and keeps its own feed of malicious ones. An assistant has no live view of a package that was hijacked this morning.",
+    "assistantInstead": "If you add a package once or twice a year, checking its age, downloads and recent news with an assistant is a fair precaution."
+  },
+  "bestFor": "JavaScript and other teams who install many third-party packages or let AI agents add them.",
+  "notFor": "Teams looking for a review of their own code, or businesses that do not write software.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 25,
+  "pricingNote": "Free plan with 1,000 scans a month. Team 25 US dollars and Business 50 dollars per developer a month. Yearly billing saves 20%. Checked 20 December 2026.",
+  "integrations": [
+    "GitHub",
+    "Slack"
+  ],
+  "alternatives": [
+    "Aikido Security",
+    "Snyk",
+    "Semgrep"
+  ],
+  "useCases": [
+    {
+      "slug": "ai-code-security-review",
+      "fitScore": 81,
+      "bestFor": "Stopping hijacked or fake packages at the point of install.",
+      "limitations": "Covers third-party packages only, so you still need a check on your own code.",
+      "implementationNote": "Add the free GitHub app to one repository, review what it flags for a fortnight, then switch on blocking."
+    },
+    {
+      "slug": "threat-detection",
+      "fitScore": 64,
+      "bestFor": "Early warning of attacks on the software supply chain.",
+      "limitations": "Sees packages, not laptops, email or accounts.",
+      "implementationNote": "Send its alerts to the channel your developers already read."
+    }
+  ],
+  "evidence": "Help Net Security credited Socket's researchers with uncovering the SANDWORM_MODE campaign, 19 fake npm packages that stole developers' credentials, in February 2026.",
+  "sources": [
+    "https://socket.dev/pricing",
+    "https://www.helpnetsecurity.com/2026/02/24/npm-worm-sandworm-mode-supply-cain-attack/"
+  ],
+  "checkedAt": "2026-12-20"
+}

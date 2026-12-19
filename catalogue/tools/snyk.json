@@ -1,0 +1,64 @@
+{
+  "slug": "snyk",
+  "name": "Snyk",
+  "vendor": "Snyk",
+  "websiteUrl": "https://snyk.io",
+  "slice": "cyber-security",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Scans code, open-source packages, containers and cloud templates for known flaws and proposes fixes to developers.",
+  "longDescription": "Snyk watches a software team's repositories and checks four things: the code they write, the open-source packages they pull in, their container images and their infrastructure templates. It runs in the editor, on the command line and on each pull request, compares packages with its own vulnerability database, and opens fix requests with the version to upgrade to. Larger customers can add live web application testing and controls for AI coding agents. Developers use it day to day, while a security lead uses the reports to decide which problems are worth fixing first. A developer should still review and test every suggested fix.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It keeps its own database of vulnerable packages and rechecks your projects when a new flaw is published, so you hear about a risk in code that nobody has touched for months.",
+    "assistantInstead": "For a one-off look at a small script or a single pull request, asking Claude or ChatGPT to look for security mistakes is often as good, and may find more logic errors."
+  },
+  "bestFor": "Development teams with many open-source dependencies who want one place to see and fix known flaws.",
+  "notFor": "Finding business logic and access control mistakes, where rule-based scanning misses a lot.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 25,
+  "pricingNote": "Free plan with test limits. Team starts at 25 US dollars a month for up to 10 developers; Enterprise uses quoted credits. Checked 20 December 2026.",
+  "integrations": [
+    "Jira"
+  ],
+  "alternatives": [
+    "Semgrep",
+    "Aikido Security",
+    "Socket"
+  ],
+  "useCases": [
+    {
+      "slug": "ai-code-security-review",
+      "fitScore": 84,
+      "bestFor": "Keeping known flaws out of packages, containers and infrastructure templates.",
+      "limitations": "In an open benchmark run by a rival scanner's makers, its code scanning caught under a fifth of real flaws, so do not rely on it alone.",
+      "implementationNote": "Connect two active repositories first, fix only critical items with a known upgrade, then turn on pull request checks."
+    }
+  ],
+  "evidence": "Its maker reports a Leader place in Forrester's Q4 2026 Wave for agentic development security, but an open benchmark of 26 Python apps found it caught only 17% of planted and real flaws.",
+  "sources": [
+    "https://snyk.io/plans/",
+    "https://snyk.io/blog/snyk-named-leader-forrester-wave-agentic-development-security-tools-q4-2026/",
+    "https://dev.to/muhammad_hasan/we-benchmarked-24-sast-tools-on-700-real-vulnerabilities-the-3-best-known-ones-came-last-8ne"
+  ],
+  "checkedAt": "2026-12-20"
+}

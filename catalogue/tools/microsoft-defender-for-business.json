@@ -1,0 +1,69 @@
+{
+  "slug": "microsoft-defender-for-business",
+  "name": "Microsoft Defender for Business",
+  "vendor": "Microsoft",
+  "websiteUrl": "https://www.microsoft.com",
+  "slice": "cyber-security",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Low-cost protection for small firms' computers and phones that detects break-ins and can contain an attack by itself.",
+  "longDescription": "Defender for Business is Microsoft's device security for companies of up to 300 people. It covers Windows, Mac, iPhone and Android, blocks malware, lists missing updates, and watches for behaviour that suggests a break-in. When it recognises an attack such as ransomware it can act automatically to stop it spreading. Setup uses a guided wizard and it sends a monthly summary. It can be bought alone or as part of Microsoft 365 Business Premium, which adds protection against phishing emails. It suits offices already using Microsoft 365. Alerts still need someone to read them, so many firms ask their IT supplier to watch it or add a monitoring service.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It sits on every device, recognises an attack in progress and can isolate it without waiting for a person. An assistant can only advise after someone notices a problem.",
+    "assistantInstead": "If you want help choosing settings or writing a staff security guide, an assistant is enough."
+  },
+  "bestFor": "Offices of up to 300 people on Microsoft 365 who want solid protection at a low price.",
+  "notFor": "Firms with nobody to read alerts who need a service that responds for them at night.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 3,
+  "pricingNote": "3 US dollars per user a month, paid yearly, for up to five devices each; free trial. Also included in Microsoft 365 Business Premium at 22 dollars per user a month, paid yearly. Checked 20 December 2026.",
+  "integrations": [
+    "Microsoft 365",
+    "Windows",
+    "macOS",
+    "iOS",
+    "Android"
+  ],
+  "alternatives": [
+    "Sophos Endpoint",
+    "Bitdefender Small Office Security",
+    "Huntress"
+  ],
+  "useCases": [
+    {
+      "slug": "threat-detection",
+      "fitScore": 85,
+      "bestFor": "Affordable detection and automatic containment for a small office.",
+      "limitations": "It raises alerts that someone must still understand and follow up.",
+      "implementationNote": "Run the setup wizard, cover every laptop and phone, and name one person to read the monthly summary."
+    },
+    {
+      "slug": "phishing-and-email-security",
+      "fitScore": 70,
+      "bestFor": "Email protection when bought inside Microsoft 365 Business Premium.",
+      "limitations": "The 3-dollar plan covers devices only, not the inbox.",
+      "implementationNote": "Compare Business Premium with your current plan before buying a separate email filter."
+    }
+  ],
+  "evidence": "SE Labs' April to June 2026 small business test gave Microsoft's related Defender Antivirus (enterprise) 96% protection accuracy, just behind Sophos and Bitdefender at 98%.",
+  "sources": [
+    "https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-business",
+    "https://selabs.uk/wp-content/uploads/2026/07/security-evaluation-test-report-smb-endpoint-security-2026-07.pdf"
+  ],
+  "checkedAt": "2026-12-20"
+}

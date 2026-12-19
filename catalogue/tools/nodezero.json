@@ -1,0 +1,61 @@
+{
+  "slug": "nodezero",
+  "name": "NodeZero",
+  "vendor": "Horizon3.ai",
+  "websiteUrl": "https://horizon3.ai",
+  "slice": "cyber-security",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Safely attacks a company's internal network on demand to show how an intruder could reach its sensitive data.",
+  "longDescription": "NodeZero runs a penetration test without a human tester at the controls. Started inside a company's network, it looks for weak passwords, unpatched machines and poor settings, then chains them together as an attacker would and shows the path to a file store or administrator account. Each finding comes with proof and a fix, and the test can be repeated straight away to confirm the repair worked. The US National Security Agency offers it free to small defence contractors. Other customers buy it by quote. It is used by IT and security teams who can only afford a manual test once a year. Run it with written permission and warn whoever watches your network.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems"
+    ],
+    "why": "It works inside the live network, using real passwords and machines it finds to prove a route to sensitive data. An assistant can list common weaknesses but cannot try them on your systems.",
+    "assistantInstead": "To plan a first security checklist or understand a past test report, an assistant will do the job."
+  },
+  "bestFor": "Organisations with an office network, many Windows machines or servers, and US defence suppliers who qualify for the free scheme.",
+  "notFor": "Cloud-only startups whose main risk is their own web application.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "public-sector",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "A quote is needed; the vendor's site refused automated reading. Small US defence contractors could get it free through an NSA scheme reported in August 2025. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Pentera",
+    "XBOW",
+    "Ethiack"
+  ],
+  "useCases": [
+    {
+      "slug": "penetration-testing",
+      "fitScore": 91,
+      "bestFor": "Repeated tests of an internal network, with proof of each route in.",
+      "limitations": "Web application testing is the newer, less proven part of the product.",
+      "implementationNote": "Begin with one office network out of hours, fix the first full path it shows, then rerun to confirm."
+    }
+  ],
+  "evidence": "The NSA told Black Hat 2025 that its free scheme using NodeZero found 50,000 vulnerabilities at 200 small defence contractors, with 70% then fixed. The vendor's site could not be read.",
+  "sources": [
+    "https://www.infosecurity-magazine.com/news/dod-contractors-nsa-cyber-services",
+    "https://thenextweb.com/news/best-autonomous-pentesting-tools-proof-exploit-2026"
+  ],
+  "checkedAt": "2026-12-20"
+}

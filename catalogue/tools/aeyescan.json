@@ -1,0 +1,70 @@
+{
+  "slug": "aeyescan",
+  "name": "AeyeScan",
+  "vendor": "Aeye Security Lab",
+  "websiteUrl": "https://www.aeyescan.jp",
+  "slice": "cyber-security",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Japanese web application checker that lets non-specialists test sites for weaknesses and get reports in Japanese.",
+  "longDescription": "AeyeScan is a cloud service for testing websites and web applications before release. A user registers the address, and generative AI and automation work through the pages and forms that a specialist would normally click by hand, then try common attacks. Reports in Japanese explain each weakness, its risk and how to fix it, and refer to IPA and OWASP guidance. A trial, a 15-day plan for one site and yearly plans with unlimited domains are offered. Nikkei, Fujitsu and Rikkyo's school corporation appear as case studies. It suits organisations bringing testing in house; a qualified tester should still examine payment and other high-risk systems.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "It moves through a live site's screens by itself, sends test attacks and produces a Japanese report against recognised guidelines. An assistant would need a person to do each step.",
+    "assistantInstead": "For advice on fixing one known weakness, or translating a security report, an assistant is enough."
+  },
+  "bestFor": "Japanese companies, universities and web agencies with many sites and few security specialists.",
+  "notFor": "Teams working only in English, or those needing an office network tested.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "education-and-training",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Site, reports and sales are in Japanese."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Free trial, then a quote for the one-site 15-day plan or yearly Business plans with unlimited domains. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Intruder",
+    "Aikido Security",
+    "Ethiack"
+  ],
+  "useCases": [
+    {
+      "slug": "penetration-testing",
+      "fitScore": 83,
+      "bestFor": "Regular checks of many Japanese websites without hiring specialists.",
+      "limitations": "Focused on web applications, with prices only by quote.",
+      "implementationNote": "Use the trial on one live-like test site and compare the report with your last external test."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 66,
+      "bestFor": "Meeting a Japanese client's request for proof that a site was tested.",
+      "limitations": "A security tool, so only one part of running a business in Japan.",
+      "implementationNote": "Check which guideline your client names before choosing a plan."
+    }
+  ],
+  "evidence": "ScanNetSecurity reported in December 2026, from the company's announcement, that Fuji Chimera Research ranked it first in Japan's cloud web-testing market, with over 500 paying customers.",
+  "sources": [
+    "https://www.aeyescan.jp/",
+    "https://www.aeyescan.jp/plan/",
+    "https://www.aeyescan.jp/case/",
+    "https://scan.netsecurity.ne.jp/article/2026/12/17/57073.html"
+  ],
+  "checkedAt": "2026-12-20"
+}
