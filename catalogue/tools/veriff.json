@@ -1,0 +1,77 @@
+{
+  "slug": "veriff",
+  "name": "Veriff",
+  "vendor": "Veriff",
+  "websiteUrl": "https://www.veriff.com/",
+  "slice": "banking-and-fraud",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Confirms a person online by checking their ID document against a live selfie, with prices a small firm can see.",
+  "longDescription": "Veriff checks that a new customer is real and is the person on their ID. The customer photographs a passport, licence or identity card and takes a selfie on their own phone. The software reads the document, looks for tampering, compares the faces and checks that a live person is present. You receive approve, decline or resubmit, usually within seconds. On the two higher self-serve plans trained staff look at cases the software cannot settle. A small firm can start from a hosted web page without code; larger ones build it into their app. Sanctions and political exposure checks cost extra per person. Somebody at your firm must still handle refused customers, offer another route and decide on money laundering risk.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input",
+      "regulated"
+    ],
+    "why": "It tells a live face and genuine document from a photo, mask or edited image, lists ISO 30107-3 Level 1 and 2 test conformance, and is certified under the UK digital identity framework. An assistant cannot verify anyone.",
+    "assistantInstead": "To find out whether your business is legally required to check customers at all, ask an assistant first, then your adviser."
+  },
+  "bestFor": "Small and mid-sized firms that need document and selfie checks this week, from about 60 to 5,000 people a month.",
+  "notFor": "Firms wanting transaction monitoring in the same product, or checks drawn from national ID databases in Africa or India.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "ecommerce",
+    "automotive-and-mobility",
+    "human-resources-and-staffing"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Veriff lists documents from over 230 countries and territories and 50 languages for the customer screens."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 49,
+  "pricingNote": "Essential is $0.80 a check with a $49 monthly minimum; Plus is $1.39 a check; Premium is $1.89 with a $209 minimum. Screening for sanctions adds $0.64 a check. 15-day trial with 50 checks. Checked 20 December 2026.",
+  "integrations": [
+    "REST API",
+    "Mobile SDKs",
+    "Webhooks"
+  ],
+  "alternatives": [
+    "Sumsub",
+    "Persona",
+    "Smile ID",
+    "Entrust"
+  ],
+  "useCases": [
+    {
+      "slug": "identity-and-aml",
+      "fitScore": 88,
+      "bestFor": "Remote document and selfie checks when opening accounts or letting people hire, rent or sell.",
+      "limitations": "It proves identity, not honesty: money laundering monitoring after sign-up needs another tool.",
+      "implementationNote": "Run the trial on real customers with older phones and poor light, and time how many give up."
+    },
+    {
+      "slug": "fraud-detection",
+      "fitScore": 67,
+      "bestFor": "Catching repeat fraudsters who try again with another name or document.",
+      "limitations": "Linked-session and face blocklist features start on the Plus plan, and payments are not checked.",
+      "implementationNote": "Send declined users to a person and record the final outcome to measure wrongful refusals."
+    }
+  ],
+  "evidence": "Biometric Update reported in September 2026 that Instructure added Veriff identity checks to Parchment transcript requests; Veriff also publishes Bolt and Lightyear case studies.",
+  "sources": [
+    "https://www.veriff.com/",
+    "https://www.veriff.com/pricing",
+    "https://www.veriff.com/case-studies",
+    "https://www.biometricupdate.com/tag/veriff"
+  ],
+  "checkedAt": "2026-12-20"
+}

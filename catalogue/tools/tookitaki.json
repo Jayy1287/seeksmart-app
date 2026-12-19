@@ -1,0 +1,77 @@
+{
+  "slug": "tookitaki",
+  "name": "Tookitaki FinCense",
+  "vendor": "Tookitaki",
+  "websiteUrl": "https://www.tookitaki.com/",
+  "slice": "banking-and-fraud",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Monitors payments for laundering and fraud using crime patterns shared by banks and e-wallets across Asia-Pacific.",
+  "longDescription": "FinCense gives banks, e-wallets and payment firms in Asia one place to screen new customers, rate their risk, watch transactions and work through alerts. What sets it apart is a shared library of crime patterns. Compliance specialists in different institutions describe how a local scam or mule network works, and others can load that pattern into their own monitoring without exchanging customer data. Models then rank alerts so staff start with the serious ones, and cases are kept together for reporting. It is aimed at firms dealing with local regulators in Singapore, Malaysia, the Philippines and Australia. A compliance officer must choose which patterns apply, check the ranking and decide what to report.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It holds over 400 crime patterns contributed by a network of financial institutions and runs them against live transactions. An assistant has neither the shared patterns nor the payment feed.",
+    "assistantInstead": "To understand a regulator's notice or list typical warning signs of mule accounts, an assistant is enough."
+  },
+  "bestFor": "Banks, e-wallets and payment firms in Southeast Asia, Australia and New Zealand that want regional crime patterns built in.",
+  "notFor": "Firms with customers mainly in the Americas, or a small company that only needs to screen names.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments"
+  ],
+  "regions": {
+    "availability": [
+      "southeast-asia",
+      "australia-nz"
+    ],
+    "note": "The vendor describes itself as built for Asia-Pacific institutions; it runs an office in Manila and is based in Singapore."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; a quote is needed. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Hawk",
+    "Silent Eight",
+    "NICE Actimize",
+    "ComplyAdvantage"
+  ],
+  "useCases": [
+    {
+      "slug": "identity-and-aml",
+      "fitScore": 86,
+      "bestFor": "Money laundering monitoring tuned to mule networks and e-wallet scams in Southeast Asia.",
+      "limitations": "Published results come from the vendor, often with the client unnamed.",
+      "implementationNote": "Ask for a reference client under your own regulator, then test on past alerts."
+    },
+    {
+      "slug": "southeast-asia-business",
+      "fitScore": 72,
+      "bestFor": "Payment firms growing into the Philippines, Malaysia or Singapore that need local compliance coverage.",
+      "limitations": "It serves regulated financial firms only.",
+      "implementationNote": "Check reporting formats for each country before signing, as these differ."
+    },
+    {
+      "slug": "fraud-detection",
+      "fitScore": 74,
+      "bestFor": "E-wallets wanting fraud and laundering alerts in one queue.",
+      "limitations": "It has less device and behaviour data than fraud-first products.",
+      "implementationNote": "Load only the patterns that match your products, or alerts will multiply."
+    }
+  ],
+  "evidence": "BusinessWorld reported in March 2026 that Tookitaki supports GCash, Maya and PayMongo in the Philippines; Maya's head of product engineering is quoted on the vendor's site.",
+  "sources": [
+    "https://www.tookitaki.com/",
+    "https://www.tookitaki.com/products/anti-money-laundering-suite",
+    "https://www.tookitaki.com/case-studies/traditional-banks",
+    "https://www.bworldonline.com/technology/2026/03/25/738586/financial-regtech-firm-tookitaki-opens-manila-office"
+  ],
+  "checkedAt": "2026-12-20"
+}

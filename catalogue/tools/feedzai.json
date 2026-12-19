@@ -1,0 +1,69 @@
+{
+  "slug": "feedzai",
+  "name": "Feedzai",
+  "vendor": "Feedzai",
+  "websiteUrl": "https://www.feedzai.com/",
+  "slice": "banking-and-fraud",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Scores every card payment, transfer and login for a bank in real time to stop fraud, scams and money laundering.",
+  "longDescription": "Feedzai sits inside a bank's payment flow. It builds a picture of how each customer normally pays, types and logs in, then scores every card purchase, transfer or session against it while the customer waits. Risky payments can be held or challenged before the money leaves. Fraud analysts see the reasons, adjust rules and investigate, with an AI agent that helps tune rules and draft reports. A network score adds lessons from other banks without pooling raw customer data. The same platform covers sanctions screening and money laundering alerts. Banks, card processors and acquirers use it, usually after a long integration. Bank staff must review held payments, decide on suspicious activity reports and check that models treat customers fairly.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously",
+      "acts-in-systems",
+      "proprietary-data"
+    ],
+    "why": "It scores each payment in milliseconds against that customer's own behaviour and patterns learned across many banks, and can stop the transfer. An assistant cannot sit in a payment system or see the data.",
+    "assistantInstead": "To learn how a scam works or write a customer warning, an assistant is enough."
+  },
+  "bestFor": "Banks, card processors and acquirers with very large payment volumes and an in-house fraud team.",
+  "notFor": "Online shops, small lenders or anyone wanting a published price and a start this month.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; sold by quote to banks and processors. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Featurespace",
+    "NICE Actimize",
+    "SAS",
+    "Hawk"
+  ],
+  "useCases": [
+    {
+      "slug": "fraud-detection",
+      "fitScore": 92,
+      "bestFor": "Large banks needing one view of fraud across cards, transfers, logins and scams.",
+      "limitations": "Integration is a major project, and gains depend on clean payment and outcome data.",
+      "implementationNote": "Feed confirmed fraud results back daily, and begin with one payment type in watch-only mode."
+    },
+    {
+      "slug": "identity-and-aml",
+      "fitScore": 76,
+      "bestFor": "Monitoring transactions and screening names beside fraud work in one case system.",
+      "limitations": "Money laundering is an addition to a fraud-led platform, so compare it with specialists.",
+      "implementationNote": "Keep fraud and laundering thresholds separate, with a named compliance owner for each."
+    }
+  ],
+  "evidence": "RTÉ reported in October 2025 that the European Central Bank picked Feedzai to score digital euro payments, under an agreement worth up to €237.3m if the project goes ahead.",
+  "sources": [
+    "https://www.feedzai.com/",
+    "https://www.feedzai.com/solutions/transaction-fraud/",
+    "https://www.feedzai.com/customer-stories/tbc-bank/",
+    "https://www.rte.ie/news/business/2025/1003/1536607-ecb-picks-ai-startup-to-prevent-digital-euro-fraud/"
+  ],
+  "checkedAt": "2026-12-20"
+}

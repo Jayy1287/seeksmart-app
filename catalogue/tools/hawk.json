@@ -1,0 +1,72 @@
+{
+  "slug": "hawk",
+  "name": "Hawk",
+  "vendor": "Hawk AI",
+  "websiteUrl": "https://hawk.ai/",
+  "slice": "banking-and-fraud",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Adds AI to a bank's existing money laundering and fraud monitoring so analysts see fewer false alarms.",
+  "longDescription": "Hawk watches a bank's or payment firm's transactions for signs of money laundering, scams and mule accounts. It can replace an old rules system or sit on top of one, learning from past decisions which alerts were a waste of time and which unusual patterns the rules missed. Each alert comes with a plain explanation that an analyst, auditor or supervisor can follow. An AI agent gathers the customer's history and suggests next steps. Teams can change rules themselves and try them on live data in a test area first. It also covers sanctions screening, customer risk ratings and cheque fraud. The bank's money laundering officer decides what is reported to the authorities and must validate the models.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It monitors every transaction across payment types, explains each alert and logs every decision for auditors. An assistant cannot read a bank's payment stream or serve as a supervised control.",
+    "assistantInstead": "To write up the narrative of one case from notes with names removed, an assistant can help, if your bank permits it."
+  },
+  "bestFor": "Banks and payment firms keeping their present monitoring system but drowning in false alerts, especially in Europe and the US.",
+  "notFor": "Small firms that only need name screening, or shops fighting card fraud at checkout.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only. The AWS listing says price depends on transaction volume, use case and contract length, with no extra fee per payment type or seat. Checked 20 December 2026.",
+  "integrations": [
+    "AWS",
+    "REST API"
+  ],
+  "alternatives": [
+    "Feedzai",
+    "NICE Actimize",
+    "Tookitaki",
+    "Napier AI"
+  ],
+  "useCases": [
+    {
+      "slug": "identity-and-aml",
+      "fitScore": 90,
+      "bestFor": "Cutting false money laundering alerts without throwing out the system you already run.",
+      "limitations": "It needs past alert outcomes to learn from, and the supervisor will expect model validation.",
+      "implementationNote": "Replay a year of closed alerts and check that no confirmed case would have been missed."
+    },
+    {
+      "slug": "fraud-detection",
+      "fitScore": 80,
+      "bestFor": "Stopping mule accounts, scams and cheque fraud alongside laundering checks.",
+      "limitations": "Larger fraud-first platforms have more years and volume behind their card models.",
+      "implementationNote": "Start with one payment type and agree in advance when a payment may be held."
+    }
+  ],
+  "evidence": "The vendor's site could not be read. IT Brief and PYMNTS reported in March 2026 that Commerzbank added Hawk's model to its rules and saw fewer false positives and more novel cases.",
+  "sources": [
+    "https://itbrief.com.au/story/commerzbank-deploys-ai-to-sharpen-money-laundering-controls",
+    "https://www.pymnts.com/aml/2026/commerzbank-taps-hawk-to-fight-money-laundering-with-ai/",
+    "https://aws.amazon.com/marketplace/pp/prodview-jbbzdcqsgigbe",
+    "https://aws.amazon.com/aws-startups/learn/hawk-fighting-financial-crime-with-ai-precision/"
+  ],
+  "checkedAt": "2026-12-20"
+}

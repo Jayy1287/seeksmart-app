@@ -1,0 +1,77 @@
+{
+  "slug": "stripe-radar",
+  "name": "Stripe Radar",
+  "vendor": "Stripe",
+  "websiteUrl": "https://stripe.com/radar",
+  "slice": "banking-and-fraud",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Scores every online payment for fraud risk and blocks, allows or asks for extra proof before the money is taken.",
+  "longDescription": "Stripe Radar checks each payment as a shopper pays. It gives the payment a risk level based on the card, device, buying pattern and what Stripe has seen across other businesses, then blocks the worst ones or asks the bank to confirm the buyer. It also catches criminals testing stolen card numbers. Shops already taking money through Stripe have a basic version running from the first day. Higher plans add numeric scores, your own rules with a test against past payments, a review queue, and checks for free trial and account abuse. The shop owner still carries the cost of disputed payments that get through, so someone should look at blocked and refunded orders every week.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It judges a payment in real time using patterns from Stripe's whole network of businesses, so a card already misused elsewhere can be stopped on its first visit to your shop. An assistant sees none of that data and cannot stop a payment.",
+    "assistantInstead": "To understand a chargeback letter or draft a reply with your delivery proof, ChatGPT or Claude is enough."
+  },
+  "bestFor": "Small and growing online businesses that already take payments through Stripe and have no fraud team.",
+  "notFor": "Shops on another payment provider that want a quick switch-on, or banks needing to watch transfers and accounts.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "ecommerce",
+    "saas-teams",
+    "retail-and-hospitality",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Needs a country Stripe serves. Stripe's documentation says several rule, review and blocklist features are switched off in India."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 11,
+  "pricingNote": "Radar Lite is included at no extra charge on standard Stripe payment pricing. The UK page shows Standard from £8, Plus from £12 and Pro from £17 a month, about $11, $16 and $23 converted, with pay as you go as an alternative. Checked 20 December 2026.",
+  "integrations": [
+    "Stripe Payments",
+    "Stripe Connect",
+    "Radar API"
+  ],
+  "alternatives": [
+    "Ravelin",
+    "Signifyd",
+    "SEON",
+    "Sift"
+  ],
+  "useCases": [
+    {
+      "slug": "fraud-detection",
+      "fitScore": 90,
+      "bestFor": "Online card payments where stolen cards, card testing and fake orders are the main losses.",
+      "limitations": "Custom rules, scores and manual review need the Plus plan, and you stay liable for fraud that slips through.",
+      "implementationNote": "Run on default settings for a month, then test any new rule against past payments before switching it on."
+    },
+    {
+      "slug": "returns-and-order-fraud",
+      "fitScore": 66,
+      "bestFor": "Spotting buyers likely to dispute a genuine order and abusers of free trials.",
+      "limitations": "It does not handle returned goods or write chargeback replies for you.",
+      "implementationNote": "Tag each lost dispute with its cause so you can tell stolen cards from customers who changed their mind."
+    }
+  ],
+  "evidence": "Vendor sources only: the SiteMinder case study reports fraudulent payment volume down 61% and fraudulent bookings down 27% after just over a year.",
+  "sources": [
+    "https://stripe.com/radar",
+    "https://stripe.com/gb/radar/pricing",
+    "https://docs.stripe.com/radar/risk-evaluation",
+    "https://stripe.com/gb/customers/siteminder"
+  ],
+  "checkedAt": "2026-12-20"
+}

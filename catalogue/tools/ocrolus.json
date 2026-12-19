@@ -1,0 +1,83 @@
+{
+  "slug": "ocrolus",
+  "name": "Ocrolus",
+  "vendor": "Ocrolus",
+  "websiteUrl": "https://www.ocrolus.com/",
+  "slice": "banking-and-fraud",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Reads borrowers' bank statements, payslips and tax forms, works out true income and flags edited documents.",
+  "longDescription": "Ocrolus takes the pile of documents a borrower sends and turns it into figures an underwriter can use. It reads bank statements, payslips and US tax forms, sorts transactions, separates real revenue from transfers and other loans, and calculates income or cash flow. People employed by Ocrolus check items the software is unsure about. A separate check looks for signs that a file was edited or generated, using technology from Resistant AI, and shows what looked wrong. Results appear in a dashboard, inside mortgage software or through an API. Business funders, mortgage lenders and credit unions use it to handle more applications. The underwriter still makes the lending decision and should speak to the borrower before treating a flag as fraud.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously",
+      "professional-output"
+    ],
+    "why": "It processes applications at volume with trained models, staff who check doubtful items, and file forensics that compare patterns across applications. An assistant can read one statement but may miscount and cannot reliably spot an edited file.",
+    "assistantInstead": "For a few statements with account details removed, an assistant can total the deposits, provided you check every figure."
+  },
+  "bestFor": "US small business funders, mortgage lenders and credit unions handling many self-employed borrowers.",
+  "notFor": "Lenders outside the US, where document types differ, or anyone wanting the final approve or decline made for them.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "real-estate"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Document support and mortgage calculations centre on US forms and rules."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price found; contact sales. Finovate reported in October 2026 that document fraud checks are included at no extra cost for mortgage customers. Checked 20 December 2026.",
+  "integrations": [
+    "Encompass",
+    "Fannie Mae Income Calculator",
+    "Freddie Mac AIM Check",
+    "REST API"
+  ],
+  "alternatives": [
+    "Inscribe",
+    "Heron Data",
+    "Resistant AI",
+    "Perfios"
+  ],
+  "useCases": [
+    {
+      "slug": "credit-decisions",
+      "fitScore": 84,
+      "bestFor": "Working out real income from bank statements for business and self-employed borrowers.",
+      "limitations": "It supplies evidence, not a credit score or a policy.",
+      "implementationNote": "Re-run fifty closed files and compare its income figure with your underwriters' own."
+    },
+    {
+      "slug": "fraud-detection",
+      "fitScore": 77,
+      "bestFor": "Finding altered statements and payslips before a loan is funded.",
+      "limitations": "It covers application documents only, and a flag is not proof.",
+      "implementationNote": "Write a short procedure for flagged files, including how to ask the borrower for originals."
+    },
+    {
+      "slug": "idp-forms-and-records",
+      "fitScore": 70,
+      "bestFor": "Lenders needing dependable extraction from statements, payslips and tax forms.",
+      "limitations": "It is built for finance papers, so general document work is better served elsewhere.",
+      "implementationNote": "Start with your commonest document and measure how often staff correct it."
+    }
+  ],
+  "evidence": "Finovate reported in October 2026 that it analyses 750,000 credit applications a month for over 500 customers including SoFi and PayPal; Eagle Community Credit Union cites 65% less time.",
+  "sources": [
+    "https://www.ocrolus.com/",
+    "https://www.ocrolus.com/platform/",
+    "https://www.ocrolus.com/customer-stories/eagle-community-credit-union-saves-time-per-mortgage-application-ai/",
+    "https://finovate.com/ocrolus-adds-document-fraud-detection-to-mortgage-workflows/"
+  ],
+  "checkedAt": "2026-12-20"
+}

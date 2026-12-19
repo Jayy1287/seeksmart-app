@@ -1,0 +1,71 @@
+{
+  "slug": "credolab",
+  "name": "credolab",
+  "vendor": "credolab",
+  "websiteUrl": "https://www.credolab.com/",
+  "slice": "banking-and-fraud",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Scores loan applicants with little or no credit history from how they use their phone and fill in the form.",
+  "longDescription": "credolab helps lenders judge people a credit bureau knows nothing about. With the applicant's consent, a small component in the lender's app or website collects technical and behavioural signals: device settings, the kinds of apps installed, typing and how the form was completed. The company says it does not take names, messages, contacts, photos or exact location. A model built on the lender's own results turns the signals into a score that is added to the existing decision. Digital banks, pay-later firms and lenders in Asia, Africa and Latin America are the usual users. Because phone habits can stand in for age, income or ethnicity, the lender's risk and compliance staff must test for unfair outcomes and be able to explain refusals.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It captures live phone and form behaviour and turns it into a risk score calibrated on the lender's repayments. An assistant cannot collect those signals or link them to who paid back.",
+    "assistantInstead": "To design a fair manual checklist for a small community loan fund, an assistant can help you draft it for review."
+  },
+  "bestFor": "App-based lenders, digital banks and pay-later firms in markets where many applicants have no credit file.",
+  "notFor": "Branch or paper lending, small loan books without repayment history, or places where the law bars this kind of data.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Used mostly in emerging markets. Take legal advice on consent and credit scoring rules in each country."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Annual subscription in three tiers, CredoLite, CredoOne and CredoScore, priced by quote on yearly volume. Checked 20 December 2026.",
+  "integrations": [
+    "Mobile SDK",
+    "Web SDK"
+  ],
+  "alternatives": [
+    "FinBox",
+    "Trusting Social",
+    "Zest AI"
+  ],
+  "useCases": [
+    {
+      "slug": "credit-decisions",
+      "fitScore": 81,
+      "bestFor": "Adding a signal for first-time borrowers when the credit bureau has little or nothing.",
+      "limitations": "It is a supplement to other evidence, and the uplift figures are the vendor's own.",
+      "implementationNote": "Score applicants silently while your present process decides, then judge it when those loans mature."
+    },
+    {
+      "slug": "fraud-detection",
+      "fitScore": 65,
+      "bestFor": "Noticing suspicious devices and scripted behaviour on loan applications.",
+      "limitations": "It stops at the application and does not watch later payments.",
+      "implementationNote": "Send odd device signals to a person for review instead of refusing automatically."
+    }
+  ],
+  "evidence": "Euromoney described its method and named Malaysia's CIMB as a client in 2020; current uplift figures come from the vendor, whose 2026 case studies leave several lenders unnamed.",
+  "sources": [
+    "https://www.credolab.com/",
+    "https://www.credolab.com/product",
+    "https://www.credolab.com/pricing",
+    "https://www.euromoney.com/article/27bjsstsqxhkmh1znxfrp/fintech/credolab-claims-alternative-data-can-improve-credit-scoring/"
+  ],
+  "checkedAt": "2026-12-20"
+}

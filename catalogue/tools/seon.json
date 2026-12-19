@@ -1,0 +1,76 @@
+{
+  "slug": "seon",
+  "name": "SEON",
+  "vendor": "SEON Technologies",
+  "websiteUrl": "https://seon.io/",
+  "slice": "banking-and-fraud",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Checks the email, phone, device and IP address behind a sign-up or payment to expose fake and stolen identities.",
+  "longDescription": "SEON looks up what can be learned from the few details a new customer gives. An email address with no history, a phone number linked to nothing, or a device seen on ten other accounts raises the score. Staff see the reasons behind each score, set rules for what to approve, hold or refuse, and investigate linked accounts. The larger plan adds sanctions screening, payment monitoring and case files for money laundering checks, plus identity document checks. It connects through an API or a Shopify app. Online lenders, betting firms, payment companies and shops use it to filter people before paying for a full identity check. An analyst should review held customers, as people on shared or private connections can be wrongly flagged.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It gathers over 1,100 live signals on an email, phone, device and connection at the moment somebody signs up, and links accounts that share them. An assistant has no access to those lookups or to your traffic.",
+    "assistantInstead": "If you have a handful of odd orders a week, an assistant can give you a checklist for judging them by hand."
+  },
+  "bestFor": "Online lenders, betting sites, payment firms and shops with a small fraud team that wants clear reasons and its own rules.",
+  "notFor": "Very small shops, for whom the entry price is high, and large banks that need monitoring across every payment channel.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "ecommerce",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "A reviewer on AWS Marketplace said data is strongest for major countries and weaker for Canada, so test your own region."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 699,
+  "pricingNote": "Starter is $699 a month for 2,500 checks, 10 users and 50 rules. Premium, which adds case management and anti-money-laundering tools, is by quote. A free trial can be requested. Checked 20 December 2026.",
+  "integrations": [
+    "Shopify",
+    "AWS",
+    "REST API"
+  ],
+  "alternatives": [
+    "Sardine",
+    "Sift",
+    "Fingerprint",
+    "Ravelin"
+  ],
+  "useCases": [
+    {
+      "slug": "fraud-detection",
+      "fitScore": 87,
+      "bestFor": "Stopping fake accounts, bonus abuse and stolen-card orders at sign-up and checkout.",
+      "limitations": "Default settings can hold genuine customers, and 2,500 checks go quickly on a busy site.",
+      "implementationNote": "Score a month of past customers with known outcomes first, then set your approve, hold and refuse limits."
+    },
+    {
+      "slug": "identity-and-aml",
+      "fitScore": 76,
+      "bestFor": "Screening risky sign-ups before paying for document checks, with sanctions checks in one place.",
+      "limitations": "Anti-money-laundering features and case management sit in the quoted plan.",
+      "implementationNote": "Let your compliance lead set the screening lists and write down why each threshold was chosen."
+    }
+  ],
+  "evidence": "AWS Marketplace shows 4.7 out of 5 from 404 ratings, mostly drawn from G2, with recent reviewers praising the signals and criticising false positives and reporting.",
+  "sources": [
+    "https://seon.io/",
+    "https://seon.io/pricing/",
+    "https://aws.amazon.com/marketplace/reviews/reviews-list/prodview-xm42odxa23rsk",
+    "https://siliconangle.com/2025/09/16/fraud-prevention-firm-seon-raises-80m-scale-ai-driven-compliance-platform/"
+  ],
+  "checkedAt": "2026-12-20"
+}

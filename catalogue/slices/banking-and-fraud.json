@@ -1,0 +1,204 @@
+{
+  "slice": "banking-and-fraud",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most where a decision must be made in seconds or thousands of times a day: stopping a stolen card, checking a face against a passport, sorting false sanctions matches or reading a borrower's bank statements. It does not remove the duty to explain a refusal, report suspicious activity or treat people fairly, so a named person must own the rules and review hard cases. Small shops and lenders can start cheaply with card checks, identity checks and name screening, but most bank systems are sold by quote and take months to fit.",
+  "useCases": [
+    {
+      "slug": "fraud-detection",
+      "outcome": "Stolen cards, hijacked accounts and scam transfers are stopped before the money leaves, while genuine customers pay without fuss.",
+      "painPoints": [
+        "Fraud is discovered weeks later, when the chargeback arrives",
+        "Good customers are refused because rules are too blunt",
+        "Staff check odd payments one by one and cannot keep up"
+      ],
+      "requiredInputs": [
+        "A live feed of payments, sign-ups or logins",
+        "Past cases marked as fraud or genuine",
+        "A written rule on who may hold, refuse or release a payment"
+      ],
+      "successMetrics": [
+        "Fraud losses as a share of sales or payments",
+        "Share of genuine customers wrongly refused",
+        "Minutes to clear a held payment"
+      ],
+      "implementationSteps": [
+        "Find out which kind of fraud costs you most",
+        "Run the tool in watch-only mode and compare it with known cases",
+        "Switch on blocking for the clearest cases and send doubtful ones to a person",
+        "Check wrongful refusals and missed fraud every week"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-8 weeks",
+      "asks": [
+        "Someone used a stolen card in my shop and now the bank wants the money back",
+        "I keep getting lots of tiny payments from cards that fail",
+        "How do I know if this order is real before I post it?",
+        "A customer was tricked into sending money to a scammer, how do we catch it next time?",
+        "People keep making new accounts to get the free trial again",
+        "We blocked a good customer and she was furious",
+        "Someone got into a customer's account and emptied it",
+        "My payment company says my dispute rate is too high",
+        "We can't look at every payment by hand any more"
+      ]
+    },
+    {
+      "slug": "identity-and-aml",
+      "outcome": "New customers prove who they are in minutes, risky names are found, and every decision can be shown to a regulator.",
+      "painPoints": [
+        "Customers email passport photos that nobody can properly check",
+        "Most warning alerts turn out to be a different person with the same name",
+        "Evidence for the regulator is scattered across inboxes and spreadsheets"
+      ],
+      "requiredInputs": [
+        "Your written risk policy and the countries you serve",
+        "Customer names, dates of birth and company owners",
+        "A named compliance officer who can decide and report"
+      ],
+      "successMetrics": [
+        "Share of genuine customers passing first time",
+        "False alerts per confirmed case",
+        "Days a case waits before someone decides"
+      ],
+      "implementationSteps": [
+        "Ask an adviser which checks the law requires for your business",
+        "Try two tools on real documents and common names",
+        "Set what is approved, held or refused, with another route for people who fail",
+        "Sample automatic decisions monthly and keep the record"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-12 weeks",
+      "asks": [
+        "How do I check that someone online is really who they say they are?",
+        "Someone sent me a passport photo and it looks a bit off",
+        "The regulator wants proof that we checked our customers",
+        "How do I find out if a customer is on a sanctions list?",
+        "We get hundreds of alerts and nearly all of them are nothing",
+        "I need to know who really owns this company before we take their money",
+        "People give up halfway through our sign-up because the ID part is so fiddly",
+        "I think accounts here are being used to move dirty money",
+        "Do I have to check every client's ID as an accountant?"
+      ]
+    },
+    {
+      "slug": "credit-decisions",
+      "outcome": "Borrowers get a quicker, better explained answer, and lenders say yes to more people who will repay.",
+      "painPoints": [
+        "Underwriters add up bank statements with a highlighter",
+        "People with no credit history are refused by default",
+        "Changing one lending rule takes weeks of engineering work"
+      ],
+      "requiredInputs": [
+        "Past loans with how they were repaid",
+        "Your lending policy and reasons for refusal",
+        "Applicants' consent for the data you will use"
+      ],
+      "successMetrics": [
+        "Time from application to answer",
+        "Arrears compared with similar loans before",
+        "Approval rates across protected groups"
+      ],
+      "implementationSteps": [
+        "Decide whether reading papers, scoring or changing rules is the bottleneck",
+        "Test on past applications where you know the result",
+        "Have legal, risk and compliance staff check fairness, consent and refusal reasons",
+        "Run it beside your current process until loans have had time to go wrong"
+      ],
+      "effortLevel": "HIGH",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 months",
+      "asks": [
+        "I spend all day adding up people's bank statements",
+        "How can we lend to someone who has never had a loan before?",
+        "Good customers go elsewhere because we take two weeks to answer",
+        "I think this payslip has been edited",
+        "Too many of our loans are not being paid back",
+        "How do I work out what a self-employed person really earns?",
+        "Can we say yes to small loans without somebody reading every form?",
+        "We want to change who we lend to but the computer team is always busy",
+        "How do I explain fairly why we turned someone down?"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "stop-stolen-card-orders-before-you-ship",
+      "name": "Stop stolen-card orders before you ship",
+      "description": "Turn on payment risk checks in the system you already use, hold the few doubtful orders for a quick look, and post the rest without delay.",
+      "painPoint": "Small shops learn that a card was stolen only after the goods have gone and the bank takes the payment back.",
+      "expectedBenefit": "Fewer lost goods and dispute fees, with less time spent guessing which orders are safe.",
+      "startingPoint": "List last quarter's disputed orders and check which ones your payment provider had already marked as risky.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Disputed payments per thousand orders",
+        "Genuine orders wrongly held or refused"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "ecommerce",
+        "retail-and-hospitality",
+        "travel-and-tourism"
+      ],
+      "useCases": [
+        "fraud-detection",
+        "returns-and-order-fraud"
+      ]
+    },
+    {
+      "slug": "replace-emailed-id-photos-with-a-proper-check",
+      "name": "Replace emailed ID photos with a proper check",
+      "description": "Send new clients a secure link to show their document and face, screen their name against risk lists, and keep the result as a record.",
+      "painPoint": "Firms collect passport photos by email, cannot tell a fake, and hold sensitive files they should not keep.",
+      "expectedBenefit": "Safer sign-up, a clear record for inspectors and fewer private documents sitting in inboxes.",
+      "startingPoint": "Use a free trial with your next 20 new clients and offer an in-person choice to anyone who struggles.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-3 weeks",
+      "successMetrics": [
+        "Clients completing the check first time",
+        "ID files still stored in email",
+        "Minutes of staff time per new client"
+      ],
+      "businessFunction": "legal-and-compliance",
+      "industries": [
+        "finance-and-accounting",
+        "legal-services",
+        "banking-and-payments",
+        "real-estate"
+      ],
+      "useCases": [
+        "identity-and-aml"
+      ]
+    },
+    {
+      "slug": "read-borrowers-bank-statements-automatically",
+      "name": "Read borrowers' bank statements automatically",
+      "description": "Let software total real income, separate transfers and other loans, and flag edited pages, then give the underwriter a clean summary to judge.",
+      "painPoint": "Underwriters lose hours to adding up statements and can miss a file that has been changed.",
+      "expectedBenefit": "More applications handled by the same team, with steadier income figures and earlier warning of false papers.",
+      "startingPoint": "Re-run 50 closed applications and compare the software's income figure and flags with what your team decided.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "4-8 weeks",
+      "successMetrics": [
+        "Underwriter minutes per application",
+        "Difference from a manual income check",
+        "Confirmed altered documents found before funding"
+      ],
+      "businessFunction": "finance",
+      "industries": [
+        "banking-and-payments",
+        "real-estate",
+        "automotive-and-mobility"
+      ],
+      "useCases": [
+        "credit-decisions",
+        "idp-forms-and-records"
+      ]
+    }
+  ],
+  "gaps": "No credit tool with independent loan performance results was found; gains come from vendors and their clients. Latin America is thin: Unico's site refused access and ClearSale's address now leads to Serasa Experian, so no Brazilian product was confirmed. Indian lending tools such as FinBox had only vendor proof, and no source was read for Japan, Korea or the Gulf. Nothing affordable was found that helps a household spot a scam payment from within its own bank account. SAS, NICE Actimize, SymphonyAI, Featurespace and FICO are established bank systems that were not reviewed in depth."
+}

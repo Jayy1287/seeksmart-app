@@ -1,0 +1,70 @@
+{
+  "slug": "zest-ai",
+  "name": "Zest AI",
+  "vendor": "Zest AI",
+  "websiteUrl": "https://www.zest.ai/",
+  "slice": "banking-and-fraud",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Builds a tailored credit scoring model for each US lender so more loans can be approved or declined automatically.",
+  "longDescription": "Zest AI's data scientists build scoring models from a lender's own loan history and credit bureau data, with separate models for cards, car loans and personal loans. The score appears inside the loan system the lender already uses, with reason codes for each decision, so clear cases are settled at once and underwriters handle the rest. The company supplies the model risk and fair lending papers that US examiners ask for, and continues to tune the model. Separate modules look for application fraud and answer questions about the loan book. Credit unions, banks and specialist lenders use it. The lender's credit committee and compliance team must approve cut-offs, check for unfair outcomes and stand behind every refusal.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data",
+      "regulated"
+    ],
+    "why": "It trains and documents a credit model on the lender's own repayment history and bureau records, with reason codes and fair lending paperwork for US Regulation B. An assistant has no repayment data and cannot produce a defensible score.",
+    "assistantInstead": "To explain credit score terms to staff or draft a lending policy for review, an assistant is enough."
+  },
+  "bestFor": "US credit unions, banks and car or personal lenders with enough loan history to train on and a growing application pile.",
+  "notFor": "Lenders outside the US, very small books with few past defaults, or complex company loans judged case by case.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "automotive-and-mobility"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Built around US credit bureaus, loan systems and fair lending law."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; a quote is needed. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Scienaptic AI",
+    "Upstart",
+    "Pagaya",
+    "Taktile"
+  ],
+  "useCases": [
+    {
+      "slug": "credit-decisions",
+      "fitScore": 90,
+      "bestFor": "High-volume consumer lending where national scores turn away people who would repay.",
+      "limitations": "It needs historic loan results, and most published gains come from the vendor or its customers.",
+      "implementationNote": "Run the new score beside your current one for a quarter, then compare approvals, arrears and effects on protected groups."
+    },
+    {
+      "slug": "fraud-detection",
+      "fitScore": 64,
+      "bestFor": "Catching suspicious loan applications before money is released.",
+      "limitations": "It covers applications only, not card or account payments.",
+      "implementationNote": "Agree who investigates a flagged application and how quickly, so honest borrowers are not left waiting."
+    }
+  ],
+  "evidence": "Banking Dive reported Golden 1 Credit Union's chief executive saying approvals for protected classes rose 28% with its Zest model; Truliant cites 24% lower delinquencies.",
+  "sources": [
+    "https://www.zest.ai/",
+    "https://www.zest.ai/solutions/credit-underwriting",
+    "https://www.zest.ai/customer-stories/truliant-federal-credit-union",
+    "https://www.bankingdive.com/news/golden-1-credit-union-zest-ai-partnership-28-percent-increase-protected-classes-bias-algorithm/709445/"
+  ],
+  "checkedAt": "2026-12-20"
+}

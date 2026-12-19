@@ -1,0 +1,76 @@
+{
+  "slug": "sumsub",
+  "name": "Sumsub",
+  "vendor": "Sumsub",
+  "websiteUrl": "https://sumsub.com/",
+  "slice": "banking-and-fraud",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Runs identity, company, sanctions and transaction checks in one workflow for crypto, trading and payment firms.",
+  "longDescription": "Sumsub covers the checks a regulated online firm must do from sign-up onwards. It verifies documents and live selfies, proof of address and company owners, screens names against sanctions and political lists, and then watches payments and crypto transfers for warning signs. Compliance staff arrange the steps in a visual builder, so a low-risk customer in one country sees fewer checks than a high-risk one elsewhere. Alerts and documents land in a shared case queue with an assistant that summarises them. It also handles the travel rule, which makes crypto firms pass on sender details. The firm's money laundering officer must approve the rules, decide escalated cases and file reports to the authorities.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input",
+      "regulated",
+      "runs-continuously"
+    ],
+    "why": "It tests documents and live faces, screens names against maintained risk lists and keeps watching transactions afterwards, all in one audit trail. An assistant can do none of those checks on a real customer.",
+    "assistantInstead": "To draft a first customer risk policy or explain the travel rule, an assistant is a fair starting point for your adviser to review."
+  },
+  "bestFor": "Crypto, trading, gaming and payment firms that take customers from many countries and want one supplier for all checks.",
+  "notFor": "Firms that only need a simple ID check, or buyers whose security policy rules out suppliers with a recent incident.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "games-and-entertainment",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 149,
+  "pricingNote": "Basic is $1.35 a check with a $149 monthly minimum. Compliance, with sanctions and address checks, is $1.85 with a $299 minimum. Business checks and transaction monitoring are by quote. 14-day trial with 50 checks. Checked 20 December 2026.",
+  "integrations": [
+    "ComplyAdvantage Mesh",
+    "REST API"
+  ],
+  "alternatives": [
+    "Veriff",
+    "Persona",
+    "ComplyAdvantage",
+    "Entrust"
+  ],
+  "useCases": [
+    {
+      "slug": "identity-and-aml",
+      "fitScore": 89,
+      "bestFor": "Regulated online firms needing identity, sanctions and transaction checks under one set of rules.",
+      "limitations": "In February 2026 it disclosed a 2024 breach of a support system that exposed mainly names, found 18 months late.",
+      "implementationNote": "Ask for the incident report and agree how long customer documents are kept before signing."
+    },
+    {
+      "slug": "fraud-detection",
+      "fitScore": 73,
+      "bestFor": "Linking fake accounts and spotting deepfake selfies and suspicious transfers.",
+      "limitations": "Transaction monitoring is only in the custom plan, and shops taking cards have better-suited tools.",
+      "implementationNote": "Start with identity checks, then add payment rules once you know your normal customer pattern."
+    }
+  ],
+  "evidence": "Biometric Update reported in March 2026 that Sumsub uses ComplyAdvantage as its sanctions data layer; its own site publishes customer results, including belo and Bamboo Payment.",
+  "sources": [
+    "https://sumsub.com/pricing/",
+    "https://sumsub.com/customers/",
+    "https://sumsub.com/newsroom/security-incident-update/",
+    "https://www.biometricupdate.com/202603/sumsub-integrates-ai-risk-intelligence-layer-from-complyadvantage"
+  ],
+  "checkedAt": "2026-12-20"
+}

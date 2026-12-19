@@ -1,0 +1,85 @@
+{
+  "slug": "taktile",
+  "name": "Taktile",
+  "vendor": "Taktile",
+  "websiteUrl": "https://taktile.com/",
+  "slice": "banking-and-fraud",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Lets a lender's risk team build, test and change its own approval rules, models and AI agents without engineers.",
+  "longDescription": "Taktile is where a lender, bank or insurer writes down how it makes a decision and then runs it. A credit manager drags in data sources such as credit bureaus, adds rules, scoring models and AI agents, and tests the flow on past applications before it goes live. Simple cases are settled at once. Harder ones go to a person with the evidence already gathered. Every decision is recorded, so the team can see which rule caused a refusal and what would change if it were loosened. The same approach covers new customer checks and insurance claims. It does not come with a ready-made credit score, so you need your own credit policy, and a risk officer must approve changes and review the agents' work.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It runs the live decision on every application, calling credit bureaus and other sources, testing changes on past cases and keeping a record of each outcome. A chat assistant cannot run a controlled lending process.",
+    "assistantInstead": "To think through a first credit policy or turn it into a decision table, an assistant works well before you need software."
+  },
+  "bestFor": "Online lenders, business finance firms and banks whose credit team changes rules often and waits too long for engineers.",
+  "notFor": "Lenders wanting a finished credit score in the box, or tiny lenders deciding a few loans a week by hand.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Customers are mainly in Europe and North America; check bureau connections for your country."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; a quote is needed. Checked 20 December 2026.",
+  "integrations": [
+    "Experian",
+    "Equifax",
+    "CRIF",
+    "Creditsafe",
+    "Codat",
+    "LexisNexis",
+    "BigQuery",
+    "Anthropic"
+  ],
+  "alternatives": [
+    "Provenir",
+    "GDS Link",
+    "Zest AI",
+    "FinBox"
+  ],
+  "useCases": [
+    {
+      "slug": "credit-decisions",
+      "fitScore": 89,
+      "bestFor": "Business and consumer lending where the credit team wants to own and change its own rules.",
+      "limitations": "You bring the policy, the models and the data contracts.",
+      "implementationNote": "Rebuild one existing product's rules first and compare results with the old system on the same applications."
+    },
+    {
+      "slug": "identity-and-aml",
+      "fitScore": 74,
+      "bestFor": "Joining company checks, sanctions results and risk rules when taking on new business customers.",
+      "limitations": "It connects to identity and sanctions suppliers but does not replace them.",
+      "implementationNote": "Map each regulatory check to a step so auditors can follow the path for any one customer."
+    },
+    {
+      "slug": "claims-processing",
+      "fitScore": 66,
+      "bestFor": "Settling simple claims automatically and passing the rest on with evidence.",
+      "limitations": "Claims is one of several uses, so insurers should compare it with specialist claims tools.",
+      "implementationNote": "Begin with low-value claims and have a handler check a sample of automatic payouts."
+    }
+  ],
+  "evidence": "The Next Web reported a $110m round led by Goldman Sachs Alternatives in June 2026 and named Mercury, Monzo, Faire and Pleo as users; Zilch says it halved decision costs.",
+  "sources": [
+    "https://taktile.com/",
+    "https://taktile.com/product/agents",
+    "https://taktile.com/customer-stories/zilch-and-taktile",
+    "https://thenextweb.com/news/taktile-110m-goldman-sachs-series-c"
+  ],
+  "checkedAt": "2026-12-20"
+}

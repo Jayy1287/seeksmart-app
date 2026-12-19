@@ -1,0 +1,72 @@
+{
+  "slug": "sardine",
+  "name": "Sardine",
+  "vendor": "Sardine",
+  "websiteUrl": "https://www.sardine.ai/",
+  "slice": "banking-and-fraud",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Watches how people type, move and use their device to stop scams, account takeovers and risky bank transfers.",
+  "longDescription": "Sardine runs quietly inside a company's app or website from sign-up to payment. It notices signs that something is wrong, such as a hidden location, remote control software, or a customer who hesitates as if being coached by a scammer. It combines those signs with bank transfer, card and identity checks and shared data from other firms, then allows, holds or blocks. Risk staff set rules, see links between accounts and work cases in one place. AI agents clear routine sanctions matches, research businesses and draft suspicious activity reports. Fintechs, banks, payroll firms and marketplaces use it. A risk or compliance officer must approve the rules and check agent-written reports before they are filed.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It reads device and behaviour signals during the session and compares them with activity across its customer network, so it can stop a coached or hijacked transfer in time. An assistant sees none of this.",
+    "assistantInstead": "To train staff on common scams or draft a fraud policy, an assistant is enough."
+  },
+  "bestFor": "Fintechs, US banks and payment firms that move money instantly and want fraud, identity and laundering checks together.",
+  "notFor": "Small shops needing a low fixed price, or firms that cannot add tracking code to their app and explain it to customers.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "ecommerce",
+    "human-resources-and-staffing"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Strongest coverage of US payment types such as ACH, Zelle and FedNow, with SEPA also listed."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price found; contact sales for a quote. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Feedzai",
+    "SEON",
+    "Unit21",
+    "DataVisor"
+  ],
+  "useCases": [
+    {
+      "slug": "fraud-detection",
+      "fitScore": 90,
+      "bestFor": "Instant bank transfers and wallets hit by account takeover, scams and bot sign-ups.",
+      "limitations": "It needs code in your app, and behavioural tracking must be covered in your privacy notice.",
+      "implementationNote": "Install it in observe-only mode for a few weeks, then compare its scores with confirmed fraud."
+    },
+    {
+      "slug": "identity-and-aml",
+      "fitScore": 81,
+      "bestFor": "Fintechs wanting customer checks, monitoring and report drafting in the fraud system.",
+      "limitations": "Buying everything from one supplier makes it harder to switch later.",
+      "implementationNote": "Have a compliance officer review all agent decisions at first, then sample them."
+    }
+  ],
+  "evidence": "Forrester named it one of the Leaders among 15 financial crime vendors in Q3 2026, by Sardine's account; Biometric Update lists FIS, Deel, GoDaddy and X as customers.",
+  "sources": [
+    "https://www.sardine.ai/",
+    "https://www.sardine.ai/customers",
+    "https://www.sardine.ai/whitepapers/the-forrester-wave-tm-financial-crime-management-solutions-q3-2026",
+    "https://www.biometricupdate.com/202502/sardine-nets-70m-in-series-c-funding-for-automated-fraud-prevention-platform"
+  ],
+  "checkedAt": "2026-12-20"
+}

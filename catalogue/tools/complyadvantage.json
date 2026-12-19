@@ -1,0 +1,77 @@
+{
+  "slug": "complyadvantage",
+  "name": "ComplyAdvantage",
+  "vendor": "ComplyAdvantage",
+  "websiteUrl": "https://complyadvantage.com/",
+  "slice": "banking-and-fraud",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Screens customers and payments against sanctions, political and bad-news records, and clears routine false alarms.",
+  "longDescription": "ComplyAdvantage keeps its own database of sanctioned people, politicians and their relatives, and people named in crime news. You submit a customer or company name and it returns possible matches with the reason for each, then keeps watching and tells you if the person's status changes. AI agents can work through the obvious mismatches, leaving a written explanation for each one, so analysts spend time on genuine risks. Larger customers add checks on payments and ongoing transactions. Small firms can buy the starter plan online and use the web screen or API. A trained compliance officer must decide true matches and file any report; the vendor also says its data must not be used for credit or hiring decisions.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It maintains its own sanctions, political exposure and adverse news data and keeps rechecking your customers against it. An assistant's web search can miss a listing and leaves no screening record a regulator would accept.",
+    "assistantInstead": "To check one name once, free official lists such as the UK or US sanctions search will do, with an assistant to explain the result."
+  },
+  "bestFor": "Start-ups, lenders and payment firms that must screen names and want to begin small without a sales process.",
+  "notFor": "Firms that need ID documents checked, or anyone wanting to screen tenants, staff or borrowers for eligibility.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "insurance-operations",
+    "legal-services",
+    "finance-and-accounting"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 99,
+  "pricingNote": "Starter begins at $99 a month for 100 monitored customers, rising in steps to 2,000. Enterprise is by quote. A programme for early-stage start-ups, ComplyLaunch, is free by application. Checked 20 December 2026.",
+  "integrations": [
+    "REST API",
+    "SFTP",
+    "Sumsub"
+  ],
+  "alternatives": [
+    "Sumsub",
+    "LSEG World-Check",
+    "Dow Jones Risk & Compliance",
+    "Hawk"
+  ],
+  "useCases": [
+    {
+      "slug": "identity-and-aml",
+      "fitScore": 88,
+      "bestFor": "Sanctions, political exposure and bad-news screening with continuous rechecking.",
+      "limitations": "Common names still throw up false matches, and it does not confirm that an ID document is genuine.",
+      "implementationNote": "Load your current customers first, then tune how close a name must be before it raises an alert."
+    },
+    {
+      "slug": "third-party-risk",
+      "fitScore": 66,
+      "bestFor": "Checking suppliers and their owners against sanctions and crime news.",
+      "limitations": "It covers financial crime only, not a supplier's finances, security or delivery record.",
+      "implementationNote": "Screen owners as well as company names, and record who cleared each match."
+    }
+  ],
+  "evidence": "Sumsub chose it as the sanctions data layer for its own product, as Biometric Update reported in March 2026; AJ Bell's published case study cites 82% fewer alerts.",
+  "sources": [
+    "https://complyadvantage.com/pricing/",
+    "https://complyadvantage.com/mesh/",
+    "https://complyadvantage.com/customer-stories/",
+    "https://www.biometricupdate.com/202603/sumsub-integrates-ai-risk-intelligence-layer-from-complyadvantage"
+  ],
+  "checkedAt": "2026-12-20"
+}
