@@ -1,0 +1,75 @@
+{
+  "slug": "ubie-for-hospitals",
+  "name": "Ubie for Hospitals",
+  "vendor": "Ubie",
+  "websiteUrl": "https://intro.dr-ubie.com",
+  "slice": "healthcare-administration",
+  "categorySlug": "healthcare",
+  "shortDescription": "Japanese hospital software that questions patients before the visit and suggests billing codes at discharge.",
+  "longDescription": "Ubie sells Japanese hospitals three linked products. AI Monshin asks each patient questions that change with their answers, on a phone or tablet, and turns the replies into clinical wording for the doctor. DPC Supporter reads the hospital record daily, summarises the stay and proposes diagnosis group codes before the claim is fixed, which matters under Japan's bundled hospital payment. A general writing assistant drafts discharge summaries and referral letters. Setting up the coding product takes about four to six months. Records staff make the final code choice, and doctors must confirm the patient's history in person. Older patients may need help with the tablet, as one Tokyo hospital found.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "real-world-input"
+    ],
+    "why": "It is built on Japan's diagnosis group payment rules, reads the hospital record each day and collects histories from patients at the door. An assistant has no link to the record and weak grounding in these local codes.",
+    "assistantInstead": "For a small clinic wanting a better paper questionnaire, an assistant can write one in Japanese."
+  },
+  "bestFor": "Japanese acute hospitals paid by diagnosis group that also want digital questionnaires at reception.",
+  "notFor": "Anyone outside Japan, or a hospital buying mainly to shorten waiting times.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Japan only: Japanese language, record systems and payment rules."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; a quote is needed. A trial on the hospital's own data is offered for the coding product. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Melp",
+    "Solventum"
+  ],
+  "useCases": [
+    {
+      "slug": "medical-coding-and-billing",
+      "fitScore": 82,
+      "bestFor": "Checking diagnosis group codes before discharge claims are fixed in Japan.",
+      "limitations": "Revenue gains are Ubie's own estimates, and setup takes four to six months.",
+      "implementationNote": "Use the trial on past discharges and have your records managers judge each suggested change."
+    },
+    {
+      "slug": "patient-access",
+      "fitScore": 72,
+      "bestFor": "Structured symptom histories before the doctor sees the patient.",
+      "limitations": "A study of 21,615 visits found no cut in waiting time.",
+      "implementationNote": "Send the link before the visit, since filling it in at reception can slow older patients."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 66,
+      "bestFor": "Hospital paperwork in Japanese.",
+      "limitations": "Covers hospital work only, not general office or clinic administration.",
+      "implementationNote": "Connect it to the record system before judging time saved."
+    }
+  ],
+  "evidence": "Hikone Municipal Hospital reported about ¥30 million more billed in six months (Ubie's estimate), while an independent JMIR study found the questionnaire did not shorten waits.",
+  "sources": [
+    "https://intro.dr-ubie.com/",
+    "https://intro.dr-ubie.com/products/dpc-supporter",
+    "https://intro.dr-ubie.com/cases/hikone-municipal-hospital",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7490680/",
+    "https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/ai_sanikukai"
+  ],
+  "checkedAt": "2026-12-20"
+}

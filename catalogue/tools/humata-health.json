@@ -1,0 +1,61 @@
+{
+  "slug": "humata-health",
+  "name": "Humata Health",
+  "vendor": "Humata Health (R1)",
+  "websiteUrl": "https://www.humatahealth.com",
+  "slice": "healthcare-administration",
+  "categorySlug": "healthcare",
+  "shortDescription": "Works out when a hospital procedure needs insurer approval, builds the request from the chart and follows it through.",
+  "longDescription": "Humata Health is a prior approval platform for hospitals, pharmacies and insurers, now owned by the billing company R1. For a scheduled procedure it checks whether approval is needed, matches the patient's record to the insurer's policy, gathers the supporting pages, helps answer the payer's questions, and tracks status until a decision. It also warns when the procedure performed no longer matches the approved code. Separate versions cover specialty drugs and insurers' own reviews. The US Medicare agency chose it to review certain services in Oklahoma, so it works on both sides of the process. Hospital staff must confirm the clinical evidence before sending, and no approval rate is guaranteed.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It keeps a digitised library of insurer policies, reads the live record, submits through payer connections and checks status unprompted. An assistant can compare one policy with one note, but cannot submit or watch the request.",
+    "assistantInstead": "To understand why one request was refused, paste the policy and de-identified notes into an assistant."
+  },
+  "bestFor": "Hospitals with many scheduled procedures and imaging orders across several insurers.",
+  "notFor": "Small clinics, and buyers who want a supplier independent of a large billing company.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "United States only: built for US insurers and Medicare rules."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; a quote is needed. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Tennr",
+    "SamaCare",
+    "Cohere Health"
+  ],
+  "useCases": [
+    {
+      "slug": "prior-authorisation",
+      "fitScore": 87,
+      "bestFor": "High-volume approvals for procedures and scans at hospitals.",
+      "limitations": "R1 bought it in 2026 and is folding it into its own platform, so contract terms and roadmap may change.",
+      "implementationNote": "Ask R1 in writing whether the product will stay available on its own, then pilot in one service such as cardiology or imaging."
+    }
+  ],
+  "evidence": "Selected by the US Medicare agency as one of six vendors for its WISeR approval model; Healthcare Dive covered the R1 purchase in August 2026. The 96% first-pass rate is the vendor's claim.",
+  "sources": [
+    "https://www.humatahealth.com/",
+    "https://www.healthcaredive.com/news/r1-drills-down-on-ai-prior-authorizations-with-humata-buy/828382/",
+    "https://www.healthcaredive.com/news/Meet-the-6-vendors-participating-in-the-CMS-WISeR-Model/883688/"
+  ],
+  "checkedAt": "2026-12-20"
+}

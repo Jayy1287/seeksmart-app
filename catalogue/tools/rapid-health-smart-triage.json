@@ -1,0 +1,67 @@
+{
+  "slug": "rapid-health-smart-triage",
+  "name": "Rapid Health Smart Triage",
+  "vendor": "Rapid Health",
+  "websiteUrl": "https://www.rapidhealth.ai",
+  "slice": "healthcare-administration",
+  "categorySlug": "healthcare",
+  "shortDescription": "Asks NHS patients about symptoms, judges how urgent they are and books the right GP slot without staff.",
+  "longDescription": "Smart Triage replaces the first-come, first-served phone rush at English general practices. Patients answer questions online, in the NHS App or through a receptionist on the phone. The system judges urgency with clinician-set rules; an NHS doctor who compared tools in 2024 described it as rule-based, with no machine learning. It highlights possible high-risk cases for review, and offers suitable appointments that the patient books at once. Practices set their own capacity and can share slots across a local network. It works with the EMIS and SystmOne record systems. A named clinical lead should audit its decisions, because most bookings are made with no staff review. Practices also need a fair route for patients who cannot use online forms.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "regulated"
+    ],
+    "why": "It is registered as a UKCA Class 1 medical device, applies clinician-set triage rules and books real appointments in the practice's diary. A general assistant should not judge urgency for real patients and has no access to the appointment book.",
+    "assistantInstead": "To reword your practice website or explain a new booking process to patients, an assistant is enough."
+  },
+  "bestFor": "English GP practices and local networks ready to move most requests to automated triage and booking.",
+  "notFor": "Practices wanting a clinician to sort every request, and any service outside the NHS.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "uk-ireland"
+    ],
+    "note": "Built for NHS general practice in England and its record systems."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; a quote is needed. Checked 20 December 2026.",
+  "integrations": [
+    "NHS App",
+    "EMIS",
+    "SystmOne"
+  ],
+  "alternatives": [
+    "Klinik",
+    "Accurx",
+    "PATCHS"
+  ],
+  "useCases": [
+    {
+      "slug": "patient-access",
+      "fitScore": 89,
+      "bestFor": "Ending the morning phone queue at NHS practices.",
+      "limitations": "The best evidence is from one practice, and patient satisfaction there slipped from 93% to 89%.",
+      "implementationNote": "Open enough pre-bookable slots before launch, and review a weekly sample of urgent and non-urgent decisions."
+    }
+  ],
+  "evidence": "An evaluation by Unity Insights, funded by an NHS innovation network, found waits at The Groves Medical Centre fell from 11 to 3 days and 91% of bookings needed no staff.",
+  "sources": [
+    "https://www.rapidhealth.ai/",
+    "https://www.rapidhealth.ai/primary-care",
+    "https://buildingbetterhealthcare.com/nhs-study-reveals-73-reduction-in-waiting-times",
+    "https://www.bcs.org/media/njlgqfbe/evaluation-of-ai-osuwar-141124.pdf",
+    "https://www.iatrox.com/blog/rapid-health-smart-triage-review-2026-does-autonomous-ai-triage-work-for-nhs-gp-practices"
+  ],
+  "checkedAt": "2026-12-20"
+}

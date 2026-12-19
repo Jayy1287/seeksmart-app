@@ -1,0 +1,61 @@
+{
+  "slug": "fathom-health",
+  "name": "Fathom (medical coding)",
+  "vendor": "Fathom",
+  "websiteUrl": "https://www.fathomhealth.com",
+  "slice": "healthcare-administration",
+  "categorySlug": "healthcare",
+  "shortDescription": "Assigns visit, diagnosis and risk-adjustment codes for physician groups, billing companies and health plans.",
+  "longDescription": "Fathom uses deep learning models trained on past patient encounters to code clinical notes for physician groups, outpatient clinics, health systems and the billing companies that serve them. It can code encounters outright or review a human team's work and flag likely errors. It also does retrospective risk-adjustment coding for health plans and value-based care groups, where missed diagnoses lower payments. Your Health, a senior care group, uses it across clinics, care homes and telehealth. Because more complete coding raises payment, compliance staff must check that each added diagnosis is supported by the note. It is unrelated to the Fathom meeting recorder or the Fathom finance reporting product.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "Its models are trained on hundreds of millions of patient encounters and work through every chart in a live billing operation, including back-checking human coders. An assistant has neither that training set nor the volume pipeline.",
+    "assistantInstead": "For learning how visit levels are chosen or drafting a coding policy for staff, an assistant is enough."
+  },
+  "bestFor": "Physician groups, outpatient networks and billing companies coding very large numbers of visits.",
+  "notFor": "Single-doctor practices and anyone billing outside the US system.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "United States only: it applies US procedure, diagnosis and payer billing rules."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; a quote is needed. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "CodaMetrix",
+    "Nym",
+    "Arintra"
+  ],
+  "useCases": [
+    {
+      "slug": "medical-coding-and-billing",
+      "fitScore": 88,
+      "bestFor": "Primary and senior care groups where full diagnosis capture affects payment.",
+      "limitations": "Published results come mainly from Fathom and its customers, and higher risk scores invite payer audits.",
+      "implementationNote": "Compare its output with your coders on the same charts for a month, then automate one visit type at a time."
+    }
+  ],
+  "evidence": "HIT Consultant reported in March 2026 that Your Health reached 95.5% automation with accuracy rising from 96.3% to 98.3% across about one million visits a year; the figures come from the companies.",
+  "sources": [
+    "https://www.fathomhealth.com/",
+    "https://hitconsultant.net/2026/03/19/fathom-autonomous-medical-coding-your-health-35m-revenue-ai/",
+    "https://klasresearch.com/report/autonomous-coding-2025-a-promising-start-for-an-early-market/3166"
+  ],
+  "checkedAt": "2026-12-20"
+}

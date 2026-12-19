@@ -1,0 +1,61 @@
+{
+  "slug": "nym",
+  "name": "Nym",
+  "vendor": "Nym Health",
+  "websiteUrl": "https://nym.health",
+  "slice": "healthcare-administration",
+  "categorySlug": "healthcare",
+  "shortDescription": "Codes emergency and other hospital visits without review and records the reason behind every code it assigns.",
+  "longDescription": "Nym reads clinical notes with a mix of machine learning and written coding rules, assigns the codes, and sends finished encounters straight to billing. Anything with missing information or a judgement call goes to a human coder. Every code carries a trace back to the note and the guideline, which matters when a payer or auditor asks why. Setup uses the hospital's own past charts and local rules, followed by a testing phase that must reach at least 95% accuracy and a 12-hour turnaround before launch. Emergency departments are its best documented use. Coding managers must keep auditing samples after launch and remain responsible for what is billed.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "Its engine combines coding rules with language models, so each code has a stored audit trail, and it processes whole departments' charts unattended. An assistant's explanation is written afterwards and is not tied to a billing feed.",
+    "assistantInstead": "If you only need a second opinion on a handful of charts with names removed, an assistant can talk through the coding guideline."
+  },
+  "bestFor": "US hospitals and physician groups with heavy emergency department volume and strict audit requirements.",
+  "notFor": "Low-volume clinics, or teams wanting suggestions for coders to approve instead of full automation.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "United States only: it applies US procedure, diagnosis and payer billing rules."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; a quote is needed. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "CodaMetrix",
+    "Fathom (medical coding)",
+    "Arintra"
+  ],
+  "useCases": [
+    {
+      "slug": "medical-coding-and-billing",
+      "fitScore": 86,
+      "bestFor": "Emergency department coding where every code must be explained to an auditor.",
+      "limitations": "Incomplete or unusual charts still need coders, and KLAS respondents wanted a clearer product roadmap.",
+      "implementationNote": "Supply a clean set of past charts and your payer-specific rules early, because the engine is configured from them."
+    }
+  ],
+  "evidence": "Ochsner Health codes more than 48,000 emergency visits a month with it across 36 departments (vendor case study); KLAS's 2025 report noted strong support and implementation.",
+  "sources": [
+    "https://nym.health/",
+    "https://nym.health/autonomous-medical-coding/overview/",
+    "https://nym.health/autonomous-medical-coding/implementation/",
+    "https://klasresearch.com/report/autonomous-coding-2025-a-promising-start-for-an-early-market/3166"
+  ],
+  "checkedAt": "2026-12-20"
+}

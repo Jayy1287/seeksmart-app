@@ -1,0 +1,60 @@
+{
+  "slug": "smarterdx",
+  "name": "SmarterDx",
+  "vendor": "SmarterDx (Datavant)",
+  "websiteUrl": "https://www.smarterdx.com",
+  "slice": "healthcare-administration",
+  "categorySlug": "healthcare",
+  "shortDescription": "Checks every inpatient chart for missed or wrong diagnoses before billing and builds appeals when claims are refused.",
+  "longDescription": "SmarterDx sits after hospital coding and before the bill goes out. SmarterPrebill compares the codes with the whole chart, including laboratory results, medicines, observations and scans, and points to diagnoses that are missing or not supported. Documentation specialists accept or reject each finding. SmarterDenials reads a payer's refusal, even from a faxed scan, gathers evidence from the record and drafts a referenced clinical appeal that staff edit and send. SmarterCharges looks for missed outpatient charges. It is bought by health systems rather than clinics. Clinical documentation and compliance teams must make the final call, since adding a diagnosis raises payment and can trigger an audit.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It reviews the complete structured record of every discharge, including laboratory values and orders, with models built on 21 million clinically checked encounters. An assistant sees only the pages someone copies into it.",
+    "assistantInstead": "For one refused claim with a short record, an assistant can draft an appeal from the denial letter and the relevant notes."
+  },
+  "bestFor": "Hospitals with thousands of inpatient stays, a documentation team, and growing clinical denials.",
+  "notFor": "Outpatient practices, and sites wanting routine visits coded without human review.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "United States only: it applies US hospital payment and payer rules."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; a quote is needed. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "CodaMetrix",
+    "AKASA",
+    "Iodine Software"
+  ],
+  "useCases": [
+    {
+      "slug": "medical-coding-and-billing",
+      "fitScore": 87,
+      "bestFor": "Second check of inpatient coding and complex clinical appeals.",
+      "limitations": "It does not replace routine coding, staff must review each finding, and SmarterDenials is the less independently tested part.",
+      "implementationNote": "Have physicians and compliance agree in advance which kinds of finding may change a bill."
+    }
+  ],
+  "evidence": "KLAS published a February 2026 review of FMOL Health, which estimated a $30 million rise in net revenue after SmarterPrebill widened its chart review.",
+  "sources": [
+    "https://www.smarterdx.com/",
+    "https://www.smarterdx.com/solution/smarterdenials",
+    "https://www.smarterdx.com/solution/smarterprebill",
+    "https://klasresearch.com/report/smarterdx-smarterprebill-roi-validations-2026-improving-documentation-completeness-quality-and-revenue/3860"
+  ],
+  "checkedAt": "2026-12-20"
+}

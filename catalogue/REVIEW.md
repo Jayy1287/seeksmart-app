@@ -56,6 +56,7 @@ it is settled.
 - localisation: Perso Dubbing, Lara Translate, SyncWords, Care to Translate, Mirai Translate
 - design-and-brand: Templafy, Prezent, Frontify
 - writing-and-publishing: Markup AI, Hypotenuse AI, Describely; thin for Spark Mail
+- healthcare-administration: Klinik; Doctolib rests on trade press
 - recruiting: LinkedIn Hiring Assistant
 - customer-insight: Appbot, Chattermill, Conjointly, Dovetail, Enterpret, Lyssna, Tastewise
 
@@ -80,7 +81,7 @@ social-and-influence.
 
 ## Candidates
 - First reserves: Abnormal AI, SuperAnnotate, CAST Imaging, TestGorilla, Moka AI (for the Asia areas), Entropik Decode, Nabla, HeartFlow, Track3D, Lorikeet
-- Site blocked, vet by hand: Google Flow (Veo), NodeZero and McAfee (accepted from independent coverage), Tableau, Julius AI, Superblocks, Rossum, Happy Scribe, Leena AI, EvenUp, Jus AI (accepted from outside reviews), Drata (accepted from trade press), Vincent by Clio, Medallia (pricing page only), Riskified (rejected partly for this), Buildxact, Hand Talk, INDmoney, Envision
+- Site blocked, vet by hand: Hyro, Infinitus, Google Flow (Veo), NodeZero and McAfee (accepted from independent coverage), Tableau, Julius AI, Superblocks, Rossum, Happy Scribe, Leena AI, EvenUp, Jus AI (accepted from outside reviews), Drata (accepted from trade press), Vincent by Clio, Medallia (pricing page only), Riskified (rejected partly for this), Buildxact, Hand Talk, INDmoney, Envision
 - Suggested for another slice: Tennsa (region-africa), Scaleway and Nebius (region-europe, price pages blocked), ElevenLabs (voice-and-audio), Dify, UMU (region-east-asia), Synthesia (video-generation), Keeper and Basis (tax-and-audit), Botpress (ai-infrastructure)
 - Not vetted: Adobe GenStudio, Dubverse, AudioStack, Narakeet, Veo (match camera), Clipchamp, Final Cut Pro, Mindbreeze, Stack Internal, Lark, ServiceNow, ManageEngine, Darwinbox, Buk, Flip, 7shifts (restaurants), Corsearch, CompuMark, MikeLegal, Rocket Lawyer, Klak, OpenCFO, Treasy, LeverPro, Abacum, Runway, Byron, Magnetic, 11x, Orum, Lusha, FullEnrich, Adobe LLM Optimizer, BrightLocal, Replicant, Level AI, Krisp, Bloomreach, Coveo, Inriver, Plytix, FASHN, Cognigy, Channel Talk, Zoho Desk, Lunit, Harrison.ai
 
@@ -96,3 +97,4 @@ social-and-influence.
 - Restoring old family photos
 - Live or dubbed African and indigenous Latin American languages
 - Rights clearance for publishers
+- Healthcare administration for the Gulf, India, Africa, Latin America and Australia

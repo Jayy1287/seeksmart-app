@@ -1,0 +1,64 @@
+{
+  "slug": "corti-symphony-medical-coding",
+  "name": "Corti Symphony for Medical Coding",
+  "vendor": "Corti",
+  "websiteUrl": "https://www.corti.ai",
+  "slice": "healthcare-administration",
+  "categorySlug": "healthcare",
+  "shortDescription": "A coding service that health software makers and hospital IT teams plug in to get ranked codes with evidence.",
+  "longDescription": "Corti, based in Copenhagen, offers its medical coding engine as a programming interface rather than a finished billing product. A clinical note goes in; ranked codes come back with the sentence that supports each one and an audit trail. Four agents work in sequence: one finds the evidence, one searches the code index, one checks the rules and one settles the final list. It handles the US, UK and international versions of ICD-10 plus US procedure codes, and Corti has been adapting it for German hospitals with partners including Dedalus. Software makers and hospital IT teams build it into their own screens. A trained coder must confirm suggestions before they are used for payment or statistics.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It searches the official code index and checks candidates against the rules, then returns structured codes linked to evidence for use inside another system. A general assistant often recalls codes from memory and can invent or misorder them.",
+    "assistantInstead": "To look up a code or understand a coding rule now and then, use an assistant and confirm the answer in the official code list."
+  },
+  "bestFor": "Record system makers, digital clinics and hospital IT teams in Europe or the US that can do integration work.",
+  "notFor": "A practice manager who wants a ready-made screen for submitting claims.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "saas-teams"
+  ],
+  "regions": {
+    "availability": [
+      "north-america",
+      "uk-ireland",
+      "europe"
+    ],
+    "note": "Code sets named by the vendor are US, UK and international ICD-10; German support is being rolled out with local partners."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Pay as you go: $4 per million input tokens and $16 per million output tokens for medical coding, with free starting credits and no card. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "CodaMetrix",
+    "Nym",
+    "Solventum 360 Encompass"
+  ],
+  "useCases": [
+    {
+      "slug": "medical-coding-and-billing",
+      "fitScore": 78,
+      "bestFor": "Adding code suggestions to European or US clinical software.",
+      "limitations": "It suggests codes but does not file claims, needs developers, and its accuracy lead is self-reported.",
+      "implementationNote": "Run the free credits on a few hundred already coded, de-identified notes and measure agreement for your own code set."
+    }
+  ],
+  "evidence": "Heise Online reported in May 2026 about 8,000 coding requests in the first week with 16 errors logged, and a Dedalus partnership; these figures, like the benchmarks, come from Corti.",
+  "sources": [
+    "https://www.corti.ai/stories/introducing-symphony-for-medical-coding",
+    "https://www.corti.ai/pricing",
+    "https://www.heise.de/en/news/Corti-AI-introduces-Symphony-for-automated-medical-coding-11286882.html",
+    "https://thenextweb.com/news/corti-symphony-medical-coding-ai"
+  ],
+  "checkedAt": "2026-12-20"
+}

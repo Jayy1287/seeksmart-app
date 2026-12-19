@@ -1,0 +1,193 @@
+{
+  "slice": "healthcare-administration",
+  "checkedAt": "2026-12-20",
+  "summary": "AI now does real work in three places: coding routine US hospital and clinic visits, answering and sorting patient requests, and preparing insurer approvals for costly treatment. Most results come from suppliers or their customers, and independent studies are few and sometimes disappointing. It does not remove the need for coders, clinicians and compliance staff, who remain responsible for what is billed and who is seen first.",
+  "useCases": [
+    {
+      "slug": "medical-coding-and-billing",
+      "outcome": "Routine visits are coded and billed within a day or so, trained coders handle the difficult ones, and refused claims are answered with evidence from the record.",
+      "painPoints": [
+        "Claims wait because there are not enough coders",
+        "Insurers refuse claims over missing or mismatched detail",
+        "Work that was done is never billed because nobody wrote it clearly"
+      ],
+      "requiredInputs": [
+        "Access to clinical notes, orders and charges",
+        "Past coded charts to test against",
+        "Your local and insurer-specific coding rules"
+      ],
+      "successMetrics": [
+        "Days from visit to bill",
+        "Share of claims refused for coding reasons",
+        "Agreement with a certified coder on sampled charts"
+      ],
+      "implementationSteps": [
+        "Choose one high-volume service and measure current accuracy",
+        "Run the tool beside your coders without sending its claims",
+        "Set an audit sample and a rule for what always goes to a person",
+        "Release the confident cases and review refusals each month"
+      ],
+      "effortLevel": "HIGH",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 months",
+      "asks": [
+        "The insurance keeps sending our claims back",
+        "We're three weeks behind on billing and can't hire anyone",
+        "I run a small clinic and I'm never sure I've put the right code",
+        "We did the work but we're not getting paid for it",
+        "How do I argue back when an insurer refuses to pay for a hospital stay?",
+        "Our billing person is leaving and nobody else knows how to do it",
+        "I spend my weekends sorting out bills for the surgery",
+        "Is there something that reads the doctor's notes and works out what to charge?"
+      ]
+    },
+    {
+      "slug": "patient-access",
+      "outcome": "Patients get through first time, urgent cases are noticed, and people are booked with the right person without a long wait on the phone.",
+      "painPoints": [
+        "The phone line jams as soon as the doors open",
+        "Patients are booked with the wrong person and have to come back",
+        "Reception staff are asked to judge how urgent a problem is"
+      ],
+      "requiredInputs": [
+        "A current diary with visit types and lengths",
+        "Written rules for who sees whom and what counts as urgent",
+        "A phone or in-person route for people who cannot go online"
+      ],
+      "successMetrics": [
+        "Share of calls answered and average wait on hold",
+        "Days to the next routine appointment",
+        "Urgent cases found late in a weekly sample"
+      ],
+      "implementationSteps": [
+        "Count calls and requests for two weeks",
+        "Write down booking and urgency rules with a clinician",
+        "Start with after-hours calls or one clinic",
+        "Review samples weekly and ask older and disabled patients how it went"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-3 months",
+      "asks": [
+        "The phones go mad at 8 in the morning and we can't keep up",
+        "Patients are angry because nobody picks up",
+        "I'm the only receptionist and I can't answer the phone and greet people",
+        "People keep booking the wrong kind of appointment",
+        "We lose new patients because they ring at lunchtime and hang up",
+        "How do I know who needs to be seen today and who can wait?",
+        "Can something fill in the patient's details before they arrive?",
+        "Our doctors are full but then half the slots are no-shows"
+      ]
+    },
+    {
+      "slug": "prior-authorisation",
+      "outcome": "Requests go to the insurer complete the first time, someone always knows their status, and treatment is not delayed by a missing page.",
+      "painPoints": [
+        "Staff spend hours on hold or in insurer websites",
+        "Requests are refused because one document is missing",
+        "Nobody notices a decision until the patient arrives"
+      ],
+      "requiredInputs": [
+        "The order or prescription and the supporting notes",
+        "Patient insurance details",
+        "Login or connection details for each insurer, held by authorised staff"
+      ],
+      "successMetrics": [
+        "Days from order to decision",
+        "Share approved first time",
+        "Staff minutes spent on each request"
+      ],
+      "implementationSteps": [
+        "List the treatments and insurers that cause most delay",
+        "Pilot on one treatment and one large insurer",
+        "Keep a person checking clinical facts before sending",
+        "Compare refusals and delays with the previous quarter"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-12 weeks",
+      "asks": [
+        "I spend half my day on hold with insurance companies",
+        "The insurer won't approve the treatment and I don't know why",
+        "My patient's infusion is tomorrow and we still don't have the go-ahead",
+        "We keep getting told there's a form missing",
+        "Every insurance company has a different website and different rules",
+        "Referrals come in by fax and sit in a pile",
+        "How can I keep track of which approvals are still waiting?",
+        "I'm a nurse and I do more paperwork for insurance than nursing"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "answer-every-patient-call",
+      "name": "Answer every patient call",
+      "description": "Let a phone agent or an online request form take routine booking requests, pass urgent ones to a person and write the appointment into the diary.",
+      "painPoint": "Patients wait on hold or give up, while one or two receptionists handle every call, visitor and message.",
+      "expectedBenefit": "Fewer abandoned calls, calmer mornings and earlier notice of urgent cases.",
+      "startingPoint": "Use it first for calls after hours or when all lines are busy, with a tested route to a person for anything urgent.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-3 months",
+      "successMetrics": [
+        "Share of calls answered",
+        "Days to next routine appointment",
+        "Urgent requests missed in weekly samples"
+      ],
+      "businessFunction": "clinical-care",
+      "industries": [
+        "healthcare-operations"
+      ],
+      "useCases": [
+        "patient-access",
+        "phone-answering"
+      ]
+    },
+    {
+      "slug": "get-treatment-approved-sooner",
+      "name": "Get treatment approved sooner",
+      "description": "Check each request against the insurer's written rules, gather the missing pages and follow the decision in one list.",
+      "painPoint": "Patients wait for treatment while staff search insurer websites, resend faxes and sit on hold.",
+      "expectedBenefit": "Fewer refusals for missing documents and fewer treatment days lost. Gains vary by insurer and no tool can promise approval.",
+      "startingPoint": "Start with the one drug or procedure that is delayed most often and the insurer behind most of those delays.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-12 weeks",
+      "successMetrics": [
+        "Days from order to decision",
+        "First-time approval rate"
+      ],
+      "businessFunction": "clinical-care",
+      "industries": [
+        "healthcare-operations"
+      ],
+      "useCases": [
+        "prior-authorisation"
+      ]
+    },
+    {
+      "slug": "stop-losing-money-on-claims",
+      "name": "Stop losing money on claims",
+      "description": "Have software code the routine visits or double-check hospital stays before billing, with coders reviewing the difficult cases and a monthly sample.",
+      "painPoint": "Bills go out late or incomplete, and refused claims are written off because nobody has time to answer them.",
+      "expectedBenefit": "Faster billing and fewer coding refusals, provided every added code is supported by the record.",
+      "startingPoint": "Ask two suppliers to code the same few hundred past charts and compare them with your best coder.",
+      "effortLevel": "HIGH",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 months",
+      "successMetrics": [
+        "Days from visit to bill",
+        "Coding refusal rate",
+        "Audit agreement rate"
+      ],
+      "businessFunction": "clinical-care",
+      "industries": [
+        "healthcare-operations"
+      ],
+      "useCases": [
+        "medical-coding-and-billing"
+      ]
+    }
+  ],
+  "gaps": "No well-evidenced hospital coding or approval tool was found for the Gulf, India, Africa, Latin America or Australia: searches mostly returned insurer-side fraud and claims systems, finance products and supplier blogs. Brazilian WhatsApp booking agents had only supplier figures. No low-cost US coding tool for single-doctor practices had evidence beyond directory listings. Hyro and Infinitus block automated reading, so they were not assessed. PATCHS has a university-led trial of its AI triage under way but no results were found. Doctolib's and R1's own pages were also unreadable."
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "samacare",
+  "name": "SamaCare",
+  "vendor": "SamaCare",
+  "websiteUrl": "https://www.samacare.com",
+  "slice": "healthcare-administration",
+  "categorySlug": "healthcare",
+  "shortDescription": "Submits and tracks insurer approvals for drugs given in clinic, with its core platform free to US practices.",
+  "longDescription": "SamaCare is for specialty practices that give infused or injected medicines billed under a patient's medical benefit, such as retina, oncology, rheumatology, neurology and infusion centres. Staff create requests for any payer in one place instead of visiting each portal; the system picks the form, flags missing documents, submits by the payer's route and checks the status. Guidance draws on the outcomes of two million past requests across its network. SamaCare Plus, announced in November 2025, adds AI that assembles the request, with a person approving before it is sent. Pharmaceutical companies fund much of the service, which is worth knowing when reading its advice. Practice staff must check the clinical facts on every request.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It holds outcomes from two million real drug approval requests and can file and track new ones with payers. An assistant can read a published policy but does not know what that payer has actually accepted.",
+    "assistantInstead": "For a single unusual request, an assistant can help turn the chart into a letter of medical necessity for the doctor to sign."
+  },
+  "bestFor": "Infusion centres and specialty clinics that buy and give expensive drugs and want a low-cost start.",
+  "notFor": "Approvals for surgery, scans or ordinary pharmacy prescriptions, and anyone outside the US.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "pharmaceutical-and-life-sciences"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "United States only: works with US payers and medical benefit drugs."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "The core platform is described as free for practices and infusion centres. No price is shown for SamaCare Plus. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "CoverMyMeds",
+    "Tennr",
+    "Humata Health"
+  ],
+  "useCases": [
+    {
+      "slug": "prior-authorisation",
+      "fitScore": 88,
+      "bestFor": "Approvals for infused and injected specialty drugs.",
+      "limitations": "Limited to medical benefit drugs, and partly funded by drug makers.",
+      "implementationNote": "Move one drug and its main payers first, keeping your old tracking sheet until statuses match for two weeks."
+    }
+  ],
+  "evidence": "Pharmaceutical Executive covered its one-millionth approval in June 2025; it now reports two million and was a 2026 Prix Galien USA finalist. Speed and approval gains are its own figures.",
+  "sources": [
+    "https://www.samacare.com/",
+    "https://www.samacare.com/providers",
+    "https://samacare.com/specialty-landing-page/infusion-center",
+    "https://www.pharmexec.com/view/samacare-million-prior-authorizations-ai-platform",
+    "https://www.healthcaredive.com/press-release/20251119-samacare-launches-samacare-plus-ai-driven-touchless-prior-authorizations-b-1/"
+  ],
+  "checkedAt": "2026-12-20"
+}

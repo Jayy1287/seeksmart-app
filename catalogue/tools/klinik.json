@@ -1,0 +1,64 @@
+{
+  "slug": "klinik",
+  "name": "Klinik",
+  "vendor": "Klinik Healthcare Solutions",
+  "websiteUrl": "https://klinikhealthcaresolutions.com",
+  "slice": "healthcare-administration",
+  "categorySlug": "healthcare",
+  "shortDescription": "Sorts patient requests by urgency and likely problem so a GP team can decide who should see them.",
+  "longDescription": "Klinik gathers every request a surgery receives into one list. Patients describe their problem online, while call handlers use a matching screen for people who phone or walk in. Its algorithm reads the answers, estimates how urgent the case is, lists possible causes and suggests the right place or staff member, such as a nurse, pharmacist or physiotherapist. The practice team makes the decision. It began in Finland and is used by primary care centres in several European countries as well as NHS practices, with versions for urgent care and dental services. Reports show demand by type and time, which helps with rota planning. Clinicians must review urgent cases and check the ranking regularly.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "regulated",
+      "acts-in-systems"
+    ],
+    "why": "Its triage algorithm is a CE-marked medical device that ranks all incoming requests in one shared queue. A general assistant is not cleared to judge urgency and cannot hold a practice's queue or its audit record.",
+    "assistantInstead": "For wording a leaflet that explains online requests to patients, an assistant is enough."
+  },
+  "bestFor": "GP practices and health centres in the UK, Finland and nearby countries that want staff to stay in charge of each decision.",
+  "notFor": "Teams wanting requests booked automatically with no staff review, or providers outside Europe.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "uk-ireland",
+      "europe"
+    ],
+    "note": "Sold to primary care in the UK and Europe, with Finnish and Dutch versions of its site."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; a quote is needed. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Rapid Health Smart Triage",
+    "PATCHS",
+    "Accurx"
+  ],
+  "useCases": [
+    {
+      "slug": "patient-access",
+      "fitScore": 84,
+      "bestFor": "Ranking phone, online and walk-in requests for a clinical team to act on.",
+      "limitations": "Staff still work through the list, and no published study of its accuracy was found.",
+      "implementationNote": "Agree who watches the urgent list hour by hour before opening the online form."
+    }
+  ],
+  "evidence": "Vendor sources only: Klinik reports that York Health Economics Consortium, backed by an NHS innovation network, found one GP network gained capacity worth over £300,000.",
+  "sources": [
+    "https://klinikhealthcaresolutions.com/",
+    "https://klinikhealthcaresolutions.com/solutions/",
+    "https://klinikhealthcaresolutions.com/faq/",
+    "https://klinikhealthcaresolutions.com/case-studies/"
+  ],
+  "checkedAt": "2026-12-20"
+}

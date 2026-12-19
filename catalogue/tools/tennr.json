@@ -1,0 +1,75 @@
+{
+  "slug": "tennr",
+  "name": "Tennr",
+  "vendor": "Tennr",
+  "websiteUrl": "https://www.tennr.com",
+  "slice": "healthcare-administration",
+  "categorySlug": "healthcare",
+  "shortDescription": "Reads faxed referrals, checks them against insurer rules, chases missing records and gets patients ready to book.",
+  "longDescription": "Tennr handles the office work between a doctor's referral and the first treatment. It reads faxes, emails and portal messages, pulls out patient and insurance details, checks whether the notes meet the insurer's written criteria, and asks the referring office for anything missing. It also contacts patients and payers by phone and message, and queues the case for scheduling or approval. Infusion centres, equipment suppliers, home health agencies, specialty pharmacies and physician groups use it. In November 2026 it began a pilot with OpenAI in which agents complete approval requests inside payer portals, so treat full portal submission as new. Intake staff should check low-confidence cases and every medical necessity judgement.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It works on the live fax queue, matches each page to the payer's criteria, writes to the record system and follows up by call or message. An assistant can read one fax but cannot run the queue or chase the missing page.",
+    "assistantInstead": "If you receive a few referrals a day, an assistant under a suitable health data agreement can summarise each one for you to key in."
+  },
+  "bestFor": "US specialty providers that receive hundreds of faxed referrals and lose patients to slow paperwork.",
+  "notFor": "Practices with few referrals, or buyers wanting only payer portal submission.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "United States only: built around US payers, Medicare criteria and fax referrals."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; a quote is needed. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "SamaCare",
+    "Humata Health",
+    "Infinitus"
+  ],
+  "useCases": [
+    {
+      "slug": "prior-authorisation",
+      "fitScore": 85,
+      "bestFor": "Checking documents against payer criteria before an approval request goes in.",
+      "limitations": "Agent submission in payer portals was still a pilot in November 2026.",
+      "implementationNote": "Start with one referral type and one large payer, then compare missing-document rates before and after."
+    },
+    {
+      "slug": "patient-access",
+      "fitScore": 80,
+      "bestFor": "Turning incoming referrals into booked specialist or infusion visits.",
+      "limitations": "Focused on referral intake, not on answering a general practice's phones.",
+      "implementationNote": "Map who owns each step today, because the tool crosses intake, benefits and scheduling teams."
+    },
+    {
+      "slug": "idp-forms-and-records",
+      "fitScore": 74,
+      "bestFor": "Sorting and reading medical faxes at volume.",
+      "limitations": "Only for healthcare documents.",
+      "implementationNote": "Feed it a week of real faxes, including poor scans, during the trial."
+    }
+  ],
+  "evidence": "Vendor case study: TwelveStone, with 32 infusion centres, cut time from referral to approval request by 70%; HLTH independently reported the OpenAI pilot in November 2026.",
+  "sources": [
+    "https://www.tennr.com/",
+    "https://www.tennr.com/product",
+    "https://www.tennr.com/customer-stories/twelvestone",
+    "https://hlth.com/insights/news/tennr-and-openai-partner-to-test-ai-agents-for-prior-authorization-automation"
+  ],
+  "checkedAt": "2026-12-20"
+}

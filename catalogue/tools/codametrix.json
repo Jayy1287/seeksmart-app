@@ -1,0 +1,60 @@
+{
+  "slug": "codametrix",
+  "name": "CodaMetrix",
+  "vendor": "CodaMetrix",
+  "websiteUrl": "https://www.codametrix.com",
+  "slice": "healthcare-administration",
+  "categorySlug": "healthcare",
+  "shortDescription": "Codes and bills hospital encounters across many specialties, passing only the uncertain ones to human coders.",
+  "longDescription": "CodaMetrix is for large US health systems that code thousands of encounters a day. It pulls notes, orders, charges, surgical schedules and registration events from the record system, joins them into one timeline for each patient, and assigns professional and facility codes. Encounters it is sure about go to billing without a person touching them; the rest go to coders, and their decisions feed back into the model. Radiology, pathology, surgery and office visits are the specialties customers described to KLAS. A dashboard shows automation rates and weak documentation. Certified coders and compliance staff must still audit samples and own the claims that are sent.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It reads live record, order and charge feeds for every encounter, releases confident codes straight to billing and learns from coder corrections. An assistant can suggest codes for one pasted note, with no feed, charge check or billing link.",
+    "assistantInstead": "For checking what one code means or why a single claim was coded a certain way, a general assistant plus the official code book is enough."
+  },
+  "bestFor": "Multi-hospital and academic health systems that want one coding engine across radiology, pathology, surgery and clinic visits.",
+  "notFor": "Small practices, and any provider outside the United States.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "United States only: it applies US procedure, diagnosis and payer billing rules."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; a quote is needed. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Fathom (medical coding)",
+    "Nym",
+    "Arintra"
+  ],
+  "useCases": [
+    {
+      "slug": "medical-coding-and-billing",
+      "fitScore": 91,
+      "bestFor": "High-volume professional coding across several specialties in one health system.",
+      "limitations": "KLAS found in 2025 that customers liked the relationship but wanted more consistency.",
+      "implementationNote": "Start with radiology or pathology, run beside your coders, and agree an audit sample before releasing claims untouched."
+    }
+  ],
+  "evidence": "Won the first Best in KLAS award for autonomous coding in February 2026, a ranking based on customer interviews and reported by Healthcare Dive.",
+  "sources": [
+    "https://www.codametrix.com/",
+    "https://www.codametrix.com/our-solution",
+    "https://www.healthcaredive.com/news/Abridge-Microsoft-earn-top-spots-for-revenue-cycle-tech/883665/",
+    "https://klasresearch.com/report/autonomous-coding-2025-a-promising-start-for-an-early-market/3166"
+  ],
+  "checkedAt": "2026-12-20"
+}

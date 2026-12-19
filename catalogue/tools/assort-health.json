@@ -1,0 +1,68 @@
+{
+  "slug": "assort-health",
+  "name": "Assort Health",
+  "vendor": "Assort Health",
+  "websiteUrl": "https://www.assorthealth.com",
+  "slice": "healthcare-administration",
+  "categorySlug": "healthcare",
+  "shortDescription": "Answers patient calls for specialty practices and books the right visit directly in the record system.",
+  "longDescription": "Assort Health gives US specialty groups a phone agent that can handle awkward booking rules: which surgeon treats which joint, which insurance each doctor accepts, how long a visit needs to be. It answers incoming calls day and night, books or moves appointments in the practice's record system, routes urgent or clinical calls to staff, and can ring patients who are due a visit. Other parts cover referrals, intake forms and unpaid balances. Calls are scored against the practice's own rules and reviewed with a manager each week. Orthopaedics, dermatology, eye care and gastroenterology are among its fields. Clinical leads must approve the triage rules and listen to samples of calls.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It answers live phone lines, applies thousands of specialty booking rules and writes the appointment into the record system. An assistant cannot take the practice's calls or hold its schedule.",
+    "assistantInstead": "To write clearer phone scripts or booking rules for your receptionists, an assistant does the job."
+  },
+  "bestFor": "US specialty groups with many doctors, complex booking rules and long hold times.",
+  "notFor": "Single-doctor practices with simple diaries, and any practice outside the US.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Sold to US provider groups and applies US insurance rules."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; a quote is needed. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Hyro",
+    "Notable",
+    "Hello Patient"
+  ],
+  "useCases": [
+    {
+      "slug": "patient-access",
+      "fitScore": 90,
+      "bestFor": "Phone booking for multi-doctor specialty groups.",
+      "limitations": "KLAS calls its findings early data from a small sample; no independent study of booking errors was found.",
+      "implementationNote": "Write down every unwritten booking rule first, then launch after hours before moving to daytime calls."
+    },
+    {
+      "slug": "phone-answering",
+      "fitScore": 82,
+      "bestFor": "Round-the-clock patient calls with handover to staff.",
+      "limitations": "Healthcare only, and priced by quote.",
+      "implementationNote": "Agree which words or symptoms must always transfer to a person."
+    }
+  ],
+  "evidence": "KLAS published a customer review in 2026; Assort's summary of it gives 94.5 out of 100, and says every organisation interviewed uses it for incoming booking.",
+  "sources": [
+    "https://www.assorthealth.com/",
+    "https://www.assorthealth.com/platform",
+    "https://www.assorthealth.com/klas",
+    "https://klasresearch.com/report/assort-health-2026-improving-patient-access-with-customizable-ai-driven-automation/3985"
+  ],
+  "checkedAt": "2026-12-20"
+}

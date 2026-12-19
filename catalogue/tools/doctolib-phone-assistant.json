@@ -1,0 +1,71 @@
+{
+  "slug": "doctolib-phone-assistant",
+  "name": "Doctolib Phone Assistant",
+  "vendor": "Doctolib",
+  "websiteUrl": "https://www.doctolib.fr",
+  "slice": "healthcare-administration",
+  "categorySlug": "healthcare",
+  "shortDescription": "Answers calls to French and German practices, books into the Doctolib diary and logs prescription requests.",
+  "longDescription": "Doctolib's phone assistant picks up when a practice cannot, or all day if preferred. It speaks with the caller, finds the patient by name, date of birth and phone number, and puts the appointment in the Doctolib diary. Requests for repeat prescriptions, certificates or a doctor's opinion are written up as structured messages for the team, and emergencies are passed to a person. It is based on Aaron.ai, the Berlin company Doctolib bought in 2024, whose service was already used by thousands of German practices. In France it began with general practitioners and dentists. The practice decides when it answers, and staff must check the message list and the emergency route every day.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It answers the practice's phone line and books straight into the diary patients already use online. An assistant cannot pick up calls or change the diary.",
+    "assistantInstead": "To draft an answerphone message or a page telling patients how to book, an assistant is enough."
+  },
+  "bestFor": "Small French and German practices already using the Doctolib diary that miss calls during consultations.",
+  "notFor": "Practices on another booking system, or with many callers who are not yet registered patients.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "dental-and-veterinary"
+  ],
+  "regions": {
+    "availability": [
+      "europe"
+    ],
+    "note": "Offered to practices in France and Germany, tied to the Doctolib platform."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Reported by En-Contact in October 2025 at €99 a month including VAT for doctors and €49 for osteopaths and podiatrists in France, described by Doctolib as not final. The German price was not found. Checked 20 December 2026.",
+  "integrations": [
+    "Doctolib"
+  ],
+  "alternatives": [
+    "Vocca",
+    "321 MED",
+    "fonio.ai"
+  ],
+  "useCases": [
+    {
+      "slug": "patient-access",
+      "fitScore": 85,
+      "bestFor": "Catching missed booking calls at small practices.",
+      "limitations": "Trade press reported in 2025 that it only handled known patients and left harder calls to staff.",
+      "implementationNote": "Check which visit types it may book, then call the line yourself with ten typical requests."
+    },
+    {
+      "slug": "phone-answering",
+      "fitScore": 78,
+      "bestFor": "Practice calls outside opening hours.",
+      "limitations": "Not useful without the Doctolib diary.",
+      "implementationNote": "Begin with overflow calls only and keep a person on the emergency route."
+    }
+  ],
+  "evidence": "Doctolib's site could not be read; Clubic (December 2025) and En-Contact described its functions, pilots and limits, and Tech.eu reported over 3,500 German users of Aaron.ai at purchase.",
+  "sources": [
+    "https://www.clubic.com/actualite-589885-fini-les-appels-sans-reponse-chez-le-medecin-grace-a-l-assistant-intelligent-de-doctolib.html",
+    "https://en-contact.com/in-france-doctolib-launches-its-ai-telephone-assistant-priced-at-euro99-per-month-including-vat",
+    "https://tech.eu/2024/05/22/doctolib-acquires-aaronai/"
+  ],
+  "checkedAt": "2026-12-20"
+}

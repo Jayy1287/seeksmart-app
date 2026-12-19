@@ -1,0 +1,8 @@
+{
+  "slug": "cohere-health",
+  "name": "Cohere Health",
+  "websiteUrl": "https://www.coherehealth.com",
+  "slice": "healthcare-administration",
+  "reason": "Strong product, wrong buyer for this slice: it is sold to health insurers to review approval requests, payments and appeals. Clinics meet it only as a portal their insurer requires, so they cannot choose it to prepare or chase their own requests.",
+  "checkedAt": "2026-12-20"
+}
