@@ -1,0 +1,61 @@
+{
+  "slug": "antithesis",
+  "name": "Antithesis",
+  "vendor": "Antithesis Operations LLC",
+  "websiteUrl": "https://antithesis.com",
+  "slice": "testing-and-operations",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Runs a whole software system in a simulator, injects faults, and reproduces exactly any serious bug it finds.",
+  "longDescription": "Antithesis looks for the failures that ordinary tests miss in databases, payment systems, blockchains and other software where errors are costly. Engineers package their system in containers and state rules that must always hold, such as no data being lost. The platform then runs thousands of scenarios inside its own hypervisor, with network faults, clock shifts, crashes and odd inputs, steering towards unexplored behaviour. Every bug arrives with an exact replay, so an engineer can step back through the moments before it. It can run as part of the build process or be called by a coding agent. It is used by infrastructure and trading teams with specialist developers.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "Its custom hypervisor controls time, scheduling, network and storage, so it can explore thousands of failure sequences and replay any bug exactly. An assistant reading code cannot run the system that way.",
+    "assistantInstead": "For an ordinary website or business app, ask a coding assistant for unit and property-based tests; simulation would be excessive."
+  },
+  "bestFor": "Teams building databases, ledgers, distributed services or trading systems where a rare bug is very expensive.",
+  "notFor": "Small web apps, interface testing, and teams without engineers who can define what must never go wrong.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "banking-and-payments"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 2999,
+  "pricingNote": "Teams plan $2,999 a month, cancel any time, with 2,400 compute hours and $2.50 for each extra hour; 25% off the first month. Enterprise by quote. Separate open-source testing libraries are free. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Jepsen",
+    "Chaos Mesh",
+    "QA Wolf"
+  ],
+  "useCases": [
+    {
+      "slug": "test-automation",
+      "fitScore": 86,
+      "bestFor": "Finding rare timing, crash and data-loss bugs in critical back-end systems.",
+      "limitations": "High entry price, and engineers must package the system and write the rules it should obey.",
+      "implementationNote": "Begin with one service and three rules, and confirm it can find a bug you already know about."
+    }
+  ],
+  "evidence": "The etcd maintainers, whose database underpins Kubernetes, reported that it found a critical bug present in all their stable releases that their existing tests had missed.",
+  "sources": [
+    "https://antithesis.com/",
+    "https://antithesis.com/pricing/",
+    "https://etcd.io/blog/2025/autonomus_testing_with_antithesis/"
+  ],
+  "checkedAt": "2026-12-20"
+}

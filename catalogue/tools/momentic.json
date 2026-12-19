@@ -1,0 +1,63 @@
+{
+  "slug": "momentic",
+  "name": "Momentic",
+  "vendor": "Momentic",
+  "websiteUrl": "https://momentic.ai",
+  "slice": "testing-and-operations",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Runs plain-English tests of web, iPhone, Android and Mac apps on every change and repairs broken tests.",
+  "longDescription": "Momentic checks that an app still works from the user's side. A tester writes steps in ordinary English, such as signing in and paying, and Momentic carries them out in hosted browsers, phone emulators or physical phones. When the screen layout changes it tries to adapt the test, and it sorts each failure into a real bug, an unreliable test or an environment fault. A newer agent called Mo explores an app or a pull request without written tests and files bugs with steps to repeat them. Product and engineering teams use it to avoid long manual checking before each release.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It supplies hosted browsers, emulators and real phones, keeps the test history and reruns the full set on each change. A coding assistant can write a test script but leaves you to host, run and maintain it.",
+    "assistantInstead": "For a small web app, ask Claude Code or Codex to write Playwright tests and run them in your existing build system."
+  },
+  "bestFor": "Product teams releasing often on web and mobile who lack the people to keep test scripts working.",
+  "notFor": "Back-end services without a user interface, or teams content with a stable set of Playwright tests.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "technology-and-cybersecurity",
+    "finance-and-accounting"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 500,
+  "pricingNote": "Free plan includes 50 US dollars of usage a month; Scale is 500 dollars a month with 500 dollars of usage. Steps cost 0.0125 dollars each, with device minutes on top. Checked 20 December 2026.",
+  "integrations": [
+    "GitHub Actions"
+  ],
+  "alternatives": [
+    "Playwright with a coding agent"
+  ],
+  "useCases": [
+    {
+      "slug": "test-automation",
+      "fitScore": 87,
+      "bestFor": "End-to-end checks of web and mobile user journeys, maintained as screens change.",
+      "limitations": "Usage charges add up on large suites, and people must still decide what matters.",
+      "implementationNote": "Write the five journeys that would hurt most if broken, then run them on every pull request."
+    }
+  ],
+  "evidence": "TechCrunch reported its 15 million dollar Series A in November 2025; named customers on its site include Notion, Quora, Retool and GPTZero.",
+  "sources": [
+    "https://momentic.ai/",
+    "https://momentic.ai/pricing",
+    "https://momentic.ai/customers",
+    "https://techcrunch.com/2025/11/24/momentic-raises-15m-to-automate-software-testing"
+  ],
+  "checkedAt": "2026-12-20"
+}

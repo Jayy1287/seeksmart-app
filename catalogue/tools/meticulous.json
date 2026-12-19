@@ -1,0 +1,66 @@
+{
+  "slug": "meticulous",
+  "name": "Meticulous",
+  "vendor": "Meticulous",
+  "websiteUrl": "https://www.meticulous.ai",
+  "slice": "testing-and-operations",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Records how people use a web app in development, then replays it on every code change to show what altered.",
+  "longDescription": "Meticulous tests the front end of web apps without anyone writing tests. A script tag records clicks, keystrokes and network traffic in local, staging and preview environments. For each pull request it picks the recorded sessions that touch the changed code and replays them on the old and new versions, answering network calls from the recording. Developers get a comment showing which screens or behaviours differ, and approve the intended changes. As the app evolves it adds sessions that reach new code and drops stale ones. It suits product engineering teams with large, busy interfaces; it does not check that the server side works.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It runs recorded sessions through a deterministic browser engine built at Chromium level and tracks which code branches each one reaches, so differences come from the code change rather than random timing.",
+    "assistantInstead": "If your interface is small or changes rarely, ask a coding assistant to write a few screenshot tests in Playwright."
+  },
+  "bestFor": "Front-end teams making many pull requests a day on a complex web application.",
+  "notFor": "Back-end services, native mobile apps, and teams that want proof the whole system works together.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price: the site offers a demo and its pricing address returns no page. Expect a quote. Checked 20 December 2026.",
+  "integrations": [
+    "GitHub",
+    "Vercel",
+    "Netlify"
+  ],
+  "alternatives": [
+    "QA Wolf",
+    "Momentic",
+    "mabl"
+  ],
+  "useCases": [
+    {
+      "slug": "test-automation",
+      "fitScore": 85,
+      "bestFor": "Catching unintended interface changes without writing or maintaining tests.",
+      "limitations": "Server responses are replayed from recordings, so back-end and integration faults are missed.",
+      "implementationNote": "Keep a short set of true end-to-end tests for payment and sign-in alongside it, and mask personal data in recordings."
+    }
+  ],
+  "evidence": "Named engineering leaders at Notion, Dropbox and Engine endorse it on the vendor's site, and a rival's documentation review in September 2026 confirms how its replay method works.",
+  "sources": [
+    "https://www.meticulous.ai/",
+    "https://www.meticulous.ai/case-studies",
+    "https://app.meticulous.ai/docs/concepts/network-recording-and-patching",
+    "https://21st.dev/blog/meticulous-vs-design-bug-bot"
+  ],
+  "checkedAt": "2026-12-20"
+}

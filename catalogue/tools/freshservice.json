@@ -1,0 +1,78 @@
+{
+  "slug": "freshservice",
+  "name": "Freshservice",
+  "vendor": "Freshworks",
+  "websiteUrl": "https://www.freshworks.com/freshservice/",
+  "slice": "testing-and-operations",
+  "categorySlug": "automation",
+  "shortDescription": "IT help desk with tickets, equipment records and AI agents that answer staff and complete routine requests.",
+  "longDescription": "Freshservice is a full service desk for IT teams in mid-sized organisations. Staff raise requests by email, portal, phone, Microsoft Teams or Slack, and the team tracks tickets, equipment, changes and approvals in one place. Freddy, its AI layer, comes in parts: a copilot that helps technicians summarise and reply, insights that spot ticket trends, and agents that answer staff and carry out jobs such as password resets or access requests. Administrators start from ready-made IT and HR agents and workflows. Universities, public bodies, manufacturers and logistics companies use it, often as a replacement for an older and heavier system.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It holds the tickets, equipment records, approvals and service targets that its agents act on, around the clock. An assistant has no record of who owns which laptop or who approved access.",
+    "assistantInstead": "If you have under fifty staff, a shared inbox plus an assistant to draft replies and how-to guides is usually enough."
+  },
+  "bestFor": "IT teams of roughly 3 to 100 people replacing email or an ageing help desk, with published prices.",
+  "notFor": "Firms wanting the AI agent on the cheapest plan, or very large IT estates with heavily customised processes.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training",
+    "public-sector",
+    "manufacturing-and-logistics",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 19,
+  "pricingNote": "Starts at $19 per agent a month, then $49 and $99, all billed annually; no month-to-month price was shown. Freddy Copilot adds $29 per agent. The older AI agent comes with Enterprise, by quote. Checked 20 December 2026.",
+  "integrations": [
+    "Microsoft Teams",
+    "Slack",
+    "SharePoint",
+    "Google Drive"
+  ],
+  "alternatives": [
+    "Jira Service Management",
+    "Serval",
+    "Atera",
+    "ServiceNow"
+  ],
+  "useCases": [
+    {
+      "slug": "it-service-management",
+      "fitScore": 87,
+      "bestFor": "A complete help desk that a small IT team can run without consultants.",
+      "limitations": "The most useful AI is an extra charge or sits in the top plan, so the entry price misleads.",
+      "implementationNote": "Move tickets and equipment records first, clean up help articles, then let the agent handle two request types."
+    },
+    {
+      "slug": "employee-support",
+      "fitScore": 73,
+      "bestFor": "Giving HR and facilities the same request portal.",
+      "limitations": "HR features are lighter than a dedicated HR case system.",
+      "implementationNote": "Use separate workspaces so that HR cases stay private from IT staff."
+    }
+  ],
+  "evidence": "Vendor sources only: named case studies say the University of Aberdeen cut resolution time by 81% and England's Office for Students logs 30% of its tickets through the AI agent.",
+  "sources": [
+    "https://www.freshworks.com/freshservice/",
+    "https://www.freshworks.com/freshservice/pricing/",
+    "https://www.freshworks.com/freshservice/ai-agent-studio/",
+    "https://www.freshworks.com/customers/stories/university-of-aberdeen/",
+    "https://www.freshworks.com/customers/stories/the-office-for-students/"
+  ],
+  "checkedAt": "2026-12-20"
+}

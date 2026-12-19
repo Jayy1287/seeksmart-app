@@ -1,0 +1,73 @@
+{
+  "slug": "datadog-bits-investigation",
+  "name": "Datadog Bits Investigation",
+  "vendor": "Datadog",
+  "websiteUrl": "https://www.datadoghq.com/product/ai/bits-investigation/",
+  "slice": "testing-and-operations",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Investigates Datadog alerts as they fire and explains the probable cause, with code fixes suggested for approval.",
+  "longDescription": "Bits Investigation, previously called Bits AI SRE, is an agent inside the Datadog monitoring service. When an alert in a chosen scope fires, it forms several explanations, checks each against metrics, logs, traces and recent code changes, and reports the probable cause with its reasoning. Engineers can also start it from an error, a failed website check or a chat message. It can query Splunk, Grafana, Dynatrace, Elastic, New Relic and Sentry, search ServiceNow records, and suggest a code change for someone to review. On-call teams that already send most of their monitoring data to Datadog are the natural users.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It sits on the live monitoring data your company already holds in Datadog and starts work the moment an alert fires, day or night. An assistant sees only the fragments someone pastes in.",
+    "assistantInstead": "If incidents are rare, export the relevant logs and ask Claude or ChatGPT to look for the change that preceded the fault."
+  },
+  "bestFor": "Engineering teams that already use Datadog for most of their logs, metrics and traces.",
+  "notFor": "Companies not using Datadog, or those on its US government sites, where this feature is not supported.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Uses Datadog AI credits: from $500 a month for 500 credits billed annually, or $1.30 a credit on demand, at about 2.5 credits for each automatic investigation. Datadog monitoring is charged separately. Checked 20 December 2026.",
+  "integrations": [
+    "GitHub",
+    "GitLab",
+    "ServiceNow",
+    "Splunk",
+    "Grafana",
+    "Dynatrace",
+    "New Relic",
+    "Elastic"
+  ],
+  "alternatives": [
+    "Resolve AI",
+    "incident.io",
+    "Sentry Seer",
+    "Dynatrace"
+  ],
+  "useCases": [
+    {
+      "slug": "incident-response",
+      "fitScore": 87,
+      "bestFor": "Explaining alerts quickly when the evidence is already in Datadog.",
+      "limitations": "Value falls sharply if services are poorly tagged or monitored elsewhere, and credits add to an already usage-based bill.",
+      "implementationNote": "Tidy monitors and service tags first, then switch on automatic investigation for one team and cap its credits."
+    }
+  ],
+  "evidence": "Vendor sources only: an engineer at iFood, the Brazilian delivery company, is quoted as cutting repair time by 70%, and Datadog cites a Leader place in Forrester's Q4 2026 AIOps review.",
+  "sources": [
+    "https://www.datadoghq.com/product/ai/bits-investigation/",
+    "https://docs.datadoghq.com/bits_ai/bits_investigation/configure.md",
+    "https://www.datadoghq.com/pricing/?product=bits-investigation"
+  ],
+  "checkedAt": "2026-12-20"
+}

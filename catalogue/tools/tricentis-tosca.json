@@ -1,0 +1,65 @@
+{
+  "slug": "tricentis-tosca",
+  "name": "Tricentis Tosca",
+  "vendor": "Tricentis",
+  "websiteUrl": "https://www.tricentis.com/products/automate-continuous-testing-tosca",
+  "slice": "testing-and-operations",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Tests long business processes across SAP, Oracle, Salesforce and web apps without code, for large organisations.",
+  "longDescription": "Tricentis Tosca checks that business software still works after upgrades, for example that an order entered on a website reaches SAP and produces the right invoice. Testers build reusable models of each screen or interface instead of scripts, so one change updates every test that uses it. An agent can draft complete tests from a plain description and merge them with those already held, and runs can be spread in parallel across cloud machines. Analysts without coding skills can contribute. It is mostly bought by large companies with regular SAP or Oracle updates, formal release approval and a dedicated testing team or outside consultancy.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It operates more than 200 enterprise technologies, including SAP and Oracle screens, and keeps a shared library of test models and results. An assistant can write a test plan but cannot run it through those systems.",
+    "assistantInstead": "If you only need test cases or a checklist for a small SAP change, an assistant can draft them for people to run by hand."
+  },
+  "bestFor": "Large companies testing SAP, Oracle or Salesforce processes that cross several systems.",
+  "notFor": "Start-ups and single web apps, where the set-up effort and cost are out of proportion.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "banking-and-payments",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price found; the vendor's pricing address returns no page. A trial is offered and a quote is needed. Agent features may depend on cloud deployment. Checked 20 December 2026.",
+  "integrations": [
+    "SAP",
+    "Oracle",
+    "Salesforce"
+  ],
+  "alternatives": [
+    "UiPath Test Suite",
+    "ACCELQ",
+    "Keysight Eggplant",
+    "mabl"
+  ],
+  "useCases": [
+    {
+      "slug": "test-automation",
+      "fitScore": 85,
+      "bestFor": "Regression testing of packaged business software at each upgrade.",
+      "limitations": "Needs trained staff, a long set-up and an enterprise budget.",
+      "implementationNote": "Rank processes by the cost of failure and automate the top twenty before a planned SAP release."
+    }
+  ],
+  "evidence": "Tricentis reports that Forrester scored it a Leader among 15 autonomous testing platforms in December 2025; Forrester's own blog confirms the size of the evaluation.",
+  "sources": [
+    "https://www.tricentis.com/products/automate-continuous-testing-tosca",
+    "https://www.tricentis.com/news/tricentis-leader-in-autonomous-testing-platforms-report-independent-research-firm",
+    "https://www.forrester.com/blogs/the-autonomous-testing-platform-wave-q4-2025-is-out/"
+  ],
+  "checkedAt": "2026-12-20"
+}

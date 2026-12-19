@@ -1,0 +1,74 @@
+{
+  "slug": "sentry-seer",
+  "name": "Sentry Seer",
+  "vendor": "Sentry",
+  "websiteUrl": "https://sentry.io/product/seer/",
+  "slice": "testing-and-operations",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Finds why an app crashed using its recorded errors and traces, then drafts the code change for a developer to review.",
+  "longDescription": "Seer is the debugging agent inside Sentry, a service that records crashes and slow requests from live websites, apps and servers. As new errors arrive, its Autofix feature scans them, works out a root cause from the stack trace, logs, related requests and source code, and can open a pull request on GitHub or GitLab. It can also pass its analysis to another coding agent. Developers can ask questions in Sentry or Slack, for example why checkout slowed after a release. It suits small product teams that need help with everyday bugs more than companies managing large outages.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It reasons over errors, traces and logs captured from real users' sessions at the moment of failure. A coding assistant alone sees the source code but not what actually happened in production.",
+    "assistantInstead": "If you can reproduce the bug on your own machine, paste the error into Claude Code or Codex and fix it there."
+  },
+  "bestFor": "Small and mid-sized software teams that want bugs explained without building a monitoring set-up.",
+  "notFor": "Infrastructure and network outages, on-call scheduling, and code kept on self-hosted GitHub or GitLab.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 29,
+  "pricingNote": "Needs a paid Sentry plan: Team is $29 a month, or $26 on annual billing, with $5 of Seer credit included each month; further use is bought as credit. The free Sentry plan excludes Seer. Checked 20 December 2026.",
+  "integrations": [
+    "GitHub",
+    "GitLab",
+    "Slack"
+  ],
+  "alternatives": [
+    "Datadog Bits Investigation",
+    "Resolve AI",
+    "Rollbar"
+  ],
+  "useCases": [
+    {
+      "slug": "incident-response",
+      "fitScore": 80,
+      "bestFor": "Application errors and slow pages in products run by a small team.",
+      "limitations": "Covers faults in your own code, not servers, networks or coordination of a major outage.",
+      "implementationNote": "Add release tracking and source maps first, then allow draft fixes on one repository and review every change."
+    },
+    {
+      "slug": "software-engineering-agents",
+      "fitScore": 70,
+      "bestFor": "Turning a production error into a draft pull request.",
+      "limitations": "Only handles work that begins with a recorded error.",
+      "implementationNote": "Require a test that reproduces the fault before merging its fix."
+    }
+  ],
+  "evidence": "Named managers at Curai Health and Honra report fixes in minutes rather than a day on the vendor's site, and APMdigest covered its expansion into code review in January 2026.",
+  "sources": [
+    "https://sentry.io/product/seer/",
+    "https://sentry.io/pricing.md",
+    "https://docs.sentry.io/product/ai-in-sentry/seer.md",
+    "https://www.apmdigest.com/sentry-adds-local-development-and-code-review-debugging-seer"
+  ],
+  "checkedAt": "2026-12-20"
+}

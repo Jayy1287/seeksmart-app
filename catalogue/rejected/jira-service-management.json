@@ -1,0 +1,8 @@
+{
+  "slug": "jira-service-management",
+  "name": "Jira Service Management",
+  "websiteUrl": "https://www.atlassian.com/software/jira/service-management",
+  "slice": "testing-and-operations",
+  "reason": "A good ticket system with a free plan for three agents, but the AI is an addition: the virtual agent needs Premium at $55.28 per agent a month, and published results are few and from the vendor.",
+  "checkedAt": "2026-12-20"
+}

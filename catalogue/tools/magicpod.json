@@ -1,0 +1,64 @@
+{
+  "slug": "magicpod",
+  "name": "MagicPod",
+  "vendor": "MagicPod Inc.",
+  "websiteUrl": "https://magicpod.com/en/",
+  "slice": "testing-and-operations",
+  "categorySlug": "developer-tools",
+  "shortDescription": "No-code tests for mobile apps and websites, from Tokyo, with AI that drafts steps and repairs them when screens change.",
+  "longDescription": "MagicPod lets testers build checks for iOS, Android, Flutter and web apps without writing code. The user opens the app on a hosted device, picks elements on the screen and assembles steps from more than 160 commands, or lets its Autopilot feature draft the sequence. Scheduled or build-triggered runs then repeat the checks on several devices and browsers, compare screenshots and report failures. When a button moves or its wording changes, the self-healing feature updates the step. It is run from Japan with an English version, and suits test teams whose members are not programmers, including those working in Japanese.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It supplies hosted phones and browsers, a visual test editor and scheduled runs with no cap on cloud test executions. An assistant can suggest test steps but has no devices to run them on every night.",
+    "assistantInstead": "If someone on the team writes code, an assistant can produce Appium or Playwright scripts without a monthly fee."
+  },
+  "bestFor": "Test teams without programmers that need regular checks on phone apps, especially in Japan.",
+  "notFor": "Developers who want tests as code in their own repository, or teams needing deep API or load testing.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 400,
+  "pricingNote": "Standard plan $400 a month on a monthly contract or $320 on an annual one, before tax, bought separately for mobile and for browser. Extra projects, devices and test cases cost $80 a month each. Two-week free trial. Checked 20 December 2026.",
+  "integrations": [
+    "CircleCI",
+    "Jenkins",
+    "BrowserStack",
+    "Sauce Labs",
+    "GitHub Actions"
+  ],
+  "alternatives": [
+    "mabl",
+    "QA Wolf",
+    "Momentic"
+  ],
+  "useCases": [
+    {
+      "slug": "test-automation",
+      "fitScore": 81,
+      "bestFor": "Non-programmers testing mobile apps with a fixed monthly price.",
+      "limitations": "The standard plan caps test cases and projects, and tests stay in its own format.",
+      "implementationNote": "Share steps that repeat, such as signing in, so that one change updates every test."
+    }
+  ],
+  "evidence": "TechCrunch reported that the messaging company LINE was among more than 500 customers when MagicPod launched internationally in 2023.",
+  "sources": [
+    "https://magicpod.com/en/",
+    "https://magicpod.com/en/pricing/",
+    "https://techcrunch.com/2023/10/30/japans-magicpod-takes-its-no-code-testing-platform-global/"
+  ],
+  "checkedAt": "2026-12-20"
+}

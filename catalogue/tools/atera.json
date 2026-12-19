@@ -1,0 +1,64 @@
+{
+  "slug": "atera",
+  "name": "Atera",
+  "vendor": "Atera Networks",
+  "websiteUrl": "https://www.atera.com",
+  "slice": "testing-and-operations",
+  "categorySlug": "automation",
+  "shortDescription": "Remote computer management for small IT teams and IT providers, with an AI agent, Robin, that fixes staff devices.",
+  "longDescription": "Atera lets a small IT team or outsourced IT provider look after many computers from one screen. It watches device health, installs updates, gives remote access and tracks support tickets, charging by technician and not by computer. The included copilot checks a device, summarises tickets, suggests steps and writes scripts. Robin, sold separately, talks to the employee directly and can reset passwords, install software or repair a faulty laptop without a technician, passing on harder cases with a diagnosis. Typical users are managed service providers and internal IT departments that have more machines than they can visit.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It has an installed agent on every managed computer, so it can read live device health and run a repair remotely. An assistant can only tell the user what to click.",
+    "assistantInstead": "For one or two misbehaving home or office computers, describe the fault to ChatGPT and follow its steps."
+  },
+  "bestFor": "One to ten technicians looking after hundreds of computers, including IT providers with many clients.",
+  "notFor": "Organisations wanting only a ticket system, or those that need to test Robin cheaply before committing.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "professional-services",
+    "education-and-training",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 129,
+  "pricingNote": "Two independent 2026 guides give $129 per technician a month on annual billing for the provider plan, but differ on the month-to-month rate ($139 or $159). In-house IT plans start higher. Robin needs a quote. Atera's site blocked automated reading. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "NinjaOne",
+    "SuperOps",
+    "Freshservice",
+    "Nexthink"
+  ],
+  "useCases": [
+    {
+      "slug": "it-service-management",
+      "fitScore": 83,
+      "bestFor": "Fixing staff computers remotely with very few technicians.",
+      "limitations": "Robin has no public price or free trial, and add-ons for backup and security are charged per device.",
+      "implementationNote": "Trial the core product on fifty machines, then ask for the 90-day resolution guarantee in writing before adding Robin."
+    }
+  ],
+  "evidence": "IT Brief Australia reported in May 2026 that Atera waives Robin's fees if it does not resolve 50% of first-line and complex second-line tickets within 90 days.",
+  "sources": [
+    "https://www.channelinsider.com/channel-business/helpdesk-itsm-and-other-tools/atera-ninjaone-msp-rmm-comparison/",
+    "https://itbrief.com.au/story/atera-offers-fee-free-robin-if-ai-misses-support-target",
+    "https://www.eesel.ai/blog/atera-pricing",
+    "https://tei.forrester.com/go/atera/robin/"
+  ],
+  "checkedAt": "2026-12-20"
+}

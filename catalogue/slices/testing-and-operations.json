@@ -1,0 +1,201 @@
+{
+  "slice": "testing-and-operations",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most with three repetitive jobs: checking that software still works after a change, finding which change or fault caused an outage, and completing routine staff IT requests. Results depend on good inputs, such as a clear list of what must work, proper monitoring and tidy access rules. It does not replace a person deciding whether to release, approving a risky repair, or granting sensitive access.",
+  "useCases": [
+    {
+      "slug": "test-automation",
+      "outcome": "The customer journeys that matter are checked after every change, and people hear about a break before customers do.",
+      "painPoints": [
+        "Updates break sign-in, checkout or forms that used to work",
+        "Checking by hand takes days and delays every release",
+        "Automated tests fail whenever a button moves, so people ignore them"
+      ],
+      "requiredInputs": [
+        "A list of the ten journeys that must always work",
+        "A test copy of the website or app with safe sample accounts",
+        "Someone who can say whether a failure matters"
+      ],
+      "successMetrics": [
+        "Faults found by customers each month",
+        "Hours of manual checking for each release",
+        "Share of failed tests that were false alarms"
+      ],
+      "implementationSteps": [
+        "Rank journeys by what a failure would cost",
+        "Automate the top five and run them on every change for a month",
+        "Fix or remove any test that raises false alarms",
+        "Add phones, other browsers and rarer journeys"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "2-4 weeks",
+      "asks": [
+        "Every time we update the app something else breaks",
+        "Customers keep telling us the checkout doesn't work before we notice",
+        "I spend two days clicking through the whole website before each launch",
+        "How do I check our booking app works on all the different phones?",
+        "We have no testers and my developer says it's fine, then it isn't",
+        "Is there something that tries out our website every night and tells me if it's broken?",
+        "We're upgrading SAP and I'm scared the invoices will go wrong",
+        "Our developer used AI to write the code and nobody has checked it properly"
+      ]
+    },
+    {
+      "slug": "incident-response",
+      "outcome": "When a service fails, the right person is told at once and starts with a likely cause backed by evidence.",
+      "painPoints": [
+        "The same three people are woken for every fault",
+        "Hours pass while teams compare logs from different tools",
+        "Hundreds of alerts hide the one that matters"
+      ],
+      "requiredInputs": [
+        "Monitoring, logs and a record of recent changes",
+        "An agreed on-call list with contact details",
+        "Read access for the tool, and rules on what it may change"
+      ],
+      "successMetrics": [
+        "Minutes from first alert to confirmed cause",
+        "Number of people pulled into each outage",
+        "Share of suggested causes later proved right"
+      ],
+      "implementationSteps": [
+        "Agree who is called and what counts as serious",
+        "Connect monitoring and change history with read-only access",
+        "Score the tool on twenty past outages whose cause is known",
+        "Allow low-risk repairs only after people have approved the same step many times"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "4-8 weeks",
+      "asks": [
+        "Our website keeps going down and nobody knows why",
+        "I get woken up at 3am and don't know where to start looking",
+        "My phone goes mad with alerts and most of them are nothing",
+        "The site was slow all weekend and we only found out on Monday",
+        "When the system crashes everyone blames everyone else",
+        "How can we find out what changed just before it all stopped working?",
+        "Customers see error messages but it works fine on my computer",
+        "Who do we call when the app breaks at night?"
+      ]
+    },
+    {
+      "slug": "it-service-management",
+      "outcome": "Staff get routine access, password and laptop problems fixed in minutes, and technicians keep time for harder work.",
+      "painPoints": [
+        "New starters wait days for accounts and equipment",
+        "The same password and access questions arrive all day",
+        "Nobody is sure who approved access or who has which laptop"
+      ],
+      "requiredInputs": [
+        "A few months of past requests",
+        "A list of systems with an owner and an approver for each",
+        "Up-to-date help articles and equipment records"
+      ],
+      "successMetrics": [
+        "Share of requests completed without a technician",
+        "Median time to fix the five commonest requests",
+        "Requests reopened because the fix failed"
+      ],
+      "implementationSteps": [
+        "Count the twenty commonest requests",
+        "Write down the approval rule for each one",
+        "Let the agent handle two low-risk requests with one department",
+        "Check its actions weekly, then widen the list"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-8 weeks",
+      "asks": [
+        "I'm the only IT person and I reset passwords all day",
+        "New staff turn up and have no laptop or login",
+        "My work computer is so slow and IT takes a week to reply",
+        "We lose track of who has which laptop",
+        "How do I stop people messaging me directly for every little computer problem?",
+        "Someone left last month and still has access to everything",
+        "We look after computers for twenty small businesses and can't keep up",
+        "Teachers keep asking how to connect the printer"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "catch-broken-updates-before-customers-do",
+      "name": "Catch broken updates before customers do",
+      "description": "Have the journeys that earn money checked automatically every time your website or app changes.",
+      "painPoint": "Faults in sign-in, booking or payment are found by customers because manual checks are slow and skipped when time is short.",
+      "expectedBenefit": "Fewer lost sales and emergency fixes, and shorter gaps between releases.",
+      "startingPoint": "Write down ten things a customer must be able to do, then automate the first three.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Faults reported by customers each month",
+        "Manual checking hours for each release"
+      ],
+      "businessFunction": "product-and-engineering",
+      "industries": [
+        "saas-teams",
+        "ecommerce",
+        "technology-and-cybersecurity",
+        "banking-and-payments"
+      ],
+      "useCases": [
+        "test-automation"
+      ]
+    },
+    {
+      "slug": "find-the-cause-of-outages-faster",
+      "name": "Find the cause of outages faster",
+      "description": "Let an agent gather evidence as soon as an alert fires, so the person called starts with a short list of likely causes.",
+      "painPoint": "Several engineers spend hours comparing logs, releases and messages while customers wait.",
+      "expectedBenefit": "Shorter outages and fewer people woken, with a written record for prevention.",
+      "startingPoint": "Pick twenty past outages with known causes and test whether the tool would have found them.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "4-8 weeks",
+      "successMetrics": [
+        "Minutes to confirmed cause",
+        "People involved in each outage",
+        "Share of suggested causes proved right"
+      ],
+      "businessFunction": "product-and-engineering",
+      "industries": [
+        "technology-and-cybersecurity",
+        "saas-teams",
+        "banking-and-payments",
+        "ecommerce"
+      ],
+      "useCases": [
+        "incident-response"
+      ]
+    },
+    {
+      "slug": "clear-routine-it-requests",
+      "name": "Clear routine IT requests without a queue",
+      "description": "Complete common access, password and device requests automatically under rules your IT lead has approved.",
+      "painPoint": "A small IT team spends its day on repeat requests while new starters and larger projects wait.",
+      "expectedBenefit": "Staff are unblocked sooner and every access decision leaves a record.",
+      "startingPoint": "Count last quarter's requests by type and choose two that are frequent and low risk.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-8 weeks",
+      "successMetrics": [
+        "Requests completed without a technician",
+        "Median wait for access"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "professional-services",
+        "education-and-training",
+        "public-sector",
+        "technology-and-cybersecurity"
+      ],
+      "useCases": [
+        "it-service-management",
+        "employee-support"
+      ]
+    }
+  ],
+  "gaps": "Independent measurement is scarce: nearly all accuracy and resolution rates come from vendors or studies they paid for, and published research benchmarks report far lower success on realistic outages. No Chinese, Korean, African or Latin American product turned up with enough evidence. ManageEngine from India has new service desk agents but no independent results were found. Cheap agents for firms under fifty staff are missing, and ServiceNow was not assessed in depth."
+}

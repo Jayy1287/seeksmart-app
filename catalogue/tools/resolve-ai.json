@@ -1,0 +1,69 @@
+{
+  "slug": "resolve-ai",
+  "name": "Resolve AI",
+  "vendor": "Resolve AI Inc.",
+  "websiteUrl": "https://resolve.ai",
+  "slice": "testing-and-operations",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Investigates live system alerts across logs, code and infrastructure, then closes them or escalates with a likely cause.",
+  "longDescription": "Resolve AI acts as the first responder when software breaks. It connects to a company's monitoring, cloud, code and chat tools, and starts work as soon as an alert fires. Several agents test explanations at once, build a timeline of what changed and when, and name the most likely cause with evidence. Known or harmless alerts can be closed, approved actions carried out within set limits, and the rest handed to the person on call. It also looks for repeated faults and passes them to coding agents to fix. Typical buyers are engineering organisations with many services spread over several monitoring products.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It answers pages unattended, reading logs, metrics, deployments and code across several vendors, with audit trails and action limits. It also uses its own model trained on production investigations.",
+    "assistantInstead": "If you can paste one error and the recent code change into Claude or Codex, start there; it solves many single-service faults."
+  },
+  "bestFor": "Companies with dozens of services, several monitoring tools and an on-call rota under strain.",
+  "notFor": "Teams with little monitoring in place, or with one small app that rarely fails.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams",
+    "banking-and-payments"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Pay as you go at published token rates, up to 100 users: typical median cost $6.90 for a page and $0.95 for a task, with higher cost on the fast model used by default for incidents. Enterprise by quote. Checked 20 December 2026.",
+  "integrations": [
+    "Slack",
+    "Cursor",
+    "AWS Marketplace"
+  ],
+  "alternatives": [
+    "Datadog Bits Investigation",
+    "incident.io",
+    "Traversal",
+    "BigPanda"
+  ],
+  "useCases": [
+    {
+      "slug": "incident-response",
+      "fitScore": 90,
+      "bestFor": "Working out causes quickly where evidence is spread over many tools.",
+      "limitations": "Accuracy figures are the vendor's own, and it needs broad read access to production data.",
+      "implementationNote": "Replay twenty past incidents with known causes, score the answers, and keep it read-only until you trust it."
+    }
+  ],
+  "evidence": "SiliconANGLE reported in April 2026 that Salesforce and DoorDash use it; the 72% faster diagnosis quoted by a Coinbase engineer comes from the vendor's site.",
+  "sources": [
+    "https://resolve.ai/",
+    "https://resolve.ai/pricing",
+    "https://resolve.ai/customers",
+    "https://resolve.ai/integrations",
+    "https://siliconangle.com/2026/04/16/resolve-ai-raises-40m-1-5b-valuation-optimize-production-environments/"
+  ],
+  "checkedAt": "2026-12-20"
+}

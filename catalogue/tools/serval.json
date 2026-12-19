@@ -1,0 +1,80 @@
+{
+  "slug": "serval",
+  "name": "Serval",
+  "vendor": "Serval",
+  "websiteUrl": "https://www.serval.com",
+  "slice": "testing-and-operations",
+  "categorySlug": "automation",
+  "shortDescription": "IT service desk where agents grant access, reset logins and fix devices using workflows your administrators approve.",
+  "longDescription": "Serval answers staff requests in Slack, Microsoft Teams, email or by phone and carries out the fix. An administrator describes a process in plain language, and the product writes it as TypeScript code that can be tested, reviewed and published. After that, requests such as application access, sign-in resets or laptop recovery keys run through those fixed steps with approvals recorded. A second agent reads past tickets and drafts automations for repetitive requests. Companies can use its own ticketing, asset and change records, or place it on top of ServiceNow, Jira or Zendesk. Buyers are technology firms and large employers, with HR and finance teams often joining later.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It changes accounts and devices through published, deterministic workflows with permissions, approvals and a ticket history. An assistant can explain how to reset a login but cannot do it safely for thousands of staff.",
+    "assistantInstead": "If your company has a few dozen people, ask ChatGPT for a fix or a setup checklist and handle access requests by hand."
+  },
+  "bestFor": "IT teams from a few hundred staff upwards, drowning in access and password requests.",
+  "notFor": "Very small firms, and IT teams that need a published price before starting a trial.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price. Every purchase starts with a pilot followed by a proposal; a research profile describes it as charged by seat. Checked 20 December 2026.",
+  "integrations": [
+    "Slack",
+    "Microsoft Teams",
+    "ServiceNow",
+    "Jira",
+    "Zendesk",
+    "Okta",
+    "Microsoft Entra",
+    "Workday"
+  ],
+  "alternatives": [
+    "Atomicwork",
+    "Moveworks",
+    "Freshservice",
+    "Jira Service Management"
+  ],
+  "useCases": [
+    {
+      "slug": "it-service-management",
+      "fitScore": 91,
+      "bestFor": "Fully completing repetitive access, login and device requests, with or without your current ticket system.",
+      "limitations": "Results depend on how many workflows you publish, and the company is only two years old.",
+      "implementationNote": "List last quarter's twenty most common requests and pilot the five that need no human judgement."
+    },
+    {
+      "slug": "employee-support",
+      "fitScore": 76,
+      "bestFor": "Extending the same request desk to HR and finance questions.",
+      "limitations": "Began in IT, so check the depth of HR case handling and privacy controls.",
+      "implementationNote": "Give each department its own permissions before any pay or health data is connected."
+    }
+  ],
+  "evidence": "SiliconANGLE reported in October 2026 that customers include Fox, WPP and Live Nation, and that an automaker replaced ServiceNow with it in 45 days, by the company's account.",
+  "sources": [
+    "https://www.serval.com/",
+    "https://www.serval.com/pricing",
+    "https://www.serval.com/customers",
+    "https://siliconangle.com/2026/10/29/serval-raises-150m-at-3b-valuation-to-bring-its-automation-agents-beyond-it/",
+    "https://sacra.com/c/serval/"
+  ],
+  "checkedAt": "2026-12-20"
+}

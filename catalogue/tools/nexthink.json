@@ -1,0 +1,66 @@
+{
+  "slug": "nexthink",
+  "name": "Nexthink",
+  "vendor": "Nexthink",
+  "websiteUrl": "https://nexthink.com",
+  "slice": "testing-and-operations",
+  "categorySlug": "automation",
+  "shortDescription": "Watches how staff computers and apps perform, spots faults early and repairs them, with an agent staff can ask for help.",
+  "longDescription": "Nexthink collects live readings from employees' computers: slow start-ups, crashing apps, weak connections and failed logins. IT teams in large organisations use it to see how many people share a problem and to push a tested repair to all of them. Its Spark agent, launched in January 2026, speaks to employees in Microsoft Teams or Copilot, checks the state of their device and applies an approved fix, or passes the case to the service desk with the evidence attached. The company is based in Lausanne and Boston, and says more than 1,300 customers use its products.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It reads continuous device and application data from every managed computer and compares it across the company, so it can find and fix faults nobody has reported. An assistant has none of that data.",
+    "assistantInstead": "If staff mostly ask how-to questions, an assistant connected to your help articles will answer them at far lower cost."
+  },
+  "bestFor": "Large employers with thousands of computers and a busy service desk that keeps meeting the same faults.",
+  "notFor": "Companies with a few hundred computers, or workplaces that cannot accept device monitoring.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "healthcare-operations",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; a quote is needed, and Spark runs on top of the Nexthink Infinity platform. Checked 20 December 2026.",
+  "integrations": [
+    "Microsoft Teams",
+    "Microsoft 365 Copilot"
+  ],
+  "alternatives": [
+    "Atera",
+    "TeamViewer",
+    "Moveworks",
+    "Serval"
+  ],
+  "useCases": [
+    {
+      "slug": "it-service-management",
+      "fitScore": 84,
+      "bestFor": "Stopping device and application faults across a large workforce before tickets are raised.",
+      "limitations": "Enterprise cost, and it works beside a ticket system, not in place of one.",
+      "implementationNote": "Consult staff representatives on monitoring, then target the three faults that generate most calls."
+    }
+  ],
+  "evidence": "Japan's ITmedia reported in March 2026 that Philips cut 10,000 support tickets in six months with it; the 77% first-contact resolution rate for Spark is the company's own early-adopter figure.",
+  "sources": [
+    "https://nexthink.com/platform/spark",
+    "https://nexthink.com/press/nexthink-spark",
+    "https://www.itmedia.co.jp/enterprise/articles/2603/13/news008.html",
+    "https://nexthink.com/blog/why-spark-felt-different-from-every-other-ai-support-tool"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,8 @@
+{
+  "slug": "pagerduty",
+  "name": "PagerDuty",
+  "websiteUrl": "https://www.pagerduty.com",
+  "slice": "testing-and-operations",
+  "reason": "Dependable paging with AI additions, but new platform fees start at $2,800 a year and the AI is not its main strength. incident.io covers paging and response at $29 per user a month, with an investigator to add.",
+  "checkedAt": "2026-12-20"
+}

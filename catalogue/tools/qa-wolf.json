@@ -1,0 +1,69 @@
+{
+  "slug": "qa-wolf",
+  "name": "QA Wolf",
+  "vendor": "QA Wolf",
+  "websiteUrl": "https://www.qawolf.com",
+  "slice": "testing-and-operations",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Builds, runs and repairs end-to-end tests for web, mobile and desktop apps, by software agents or by its own staff.",
+  "longDescription": "QA Wolf checks that the important journeys in an app still work after each change. Its agents explore the app, map test cases and write them in open-source Playwright or Appium code. Each pull request then runs the tests it affects, on hosted browsers, real iPhones, Android devices, or Windows and macOS machines. Failures are retried, then examined by an agent that either repairs the test or files a reproduced bug in Linear or Jira. Teams without testers can pay QA Wolf's staff to build the suite once, or to write, run and maintain it permanently. Buyers range from small product teams on a monthly plan to larger companies that want testing handled for them.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It runs the suite on hosted browsers and real devices for every release, repairs broken tests and files bugs unattended. Its staff can also take over the work, with a stated guarantee of at least 80% automated coverage.",
+    "assistantInstead": "If you have a developer and a small web app, a coding assistant can write Playwright tests that run free in your own build pipeline."
+  },
+  "bestFor": "Product teams shipping weekly or faster that have few or no testers and want someone else to own test upkeep.",
+  "notFor": "Teams that only need unit tests, or whose app cannot be reached by an outside service.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 65,
+  "pricingNote": "Pup is $65 month to month, or $50 billed yearly, with 250 credits for web tests; a web test run uses one credit per five minutes. Pack, with mobile and desktop, is $150 a month billed yearly. Staffed service by quote. Checked 20 December 2026.",
+  "integrations": [
+    "Playwright",
+    "Appium",
+    "GitHub",
+    "Slack",
+    "Jira",
+    "Linear"
+  ],
+  "alternatives": [
+    "mabl",
+    "Momentic",
+    "Meticulous",
+    "MagicPod"
+  ],
+  "useCases": [
+    {
+      "slug": "test-automation",
+      "fitScore": 91,
+      "bestFor": "Getting the main customer journeys covered quickly without hiring testers.",
+      "limitations": "Credits add up when large suites run on every change, and the fully staffed service has no public price.",
+      "implementationNote": "Start with the ten journeys that would cost you most if broken, and measure missed bugs before adding more."
+    }
+  ],
+  "evidence": "An independent 2026 ranking of 14 testing agents puts QA Wolf among its two leaders and notes that people investigate every failure within 24 hours on the managed service.",
+  "sources": [
+    "https://www.qawolf.com/",
+    "https://www.qawolf.com/pricing",
+    "https://resources.rework.com/tools/ai-agents/best-ai-agents-for-qa-testing-2026"
+  ],
+  "checkedAt": "2026-12-20"
+}

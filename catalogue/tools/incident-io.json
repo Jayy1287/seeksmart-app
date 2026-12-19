@@ -1,0 +1,70 @@
+{
+  "slug": "incident-io",
+  "name": "incident.io",
+  "vendor": "Pineapple Technology Ltd",
+  "websiteUrl": "https://incident.io",
+  "slice": "testing-and-operations",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Runs outages from Slack or Teams: pages the right person, keeps the record and investigates the cause alongside them.",
+  "longDescription": "incident.io gives a company one way to handle things going wrong. It pages whoever is on call, opens a Slack or Microsoft Teams channel, assigns roles, updates a public status page and records decisions as they happen. The Investigations add-on begins when an incident is declared: it compares monitoring data, code changes and past incidents, then offers a hypothesis with its sources and a confidence score. Its only change to a system is a pull request that a person must merge. Afterwards it helps prepare the review document and follow-up tasks. Customers range from start-ups to very large engineering groups such as Netflix.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It pages people, runs the incident channel and status page, and keeps every past incident as evidence for the next one. An assistant has no on-call rota, no timer and no memory of your outages.",
+    "assistantInstead": "If you are a team of five with rare outages, a shared checklist written with an assistant and a phone tree will do."
+  },
+  "bestFor": "Growing engineering teams that need paging, coordination, status updates and investigation in one place.",
+  "notFor": "Companies that do not work in Slack or Teams, or want an agent that fixes systems on its own.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 19,
+  "pricingNote": "Free Basic plan. Team is $19 per user a month, or $15 billed annually, plus $10 for on-call; Pro is $25 plus $20 for on-call. Investigations is a separately priced add-on. Checked 20 December 2026.",
+  "integrations": [
+    "Slack",
+    "Microsoft Teams",
+    "GitHub",
+    "Datadog",
+    "Grafana"
+  ],
+  "alternatives": [
+    "Rootly",
+    "PagerDuty",
+    "Resolve AI",
+    "BigPanda"
+  ],
+  "useCases": [
+    {
+      "slug": "incident-response",
+      "fitScore": 89,
+      "bestFor": "Coordinating people and finding causes during an outage, from first page to written review.",
+      "limitations": "The AI investigator costs extra, and published accuracy figures come from the company.",
+      "implementationNote": "Run incidents manually on it for a month so there is history, then add Investigations."
+    }
+  ],
+  "evidence": "Netflix's reliability team describes thousands of engineers using it, and ZenML's independent case library documents how its investigation agents work and are tested.",
+  "sources": [
+    "https://incident.io/pricing",
+    "https://incident.io/solution/ai-sre",
+    "https://incident.io/customers/netflix",
+    "https://www.zenml.io/llmops-database/ai-powered-incident-response-system-with-multi-agent-investigation"
+  ],
+  "checkedAt": "2026-12-20"
+}
