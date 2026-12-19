@@ -3,6 +3,7 @@
 import { useEffect } from "react";
 import { MotionButton } from "@/components/motion/motion-button";
 import { capturePostHogEvent } from "@/features/analytics/posthog-client";
+import { AUDIT_RULE_VERSION } from "@/shared/recommendations/audit";
 
 type AuditAnalyticsEventName =
   | "audit_start_viewed"
@@ -56,7 +57,7 @@ export function trackAuditEvent(
 ) {
   const payload: AuditAnalyticsPayload = {
     event,
-    version: "audit-rules-v3.0",
+    version: AUDIT_RULE_VERSION,
     properties
   };
 

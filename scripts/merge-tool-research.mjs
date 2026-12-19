@@ -108,11 +108,13 @@ async function main() {
       if (!["FREE", "PAID", "FREEMIUM"].includes(pricingType)) { dropped.push(`${label}: bad pricingType`); continue; }
       const longDescription = clean(raw.longDescription, 1800);
       if (longDescription.length < 300) { dropped.push(`${label}: longDescription too short (${longDescription.length})`); continue; }
+      const unscored = (Array.isArray(raw.useCases) ? raw.useCases : []).filter((fit) => !Number.isFinite(fit?.fitScore));
+      if (unscored.length > 0) { dropped.push(`${label}: no numeric fitScore for ${unscored.map((fit) => fit?.slug).join(", ")}`); continue; }
       const useCaseFits = (Array.isArray(raw.useCases) ? raw.useCases : [])
         .filter((fit) => useCaseSlugs.has(fit?.slug))
         .map((fit) => ({
           slug: fit.slug,
-          fitScore: Math.max(40, Math.min(98, Math.round(Number(fit.fitScore) || 70))),
+          fitScore: Math.max(40, Math.min(98, Math.round(fit.fitScore))),
           bestFor: clean(fit.bestFor, 240),
           limitations: clean(fit.limitations, 240),
           implementationNote: clean(fit.implementationNote, 240)

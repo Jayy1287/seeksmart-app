@@ -13,6 +13,7 @@ import {
   listPublishedTools
 } from "@/server/tools/queries";
 import type { PublicToolDetail } from "@/shared/domain";
+import { byFitScore, isAssessed } from "@/shared/recommendations/fits";
 import { hasRichToolContent } from "@/server/tools/content-quality";
 import { AnimatedBar } from "@/components/motion/animated-bar";
 import { AnimatedNumber } from "@/components/motion/animated-number";
@@ -90,13 +91,14 @@ export default async function ToolDetailPage({ params }: ToolDetailPageProps) {
   }
 
   const alternatives = tool.alternatives;
-  const useCases = [...tool.useCases].sort((a, b) => b.fitScore - a.fitScore);
-  const topUseCase = useCases[0];
+  const useCases = [...tool.useCases].sort(byFitScore);
+  const assessed = useCases.filter(isAssessed);
+  const topUseCase = assessed[0];
   const averageFit =
-    tool.useCases.length > 0
+    assessed.length > 0
       ? Math.round(
-          tool.useCases.reduce((total, useCase) => total + useCase.fitScore, 0) /
-            tool.useCases.length
+          assessed.reduce((total, useCase) => total + useCase.fitScore, 0) /
+            assessed.length
         )
       : null;
   const dialValue = averageFit ?? tool.popularityScore;
@@ -204,7 +206,7 @@ export default async function ToolDetailPage({ params }: ToolDetailPageProps) {
               <div className="relative z-[1] flex items-center gap-6">
                 <div className="relative">
                   <ScoreDial
-                    label={averageFit !== null ? "Average fit" : "Score"}
+                    label={averageFit !== null ? "Average fit" : "Popularity"}
                     showValue={false}
                     size={148}
                     stroke={9}
@@ -216,7 +218,7 @@ export default async function ToolDetailPage({ params }: ToolDetailPageProps) {
                       <AnimatedNumber value={dialValue} />
                     </span>
                     <span className="mt-1 font-mono text-[0.62rem] uppercase tracking-[0.16em] text-white/45">
-                      {averageFit !== null ? "Avg fit" : "Score"}
+                      {averageFit !== null ? "Avg fit" : "Popularity"}
                     </span>
                   </div>
                 </div>
@@ -225,7 +227,8 @@ export default async function ToolDetailPage({ params }: ToolDetailPageProps) {
                     {averageFit !== null ? "Best fit" : "Status"}
                   </p>
                   <p className="mt-2 font-display text-xl font-bold leading-tight tracking-[-0.02em] text-white">
-                    {topUseCase ? topUseCase.name : "Not mapped to a workflow yet"}
+                    {topUseCase?.name ??
+                      (useCases.length > 0 ? "Fit not assessed yet" : "Not mapped to a workflow yet")}
                   </p>
                   {topUseCase ? (
                     <p className="mt-1 font-mono text-sm text-signal tabular">
@@ -343,9 +346,7 @@ export default async function ToolDetailPage({ params }: ToolDetailPageProps) {
             </div>
             <Stagger as="ul" className="row-list" gap={0.05} inView>
               {useCases.map((useCase, index) => {
-                const note = useCase.recommendationNote && !isPlaceholderCopy(useCase.recommendationNote)
-                  ? useCase.recommendationNote
-                  : null;
+                const note = useCase.recommendationNote;
                 return (
                   <StaggerItem as="li" key={useCase.id}>
                     <Link
@@ -375,17 +376,23 @@ export default async function ToolDetailPage({ params }: ToolDetailPageProps) {
                         </p>
                       </div>
                       <div className="col-span-2 row-start-2 md:col-span-1 md:col-start-2 md:row-start-1">
-                        <div className="flex items-baseline justify-between gap-3">
-                          <span className="font-mono text-lg font-medium tabular">
-                            <AnimatedNumber value={useCase.fitScore} />
-                          </span>
-                          <span className={`text-[0.78rem] font-medium ${useCase.fitScore >= 85 ? "text-accent" : "text-ink/50"}`}>
-                            {fitLabel(useCase.fitScore)}
-                          </span>
-                        </div>
-                        <div className={`meter mt-2 ${index === 0 ? "meter-signal" : ""}`}>
-                          <AnimatedBar value={useCase.fitScore} />
-                        </div>
+                        {useCase.fitScore === null ? (
+                          <span className="text-[0.82rem] text-ink/50">Not assessed yet</span>
+                        ) : (
+                          <>
+                            <div className="flex items-baseline justify-between gap-3">
+                              <span className="font-mono text-lg font-medium tabular">
+                                <AnimatedNumber value={useCase.fitScore} />
+                              </span>
+                              <span className={`text-[0.78rem] font-medium ${useCase.fitScore >= 85 ? "text-accent" : "text-ink/50"}`}>
+                                {fitLabel(useCase.fitScore)}
+                              </span>
+                            </div>
+                            <div className={`meter mt-2 ${index === 0 ? "meter-signal" : ""}`}>
+                              <AnimatedBar value={useCase.fitScore} />
+                            </div>
+                          </>
+                        )}
                       </div>
                       <span className="hidden text-sm text-ink/70 md:block">{formatLevel(useCase.effortLevel)}</span>
                       <span className="hidden text-sm text-ink/70 md:block">{formatLevel(useCase.riskLevel)}</span>
@@ -566,7 +573,6 @@ function bestForSignals(tool: PublicToolDetail) {
   const mappedSignals = uniqueStrings(
     [tool.bestFor, ...tool.useCases.map((useCase) => useCase.bestFor)]
       .filter((value): value is string => Boolean(value))
-      .filter((value) => !isPlaceholderCopy(value))
   ).slice(0, 4);
 
   if (mappedSignals.length > 0) {
@@ -584,7 +590,6 @@ function notIdealSignals(tool: PublicToolDetail) {
   const mappedSignals = uniqueStrings(
     [tool.notFor, ...tool.useCases.map((useCase) => useCase.limitations)]
       .filter((value): value is string => Boolean(value))
-      .filter((value) => !isPlaceholderCopy(value))
   ).slice(0, 4);
 
   if (mappedSignals.length > 0) {
@@ -600,18 +605,6 @@ function notIdealSignals(tool: PublicToolDetail) {
 
 function uniqueStrings(values: string[]) {
   return Array.from(new Set(values));
-}
-
-const placeholderFragments = [
-  "current curated use-case data",
-  "current curated use-case library",
-  "teams that want to pilot this use case",
-  "validate fit against your workflow"
-];
-
-function isPlaceholderCopy(value: string) {
-  const normalized = value.toLowerCase();
-  return placeholderFragments.some((fragment) => normalized.includes(fragment));
 }
 
 function formatMonth(value: string) {

@@ -1,5 +1,6 @@
 import { resolveMediaUrl } from "@/lib/media";
 import {
+  AUDIT_RULE_VERSION,
   auditGoalOptions,
   auditIntegrationNeeds,
   auditPainPointOptions,
@@ -13,8 +14,7 @@ import {
   type AuditToolRecommendation,
   type AuditUseCaseRecommendation
 } from "@/shared/recommendations/audit";
-
-export const AUDIT_RULE_VERSION = "audit-rules-v3.0";
+import { isAssessed } from "@/shared/recommendations/fits";
 
 export type AuditDataset = {
   industries: Array<{
@@ -60,7 +60,7 @@ export type AuditDataset = {
 };
 
 export type AuditDatasetToolFit = {
-  fitScore: number;
+  fitScore: number | null;
   recommendationNote: string | null;
   bestFor: string | null;
   limitations: string | null;
@@ -507,7 +507,7 @@ function calculateConfidenceScore(
   const useCaseSignal = Math.min(opportunity.useCases.length * 7, 18);
   const toolSignal = Math.min(
     opportunity.useCases.reduce(
-      (total, useCase) => total + useCase.toolFits.length,
+      (total, useCase) => total + useCase.toolFits.filter(isAssessed).length,
       0
     ) * 3,
     18
@@ -541,6 +541,7 @@ function recommendTools(
 ): AuditToolRecommendation[] {
   const fits = opportunity.useCases
     .flatMap((useCase) => useCase.toolFits)
+    .filter(isAssessed)
     .map((fit) => ({
       ...fit,
       adjustedScore: adjustToolFitScore(fit, input)
@@ -570,8 +571,8 @@ function recommendTools(
       hasFreePlan: fit.tool.hasFreePlan,
       fitScore: clamp(fit.adjustedScore),
       reason: buildToolReason(fit, opportunity),
-      bestFor: isPlaceholderCopy(fit.bestFor) ? null : fit.bestFor,
-      limitation: isPlaceholderCopy(fit.limitations) ? null : fit.limitations
+      bestFor: fit.bestFor,
+      limitation: fit.limitations
     });
     if (recommendations.length === 3) {
       break;
@@ -581,7 +582,10 @@ function recommendTools(
   return recommendations;
 }
 
-function adjustToolFitScore(fit: AuditDatasetToolFit, input: AuditInput) {
+function adjustToolFitScore(
+  fit: AuditDatasetToolFit & { fitScore: number },
+  input: AuditInput
+) {
   let score = fit.fitScore;
   if (input.budgetRange === "low") {
     score += fit.tool.hasFreePlan || fit.tool.pricingType === "FREE" ? 8 : -10;
@@ -708,30 +712,12 @@ function adjustToolFitScore(fit: AuditDatasetToolFit, input: AuditInput) {
   return score;
 }
 
-const placeholderToolCopy = [
-  "current curated use-case data",
-  "teams that want to pilot this use case",
-  "validate fit against your workflow"
-];
-
-export function isPlaceholderCopy(value: string | null | undefined) {
-  if (!value) {
-    return true;
-  }
-  const normalized = value.toLowerCase();
-  return placeholderToolCopy.some((fragment) => normalized.includes(fragment));
-}
-
 function buildToolReason(
-  fit: AuditDatasetToolFit & { adjustedScore: number },
+  fit: AuditDatasetToolFit,
   opportunity: AuditDataset["opportunities"][number]
 ) {
-  if (!isPlaceholderCopy(fit.bestFor)) {
-    return fit.bestFor as string;
-  }
-
-  if (!isPlaceholderCopy(fit.recommendationNote)) {
-    return fit.recommendationNote as string;
+  if (fit.bestFor || fit.recommendationNote) {
+    return (fit.bestFor || fit.recommendationNote) as string;
   }
 
   const category = fit.tool.category.name.toLowerCase();

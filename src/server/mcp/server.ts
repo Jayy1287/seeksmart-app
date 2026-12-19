@@ -9,6 +9,7 @@ import type {
   NamedRef
 } from "@/server/catalogue/catalogue";
 import { searchIndex, type SearchIndex } from "@/server/catalogue/search";
+import { byFitScore } from "@/shared/recommendations/fits";
 
 const instructions = `SeekSmart is a curated catalogue of AI tools for small businesses, organised by the job to be done.
 
@@ -188,7 +189,7 @@ Use when the user names a tool type, budget, or integration ("free tools that wo
             (tool.startingPrice !== null && tool.startingPrice <= maxPrice))
       );
       if (input.use_case && !input.query) {
-        hits.sort((a, b) => byFit(fitFor(a.item), fitFor(b.item)));
+        hits.sort((a, b) => byFitScore(fitFor(a.item), fitFor(b.item)));
       }
 
       const page = paginate(hits, input);
@@ -435,14 +436,7 @@ function rankToolsForUseCase(catalogue: Catalogue, slug: string) {
     .flatMap((tool) =>
       tool.useCaseFits.filter((fit) => fit.useCase.slug === slug).map((fit) => ({ fit, tool }))
     )
-    .sort((a, b) => byFit(a.fit, b.fit));
-}
-
-type Fit = CatalogueTool["useCaseFits"][number];
-
-/** Highest score first; tools nobody has assessed go last. */
-function byFit(a: Fit | undefined, b: Fit | undefined) {
-  return (b?.fitScore ?? -1) - (a?.fitScore ?? -1);
+    .sort((a, b) => byFitScore(a.fit, b.fit));
 }
 
 function isFreeToStart(tool: CatalogueTool) {

@@ -1,6 +1,7 @@
 import { PublishStatus } from "@prisma/client";
 import { prisma } from "@/lib/prisma";
 import { hasRichToolContent } from "@/server/tools/content-quality";
+import { byFitScore, withoutGeneratedFit } from "@/shared/recommendations/fits";
 import { buildCatalogue, type Catalogue } from "./catalogue";
 
 // The whole published catalogue is a few hundred rows that change rarely, so
@@ -39,10 +40,6 @@ export async function getCatalogue(): Promise<Catalogue> {
   }
 }
 
-// prisma/seed.ts links its 90 base tools to use cases with one of two constant
-// scores and template text. The link is useful; the score is not a judgement.
-const GENERATED_FIT_NOTE = "based on current curated use-case data";
-
 const published = { status: PublishStatus.PUBLISHED };
 const nameAndSlug = { select: { name: true, slug: true } } as const;
 
@@ -70,7 +67,6 @@ async function loadCatalogue(): Promise<Catalogue> {
           category: nameAndSlug,
           toolFeatures: { select: { feature: { select: { name: true } } } },
           toolUseCases: {
-            orderBy: { fitScore: "desc" },
             select: {
               fitScore: true,
               bestFor: true,
@@ -160,17 +156,7 @@ async function loadCatalogue(): Promise<Catalogue> {
       features: toolFeatures.map(({ feature }) => feature.name),
       isResearched: hasRichToolContent(tool),
       startingPrice: tool.startingPrice === null ? null : Number(tool.startingPrice),
-      useCaseFits: toolUseCases.map(({ recommendationNote, ...fit }) =>
-        recommendationNote?.includes(GENERATED_FIT_NOTE)
-          ? {
-              bestFor: null,
-              fitScore: null,
-              implementationNote: null,
-              limitations: null,
-              useCase: fit.useCase
-            }
-          : fit
-      )
+      useCaseFits: toolUseCases.map(withoutGeneratedFit).sort(byFitScore)
     })),
     useCases
   });

@@ -143,9 +143,14 @@ async function updateAdminToolRecord(toolId: string, input: unknown) {
       });
     }
 
+    // Only touch mappings that changed: the rest carry researched scores and
+    // notes that this form does not show. New ones start unassessed.
     await tx.toolUseCase.deleteMany({
       where: {
-        toolId
+        toolId,
+        useCaseId: {
+          notIn: update.useCaseIds
+        }
       }
     });
 

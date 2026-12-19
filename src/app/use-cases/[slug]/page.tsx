@@ -20,6 +20,7 @@ import { SplitReveal } from "@/components/motion/split-reveal";
 import { Stagger, StaggerItem } from "@/components/motion/stagger";
 import { ScoreDial } from "@/components/ui/score-dial";
 import { JsonLd, breadcrumbJsonLd } from "@/lib/structured-data";
+import { byFitScore } from "@/shared/recommendations/fits";
 
 export const revalidate = 86400;
 
@@ -96,7 +97,7 @@ export default async function UseCasePage({ params }: UseCasePageProps) {
     notFound();
   }
 
-  const ranked = [...tools].sort((a, b) => b.fitScore - a.fitScore).slice(0, 10);
+  const ranked = [...tools].sort(byFitScore).slice(0, 10);
   const score = easeScore(useCase.effortLevel, useCase.riskLevel);
   const steps = useCase.implementationSteps.length > 0 ? useCase.implementationSteps : fallbackSteps;
   const inputs = useCase.requiredInputs.length > 0 ? useCase.requiredInputs : fallbackInputs;
@@ -349,14 +350,14 @@ function HeroStat({
 }
 
 function ToolFitRow({ index, tool }: { index: number; tool: PublicUseCaseToolFit }) {
-  const top = index === 0;
+  const top = index === 0 && tool.fitScore !== null;
   const note =
     tool.bestFor ?? tool.recommendationNote ?? `Mapped to ${tool.category.name.toLowerCase()} workflows.`;
 
   return (
     <div className="row-item row-link group grid-cols-[auto_minmax(0,1fr)_auto] gap-x-4 gap-y-3 py-5 md:grid-cols-[2.5rem_minmax(0,1.1fr)_minmax(0,1fr)_10rem_auto] md:gap-x-6 md:py-6">
       <span className={`hidden font-mono text-sm md:block ${top ? "text-signal" : "text-ink/40"}`}>
-        {String(index + 1).padStart(2, "0")}
+        {tool.fitScore === null ? "–" : String(index + 1).padStart(2, "0")}
       </span>
 
       <div className="col-span-2 flex min-w-0 items-center gap-4 md:col-span-1">
@@ -381,10 +382,16 @@ function ToolFitRow({ index, tool }: { index: number; tool: PublicUseCaseToolFit
       </p>
 
       <div className="col-span-2 row-start-2 flex items-center gap-3 md:col-span-1 md:col-start-4 md:row-start-1">
-        <FitMeter signal={top} value={tool.fitScore} />
-        <span className="w-8 text-right font-mono text-lg font-medium tabular">
-          <AnimatedNumber value={tool.fitScore} />
-        </span>
+        {tool.fitScore === null ? (
+          <span className="text-sm text-ink/50">Not assessed yet</span>
+        ) : (
+          <>
+            <FitMeter signal={top} value={tool.fitScore} />
+            <span className="w-8 text-right font-mono text-lg font-medium tabular">
+              <AnimatedNumber value={tool.fitScore} />
+            </span>
+          </>
+        )}
       </div>
 
       <div className="relative z-10 col-start-3 row-start-1 flex items-center gap-2 md:col-start-5">

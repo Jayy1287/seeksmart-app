@@ -1,3 +1,6 @@
+// Stored with every audit run. Bump it when the rules or what they rank change.
+export const AUDIT_RULE_VERSION = "audit-rules-v3.1";
+
 export const auditCompanySizes = [
   "solo",
   "small-team",

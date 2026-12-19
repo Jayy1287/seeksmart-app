@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
-import { scoreAudit, type AuditDataset } from "./scoring";
+import { scoreAudit, type AuditDataset, type AuditDatasetToolFit } from "./scoring";
 import type { AuditInput } from "@/shared/recommendations/audit";
+import { byFitScore, withoutGeneratedFit } from "@/shared/recommendations/fits";
 
 const dataset: AuditDataset = {
   industries: [
@@ -184,6 +185,62 @@ const discoveryResult = scoreAudit(discoveryInput, dataset);
 assert.equal(discoveryResult.readiness.level, "Discovery first");
 assert.ok(
   discoveryResult.pilotPlan.target.includes("reliable baseline")
+);
+
+// A tool nobody has assessed must never be shortlisted or add confidence,
+// however popular it is. DeepL once ranked for support on an invented 86.
+const supportUseCase = dataset.opportunities[0].useCases[0];
+const reviewedFit = supportUseCase.toolFits[0];
+
+function withSupportFits(toolFits: AuditDatasetToolFit[]): AuditDataset {
+  const [opportunity, ...rest] = dataset.opportunities;
+  return {
+    ...dataset,
+    opportunities: [
+      { ...opportunity, useCases: [{ ...supportUseCase, toolFits }] },
+      ...rest
+    ]
+  };
+}
+
+const generatedFit = {
+  ...reviewedFit,
+  fitScore: 86,
+  recommendationNote:
+    "DeepL is mapped to customer support based on current curated use-case data.",
+  bestFor: "Teams with a clear workflow and budget for a paid tool.",
+  limitations:
+    "Needs additional editorial verification before high-confidence adoption.",
+  tool: {
+    ...reviewedFit.tool,
+    id: "tool-deepl",
+    name: "DeepL",
+    slug: "deepl",
+    popularityScore: 99
+  }
+};
+const unassessedFit = withoutGeneratedFit(generatedFit);
+assert.equal(unassessedFit.fitScore, null);
+assert.equal(unassessedFit.bestFor, null);
+assert.equal(unassessedFit.limitations, null);
+assert.equal(unassessedFit.pricingSuitability, null);
+assert.equal(withoutGeneratedFit(reviewedFit), reviewedFit);
+
+const mixed = scoreAudit(supportInput, withSupportFits([unassessedFit, reviewedFit]));
+assert.deepEqual(mixed.topOpportunities, supportResult.topOpportunities);
+
+const unassessedOnly = scoreAudit(supportInput, withSupportFits([unassessedFit]));
+assert.deepEqual(unassessedOnly.topOpportunities[0]?.tools, []);
+assert.deepEqual(
+  unassessedOnly.topOpportunities,
+  scoreAudit(supportInput, withSupportFits([])).topOpportunities
+);
+
+assert.deepEqual(
+  [unassessedFit, { fitScore: 60 }, undefined, { fitScore: 90 }]
+    .sort(byFitScore)
+    .map((fit) => fit?.fitScore),
+  [90, 60, null, undefined]
 );
 
 console.log("Recommendation scoring tests passed.");

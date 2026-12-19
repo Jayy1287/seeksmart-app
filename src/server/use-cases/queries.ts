@@ -2,6 +2,7 @@ import { PublishStatus } from "@prisma/client";
 import { prisma } from "@/lib/prisma";
 import { toPublicToolCard, toolCardInclude } from "@/server/tools/mappers";
 import type { PublicTaxonomyItem, PublicToolCard } from "@/shared/domain";
+import { withoutGeneratedFit } from "@/shared/recommendations/fits";
 
 export type PublicUseCaseSummary = PublicTaxonomyItem & {
   businessFunction: {
@@ -30,7 +31,7 @@ export type PublicUseCaseDetail = PublicUseCaseSummary & {
 };
 
 export type PublicUseCaseToolFit = PublicToolCard & {
-  fitScore: number;
+  fitScore: number | null;
   recommendationNote: string | null;
   bestFor: string | null;
   limitations: string | null;
@@ -204,7 +205,7 @@ export async function listToolsForUseCase(
     ]
   });
 
-  return toolUseCases.map((toolUseCase) => ({
+  return toolUseCases.map(withoutGeneratedFit).map((toolUseCase) => ({
     ...toPublicToolCard(toolUseCase.tool),
     fitScore: toolUseCase.fitScore,
     recommendationNote: toolUseCase.recommendationNote,

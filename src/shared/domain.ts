@@ -68,7 +68,7 @@ export type PublicToolDetail = PublicToolCard & {
       effortLevel: string;
       riskLevel: string;
       timeToValue: string | null;
-      fitScore: number;
+      fitScore: number | null;
       recommendationNote: string | null;
       bestFor: string | null;
       limitations: string | null;

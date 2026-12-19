@@ -1,5 +1,6 @@
 import { PublishStatus } from "@prisma/client";
 import { prisma } from "@/lib/prisma";
+import { withoutGeneratedFit } from "@/shared/recommendations/fits";
 import type { AuditDataset } from "./scoring";
 
 export async function getAuditOptions() {
@@ -141,9 +142,6 @@ export async function getAuditDataset(): Promise<AuditDataset> {
                       }
                     }
                   },
-                  orderBy: {
-                    fitScore: "desc"
-                  }
                 }
               }
             }
@@ -188,7 +186,7 @@ export async function getAuditDataset(): Promise<AuditDataset> {
         riskLevel: useCase.riskLevel,
         timeToValue: useCase.timeToValue,
         toolFits: useCase.toolUseCases.map((toolUseCase) => ({
-          ...toolUseCase,
+          ...withoutGeneratedFit(toolUseCase),
           tool: {
             ...toolUseCase.tool,
             pricingType: toolUseCase.tool.pricingType

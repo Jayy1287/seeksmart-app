@@ -1,6 +1,7 @@
 import type { Prisma } from "@prisma/client";
 import { resolveMediaUrl } from "@/lib/media";
 import type { PublicToolCard, PublicToolDetail } from "@/shared/domain";
+import { withoutGeneratedFit } from "@/shared/recommendations/fits";
 
 export const toolCardInclude = {
   category: true
@@ -106,7 +107,7 @@ export function toPublicToolDetail(tool: ToolDetailPayload): PublicToolDetail {
       slug: feature.slug,
       description: feature.description
     })),
-    useCases: tool.toolUseCases.map((toolUseCase) => ({
+    useCases: tool.toolUseCases.map(withoutGeneratedFit).map((toolUseCase) => ({
       fitScore: toolUseCase.fitScore,
       recommendationNote: toolUseCase.recommendationNote,
       bestFor: toolUseCase.bestFor,

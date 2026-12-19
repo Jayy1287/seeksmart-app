@@ -10,6 +10,7 @@ import { ScoreDial } from "@/components/ui/score-dial";
 import { ContentHero } from "@/features/content/content-hero";
 import { pad } from "@/features/content/slug";
 import { WeightMeters } from "@/features/content/weight-meters";
+import { AUDIT_RULE_VERSION } from "@/shared/recommendations/audit";
 
 export const metadata: Metadata = {
   title: "Recommendation Methodology",
@@ -43,7 +44,7 @@ const modifiers = [
 const flow = [
   { title: "Context", body: "Industry, size, pain, budget, risk" },
   { title: "Use case", body: "Rules map the problem to workflows" },
-  { title: "Tool fit", body: "Tools ranked after the job is clear" },
+  { title: "Tool fit", body: "Only assessed tools are ranked" },
   { title: "Next move", body: "What to try, measure and avoid" }
 ];
 
@@ -64,7 +65,7 @@ export default function MethodologyPage() {
         aside={
           <div className="flex items-center gap-3 font-mono text-xs uppercase tracking-[0.14em] text-ink/50">
             <span className="pulse-dot h-2 w-2 rounded-full bg-success" />
-            audit-rules-v3.0
+            {AUDIT_RULE_VERSION}
           </div>
         }
         eyebrow="Methodology"

@@ -252,7 +252,8 @@ model ToolFeature {
 model ToolUseCase {
   toolId             String   @map("tool_id")
   useCaseId          String   @map("use_case_id")
-  fitScore           Int      @default(70) @map("fit_score")
+  /// 0-100 editorial fit. Null means listed but not assessed; never default it.
+  fitScore           Int?     @map("fit_score")
   recommendationNote String?  @map("recommendation_note")
   bestFor            String?  @map("best_for")
   limitations        String?
