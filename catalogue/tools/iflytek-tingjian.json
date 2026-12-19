@@ -1,0 +1,72 @@
+{
+  "slug": "iflytek-tingjian",
+  "name": "iFLYTEK Tingjian",
+  "vendor": "iFLYTEK (Anhui Tingjian Technology)",
+  "websiteUrl": "https://www.iflyrec.com",
+  "slice": "meetings-and-transcription",
+  "categorySlug": "meetings",
+  "shortDescription": "Chinese recorder app that transcribes speech live or from files, writes meeting minutes and offers human checking.",
+  "longDescription": "Tingjian, sold in China as 讯飞听见, records a meeting, lecture or interview on a phone or computer and shows the text as people speak. It also takes uploaded audio and video. The app turns the result into structured minutes using templates, translates between Chinese and other languages, and has separate speech models for Chinese, English and mixed Chinese-English talk. Teams can add live subtitles for events, an on-site meeting system that keeps data in their own building, and paid human correction. It is used by office staff, reporters, students and researchers in mainland China. The interface is in Chinese. Check names, figures and technical terms against the audio, and consider Chinese data rules before uploading confidential foreign business talk.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It uses speech models built by a Chinese speech company for Mandarin and mixed Chinese-English talk, shows text live in the room, and can be installed on a company's own equipment.",
+    "assistantInstead": "If you have a clean, short Mandarin recording and only want the gist, a general assistant that accepts audio may be enough."
+  },
+  "bestFor": "Offices, reporters and students in China who record long Mandarin or mixed-language meetings, classes and interviews.",
+  "notFor": "People who cannot read Chinese menus, or firms whose rules forbid sending recordings to a service based in China.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "The app and website are in Simplified Chinese and paid in yuan; aimed at mainland China."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 3.5,
+  "pricingNote": "China App Store lists the transcription pack at ¥25 for one month (about $3.50, converted), ¥18 on auto-renewal, and an all-in pack at ¥98. The app is free to install. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Tongyi Tingwu",
+    "Feishu Minutes",
+    "CLOVA Note"
+  ],
+  "useCases": [
+    {
+      "slug": "audio-transcription",
+      "fitScore": 87,
+      "bestFor": "Long Mandarin interviews, lectures and talks, including mixed Chinese and English.",
+      "limitations": "Chinese-only interface, and time limits differ by pack.",
+      "implementationNote": "Try the free app on one typical recording, then buy a one-month pack before choosing a yearly one."
+    },
+    {
+      "slug": "meeting-summaries",
+      "fitScore": 80,
+      "bestFor": "Chinese-language meetings that need structured minutes the same day.",
+      "limitations": "Summaries follow set templates and still need someone who attended to correct them.",
+      "implementationNote": "Choose the minutes template that matches your meeting type and add company terms before the first real meeting."
+    },
+    {
+      "slug": "east-asian-language-ai",
+      "fitScore": 78,
+      "bestFor": "Mandarin speech, and live translation between Chinese and several other languages.",
+      "limitations": "Centred on Chinese; Japanese or Korean offices are better served by local products.",
+      "implementationNote": "Check that your language pair is in the current list inside the app, as support varies by feature."
+    }
+  ],
+  "evidence": "China App Store shows 4.8 out of 5 from about 100,000 ratings, with a new version on 4 December 2026; some older reviews complain about errors in clear recordings.",
+  "sources": [
+    "https://www.iflyrec.com/",
+    "https://apps.apple.com/cn/app/id1269000865"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "clova-note",
+  "name": "CLOVA Note",
+  "vendor": "NAVER Cloud",
+  "websiteUrl": "https://naver.worksmobile.com/products/clovanote/",
+  "slice": "meetings-and-transcription",
+  "categorySlug": "meetings",
+  "shortDescription": "Korean recorder that separates speakers, transcribes meetings and drafts a summary, with a managed version for firms.",
+  "longDescription": "CLOVA Note records a meeting or lecture on a phone or PC, or takes an uploaded file, and returns Korean text split by speaker with a summary and next steps. It also handles English, Japanese and Chinese. Individuals use it free with a Naver account, within monthly limits. The NAVER WORKS edition for companies lets staff share a pool of minutes, adds a dictionary of company names and terms, automatic deletion after a set time and admin controls, and the maker says company recordings are not used for training. Yonhap news agency reports 6.6 million personal accounts. It suits Korean offices, students and reporters. Someone who attended should correct names, numbers and mixed-language passages, and everyone should know the meeting is being recorded.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It pairs Korean speech recognition and speaker separation with a company word list and admin rules on deletion, and records live on a phone. An assistant cannot sit in the room or enforce those rules.",
+    "assistantInstead": "If you only need a short Korean recording summarised once, an assistant that accepts audio files can do the job."
+  },
+  "bestFor": "Korean-speaking teams, students and reporters who record meetings, lectures and interviews several times a month.",
+  "notFor": "Teams working mainly in English or European languages, or individuals who need more than 600 minutes a month.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Made for Korea: the company edition, its price list and support are in Korean."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 14,
+  "pricingNote": "Free for individuals: 300 minutes a month, or 600 if you allow data collection. Company Lite is ₩20,000 a month per company (about $14, converted) for 1,000 minutes. Tax extra. Checked 19 December 2026.",
+  "integrations": [
+    "NAVER WORKS"
+  ],
+  "alternatives": [
+    "A. Note (SK Telecom)",
+    "Daglo",
+    "iFLYTEK Tingjian"
+  ],
+  "useCases": [
+    {
+      "slug": "meeting-summaries",
+      "fitScore": 86,
+      "bestFor": "Korean office meetings that need text by speaker and a first draft of next steps.",
+      "limitations": "Company Lite allows only 25 AI summaries a month, shared by everyone.",
+      "implementationNote": "Register company names and jargon first, then trial the Lite plan for 30 days with one team."
+    },
+    {
+      "slug": "audio-transcription",
+      "fitScore": 83,
+      "bestFor": "Korean lectures, interviews and calls on a small or zero budget.",
+      "limitations": "One recording is limited to 180 minutes on the free and smaller company plans.",
+      "implementationNote": "Place the phone near the speaker, and leave data collection off if the talk is confidential."
+    },
+    {
+      "slug": "east-asian-language-ai",
+      "fitScore": 77,
+      "bestFor": "Korean speech, with support for English, Japanese and Chinese recordings.",
+      "limitations": "Passages that mix several languages need closer checking than plain Korean.",
+      "implementationNote": "Set the recording language before you start and test one mixed-language meeting first."
+    }
+  ],
+  "evidence": "Yonhap (March 2026) reports 6.6 million personal accounts and paying company customers growing by over 40% a month on average from launch in October 2024 to December 2025.",
+  "sources": [
+    "https://naver.worksmobile.com/products/clovanote/",
+    "https://naver.worksmobile.com/pricing/clovanote/",
+    "https://v.daum.net/v/20260331064659286",
+    "https://foxcg.com/clova-note-guide/"
+  ],
+  "checkedAt": "2026-12-19"
+}

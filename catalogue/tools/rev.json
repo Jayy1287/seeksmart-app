@@ -1,0 +1,76 @@
+{
+  "slug": "rev",
+  "name": "Rev",
+  "vendor": "Rev",
+  "websiteUrl": "https://www.rev.com",
+  "slice": "meetings-and-transcription",
+  "categorySlug": "legal",
+  "shortDescription": "Transcribes interviews, jail calls and depositions by machine or by trained people, with formatted legal transcripts.",
+  "longDescription": "Rev turns recordings into text in two ways. Its software does it in minutes inside a workspace built for lawyers, prosecutors, defenders and police, where many files can be searched together and each finding links back to the audio. For anything that must be right, you order a person: standard human transcripts are promised at 99% accuracy within 12 hours, and legal rough drafts or premium transcripts come with question-and-answer layout, priced by the page. Journalists, researchers and video makers also use the by-the-minute service and captions. A court may still require a certified reporter, so check the local rule. An attorney or investigator must compare any quoted passage with the recording, and sensitive criminal justice files need the top plan with its stricter controls.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "specialised-model",
+      "regulated"
+    ],
+    "why": "It can put trained people on a recording and return a court-style transcript with a stated accuracy and deadline, and its top plan meets US criminal justice data rules. An assistant gives an unverified machine draft.",
+    "assistantInstead": "For your own clear recordings, where a few wrong words do not matter, a free transcription app or your phone recorder is enough."
+  },
+  "bestFor": "Law offices, investigators and researchers who need a transcript they can quote from, including bad audio and several speakers.",
+  "notFor": "Everyday meeting notes, human-made captions in languages other than English and Spanish, or very large archives on a small budget.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services",
+    "public-sector",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Legal and police features are built around US practice; human captions are offered in English and Spanish."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 29.99,
+  "pricingNote": "Free plan gives 45 AI minutes a month. Essentials is $29.99 and Pro $59.99 per seat a month. Human transcripts cost $1.99 a minute; legal transcripts $2.25 to $2.50 a page. Checked 19 December 2026.",
+  "integrations": [
+    "Dropbox",
+    "Clio Manage",
+    "YouTube",
+    "Vimeo",
+    "Google Drive"
+  ],
+  "alternatives": [
+    "Trint",
+    "Amberscript",
+    "Verbit"
+  ],
+  "useCases": [
+    {
+      "slug": "audio-transcription",
+      "fitScore": 91,
+      "bestFor": "Interviews, hearings and calls where a person must confirm the words.",
+      "limitations": "Human work costs about $120 for an hour of audio, and deadlines lengthen for legal formats.",
+      "implementationNote": "Run the machine version first, then order the human version only for recordings you will quote or file."
+    },
+    {
+      "slug": "litigation-preparation",
+      "fitScore": 76,
+      "bestFor": "Searching many calls, body camera files and depositions for what a witness said.",
+      "limitations": "It is a transcript workspace, not a full case review system, and file limits depend on the plan.",
+      "implementationNote": "Load one closed case, test ten known facts, and confirm that each result links to the right second of audio."
+    }
+  ],
+  "evidence": "Vendor sources only: Rev names the law firm Doubek, Pyfer & Storrar as a customer and publishes accuracy, turnaround and per-minute prices; no independent accuracy test was found.",
+  "sources": [
+    "https://www.rev.com/pricing",
+    "https://www.rev.com/solutions/jail-calls"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "magic-notes",
+  "name": "Magic Notes",
+  "vendor": "Beam",
+  "websiteUrl": "https://beam.org/sector/adult-social-care",
+  "slice": "meetings-and-transcription",
+  "categorySlug": "public-and-nonprofit",
+  "shortDescription": "Records social care visits and drafts the case note, assessment or referral letter in the council's own templates.",
+  "longDescription": "A social worker records a visit, assessment or supervision on a phone or laptop, with an offline mode for homes without signal. Magic Notes transcribes it and drafts the record in a template built for that council, such as an adult care assessment. Drafts carry citations, can be checked against a library of local policies, and can be turned into a referral letter. The worker corrects the draft and moves it to the case system. Ada Lovelace Institute research reports that more than 100 UK local authorities use it and that social workers see real benefits, but it warns of invented or distorted details reaching care records. The responsible social worker must check every draft against what was said, and ask the person's permission before recording.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "regulated"
+    ],
+    "why": "It captures visits offline, drafts statutory social care records in templates built for each council, and is bought with help for data protection checks. A public assistant is not an approved place for this information.",
+    "assistantInstead": "Use an assistant only for blank templates or general guidance with no personal details. Do not paste in real case information."
+  },
+  "bestFor": "Councils, care providers and charities whose social workers spend hours writing up visits and assessments.",
+  "notFor": "Single practitioners or small charities, since the smallest yearly package is £30,000, and teams that cannot check each draft.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "nonprofits",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "uk-ireland",
+      "australia-nz",
+      "north-america"
+    ],
+    "note": "Built around UK social care; Beam also has pages for Australian family services and US ageing services, so ask about local templates."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "UK government catalogue price list, July 2026: core licence £30,000 a year for up to 6,000 hours with unlimited users. A 12-week pilot was listed at £30,000. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Microsoft Copilot",
+    "Minute (UK government pilot)"
+  ],
+  "useCases": [
+    {
+      "slug": "meeting-summaries",
+      "fitScore": 88,
+      "bestFor": "Visits, assessments and supervision in adult and children's social care.",
+      "limitations": "Weak audio and short conversations lower accuracy, and the checking time eats into the saving.",
+      "implementationNote": "Run a 12-week pilot with 20 to 40 workers, sample drafts against recordings, and agree when recording is not appropriate."
+    },
+    {
+      "slug": "citizen-services",
+      "fitScore": 70,
+      "bestFor": "Councils trying to shorten the wait between a care visit and a finished record.",
+      "limitations": "Helps staff with paperwork; it does not decide eligibility or answer the public by itself.",
+      "implementationNote": "Complete the data protection assessment first and publish how the tool is used for people who draw on care."
+    }
+  ],
+  "evidence": "Ada Lovelace Institute research (February 2026) reports over 100 local authorities using it, with benefits for social workers alongside risks of invented details; Nesta also tested public attitudes.",
+  "sources": [
+    "https://beam.org/sector/adult-social-care",
+    "https://www.adalovelaceinstitute.org/report/scribe-and-prejudice/",
+    "https://www.nesta.org.uk/report/ai-sral-magicnotes/",
+    "https://assets.applytosupply.digitalmarketplace.service.gov.uk/g-cloud-14/documents/717297/985901463553519-pricing-document-2026-07-23-0836.pdf"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "granola",
+  "name": "Granola",
+  "vendor": "Granola",
+  "websiteUrl": "https://www.granola.ai",
+  "slice": "meetings-and-transcription",
+  "categorySlug": "meetings",
+  "shortDescription": "Meeting notepad that listens through your own device, with no bot in the call, and fills out the notes you type.",
+  "longDescription": "Granola runs on a Mac, Windows PC, iPhone or Android phone and picks up the sound of whatever call or room you are in, so nothing joins the meeting as a guest. You jot a few words, and when the meeting ends it expands them into notes, decisions and actions, using the transcript and your chosen template. You can then ask questions across past meetings, and paid plans send notes to a sales system or Notion. The audio is deleted once transcribed, so there is no recording to replay. It suits consultants, founders and managers with many calls a day. Because no bot appears, you must tell people yourself that they are being transcribed. A US class action filed in July 2026 disputes its consent and training defaults, and nothing has been decided.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems"
+    ],
+    "why": "It captures live sound from any meeting app or a room on your own device, starts from your calendar, and keeps a searchable store of every meeting. An assistant only sees the files you bring to it.",
+    "assistantInstead": "If you hold one or two meetings a week and already have a transcript, paste it into ChatGPT or Claude and ask for decisions and actions."
+  },
+  "bestFor": "People in back-to-back calls across Zoom, Teams, Meet and in person who want to keep writing their own notes without a bot joining.",
+  "notFor": "Anyone who needs to replay audio or video as proof of what was said, or who wants everyone in the meeting to see a visible recorder.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 14,
+  "pricingNote": "Free plan shows 30 days of meeting history. Business is $14 per user a month, with full history, integrations and API. Enterprise starts from $35 per user. Checked 19 December 2026.",
+  "integrations": [
+    "Slack",
+    "Notion",
+    "HubSpot",
+    "Salesforce",
+    "Attio",
+    "Pipedrive",
+    "Zapier",
+    "Claude"
+  ],
+  "alternatives": [
+    "Fathom AI Notetaker",
+    "Circleback",
+    "Jamie"
+  ],
+  "useCases": [
+    {
+      "slug": "meeting-summaries",
+      "fitScore": 91,
+      "bestFor": "Notes that follow what you chose to write down, for many short meetings in mixed apps and places.",
+      "limitations": "No replay of audio or video after transcription, and free history stops at 30 days.",
+      "implementationNote": "Turn off model training, set a consent line for each call, then build one template for your most common meeting."
+    }
+  ],
+  "evidence": "Barnes & Thornburg law firm confirms it records with no bot and no notice to others, and an independent comparison by Zachary Proser (who earns a referral fee) picks it for bot-free capture.",
+  "sources": [
+    "https://www.granola.ai/pricing",
+    "https://www.granola.ai",
+    "https://btlaw.com/en/insights/alerts/2026/what-the-granola-class-action-means-for-companies-building-and-deploying-conversation-capture-tools",
+    "https://zackproser.com/blog/best-ai-meeting-notes-tools-2026"
+  ],
+  "checkedAt": "2026-12-19"
+}

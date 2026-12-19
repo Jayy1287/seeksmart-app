@@ -1,0 +1,74 @@
+{
+  "slug": "descript",
+  "name": "Descript",
+  "vendor": "Descript",
+  "websiteUrl": "https://www.descript.com",
+  "slice": "video-editing",
+  "categorySlug": "video",
+  "shortDescription": "Edits podcasts and talking videos by editing the transcript, then adds captions, clips and cleaner sound.",
+  "longDescription": "Descript transcribes a recording and links each word to the sound and picture, so cutting a sentence from the text cuts it from the video. It also removes filler words and long pauses across a whole file, cleans up room sound, adds captions, pulls out short clips and translates speech. It can record remote guests and the screen. Its assistant, Underlord, carries out editing requests typed in plain words. Podcasters, trainers, marketers and teachers use it when most of the programme is someone talking. It works online, and the monthly allowance is counted in media hours and AI credits. Style Factory's 2026 test found transcripts mostly reliable but with errors in names and brands, so watch the whole edit before publishing, and clone a voice only with that person's written permission.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "specialised-model"
+    ],
+    "why": "It keeps text, sound, picture and captions in step while you edit, and exports a finished video or podcast file. An assistant can rewrite a transcript but cannot make the matching cuts in your footage by itself.",
+    "assistantInstead": "If you only want a script tightened or show notes written from a transcript, an assistant does that without an editing subscription."
+  },
+  "bestFor": "Podcasters, course makers and marketing teams who turn long spoken recordings into finished episodes and clips.",
+  "notFor": "Action footage, music videos and films that need precise timeline work, or people who must edit without an internet connection.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "media-and-creators",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 24,
+  "pricingNote": "Free plan has 1 media hour a month. Hobbyist is $24, or $16 billed yearly, for 10 hours; Creator is $35, or $24 billed yearly, for 30 hours. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "CapCut",
+    "Riverside",
+    "Adobe Premiere"
+  ],
+  "useCases": [
+    {
+      "slug": "video-editing",
+      "fitScore": 88,
+      "bestFor": "Interviews, lessons and webinars where the words decide the cuts.",
+      "limitations": "Cloud-based and limited by media hours and credits; weak fit for visual storytelling.",
+      "implementationNote": "Correct names in the transcript first, cut for content second, and only then remove fillers and add captions."
+    },
+    {
+      "slug": "clip-repurposing",
+      "fitScore": 79,
+      "bestFor": "Turning one long episode into several captioned short clips.",
+      "limitations": "Suggested clips need a person to judge context, and heavy use consumes AI credits.",
+      "implementationNote": "Pick the three strongest moments yourself, then let it draft extra options to compare."
+    },
+    {
+      "slug": "audio-cleanup",
+      "fitScore": 76,
+      "bestFor": "Improving speech recorded in an ordinary room without audio training.",
+      "limitations": "Strong settings can make a voice sound unnatural; serious repair needs a dedicated audio tool.",
+      "implementationNote": "Compare cleaned and original sound on headphones and lower the strength until the voice sounds real."
+    }
+  ],
+  "evidence": "Style Factory's March 2026 hands-on review (with affiliate links) found transcript-based editing much quicker for spoken video, while noting errors in names and no offline use.",
+  "sources": [
+    "https://www.descript.com/pricing",
+    "https://www.stylefactoryproductions.com/blog/descript-review"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "amberscript",
+  "name": "Amberscript",
+  "vendor": "Amberscript",
+  "websiteUrl": "https://www.amberscript.com/en/",
+  "slice": "meetings-and-transcription",
+  "categorySlug": "meetings",
+  "shortDescription": "European transcription and subtitles by software or native-speaking editors, with files stored in the EU.",
+  "longDescription": "Amberscript, based in Amsterdam, takes audio or video and returns a transcript or subtitles. The quick route is software, which the company itself rates at about 90% accuracy across more than 90 languages, with an online editor to correct speakers and words. The careful route is a native-speaking editor, promised at over 99% accuracy. Exports include Word, plain text and subtitle formats used by broadcasters. Files are stored on servers in the EU and the company holds ISO 27001 certification. Universities, governments, legal teams and broadcasters are its main markets, often to meet rules on captions for video. Staff should read through any automatic text before publishing, and check that the contract covers personal or sensitive data.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "specialised-model"
+    ],
+    "why": "It offers native-speaking editors for European languages and delivers broadcast subtitle files under EU storage, with a stated accuracy. An assistant cannot supply a human check or a finished subtitle file of that standard.",
+    "assistantInstead": "If you need a rough text of a clear recording for your own use, an assistant that accepts audio or a free app is enough."
+  },
+  "bestFor": "Universities, public bodies and media teams in Europe that need captions or transcripts in several languages and EU storage.",
+  "notFor": "People who only want meeting recaps, or buyers outside Europe who need US court formatting.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training",
+    "public-sector",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 22,
+  "pricingNote": "Software plans start at €19 a month (about $22, converted) for 5 hours; €29 buys 10 hours and €49 buys 25. Human work is priced separately by quote or order. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Happy Scribe",
+    "Rev",
+    "Trint"
+  ],
+  "useCases": [
+    {
+      "slug": "audio-transcription",
+      "fitScore": 82,
+      "bestFor": "Dutch, German, French and other European recordings that need a human-checked text.",
+      "limitations": "Software output needs correcting, and the price of human work is not on the main price page.",
+      "implementationNote": "Order one human and one automatic transcript of the same file to see whether the extra cost is justified."
+    },
+    {
+      "slug": "accessible-content",
+      "fitScore": 77,
+      "bestFor": "Captions for lectures and public videos that must meet accessibility rules.",
+      "limitations": "Covers captions and text, not the rest of a website or document accessibility check.",
+      "implementationNote": "List the videos with the most viewers first and agree one subtitle style before ordering in bulk."
+    }
+  ],
+  "evidence": "Vendor sources only: the site states ISO 27001 certification, EU storage and accuracy levels. Utrecht University has a staff manual for it, but that page could not be opened.",
+  "sources": [
+    "https://www.amberscript.com/en/",
+    "https://www.amberscript.com/en/pricing/"
+  ],
+  "checkedAt": "2026-12-19"
+}

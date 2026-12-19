@@ -1,0 +1,75 @@
+{
+  "slug": "fireflies-ai",
+  "name": "Fireflies.ai",
+  "vendor": "Fireflies.ai",
+  "websiteUrl": "https://fireflies.ai",
+  "slice": "meetings-and-transcription",
+  "categorySlug": "meetings",
+  "shortDescription": "Records and transcribes team calls in many languages, then passes notes to sales systems and flags topics across calls.",
+  "longDescription": "Fireflies joins Zoom, Google Meet, Teams and other calls as a visible guest, or records through a browser extension or desktop app without one. It shows live notes, then keeps the transcript, summary and tasks in a shared team library. Managers can follow chosen topics, talking time and questions across everyone's calls, and rules decide what gets recorded and shared. Notes flow into Salesforce, HubSpot, Slack and other systems, and an API lets a developer pull transcripts. Sales, recruiting and support teams use it as a common record. English is the main language; the maker labels its other 100 or so languages as beta. US lawsuits over voice data have been brought against several note-takers including this one, so get consent from every participant and take advice on local law.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously",
+      "real-world-input"
+    ],
+    "why": "It attends a whole team's calls without being asked each time, tracks topics across hundreds of them and writes notes into the sales system. An assistant works on one transcript at a time, after someone fetches it.",
+    "assistantInstead": "If only you need notes from a few calls, use the transcript from Zoom, Meet or Teams and ask an assistant to summarise it."
+  },
+  "bestFor": "Sales, recruiting and customer teams of five or more who want one searchable library of calls and notes in their sales system.",
+  "notFor": "Solo users who prefer discreet notes, strictly confidential talks, or teams mainly working in a language still marked as beta.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 18,
+  "pricingNote": "Free plan has 400 minutes of storage per team and limited summaries. Pro is $18 and Business $29 per seat a month, or $10 and $19 billed yearly. Checked 19 December 2026.",
+  "integrations": [
+    "Zoom",
+    "Google Meet",
+    "Microsoft Teams",
+    "Salesforce",
+    "HubSpot",
+    "Slack",
+    "Zapier"
+  ],
+  "alternatives": [
+    "Fathom AI Notetaker",
+    "tl;dv",
+    "Avoma"
+  ],
+  "useCases": [
+    {
+      "slug": "meeting-summaries",
+      "fitScore": 84,
+      "bestFor": "A shared library of everyone's calls, with topic tracking and recording rules.",
+      "limitations": "Team analytics need Business, and a visible bot can unsettle guests unless you use the app instead.",
+      "implementationNote": "Start with one team, record internal calls first, and write down which outside meetings must never be captured."
+    },
+    {
+      "slug": "crm-update-automation",
+      "fitScore": 76,
+      "bestFor": "Attaching call notes and tasks to the right customer in Salesforce or HubSpot.",
+      "limitations": "It logs notes well; deciding which deal fields to change still needs a person or extra setup.",
+      "implementationNote": "Connect a test account first and check that notes land on the right contact for two weeks."
+    }
+  ],
+  "evidence": "Zachary Proser's March 2026 comparison, with no affiliate tie to Fireflies, picks it for passing call results to sales systems; a law firm alert notes pending claims against note-takers.",
+  "sources": [
+    "https://fireflies.ai/pricing",
+    "https://fireflies.ai/integrations",
+    "https://zackproser.com/blog/best-ai-meeting-notes-tools-2026",
+    "https://btlaw.com/en/insights/alerts/2026/what-the-granola-class-action-means-for-companies-building-and-deploying-conversation-capture-tools"
+  ],
+  "checkedAt": "2026-12-19"
+}

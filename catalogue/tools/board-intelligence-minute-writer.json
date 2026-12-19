@@ -1,0 +1,61 @@
+{
+  "slug": "board-intelligence-minute-writer",
+  "name": "Minute Writer",
+  "vendor": "Board Intelligence",
+  "websiteUrl": "https://www.boardintelligence.com/minutes",
+  "slice": "meetings-and-transcription",
+  "categorySlug": "meetings",
+  "shortDescription": "Drafts formal board and committee minutes in the company's house style from a recording, transcript or typed notes.",
+  "longDescription": "Minute Writer is made for company secretaries who must produce formal minutes, not a chatty recap. It can transcribe an in-person, online or hybrid meeting and tell speakers apart, and recording can be paused when talk goes off the record. It splits the discussion by agenda item, joins points made at different times, and drafts decisions and actions in a set style with standard wording. Typed notes or a transcript from elsewhere also work. Retention rules decide when recordings are deleted, and the maker says content is not used for training. It sits beside a board portal from the same company. The company secretary must check the draft, take legal advice on keeping recordings, and have the chair and board approve the final minutes.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "It handles capture, pausing, deletion rules, house style and agenda structure in one controlled board system, so confidential talk is not spread over general apps. An assistant offers none of those controls by default.",
+    "assistantInstead": "For an informal team or club committee, an assistant can turn your typed notes into tidy minutes at no extra cost."
+  },
+  "bestFor": "Company secretaries and governance teams who minute several formal boards and committees each month.",
+  "notFor": "Sales calls, stand-ups and small teams that just need a quick recap, or buyers who want a public price and instant sign-up.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "banking-and-payments",
+    "insurance-operations",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; you book a demo and ask for a quote. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Diligent",
+    "ClerkMinutes",
+    "Microsoft Copilot"
+  ],
+  "useCases": [
+    {
+      "slug": "meeting-summaries",
+      "fitScore": 84,
+      "bestFor": "Formal minutes for boards, audit committees and regulated firms.",
+      "limitations": "Price needs a quote, and the draft still needs a trained minute-taker to decide what belongs on record.",
+      "implementationNote": "Agree with legal counsel when recordings are deleted, then compare drafts with two past sets of approved minutes."
+    }
+  ],
+  "evidence": "Vendor sources only: Cambridge Building Society's head of executive support says it returns 60% of the time spent on minutes; no independent review was found.",
+  "sources": [
+    "https://www.boardintelligence.com/minutes",
+    "https://www.boardintelligence.com/clients/apex-group"
+  ],
+  "checkedAt": "2026-12-19"
+}

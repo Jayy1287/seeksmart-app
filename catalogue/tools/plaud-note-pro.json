@@ -1,0 +1,63 @@
+{
+  "slug": "plaud-note-pro",
+  "name": "Plaud Note Pro",
+  "vendor": "Plaud",
+  "websiteUrl": "https://www.plaud.ai/products/plaud-note-pro",
+  "slice": "meetings-and-transcription",
+  "categorySlug": "meetings",
+  "shortDescription": "Card-sized recorder for rooms and mobile phone calls, with an app that transcribes and summarises what it heard.",
+  "longDescription": "Plaud Note Pro is a 30 gram recorder about the size of a bank card, with four microphones and a small screen. Put it on the table for a meeting or site visit, or fix it to the back of a phone, where it picks up a call through vibration. Recordings sync to the Plaud app, which sends them to its cloud, writes a transcript in one of more than 112 languages and makes a summary from a template. PCWorld found the range and battery life good, with 30 to 50 hours of recording, but disliked the special charging cable and running costs. It suits people whose important conversations do not happen on a computer. Tell everyone before recording: many places require all parties to agree, above all on phone calls.",
+  "edge": {
+    "types": [
+      "real-world-input"
+    ],
+    "why": "It is a physical recorder that captures a whole room or an ordinary mobile call, all day, without a laptop or app running. No assistant can hear those conversations by itself.",
+    "assistantInstead": "If you record one talk now and then, use the voice recorder on your phone and upload the file to an assistant or a transcription service."
+  },
+  "bestFor": "Estate agents, consultants, surveyors, tradespeople and reporters whose conversations happen face to face or on a mobile.",
+  "notFor": "People whose meetings are all on a laptop, anyone who must keep audio off the cloud, and calls taken through headphones.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "The device is $179 once and includes 300 transcription minutes a month. Pro is $99.99 a year for 1,200 minutes a month and Unlimited is $239.99 a year. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Notta Memo",
+    "Granola on a phone",
+    "MeetGeek Wave"
+  ],
+  "useCases": [
+    {
+      "slug": "meeting-summaries",
+      "fitScore": 82,
+      "bestFor": "Face-to-face meetings, visits and mobile calls that no meeting bot could attend.",
+      "limitations": "Needs a device and, for regular users, a yearly plan on top; will not capture calls on headphones.",
+      "implementationNote": "Test it on a noisy room and one phone call, and agree a spoken consent line before using it with clients."
+    },
+    {
+      "slug": "audio-transcription",
+      "fitScore": 74,
+      "bestFor": "Capturing clear source audio in the field and getting a transcript the same day.",
+      "limitations": "Files are processed in the cloud, and heavy use passes the 300 free minutes quickly.",
+      "implementationNote": "Use the enhanced mode for rooms up to about 16 feet, then correct speaker names while you still remember them."
+    }
+  ],
+  "evidence": "PCWorld tested it with meetings and calls and rated it 4.5 out of 5, praising battery life and transcription while criticising subscription cost and the charging cable.",
+  "sources": [
+    "https://www.plaud.ai/products/plaud-note-pro",
+    "https://www.plaud.ai/pages/plaud-note-pro",
+    "https://www.pcworld.com/article/3168220/plaud-note-pro-review.html"
+  ],
+  "checkedAt": "2026-12-19"
+}

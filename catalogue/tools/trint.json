@@ -1,0 +1,68 @@
+{
+  "slug": "trint",
+  "name": "Trint",
+  "vendor": "Trint",
+  "websiteUrl": "https://trint.com",
+  "slice": "meetings-and-transcription",
+  "categorySlug": "media-and-journalism",
+  "shortDescription": "Newsroom transcription for live feeds and recordings, with shared checking of quotes and links to broadcast systems.",
+  "longDescription": "Trint turns a live camera feed, a phone recording or a batch of archive files into text while a story is still moving. Several journalists can open the same transcript, play back any line to check a quote, mark the parts they want and build a script or a rough cut from them. It transcribes in more than 50 languages and translates into more than 70. It connects to newsroom production and media storage systems, so text and time codes stay with the footage. Data can be held in the EU or the US, and the maker says it does not train its models on transcripts. Broadcasters, news agencies and sports media teams use it. Reporters must play back every quote before publishing, above all with accents, crosstalk or translated speech.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "It transcribes a live feed for a whole desk at once and returns timed text to broadcast and archive systems. An assistant has no live feed, shared playback or connection to those systems.",
+    "assistantInstead": "For one finished interview, a low-cost transcription app plus an assistant to find the strongest quotes will do."
+  },
+  "bestFor": "News, sport and production teams that share footage and need checked quotes within minutes, often in several languages.",
+  "notFor": "Freelancers with a few interviews a month, for whom seat pricing is hard to justify, and formal court transcripts.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "The public site sends you to an app page for plans, and prices there could not be read. Competitors describe it as priced per seat, so check before a trial. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Good Tape",
+    "Rev",
+    "Amberscript"
+  ],
+  "useCases": [
+    {
+      "slug": "audio-transcription",
+      "fitScore": 88,
+      "bestFor": "Live events and daily interviews handled by a desk of journalists.",
+      "limitations": "Poor value for occasional users, and no human correction service was seen on its site.",
+      "implementationNote": "Trial it on one live press conference, with a named person checking each quote against playback."
+    },
+    {
+      "slug": "fact-checking-and-verification",
+      "fitScore": 64,
+      "bestFor": "Confirming the exact words and time of a quote before it is published.",
+      "limitations": "Verifies what was said on tape, not whether the statement is true.",
+      "implementationNote": "Make playback of every quoted line a required step and keep the time code in the story notes."
+    }
+  ],
+  "evidence": "Vendor sources only: named newsroom users in customer stories include AFP, POLITICO Europe and the San Francisco Chronicle; no independent accuracy test was found.",
+  "sources": [
+    "https://trint.com/",
+    "https://trint.com/trint-for-newsrooms",
+    "https://trint.com/blog/customer-story-politico"
+  ],
+  "checkedAt": "2026-12-19"
+}

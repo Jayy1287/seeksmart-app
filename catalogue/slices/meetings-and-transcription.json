@@ -1,0 +1,139 @@
+{
+  "slice": "meetings-and-transcription",
+  "checkedAt": "2026-12-19",
+  "summary": "AI is now dependable at getting most spoken words onto the page and drafting a useful recap within minutes. It still mishears names, numbers and accents, mixes up speakers, and can state a decision nobody made, so a person who was there must check it. Consent is the other weak point: several US lawsuits over note-takers were open in 2026, and bot-free tools leave it to you to tell people.",
+  "useCases": [
+    {
+      "slug": "meeting-summaries",
+      "outcome": "Everyone leaves a meeting with the same short record of what was decided, who does what and by when.",
+      "painPoints": [
+        "One person misses the discussion because they are busy writing",
+        "Promises made in a call are forgotten by the next day",
+        "Formal minutes take longer to type up than the meeting itself"
+      ],
+      "requiredInputs": [
+        "Agreement from everyone present to be recorded",
+        "A clear microphone, or access to the online call",
+        "An agenda and the correct spelling of names and projects"
+      ],
+      "successMetrics": [
+        "Minutes from end of meeting to notes sent out",
+        "Share of action points finished on time",
+        "Corrections needed per set of notes"
+      ],
+      "implementationSteps": [
+        "Decide which meetings may be recorded and how you will ask permission",
+        "Try one tool on five ordinary meetings",
+        "Have someone who attended correct names, figures and decisions",
+        "Set how long recordings are kept, then delete on schedule"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 days",
+      "asks": [
+        "I can't listen and take notes at the same time",
+        "Nobody remembers what we agreed in last week's meeting",
+        "It takes me two days to type up the council minutes",
+        "I need notes from a parents' evening or a site visit, not a video call",
+        "Can something write up my home visits for me?",
+        "We keep having the same meeting because no one wrote it down",
+        "I had a long phone call with a supplier and forgot half of it",
+        "회의록 쓰는 데 시간이 너무 오래 걸려요",
+        "How do I get minutes done for our board without typing everything?"
+      ]
+    },
+    {
+      "slug": "audio-transcription",
+      "outcome": "A recording becomes accurate, searchable text with speakers marked, ready to quote, study or caption.",
+      "painPoints": [
+        "An hour of recording takes most of a day to type",
+        "Finding one sentence means playing the whole file again",
+        "Private interviews cannot be sent to just any website"
+      ],
+      "requiredInputs": [
+        "The clearest recording you can get",
+        "Permission from the people recorded",
+        "A decision on whether it may leave your computer and whether a person must check it"
+      ],
+      "successMetrics": [
+        "Wrong words per hundred in a sample you check by ear",
+        "Hours from recording to finished text",
+        "Cost per hour of audio"
+      ],
+      "implementationSteps": [
+        "Sort recordings by how private they are and how exact the text must be",
+        "Test the same ten minutes in two tools",
+        "Correct names and unclear passages while playing the sound",
+        "Pay for a human check on anything you will publish, file or quote"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 days",
+      "asks": [
+        "I have hours of interviews on my phone and need them typed up",
+        "How can I turn my grandad's tapes into writing?",
+        "I need a written copy of a recording for my solicitor",
+        "My lecturer talks too fast and I want the lecture as text",
+        "I have to type up 20 interviews for my dissertation and they are confidential",
+        "I need to find the bit where she said that, but the recording is three hours long",
+        "We need words on the screen for our school videos",
+        "录音太长了，有没有办法自动变成文字？"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "finish-public-minutes-sooner",
+      "name": "Finish public meeting minutes in hours, not days",
+      "description": "Use a tool made for formal minutes to draft from the recording and agenda, then have the clerk or secretary check each motion, vote and name before approval.",
+      "painPoint": "One clerk or secretary replays long meetings for hours while residents, directors and staff wait for the record.",
+      "expectedBenefit": "Draft minutes are ready the same or next day, and the minute-taker spends time checking instead of typing.",
+      "startingPoint": "Run last month's meeting through a free trial or demo and compare the draft with the minutes already approved.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Staff hours per meeting",
+        "Days from meeting to published draft",
+        "Corrections made at approval"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "public-sector",
+        "nonprofits",
+        "finance-and-accounting"
+      ],
+      "useCases": [
+        "meeting-summaries",
+        "citizen-services"
+      ]
+    },
+    {
+      "slug": "cut-write-up-time-after-visits",
+      "name": "Cut write-up time after visits and interviews",
+      "description": "Record visits and interviews with permission, get a structured draft the same day, and have the worker correct it while the conversation is fresh.",
+      "painPoint": "Social workers, researchers and reporters spend evenings typing up conversations, and details fade before they get to them.",
+      "expectedBenefit": "More attention for the person in the room and records finished on the day, as long as every draft is checked.",
+      "startingPoint": "Choose one kind of visit or interview, write a consent script, and test with a small group for a month.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "4-12 weeks",
+      "successMetrics": [
+        "Share of records finished the same day",
+        "Time spent writing up per visit",
+        "Errors found in a monthly sample against the audio"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "public-sector",
+        "science-and-academia",
+        "media-and-creators"
+      ],
+      "useCases": [
+        "meeting-summaries",
+        "audio-transcription"
+      ]
+    }
+  ],
+  "gaps": "No independent 2026 test comparing accuracy across these tools was found; most rankings are written by vendors. Trint, Auphonic and Good Tape plan prices could not be read, and Happy Scribe refused access. Japan has good local products (Rimo, Otolio) left for the East Asia slice. No strong dedicated tool was confirmed for Arabic, Latin American or African meeting minutes, though these regions were not searched in depth here."
+}

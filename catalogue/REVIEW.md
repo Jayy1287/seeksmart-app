@@ -35,6 +35,7 @@ it is settled.
 - legal-disputes-ip: Solve Intelligence, Supio, Mary, MarqVision
 - people-operations: Quinyx
 - workplace-learning: outcome claims, above all Bodyswaps and Axonify; Yoodli's monthly price
+- meetings-and-transcription: Rev, Trint, Amberscript, Minute Writer, Fyxer; Trint and Auphonic prices
 - recruiting: LinkedIn Hiring Assistant
 - customer-insight: Appbot, Chattermill, Conjointly, Dovetail, Enterpret, Lyssna, Tastewise
 
@@ -54,7 +55,7 @@ social-and-influence.
 
 ## Candidates
 - First reserves: TestGorilla, Moka AI (for the Asia areas), Entropik Decode, Nabla, HeartFlow, Track3D, Lorikeet
-- Site blocked, vet by hand: Leena AI, EvenUp, Jus AI (accepted from outside reviews), Drata (accepted from trade press), Vincent by Clio, Medallia (pricing page only), Riskified (rejected partly for this), Buildxact, Hand Talk, INDmoney, Envision
+- Site blocked, vet by hand: Happy Scribe, Leena AI, EvenUp, Jus AI (accepted from outside reviews), Drata (accepted from trade press), Vincent by Clio, Medallia (pricing page only), Riskified (rejected partly for this), Buildxact, Hand Talk, INDmoney, Envision
 - Suggested for another slice: UMU (region-east-asia), Synthesia (video-generation), Keeper and Basis (tax-and-audit), Botpress (ai-infrastructure)
 - Not vetted: Darwinbox, Buk, Flip, 7shifts (restaurants), Corsearch, CompuMark, MikeLegal, Rocket Lawyer, Klak, OpenCFO, Treasy, LeverPro, Abacum, Runway, Byron, Magnetic, 11x, Orum, Lusha, FullEnrich, Adobe LLM Optimizer, BrightLocal, Replicant, Level AI, Krisp, Bloomreach, Coveo, Inriver, Plytix, FASHN, Cognigy, Channel Talk, Zoho Desk, Lunit, Harrison.ai
 

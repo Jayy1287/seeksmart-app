@@ -1,0 +1,66 @@
+{
+  "slug": "noscribe",
+  "name": "noScribe",
+  "vendor": "Kai Dröge",
+  "websiteUrl": "https://github.com/kaixxx/noScribe",
+  "slice": "meetings-and-transcription",
+  "categorySlug": "research",
+  "shortDescription": "Free program that transcribes interviews entirely on your own computer, with speaker labels and a correction editor.",
+  "longDescription": "noScribe is an open-source program for Windows, Mac and Linux written by a sociologist who does interview research. You choose a recording, the language and the number of speakers, and it works through the file on your own machine, so nothing is uploaded. It tells up to eight speakers apart, handles about 60 languages with varying quality, and can keep or leave out filler words and pauses. A built-in editor plays the sound beside the text while you correct it. It is slow: George Mason University library says an hour of interview takes one to three hours to process, so people often leave it running overnight. Researchers, students and reporters use it for confidential material. You must check the text against the audio, as errors and invented phrases can occur.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "It runs speech recognition and speaker separation on your own computer with no upload, for recordings of any number at no cost. A cloud assistant has to receive the confidential file first.",
+    "assistantInstead": "If the recording is not sensitive and you have consent to upload it, an online service or an assistant that takes audio is faster."
+  },
+  "bestFor": "Students, social researchers and journalists with confidential interviews, no budget and time to let the computer work.",
+  "notFor": "Live meetings, people with an old or slow computer, or anyone who needs support staff and a finished transcript today.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "science-and-academia",
+    "media-and-creators",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free and open source under GPL-3.0, with no paid version. The author warns that a website selling transcription under the noScribe name is unrelated. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "MacWhisper",
+    "Buzz",
+    "Good Tape"
+  ],
+  "useCases": [
+    {
+      "slug": "audio-transcription",
+      "fitScore": 86,
+      "bestFor": "Confidential research or press interviews that must not leave your computer.",
+      "limitations": "Large download, and one hour of sound can take one to three hours to process.",
+      "implementationNote": "Follow the link on the GitHub page only, test a five-minute clip, then queue full interviews overnight."
+    },
+    {
+      "slug": "qualitative-analysis",
+      "fitScore": 66,
+      "bestFor": "Preparing speaker-labelled text before coding interviews in analysis software.",
+      "limitations": "It prepares the text only; finding themes is a separate job for you or another tool.",
+      "implementationNote": "Decide with your supervisor how pauses and fillers are marked before transcribing the whole set."
+    }
+  ],
+  "evidence": "George Mason University's library guide lists it for research interviews, noting local processing, automatic speaker detection, about 60 languages and one to three hours of work per hour of audio.",
+  "sources": [
+    "https://github.com/kaixxx/noScribe",
+    "https://infoguides.gmu.edu/qual/faqs"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "fathom-ai-notetaker",
+  "name": "Fathom AI Notetaker",
+  "vendor": "Fathom",
+  "websiteUrl": "https://www.fathom.ai",
+  "slice": "meetings-and-transcription",
+  "categorySlug": "meetings",
+  "shortDescription": "Records, transcribes and summarises video calls, with unlimited recordings kept on its free plan for individuals.",
+  "longDescription": "Fathom joins Zoom, Google Meet or Microsoft Teams calls, or records from a Mac without a bot in a beta version, and keeps the recording, transcript and a summary. You can jump from a point in the summary to that moment in the call, cut a clip to share and search past calls. Paid plans add action items, fuller summaries and questions across calls; Business writes meeting results into sales system fields and scores calls against your own criteria. It is used by freelancers, customer teams and small sales teams. Everyone should agree to the recording first, and someone should check names, figures and promises before a summary is sent on. This is not the Fathom that makes financial reports from accounting ledgers.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems"
+    ],
+    "why": "It attends scheduled calls, stores video tied to each line of the transcript, and on Business updates sales records after the meeting. An assistant has no seat in the call and keeps no recordings.",
+    "assistantInstead": "If your company already records and transcribes meetings in Teams or Zoom, give that transcript to an assistant and skip another recorder."
+  },
+  "bestFor": "Individuals and small teams who want every video call recorded and searchable at no cost, with clips to share afterwards.",
+  "notFor": "In-person meetings without a laptop, or organisations that ban outside recorders or need bot-free capture on Windows today.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 20,
+  "pricingNote": "Free for individuals with unlimited recordings and transcripts. Premium is $20 a month. Team is $19 and Business $34 per user a month, both with two users minimum. Checked 19 December 2026.",
+  "integrations": [
+    "Zoom",
+    "Google Meet",
+    "Microsoft Teams",
+    "HubSpot",
+    "Salesforce",
+    "Slack",
+    "Asana",
+    "Notion"
+  ],
+  "alternatives": [
+    "Granola",
+    "Fireflies.ai",
+    "tl;dv"
+  ],
+  "useCases": [
+    {
+      "slug": "meeting-summaries",
+      "fitScore": 89,
+      "bestFor": "A full record of client and team video calls when there is no budget for a recorder.",
+      "limitations": "Action items need Premium, and bot-free recording is still a Mac beta.",
+      "implementationNote": "Connect one calendar, choose which meetings it may join, and tell guests in the invitation that calls are recorded."
+    },
+    {
+      "slug": "crm-update-automation",
+      "fitScore": 72,
+      "bestFor": "Small sales teams that want call results copied into HubSpot or Salesforce fields.",
+      "limitations": "Field updates are only on the Business plan, with at least two seats.",
+      "implementationNote": "Map three or four fields first and compare them with ten calls before letting the whole team rely on it."
+    }
+  ],
+  "evidence": "Zachary Proser's March 2026 comparison, which discloses no affiliate tie to Fathom, picks it as the strong free individual plan; the pricing page confirms unlimited free recording and transcription.",
+  "sources": [
+    "https://www.fathom.ai/pricing",
+    "https://zackproser.com/blog/best-ai-meeting-notes-tools-2026"
+  ],
+  "checkedAt": "2026-12-19"
+}

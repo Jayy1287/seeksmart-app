@@ -1,0 +1,66 @@
+{
+  "slug": "clerkminutes",
+  "name": "ClerkMinutes",
+  "vendor": "HeyGov",
+  "websiteUrl": "https://www.clerkminutes.com",
+  "slice": "meetings-and-transcription",
+  "categorySlug": "public-and-nonprofit",
+  "shortDescription": "Turns a council meeting recording and its agenda into draft public minutes with motions and seconds shown.",
+  "longDescription": "A town or village clerk uploads the agenda and the recording of a public meeting. ClerkMinutes works out who spoke, lines the discussion up with each agenda item and drafts minutes that show motions and who seconded them. The clerk edits the draft in a page that works much like an online document, adjusts length and tone, exports it to Word or PDF and can publish agendas and minutes on the council website. An agenda builder is included. It is aimed at small US municipalities where one person does the minutes on top of other work. The clerk must check names, votes and the wording of motions against the recording, and the council still has to approve the minutes before they become the official record.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "It matches hours of recorded debate to the agenda, keeps speaker names and motions in the layout councils need, and publishes to the council website. An assistant needs a transcript first and has no place to publish.",
+    "assistantInstead": "For a short committee meeting with a ready transcript, an assistant can draft minutes from the agenda if you check each motion yourself."
+  },
+  "bestFor": "Clerks of small towns, villages, school boards and special districts who type up long public meetings by hand.",
+  "notFor": "Private company boards, and councils outside the US that follow different minute-taking rules or need a formal tender.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Sold to US municipalities and shaped around motions, seconds and US council practice."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 99,
+  "pricingNote": "Starter is $99 a month billed yearly ($1,188) for 5 meetings a month and 3 users; Growth is $249 a month billed yearly. 14-day free trial. Paying monthly costs more. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Hamlet",
+    "Minute Writer",
+    "Minute (UK government pilot)"
+  ],
+  "useCases": [
+    {
+      "slug": "meeting-summaries",
+      "fitScore": 87,
+      "bestFor": "Draft minutes for council, planning board and committee meetings.",
+      "limitations": "Starter covers only 5 meetings a month, and it depends on a clear recording.",
+      "implementationNote": "Upload last month's meeting first and compare the draft with the approved minutes before changing your routine."
+    },
+    {
+      "slug": "citizen-services",
+      "fitScore": 66,
+      "bestFor": "Publishing agendas and minutes where residents can find them.",
+      "limitations": "Covers meeting papers only, not permits, payments or residents' questions.",
+      "implementationNote": "Decide which boards go online first and who signs off the draft before it is published."
+    }
+  ],
+  "evidence": "Government Technology (April 2026) interviewed the town clerk of Long View, North Carolina, who uses it to shorten the job; the saving of about five hours a meeting is the company's own figure.",
+  "sources": [
+    "https://www.clerkminutes.com/",
+    "https://www.clerkminutes.com/pricing",
+    "https://www.govtech.com/artificial-intelligence/ai-takes-the-drudgery-out-of-compiling-meeting-minutes"
+  ],
+  "checkedAt": "2026-12-19"
+}

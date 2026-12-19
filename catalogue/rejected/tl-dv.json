@@ -1,0 +1,8 @@
+{
+  "slug": "tl-dv",
+  "name": "tl;dv",
+  "websiteUrl": "https://tldv.io",
+  "slice": "meetings-and-transcription",
+  "reason": "Solid video call recorder, but nothing separates it from Fathom, which keeps unlimited recordings free, or Fireflies.ai for team analysis. Its pricing page could not be read without scripts, and accuracy claims found were its own.",
+  "checkedAt": "2026-12-19"
+}

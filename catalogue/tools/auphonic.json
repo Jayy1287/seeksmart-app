@@ -1,0 +1,71 @@
+{
+  "slug": "auphonic",
+  "name": "Auphonic",
+  "vendor": "Auphonic",
+  "websiteUrl": "https://auphonic.com",
+  "slice": "voice-and-audio",
+  "categorySlug": "audio",
+  "shortDescription": "Balances voices, cuts noise and sets correct loudness on finished podcasts, lectures and broadcast audio.",
+  "longDescription": "Auphonic is the last step before a spoken recording is published. You upload a file, or several tracks from one conversation, and it evens out quiet and loud speakers, reduces hum, noise and room echo, removes clicks and harsh sounds, and brings the whole programme to a chosen loudness standard. It can also cut silences and filler words, write a transcript and chapters, and send the result to a podcast host. Watched folders and an API let a university or radio station process files without anyone at the desk. Podcasters, lecturers and small broadcasters use it instead of hiring a sound engineer for routine work. It will not rescue a badly broken recording. Listen to the result before release, since strong noise removal can thin a voice.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output",
+      "runs-continuously"
+    ],
+    "why": "It applies trained audio processing and exact loudness targets to the sound file and can run unattended on new files in a folder. An assistant can explain loudness but does not deliver a mastered programme reliably.",
+    "assistantInstead": "If you only want advice on microphones or a list of settings for your own audio editor, ask an assistant."
+  },
+  "bestFor": "Podcasters, lecture-recording teams and small stations that publish speech regularly and want the same level each time.",
+  "notFor": "Music mastering, live calls, and heavily damaged or overlapping recordings that need a skilled engineer.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "media-and-creators",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free for 2 hours of audio a month, with a short Auphonic jingle added. Paid plans run from 9 to 250 hours a month or as one-off credits; amounts could not be read on the page. Checked 19 December 2026.",
+  "integrations": [
+    "DaVinci Resolve"
+  ],
+  "alternatives": [
+    "iZotope Ozone",
+    "Adobe Podcast",
+    "Descript"
+  ],
+  "useCases": [
+    {
+      "slug": "audio-cleanup",
+      "fitScore": 90,
+      "bestFor": "Speech programmes with uneven speakers that must meet a loudness standard.",
+      "limitations": "Automatic settings limit fine control, and it processes finished files, not live sound.",
+      "implementationNote": "Make a preset from one good episode, then apply it to each new file and check the first minute by ear."
+    },
+    {
+      "slug": "audio-transcription",
+      "fitScore": 64,
+      "bestFor": "Getting a transcript and chapters from the same upload as the sound mix.",
+      "limitations": "Transcription is an extra here, without human checking or newsroom collaboration.",
+      "implementationNote": "Use it for show notes, and correct guest names before the transcript goes on your site."
+    }
+  ],
+  "evidence": "Podcast host Buzzsprout publishes a full guide recommending it for levelling and loudness; Auphonic's own news shows updates as recent as 8 December 2026.",
+  "sources": [
+    "https://auphonic.com/features",
+    "https://auphonic.com/pricing",
+    "https://www.buzzsprout.com/blog/auphonic-for-podcasters"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "krisp",
+  "name": "Krisp",
+  "vendor": "Krisp Technologies",
+  "websiteUrl": "https://krisp.ai",
+  "slice": "voice-and-audio",
+  "categorySlug": "audio",
+  "shortDescription": "Removes background noise on both sides of live calls, softens hard-to-follow accents and takes notes without a bot.",
+  "longDescription": "Krisp sits between your microphone and whichever calling app you use. During the call it strips out barking dogs, keyboards, echoes and other voices, from your side and from the people you hear. It can also change how an accent sounds, either for what you send or only for what you hear; SiliconANGLE reports that the listener version runs on the local device. The same desktop app records, transcribes and summarises calls without sending a guest into the meeting, and works in person through a phone. Remote workers and call centres are the main users, with a separate edition for agents. Accent conversion is a sensitive choice: ask staff first and never impose it. People must also be told when a call is being recorded, since no bot will show them.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It processes live sound in the instant before it reaches the call, in any calling app. An assistant cannot sit in your microphone line or remove a noise while someone is speaking.",
+    "assistantInstead": "If your calls are in a quiet room, the noise setting in Zoom, Teams or Meet plus an assistant for the transcript is enough."
+  },
+  "bestFor": "People and call teams who take calls from noisy homes, shared offices or floors full of other agents.",
+  "notFor": "Cleaning recordings after the event, music, or people who want video of their meetings organised for a large sales team.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 16,
+  "pricingNote": "Core is $16 per user a month, or $8 billed yearly; Advanced is $30, or $15 yearly. A 7-day free trial is offered. Call centre plans start at $15 per agent billed yearly. Checked 19 December 2026.",
+  "integrations": [
+    "Salesforce",
+    "ConnectWise",
+    "Claude",
+    "ChatGPT"
+  ],
+  "alternatives": [
+    "Sanas",
+    "NVIDIA Broadcast",
+    "Granola"
+  ],
+  "useCases": [
+    {
+      "slug": "audio-cleanup",
+      "fitScore": 84,
+      "bestFor": "Live noise and echo removal on every call, whatever app is used.",
+      "limitations": "Works on live calls; it is not a studio tool for repairing finished recordings.",
+      "implementationNote": "Set Krisp as the microphone and speaker in each calling app, then make a test call with a fan or radio on."
+    },
+    {
+      "slug": "meeting-summaries",
+      "fitScore": 73,
+      "bestFor": "People already paying for quiet calls who also want bot-free notes.",
+      "limitations": "Notes are less developed for team analysis than dedicated call libraries.",
+      "implementationNote": "Switch on recording only for agreed meetings and tell guests, as nobody will see a bot join."
+    },
+    {
+      "slug": "call-centre-quality",
+      "fitScore": 68,
+      "bestFor": "Helping agents be heard and understood on busy floors.",
+      "limitations": "Scoring and compliance checks are sold in a separate edition with its own quote.",
+      "implementationNote": "Trial it with volunteer agents and compare repeat requests and handling time before wider use."
+    }
+  ],
+  "evidence": "SiliconANGLE (March 2026) covered its listener-side accent feature and on-device processing; performance figures for conversions and noise removal come from Krisp itself.",
+  "sources": [
+    "https://krisp.ai/pricing/",
+    "https://krisp.ai/",
+    "https://siliconangle.com/2026/03/03/krisp-launches-listener-side-real-time-accent-conversion/"
+  ],
+  "checkedAt": "2026-12-19"
+}

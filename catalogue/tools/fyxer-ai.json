@@ -1,0 +1,77 @@
+{
+  "slug": "fyxer-ai",
+  "name": "Fyxer",
+  "vendor": "Fyxer",
+  "websiteUrl": "https://www.fyxer.com",
+  "slice": "personal-productivity",
+  "categorySlug": "productivity",
+  "shortDescription": "Sorts your Gmail or Outlook inbox, drafts replies in your own style and turns meetings into follow-ups.",
+  "longDescription": "Fyxer connects to a Gmail or Outlook account and works in the background. New messages are labelled by what they need, such as a reply or just reading, and a draft answer written in your usual tone waits in the drafts folder. Nothing in the drafts folder goes out until you send it. It also records meetings, writes notes and keeps a running list of promised follow-ups. In the team version, shared spaces gather the emails and meetings about one client, so a colleague can ask where things stand. Estate agents, recruiters, consultants and agencies are typical users. You must read each draft, above all for prices, dates and commitments, and check whether client contracts allow an outside service to read your mail. Ask guests before it records a meeting.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It watches the inbox all day, labels mail and leaves finished drafts in place, using your past messages and meetings. An assistant has to be opened and asked each time unless you build and maintain that routine.",
+    "assistantInstead": "If you get fewer than about 30 emails a day that need thought, paste the hard ones into an assistant and answer the rest yourself."
+  },
+  "bestFor": "Client-facing people with a crowded Gmail or Outlook inbox who want drafts waiting without learning a new email app.",
+  "notFor": "Workplaces that forbid outside access to mail, and users who already have drafting built into their company email plan.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "real-estate",
+    "consulting-and-agencies",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 49,
+  "pricingNote": "The page shows Pro at $49 per person a month, or $37 billed yearly, and Team at $99, or $64 billed yearly, with monthly credits. 7-day trial. Checked 19 December 2026.",
+  "integrations": [
+    "Gmail",
+    "Outlook",
+    "Slack",
+    "Microsoft Teams",
+    "Google Calendar",
+    "Zoom",
+    "HubSpot"
+  ],
+  "alternatives": [
+    "Superhuman",
+    "Shortwave",
+    "Microsoft Copilot"
+  ],
+  "useCases": [
+    {
+      "slug": "email-management",
+      "fitScore": 83,
+      "bestFor": "Busy Gmail or Outlook inboxes full of similar client questions.",
+      "limitations": "Costs more than many email plans, and drafts can miss context that was agreed by phone.",
+      "implementationNote": "Run the 7-day trial on a normal week and count how many drafts you could send with small edits."
+    },
+    {
+      "slug": "meeting-summaries",
+      "fitScore": 67,
+      "bestFor": "Joining meeting follow-ups to the email thread they belong to.",
+      "limitations": "Not worth buying for notes alone when dedicated recorders cost far less.",
+      "implementationNote": "Turn on recording for client calls only, after adding a consent line to the invitation."
+    }
+  ],
+  "evidence": "Vendor sources only: published customer stories name estate agents Knight Frank and eXp Realty and the drinks brand PerfectTed; no independent test of draft quality was found.",
+  "sources": [
+    "https://www.fyxer.com/pricing",
+    "https://www.fyxer.com/customer-stories",
+    "https://www.fyxer.com/"
+  ],
+  "checkedAt": "2026-12-19"
+}
