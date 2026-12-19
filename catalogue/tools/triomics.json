@@ -1,0 +1,65 @@
+{
+  "slug": "triomics",
+  "name": "Triomics",
+  "vendor": "Triomics",
+  "websiteUrl": "https://www.triomics.com/",
+  "slice": "life-sciences",
+  "categorySlug": "life-sciences",
+  "shortDescription": "Reads cancer patients' full charts and lists who may fit each open trial before clinic starts.",
+  "longDescription": "Triomics is built for cancer centres running many trials at once. It reads notes, pathology, imaging reports, molecular results and scanned faxes inside the hospital record, then checks each scheduled patient against every open trial. Research coordinators get a ranked worklist before clinic, and each match points back to the line in the chart it came from. The same chart reading also prepares visit notes and fills cancer registry fields. It connects to Epic, OncoEMR and iKnowMed. The list is a starting point: a coordinator confirms eligibility and the treating doctor decides whether to raise a trial with the patient.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model"
+    ],
+    "why": "It works inside the hospital record across every visit and trial each day, using a cancer-tuned model with source citations. Staff cannot lawfully paste whole charts into a consumer assistant, nor do it for thousands of patients.",
+    "assistantInstead": "For turning one public trial protocol into a plain checklist, with no patient details included, an assistant is enough."
+  },
+  "bestFor": "Cancer centres and large oncology practices whose coordinators spend their days reading charts for eligibility.",
+  "notFor": "Trials outside cancer, small clinics with a handful of studies, or patients looking for a trial themselves.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "pharmaceutical-and-life-sciences"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Every named customer found is in the United States, and it plugs into US hospital record systems."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are published. Sold by demo and contract to cancer centres. Checked 2026-12-20.",
+  "integrations": [
+    "Epic",
+    "OncoEMR",
+    "iKnowMed"
+  ],
+  "alternatives": [
+    "Paradigm Health",
+    "Dyania Health Synapsis AI",
+    "Tempus"
+  ],
+  "useCases": [
+    {
+      "slug": "clinical-trial-operations",
+      "fitScore": 90,
+      "bestFor": "Checking every booked cancer patient against every open trial and showing the evidence for each match.",
+      "limitations": "Cancer only. Its published accuracy is more modest than its marketing, so human review is essential.",
+      "implementationNote": "Run it beside manual screening in two clinics for a month and count both missed and wrong matches."
+    }
+  ],
+  "evidence": "Memorial Sloan Kettering, which holds a financial interest, announced a two-phase rollout in 2025. Regenstrief Institute is leading an outside evaluation at Indiana University Health, funded by Eli Lilly.",
+  "sources": [
+    "https://www.triomics.com/",
+    "https://www.mskcc.org/announcements/msk-to-deploy-triomics-ai-platform-to-improve-clinical-trial-matching-and-screening",
+    "https://www.regenstrief.org/case-study-ai-enabled-trial-screening/",
+    "https://healthcarediscovery.ai/companies/triomics/"
+  ],
+  "checkedAt": "2026-12-20"
+}

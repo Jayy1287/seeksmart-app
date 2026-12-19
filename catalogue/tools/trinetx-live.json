@@ -1,0 +1,67 @@
+{
+  "slug": "trinetx-live",
+  "name": "TriNetX LIVE",
+  "vendor": "TriNetX",
+  "websiteUrl": "https://trinetx.com/",
+  "slice": "life-sciences",
+  "categorySlug": "life-sciences",
+  "shortDescription": "Counts real patients who fit your trial rules and shows which hospitals treat them.",
+  "longDescription": "TriNetX LIVE lets a trial team test an idea against hospital records before writing the final protocol. You set entry rules such as diagnosis, age, drugs and lab values, and see how many patients in the network would qualify, where they are treated, and which rule is cutting the numbers. Sponsors use it to choose hospitals and contact them; hospitals join to be offered more studies; academics use it to compare groups of past patients. No coding is needed. Data are stripped of names. Results need an epidemiologist or statistician, because it is easy to draw a wrong conclusion from routine records.",
+  "edge": {
+    "types": [
+      "proprietary-data"
+    ],
+    "why": "It queries a private network covering more than 309 million de-identified patient records from partner hospitals. An assistant has no route to that data and would only quote published prevalence figures.",
+    "assistantInstead": "For a first estimate of how common a disease is, an assistant that cites published studies will do."
+  },
+  "bestFor": "Sponsors, research organisations and teaching hospitals testing whether a trial can recruit before committing.",
+  "notFor": "Patients seeking a trial, or researchers without statistical support who want quick publishable answers.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "pharmaceutical-and-life-sciences",
+    "healthcare-operations",
+    "science-and-academia"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are published; access is by demo and contract. Some university hospitals hold memberships, so ask your research office. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Paradigm Health",
+    "Medidata",
+    "Flatiron Health"
+  ],
+  "useCases": [
+    {
+      "slug": "clinical-trial-operations",
+      "fitScore": 86,
+      "bestFor": "Testing entry rules, estimating patient numbers and choosing hospitals before a protocol is final.",
+      "limitations": "Finds numbers and sites; it does not read doctors' notes in depth or run the trial.",
+      "implementationNote": "Enter the rules of a finished trial and compare the predicted count with what really happened."
+    },
+    {
+      "slug": "scientific-data-analysis",
+      "fitScore": 74,
+      "bestFor": "Comparing outcomes between groups of past patients across many hospitals.",
+      "limitations": "Published commentary warns of hidden bias and misleading results without expert design.",
+      "implementationNote": "Write the analysis plan with a statistician before opening the analytics screens."
+    }
+  ],
+  "evidence": "A 2026 rhinology commentary found more than one in ten abstracts at a specialist meeting used TriNetX, while warning that it is easy to produce incorrect results without expertise.",
+  "sources": [
+    "https://trinetx.com/",
+    "https://trinetx.com/solutions/trinetx-live/",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1002/alr.70269&format=json&resultType=core"
+  ],
+  "checkedAt": "2026-12-20"
+}

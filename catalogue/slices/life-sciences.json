@@ -1,0 +1,193 @@
+{
+  "slice": "life-sciences",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most where it narrows a long list: which molecules to make, which patients to check, which cells to count. The strongest proof is in structure prediction, chart screening and image measurement. It does not replace laboratory tests, statisticians, ethics review or the doctor who decides whether a trial suits a patient.",
+  "useCases": [
+    {
+      "slug": "drug-discovery",
+      "outcome": "A short, ranked list of molecules or protein variants worth making and testing, with the reasoning recorded.",
+      "painPoints": [
+        "Each candidate costs weeks and money to make, and most fail",
+        "Useful models are scattered across papers and hard to install",
+        "Improving one property of a protein often spoils another"
+      ],
+      "requiredInputs": [
+        "A defined target, with a structure or sequence",
+        "Known active and inactive examples",
+        "A reliable laboratory assay to test predictions"
+      ],
+      "successMetrics": [
+        "Share of tested candidates that meet the target",
+        "Laboratory rounds needed to reach a usable lead",
+        "Cost per confirmed hit"
+      ],
+      "implementationSteps": [
+        "Choose one target with past results and hide some of them",
+        "Run the tool and compare its ranking with the hidden results",
+        "Make and test a small first batch",
+        "Feed results back and decide whether to continue"
+      ],
+      "effortLevel": "HIGH",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 months",
+      "asks": [
+        "How do I find out what shape my protein is without a big lab?",
+        "We can only afford to make 20 compounds, which ones should we pick?",
+        "Our enzyme falls apart when it gets hot, can a computer suggest a tougher version?",
+        "I am a biology student and want to see how two proteins fit together",
+        "Is there a way to test thousands of molecules before buying any?",
+        "Our antibody works but is hard to manufacture, how do we fix it?",
+        "I read about AlphaFold but cannot install anything, where can I try it?"
+      ]
+    },
+    {
+      "slug": "clinical-trial-operations",
+      "outcome": "Trials that are realistic to recruit for and reach more suitable patients, with staff confirming every match.",
+      "painPoints": [
+        "Nurses spend hours reading charts to find one suitable patient",
+        "Trials open with rules so tight that almost nobody qualifies",
+        "Patients are told about a trial too late, or never"
+      ],
+      "requiredInputs": [
+        "The trial protocol with its entry rules",
+        "Approved access to patient records under local privacy law",
+        "Research staff to confirm matches and a clinician to approach patients"
+      ],
+      "successMetrics": [
+        "Eligible patients found per week against manual screening",
+        "Share of suggested patients confirmed as eligible",
+        "Time from opening to full enrolment"
+      ],
+      "implementationSteps": [
+        "Agree privacy, ethics and who may contact patients",
+        "Test the entry rules against past patients",
+        "Run AI and manual screening side by side on one trial",
+        "Review missed and wrong matches, including by patient group, before expanding"
+      ],
+      "effortLevel": "HIGH",
+      "riskLevel": "HIGH",
+      "timeToValue": "3-6 months",
+      "asks": [
+        "We cannot find enough patients for our study",
+        "Our nurses spend all day reading notes to see who fits a trial",
+        "How many people with this rare disease could actually join our study?",
+        "Which hospitals should we ask to run our trial?",
+        "Patients at our local hospital never hear about trials, how can we change that?",
+        "Can we run a study with fewer people on the dummy treatment?",
+        "Our study is months behind because nobody is signing up"
+      ]
+    },
+    {
+      "slug": "lab-automation-and-analysis",
+      "outcome": "Experiments that are recorded, repeatable and measured the same way each time, with less hand work.",
+      "painPoints": [
+        "Results are lost in paper notebooks, spreadsheets and former colleagues' folders",
+        "Counting cells and pipetting plates by hand is slow and varies by person",
+        "Nobody can tell whether an experiment was already tried"
+      ],
+      "requiredInputs": [
+        "Written protocols and sample names used consistently",
+        "Example images or results checked by hand",
+        "Someone responsible for reviewing AI output"
+      ],
+      "successMetrics": [
+        "Hours of hand counting or pipetting saved per week",
+        "Variation between repeat runs",
+        "Share of past experiments that can be found by search"
+      ],
+      "implementationSteps": [
+        "Pick one repeated task, such as a plate assay or cell count",
+        "Do it by hand and with the tool on the same samples",
+        "Agree the settings and checks, and write them down",
+        "Extend to the next task once results match"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-8 weeks",
+      "asks": [
+        "I am sick of counting cells by eye under the microscope",
+        "Our lab books are a mess and nobody can find old results",
+        "Can a robot do my pipetting if I cannot write code?",
+        "Someone left the lab and we do not know what they did",
+        "Two people ran the same test and got different numbers",
+        "Has anyone here already tried this experiment?",
+        "I have hundreds of microscope pictures to measure for my thesis"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "find-trial-patients-before-their-visit",
+      "name": "Find trial patients before their visit",
+      "description": "Check each booked patient against open trials overnight and give research staff a short list with the evidence from the chart.",
+      "painPoint": "Suitable patients come and go without anyone noticing that a trial was open to them.",
+      "expectedBenefit": "More patients offered a trial, and coordinators spending time with people instead of reading charts.",
+      "startingPoint": "One clinic and five open trials, screened by hand and by software for a month.",
+      "effortLevel": "HIGH",
+      "riskLevel": "HIGH",
+      "timeToValue": "3-6 months",
+      "successMetrics": [
+        "Confirmed eligible patients per week",
+        "Coordinator hours per enrolled patient",
+        "Share of matches rejected on review"
+      ],
+      "businessFunction": "clinical-care",
+      "industries": [
+        "healthcare-operations",
+        "pharmaceutical-and-life-sciences"
+      ],
+      "useCases": [
+        "clinical-trial-operations"
+      ]
+    },
+    {
+      "slug": "stop-counting-cells-by-hand",
+      "name": "Stop counting cells by hand",
+      "description": "Use a free cell outlining tool on microscope images, with a small hand-checked set to prove it agrees with your team.",
+      "painPoint": "Students and technicians spend days outlining cells, and two people rarely get the same answer.",
+      "expectedBenefit": "Faster, more consistent counts that can be repeated by another lab.",
+      "startingPoint": "Ten images already counted by hand, run through the browser version.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Difference from hand counts",
+        "Hours saved per experiment"
+      ],
+      "businessFunction": "teaching-and-research",
+      "industries": [
+        "science-and-academia",
+        "pharmaceutical-and-life-sciences"
+      ],
+      "useCases": [
+        "lab-automation-and-analysis",
+        "scientific-data-analysis"
+      ]
+    },
+    {
+      "slug": "choose-which-molecules-to-make",
+      "name": "Choose which molecules to make first",
+      "description": "Rank protein variants or compounds by computer before ordering them, then use each round of results to improve the next.",
+      "painPoint": "Small teams can afford only a few rounds of synthesis and testing, and most candidates fail.",
+      "expectedBenefit": "Fewer wasted rounds and a clearer reason for each candidate chosen.",
+      "startingPoint": "A past project with known results, used to see whether the tool would have picked the winners.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-3 months",
+      "successMetrics": [
+        "Share of made candidates that work",
+        "Rounds needed to reach the goal"
+      ],
+      "businessFunction": "teaching-and-research",
+      "industries": [
+        "pharmaceutical-and-life-sciences",
+        "science-and-academia",
+        "agriculture-and-food"
+      ],
+      "useCases": [
+        "drug-discovery"
+      ]
+    }
+  ],
+  "gaps": "No patient-matching tool with proven deployments in Europe, India, Africa or Latin America was found; all strong evidence is from the United States. Asian options were thin: Insilico is ending software sales, and Drylab (Singapore) and Able Labs (South Korea) only surfaced in single funding reports. Medidata AI and protocol design tools lacked independent results. Chai Discovery was not checked for how a buyer gets access. Kosmos from Edison Scientific was left for the research slice: its own paper rates 79.4% of statements accurate and current prices are unclear. Few vendors here publish prices."
+}

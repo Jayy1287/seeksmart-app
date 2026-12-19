@@ -1,0 +1,59 @@
+{
+  "slug": "dyania-synapsis-ai",
+  "name": "Synapsis AI",
+  "vendor": "Dyania Health",
+  "websiteUrl": "https://dyaniahealth.com/",
+  "slice": "life-sciences",
+  "categorySlug": "life-sciences",
+  "shortDescription": "Searches a whole health system's records for patients who meet hard-to-spot trial criteria.",
+  "longDescription": "Synapsis AI runs inside a hospital's own systems and reads years of notes, lab results and reports for very large patient groups. A research team sets out the trial's entry rules; the software narrows millions of records to a short list and gives a written reason, with its source, for each rule. It is useful for rare diseases, where suitable patients are often seen by a doctor who does not know the trial exists. The same reading supports registries, observational research and finding patients who have missed care. Research nurses and investigators must check every patient on the list before contact.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model"
+    ],
+    "why": "It reads millions of hospital records behind the hospital's firewall and keeps an audit trail for each criterion. A general assistant has no lawful access to those records and no way to sweep them.",
+    "assistantInstead": "For understanding a disease, a protocol or the wording of an entry rule, an assistant with search will do."
+  },
+  "bestFor": "Large health systems running rare disease, heart or blood cancer trials that struggle to find enough patients.",
+  "notFor": "Single clinics, or sponsors who want a ready-made network of hospitals to recruit from.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "pharmaceutical-and-life-sciences"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Published deployments found are in United States hospitals. Ask about record systems and data law elsewhere."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are published. Sold through a partnership discussion with each health system. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Triomics",
+    "Paradigm Health",
+    "TriNetX LIVE"
+  ],
+  "useCases": [
+    {
+      "slug": "clinical-trial-operations",
+      "fitScore": 88,
+      "bestFor": "Finding rare or overlooked patients across a whole health system for one demanding protocol.",
+      "limitations": "Published results come mainly from Cleveland Clinic, which is also an investor.",
+      "implementationNote": "Pick a trial that is behind on enrolment and compare the list with patients found by hand."
+    }
+  ],
+  "evidence": "In a Phase 3 heart trial at Cleveland Clinic it reviewed 1,476 patients in a week; 29 of the 30 confirmed matches had been missed by usual recruitment. The clinic has invested in Dyania.",
+  "sources": [
+    "https://dyaniahealth.com/",
+    "https://newsroom.clevelandclinic.org/2026/03/03/ai-driven-chart-review-accurately-identifies-potential-rare-disease-trial-participants-in-new-study",
+    "https://consultqd.clevelandclinic.org/ai-screening-platform-accelerates-trial-recruitment-in-polycythemia-vera"
+  ],
+  "checkedAt": "2026-12-20"
+}

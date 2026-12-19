@@ -1,0 +1,65 @@
+{
+  "slug": "boltz-lab",
+  "name": "Boltz Lab",
+  "vendor": "Boltz",
+  "websiteUrl": "https://boltz.com/",
+  "slice": "life-sciences",
+  "categorySlug": "life-sciences",
+  "shortDescription": "Predicts how molecules bind to a target and designs new small molecules and protein binders.",
+  "longDescription": "Boltz Lab runs the Boltz family of models, which began as open-source work by MIT researchers. A scientist describes a protein target, then asks for a structure, a binding estimate, or new small molecules or proteins designed to stick to it. Work is kept in shared projects, and the same jobs can be run through an API or by an AI agent. Newer models, BoltzMol-1 and BoltzProt-1, are only on this platform; Boltz-2 and BoltzGen are open source and free to run yourself. Predictions are ranked candidates to synthesise and test, and a chemist or biologist needs to judge them.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "It runs models trained to predict three-dimensional complexes and binding strength, and generates new molecules against a target on many GPUs. An assistant alone cannot compute a reliable pose or affinity.",
+    "assistantInstead": "For background on a target, known inhibitors or the meaning of a score, ask an assistant with web search."
+  },
+  "bestFor": "Biotech and pharma teams that want current models for both small molecules and proteins without running GPUs.",
+  "notFor": "Teams needing long-validated physics methods for late optimisation, or anyone unable to test candidates in a lab.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "pharmaceutical-and-life-sciences",
+    "science-and-academia"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Plans include monthly compute credits, then usage is billed on demand. The pricing page showed no figures we could read; the API can estimate a job before it runs. Open-source models are free to self-host. Checked 2026-12-20.",
+  "integrations": [
+    "Benchling"
+  ],
+  "alternatives": [
+    "Tamarind Bio",
+    "Rowan",
+    "Chai Discovery",
+    "AlphaFold Server"
+  ],
+  "useCases": [
+    {
+      "slug": "drug-discovery",
+      "fitScore": 91,
+      "bestFor": "Finding first hits and binders for a defined target, across both small molecules and proteins.",
+      "limitations": "A 2026 university study found Boltz-2 useful for first screening but weak at ranking the best compounds.",
+      "implementationNote": "Run a target with known binders first and check the ranking before spending synthesis budget."
+    }
+  ],
+  "evidence": "Boltz names Pfizer, GSK, Takeda and BMS as partners. A 2026 preprint testing the open Boltz-2 model on over 38,000 compounds judged it fast for early screening but not enough for choosing leads.",
+  "sources": [
+    "https://boltz.com/",
+    "https://boltz.com/series-a",
+    "https://docs.boltz.com/user-guide/Settings-and-Administration/Usage.md",
+    "https://api.boltz.bio/docs/guides/costs/",
+    "https://arxiv.org/abs/2603.05532"
+  ],
+  "checkedAt": "2026-12-20"
+}

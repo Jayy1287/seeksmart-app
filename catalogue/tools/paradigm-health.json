@@ -1,0 +1,61 @@
+{
+  "slug": "paradigm-health",
+  "name": "Paradigm Health",
+  "vendor": "Paradigm Health",
+  "websiteUrl": "https://www.paradigmhealth.ai/",
+  "slice": "life-sciences",
+  "categorySlug": "life-sciences",
+  "shortDescription": "Connects community hospitals with drug trials and flags suitable patients before their visit.",
+  "longDescription": "Paradigm Health links hospitals and trial sponsors. On the hospital side it reads the electronic record continuously, checks patients against open trials as new results arrive, and alerts the care team ahead of a booked appointment. It also keeps watching patients who do not fit yet but may after the next treatment. On the sponsor side it brings trials to regional and community hospitals that rarely ran them before, with staff and services as well as software. The care team decides whether a trial is right and the patient gives consent; the software does not direct treatment.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It watches live hospital records and appointment books across a network and brings sponsors' trials to those sites. An assistant has neither the records nor the trial contracts.",
+    "assistantInstead": "A patient or family doctor looking for one trial can ask an assistant to search ClinicalTrials.gov and explain the results."
+  },
+  "bestFor": "Regional and community health systems that want to offer more trials without hiring a large research team.",
+  "notFor": "Centres that only want software with no services, or early laboratory research before human trials.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "pharmaceutical-and-life-sciences"
+  ],
+  "regions": {
+    "availability": [
+      "north-america",
+      "east-asia"
+    ],
+    "note": "Hospital customers are in the United States. In Japan it has shown trial matching with Fujitsu and a national cancer hospital, so treat that as early."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are published. Agreements are made separately with hospitals and with sponsors. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Triomics",
+    "Dyania Health Synapsis AI",
+    "TriNetX LIVE"
+  ],
+  "useCases": [
+    {
+      "slug": "clinical-trial-operations",
+      "fitScore": 87,
+      "bestFor": "Bringing trials to community hospitals and alerting teams to eligible patients before an appointment.",
+      "limitations": "Combines software with services, so it is a partnership rather than a quick purchase.",
+      "implementationNote": "Agree who acts on an alert, and how quickly, before switching it on in any clinic."
+    }
+  ],
+  "evidence": "AJMC reported in August 2026 that Ochsner Health, with 47 hospitals, raised screening capacity by 41% and cut coordinators' manual work by 75%, figures issued jointly with the company.",
+  "sources": [
+    "https://www.paradigmhealth.ai/",
+    "https://www.paradigmhealth.ai/resources",
+    "https://www.ajmc.com/view/ochsner-health-paradigm-health-partnership-expands-clinical-trial-access-across-the-gulf-south"
+  ],
+  "checkedAt": "2026-12-20"
+}

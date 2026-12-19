@@ -1,0 +1,62 @@
+{
+  "slug": "schrodinger",
+  "name": "Schrödinger",
+  "vendor": "Schrödinger",
+  "websiteUrl": "https://www.schrodinger.com/",
+  "slice": "life-sciences",
+  "categorySlug": "life-sciences",
+  "shortDescription": "Physics and machine learning software that ranks which small molecules are worth making.",
+  "longDescription": "Schrödinger is a long-established software suite for designing drug molecules. Chemists and modellers prepare a protein structure, screen large libraries, then use FEP+ to calculate how small changes to a molecule alter its binding. Machine learning trained on those calculations extends them to very large sets of ideas. LiveDesign lets project teams see designs, predictions and lab results together. Tools for antibodies, peptides and formulation are also sold. It normally needs a trained computational chemist, good structures and serious computing power. The output is a ranked list of compounds to synthesise and test.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It calculates binding energies from physics on real three-dimensional structures, then trains models on your project's results. An assistant can explain the method but cannot give a dependable binding number.",
+    "assistantInstead": "For learning what free energy calculations are, or drafting a script to tidy compound lists, an assistant is enough."
+  },
+  "bestFor": "Drug companies and well-funded biotechs with modellers who are refining a known chemical series.",
+  "notFor": "Bench biologists without modelling help, very early targets with no structure, or tight budgets.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "pharmaceutical-and-life-sciences",
+    "science-and-academia"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are published; licences are sold by quote, and modelling time also needs computing power. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Boltz Lab",
+    "Rowan",
+    "Cresset",
+    "OpenEye"
+  ],
+  "useCases": [
+    {
+      "slug": "drug-discovery",
+      "fitScore": 89,
+      "bestFor": "Ranking close variants of a promising small molecule before paying to make them.",
+      "limitations": "Needs expert users and careful structure preparation; licence and computing costs are significant.",
+      "implementationNote": "Run it on compounds you have already measured and check the ranking before trusting new predictions."
+    }
+  ],
+  "evidence": "Vendor sources only: a peer-reviewed 2023 Communications Chemistry study by Schrödinger staff found its method can match the repeatability of lab assays when structures are carefully prepared.",
+  "sources": [
+    "https://www.schrodinger.com/platform/",
+    "https://www.schrodinger.com/platform/products/fep/",
+    "https://www.schrodinger.com/life-science/",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s42004-023-01019-9&format=json&resultType=core"
+  ],
+  "checkedAt": "2026-12-20"
+}

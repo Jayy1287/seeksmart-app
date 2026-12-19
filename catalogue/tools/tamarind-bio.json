@@ -1,0 +1,69 @@
+{
+  "slug": "tamarind-bio",
+  "name": "Tamarind Bio",
+  "vendor": "Tamarind Bio",
+  "websiteUrl": "https://www.tamarind.bio/",
+  "slice": "life-sciences",
+  "categorySlug": "life-sciences",
+  "shortDescription": "Runs more than 200 published protein and molecule design models in a browser, with no setup.",
+  "longDescription": "Tamarind Bio puts the research community's protein and drug design models behind one web page. A scientist picks a tool such as AlphaFold, RFdiffusion, ProteinMPNN, Boltz-2 or GROMACS, uploads sequences or structures, and collects the results without installing anything or renting GPUs. Jobs can be chained, for example designing binders, then folding them, then scoring stability. An API covers large batches, and companies can host their own models there. It suits wet-lab scientists who read about a method and want to try it that afternoon. Choosing the right model and reading its confidence scores still takes training.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "It executes specialist folding, docking and design models on hosted GPUs and returns real structure files and scores. An assistant can name these methods but cannot normally run them for you at scale.",
+    "assistantInstead": "If you are still deciding which method suits your question, an assistant with search can compare the papers first."
+  },
+  "bestFor": "Biologists and small computational teams who want many published models in one place, starting free.",
+  "notFor": "Groups wanting one guided design loop that learns from their assays, or those already running their own GPU cluster.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "pharmaceutical-and-life-sciences",
+    "science-and-academia"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free plan: 10 jobs a month, intended for non-proprietary work. Premium and Enterprise are priced by meeting. Academics can apply for a larger allowance. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Boltz Lab",
+    "Neurosnap",
+    "Rowan",
+    "AlphaFold Server"
+  ],
+  "useCases": [
+    {
+      "slug": "drug-discovery",
+      "fitScore": 87,
+      "bestFor": "Trying and combining published structure, docking and design models without any installation.",
+      "limitations": "Breadth leaves model choice to you, and the jump from free to company pricing needs a sales call.",
+      "implementationNote": "Use the free jobs to repeat one published example before loading your own target."
+    },
+    {
+      "slug": "scientific-data-analysis",
+      "fitScore": 66,
+      "bestFor": "Structure prediction and molecular simulation steps within a wider research project.",
+      "limitations": "Only molecular modelling; it will not analyse images, sequencing runs or general lab data.",
+      "implementationNote": "Export structures and scores, then do statistics in your usual tool."
+    }
+  ],
+  "evidence": "GEN Edge reported about 100 biotech companies on the platform, including eight of the top 20 pharma groups, naming Bayer and Boehringer Ingelheim.",
+  "sources": [
+    "https://www.tamarind.bio/",
+    "https://www.tamarind.bio/pricing",
+    "https://www.genengnews.com/gen-edge/tamarind-bio-secures-13-6m-series-a-to-make-ai-more-accessible-for-biology/"
+  ],
+  "checkedAt": "2026-12-20"
+}

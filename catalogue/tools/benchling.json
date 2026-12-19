@@ -1,0 +1,82 @@
+{
+  "slug": "benchling",
+  "name": "Benchling",
+  "vendor": "Benchling",
+  "websiteUrl": "https://www.benchling.com/",
+  "slice": "life-sciences",
+  "categorySlug": "life-sciences",
+  "shortDescription": "Lab notebook and sample records for biotech, with AI that answers from your own experiments.",
+  "longDescription": "Benchling is where many biotech labs record experiments, DNA and protein sequences, samples and results. Its built-in AI works on those records. A scientist can ask what was tried before and get an answer linked to the original notebook pages, turn a contractor's messy spreadsheet into structured results, or draft a study report with experiment numbers and reagent lots filled in. Structure models such as AlphaFold 2, Chai-1 and Boltz-2 run in the same place. University researchers use it free, with AI included; companies buy it as their main research record. Scientists should check every drafted report against the source entries.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model"
+    ],
+    "why": "It holds the lab's live record of samples, sequences and experiments with permissions, and answers with links to the original entry. An assistant sees only the files you happen to upload.",
+    "assistantInstead": "If you need to tidy one protocol or explain one results table, pasting it into an assistant is quicker."
+  },
+  "bestFor": "Biotech and university biology labs that want notebook, sequence design and AI search in one place.",
+  "notFor": "Chemistry-led or clinical testing labs, and small firms that want a published price before talking to sales.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "pharmaceutical-and-life-sciences",
+    "science-and-academia"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free for academics. Company prices are not published and are tailored by sales. Checked 2026-12-20.",
+  "integrations": [
+    "AlphaFold 2",
+    "Chai-1",
+    "Boltz-2"
+  ],
+  "alternatives": [
+    "SciNote",
+    "Labguru",
+    "Sapio Sciences",
+    "Scispot"
+  ],
+  "useCases": [
+    {
+      "slug": "lab-automation-and-analysis",
+      "fitScore": 92,
+      "bestFor": "Recording biology experiments and asking questions across years of your own results.",
+      "limitations": "Answers are only as good as the records kept, and moving out later takes planning.",
+      "implementationNote": "Agree naming and result templates first, then import one past project to test the AI answers."
+    },
+    {
+      "slug": "drug-discovery",
+      "fitScore": 70,
+      "bestFor": "Running AlphaFold 2, Chai-1 or Boltz-2 beside the experiments that test the predictions.",
+      "limitations": "A convenient entry point, with fewer design methods than a dedicated molecule platform.",
+      "implementationNote": "Link each prediction to the experiment that checks it so the team can see which were right."
+    },
+    {
+      "slug": "internal-knowledge-search",
+      "fitScore": 66,
+      "bestFor": "Finding earlier experiments, reagent lots and protocols in a lab's own records.",
+      "limitations": "Searches research records, not general company documents.",
+      "implementationNote": "Set project permissions before turning on AI search across teams."
+    }
+  ],
+  "evidence": "Vendor sources only: Benchling reports 1,300 companies on the platform and 500 using its AI, with scientists at Beam Therapeutics, ArkeaBio and Mammoth Biosciences describing specific tasks.",
+  "sources": [
+    "https://www.benchling.com/ai",
+    "https://www.benchling.com/pricing",
+    "https://www.benchling.com/academic",
+    "https://www.benchling.com/blog/benchling-ai-now-generally-available"
+  ],
+  "checkedAt": "2026-12-20"
+}

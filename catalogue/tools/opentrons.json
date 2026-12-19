@@ -1,0 +1,60 @@
+{
+  "slug": "opentrons",
+  "name": "Opentrons",
+  "vendor": "Opentrons",
+  "websiteUrl": "https://opentrons.com/",
+  "slice": "life-sciences",
+  "categorySlug": "life-sciences",
+  "shortDescription": "Bench robots that pipette for you, with AI that turns a written method into robot steps.",
+  "longDescription": "Opentrons makes comparatively affordable robots that move small volumes of liquid between tubes and plates. OpentronsAI lets a scientist fill in a form or describe a method in ordinary words and get a protocol the robot can run, then adjust it by chat. Steps can be simulated on screen before any reagent is used. Labs use the robots for PCR set-up, DNA extraction, sequencing preparation and plate assays, and share methods in a public library. The makers warn that the AI can make mistakes, so someone must review each protocol and do a water run before using real samples.",
+  "edge": {
+    "types": [
+      "real-world-input"
+    ],
+    "why": "It pairs generated steps with a real robot, its pipettes and a simulator, so the method is physically carried out. An assistant can write a script but cannot pipette a plate.",
+    "assistantInstead": "If you pipette by hand and only need a clearer written protocol or a dilution table, an assistant will do."
+  },
+  "bestFor": "University and biotech labs repeating the same plate work every week without a robotics engineer.",
+  "notFor": "One-off experiments, diagnostic labs needing validated systems, or work with odd containers and thick liquids.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "science-and-academia",
+    "pharmaceutical-and-life-sciences"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "OT-2 robot from $15,950 and Flex from $30,925 as one-off hardware prices; modules and tips cost extra. An OpentronsAI account is free. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Synthace",
+    "Tecan",
+    "Hamilton"
+  ],
+  "useCases": [
+    {
+      "slug": "lab-automation-and-analysis",
+      "fitScore": 85,
+      "bestFor": "Handing repetitive pipetting to a robot without writing the code yourself.",
+      "limitations": "The AI covers Opentrons robots only, and every generated protocol needs human review.",
+      "implementationNote": "Pick one weekly plate assay, test with coloured water, then compare results with a manual run."
+    }
+  ],
+  "evidence": "Peer-reviewed papers use the robots, including a 2026 DNA assembly workflow for the OT-2 and Flex in ACS Synthetic Biology. We found no independent test of the AI feature itself.",
+  "sources": [
+    "https://opentrons.com/ai",
+    "https://opentrons.com/robots",
+    "https://docs.opentrons.com/flex/protocols/opentrons-ai/",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC12930513&format=json&resultType=core"
+  ],
+  "checkedAt": "2026-12-20"
+}

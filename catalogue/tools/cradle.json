@@ -1,0 +1,60 @@
+{
+  "slug": "cradle",
+  "name": "Cradle",
+  "vendor": "Cradle",
+  "websiteUrl": "https://www.cradle.bio/",
+  "slice": "life-sciences",
+  "categorySlug": "life-sciences",
+  "shortDescription": "Designs improved versions of a protein, then learns from each round of your lab results.",
+  "longDescription": "Cradle is for teams that make proteins: antibodies, enzymes, vaccines and peptides. A scientist gives it a target or an existing sequence and the properties that matter, such as binding strength, stability and yield. It proposes a plate of new sequences to make and test. The lab results go back in, and the next round is designed with that knowledge. Bench scientists work in a point-and-click screen; computational staff can do the same through an API. The output is a list of sequences to order, never a finished medicine, so your own assays and safety work still decide what goes forward.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "Its protein models are adjusted to your own assay results and balance several properties at once across rounds. A general assistant can discuss a sequence but has no trained model of how mutations change your protein.",
+    "assistantInstead": "For explaining a paper, planning an assay or choosing which residues to read about, a general assistant is enough."
+  },
+  "bestFor": "Biotech, pharma and industrial enzyme teams that can make and test a plate of variants every few weeks.",
+  "notFor": "Small-molecule chemistry, groups without a wet lab, or a student who only needs one structure prediction.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "pharmaceutical-and-life-sciences",
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are published. Sold after a project discussion; the site also has a separate route for academics. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Tamarind Bio",
+    "Boltz Lab",
+    "Chai Discovery"
+  ],
+  "useCases": [
+    {
+      "slug": "drug-discovery",
+      "fitScore": 90,
+      "bestFor": "Improving an antibody, enzyme, peptide or vaccine antigen on several properties over repeated lab rounds.",
+      "limitations": "Needs your own assay data to show its value, and covers proteins only.",
+      "implementationNote": "Start with one stalled programme where you already hold failed variants and a reliable assay."
+    }
+  ],
+  "evidence": "BioPharm International reported in November 2026 that UCB will use Cradle in selected antibody projects, from hit generation to preclinical readiness. Performance figures come from Cradle itself.",
+  "sources": [
+    "https://www.cradle.bio/",
+    "https://www.cradle.bio/blog/benchmarking-at-cradle",
+    "https://www.biopharminternational.com/view/ucb-partners-with-cradle-to-apply-ai-across-antibody-discovery-and-engineering"
+  ],
+  "checkedAt": "2026-12-20"
+}

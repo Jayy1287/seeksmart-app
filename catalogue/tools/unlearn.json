@@ -1,0 +1,67 @@
+{
+  "slug": "unlearn",
+  "name": "Unlearn",
+  "vendor": "Unlearn.AI",
+  "websiteUrl": "https://www.unlearn.ai/",
+  "slice": "life-sciences",
+  "categorySlug": "life-sciences",
+  "shortDescription": "Forecasts how each trial patient would fare without treatment, so trials can need fewer people.",
+  "longDescription": "Unlearn builds a \"digital twin\" for each person in a clinical trial: a forecast, made from their starting measurements and past trial data, of how they would do on placebo. Statisticians add that forecast to the trial analysis, which can give the same certainty with fewer participants or more certainty with the same number. Teams also use simulated patients to test entry rules, endpoints and sample size before the protocol is fixed, or to re-examine a finished study. It suits diseases with good past data, such as Alzheimer's. The company works with your statisticians, and regulators still review each trial's plan on its merits.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data",
+      "regulated"
+    ],
+    "why": "Its disease models are trained on historical patient-level trial data, and its PROCOVA analysis method holds a European Medicines Agency qualification opinion. An assistant has neither the data nor that standing.",
+    "assistantInstead": "For a standard sample size calculation or an explanation of covariate adjustment, an assistant with code is fine."
+  },
+  "bestFor": "Drug companies planning Phase 2 or 3 trials in diseases that are slow or costly to recruit for.",
+  "notFor": "Rare conditions with little past data, yes-or-no outcomes without specialist advice, or hospital recruitment.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "pharmaceutical-and-life-sciences"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are published. Work is scoped with the sponsor for each study. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "QuantHealth",
+    "Medidata"
+  ],
+  "useCases": [
+    {
+      "slug": "clinical-trial-operations",
+      "fitScore": 82,
+      "bestFor": "Cutting sample size or strengthening the result of a randomised trial through better statistics.",
+      "limitations": "The European opinion covers randomised trials with continuous outcomes, not every use of digital twins.",
+      "implementationNote": "Re-analyse a finished trial first and have your statistician confirm the gain before planning a new one."
+    },
+    {
+      "slug": "predictive-modelling",
+      "fitScore": 64,
+      "bestFor": "Forecasting how a disease will progress for an individual trial participant.",
+      "limitations": "Built for drug development; it is not for treating patients or general forecasting.",
+      "implementationNote": "Check which diseases have a trained model before starting a design discussion."
+    }
+  ],
+  "evidence": "The European Medicines Agency's qualification opinion says PROCOVA could increase power or precision in randomised trials with continuous outcomes.",
+  "sources": [
+    "https://www.unlearn.ai/",
+    "https://www.unlearn.ai/regulatory-faqs",
+    "https://www.unlearn.ai/research",
+    "https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/qualification-opinion-prognostic-covariate-adjustment-procovatm_en.pdf"
+  ],
+  "checkedAt": "2026-12-20"
+}

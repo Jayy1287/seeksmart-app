@@ -1,0 +1,71 @@
+{
+  "slug": "cellpose",
+  "name": "Cellpose",
+  "vendor": "Carsen Stringer and Marius Pachitariu",
+  "websiteUrl": "https://www.cellpose.org/",
+  "slice": "life-sciences",
+  "categorySlug": "life-sciences",
+  "shortDescription": "Finds and outlines every cell in a microscope image so you can count and measure them, free.",
+  "longDescription": "Cellpose is a free tool for a tedious job: drawing round cells in microscope pictures. You give it an image and it returns an outline for each cell or nucleus, which can then be counted or measured in ImageJ or your own code. The latest models cope with mixed sizes, noise and blur, and it handles stacks of images in three dimensions. Beginners can try it in a web browser; regular users install it and correct a few outlines by hand to teach it their own samples. It is used by biology labs worldwide. Outlines need spot checks, above all for unusual tissue or stains.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "Its model was trained on large sets of hand-outlined cells and returns an exact mask for each one. A general assistant can describe a microscope image but its cell counts and outlines are not dependable.",
+    "assistantInstead": "For help choosing a stain, writing a counting macro or picking a statistical test, ask an assistant."
+  },
+  "bestFor": "Biology students and labs that count or measure cells by hand and have little or no software budget.",
+  "notFor": "Diagnosing patients, whole-slide hospital pathology, or teams that need vendor support and validation papers.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "science-and-academia",
+    "pharmaceutical-and-life-sciences"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free and open source under a BSD-3 licence. The models were trained on data licensed for non-commercial use, so companies should take advice first. Checked 2026-12-20.",
+  "integrations": [
+    "ImageJ",
+    "Hugging Face"
+  ],
+  "alternatives": [
+    "Ilastik",
+    "StarDist",
+    "QuPath"
+  ],
+  "useCases": [
+    {
+      "slug": "lab-automation-and-analysis",
+      "fitScore": 89,
+      "bestFor": "Counting and measuring cells across many microscope images without drawing outlines by hand.",
+      "limitations": "No support desk, and larger jobs need installation and preferably a graphics card.",
+      "implementationNote": "Outline ten images by hand first and compare counts before running the full experiment."
+    },
+    {
+      "slug": "scientific-data-analysis",
+      "fitScore": 80,
+      "bestFor": "Turning microscopy into numbers for cell size, shape and count that can go into a paper.",
+      "limitations": "Covers the image step only; statistics and figures are done elsewhere.",
+      "implementationNote": "Keep the model version and settings with the results so others can repeat the analysis."
+    }
+  ],
+  "evidence": "A 2026 PLOS One study used the browser version to measure mouse muscle fibres on standard stained slides and reported validating it across several muscles and tissue preparations.",
+  "sources": [
+    "https://www.cellpose.org/",
+    "https://github.com/MouseLand/cellpose",
+    "https://cellpose.readthedocs.io/en/latest/",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC13592613&format=json&resultType=core"
+  ],
+  "checkedAt": "2026-12-20"
+}

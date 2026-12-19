@@ -1,0 +1,65 @@
+{
+  "slug": "alphafold-server",
+  "name": "AlphaFold Server",
+  "vendor": "Google DeepMind and Isomorphic Labs",
+  "websiteUrl": "https://alphafoldserver.com/",
+  "slice": "life-sciences",
+  "categorySlug": "life-sciences",
+  "shortDescription": "Free web page that predicts the 3D shape of proteins and what they bind to, for research use.",
+  "longDescription": "AlphaFold Server is the easiest way for a student or academic lab to use AlphaFold 3. You sign in with a Google account, paste the sequence of a protein, DNA or RNA, add any listed ions or small molecules, and get back a predicted three-dimensional model with confidence scores. It can model several molecules together, so it helps in asking how two partners might touch. Nothing needs installing. The terms are strict: research must be non-commercial, and results may not be fed into docking, screening or model training. A predicted shape is a hypothesis to test, especially where confidence is low.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "It runs AlphaFold 3, a model trained to compute molecular structures, and returns coordinates with confidence scores. A general assistant cannot derive a trustworthy three-dimensional structure from a sequence.",
+    "assistantInstead": "To learn what a protein does, or what a low confidence score means, an assistant with sources is enough."
+  },
+  "bestFor": "Students, teachers and academic biologists who need a structure prediction today with no budget or computing skills.",
+  "notFor": "Any company project, drug docking or screening, or designing new proteins; the terms rule these out.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "science-and-academia",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free for non-commercial research with a Google account. EMBL-EBI training material gives a limit of 30 jobs a day. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Tamarind Bio",
+    "Boltz Lab",
+    "ColabFold"
+  ],
+  "useCases": [
+    {
+      "slug": "drug-discovery",
+      "fitScore": 80,
+      "bestFor": "Seeing how a protein and its partners may fit together in early academic research.",
+      "limitations": "Non-commercial only, and results cannot be used for docking or screening compounds.",
+      "implementationNote": "Predict a complex whose structure is already known first, to learn how to read the confidence scores."
+    },
+    {
+      "slug": "scientific-data-analysis",
+      "fitScore": 70,
+      "bestFor": "Adding a structural explanation to laboratory findings on a gene or protein.",
+      "limitations": "Predicts shapes only, and handles membranes, water and unusual ligands poorly.",
+      "implementationNote": "Save the confidence scores with each figure and state them in any write-up."
+    }
+  ],
+  "evidence": "EMBL-EBI, the European public bioinformatics institute, teaches it in its own AlphaFold course and sets out both what it can do and where it fails.",
+  "sources": [
+    "https://deepmind.google/science/alphafold/",
+    "https://www.ebi.ac.uk/training/online/courses/alphafold/alphafold-3-and-alphafold-server/alphafold-server-your-gateway-to-alphafold-3/"
+  ],
+  "checkedAt": "2026-12-20"
+}
