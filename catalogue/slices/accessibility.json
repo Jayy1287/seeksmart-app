@@ -1,0 +1,200 @@
+{
+  "slice": "accessibility",
+  "checkedAt": "2026-12-19",
+  "summary": "AI now gives real daily help with reading print, following phone calls, being understood with impaired speech, and repairing documents and video. It still makes mistakes, so it should not be relied on for crossing roads, medicine doses or emergencies. On websites and PDFs it speeds up finding and fixing faults, but disabled people must still test the result.",
+  "useCases": [
+    {
+      "slug": "vision-assistance",
+      "outcome": "A blind or low-vision person can read, identify and find things when no sighted helper is nearby.",
+      "painPoints": [
+        "Post, packets and screens cannot be read without asking someone",
+        "Dropped or mixed-up objects take a long time to find",
+        "Signs, platforms and doors are hard to locate in unfamiliar places"
+      ],
+      "requiredInputs": [
+        "A recent smartphone, or a reading stand in a school or library",
+        "A screen reader or voice output set up for the person",
+        "An internet connection for scene descriptions"
+      ],
+      "successMetrics": [
+        "Share of daily reading tasks done without help",
+        "Time taken to read a letter or identify an item",
+        "Number of wrong descriptions noticed each week"
+      ],
+      "implementationSteps": [
+        "List the five tasks that most often need a sighted helper",
+        "Try two free apps on those tasks with a family member or rehabilitation worker present",
+        "Agree which tasks always need a human check, such as medicine",
+        "Review after a month and consider a reading stand or coded signs where gaps remain"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 days",
+      "asks": [
+        "My mum is losing her sight and can't read her letters any more",
+        "I'm blind and need to know which tin is soup and which is beans",
+        "Is there something that can read my post out loud to me?",
+        "How can a blind student read a normal textbook in Hindi?",
+        "I can't see the buttons on my washing machine",
+        "Dad can't tell his banknotes apart now",
+        "How do I find the right bus stop if I can't see the sign?",
+        "Can someone look through my phone camera and tell me what's there?"
+      ]
+    },
+    {
+      "slug": "hearing-and-speech-assistance",
+      "outcome": "People with hearing loss or a speech condition can hold calls and conversations on their own terms.",
+      "painPoints": [
+        "Phone calls to doctors and banks are impossible to follow",
+        "Strangers and voice assistants do not understand impaired speech",
+        "Illness may take away a person's own voice"
+      ],
+      "requiredInputs": [
+        "A smartphone and the number the person already uses",
+        "For impaired speech, at least 50 recorded phrases",
+        "For voice keeping, clear recordings made as early as possible"
+      ],
+      "successMetrics": [
+        "Calls completed without asking a relative",
+        "Share of words or captions that are correct in test calls",
+        "Number of situations where the person is understood first time"
+      ],
+      "implementationSteps": [
+        "Decide whether the main problem is hearing calls, being understood, or keeping a voice",
+        "Check eligibility for free national relay funding or charity grants",
+        "Practise with a friend, then with a low-stakes call",
+        "Keep a back-up for emergencies, such as text relay or a trusted contact"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-7 days",
+      "asks": [
+        "My dad can't hear people on the phone any more",
+        "I'm deaf and need to ring the bank myself",
+        "People can't understand my son's speech because of his cerebral palsy",
+        "Since the stroke nobody understands my husband on the phone",
+        "I've just been told I have motor neurone disease and want to keep my voice",
+        "Can I type and have it speak for me on a call?",
+        "Alexa never understands how I talk",
+        "Je suis sourd et je voudrais téléphoner seul"
+      ]
+    },
+    {
+      "slug": "accessible-content",
+      "outcome": "Websites, documents, videos and announcements can be used by disabled people and stand up to an accessibility check.",
+      "painPoints": [
+        "Old PDFs read as nonsense in a screen reader",
+        "Nobody knows which pages fail or how serious the faults are",
+        "Videos and announcements leave out Deaf and blind people"
+      ],
+      "requiredInputs": [
+        "A list of live pages, documents and videos with usage figures",
+        "Access to the site code or the original files",
+        "Disabled testers, including screen reader and sign language users"
+      ],
+      "successMetrics": [
+        "Serious faults on the most used pages",
+        "Share of live PDFs and videos that pass a checked standard",
+        "Complaints and requests for another format"
+      ],
+      "implementationSteps": [
+        "Scan the busiest pages and list documents and videos",
+        "Remove what nobody uses before paying to fix it",
+        "Fix templates and high-use items first, then have disabled people test them",
+        "Add checks to publishing and release so faults do not return"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "3-8 weeks",
+      "asks": [
+        "A customer who is blind says our website doesn't work for them",
+        "We got a legal letter about our website and disabled people",
+        "We have thousands of old PDFs that a screen reader can't read",
+        "Our lecture videos need captions and we have hundreds of them",
+        "How do we put sign language on our station screens?",
+        "How do I check if my shop website is okay for disabled people?",
+        "The council says our forms must be accessible, where do I start?",
+        "Blind customers can't read our packaging"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "clear-inaccessible-documents-and-video",
+      "name": "Clear the backlog of inaccessible documents and video",
+      "description": "Rank old PDFs, pages and videos by use, remove what is not needed, and repair the rest with AI tagging, scanning and captioning, checked by people.",
+      "painPoint": "Years of files and recordings shut out disabled students, residents and customers, and nobody has time to fix each one by hand.",
+      "expectedBenefit": "The most used material becomes usable first, with a record of what was checked and fewer urgent requests for other formats.",
+      "startingPoint": "Scan the 20 busiest pages and pick 20 mixed PDFs for a pilot, with a screen reader user judging the results.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-8 weeks",
+      "successMetrics": [
+        "Share of high-use files passing review",
+        "Cost per page or video minute repaired",
+        "Requests for another format"
+      ],
+      "businessFunction": "legal-and-compliance",
+      "industries": [
+        "education-and-training",
+        "public-sector",
+        "media-and-creators",
+        "ecommerce"
+      ],
+      "useCases": [
+        "accessible-content"
+      ]
+    },
+    {
+      "slug": "help-staff-and-customers-communicate",
+      "name": "Support people who cannot hear or speak on calls",
+      "description": "Give deaf, hard-of-hearing and speech-impaired people captioned calls, personal speech recognition or a kept voice, matched to their need and funding.",
+      "painPoint": "People depend on relatives or colleagues to make calls, and lose privacy and independence.",
+      "expectedBenefit": "More calls and meetings handled by the person themselves, often at no cost where public funding applies.",
+      "startingPoint": "Ask the person which three calls or conversations matter most, then trial one tool on those.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Calls completed independently",
+        "User rating of caption or speech accuracy"
+      ],
+      "businessFunction": "personal",
+      "industries": [
+        "individuals-and-households",
+        "healthcare-operations",
+        "education-and-training"
+      ],
+      "useCases": [
+        "hearing-and-speech-assistance"
+      ]
+    },
+    {
+      "slug": "make-places-readable-for-blind-visitors",
+      "name": "Make places and reading rooms work for blind visitors",
+      "description": "Combine phone-readable signs, a shared reading station and staff who know the free camera apps, so blind visitors can find their way and read for themselves.",
+      "painPoint": "Blind visitors must wait for a member of staff to read a sign, a label or a page.",
+      "expectedBenefit": "Less waiting for help and information available in more languages for everyone.",
+      "startingPoint": "Walk the main route with two blind visitors and note each point where they have to ask.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "6-12 weeks",
+      "successMetrics": [
+        "Route steps completed without staff help",
+        "Visits and reading sessions by blind users"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "public-sector",
+        "travel-and-tourism",
+        "education-and-training",
+        "retail-and-hospitality"
+      ],
+      "useCases": [
+        "vision-assistance",
+        "accessible-content"
+      ]
+    }
+  ],
+  "gaps": "No walking guide for blind people passed: Glide is still on a waitlist and the site for the biped vest did not load. Live sign language reading by AI, affordable captions for group talk, speech recognition for impaired speech outside English, and sign languages of Asia, Africa and Latin America were not found at a good enough, obtainable standard. Independent accuracy tests are scarce across the whole field."
+}

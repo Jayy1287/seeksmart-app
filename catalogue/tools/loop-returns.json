@@ -1,0 +1,73 @@
+{
+  "slug": "loop-returns",
+  "name": "Loop",
+  "vendor": "Loop Returns",
+  "websiteUrl": "https://www.loopreturns.com",
+  "slice": "ecommerce-operations",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Returns portal for Shopify brands that steers shoppers to exchanges, issues labels and flags return abuse.",
+  "longDescription": "Loop gives shoppers a self-service page to return or exchange an order. The brand sets rules by product, reason, date and country; Loop then approves the request, produces a label and offers an exchange, store credit or refund. Other modules cover delivery tracking, order edits and protection. Its intelligence features draw on returns from thousands of brands to spot likely abuse and suggest policy changes. Staff deal with exceptions instead of every request. It is aimed at fashion and consumer brands on Shopify.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It approves returns, swaps stock, creates labels and refunds inside Shopify, and compares patterns across more than 100 million past returns. An assistant can only help write the policy.",
+    "assistantInstead": "With a few returns a week, write a clear policy using an assistant and process refunds in Shopify by hand."
+  },
+  "bestFor": "Shopify fashion, footwear and lifestyle brands with hundreds of returns a month.",
+  "notFor": "Shops not on Shopify, very small sellers, or brands whose products are rarely sent back.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Built for Shopify; free shipping-label bundle covers domestic returns in the US and Canada only."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 340,
+  "pricingNote": "Returns from $340 a month for up to 1,000 returns a year. A free Checkout+ option exists, but only for merchants whose volume qualifies. Checked 19 December 2026.",
+  "integrations": [
+    "Shopify",
+    "Gorgias"
+  ],
+  "alternatives": [
+    "Chargeflow",
+    "AfterShip",
+    "Narvar",
+    "ReturnGO"
+  ],
+  "useCases": [
+    {
+      "slug": "returns-and-order-fraud",
+      "fitScore": 89,
+      "bestFor": "Automating returns and turning refunds into exchanges for Shopify brands.",
+      "limitations": "Starting price is high for small shops, and shoppers may dislike fees or pushes towards credit.",
+      "implementationNote": "Put your present policy in unchanged, measure for a month, then test exchange incentives."
+    },
+    {
+      "slug": "help-desk-automation",
+      "fitScore": 68,
+      "bestFor": "Removing return requests and delivery questions from the support inbox.",
+      "limitations": "Only deals with post-purchase issues; other questions still need a help desk.",
+      "implementationNote": "Link to the portal from order emails and saved replies, and count return tickets before and after."
+    }
+  ],
+  "evidence": "Shopify's app store shows 4.5 out of 5 across 456 merchant reviews, and the vendor names Brooklinen, Reebok and Princess Polly as users.",
+  "sources": [
+    "https://www.loopreturns.com/",
+    "https://www.loopreturns.com/pricing/",
+    "https://apps.shopify.com/loop-returns/reviews"
+  ],
+  "checkedAt": "2026-12-19"
+}

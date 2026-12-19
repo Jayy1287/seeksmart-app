@@ -39,10 +39,11 @@
   "startingPrice": 99,
   "pricingNote": "Payables plans start at $99 a month and mass payments at $249, both plus a charge for each invoice or payment. Larger set-ups are quoted. Checked 19 December 2026.",
   "integrations": [
-    "NetSuite",
-    "QuickBooks Online",
-    "Xero",
-    "Sage Intacct"
+    "Oracle NetSuite",
+    "QuickBooks",
+    "Sage",
+    "SAP Business One",
+    "Microsoft Dynamics"
   ],
   "alternatives": [
     "Stampli",
@@ -65,11 +66,11 @@
       "implementationNote": "Have your tax adviser review withholding settings for each payee type."
     }
   ],
-  "evidence": "Included in the 2026 Gartner report on accounts payable applications; states over $100 billion in yearly payment volume on its own site.",
+  "evidence": "Toolradar recorded 4.5 of 5 on G2 from 423 ratings and 4.5 on Capterra from 179 in September 2026; Tipalti states over $100 billion in yearly payment volume.",
   "sources": [
     "https://tipalti.com/pricing/",
     "https://tipalti.com/",
-    "https://www.gartner.com/en/documents/8014469"
+    "https://toolradar.com/tools/tipalti"
   ],
   "checkedAt": "2026-12-19"
 }

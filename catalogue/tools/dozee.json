@@ -1,0 +1,71 @@
+{
+  "slug": "dozee",
+  "name": "Dozee",
+  "vendor": "Dozee",
+  "websiteUrl": "https://www.dozee.health/",
+  "slice": "medical-imaging",
+  "categorySlug": "healthcare",
+  "shortDescription": "A sensor sheet under the mattress tracks heartbeat and breathing without wires and warns staff of worrying changes.",
+  "longDescription": "Dozee places a thin sensor sheet beneath a mattress and picks up tiny movements from the heart and lungs. Software turns them into heart and breathing rates, adds oxygen, blood pressure and temperature from other devices, and shows many beds on one screen. Hospitals in India use it to watch ordinary ward patients who would otherwise be checked by hand every few hours, and a home version lets families follow an older relative. It also issues early warnings. A nurse or doctor must assess the patient after any alert, because many turn out to be false.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "regulated",
+      "runs-continuously"
+    ],
+    "why": "It measures a patient continuously through the mattress with its own hardware. A general assistant has no sensor and cannot watch a bed overnight.",
+    "assistantInstead": "If you want help understanding one set of vital signs or a discharge note, a general assistant can explain it."
+  },
+  "bestFor": "Hospitals with few nurses and no monitors on general wards, particularly in India, the Gulf and Africa.",
+  "notFor": "Intensive care, emergencies at home, or teams without spare staff to check frequent false alarms.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "south-asia",
+      "middle-east-north-africa",
+      "sub-saharan-africa",
+      "north-america",
+      "europe"
+    ],
+    "note": "Mostly used in India. It has US clearance for vital signs and a 2025 European certificate, so confirm local supply."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price shown on the pages checked; hospitals need a quote per bed. Checked 19 December 2026.",
+  "integrations": [
+    "SecureRPM dashboard",
+    "Bedside sensors"
+  ],
+  "alternatives": [
+    "eCART",
+    "Doccla"
+  ],
+  "useCases": [
+    {
+      "slug": "remote-patient-monitoring",
+      "fitScore": 81,
+      "bestFor": "Continuous watch on general ward beds that have no monitor",
+      "limitations": "In its main study only 19% to 42% of stable patients were free of alerts, so false alarms are common",
+      "implementationNote": "Tune alert limits on one ward and count alerts per nurse per shift before adding beds"
+    }
+  ],
+  "evidence": "A peer-reviewed study of 706 ward patients in Lucknow caught 67% to 94% of deteriorations, with the first alert 16 hours ahead on average.",
+  "sources": [
+    "https://www.dozee.health/",
+    "https://www.frontiersin.org/journals/medical-technology/articles/10.3389/fmedt.2024.1436034/full",
+    "https://www.digitalhealthnews.com/dozee-secures-ce-mark-for-remote-monitoring-tech-expands-to-over-30-countries",
+    "https://thebetterindia.com/innovation/ai-wearables-predictive-care-tier-2-hospitals-india-11872851/amp"
+  ],
+  "checkedAt": "2026-12-19"
+}

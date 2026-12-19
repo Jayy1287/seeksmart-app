@@ -1,0 +1,68 @@
+{
+  "slug": "smith-ai",
+  "name": "Smith.ai",
+  "vendor": "Smith.ai",
+  "websiteUrl": "https://smith.ai",
+  "slice": "phone-voice-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Answering service where AI takes the call and trained people step in, aimed mainly at law and service firms.",
+  "longDescription": "Smith.ai answers a firm's phone day and night. Its AI greets callers, asks agreed intake questions, filters sales calls, books appointments and passes details to the client system. Difficult or urgent calls can go to one of its own North American receptionists, or to your staff. Firms can choose AI-first, mixed or person-first handling. Recordings, transcripts and summaries follow each call. Law firms are its main customers, with other appointment and enquiry-led services also served. A lawyer must still check conflicts and decide whether to accept a case.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It answers your real telephone line and can bring in a trained human receptionist during the same call. An assistant cannot pick up the phone, and most AI-only services have nobody to pass a distressed caller to.",
+    "assistantInstead": "To write a call script or intake questionnaire for your own receptionist, an assistant is all you need."
+  },
+  "bestFor": "Law firms and similar practices where a missed or mishandled first call loses valuable work.",
+  "notFor": "Businesses with many short, low-value calls, since each one is charged, or firms outside North America.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "legal-services",
+    "professional-services",
+    "local-services"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Receptionists are based in North America and the service is built around US and Canadian firms."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 50,
+  "pricingNote": "AI plans from $50 a month for 25 calls, then $3 a call; $150 for 75 calls. Plans led by human receptionists are priced separately. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Rosie",
+    "Ruby",
+    "Retell AI"
+  ],
+  "useCases": [
+    {
+      "slug": "phone-answering",
+      "fitScore": 89,
+      "bestFor": "Screening new enquiries and booking consultations, with a person available for hard calls.",
+      "limitations": "Charged per call, so busy lines soon cost more than minute-based services.",
+      "implementationNote": "Write intake questions and reasons to decline a caller, then listen to the first thirty recordings."
+    },
+    {
+      "slug": "appointment-businesses",
+      "fitScore": 73,
+      "bestFor": "Filling a consultation diary from calls outside office hours.",
+      "limitations": "Calendar rules need care, and it does not manage treatment rooms or staff rotas.",
+      "implementationNote": "Offer it a limited set of slots first and check confirmations reach the client."
+    }
+  ],
+  "evidence": "The company reports 25 million calls handled over 11 years and 5,000 law firm clients, with named firms in published case studies; these are its own figures.",
+  "sources": [
+    "https://smith.ai/",
+    "https://smith.ai/pricing/ai-receptionist"
+  ],
+  "checkedAt": "2026-12-19"
+}

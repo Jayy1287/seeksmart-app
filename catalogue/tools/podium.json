@@ -1,0 +1,80 @@
+{
+  "slug": "podium",
+  "name": "Podium",
+  "vendor": "Podium",
+  "websiteUrl": "https://www.podium.com",
+  "slice": "local-and-field-services",
+  "categorySlug": "customer-support",
+  "shortDescription": "Texting, calls, reviews and an AI lead responder for car dealers, home services, clinics and local shops.",
+  "longDescription": "Podium gives a local business one inbox for texts, web chat, calls and social messages linked to its main number. An optional AI employee replies to new enquiries, asks qualifying questions and books visits, using examples for trades such as motor dealing, heating, aesthetics and retail. Staff can also ask customers for reviews and take payment by text. Larger outlets use it to stop leads going cold after hours. Contracts are usually annual, so terms need careful reading before signing.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It answers texts and calls on the business number within a minute, books the visit and later requests a review. An assistant cannot receive those messages or work through the follow-up list.",
+    "assistantInstead": "For wording review requests or a few replies, an assistant and your ordinary phone are sufficient."
+  },
+  "bestFor": "Dealerships, home service firms and clinics with steady paid leads and several front-desk staff.",
+  "notFor": "Sole traders, firms wanting monthly terms, and anyone who needs a clear AI price before a sales call.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "automotive-and-mobility",
+    "local-services",
+    "fitness-and-wellbeing",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "north-america",
+      "australia-nz"
+    ],
+    "note": "Main customer base is local firms in the US, with published customers in Australia."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 399,
+  "pricingNote": "No prices on its own page. A competitor's 2026 breakdown lists Core at $399 and Pro at $599 a month on 12-month auto-renewing terms, with the AI priced separately. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Birdeye",
+    "Jobber",
+    "Rosie"
+  ],
+  "useCases": [
+    {
+      "slug": "local-reputation",
+      "fitScore": 82,
+      "bestFor": "Asking for reviews by text soon after a sale or visit.",
+      "limitations": "Costly if reviews are all you need, and the contract renews unless you give written notice.",
+      "implementationNote": "Agree who replies to poor reviews and never ask only happy customers, which breaks review site rules."
+    },
+    {
+      "slug": "customer-support",
+      "fitScore": 72,
+      "bestFor": "Local firms handling most contact by text and phone.",
+      "limitations": "Light on ticket deadlines, help articles and detailed service reporting.",
+      "implementationNote": "Move web chat and the main number first, and set who covers each shift."
+    },
+    {
+      "slug": "phone-answering",
+      "fitScore": 73,
+      "bestFor": "Following up missed calls with texts and booking simple visits.",
+      "limitations": "AI is an extra cost, and some users report trouble with fast talkers and interruptions.",
+      "implementationNote": "Test it with staff calling as hurried customers before it answers live leads."
+    }
+  ],
+  "evidence": "Published customers include Madera Toyota and Central Maine Motors, the latter reporting an 82% show rate for appointments; eesel's contract breakdown gives an outside view of costs.",
+  "sources": [
+    "https://www.podium.com/pricing/",
+    "https://www.podium.com/",
+    "https://www.podium.com/product/ai-employee/",
+    "https://www.eesel.ai/blog/podium-pricing"
+  ],
+  "checkedAt": "2026-12-19"
+}

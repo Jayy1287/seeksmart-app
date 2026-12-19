@@ -1,0 +1,75 @@
+{
+  "slug": "pleo",
+  "name": "Pleo",
+  "vendor": "Pleo",
+  "websiteUrl": "https://www.pleo.io",
+  "slice": "bookkeeping-and-payables",
+  "categorySlug": "finance",
+  "shortDescription": "Company cards and expenses for European firms, with receipt collection, spending rules and bill payment.",
+  "longDescription": "Pleo gives staff company cards and collects the receipt at the moment of purchase. Limits and approval steps are set by person or team, out-of-pocket costs and mileage are repaid, and supplier bills can be paid from the same account. It finds receipts in email, suggests categories and, on the top plan, reviews expenses against the rules. Entries are exported to the accounting system. Small and mid-sized European companies are its main users. Broader agents were announced in June 2026 and are still arriving, so buy on what works today. Finance should keep checking exceptions.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It issues the cards, so limits apply at the till and the receipt request goes out straight after payment. An assistant can read your policy but cannot stop a charge or chase the buyer.",
+    "assistantInstead": "For a team of three with one shared card, a spreadsheet and an assistant to sort receipts will cope."
+  },
+  "bestFor": "UK and European companies of roughly 5 to 500 staff moving from shared cards and expense forms.",
+  "notFor": "US companies, or large multinationals wanting an independent audit of an existing expense system.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "uk-ireland",
+      "europe"
+    ],
+    "note": "Cards are issued to companies in the UK and Europe; check your country of registration."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 11,
+  "pricingNote": "UK plans: Start £8 per user a month, Build £14 and Optimise £18 billed yearly with a 3 user minimum. About $11 for Start, converted approximately. AI expense review is listed on Optimise. Checked 19 December 2026.",
+  "integrations": [
+    "Slack",
+    "Microsoft Teams"
+  ],
+  "alternatives": [
+    "Payhawk",
+    "Spendesk",
+    "Ramp"
+  ],
+  "useCases": [
+    {
+      "slug": "spend-policy-review",
+      "fitScore": 84,
+      "bestFor": "European teams wanting limits and receipts handled at purchase.",
+      "limitations": "The AI review needs the dearest plan, and the newer agents lack an independent record.",
+      "implementationNote": "Give cards to one team, set limits by role, and compare missing receipts after a month."
+    },
+    {
+      "slug": "accounts-payable-automation",
+      "fitScore": 66,
+      "bestFor": "Paying a moderate number of supplier bills beside card spending.",
+      "limitations": "No deep purchase order matching or complex coding.",
+      "implementationNote": "Use it for subscriptions and service bills, and keep stock purchases in your main system."
+    },
+    {
+      "slug": "europe-business-operations",
+      "fitScore": 72,
+      "bestFor": "Running day-to-day company spending across several European offices.",
+      "limitations": "Covers spending only, and card availability depends on where the company is registered.",
+      "implementationNote": "Confirm supported countries and VAT export with your accountant first."
+    }
+  ],
+  "evidence": "States that more than 40,000 companies across Europe use it and publishes plan limits in detail; its newer agents rest on company announcements, not independent tests.",
+  "sources": [
+    "https://www.pleo.io/en/pricing",
+    "https://blog.pleo.io/en/ai-at-pleo",
+    "https://ffnews.com/news/pleo-announces-new-agentic-capabilities-changing-the-face-of-financial-management-and-decision-making"
+  ],
+  "checkedAt": "2026-12-19"
+}

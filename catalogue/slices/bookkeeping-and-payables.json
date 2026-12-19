@@ -1,0 +1,240 @@
+{
+  "slice": "bookkeeping-and-payables",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most with the repeated reading and matching: coding bills, pairing bank lines with entries, checking expenses against a policy and sending the next reminder. It works inside the ledger, card or payment system, where each step is recorded. It helps least with judgement, such as tax treatment, disputed invoices and unusual journals, and a person should still approve payments and sign off the month.",
+  "useCases": [
+    {
+      "slug": "accounts-payable-automation",
+      "outcome": "Supplier bills are read, coded, approved and ready to pay on time, with people handling only the exceptions.",
+      "painPoints": [
+        "Bills arrive by email, post and portal and are typed in by hand",
+        "Approvals stall when a manager is away or has a question",
+        "Duplicate, altered or wrongly priced invoices get paid"
+      ],
+      "requiredInputs": [
+        "A year of past invoices with their ledger codes",
+        "A clean supplier list with verified bank details",
+        "Written approval limits and a named person who releases payments"
+      ],
+      "successMetrics": [
+        "Days from receipt to approval",
+        "Share of invoices needing no correction",
+        "Duplicate or late payments each month"
+      ],
+      "implementationSteps": [
+        "Send every supplier bill to one address",
+        "Load past coding and approval rules, then run beside the current process for a month",
+        "Let trusted suppliers pass with lighter checks",
+        "Keep bank detail changes and payment release with two people"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "4-10 weeks",
+      "asks": [
+        "I spend every Thursday typing supplier bills into the computer",
+        "We paid the same bill twice and only found out months later",
+        "Bills sit on the manager's desk until the supplier rings up angry",
+        "I cannot tell which building job this timber invoice belongs to",
+        "Someone emailed pretending to be our supplier with new bank details",
+        "We pay people in ten countries and the bank forms take all day",
+        "Nobody knows who said yes to this invoice"
+      ]
+    },
+    {
+      "slug": "spend-policy-review",
+      "outcome": "Spending is checked against the rules when it happens, and managers look only at the doubtful cases.",
+      "painPoints": [
+        "Managers approve claims without reading them",
+        "Receipts go missing and staff are chased at month end",
+        "Finance checks only a small sample, so misuse goes unseen"
+      ],
+      "requiredInputs": [
+        "A short written policy with clear limits",
+        "Card and expense records for the last three months",
+        "A decision on who handles suspected misuse"
+      ],
+      "successMetrics": [
+        "Share of spending checked",
+        "Receipts missing after seven days",
+        "Out-of-policy spending as a share of the total"
+      ],
+      "implementationSteps": [
+        "Rewrite vague policy lines as rules someone could test",
+        "Run past claims through the tool to see what it flags",
+        "Let it recommend only, then allow it to approve small routine items",
+        "Review a random sample of approved items each month"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "Staff keep losing receipts and I have to nag them every month",
+        "I think someone is putting personal shopping on the work card",
+        "Everybody shares one company card and I never know who bought what",
+        "I just click approve on expenses because there are too many to read",
+        "How do I stop people booking expensive hotels on work trips",
+        "We are paying for apps nobody uses any more",
+        "People keep asking me if they are allowed to claim for lunch"
+      ]
+    },
+    {
+      "slug": "bookkeeping",
+      "outcome": "The books stay current through the month, so closing is a review instead of a rescue.",
+      "painPoints": [
+        "Bank lines pile up unsorted until the accountant asks",
+        "Month end takes days of matching and chasing explanations",
+        "Owners make decisions on figures that are weeks old"
+      ],
+      "requiredInputs": [
+        "Access to bank and card feeds",
+        "A tidy list of account categories",
+        "An accountant or bookkeeper to review and sign off"
+      ],
+      "successMetrics": [
+        "Working days to close the month",
+        "Unreconciled bank lines at month end",
+        "Corrections made by the accountant"
+      ],
+      "implementationSteps": [
+        "Connect one bank account and tidy the category list",
+        "Correct suggested categories for the first month so it learns",
+        "Turn on automatic matching for that account and check every match at first",
+        "Set a monthly review and lock the period once signed off"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "I have a shoebox of receipts and my accountant wants them by Friday",
+        "I have not done my books since spring and I am scared to look",
+        "I never know if I actually made money this month",
+        "The bank balance and my spreadsheet never agree",
+        "I sit up every Sunday night putting payments into categories",
+        "Our accounts team works late for a week at the end of every month",
+        "My accountant keeps asking what this payment was for",
+        "Can something sort my business spending from my personal spending"
+      ]
+    },
+    {
+      "slug": "accounts-receivable",
+      "outcome": "Customers are reminded promptly and politely, payments are matched to invoices, and likely late payers are known early.",
+      "painPoints": [
+        "Nobody has time to chase, or it feels awkward",
+        "Payments arrive with no reference and cannot be matched",
+        "Good sales months still leave the bank account short"
+      ],
+      "requiredInputs": [
+        "An accurate list of unpaid invoices with due dates",
+        "Correct billing contacts for each customer",
+        "Agreed wording, escalation steps and accounts to leave alone"
+      ],
+      "successMetrics": [
+        "Average days to get paid",
+        "Share of invoices more than 30 days overdue",
+        "Payments left unmatched after a day"
+      ],
+      "implementationSteps": [
+        "Clean up contacts and write off invoices that will never be paid",
+        "Write friendly, firm and final reminder messages",
+        "Start with small overdue invoices and exclude sensitive customers",
+        "Pass disputes and repeat late payers to a named person"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "asks": [
+        "Customers owe me thousands and I hate ringing them up",
+        "People say the invoice never arrived and I have to send it again",
+        "I finished the job two months ago and still have not been paid",
+        "Money came into the bank and I do not know who it is from",
+        "How do I remind a good customer to pay without upsetting them",
+        "I forget to chase invoices until I cannot pay my own bills",
+        "I want to know which customers always pay late before I do more work for them"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "get-overdue-invoices-paid",
+      "name": "Get overdue invoices paid without awkward calls",
+      "description": "Set polite reminders that follow the live list of unpaid invoices and stop when the money lands, leaving only disputes and serious cases for a person.",
+      "painPoint": "Work is finished and billed, but nobody has the time or nerve to chase the money.",
+      "expectedBenefit": "Cash arrives sooner and the owner spends less time on uncomfortable calls.",
+      "startingPoint": "List every invoice over 30 days late, fix the contact details, and start reminders on the smallest ones.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Average days to get paid",
+        "Value of invoices over 30 days late",
+        "Hours spent chasing each week"
+      ],
+      "businessFunction": "finance",
+      "industries": [
+        "professional-services",
+        "consulting-and-agencies",
+        "local-services",
+        "construction-and-engineering"
+      ],
+      "useCases": [
+        "accounts-receivable",
+        "cash-flow-forecasting"
+      ]
+    },
+    {
+      "slug": "stop-typing-supplier-bills",
+      "name": "Stop typing supplier bills by hand",
+      "description": "Send all bills to one place where they are read, coded, checked against orders and passed to the right approver before payment.",
+      "painPoint": "Bills are keyed by hand, approvals go missing and the same invoice is sometimes paid twice.",
+      "expectedBenefit": "Fewer errors and late payments, with staff time moved to checking unusual bills.",
+      "startingPoint": "Count one month of bills by supplier and note how long each took to approve, then automate the ten commonest suppliers.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "4-10 weeks",
+      "successMetrics": [
+        "Days from receipt to approval",
+        "Minutes of handling per invoice",
+        "Duplicate payments caught"
+      ],
+      "businessFunction": "finance",
+      "industries": [
+        "construction-and-engineering",
+        "manufacturing-and-logistics",
+        "retail-and-hospitality",
+        "finance-and-accounting"
+      ],
+      "useCases": [
+        "accounts-payable-automation",
+        "document-extraction"
+      ]
+    },
+    {
+      "slug": "keep-books-current",
+      "name": "Keep the books current all month",
+      "description": "Connect bank, card and receipts to the ledger so everyday items are sorted and matched as they arrive, with a bookkeeper reviewing the rest.",
+      "painPoint": "Receipts and bank lines build up, so month end and tax time become a scramble.",
+      "expectedBenefit": "Figures are recent enough to act on, and accountant clean-up time falls.",
+      "startingPoint": "Connect one bank account, send a month of receipts by phone, and have your accountant review the result.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "successMetrics": [
+        "Unmatched bank lines at month end",
+        "Working days to close",
+        "Receipts missing at month end"
+      ],
+      "businessFunction": "finance",
+      "industries": [
+        "local-services",
+        "retail-and-hospitality",
+        "ecommerce",
+        "professional-services"
+      ],
+      "useCases": [
+        "bookkeeping",
+        "spend-policy-review"
+      ]
+    }
+  ],
+  "gaps": "Independent accuracy tests of bookkeeping AI are scarce: figures from Xero, Digits, Vic.ai, Stampli and Dext are their own. Receivables is thin for very small firms, since Chaser starts above $200 a month and cheaper reminders live inside the ledger. Restaurant invoice tools, accounting-firm agents such as Basis, and ledgers for India, Japan, Africa and Latin America were left to their own slices and not vetted here. Mid-sized receivables suppliers rarely publish prices."
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "switchon-deepinspect",
+  "name": "DeepInspect",
+  "vendor": "SwitchOn",
+  "websiteUrl": "https://switchon.io/",
+  "slice": "manufacturing",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Checks bottles, packs and machined parts for small defects on very fast lines, installed by an Indian vision firm.",
+  "longDescription": "DeepInspect is a camera inspection system from SwitchOn, founded in India in 2017. It watches products moving at high speed, judges each one on a computer at the line, and singles out those with scratches, bad seals, missing labels or assembly faults. Quality staff can set up a new product variant themselves; the company says this takes under 45 minutes. A linked analysis screen shows which defects recur and when. SwitchOn's team handles the trial and installation. Buyers are mostly consumer goods, automotive, pharmaceutical and electronics plants with many product variants and lines too quick for human eyes.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It inspects every item on a moving line, at a claimed rate above 1,200 a minute, and flags the bad ones. An assistant cannot be attached to a conveyor or respond within milliseconds.",
+    "assistantInstead": "For a written sampling plan or a photo guide to defect types for new inspectors, an assistant is enough."
+  },
+  "bestFor": "High-speed packing and component lines in India and similar markets that want the supplier to install and support the system.",
+  "notFor": "Small workshops with slow, varied output, or buyers who need to see a price before speaking to sales.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "automotive-and-mobility",
+    "pharmaceutical-and-life-sciences"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices on the site. Cost follows a demo and a trial on your line. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Cognex",
+    "Overview AI",
+    "Jidoka Technologies"
+  ],
+  "useCases": [
+    {
+      "slug": "visual-inspection",
+      "fitScore": 83,
+      "bestFor": "Very fast consumer goods and component lines with frequent product changes.",
+      "limitations": "Price and integration details are not published, and accuracy figures are the vendor's own.",
+      "implementationNote": "Ask for a trial on your fastest line and count false rejects as well as missed defects."
+    }
+  ],
+  "evidence": "Inc42 reported the 2026 $8 million funding round, naming Unilever, Bosch and Maruti Suzuki as customers. Managers at Hindustan Unilever, Diageo and Sansera are quoted on the vendor's site.",
+  "sources": [
+    "https://switchon.io/",
+    "https://inc42.com/buzz/physical-ai-startup-switchon-raises-8-mn-to-scale-manufacturing-inspection/"
+  ],
+  "checkedAt": "2026-12-19"
+}

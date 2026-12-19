@@ -1,0 +1,78 @@
+{
+  "slug": "axe-devtools",
+  "name": "Axe DevTools",
+  "vendor": "Deque Systems",
+  "websiteUrl": "https://www.deque.com/axe/devtools/",
+  "slice": "accessibility",
+  "categorySlug": "accessibility",
+  "shortDescription": "Scans websites and mobile apps for accessibility faults and guides testers through the manual checks.",
+  "longDescription": "Axe DevTools runs rule-based accessibility checks on a real web page or mobile app and reports each fault with its location and a suggested fix. The free Chrome extension covers one page at a time. The paid extension adds guided tests, where AI looks at the page and asks the tester simple questions about focus order, forms or images, and can follow a whole journey such as checkout. A larger package puts the same checks into code editors, pull requests and build pipelines, and passes results to AI coding agents. Developers, testers and accessibility leads use it. People who use screen readers should still test the result.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It inspects the rendered page with a maintained, repeatable rule engine and can run on every code change, keeping records over time. An assistant reading a screenshot or snippet gives different answers each time and misses live behaviour.",
+    "assistantInstead": "For a question about one WCAG rule, or rewriting a single piece of code you have already found to be faulty, ask Claude or ChatGPT."
+  },
+  "bestFor": "Web and app teams that need to find and fix accessibility faults before release and show progress.",
+  "notFor": "PDF files, or owners with no developer who want a widget that claims to make a site compliant by itself.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "public-sector",
+    "ecommerce",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "The basic browser extension is free. Pro has a free trial and the team package needs a demo; no list price appeared in the page text read. Checked 19 December 2026.",
+  "integrations": [
+    "Chrome",
+    "Jira",
+    "GitHub",
+    "CI/CD pipelines",
+    "MCP coding agents"
+  ],
+  "alternatives": [
+    "Siteimprove",
+    "Evinced",
+    "Stark"
+  ],
+  "useCases": [
+    {
+      "slug": "accessible-content",
+      "fitScore": 93,
+      "bestFor": "Finding and preventing faults in websites and apps",
+      "limitations": "Automated checks catch only part of WCAG, so manual testing is still needed",
+      "implementationNote": "Start with the free extension on your five busiest pages, then block new faults in pull requests"
+    },
+    {
+      "slug": "test-automation",
+      "fitScore": 70,
+      "bestFor": "Adding accessibility checks to an existing test suite",
+      "limitations": "Covers accessibility only, not functional or visual faults",
+      "implementationNote": "Begin by warning on faults, then fail builds once the backlog is down"
+    }
+  ],
+  "evidence": "Google's Lighthouse documentation bases its accessibility score on axe impact ratings, and Deque reports over 800,000 installs of the browser extension.",
+  "sources": [
+    "https://www.deque.com/axe/devtools/",
+    "https://www.deque.com/axe/devtools/pricing/",
+    "https://developer.chrome.com/docs/lighthouse/accessibility/scoring"
+  ],
+  "checkedAt": "2026-12-19"
+}

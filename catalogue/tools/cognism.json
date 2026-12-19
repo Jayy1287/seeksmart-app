@@ -1,0 +1,76 @@
+{
+  "slug": "cognism",
+  "name": "Cognism",
+  "vendor": "Cognism",
+  "websiteUrl": "https://www.cognism.com",
+  "slice": "sales-prospecting",
+  "categorySlug": "sales",
+  "shortDescription": "Supplies business emails and mobile numbers with strong European coverage, screened against do-not-call lists.",
+  "longDescription": "Cognism sells access to business contact data with its main strength in the UK and Europe. Salespeople search by role, company type, technology used or hiring and funding news, then reveal emails and mobile numbers with credits. The top plan can verify a mobile number on request. Cognism notifies people that they are in its database and screens phone numbers against do-not-call registers in countries including the UK, Germany, France and Spain. Records can be pushed to a CRM and refreshed there. Teams that sell by telephone across Europe are the usual buyers.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "regulated"
+    ],
+    "why": "It holds verified mobile numbers that are not on the open web, and checks them against national do-not-call registers. An assistant can neither supply those numbers nor tell you whether calling them is permitted.",
+    "assistantInstead": "For finding a company switchboard or a named director, a web search in ChatGPT or Claude will do."
+  },
+  "bestFor": "Sales teams of five or more who phone business buyers in the UK and Europe and need a defensible data source.",
+  "notFor": "Solo sellers and small firms; plans come with five seats and a yearly contract sized for established teams.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "technology-and-cybersecurity",
+    "human-resources-and-staffing"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only. Standard and Pro each include five seats. One sales operations writer reports $20,000 to $41,000 a year for five users. Checked 19 December 2026.",
+  "integrations": [
+    "Salesforce",
+    "HubSpot",
+    "Pipedrive",
+    "Salesloft",
+    "Outreach"
+  ],
+  "alternatives": [
+    "Dealfront",
+    "Apollo.io",
+    "ZoomInfo",
+    "Lusha"
+  ],
+  "useCases": [
+    {
+      "slug": "lead-enrichment",
+      "fitScore": 88,
+      "bestFor": "Mobile numbers and emails for European business buyers.",
+      "limitations": "The price shuts out small teams, and coverage differs by country and job level.",
+      "implementationNote": "Ask for a trial on 200 of your own target accounts and measure answered calls, not just matches."
+    },
+    {
+      "slug": "sales-outreach",
+      "fitScore": 66,
+      "bestFor": "Feeding clean numbers to a calling or emailing team.",
+      "limitations": "It does not run the outreach itself; you need a separate sending or calling tool.",
+      "implementationNote": "Connect it to your existing sales engagement tool and recheck do-not-call status before each campaign."
+    }
+  ],
+  "evidence": "In a small test by a sales operations writer, 120 UK contacts gave about 88% email accuracy; it also holds ISO 27001, ISO 27701 and SOC 2 Type II.",
+  "sources": [
+    "https://www.cognism.com/pricing",
+    "https://www.cognism.com/compliance",
+    "https://www.cognism.com/integrations",
+    "https://dev.to/zackrag/zoominfo-vs-cognism-vs-apollo-for-emea-which-b2b-data-platform-actually-works-in-europe-47ac"
+  ],
+  "checkedAt": "2026-12-19"
+}

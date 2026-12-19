@@ -1,0 +1,74 @@
+{
+  "slug": "highradius",
+  "name": "HighRadius",
+  "vendor": "HighRadius",
+  "websiteUrl": "https://www.highradius.com",
+  "slice": "bookkeeping-and-payables",
+  "categorySlug": "finance",
+  "shortDescription": "Matches incoming payments, ranks collections, and handles credit and deductions for large sales ledgers.",
+  "longDescription": "HighRadius runs the work between sending an invoice and having the cash recorded, for companies with very large customer ledgers. It gathers remittance details from bank files, emails, cheques and customer portals, matches them to open invoices and leaves exceptions for an analyst. Collectors get a ranked list of accounts with suggested contact, and other parts deal with credit limits, disputed short payments and electronic invoicing. It connects to SAP, Oracle and similar finance systems. Shared service centres in consumer goods, distribution and manufacturing are typical. Credit staff should approve limits and write-offs.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It reads bank files and remittances daily and posts matched cash to the ERP, learning from past matches. An assistant can pair a short list by eye but not thousands of part-payments a day.",
+    "assistantInstead": "If you get a few dozen payments a month, export the bank and invoice lists and let an assistant propose matches."
+  },
+  "bestFor": "Large companies receiving thousands of customer payments with deductions and missing references.",
+  "notFor": "Small and lower mid-sized firms, where the project is heavier than the problem.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "agriculture-and-food",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Supports more than 60 currencies and 75 banks, according to the vendor."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; sold by quote with an implementation project. Checked 19 December 2026.",
+  "integrations": [
+    "SAP",
+    "Oracle",
+    "Microsoft Dynamics",
+    "NetSuite"
+  ],
+  "alternatives": [
+    "Billtrust",
+    "Chaser",
+    "Upflow"
+  ],
+  "useCases": [
+    {
+      "slug": "accounts-receivable",
+      "fitScore": 92,
+      "bestFor": "Cash matching, collections and deductions at enterprise volume.",
+      "limitations": "Needs careful testing, ERP work and ongoing administration.",
+      "implementationNote": "Start with cash matching for one bank and region, then add collections once match rates hold."
+    },
+    {
+      "slug": "cash-flow-forecasting",
+      "fitScore": 74,
+      "bestFor": "Forecasting receipts from actual customer payment behaviour.",
+      "limitations": "Worth having mainly when the receivables data already sits in HighRadius.",
+      "implementationNote": "Compare its forecast with your own for a full quarter before relying on it."
+    }
+  ],
+  "evidence": "A Keurig Dr Pepper case study names a vice president and reports 98% of cash applied without touch and $2.5 million saved; it is published by the vendor.",
+  "sources": [
+    "https://www.highradius.com/",
+    "https://www.highradius.com/product/cash-application-automation/",
+    "https://www.casestudies.com/company/highradius/case-study/how-keurig-dr-pepper-brought-their-payments-processing-in-house-to-save-millions-of-dollars-in-their-annual-run-rate"
+  ],
+  "checkedAt": "2026-12-19"
+}

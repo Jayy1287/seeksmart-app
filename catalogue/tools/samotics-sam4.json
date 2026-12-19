@@ -1,0 +1,62 @@
+{
+  "slug": "samotics-sam4",
+  "name": "SAM4",
+  "vendor": "Samotics",
+  "websiteUrl": "https://samotics.com/",
+  "slice": "manufacturing",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Finds faults in motors, pumps and conveyors by reading their electrical supply from the cabinet, not the machine.",
+  "longDescription": "SAM4 watches motor-driven equipment from the electrical cabinet, so nothing has to be fixed to the machine. Small changes in current and voltage reveal bearing damage, blockages, worn couplings and poor energy performance. Samotics staff review the findings and pass on a likely cause, urgency, supporting evidence and a suggested next step. That suits sewage pumps under water, smelters, and baggage conveyors where sensors cannot be reached or would not last. The analysis can also use measurements from compatible ABB drives. The customer's engineers decide what to do and when.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It reads the electrical signature of each motor continuously and compares it with known faults. An assistant has no access to the current in your cabinet and no library of confirmed failures to judge it by.",
+    "assistantInstead": "To interpret a one-off electrician's test report or choose a replacement pump, an assistant is enough."
+  },
+  "bestFor": "Water companies, smelters and airports with many motors that are submerged, hot, dirty or hard to reach.",
+  "notFor": "Equipment without an electric motor, or a site whose machines are easy to reach and already have vibration sensors.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "energy-and-utilities",
+    "manufacturing-and-logistics",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price on the site. The company starts with a review of which assets suit the method, then quotes. Checked 2026-12-19.",
+  "integrations": [
+    "ABB drives"
+  ],
+  "alternatives": [
+    "Augury",
+    "Tractian"
+  ],
+  "useCases": [
+    {
+      "slug": "predictive-maintenance",
+      "fitScore": 86,
+      "bestFor": "Submerged pumps and machines where nothing can be mounted on the equipment itself.",
+      "limitations": "Covers motor-driven assets only, and accuracy varies with asset type and running pattern.",
+      "implementationNote": "Request the asset fit review with a list of motors, then compare alerts with a year of past failures."
+    }
+  ],
+  "evidence": "Yorkshire Water's own analysis, as published by Samotics, puts the benefit above £10 million across more than 4,000 pumps. Trade press covered Northern Ireland Water expanding its use in 2022.",
+  "sources": [
+    "https://samotics.com/",
+    "https://waterworld.com/smart-water-utility/press-release/14276463/northern-ireland-water-expands-asset-monitoring-program"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "roex-automix",
+  "name": "Automix",
+  "vendor": "RoEx",
+  "websiteUrl": "https://www.roexaudio.com",
+  "slice": "music",
+  "categorySlug": "audio",
+  "shortDescription": "Mixes up to 32 separate recorded tracks into a balanced song, then masters it, in a browser or desktop app.",
+  "longDescription": "Automix takes the separate recordings of a song, such as drums, bass, guitars and voices, and works out levels, tone, compression, panning and reverb for each one. You label each track, say how prominent it should be and pick a style, then listen to the result and adjust levels before paying. It can also master the finished mix or match it to a reference song. Pro subscribers can send the session to their own music software to keep working. RoEx is a London company that grew out of doctoral research at Queen Mary University of London. It suits bands and home recordists. Badly recorded or out-of-time parts will still need fixing first.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It listens to every track and makes separate mixing decisions for each, then returns a finished song or an editable session. An assistant can only give general mixing tips in words.",
+    "assistantInstead": "Ask an assistant if you enjoy mixing yourself and just want to know what a compressor or a high-pass filter does."
+  },
+  "bestFor": "Bands, singers and home recordists with separate tracks who cannot mix and cannot pay a mix engineer for every song.",
+  "notFor": "People who have only a finished stereo file, or whose style depends on unusual, hand-made mix effects.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "media-and-creators",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 24.99,
+  "pricingNote": "Free to mix and preview, with one free mix download. After that $7.99 per download, or Pro at $24.99 a month or $149.99 a year for unlimited downloads. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "LANDR",
+    "iZotope Neutron"
+  ],
+  "useCases": [
+    {
+      "slug": "music-production",
+      "fitScore": 80,
+      "bestFor": "Getting from a folder of separate tracks to a balanced song without learning to mix.",
+      "limitations": "No independent listening test was found, and poor recordings or timing mistakes are not repaired.",
+      "implementationNote": "Trim silence and label every track correctly, then use the free mix to judge it on your own song."
+    }
+  ],
+  "evidence": "MusicRadar and MusicTech covered its 2023 launch, and MusicTech traced it to a Queen Mary University of London PhD. No independent quality test was found, so try the free mix first.",
+  "sources": [
+    "https://www.roexaudio.com/pricing",
+    "https://www.roexaudio.com/blog/automix-ai-powered-mixing-for-musicians-and-producers",
+    "https://www.roexaudio.com/blog/best-ai-mixing-and-mastering-services-compared/",
+    "https://musictech.com/news/gear/roex-automix-ai-mixing-instagram-filter/",
+    "https://www.musicradar.com/news/free-automix-ai-tool"
+  ],
+  "checkedAt": "2026-12-19"
+}

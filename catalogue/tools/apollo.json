@@ -1,0 +1,83 @@
+{
+  "slug": "apollo",
+  "name": "Apollo.io",
+  "vendor": "Apollo.io",
+  "websiteUrl": "https://www.apollo.io",
+  "slice": "sales-prospecting",
+  "categorySlug": "sales",
+  "shortDescription": "Finds business contacts in its own database, then emails and calls them in planned sequences from one place.",
+  "longDescription": "Apollo keeps its own database of about 240 million contacts and 30 million companies. A salesperson filters it by job title, industry, size or location, reveals emails and phone numbers with credits, and adds the people to a timed series of emails, calls and tasks. An assistant drafts messages and researches accounts, and replies and deals are tracked in the same place. It can also fill gaps in records held in Salesforce or HubSpot. Small sales teams use it because the list, the sending and the follow-up come under one subscription.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It holds a searchable contact database with emails and phone numbers, and sends and tracks the follow-up from your mailbox. An assistant can only find the few contact details published on the open web.",
+    "assistantInstead": "If you have ten named companies to approach, ask ChatGPT or Claude to research them and draft the emails, then send them yourself."
+  },
+  "bestFor": "Small teams starting outbound sales that want contacts, sending and calling in one affordable subscription.",
+  "notFor": "Teams selling mainly in continental Europe by phone, or businesses whose customers are consumers or small local shops.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "saas-teams",
+    "consulting-and-agencies",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 59,
+  "pricingNote": "Free plan. Basic is listed at $49 per user a month on annual billing; a third-party guide puts month-to-month Basic at $59 and Professional annual at $79. Unused credits expire each billing cycle. Checked 19 December 2026.",
+  "integrations": [
+    "Salesforce",
+    "HubSpot",
+    "Outreach",
+    "Salesloft",
+    "Marketo",
+    "SendGrid"
+  ],
+  "alternatives": [
+    "Cognism",
+    "Clay",
+    "Lusha"
+  ],
+  "useCases": [
+    {
+      "slug": "lead-enrichment",
+      "fitScore": 82,
+      "bestFor": "Building a first list of business contacts by role, size and place.",
+      "limitations": "Contact details outside North America are patchier, and wrong entries still use up credits.",
+      "implementationNote": "Test 100 contacts from your real market, count bounces and wrong numbers, then decide on the paid tier."
+    },
+    {
+      "slug": "sales-outreach",
+      "fitScore": 86,
+      "bestFor": "Running email, call and task follow-up without buying a second system.",
+      "limitations": "Shared templates and heavy volume can hurt your sending domain.",
+      "implementationNote": "Connect a separate sending domain, keep daily volume low and stop the sequence when someone replies."
+    },
+    {
+      "slug": "sales-email-personalization",
+      "fitScore": 72,
+      "bestFor": "Drafting messages from the job, company and news details on file.",
+      "limitations": "Drafts lean on database fields, so they can read alike until edited.",
+      "implementationNote": "Write one strong message by hand, then let it vary the opening and check every draft for the first fortnight."
+    }
+  ],
+  "evidence": "A sales operations writer ran 500 European contacts through both tools: 31 from Apollo replied or answered against 67 from Cognism, at about a quarter of the price.",
+  "sources": [
+    "https://www.apollo.io/pricing",
+    "https://woodpecker.co/blog/apollo-io-pricing/",
+    "https://dev.to/zackrag/zoominfo-vs-cognism-vs-apollo-for-emea-which-b2b-data-platform-actually-works-in-europe-47ac"
+  ],
+  "checkedAt": "2026-12-19"
+}

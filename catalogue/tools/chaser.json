@@ -1,0 +1,77 @@
+{
+  "slug": "chaser",
+  "name": "Chaser",
+  "vendor": "Chaser",
+  "websiteUrl": "https://www.chaserhq.com",
+  "slice": "bookkeeping-and-payables",
+  "categorySlug": "finance",
+  "shortDescription": "Chases unpaid invoices by email, text and phone for small firms, and predicts who is likely to pay late.",
+  "longDescription": "Chaser works through the list of unpaid invoices in your accounting software. It sends reminders by email, text, letter or automated call in your own wording, stops when payment arrives, and lists the calls a person should make. Customers can pay or set up a payment plan through a portal. Credit reports and past behaviour show which customers are risky, and higher plans forecast when money will come in. A debt collection service is available for the worst cases. Small and mid-sized firms and their accountants use it. Keep a person in charge of disputes, vulnerable customers and legal letters.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously",
+      "proprietary-data"
+    ],
+    "why": "It watches the live sales ledger, sends the next reminder at the right time through several channels and stops once paid, adding credit agency data. An assistant can word one letter but will not keep chasing.",
+    "assistantInstead": "For one awkward late payer, an assistant can draft a firm and polite letter or a call script in minutes."
+  },
+  "bestFor": "Firms with a steady stream of overdue invoices and nobody whose job is to chase them.",
+  "notFor": "Businesses paid at the till, or with a handful of customers they speak to every week.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "professional-services",
+    "consulting-and-agencies",
+    "finance-and-accounting",
+    "human-resources-and-staffing"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "UK company with prices in pounds, dollars, euros and Australian and New Zealand dollars. Collection rules differ by country."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 233,
+  "pricingNote": "Entry plan from $233 a month billed yearly, or $259 monthly, for firms under £4 million revenue; Core from $700 and Complete from $1,050 billed yearly. UK entry price is £179 monthly. Checked 19 December 2026.",
+  "integrations": [
+    "Xero",
+    "QuickBooks Online",
+    "Sage",
+    "NetSuite",
+    "Microsoft Dynamics 365 Business Central"
+  ],
+  "alternatives": [
+    "Upflow",
+    "HighRadius",
+    "Xero"
+  ],
+  "useCases": [
+    {
+      "slug": "accounts-receivable",
+      "fitScore": 90,
+      "bestFor": "Regular, polite chasing across many small invoices without hiring a credit controller.",
+      "limitations": "The entry price is high for a very small firm, and credit warnings advise without blocking a sale.",
+      "implementationNote": "Write three reminder tones, exclude key accounts, and compare average days to pay before and after."
+    },
+    {
+      "slug": "cash-flow-forecasting",
+      "fitScore": 64,
+      "bestFor": "Estimating when outstanding invoices will really be paid.",
+      "limitations": "Receivables forecasting sits in higher plans and covers money coming in only.",
+      "implementationNote": "Use it to adjust due dates in your main cash plan."
+    }
+  ],
+  "evidence": "A named case study says an accounting firm helped its client Docuflow get paid 54 days faster; a Resolve Pay review describes its credit checks as advisory only.",
+  "sources": [
+    "https://www.chaserhq.com/",
+    "https://www.chaserhq.com/chaser-pricing",
+    "https://www.chaserhq.com/case-studies",
+    "https://resolvepay.com/blog/chaser-reviews"
+  ],
+  "checkedAt": "2026-12-19"
+}

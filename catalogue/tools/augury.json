@@ -1,0 +1,68 @@
+{
+  "slug": "augury",
+  "name": "Augury",
+  "vendor": "Augury",
+  "websiteUrl": "https://www.augury.com/",
+  "slice": "manufacturing",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Monitors rotating machines and process lines for large manufacturers, with diagnoses and recommended repairs.",
+  "longDescription": "Augury covers two jobs for large producers. Machine Health uses vibration and other sensors on rotating equipment to catch mechanical, electrical and operating problems early and recommend a repair. Process Health follows figures such as flow, pressure and temperature on a production line, points out waste or drift and suggests setting changes. Both are yearly subscriptions, priced by machines and sites for the first and by lines for the second. Reliability managers usually begin at a few plants and then extend to many. Findings also link to AVEVA's industrial software for teams already working there.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It collects vibration and process readings from thousands of machines and diagnoses them against learned failure patterns. An assistant has no sensor feed, no diagnosis history and nobody watching the plant overnight.",
+    "assistantInstead": "If you want to build a maintenance calendar or draft a failure report from your own notes, an assistant is enough."
+  },
+  "bestFor": "Large food, consumer goods and materials producers rolling out one machine health programme over many plants.",
+  "notFor": "A single small plant with a tight budget, or a site wanting sensors it can buy outright without a subscription.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "By quote. A 2025 Forrester study modelled licence fees of $375,000 in year one for a very large manufacturer, rising with sites, plus installation. Augury's own site blocked automated reading. Checked 2026-12-19.",
+  "integrations": [
+    "AVEVA CONNECT"
+  ],
+  "alternatives": [
+    "Tractian",
+    "AssetWatch",
+    "Siemens Senseye"
+  ],
+  "useCases": [
+    {
+      "slug": "predictive-maintenance",
+      "fitScore": 90,
+      "bestFor": "Multi-site programmes that need both machine faults and process drift watched.",
+      "limitations": "Costs and rollout suit large budgets, and savings grow only once many sites are covered.",
+      "implementationNote": "Choose two sites with different equipment and agree beforehand how avoided stoppages will be counted."
+    },
+    {
+      "slug": "production-optimisation",
+      "fitScore": 71,
+      "bestFor": "Improving settings on continuous lines with existing flow, pressure and temperature readings.",
+      "limitations": "A separate subscription charged by line, and a smaller part of the product than machine monitoring.",
+      "implementationNote": "Pick the line with the most scrap and check that its process readings are already being stored."
+    }
+  ],
+  "evidence": "Forrester's July 2025 study, paid for by Augury, drew on four customer interviews and modelled 95 fewer stoppage hours per site. The vendor's own site could not be read.",
+  "sources": [
+    "https://tei.forrester.com/go/augury/machine-and-process-health/",
+    "https://www.aveva.com/en/perspectives/blog/helping-industrial-teams-move-frominsight-into-action/"
+  ],
+  "checkedAt": "2026-12-19"
+}

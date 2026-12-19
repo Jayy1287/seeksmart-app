@@ -1,0 +1,82 @@
+{
+  "slug": "appzen",
+  "name": "AppZen",
+  "vendor": "AppZen",
+  "websiteUrl": "https://www.appzen.com",
+  "slice": "bookkeeping-and-payables",
+  "categorySlug": "finance",
+  "shortDescription": "Audits every employee expense, card charge and invoice against policy before or after payment.",
+  "longDescription": "AppZen checks spending for large employers that already have an expense system. It reads each receipt and claim, compares it with company policy and looks for duplicates, altered receipts, personal purchases and anti-bribery risks. Low-risk claims are approved and the rest reach an auditor with the reason shown. It works in 42 languages and covers 97 countries. Separate products audit company card charges, reclaim VAT and process supplier invoices, and teams can build their own checks. Finance audit and shared service teams use it. Auditors still decide disputed claims and any disciplinary action.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It examines every line from thousands of claims, remembers earlier receipts to catch duplicates and records each decision in the expense system. An assistant sees only the few receipts you upload.",
+    "assistantInstead": "To check one doubtful claim against a written policy, give both documents to an assistant and ask what does not fit."
+  },
+  "bestFor": "Large or international employers that now check only a sample of expense reports.",
+  "notFor": "Small companies, or those happy to use a card such as Ramp or Pleo with checks built in.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "pharmaceutical-and-life-sciences",
+    "manufacturing-and-logistics",
+    "global-teams",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Covers 42 languages and 97 countries, according to the vendor."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; request a quote. Checked 19 December 2026.",
+  "integrations": [
+    "SAP",
+    "Oracle",
+    "Workday"
+  ],
+  "alternatives": [
+    "Oversight",
+    "Ramp",
+    "Pleo"
+  ],
+  "useCases": [
+    {
+      "slug": "spend-policy-review",
+      "fitScore": 92,
+      "bestFor": "Checking all travel and expense claims across countries without changing the expense system.",
+      "limitations": "SAP Concur ended its partnership and Workday now has its own agents, so check the connection you need.",
+      "implementationNote": "Run last quarter's approved claims through it first and tune the policy on what it finds."
+    },
+    {
+      "slug": "accounts-payable-automation",
+      "fitScore": 76,
+      "bestFor": "Adding invoice processing and supplier email handling for an existing audit customer.",
+      "limitations": "Less established in payables than Basware or Vic.ai.",
+      "implementationNote": "Prove the expense audit first, then test invoices with one business unit."
+    },
+    {
+      "slug": "fraud-detection",
+      "fitScore": 71,
+      "bestFor": "Finding duplicate, altered or personal claims by employees.",
+      "limitations": "Limited to employee and supplier spending, not customer or payment fraud.",
+      "implementationNote": "Agree with HR how suspected cases are handled before switching alerts on."
+    }
+  ],
+  "evidence": "PYMNTS reported in December 2026 that Mastercard will offer its audit tools to card issuers; the vendor says it audited over $12 billion of spending in 2026.",
+  "sources": [
+    "https://www.appzen.com/",
+    "https://www.appzen.com/ai-for-expense-audit",
+    "https://www.pymnts.com/partnerships/2026/mastercard-and-appzen-team-on-spend-oversight-capabilities/",
+    "https://sacra.com/c/appzen/"
+  ],
+  "checkedAt": "2026-12-19"
+}

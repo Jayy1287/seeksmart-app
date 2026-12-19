@@ -1,0 +1,170 @@
+{
+  "slice": "personal-money-and-admin",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most here when it is connected to something: a bank feed, a tax office, a phone line, an airline's claims desk or a live pool of vacancies. General assistants already handle letters, CV wording and explanations well, so tools that only write were left out. Advice on tax, retirement and insurance still needs checking by the person affected or a qualified adviser.",
+  "useCases": [
+    {
+      "slug": "personal-finance",
+      "outcome": "You know what is left each month, stop paying for things you do not use, and can test big decisions before making them.",
+      "painPoints": [
+        "Subscriptions and bill rises go unnoticed for months",
+        "Money is spread across several banks and cards",
+        "Retirement and tax choices feel too complicated to test"
+      ],
+      "requiredInputs": [
+        "Online access to your bank and card accounts",
+        "A list of regular bills and contract end dates",
+        "Income, savings and pension figures for longer-term planning"
+      ],
+      "successMetrics": [
+        "Monthly cost of cancelled or reduced bills",
+        "Number of months ending without an overdraft",
+        "Share of spending sorted without manual fixes"
+      ],
+      "implementationSteps": [
+        "Pick an app that supports your country's banks and connect one main account",
+        "Review the recurring payments it finds and mark the unwanted ones",
+        "Cancel or renegotiate the biggest item first",
+        "Check the totals once a week for a month before paying for a higher tier"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I have no idea where my money goes every month",
+        "I think I'm still paying for a gym I never go to",
+        "my phone and internet bill keeps creeping up",
+        "can I afford to retire at 62",
+        "I keep going overdrawn just before payday",
+        "we have three bank accounts and can't see it all in one place",
+        "I forgot to cancel a free trial and got charged again",
+        "how do I save a bit when there is nothing left at the end of the month"
+      ]
+    },
+    {
+      "slug": "consumer-rights-and-admin",
+      "outcome": "The claim, complaint, appeal or form gets sent, followed up and settled without taking over your week.",
+      "painPoints": [
+        "Long phone queues and repeated transfers make people give up",
+        "Refusal letters use rules and language that are hard to challenge",
+        "Forms ask for papers you do not know you need"
+      ],
+      "requiredInputs": [
+        "The letter, bill, booking or refusal you are dealing with",
+        "Dates, reference numbers and any deadline",
+        "Permission to act for you and proof of identity where asked"
+      ],
+      "successMetrics": [
+        "Money refunded, saved or paid out after fees",
+        "Share of appeals or claims decided in your favour",
+        "Hours of calls and paperwork avoided"
+      ],
+      "implementationSteps": [
+        "Find the deadline and collect every related document",
+        "Try the company's own free route first and note the reply",
+        "If refused, choose a service that covers your country and problem, and read its fee",
+        "Check what will be said or sent in your name, then keep copies of everything"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-8 weeks",
+      "asks": [
+        "my insurance won't pay for the medicine my doctor prescribed",
+        "the airline cancelled our flight and won't give us anything",
+        "I've been on hold for an hour trying to cancel",
+        "the company keeps ignoring my refund request",
+        "my home address comes up when you search my name",
+        "I'm scared of doing my tax return wrong",
+        "I got a letter I don't understand and there's a deadline",
+        "someone please just ring them for me"
+      ]
+    },
+    {
+      "slug": "job-search",
+      "outcome": "You spend time on jobs that fit and on talking to employers, not on searching adverts and retyping your CV.",
+      "painPoints": [
+        "Adverts are stale, duplicated or wrong for your level",
+        "Every employer wants the same details typed again",
+        "Applications disappear with no reply"
+      ],
+      "requiredInputs": [
+        "An honest, up-to-date CV",
+        "Pay, place, hours and deal-breakers",
+        "Right-to-work or visa needs"
+      ],
+      "successMetrics": [
+        "Interviews per 20 applications",
+        "Hours a week spent on forms",
+        "Weeks from starting to a suitable offer"
+      ],
+      "implementationSteps": [
+        "Write one accurate master CV and a short list of must-haves",
+        "Choose a service that covers your country and type of work",
+        "Review the first matches and correct the preferences",
+        "Read every edited CV and form before it is sent, and track replies"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-12 weeks",
+      "asks": [
+        "I've applied for a hundred jobs and heard nothing",
+        "I hate filling in the same form over and over",
+        "I need a job where they will sponsor my visa",
+        "I was made redundant and don't know where to start",
+        "how do I get to speak to an actual person at the company",
+        "I get so nervous in interviews",
+        "I want to change career but don't know what I could do",
+        "is there a quicker way to find work near me"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "stop-paying-for-forgotten-bills",
+      "name": "Stop paying for things you forgot about",
+      "description": "Connect a money app to the account your bills leave from, list every repeating payment, and cancel or renegotiate the ones that are not worth it.",
+      "painPoint": "Small subscriptions and quiet price rises add up, and nobody checks statements line by line.",
+      "expectedBenefit": "Lower monthly outgoings and early warning before the next price rise or overdraft.",
+      "startingPoint": "Use a free plan for one month to see the list of repeating payments before paying for any tier.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Monthly cost removed",
+        "Number of unwanted contracts ended"
+      ],
+      "businessFunction": "personal",
+      "industries": [
+        "individuals-and-households"
+      ],
+      "useCases": [
+        "personal-finance",
+        "consumer-rights-and-admin"
+      ]
+    },
+    {
+      "slug": "challenge-a-refused-claim",
+      "name": "Challenge a refused claim or refund",
+      "description": "Hand a refused insurance claim, flight compensation case or ignored refund to a service that files, calls and follows up for you.",
+      "painPoint": "Companies rely on people giving up after the first refusal or a long wait on the phone.",
+      "expectedBenefit": "A proper second attempt with evidence, at a known fee, without hours of calls.",
+      "startingPoint": "Find the refusal letter and its deadline, then check which service covers your country and type of claim.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-8 weeks",
+      "successMetrics": [
+        "Amount recovered after fees",
+        "Days from refusal to decision"
+      ],
+      "businessFunction": "personal",
+      "industries": [
+        "individuals-and-households",
+        "travel-and-tourism"
+      ],
+      "useCases": [
+        "consumer-rights-and-admin"
+      ]
+    }
+  ],
+  "gaps": "One UK search for benefits-entitlement help found nothing suitable. Immigration, bereavement and small-claims tools were not searched and still need scouting. No job tool outside the US, UK and China was confirmed: Vahan in India serves employers, and others were new or unproven. INDmoney (India) refused automated access and independent sources did not settle its AI features. Money Forward ME (Japan) has thin AI so far. Keeper, a US freelancer tax product, looked sound but belongs with bookkeeping or tax. Bank-owned assistants were not assessed."
+}

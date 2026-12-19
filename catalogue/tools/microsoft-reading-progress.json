@@ -1,0 +1,64 @@
+{
+  "slug": "microsoft-reading-progress",
+  "name": "Microsoft Reading Progress",
+  "vendor": "Microsoft",
+  "websiteUrl": "https://support.microsoft.com/en-US/education/getting-started-with-reading-progress-in-teams",
+  "slice": "teaching",
+  "categorySlug": "education",
+  "shortDescription": "Pupils record themselves reading in Teams and the software estimates errors and words per minute for the teacher.",
+  "longDescription": "A teacher sets a passage as a Teams assignment, from their own Word or PDF file or a sample library. Each pupil records themselves reading, by video or audio only. Auto-detect estimates mispronounced, skipped and repeated words, and the teacher corrects the marking with shortcuts before returning it. Results build up in Insights so a teacher can follow accuracy and speed over time. Different groups can get different passages, and Reading Coach adds practice on the words a pupil missed. It suits schools that cannot spare an adult to hear every child read each week.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It collects a reading recording from every pupil, estimates each error and stores the trend next to their other school work, at no extra licence cost inside Teams.",
+    "assistantInstead": "ChatGPT or Claude can write a passage at the right level, which you can then upload here for the recording and scoring."
+  },
+  "bestFor": "Schools already using Microsoft Teams that want regular fluency checks without buying a reading product.",
+  "notFor": "Schools on Google Classroom, or anyone needing a standardised reading age or a dyslexia screen.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Auto-detect covers many languages but is labelled a preview and may not recognise some accents and dialects well."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free tool inside Microsoft Teams for Education, so the school needs that service. Checked 19 December 2026.",
+  "integrations": [
+    "Microsoft Teams",
+    "Reading Coach",
+    "ReadWorks"
+  ],
+  "alternatives": [
+    "Amira",
+    "Lexplore",
+    "Bookbot"
+  ],
+  "useCases": [
+    {
+      "slug": "learning-support-needs",
+      "fitScore": 82,
+      "bestFor": "Weekly reading checks for a class or a support group",
+      "limitations": "Automatic marks can misjudge accents, dialects and speech differences",
+      "implementationNote": "Mark the first two recordings by hand next to auto-detect, then adjust its sensitivity"
+    }
+  ],
+  "evidence": "Vendor sources only: a matched study of 1,404 pupils in Fresno, published by Microsoft, found users averaged 454 against 448 on i-Ready reading; it shows a link, not a cause.",
+  "sources": [
+    "https://support.microsoft.com/en-US/education/getting-started-with-reading-progress-in-teams",
+    "https://microsoft.com/en-us/education/blog/2024/08/new-study-shows-improved-reading-scores-by-using-reading-progress"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "infinite-uptime-plantos",
+  "name": "PlantOS",
+  "vendor": "Infinite Uptime",
+  "websiteUrl": "https://www.infinite-uptime.com/",
+  "slice": "manufacturing",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Tells heavy industry operators which fault to fix and by when, using machine and process data from the plant.",
+  "longDescription": "PlantOS is built for steel, cement, paper, chemical and mining plants, where a single stoppage is costly. It takes readings from its own piezoelectric sensors, which suit slow machines such as rotary kilns, and from sensors already fitted. The software combines vibration with process conditions, so it can catch faults caused by how the plant is run as well as worn bearings. Operators receive a specific instruction with a reason and a deadline, then record whether it was right. Infinite Uptime, with offices in Pune, Dubai, the US and Australia, sells it around agreed production results.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It reads slow, hot and dusty equipment around the clock and ties vibration to process conditions before advising. An assistant has neither the readings nor the record of confirmed faults behind each instruction.",
+    "assistantInstead": "For background on kiln faults or help drafting a shutdown checklist, an assistant works well."
+  },
+  "bestFor": "Steel, cement, paper and chemical plants, especially in India, the Middle East and Southeast Asia, with costly stoppages.",
+  "notFor": "Light assembly shops or small sites, where its heavy-process focus and service model would be excessive.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price. Sold through a discovery call as an outcome-based service. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Tractian",
+    "Augury",
+    "Nanoprecise"
+  ],
+  "useCases": [
+    {
+      "slug": "predictive-maintenance",
+      "fitScore": 87,
+      "bestFor": "Kilns, mills, rolling lines and other slow, heavy equipment in continuous plants.",
+      "limitations": "Designed around large plants, with no self-serve route or public price.",
+      "implementationNote": "Pick one line with a known failure history and agree how operators will confirm or reject each instruction."
+    },
+    {
+      "slug": "energy-optimisation",
+      "fitScore": 66,
+      "bestFor": "Cutting power use per tonne in plants already using it for reliability.",
+      "limitations": "Energy is a secondary benefit, and published savings come from the vendor and its customers.",
+      "implementationNote": "Record power use per tonne for three months before the start so any change can be shown."
+    }
+  ],
+  "evidence": "Global Cement interviewed the chief executive in October 2026, citing 165 cement plants in use. JSW Steel, Indorama Ventures and JK Tornel are named customers. Result figures are the vendor's.",
+  "sources": [
+    "https://www.infinite-uptime.com/",
+    "https://www.globalcement.com/magazine/articles/21464-towards-dark-cement-factories"
+  ],
+  "checkedAt": "2026-12-19"
+}

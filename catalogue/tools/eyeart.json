@@ -1,0 +1,66 @@
+{
+  "slug": "eyeart",
+  "name": "EyeArt",
+  "vendor": "Eyenuk",
+  "websiteUrl": "https://www.eyenuk.com/en/products/eyeart/",
+  "slice": "medical-imaging",
+  "categorySlug": "healthcare",
+  "shortDescription": "Checks photos of the back of the eye for diabetic damage during a routine visit, with a result in seconds.",
+  "longDescription": "EyeArt analyses retinal photographs taken by a trained staff member, usually without eye drops, and says whether the person should see an eye specialist. It was built for diabetic eye disease, and the European version also looks for signs of macular degeneration and glaucoma. Family doctors, diabetes clinics, opticians and national screening services use it so that people are checked when they are already in the building. It works with several camera makes. An eye specialist must examine anyone flagged, and unreadable photos need a repeat or a referral.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "regulated",
+      "real-world-input"
+    ],
+    "why": "It is cleared to give a screening result without a doctor reading the photo first, which a general assistant is not. The European version is certified as a Class IIb device.",
+    "assistantInstead": "A general assistant can explain diabetic eye disease or help write reminder letters to patients."
+  },
+  "bestFor": "Primary care, diabetes clinics and screening programmes where many people with diabetes miss their yearly eye check.",
+  "notFor": "Clinics without a retinal camera or an eye specialist to refer to, and people with sudden sight loss, who need urgent care.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Cleared in the US, Europe, Canada, Australia and some Latin American countries. The UK did not recommend automated grading in its national programme as of May 2026."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; a retinal camera is also needed. In the US, clinics may bill Medicare under code 92229, which paid about $44 on average in 2025. Checked 19 December 2026.",
+  "integrations": [
+    "Retinal cameras",
+    "EHR systems"
+  ],
+  "alternatives": [
+    "LumineticsCore",
+    "AEYE-DS"
+  ],
+  "useCases": [
+    {
+      "slug": "medical-imaging-analysis",
+      "fitScore": 88,
+      "bestFor": "Yearly diabetic eye checks done outside an eye clinic",
+      "limitations": "It over-refers: in the English study nearly half of people without serious disease were still flagged",
+      "implementationNote": "Arrange referral slots first, then train two staff to take photos and track who attends"
+    }
+  ],
+  "evidence": "On 30,405 English screening visits, it caught 95.7% of eye disease needing referral, but correctly cleared only 54% of those without it (2021, earlier version).",
+  "sources": [
+    "https://www.eyenuk.com/en/products/eyeart/",
+    "https://www.eyenuk.com/en/",
+    "https://bjo.bmj.com/content/105/5/723.full",
+    "https://www.lek.com/insights/medical-equipment/ai-screening-diabetic-retinopathy-validated-technology-practical",
+    "https://nationalscreening.blog.gov.uk/2026/05/11/uk-nsc-consults-on-use-of-artificial-intelligence-in-the-diabetic-eye-screening-programme/"
+  ],
+  "checkedAt": "2026-12-19"
+}

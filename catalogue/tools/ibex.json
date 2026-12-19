@@ -1,0 +1,64 @@
+{
+  "slug": "ibex",
+  "name": "Ibex",
+  "vendor": "Ibex Medical Analytics",
+  "websiteUrl": "https://ibex-ai.com/",
+  "slice": "medical-imaging",
+  "categorySlug": "healthcare",
+  "shortDescription": "Checks digitised prostate, breast and stomach biopsy slides for cancer and shows the pathologist where to look.",
+  "longDescription": "Ibex analyses scanned microscope slides from tissue biopsies. It highlights areas likely to contain cancer with a coloured heat map, adds details such as tumour type, and raises an alert when its result differs from the pathologist's report. Laboratories use it either as a first pass, so that likely cancers and extra stains are dealt with sooner, or as a second read after the pathologist has finished. It needs a slide scanner and a digital viewing system. A pathologist makes and signs every diagnosis, and disagreements should go to a second specialist.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "regulated",
+      "acts-in-systems"
+    ],
+    "why": "It reads whole scanned slides, files far too large and detailed for a general assistant, using models trained by pathologists. Its prostate product is FDA cleared to find cancers a pathologist may have missed.",
+    "assistantInstead": "To get a finished pathology report explained in plain language, a general assistant is adequate."
+  },
+  "bestFor": "Pathology laboratories that already scan slides and want a safety net on prostate and breast biopsies.",
+  "notFor": "Labs still working on glass slides, rare tumour types, or US buyers wanting every tissue type cleared for diagnosis.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Certified uses differ: Europe covers more tissue types, while the US clearance found was for prostate biopsies."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price. Laboratories request a quote, often as a multi-year licence. Checked 19 December 2026.",
+  "integrations": [
+    "Slide scanners",
+    "Proscia",
+    "Leica Aperio"
+  ],
+  "alternatives": [
+    "Paige Prostate",
+    "Aiforia"
+  ],
+  "useCases": [
+    {
+      "slug": "pathology-and-lab-analysis",
+      "fitScore": 90,
+      "bestFor": "A safety net and first look on prostate and breast biopsies",
+      "limitations": "Needs fully digital slides, which is often a larger project than the AI itself",
+      "implementationNote": "Start with second reads on prostate cases and set a rule for settling disagreements"
+    }
+  ],
+  "evidence": "In studies for its 2025 FDA clearance, it found missed cancer in 13% of a patient group first reported as benign; an NHS trial ran it on 9,143 breast biopsies.",
+  "sources": [
+    "https://ibex-ai.com/",
+    "https://ibex-ai.com/news/",
+    "https://www.captodayonline.com/fda-clears-ibex-prostate-detect/",
+    "https://www.rcpath.org/resource-report/scanning-whole-slide-images-with-the-ibex-galen-ai-breast-algorithm.html"
+  ],
+  "checkedAt": "2026-12-19"
+}

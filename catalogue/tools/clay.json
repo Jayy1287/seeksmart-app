@@ -1,0 +1,76 @@
+{
+  "slug": "clay",
+  "name": "Clay",
+  "vendor": "Clay",
+  "websiteUrl": "https://www.clay.com",
+  "slice": "sales-prospecting",
+  "categorySlug": "sales",
+  "shortDescription": "Fills in a prospect list by checking many data providers in turn and sending research agents to the web.",
+  "longDescription": "Clay looks like a spreadsheet of companies or people. Each column can query one of more than 200 data providers, trying them one after another until an email, phone number or company fact is found. Research agents can also read websites to answer a question for every row, such as whether a firm has a loyalty scheme. Higher plans watch for job changes and company news, sync with a CRM and start email campaigns. Sales operations staff and agencies use it to build precise lists that no single database sells ready made.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It resells licensed data from over 200 providers and runs the same lookup across thousands of rows, then keeps the CRM up to date. An assistant has no access to those paid sources and loses track of long lists.",
+    "assistantInstead": "To research 20 companies once, give ChatGPT or Claude the list and ask for a table with links to its sources."
+  },
+  "bestFor": "Sales operations people and agencies who want unusual, carefully filtered lists and are willing to learn the tool.",
+  "notFor": "A busy owner who wants ready contacts in five minutes; setup takes time and credits are easy to waste.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "consulting-and-agencies",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 50,
+  "pricingNote": "Free plan with 100 data credits a month. Flex is $50 a month with 500 data credits; Launch is shown at $167 and Growth at $446 a month on annual billing. Higher credit volumes cost more. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Apollo.io",
+    "Cognism",
+    "FullEnrich"
+  ],
+  "useCases": [
+    {
+      "slug": "lead-enrichment",
+      "fitScore": 93,
+      "bestFor": "Combining many data sources and web research into one clean record.",
+      "limitations": "Credits add up quickly and it takes a methodical person to run it well.",
+      "implementationNote": "Start with 50 rows, see which providers give results in your market, and only then run the full list."
+    },
+    {
+      "slug": "sales-email-personalization",
+      "fitScore": 82,
+      "bestFor": "Giving each message a real, checked fact about the company.",
+      "limitations": "The research is only as good as the question, and wrong facts look confident.",
+      "implementationNote": "Ask for one narrow fact per row with its source link, and leave the line out when nothing is found."
+    },
+    {
+      "slug": "sales-outreach",
+      "fitScore": 68,
+      "bestFor": "Launching a campaign straight from a researched list.",
+      "limitations": "Sending is a newer addition; calling and daily follow-up need another tool.",
+      "implementationNote": "Keep your present sending tool at first and pass the finished list to it."
+    }
+  ],
+  "evidence": "Vendor sources only: published case studies name Anthropic tripling its enrichment rate, Intercom raising outbound pipeline 140% and Rippling doubling outbound impact.",
+  "sources": [
+    "https://www.clay.com/pricing",
+    "https://www.clay.com/customers"
+  ],
+  "checkedAt": "2026-12-19"
+}

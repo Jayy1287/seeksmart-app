@@ -46,24 +46,25 @@
   "alternatives": [
     "Quilter",
     "Freerouting",
-    "TopoR"
+    "Cadence Allegro X AI"
   ],
   "useCases": [
     {
       "slug": "electronics-design",
       "fitScore": 83,
       "bestFor": "Finishing the routine routing on a placed board of up to eight layers.",
-      "limitations": "It does not draw the schematic or handle high-speed memory nets, and early versions were judged poor in an EEVblog test.",
+      "limitations": "It does not draw the schematic or handle high-speed memory nets, and EEVblog's 2023 test of an earlier version was negative.",
       "implementationNote": "Set net classes and route power and sensitive pairs first, use the free trial, then run full design-rule checks."
     }
   ],
-  "evidence": "Altium's podcast ran one of its host's own boards through the tool in September 2026. Completion rates above 95% on KiCad boards are DeepPCB's own published figures.",
+  "evidence": "NextPCB's 2026 test found a dedicated router decisive where a general AI agent failed. DeepPCB's own completion rates above 95% on KiCad boards are unverified, and EEVblog disliked the 2023 version.",
   "sources": [
     "https://deeppcb.ai/",
     "https://deeppcb.ai/pricing",
     "https://resources.altium.com/p/ai-pcb-routing-without-epic-fails-inside-deeppcb",
     "https://www.nextpcb.com/blog/gpt-6-astra-kicad-pcb-routing-test",
-    "https://jlcpcb.com/blog/ai-tools-for-pcb-design"
+    "https://jlcpcb.com/blog/ai-tools-for-pcb-design",
+    "https://www.eevblog.com/forum/blog/eevblog-1535-deeppcb-ai-autorouting-tested!/"
   ],
   "checkedAt": "2026-12-19"
 }

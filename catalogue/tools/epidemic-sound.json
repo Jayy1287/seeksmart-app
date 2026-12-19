@@ -1,0 +1,76 @@
+{
+  "slug": "epidemic-sound",
+  "name": "Epidemic Sound",
+  "vendor": "Epidemic Sound",
+  "websiteUrl": "https://www.epidemicsound.com",
+  "slice": "music",
+  "categorySlug": "audio",
+  "shortDescription": "Library of music by human artists, cleared for your videos, with AI that finds tracks and reshapes them to fit.",
+  "longDescription": "Epidemic Sound licenses more than 55,000 tracks made by human musicians and owned by the company, plus sound effects. AI does the searching and the fitting. The assistant finds tracks from a description, Studio matches music and effects to an uploaded video, and Adapt changes an existing track. With Adapt you can set a length of up to five minutes, reorder sections, change the mood, or remove vocals and single instruments. The company says it does not generate new music, and artists are paid when their work is adapted. Video makers, agencies, shops and broadcasters use it to avoid copyright claims. The Creator plan covers your own channels, while client work and paid adverts need a higher plan. Videos published during a subscription stay cleared after you cancel.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It holds the rights to its own catalogue and gives you a licence with the download, then re-edits the real recording to your timing. An assistant can suggest a song but cannot license or alter it.",
+    "assistantInstead": "If you only need ideas for the mood or style of a soundtrack, or have your own music already, an assistant is enough."
+  },
+  "bestFor": "Video makers, small firms and agencies who want real musicians' work without copyright claims or AI-song disputes.",
+  "notFor": "Anyone who needs an original song with their own lyrics, or who wants to release the music itself as an artist.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "consulting-and-agencies",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 9.99,
+  "pricingNote": "Creator is about $9.99 a month, Pro $16.99 and Business $29.99, all on yearly billing, per a March 2026 guide; the vendor page did not show figures. Free trial available. Enterprise by quote. Checked 2026-12-19.",
+  "integrations": [
+    "Adobe Premiere",
+    "Adobe After Effects",
+    "DaVinci Resolve"
+  ],
+  "alternatives": [
+    "Artlist",
+    "Eleven Music"
+  ],
+  "useCases": [
+    {
+      "slug": "music-generation",
+      "fitScore": 76,
+      "bestFor": "A track cut to a 15, 30 or 60-second video, with the licence already settled.",
+      "limitations": "It reshapes existing songs and does not compose new ones, and others may use the same track.",
+      "implementationNote": "Check that the plan covers client work or paid adverts before you publish anything."
+    },
+    {
+      "slug": "video-editing",
+      "fitScore": 64,
+      "bestFor": "Laying music and sound effects under a finished cut inside common editing programs.",
+      "limitations": "It handles the soundtrack only, so cutting and colour stay in your video editor.",
+      "implementationNote": "Install the Premiere or DaVinci Resolve plug-in so you can try tracks against the picture."
+    }
+  ],
+  "evidence": "We Rave You reported the September 2025 launch of Adapt, its limit to the company's own catalogue and higher payments to artists. The vendor lists broadcasters and agencies among its users.",
+  "sources": [
+    "https://www.epidemicsound.com/pricing/",
+    "https://www.epidemicsound.com/tools/adapt/",
+    "https://www.epidemicsound.com/how-it-works/ai-music/",
+    "https://weraveyou.com/2025/09/this-new-ai-tool-helps-creators-adapt-music-to-their-content/",
+    "https://www.epidemicsound.com/our-plans/creator-plan/",
+    "https://lesfm.net/blog/epidemic-sound-pricing"
+  ],
+  "checkedAt": "2026-12-19"
+}

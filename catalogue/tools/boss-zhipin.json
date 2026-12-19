@@ -1,0 +1,66 @@
+{
+  "slug": "boss-zhipin",
+  "name": "BOSS Zhipin",
+  "vendor": "Kanzhun",
+  "websiteUrl": "https://www.zhipin.com",
+  "slice": "personal-money-and-admin",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Chinese job app that matches you by algorithm and lets you message the hiring manager directly, with AI coaching.",
+  "longDescription": "BOSS Zhipin is a Chinese hiring app built on direct chat: you set your job goals and online CV, its matching engine recommends roles, and you message the manager or recruiter without sending a formal application first. AI agents now help job seekers clarify what they want, improve the CV, judge how well a role fits and rehearse interviews, and a conversational assistant called Zhishanshan guides the search. It covers office, factory and logistics work, including smaller cities. Employers are checked by reviewers and AI screening looks for fake part-time jobs. Employers see a full CV only after you approve it.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "Matching runs on live behaviour from about 73 million monthly users and millions of paying employers, and the reply comes from a real manager inside the app. An assistant has no access to those adverts or chats.",
+    "assistantInstead": "For polishing a Chinese CV or practising answers, a general assistant is enough."
+  },
+  "bestFor": "Job seekers in mainland China, from factory and delivery work to office and management roles.",
+  "notFor": "People who do not read Chinese or are looking for work outside China.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "manufacturing-and-logistics",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Mainland China, in Simplified Chinese."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free to download and use, with optional in-app purchases; prices for job seekers were not found. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Zhaopin",
+    "Liepin",
+    "51job"
+  ],
+  "useCases": [
+    {
+      "slug": "job-search",
+      "fitScore": 87,
+      "bestFor": "Reaching hiring managers in China quickly, including for factory and service jobs.",
+      "limitations": "Chinese only, and messages from unsuitable employers are part of the experience.",
+      "implementationNote": "Set pay, place and role narrowly, and share a full CV or phone number only after checking the company."
+    },
+    {
+      "slug": "east-asian-language-ai",
+      "fitScore": 62,
+      "bestFor": "Chinese-language career advice tied to real vacancies.",
+      "limitations": "Useful only for job hunting, not as a general language tool.",
+      "implementationNote": "Compare its CV suggestions with the advert before accepting them."
+    }
+  ],
+  "evidence": "Third-quarter 2026 results reported by iFeng show 73 million average monthly users, up 14.4%, and AI agents in use for CVs, matching and mock interviews; 4.7 stars from over 10 million ratings.",
+  "sources": [
+    "https://tech.ifeng.com/c/8yOZcvS1GYe",
+    "https://apps.apple.com/cn/app/id887314963"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "eedi",
+  "name": "Eedi",
+  "vendor": "Eedi",
+  "websiteUrl": "https://www.eedi.com/",
+  "slice": "teaching",
+  "categorySlug": "education",
+  "shortDescription": "Bank of maths diagnostic questions where each wrong answer points to a known misconception to teach next.",
+  "longDescription": "Eedi sets multiple-choice maths questions in which every wrong option matches a particular misunderstanding. When a class answers, the teacher sees which misconceptions are present and what to reteach, and pupils get follow-up help and practice. The questions were refined against hundreds of millions of pupil answers collected over more than ten years. Teachers can sign up for a free account or pull the questions into Claude through Eedi's connector. An AI tutor has been tested with Google DeepMind in UK schools, with human tutors checking messages. The teacher decides when a group is ready to move on.",
+  "edge": {
+    "types": [
+      "proprietary-data"
+    ],
+    "why": "It knows which mistake each wrong answer reveals because its questions were tested on hundreds of millions of pupil responses. An assistant inventing a quiz has to guess at plausible errors.",
+    "assistantInstead": "If you need a quick quiz on a subject other than maths, a general assistant is fine. Claude users can also reach Eedi's questions directly."
+  },
+  "bestFor": "Maths teachers who want a five-minute check at the start or end of a lesson that tells them what to reteach.",
+  "notFor": "Other subjects, long written answers, or schools expecting proof that AI tutoring raises test scores.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Strongest in UK secondary maths, with a separate version for US schools."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Teacher accounts are free. Paid Plus accounts and US site licences exist, but their prices could not be confirmed. Checked 19 December 2026.",
+  "integrations": [
+    "Claude"
+  ],
+  "alternatives": [
+    "ASSISTments",
+    "Sparx Maths"
+  ],
+  "useCases": [
+    {
+      "slug": "lesson-planning",
+      "fitScore": 86,
+      "bestFor": "Choosing questions that expose misunderstandings in maths",
+      "limitations": "Maths only",
+      "implementationNote": "Use one question as an exit check and plan the next starter from the most common wrong answer"
+    },
+    {
+      "slug": "marking-and-feedback",
+      "fitScore": 74,
+      "bestFor": "Instant marking of short maths checks",
+      "limitations": "Multiple choice does not show a pupil's written method",
+      "implementationNote": "Pair it with a weekly piece of written working that you mark yourself"
+    }
+  ],
+  "evidence": "In a 2026 trial of 1,179 pupils, tutoring on Eedi improved answers to follow-up questions but did not raise Star Maths scores beyond its standard support; Eedi ran the study with Google DeepMind.",
+  "sources": [
+    "https://www.eedi.com/news/on-our-collaboration-with-anthropic-and-why-were-bringing-diagnostic-questions-to-claude-for-teachers",
+    "https://www.the74million.org/article/five-things-you-should-know-about-new-ai-tutor-study/"
+  ],
+  "checkedAt": "2026-12-19"
+}

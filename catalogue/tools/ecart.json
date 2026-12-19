@@ -1,0 +1,63 @@
+{
+  "slug": "ecart",
+  "name": "eCART",
+  "vendor": "AgileMD",
+  "websiteUrl": "https://www.agilemd.com/",
+  "slice": "medical-imaging",
+  "categorySlug": "healthcare",
+  "shortDescription": "Scores every ward patient's risk of getting suddenly worse from the hospital record and guides staff on what to do.",
+  "longDescription": "eCART sits inside a hospital's electronic record and keeps recalculating each adult ward patient's chance of needing intensive care or dying soon. It draws on vital signs, blood results and other recorded data. Nurses and rapid response teams see who is at highest risk and are taken through agreed steps for reviewing that person. Hospitals use it in place of simple point scores or the score supplied with their record system. It supports judgement and does not replace it: staff should still call for help when a patient looks unwell, whatever the number says.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "regulated",
+      "runs-continuously"
+    ],
+    "why": "It recalculates risk for a whole hospital from live records, using a model trained on nearly 3 million patient stays, and is one of the few FDA-cleared scores for general deterioration.",
+    "assistantInstead": "For teaching staff how early warning scores work, or drafting a ward protocol, a general assistant is enough."
+  },
+  "bestFor": "Acute hospitals with an electronic record and a rapid response team overwhelmed by false alarms.",
+  "notFor": "Home monitoring, children's wards, or hospitals that still chart vital signs on paper.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Built, cleared and mainly evidenced in US hospitals with US record systems."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price. Health systems request a quote. Checked 19 December 2026.",
+  "integrations": [
+    "EHR systems",
+    "Clinical pathways"
+  ],
+  "alternatives": [
+    "Rothman Index",
+    "Epic Deterioration Index",
+    "VUNO DeepCARS"
+  ],
+  "useCases": [
+    {
+      "slug": "remote-patient-monitoring",
+      "fitScore": 90,
+      "bestFor": "Spotting ward patients who are about to need intensive care",
+      "limitations": "It only knows what is charted, and most alerts still turn out not to be a deterioration",
+      "implementationNote": "Compare it silently with your present score for a few months, then set who answers each alert level"
+    }
+  ],
+  "evidence": "Across 362,926 stays at seven Yale New Haven hospitals it ranked first of six scores (0.895 accuracy area versus 0.808 for Epic's), in JAMA Network Open.",
+  "sources": [
+    "https://www.agilemd.com/",
+    "https://knowledge.uchicago.edu/record/13731?ln=en"
+  ],
+  "checkedAt": "2026-12-19"
+}

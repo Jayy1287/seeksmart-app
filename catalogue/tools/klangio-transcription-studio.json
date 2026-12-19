@@ -1,0 +1,59 @@
+{
+  "slug": "klangio-transcription-studio",
+  "name": "Klangio Transcription Studio",
+  "vendor": "Klangio GmbH",
+  "websiteUrl": "https://klang.io/transcription-studio/",
+  "slice": "music",
+  "categorySlug": "audio",
+  "shortDescription": "Listens to a recording and writes it out as sheet music, guitar tab or MIDI that you can edit.",
+  "longDescription": "Transcription Studio turns recorded music into a first draft of written notation. You upload a file, paste a video link or record into the browser, then choose solo instrument, full song, classical, rock or lead sheet mode. Telling it the key, tempo and instruments improves the result. It returns separate parts for piano, guitar, bass, drums, voice, strings and wind, which you can correct on screen and export as a PDF, MIDI, MusicXML or Guitar Pro file. Teachers, arrangers and songwriters use it to save the first hours of work. Solo piano and clean pop vocals come out best. Swung rhythms, old recordings and dense mixes need a lot of correction by someone who reads music.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It detects pitches and rhythms in the sound itself and exports editable notation files. An assistant may name a song's likely chords from memory, but cannot reliably write out the notes of your own recording.",
+    "assistantInstead": "Ask an assistant if you want chords explained, a short exercise written out or help reading an existing score."
+  },
+  "bestFor": "Teachers, arrangers and composers who read music and want a rough score to correct instead of a blank page.",
+  "notFor": "Beginners expecting a performance-ready score, or anyone working with noisy, swung or heavily layered recordings.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "education-and-training",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 19.99,
+  "pricingNote": "Free demos of about 20 seconds. Pro costs $19.99 a month or $99.99 a year, with 50 transcriptions a month per MusicRadar. One song costs $4.99. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Songscription",
+    "AnthemScore"
+  ],
+  "useCases": [
+    {
+      "slug": "music-production",
+      "fitScore": 78,
+      "bestFor": "Turning a solo recording or an old demo into notes that players can read and you can edit.",
+      "limitations": "It struggles with swing, quiet notes and drums played with brushes, and layout still needs hand work.",
+      "implementationNote": "Enter the key, metre, tempo and instruments yourself, then finish the score in notation software."
+    }
+  ],
+  "evidence": "A MusicRadar reviewer who teaches music tested it on about a dozen recordings. Pitch detection was strong on clear single instruments, but complex rhythms and older recordings failed.",
+  "sources": [
+    "https://klang.io/transcription-studio/",
+    "https://klang.io/pricing/",
+    "https://www.musicradar.com/music-tech/klang-io-promises-to-turn-audio-into-notated-transcriptions-lead-sheets-and-guitar-tabs-but-does-it-actually-work-klang-io-transcription-studio-review"
+  ],
+  "checkedAt": "2026-12-19"
+}

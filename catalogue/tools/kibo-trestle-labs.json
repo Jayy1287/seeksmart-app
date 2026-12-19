@@ -1,0 +1,79 @@
+{
+  "slug": "kibo-trestle-labs",
+  "name": "Kibo XS Kit",
+  "vendor": "Trestle Labs",
+  "websiteUrl": "https://www.trestlelabs.com/solutions/kibo-v1",
+  "slice": "accessibility",
+  "categorySlug": "accessibility",
+  "shortDescription": "Table-top reader that speaks printed and handwritten pages in Indian and other languages for blind learners.",
+  "longDescription": "Kibo is a lamp-like camera stand with software that reads a page placed beneath it. A blind or print-disabled student hears the text, has it translated, or saves it as digital text or audio for later. It handles handwriting as well as print, and the maker lists more than 60 languages, 15 of them Indian. It is sold mainly to schools, colleges, libraries and governments, often through state schemes or company social-responsibility budgets, and one unit is shared by several readers. Staff need a short orientation. Important marks, forms and legal papers should be checked by a sighted person.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "It joins a fixed camera to text recognition trained on regional scripts and handwriting, so a blind reader can work through a textbook page by page without aiming a phone or preparing files.",
+    "assistantInstead": "For a single clear printed page in Hindi or English, a phone photo sent to ChatGPT or Claude, or a free reading app, will usually do."
+  },
+  "bestFor": "Schools, colleges, libraries and public bodies in India serving several blind readers who use regional-language books.",
+  "notFor": "An individual wanting a pocket device, outdoor help, or a published price they can pay online.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training",
+    "public-sector",
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "south-asia",
+      "sub-saharan-africa",
+      "southeast-asia",
+      "middle-east-north-africa"
+    ],
+    "note": "Sold mostly to Indian institutions, with distributors elsewhere; confirm local supply and support."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; institutions ask the maker or a distributor for a quote. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Seeing AI",
+    "Envision Ally"
+  ],
+  "useCases": [
+    {
+      "slug": "vision-assistance",
+      "fitScore": 81,
+      "bestFor": "Shared reading stations for print and handwriting in Indian languages",
+      "limitations": "Stationary, sold to institutions, and no independent accuracy test found",
+      "implementationNote": "Test with the textbooks and handwriting your readers really use before ordering"
+    },
+    {
+      "slug": "learning-support-needs",
+      "fitScore": 76,
+      "bestFor": "Giving blind students access to ordinary textbooks",
+      "limitations": "Diagrams, maths and layout-heavy pages still need a person to explain them",
+      "implementationNote": "Place it in the library and train two members of staff"
+    },
+    {
+      "slug": "indian-language-ai",
+      "fitScore": 70,
+      "bestFor": "Reading Indian-script pages aloud",
+      "limitations": "Focused on document reading, not conversation",
+      "implementationNote": "Confirm your language is supported for handwriting as well as print"
+    }
+  ],
+  "evidence": "The maker reports 900 institutions equipped and describes a 20-kit rollout by the Arunachal Pradesh state government; its co-founder is a 2024 Cartier Women's Initiative fellow.",
+  "sources": [
+    "https://www.trestlelabs.com/solutions/kibo-v1",
+    "https://www.trestlelabs.com/about-us",
+    "https://www.trestlelabs.com/resources/inclusive-learning-arunachal-pradesh-government",
+    "https://www.cartierwomensinitiative.com/fellow/akshita-sachdeva"
+  ],
+  "checkedAt": "2026-12-19"
+}

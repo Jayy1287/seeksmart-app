@@ -1,0 +1,70 @@
+{
+  "slug": "rosie",
+  "name": "Rosie",
+  "vendor": "Rosie",
+  "websiteUrl": "https://heyrosie.com",
+  "slice": "phone-voice-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Low-cost AI phone answering for trades and small local firms, set up from your website and Google profile.",
+  "longDescription": "Rosie answers calls when a small business cannot. It learns opening hours, services and common answers from the firm's website and Google profile, then takes messages, filters spam and texts a booking link. The middle plan books into a calendar and transfers live calls after briefing your team. Owners receive a summary, transcript and recording for each call, and it can speak English and Spanish. Plumbers, cleaners, garages and similar businesses use it for overflow, evenings and weekends.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It takes several live calls at once on your business number while you are up a ladder or asleep, and sends the details to your phone. An assistant cannot answer a ringing phone.",
+    "assistantInstead": "If you miss only a call or two a week, a good voicemail greeting written with an assistant may be enough."
+  },
+  "bestFor": "Sole traders and small crews who lose jobs because nobody can pick up.",
+  "notFor": "Clinics handling sensitive medical calls, complicated call menus, or firms wanting a human backup.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "local-services",
+    "construction-and-engineering",
+    "automotive-and-mobility"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Calls are in English and Spanish, with numbers offered by US-style area code."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 49,
+  "pricingNote": "$49 a month for 250 minutes, $149 for 1,000 minutes with calendar booking and transfers, $299 for 2,000. Seven-day trial. Checked 19 December 2026.",
+  "integrations": [
+    "Zapier"
+  ],
+  "alternatives": [
+    "Smith.ai",
+    "Jobber",
+    "Goodcall"
+  ],
+  "useCases": [
+    {
+      "slug": "phone-answering",
+      "fitScore": 86,
+      "bestFor": "Catching overflow and evening calls for a trade or local shop at a fixed price.",
+      "limitations": "The cheapest plan only sends a booking link; live transfers and direct booking need the $149 plan.",
+      "implementationNote": "Forward calls only when you do not answer, and ring it yourself with your five most common enquiries."
+    },
+    {
+      "slug": "appointment-businesses",
+      "fitScore": 70,
+      "bestFor": "Simple bookings into one calendar for a small team.",
+      "limitations": "No deposits, rotas or client records, so larger salons and clinics need a booking system.",
+      "implementationNote": "Set appointment lengths and travel gaps before letting it book directly."
+    }
+  ],
+  "evidence": "Investor Smash.vc tested several answering services with its own portfolio firms and ranked Rosie strongest overall; the article's unlimited-minutes claim no longer matches the price page.",
+  "sources": [
+    "https://heyrosie.com/pricing",
+    "https://smash.vc/best-ai-answering-services/"
+  ],
+  "checkedAt": "2026-12-19"
+}

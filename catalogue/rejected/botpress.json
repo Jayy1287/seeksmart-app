@@ -1,0 +1,8 @@
+{
+  "slug": "botpress",
+  "name": "Botpress",
+  "websiteUrl": "https://botpress.com",
+  "slice": "support-agents",
+  "reason": "A chatbot builder now sold by conversation as a support agent. Non-technical teams are better served by Fin or Tidio, which include the inbox and handover, while builders can use n8n or Retell. It was judged for support only; the agent-building slice may reconsider it for developers.",
+  "checkedAt": "2026-12-19"
+}

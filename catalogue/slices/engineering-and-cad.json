@@ -1,0 +1,196 @@
+{
+ "slice": "engineering-and-cad",
+ "checkedAt": "2026-12-19",
+ "summary": "AI helps most where a trained engine does the geometry, physics or routing: light brackets from loads, scans rebuilt as CAD, quick performance predictions and circuit board layout. It does not replace an engineer's judgement on loads, tolerances and safety. Text-to-CAD is still best for simple single parts, and most speed claims in this field come from vendors, so test on a job you have already finished.",
+ "useCases": [
+  {
+   "slug": "generative-design",
+   "outcome": "A usable, editable model of a part exists sooner, and heavy or undocumented parts are redesigned with less effort.",
+   "painPoints": [
+    "A broken part has no drawing and nobody can order another",
+    "Drawing simple brackets and fixtures takes time away from harder work",
+    "Parts are heavier than they need to be because there is no time to try alternatives"
+   ],
+   "requiredInputs": [
+    "Key dimensions, loads and fixing points",
+    "A scan, photos or old drawing if copying a part",
+    "The material and the machine or process that will make it"
+   ],
+   "successMetrics": [
+    "Hours from request to approved model",
+    "Weight or material saved per part",
+    "Parts that fit first time"
+   ],
+   "implementationSteps": [
+    "Pick one simple part with a known correct answer",
+    "Choose by starting point: a description, a scan or a set of loads",
+    "Measure the model against the real part or drawing",
+    "Have an engineer approve strength and tolerances before it is made"
+   ],
+   "effortLevel": "MEDIUM",
+   "riskLevel": "MEDIUM",
+   "timeToValue": "1-4 weeks",
+   "asks": [
+    "A plastic clip on my machine snapped and the maker no longer sells it",
+    "I have the old part in my hand but no drawing for it",
+    "I can describe the bracket I want but I do not know how to draw it",
+    "This mount is too heavy and I need it lighter without it breaking",
+    "We have hundreds of paper drawings and need them on the computer",
+    "I want to 3D print a holder that fits my exact sizes",
+    "Someone must have designed this part here before but nobody can find it"
+   ]
+  },
+  {
+   "slug": "engineering-simulation",
+   "outcome": "Weak, hot or draughty designs are found on screen before money is spent on prototypes and tests.",
+   "painPoints": [
+    "Problems show up only after a prototype is built",
+    "One specialist runs every analysis and the queue is weeks long",
+    "Physical tests are slow, costly and sometimes repeated because the data was bad"
+   ],
+   "requiredInputs": [
+    "A clean 3D model",
+    "Realistic loads, temperatures or flow rates",
+    "Past simulations or test records if you want a trained prediction model"
+   ],
+   "successMetrics": [
+    "Design options checked per week",
+    "Difference between predicted and measured results",
+    "Prototypes or physical tests avoided"
+   ],
+   "implementationSteps": [
+    "Choose a part whose real behaviour you already know",
+    "Run it in a browser tool, or train a model if you hold 30 or more similar runs",
+    "Compare the answer with the known result",
+    "Use it to narrow options, then confirm the final design by full analysis or test"
+   ],
+   "effortLevel": "MEDIUM",
+   "riskLevel": "HIGH",
+   "timeToValue": "2-12 weeks",
+   "asks": [
+    "Will this shelf bracket hold the weight or will it bend",
+    "Our electronics box gets too hot and we keep guessing at fixes",
+    "I want to know if it will break before I pay to have it made",
+    "We wait weeks for one person to run the stress checks",
+    "How does the air move through this room or duct",
+    "We run the same crash and wear tests again and again, can we do fewer",
+    "I need to know which of these ten shapes has the least drag"
+   ]
+  },
+  {
+   "slug": "electronics-design",
+   "outcome": "Circuit boards get from idea to a checked, orderable layout in days, with fewer failed versions.",
+   "painPoints": [
+    "Layout waits weeks for one specialist or contractor",
+    "A wrong part or missed datasheet limit means paying for another board",
+    "Chosen parts turn out to be out of stock or obsolete"
+   ],
+   "requiredInputs": [
+    "A requirements list or finished schematic",
+    "Board size, connector positions and layer count",
+    "Design rules from the factory that will make the board"
+   ],
+   "successMetrics": [
+    "Days from schematic to fabrication files",
+    "Board versions needed before it works",
+    "Engineer hours spent on layout clean-up"
+   ],
+   "implementationSteps": [
+    "Work out which step is stuck: parts and schematic, placement, or routing",
+    "Try a tool for that step on a simple test board",
+    "Route power and sensitive signals yourself",
+    "Run full rule checks and have an electronics engineer review before ordering"
+   ],
+   "effortLevel": "MEDIUM",
+   "riskLevel": "HIGH",
+   "timeToValue": "1-6 weeks",
+   "asks": [
+    "I have a circuit working on a breadboard and want a proper board made",
+    "Connecting all the little lines on the board takes me days",
+    "We made the board and it did not work because one part was wrong",
+    "We are always waiting for the one person who does our board layouts",
+    "Can something check my circuit before I pay to have it made",
+    "The chip we picked is out of stock and I do not know what can replace it",
+    "Our chip design team spends months trying settings to save power"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "slug": "eng-remake-parts-without-drawings",
+   "name": "Remake worn parts that have no drawings",
+   "description": "Scan, photograph or find the old drawing of a part and rebuild it as an editable model that a machine shop can quote and make.",
+   "painPoint": "Machines stand idle because a small part is discontinued and nobody has a drawing.",
+   "expectedBenefit": "Shorter downtime and a growing library of spare-part models the business owns.",
+   "startingPoint": "Choose three simple turned or milled spares, rebuild them on a free plan and check each dimension with calipers.",
+   "effortLevel": "LOW",
+   "riskLevel": "MEDIUM",
+   "timeToValue": "1-4 weeks",
+   "successMetrics": [
+    "Days from failure to replacement part",
+    "Parts that fit first time",
+    "Spares with a stored model"
+   ],
+   "businessFunction": "production-and-field",
+   "industries": [
+    "manufacturing-and-logistics",
+    "automotive-and-mobility",
+    "agriculture-and-food"
+   ],
+   "useCases": [
+    "generative-design"
+   ]
+  },
+  {
+   "slug": "eng-clear-board-layout-queue",
+   "name": "Clear the circuit board layout queue",
+   "description": "Hand routine board layouts to an automated placement and routing service, and keep specialists for sensitive signals.",
+   "painPoint": "Prototypes wait weeks because one layout designer serves every project.",
+   "expectedBenefit": "Test boards and prototypes ordered sooner, with specialist time kept for difficult boards.",
+   "startingPoint": "Send one test fixture or evaluation board through a trial and log the clean-up hours.",
+   "effortLevel": "MEDIUM",
+   "riskLevel": "MEDIUM",
+   "timeToValue": "2-6 weeks",
+   "successMetrics": [
+    "Days from schematic to order",
+    "Clean-up hours per board",
+    "Board versions per project"
+   ],
+   "businessFunction": "product-and-engineering",
+   "industries": [
+    "manufacturing-and-logistics",
+    "technology-and-cybersecurity",
+    "automotive-and-mobility"
+   ],
+   "useCases": [
+    "electronics-design"
+   ]
+  },
+  {
+   "slug": "eng-check-designs-before-prototypes",
+   "name": "Check designs before paying for prototypes",
+   "description": "Give design engineers a browser simulation tool so strength, heat and airflow are checked while the design can still change cheaply.",
+   "painPoint": "Faults appear in the first prototype, when changes are slow and expensive.",
+   "expectedBenefit": "Fewer prototype rounds and better evidence when choosing between options.",
+   "startingPoint": "Repeat an old failure in a free simulation plan and see whether it would have been caught.",
+   "effortLevel": "MEDIUM",
+   "riskLevel": "HIGH",
+   "timeToValue": "4-8 weeks",
+   "successMetrics": [
+    "Prototype rounds per product",
+    "Options checked before design freeze",
+    "Gap between predicted and measured results"
+   ],
+   "businessFunction": "product-and-engineering",
+   "industries": [
+    "manufacturing-and-logistics",
+    "construction-and-engineering",
+    "energy-and-utilities"
+   ],
+   "useCases": [
+    "engineering-simulation"
+   ]
+  }
+ ],
+ "gaps": "No text-to-CAD tool had a solid independent test, and none handles large assemblies well. Automatic 2D manufacturing drawings were not proven enough to list as a separate product. Flux is held back over an unresolved public dispute. Tools from China, Japan and India were not searched in depth and deserve their own pass. Autodesk's and Cadence's sites refused automated reading, so Fusion prices need a manual check."
+}

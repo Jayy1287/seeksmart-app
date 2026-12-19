@@ -1,0 +1,66 @@
+{
+  "slug": "synthesizer-v",
+  "name": "Synthesizer V Studio 2 Pro",
+  "vendor": "Dreamtonics",
+  "websiteUrl": "https://dreamtonics.com/synthesizerv/",
+  "slice": "music",
+  "categorySlug": "audio",
+  "shortDescription": "Virtual singer that performs the notes and lyrics you write, with control over pitch, breath and pronunciation.",
+  "longDescription": "Synthesizer V is a singing instrument. You enter a melody as notes, type the lyrics and choose a voice, and it performs the line as a realistic vocal. You can then redraw the pitch curve, lengthen a consonant, change the tension or breathiness, or ask for another take of one phrase. It can also listen to your own rough singing and turn it into editable notes and words. The program runs on Windows and Mac, alone or as a plug-in inside music software. Songwriters use it to show a song to a real singer, and some producers keep the result in the final mix. Dreamtonics says the singers behind its voices agreed to take part and were paid.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It sings exactly the melody and words you wrote and lets you edit each syllable afterwards. An assistant can draft lyrics, and song generators choose their own tune, but neither gives note-level control of a singer.",
+    "assistantInstead": "An assistant is enough for writing or polishing lyrics, checking syllable counts or suggesting rhymes."
+  },
+  "bestFor": "Songwriters and producers without a singer to hand who need a precise, editable vocal for a demo or a release.",
+  "notFor": "People who want a full song from one sentence, or who are not willing to enter notes and fine-tune the performance.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "media-and-creators",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "One-off $99 including one voice, according to Sound On Sound and Rekkerd; extra voices cost more. A trial version exists. The vendor's site could not be read. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "ACE Studio",
+    "Vocaloid"
+  ],
+  "useCases": [
+    {
+      "slug": "music-production",
+      "fitScore": 84,
+      "bestFor": "Lead and backing vocals when the melody is fixed and every phrase must be adjustable.",
+      "limitations": "Believable results take practice and manual editing, and extra voices are bought separately.",
+      "implementationNote": "Record a rough vocal, convert it to notes, then tidy the timing before choosing a voice."
+    },
+    {
+      "slug": "music-generation",
+      "fitScore": 68,
+      "bestFor": "Adding a sung part to a song you have already composed yourself.",
+      "limitations": "It makes vocals only, so the tune, words and backing must come from you.",
+      "implementationNote": "Keep the song key inside the chosen voice's comfortable range to avoid a strained sound."
+    }
+  ],
+  "evidence": "Sound On Sound called version 2 amazing technology at a modest price and said it can produce lead vocals good enough for several practical uses. The vendor's site could not be read.",
+  "sources": [
+    "https://www.soundonsound.com/reviews/dreamtonics-synthesizer-v-studio-2-pro",
+    "https://rekkerd.org/review-synthesizer-v-studio-2-pro-by-dreamtonics/",
+    "https://www.soundonsound.com/reviews/ace-studio-2"
+  ],
+  "checkedAt": "2026-12-19"
+}

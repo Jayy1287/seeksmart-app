@@ -1,0 +1,74 @@
+{
+  "slug": "quo",
+  "name": "Quo",
+  "vendor": "Quo (formerly OpenPhone)",
+  "websiteUrl": "https://www.quo.com",
+  "slice": "phone-voice-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Shared business phone and text line for small teams, with an AI agent called Sona that picks up when nobody can.",
+  "longDescription": "Quo, known as OpenPhone until 2025, gives a small team shared numbers for calls and texts in one app, so anyone can see the history with a customer. Its AI agent Sona can be placed at any point in the call flow: after hours, when the line is busy, or first. It answers questions from details the business supplies, collects information, sends scheduling links, transfers calls and follows up missed calls by text. Every Sona call is recorded and summarised in the same inbox. Property managers, home service firms, clinics and start-ups use it as their whole phone system.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems"
+    ],
+    "why": "It is the phone system itself, so the agent can answer, transfer and text from the business number and leave the record where the team already works.",
+    "assistantInstead": "If your calls are already answered and you just want notes from a recording tidied up, a general assistant can do that."
+  },
+  "bestFor": "Teams of two to twenty who need a new shared phone line and want AI to cover the gaps.",
+  "notFor": "Firms that want to keep their current phone system, offices with poor internet, or large call centres with complex routing.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "local-services",
+    "real-estate",
+    "saas-teams",
+    "legal-services"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Calling and messaging are included for US and Canadian numbers."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 19,
+  "pricingNote": "Starter $19 per user a month with 10 free Sona calls; more Sona calls from $25 a month for 40. 7-day trial. Checked 2026-12-19.",
+  "integrations": [
+    "HubSpot",
+    "Salesforce",
+    "ChatGPT",
+    "Claude"
+  ],
+  "alternatives": [
+    "Rosie",
+    "Smith.ai",
+    "Dialpad"
+  ],
+  "useCases": [
+    {
+      "slug": "phone-answering",
+      "fitScore": 83,
+      "bestFor": "A small team replacing mobile numbers and voicemail with one shared line.",
+      "limitations": "You must move or add a number, and call quality depends on your internet connection.",
+      "implementationNote": "Try a new number first, set Sona to answer only after four rings, then port the main line."
+    },
+    {
+      "slug": "customer-support",
+      "fitScore": 68,
+      "bestFor": "Keeping calls, texts and notes for each customer in one shared thread.",
+      "limitations": "It has no ticket queue, so larger support teams will still need a help desk.",
+      "implementationNote": "Agree who owns a thread and how to mark it done before sharing the number."
+    }
+  ],
+  "evidence": "TechRadar's March 2026 review gave it 4.5 out of 5 and praised Sona and ease of use, while noting dropped calls on weak connections.",
+  "sources": [
+    "https://www.quo.com/pricing",
+    "https://www.quo.com/sona",
+    "https://www.techradar.com/pro/phone-communications/quo-review"
+  ],
+  "checkedAt": "2026-12-19"
+}

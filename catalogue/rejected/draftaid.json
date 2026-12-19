@@ -1,0 +1,8 @@
+{
+  "slug": "draftaid",
+  "name": "DraftAid",
+  "websiteUrl": "https://draftaid.io/",
+  "slice": "engineering-and-cad",
+  "reason": "Makes 2D fabrication drawings from 3D models in SOLIDWORKS and Inventor, a real need. No independent review or published price was found, the claimed 80 to 90 percent accuracy depends on custom training, and Fusion and Solid Edge now include automatic drawings. Check again if named customers appear.",
+  "checkedAt": "2026-12-19"
+}

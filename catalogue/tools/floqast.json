@@ -33,7 +33,7 @@
   "pricingType": "PAID",
   "hasFreePlan": false,
   "startingPrice": null,
-  "pricingNote": "No public price; sold by quote according to modules and team. Checked 19 December 2026.",
+  "pricingNote": "No public price. Rival Numeric, citing buyer data from Vendr, puts entry deals near $12,000 a year and the median at $24,000; matching costs extra. Checked 19 December 2026.",
   "integrations": [
     "NetSuite",
     "SAP",
@@ -63,11 +63,12 @@
       "implementationNote": "Agree evidence formats with your auditor before building requests."
     }
   ],
-  "evidence": "States more than 3,500 customer companies; G2 reviewers rate it about 4.6 of 5 across roughly 1,400 reviews, with complaints about speed at peak times.",
+  "evidence": "States more than 3,500 customer companies; AWS Marketplace shows 4.6 of 5 from 1,427 ratings, mostly from G2, with some complaints about speed and reporting.",
   "sources": [
     "https://www.floqast.com/",
     "https://www.floqast.com/pricing",
-    "https://www.g2.com/products/floqast/reviews"
+    "https://aws.amazon.com/marketplace/reviews/reviews-list/prodview-2dkqtmuec4xti",
+    "https://www.numeric.io/blog/floqast-reviews"
   ],
   "checkedAt": "2026-12-19"
 }

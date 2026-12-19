@@ -1,0 +1,138 @@
+{
+  "slice": "music",
+  "checkedAt": "2026-12-19",
+  "summary": "AI is most dependable here when it works on sound that already exists: splitting a song into parts, mastering a mix, or slowing music down for practice. Generated songs are now convincing, but rights vary by plan, use and country, so the licence matters as much as the sound. It does not replace a good player, mix engineer or arranger on work that has to stand out.",
+  "useCases": [
+    {
+      "slug": "music-generation",
+      "outcome": "You have a piece of music that fits the video, game or idea, and you know what you are allowed to do with it.",
+      "painPoints": [
+        "Videos are muted or claimed because of the song used",
+        "A composer or studio costs more than the project",
+        "You have words or a tune in mind but cannot play or sing it"
+      ],
+      "requiredInputs": [
+        "Where the music will be used and who owns the project",
+        "Mood, length and whether it needs a singer",
+        "Someone to check the licence before release"
+      ],
+      "successMetrics": [
+        "Time from brief to approved track",
+        "Copyright claims per published video",
+        "Cost per finished track"
+      ],
+      "implementationSteps": [
+        "Write down where the music will appear, including adverts, TV or streaming",
+        "Pick licensed human music or generated music to suit that use",
+        "Make three or four versions and test them under the picture or voice",
+        "Save the licence terms and date with the file"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "Same day",
+      "asks": [
+        "I need a song for my shop's video that will not get taken down",
+        "YouTube muted my video because of the music",
+        "I wrote a poem for my wife and want it turned into a song",
+        "I have a tune in my head but I cannot play anything",
+        "We need a jingle for our radio advert and have no budget",
+        "My little game needs background music that loops",
+        "Can I put this computer-made song on Spotify",
+        "I need thirty seconds of calm music for under my talking"
+      ]
+    },
+    {
+      "slug": "music-production",
+      "outcome": "Recordings are separated, balanced, finished or written out well enough to release, perform or practise with.",
+      "painPoints": [
+        "A home recording sounds muddy and quieter than other songs",
+        "The original separate tracks are lost",
+        "Learning a song by ear takes hours"
+      ],
+      "requiredInputs": [
+        "The best-quality audio file you have, not a phone recording of it",
+        "Permission if the recording belongs to someone else",
+        "Good headphones or speakers for checking"
+      ],
+      "successMetrics": [
+        "Time from recording to finished master",
+        "Cost per released song",
+        "Share of results used without redoing them"
+      ],
+      "implementationSteps": [
+        "Decide which job you have: practise, split, mix, master, sing or write out",
+        "Try one difficult song on a free plan or preview",
+        "Compare with the original at the same volume",
+        "Use a human engineer or arranger where the result matters most"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-7 days",
+      "asks": [
+        "I want to take the singing off a song so I can sing it myself",
+        "My band recorded a song at home and it sounds muddy",
+        "My song is much quieter than everything else on Spotify",
+        "I want to play along without the bass part",
+        "What are the chords in this song",
+        "I need the sheet music for a recording my choir loves",
+        "We lost the old studio tapes and only have the finished song",
+        "I cannot sing but need someone to sing my demo",
+        "Slow this guitar solo down so I can learn it"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "music-stop-copyright-claims-on-video",
+      "name": "Stop copyright claims on your videos",
+      "description": "Move every video, advert and podcast to music with a licence you can show, and keep a record of it.",
+      "painPoint": "Popular songs get videos muted, blocked or claimed, sometimes long after they were posted.",
+      "expectedBenefit": "Fewer takedowns and disputes, and less time spent hunting for a safe track.",
+      "startingPoint": "List your ten most viewed videos, note the music in each, and replace anything you cannot prove you may use.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Claims or muted videos each month",
+        "Share of videos with a saved licence",
+        "Minutes spent choosing music"
+      ],
+      "businessFunction": "creative-production",
+      "industries": [
+        "media-and-creators",
+        "consulting-and-agencies",
+        "retail-and-hospitality",
+        "ecommerce"
+      ],
+      "useCases": [
+        "music-generation",
+        "video-editing"
+      ]
+    },
+    {
+      "slug": "music-reopen-old-recordings",
+      "name": "Reopen old recordings for new uses",
+      "description": "Split finished masters into vocals and instruments so old songs can be remastered, remixed or licensed to film and adverts.",
+      "painPoint": "The separate studio tracks are missing, so requests for an instrumental or a new mix are turned down.",
+      "expectedBenefit": "More licensing requests can be answered from recordings you already own.",
+      "startingPoint": "Pick five songs you hold the rights to and have an engineer judge the separated parts of each.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "successMetrics": [
+        "Licensing requests met without original tracks",
+        "Days to supply an instrumental",
+        "Share of songs an engineer passes"
+      ],
+      "businessFunction": "creative-production",
+      "industries": [
+        "media-and-creators",
+        "games-and-entertainment"
+      ],
+      "useCases": [
+        "music-production"
+      ]
+    }
+  ],
+  "gaps": "No independent listening test of automatic multitrack mixing was found. Udio is left out while downloads are disabled. Sheet music from dense, swung or old recordings is still unreliable. No tool built for African, Indian or Latin American music traditions was found, and that area was not searched in depth. Prices for Epidemic Sound, LANDR, Ozone and Synthesizer V rest on third-party pages."
+}

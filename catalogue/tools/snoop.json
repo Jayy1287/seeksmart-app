@@ -1,0 +1,59 @@
+{
+  "slug": "snoop",
+  "name": "Snoop",
+  "vendor": "Usnoop (Vanquis Banking Group)",
+  "websiteUrl": "https://snoop.app",
+  "slice": "personal-money-and-admin",
+  "categorySlug": "personal-life",
+  "shortDescription": "UK money app that reads your bank feeds, flags price rises on bills and warns when you may run short.",
+  "longDescription": "Snoop links current accounts and credit cards from the large UK banks through Open Banking and sorts spending by category and shop. It watches regular payments for increases, points out subscriptions, reminds you when contracts end and suggests cheaper suppliers for services such as broadband and insurance. A bill timeline compares what is due with your balance and warns if you may not cover it. Budgets can be set by hand or by the app, and a credit score and savings account are included. It is registered with the Financial Conduct Authority. It can advise a switch but does not move your money.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It reads live UK bank feeds under FCA registration and checks them daily against your bills, so a price rise or likely shortfall is flagged before it hurts. An assistant only sees what you paste in.",
+    "assistantInstead": "If you already know which bill is too high, an assistant with web search can help compare tariffs and write to the supplier."
+  },
+  "bestFor": "UK households watching every bill who want free warnings instead of a detailed budgeting system.",
+  "notFor": "Careful shoppers who already switch often, or anyone wanting automatic saving or an account outside the UK.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "uk-ireland"
+    ],
+    "note": "UK bank accounts only."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 8,
+  "pricingNote": "Free app. Snoop Plus is £5.99 a month or £47.99 a year; the monthly price is about $8, converted approximately. It also earns money when you switch supplier. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Emma",
+    "Plum",
+    "Rocket Money"
+  ],
+  "useCases": [
+    {
+      "slug": "personal-finance",
+      "fitScore": 80,
+      "bestFor": "Spotting bill rises and possible shortfalls for free in the UK.",
+      "limitations": "It cannot move money or cancel contracts for you, and switching offers earn it commission.",
+      "implementationNote": "Connect the account your bills leave from, confirm your regular bills and pay day, then turn on the shortfall warning."
+    }
+  ],
+  "evidence": "Which? featured it among its best budgeting apps of October 2026, noting bill-rise alerts and that it cannot move money; Smart Money People shows 4.79 from 11,130 customer reviews.",
+  "sources": [
+    "https://snoop.app/",
+    "https://www.which.co.uk/money/money-saving-tips/budgeting/personal-finance-software-reviews/best-personal-finance-software-a1nhw6f3bq4x",
+    "https://smartmoneypeople.com/snoop-reviews/product/personal-finance-app",
+    "https://apps.apple.com/gb/app/budget-planner-l-snoop-money/id1495077102"
+  ],
+  "checkedAt": "2026-12-19"
+}

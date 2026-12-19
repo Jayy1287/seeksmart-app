@@ -1,0 +1,55 @@
+{
+  "slug": "teachfx",
+  "name": "TeachFX",
+  "vendor": "TeachFX",
+  "websiteUrl": "https://teachfx.com/",
+  "slice": "teaching",
+  "categorySlug": "education",
+  "shortDescription": "Records lesson audio and shows a teacher who talked, what questions they asked and how long pupils had to think.",
+  "longDescription": "A teacher records a lesson on a phone, tablet or laptop with no video. TeachFX separates teacher talk, pupil talk, group talk and silence, then marks open questions, thinking time and moments when the teacher built on a pupil's answer. The transcript links to the audio so any moment can be replayed. Teachers choose a goal and follow it over several lessons, and may share a report with a coach. Reports stay private to the teacher unless shared. Speaker labels can be wrong in noisy rooms, and the measures describe talk, not the quality of an explanation.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "It listens to a real classroom, tells teacher and pupil voices apart and measures talk and thinking time across a term. An assistant only sees what you type or paste.",
+    "assistantInstead": "If you already have a lesson transcript, a general assistant can pick out the questions you asked and suggest better ones."
+  },
+  "bestFor": "Schools and districts that offer instructional coaching and want teachers to reflect on their own lessons privately.",
+  "notFor": "Schools that want to grade staff, or places where recording children's voices has not been agreed.",
+  "audience": [
+    "individual",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Most published use and research is in US schools. Check local rules on recording pupils before starting."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Limited free trial for individual teachers. Schools and districts need a quote. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [],
+  "useCases": [
+    {
+      "slug": "learning-and-enablement",
+      "fitScore": 76,
+      "bestFor": "Helping teachers improve classroom questioning",
+      "limitations": "Covers spoken interaction only and transcription slips in noisy rooms",
+      "implementationNote": "Agree consent and deletion rules first, and keep the reports out of staff appraisal"
+    }
+  ],
+  "evidence": "The vendor cites four randomised trials by Harvard, Stanford and Maryland researchers with positive effects, but gives no effect sizes on its page; an October 2026 independent review sets out the limits.",
+  "sources": [
+    "https://teachfx.com/research",
+    "https://www.educatorstechnology.com/2026/10/teachfx-review.html"
+  ],
+  "checkedAt": "2026-12-19"
+}

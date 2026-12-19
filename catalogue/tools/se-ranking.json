@@ -1,0 +1,70 @@
+{
+  "slug": "se-ranking",
+  "name": "SE Ranking",
+  "vendor": "SE Ranking",
+  "websiteUrl": "https://seranking.com",
+  "slice": "search-visibility",
+  "categorySlug": "marketing",
+  "shortDescription": "Checks a site's search rankings daily and reports mentions in AI answers, with client reports for agencies.",
+  "longDescription": "SE Ranking records where a website appears for chosen searches each day, across search engines and places. It audits pages for faults, researches rivals' keywords and links, and gives writers a content editor. Plans also include 25 questions checked daily across five AI engines, reported through its companion product, SE Visible. Agencies can add branded reports and client logins. It covers much the same ground as the larger suites with less depth, and includes many more tracked keywords at its entry price. The interface comes in nine languages.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It records thousands of rankings and a set of AI answers every day by place and engine, and keeps the history. An assistant sees one answer at one moment and cannot show a trend.",
+    "assistantInstead": "To see roughly where you stand today, search in a private window and use the free Google Search Console, then ask Claude to read the export."
+  },
+  "bestFor": "Small agencies and in-house teams that track many keywords daily and report to clients or a manager.",
+  "notFor": "Researchers who need the deepest link data, or anyone wanting to track more than a few dozen AI questions cheaply.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 129,
+  "pricingNote": "Core $129 month to month with 2,000 daily keywords and 25 daily AI questions; Growth $279. Annual billing cuts about 20%. Agency Pack from $69 a month, annual only. 14-day trial without a card. Checked 19 December 2026.",
+  "integrations": [
+    "Google Analytics",
+    "Google Search Console",
+    "Data Studio",
+    "Matomo",
+    "MCP server"
+  ],
+  "alternatives": [
+    "Semrush",
+    "Ahrefs",
+    "Nightwatch"
+  ],
+  "useCases": [
+    {
+      "slug": "seo-content",
+      "fitScore": 79,
+      "bestFor": "Tracking whether published pages move up, with a content editor alongside.",
+      "limitations": "Smaller link database than rivals, and reviewers report past price rises and occasional tracking gaps.",
+      "implementationNote": "Load your existing keywords, group them by page, and review movement monthly."
+    },
+    {
+      "slug": "ai-search-visibility",
+      "fitScore": 80,
+      "bestFor": "Adding a first view of AI mentions to ordinary rank tracking.",
+      "limitations": "Only 25 questions and one project are included; wider tracking costs more.",
+      "implementationNote": "Split the 25 questions between general buyer questions and ones naming your firm."
+    }
+  ],
+  "evidence": "G2 lists a 4.7 rating from more than 1,500 reviews, and TechRadar praises its broad toolkit but notes higher prices than before and a smaller link database than rivals.",
+  "sources": [
+    "https://seranking.com/subscription.html",
+    "https://visible.seranking.com/",
+    "https://www.techradar.com/pro/software-services/se-ranking"
+  ],
+  "checkedAt": "2026-12-19"
+}

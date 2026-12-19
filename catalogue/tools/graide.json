@@ -1,0 +1,60 @@
+{
+  "slug": "graide",
+  "name": "Graide",
+  "vendor": "Inspera",
+  "websiteUrl": "https://www.graide.co.uk/",
+  "slice": "teaching",
+  "categorySlug": "education",
+  "shortDescription": "Learns how a university marks typed and handwritten answers, then suggests grades and comments for staff to approve.",
+  "longDescription": "Students submit typed, uploaded or handwritten work, including maths. As staff mark, Graide learns which feedback goes with which kind of answer and proposes it when a similar answer appears. Answers it has not met before go to a person, and a member of staff must accept or reject each suggestion. It began with maths, physics and chemistry and now covers essays and reports too. Universities, awarding bodies and apprenticeship providers use it for coursework and exams. Inspera, a digital exam company, has bought it and says it will be built into its own assessment product.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It is a classification model that learns each department's own marking and repeats it consistently over hundreds of scripts, with a person approving every mark. A chat tool starts afresh each time.",
+    "assistantInstead": "For a few essays, a general assistant with your rubric can draft comments, if your institution lets you upload student work."
+  },
+  "bestFor": "University departments with large cohorts doing maths, science or engineering problems by hand.",
+  "notFor": "Single teachers with small classes, or anyone wanting marks released without a person checking them.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "English only. Most named customers are in the UK and Scandinavia."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "A buyer guide lists plans from £30 per student, with lower rates by subject for schools. The vendor gives quotes. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Gradescope",
+    "Crowdmark",
+    "No More Marking"
+  ],
+  "useCases": [
+    {
+      "slug": "marking-and-feedback",
+      "fitScore": 83,
+      "bestFor": "Large sets of problem-based coursework and exams",
+      "limitations": "Savings depend on many students giving similar answers, and its future is tied to Inspera",
+      "implementationNote": "Start with one repeated problem sheet and ask how the move into Inspera affects your contract"
+    }
+  ],
+  "evidence": "The University of Birmingham gave it a three-year contract in February 2025 after a competitive tender; Birmingham is also where the company began, so weigh that link.",
+  "sources": [
+    "https://www.graide.co.uk/",
+    "https://inspera.com/press-releases/graide-acquisition/",
+    "https://www.birmingham.ac.uk/news/2025/graide-wins-major-contract-with-university-of-birmingham-following-competitive-public-tender",
+    "https://edtechimpact.com/products/graide/"
+  ],
+  "checkedAt": "2026-12-19"
+}

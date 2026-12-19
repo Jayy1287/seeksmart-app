@@ -1,0 +1,86 @@
+{
+  "slug": "retell-ai",
+  "name": "Retell AI",
+  "vendor": "Retell AI",
+  "websiteUrl": "https://www.retellai.com",
+  "slice": "phone-voice-agents",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Platform for building and running your own phone agents, with testing, transfers and charges by the minute.",
+  "longDescription": "Retell AI gives developers and operations teams the parts needed for a phone agent: speech, turn-taking, phone numbers, call transfer, keypad menus and calendar booking. Agents can be built from templates in a web editor or through an API, then run through simulated calls before release. Afterwards the platform transcribes and scores real calls. It works with existing phone systems and can make outbound calls. Contact centres, lenders, insurers and agencies use it when ready-made receptionists are too limited.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It runs live telephone conversations with interruption handling, transfers and many calls at once over real phone lines. A coding assistant can write the prompt but not supply the telephone and speech service.",
+    "assistantInstead": "For drafting call flows or analysing a few transcripts, an assistant is cheaper and simpler."
+  },
+  "bestFor": "Teams with a developer or agency that need a custom phone agent connected to their own systems.",
+  "notFor": "An owner who wants a receptionist working today without designing call flows or watching usage costs.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "insurance-operations",
+    "healthcare-operations",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Check local rules on recording, consent and automated outbound calls before use."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Pay as you go at $0.07 to $0.44 a minute depending on voice and model, with 20 free concurrent calls; enterprise prices by quote. Checked 19 December 2026.",
+  "integrations": [
+    "Twilio",
+    "Vonage",
+    "HubSpot",
+    "Make",
+    "n8n"
+  ],
+  "alternatives": [
+    "Bolna",
+    "Smith.ai",
+    "Rosie"
+  ],
+  "useCases": [
+    {
+      "slug": "phone-answering",
+      "fitScore": 84,
+      "bestFor": "Custom inbound agents that look up records and transfer to the right team.",
+      "limitations": "You design, test and maintain it, and the real minute cost depends on the parts chosen.",
+      "implementationNote": "Build one call type, run the simulation tests, then send it a tenth of live calls."
+    },
+    {
+      "slug": "agent-building",
+      "fitScore": 80,
+      "bestFor": "Giving developers the telephone, speech and testing layer for an agent.",
+      "limitations": "Centred on voice, so it is not the tool for general office or browser agents.",
+      "implementationNote": "Model cost for an average call with your chosen voice before you commit to it."
+    },
+    {
+      "slug": "speech-and-vision-apis",
+      "fitScore": 72,
+      "bestFor": "Adding conversational calls to a product without assembling separate speech services.",
+      "limitations": "Less control over individual speech models than buying each part yourself.",
+      "implementationNote": "Test accents, noisy lines and interruptions with recordings from your own callers."
+    }
+  ],
+  "evidence": "Its customer pages name Everise, which contained 65% of internal service desk tickets, and insurer platform Matic; results are vendor-published.",
+  "sources": [
+    "https://www.retellai.com/pricing",
+    "https://www.retellai.com/",
+    "https://www.retellai.com/customers",
+    "https://zeeg.me/en/blog/post/retell-ai-review"
+  ],
+  "checkedAt": "2026-12-19"
+}

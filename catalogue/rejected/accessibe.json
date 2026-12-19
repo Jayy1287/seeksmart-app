@@ -1,0 +1,8 @@
+{
+  "slug": "accessibe",
+  "name": "accessiBe",
+  "websiteUrl": "https://accessibe.com/",
+  "slice": "accessibility",
+  "reason": "The US Federal Trade Commission made final a $1 million order in April 2025 over claims that its widget could make any site meet WCAG. Finding and fixing faults at source with a testing tool is the better route for disabled visitors.",
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "semrush",
+  "name": "Semrush",
+  "vendor": "Adobe",
+  "websiteUrl": "https://www.semrush.com",
+  "slice": "search-visibility",
+  "categorySlug": "marketing",
+  "shortDescription": "Shows what people search for, where a site and its rivals rank, and how often AI assistants mention a brand.",
+  "longDescription": "Semrush collects search results, links and traffic estimates across the web and sells access to them as reports. A marketer enters a website and sees which searches bring visitors, which rivals win, what is broken on the site, and which topics are worth a page. A separate set of reports shows how ChatGPT, Google AI Mode and others describe the brand, with chosen questions checked daily. Writing tools turn the findings into drafts. It suits marketing teams and agencies that look after several sites. Adobe completed its purchase of the company in April 2026.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It holds its own database of searches, rankings, links and AI answers, and checks chosen keywords and questions every day. An assistant has no such history and can only guess at search demand.",
+    "assistantInstead": "For one blog post or a plain explanation of how search works, ChatGPT or Claude plus the free Google Search Console is enough."
+  },
+  "bestFor": "Marketing teams and agencies that want search, rival and AI answer data in one subscription.",
+  "notFor": "Owners of a single small site who will look at it once a month; it is costly and takes time to learn.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 99,
+  "pricingNote": "Free account with 10 reports a day. AI Visibility Toolkit alone is $99 a month with no trial. SEO plan $139 month to month; Starter with SEO and AI tracking $199; Pro+ $299; Advanced $549. Extra users from $45 a month. Checked 19 December 2026.",
+  "integrations": [
+    "Google Analytics",
+    "Google Search Console"
+  ],
+  "alternatives": [
+    "Ahrefs",
+    "SE Ranking",
+    "Similarweb"
+  ],
+  "useCases": [
+    {
+      "slug": "seo-content",
+      "fitScore": 87,
+      "bestFor": "Choosing topics from real search demand and rival gaps before anything is written.",
+      "limitations": "Search volumes are estimates and differ widely from other providers; the interface is heavy for beginners.",
+      "implementationNote": "Pick ten topics your buyers search for, check who ranks now, and brief one page at a time."
+    },
+    {
+      "slug": "ai-search-visibility",
+      "fitScore": 85,
+      "bestFor": "Teams that want AI mentions beside their ordinary search rankings.",
+      "limitations": "The $99 toolkit tracks only 25 questions on one domain, and AI answers vary from run to run.",
+      "implementationNote": "Choose questions buyers really ask, track them for a month, and read the trend rather than single days."
+    },
+    {
+      "slug": "market-intelligence",
+      "fitScore": 72,
+      "bestFor": "Estimating rivals' website traffic and search spend.",
+      "limitations": "Estimates only, weakest for small sites, and deeper traffic reports are sold separately.",
+      "implementationNote": "Compare several rivals with each other rather than trusting any single figure."
+    }
+  ],
+  "evidence": "TechRadar's February 2026 review calls it one of the largest SEO platforms available, while noting a steep learning curve and premium price; Adobe completed its acquisition in April 2026.",
+  "sources": [
+    "https://www.semrush.com/pricing/seo-ai-search/",
+    "https://www.semrush.com/knowledge-base/en/articles/18624126-ai-visibility",
+    "https://www.techradar.com/reviews/semrush",
+    "https://news.adobe.com/news/2026/04/adobe-completes-semrush-acquisition",
+    "https://www.practicalecommerce.com/keyword-volume-google-vs-semrush-vs-ahrefs"
+  ],
+  "checkedAt": "2026-12-19"
+}

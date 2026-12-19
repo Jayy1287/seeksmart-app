@@ -1,0 +1,63 @@
+{
+  "slug": "sigtuple-ai100",
+  "name": "SigTuple AI100",
+  "vendor": "SigTuple",
+  "websiteUrl": "https://www.sigtuple.com/",
+  "slice": "medical-imaging",
+  "categorySlug": "healthcare",
+  "shortDescription": "A bench-top microscope that scans blood smears, sorts the cells and lets a specialist check them from anywhere.",
+  "longDescription": "AI100 is an automated microscope for small and medium laboratories. A technician loads a stained blood slide, the machine photographs the cells, and software sorts white cells and describes red cells and platelets. A pathologist then reviews the images in a web browser, which helps a district lab with no specialist on site. It also handles urine sediment, though the US clearance reviewed covers blood smears. A larger model, AS76, scans six slides at once. A trained person must check the sorted cells and release the result, especially when leukaemia or malaria is possible.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input",
+      "regulated"
+    ],
+    "why": "It pairs its own microscope with models that locate and sort blood cells, so a physical slide becomes a reviewable digital count. The FDA cleared the blood smear version in 2023 (K221309).",
+    "assistantInstead": "If you already have blood count numbers and want to know what they mean, a general assistant can explain them."
+  },
+  "bestFor": "Small and mid-sized labs, including those in smaller towns, that send smears away or wait for a visiting specialist.",
+  "notFor": "Bone marrow work, or very large hospital labs that need a fully connected high-volume line.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Made in India and cleared in the US and Europe; check for a local distributor and service engineer."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price. Hardware and software are quoted after a demonstration. Checked 19 December 2026.",
+  "integrations": [
+    "Web review",
+    "Cloud slide storage"
+  ],
+  "alternatives": [
+    "Scopio Labs X100",
+    "CellaVision"
+  ],
+  "useCases": [
+    {
+      "slug": "pathology-and-lab-analysis",
+      "fitScore": 83,
+      "bestFor": "Blood smear checks in labs without a specialist on site",
+      "limitations": "Monocyte counts matched manual review less closely than other cells, and staining quality affects results",
+      "implementationNote": "Run 50 to 100 smears side by side with manual counts before relying on the sorted cells"
+    }
+  ],
+  "evidence": "The FDA review compared 882 samples at four sites with manual microscopy: abnormal white cells were found with 95.3% sensitivity and 90.9% specificity.",
+  "sources": [
+    "https://www.sigtuple.com/",
+    "https://510k.innolitics.com/device/K221309",
+    "https://www.biospectrumindia.com/news/91/23658/sigtuples-ai100-with-shonit-receives-us-fda-510k-clearance.html"
+  ],
+  "checkedAt": "2026-12-19"
+}

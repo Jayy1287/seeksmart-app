@@ -1,0 +1,75 @@
+{
+  "slug": "adaptive-construction",
+  "name": "Adaptive",
+  "vendor": "Adaptive",
+  "websiteUrl": "https://www.adaptive.build",
+  "slice": "bookkeeping-and-payables",
+  "categorySlug": "finance",
+  "shortDescription": "Codes bills to jobs, gathers lien waivers and prepares owner draws for US builders and contractors.",
+  "longDescription": "Adaptive does project accounting for builders on top of the ledger they already have. It reads each supplier or subcontractor bill and assigns it to the right job and cost code, flags budget overruns and possible duplicates, gathers insurance certificates and lien waivers, and prepares change orders and draw packages. Its agents can phone site staff to ask what has changed. The vendor sets up one agent around your process and adds others later. Custom home builders, general contractors, trades and developers use it. A project accountant should review draws, waivers and payments before they go out.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "real-world-input"
+    ],
+    "why": "It knows your jobs, budgets and cost codes, calls the site for updates and holds payment paperwork against each subcontractor. An assistant cannot see live job costs or collect a signed waiver.",
+    "assistantInstead": "For understanding a lien waiver form or drafting one change order, an assistant is enough, with a lawyer for anything disputed."
+  },
+  "bestFor": "US builders from about $5 million revenue whose bills must land on the right job and phase.",
+  "notFor": "Small handyman firms, companies outside the US, or businesses with no job costing.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "construction-and-engineering",
+    "real-estate"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Built around US construction practice such as lien waivers and lender draws."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public figures. The vendor says it is month to month with no per-user or transaction fees, and scopes the cost up front. Checked 19 December 2026.",
+  "integrations": [
+    "QuickBooks Online",
+    "Sage Intacct",
+    "Sage 100",
+    "Buildertrend",
+    "Procore"
+  ],
+  "alternatives": [
+    "Stampli",
+    "Vic.ai",
+    "Ramp"
+  ],
+  "useCases": [
+    {
+      "slug": "accounts-payable-automation",
+      "fitScore": 86,
+      "bestFor": "Job and cost code accuracy on building bills, with waivers collected before payment.",
+      "limitations": "US construction only; set-up can take up to 90 days, and draws still need checking after revisions.",
+      "implementationNote": "Start with bill coding on two live jobs and compare with your project accountant's coding."
+    },
+    {
+      "slug": "bookkeeping",
+      "fitScore": 70,
+      "bestFor": "Keeping job costs and work in progress current between month ends.",
+      "limitations": "Your general ledger and tax work stay in the existing accounting system.",
+      "implementationNote": "Tidy the cost code list before connecting the ledger."
+    }
+  ],
+  "evidence": "States more than 750 builders are live and names customers such as Brabec Custom Homes; CPA Practice Advisor covered the June 2026 agent launch.",
+  "sources": [
+    "https://www.adaptive.build/",
+    "https://www.adaptive.build/pricing",
+    "https://www.cpapracticeadvisor.com/2026/06/16/adaptive-unveils-project-accounting-agents-for-construction-finance/185201/",
+    "https://beancount.io/blog/2026/11/03/adaptive-ai-accounting-agents-construction-invoice-coding-change-order-guide"
+  ],
+  "checkedAt": "2026-12-19"
+}

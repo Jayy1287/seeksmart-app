@@ -1,0 +1,58 @@
+{
+  "slug": "gradescope",
+  "name": "Gradescope",
+  "vendor": "Turnitin",
+  "websiteUrl": "https://www.gradescope.com/",
+  "slice": "teaching",
+  "categorySlug": "education",
+  "shortDescription": "Scans paper exams and homework, groups matching answers and lets markers grade each group against one rubric.",
+  "longDescription": "Staff scan paper scripts or students upload their own work, and Gradescope splits it by question so several markers can work at once. With the paid AI feature it suggests groups of similar short answers, and one decision then applies to the whole group after a person has checked it. Changing a rubric item updates every script already marked. Staff see statistics for each question, and students see the rubric and comments. It is mostly used in university science, maths and computing courses. A marker stays responsible for every grade.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model"
+    ],
+    "why": "It turns hundreds of handwritten scripts into one shared marking queue with grouped answers, a live rubric and grade release. Uploading scripts to a chat assistant gives you none of that record.",
+    "assistantInstead": "For a class of 20, a general assistant can help you write the rubric and you can mark on paper just as quickly."
+  },
+  "bestFor": "University courses with hundreds of students, several markers and exams written on paper.",
+  "notFor": "Essay-based subjects, small classes, or teams expecting software to grade long answers unaided.",
+  "audience": [
+    "individual",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Answer grouping was described as limited to English short answers and simple maths in an independent university review."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "The Basic plan is free but leaves out AI grading. AI needs an Institutional plan, which is quoted. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Graide",
+    "Crowdmark"
+  ],
+  "useCases": [
+    {
+      "slug": "marking-and-feedback",
+      "fitScore": 84,
+      "bestFor": "Paper exams in large science, maths and computing courses",
+      "limitations": "AI grouping suits short answers, and it needs an institutional licence",
+      "implementationNote": "Use fixed answer boxes on the exam paper so that scans split and group cleanly"
+    }
+  ],
+  "evidence": "The University of Zurich's review confirms the full marking workflow but finds AI grouping narrow; a 2017 paper it cites had two-thirds of users reporting 30% or more time saved.",
+  "sources": [
+    "https://turnitin.gradescope.com/pricing",
+    "https://www.df.uzh.ch/static/ai-assisted-grading/tools/gradescope"
+  ],
+  "checkedAt": "2026-12-19"
+}

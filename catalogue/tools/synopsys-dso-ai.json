@@ -1,0 +1,64 @@
+{
+  "slug": "synopsys-dso-ai",
+  "name": "Synopsys DSO.ai",
+  "vendor": "Synopsys",
+  "websiteUrl": "https://www.synopsys.com/ai/ai-powered-eda/dso-ai.html",
+  "slice": "engineering-and-cad",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Runs and tunes the physical design of a chip to improve speed, power and area with less manual trial.",
+  "longDescription": "DSO.ai is for companies that design their own silicon. Turning chip logic into a physical layout involves many tool settings, and teams normally try combinations by hand for months. DSO.ai uses reinforcement learning to launch those runs itself, learn from each result and converge on a better balance of speed, power draw and area. It drives the Synopsys layout tools Fusion Compiler and IC Compiler II, on the customer's own servers or in the cloud. A related product covers stacked multi-die chips. Engineers still set the goals, and final checks use the normal sign-off tools.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "It launches, scores and learns from large numbers of real chip layout runs inside the Synopsys tools. An assistant can write scripts for those tools but has no search engine tuned to silicon results.",
+    "assistantInstead": "For learning chip design, writing Verilog or explaining a timing report, an assistant is the cheaper starting point."
+  },
+  "bestFor": "Semiconductor companies already using Synopsys layout tools on demanding chips where small gains in power or area matter.",
+  "notFor": "Board designers, students, programmable-chip projects or teams committed to Cadence or Siemens layout tools.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "manufacturing-and-logistics",
+    "automotive-and-mobility"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are published. Sold by quote, and it needs Synopsys layout tools as well as computing capacity. Checked 2026-12-19.",
+  "integrations": [
+    "Synopsys Fusion Compiler",
+    "Synopsys IC Compiler II",
+    "Microsoft Azure"
+  ],
+  "alternatives": [
+    "Cadence Cerebrus AI Studio",
+    "Siemens Aprisa"
+  ],
+  "useCases": [
+    {
+      "slug": "electronics-design",
+      "fitScore": 82,
+      "bestFor": "Improving power, speed and area on a chip block during physical layout.",
+      "limitations": "Chips only, not circuit boards. It ties you to one vendor's tools and needs heavy computing.",
+      "implementationNote": "Trial it on a block your team has already finished by hand and compare results, engineer hours and computing cost."
+    }
+  ],
+  "evidence": "STMicroelectronics and SK hynix are quoted on results in a 2023 Synopsys release, the latter citing a 5% die shrink. Tom's Hardware noted in 2026 that gains across this field are vendor or customer figures.",
+  "sources": [
+    "https://www.synopsys.com/ai/ai-powered-eda/dso-ai.html",
+    "https://www.eejournal.com/industry_news/ai-designed-chips-reach-scale-with-first-100-commercial-tape-outs-using-synopsys-technology/",
+    "https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-agentic-ai-in-chip-design-tools-in-2026-cadence-synopsys-and-siemens-all-pitch-autonomous-engineers"
+  ],
+  "checkedAt": "2026-12-19"
+}

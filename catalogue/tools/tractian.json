@@ -1,0 +1,63 @@
+{
+  "slug": "tractian",
+  "name": "Tractian",
+  "vendor": "Tractian",
+  "websiteUrl": "https://tractian.com/en",
+  "slice": "manufacturing",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Wireless sensors and software that spot failing motors, pumps and gearboxes and tell the maintenance team why.",
+  "longDescription": "Tractian makes its own sensors for rotating machines and the software that reads them. Technicians fix a sensor to a motor, pump, fan or gearbox, and the system learns its normal behaviour over about two weeks. When the pattern changes it names the likely fault and what to look at. Reports cover downtime and asset condition across sites, and findings can pass into the maintenance or business system a plant already runs. Maintenance and reliability teams use it in food, automotive, mining and general manufacturing. Pricing follows the machines covered and their risk, not simply the number of sensors.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "Its sensors listen to each machine day and night and compare the signal with known fault patterns. An assistant has no ears on your gearbox and cannot warn you at three in the morning.",
+    "assistantInstead": "To plan a lubrication schedule or make sense of one fault code, ask an assistant with the machine manual attached."
+  },
+  "bestFor": "Plants with dozens of ageing motors, pumps and conveyors and a small maintenance team that mostly fixes breakdowns.",
+  "notFor": "Sites with a handful of cheap, easily swapped machines, or slow and unusual equipment with few vibration clues.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "agriculture-and-food",
+    "automotive-and-mobility",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Custom quote based on the machines covered and their risk. The page offers a form, with no figures shown. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Augury",
+    "AssetWatch",
+    "Infinite Uptime"
+  ],
+  "useCases": [
+    {
+      "slug": "predictive-maintenance",
+      "fitScore": 89,
+      "bestFor": "Getting early, explained warnings on common rotating machines with quick sensor fitting.",
+      "limitations": "No public price, and value depends on technicians acting on the alerts and recording what they found.",
+      "implementationNote": "Start with the ten machines whose failure stops the line and log each alert against what the technician found."
+    }
+  ],
+  "evidence": "A 2026 Verdantix study, commissioned by Tractian and built from five customer interviews, modelled a 36% cut in downtime for a $200 million manufacturer. Treat it as sponsored.",
+  "sources": [
+    "https://tractian.com/en",
+    "https://tractian.com/en/pricing",
+    "https://tractian.com/en/verdantix-study-report"
+  ],
+  "checkedAt": "2026-12-19"
+}

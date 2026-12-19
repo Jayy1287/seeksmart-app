@@ -1,0 +1,8 @@
+{
+  "slug": "songscription",
+  "name": "Songscription",
+  "websiteUrl": "https://www.songscription.ai",
+  "slice": "music",
+  "reason": "Audio to sheet music. MusicRadar's reviewer was not impressed, saying it found pitches well but handled rhythm poorly. Its claimed lead over Klangio comes only from its own benchmark, so Klangio is listed for this job.",
+  "checkedAt": "2026-12-19"
+}

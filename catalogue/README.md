@@ -21,7 +21,8 @@ it stopped, because every decided tool already has its file.
 > exactly for the slice `<slice>`. Start with
 > `node scripts/catalogue.mjs brief <slice>`. Write only inside catalogue/tools,
 > catalogue/rejected and catalogue/slices. Do not commit. Do not read .env. Save files
-> after every two or three tools. Load WebSearch; read pages with WebFetch or
+> after every two or three tools. Keep helper files in your own new scratch folder named
+> after the slice; others are working at the same time. Load WebSearch; read pages with WebFetch or
 > curl. Spawn no other agents. Final reply under 120 words: counts, hardest calls,
 > gaps.
 

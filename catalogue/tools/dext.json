@@ -1,0 +1,82 @@
+{
+  "slug": "dext",
+  "name": "Dext",
+  "vendor": "Dext (IRIS Software Group)",
+  "websiteUrl": "https://dext.com",
+  "slice": "bookkeeping-and-payables",
+  "categorySlug": "finance",
+  "shortDescription": "Turns photographed receipts, emailed bills and statements into coded entries in your accounting software.",
+  "longDescription": "Dext collects the paperwork behind the books. Owners and staff photograph receipts, forward bills by email or send them by WhatsApp, and Dext reads the supplier, date, tax and total, suggests a category and passes the entry with its image to the accounting software. It can also fetch supplier invoices, read PDF bank statements and check supplier statements for gaps. Accountants get one view of every client and what is missing. It was formerly called Receipt Bank and now belongs to IRIS. The bookkeeper should check tax codes and unusual items before publishing.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "real-world-input"
+    ],
+    "why": "It keeps collecting paperwork from many people and posts each item, with its image, into the ledger under that supplier's usual code. An assistant can read a receipt but you must send each one and enter the result.",
+    "assistantInstead": "For a shoebox of twenty receipts once a year, photograph them in an assistant and ask for a table to check."
+  },
+  "bestFor": "Bookkeepers and small firms chasing receipts from owners, drivers or site staff.",
+  "notFor": "Firms whose ledger already captures receipts well enough, or that need purchase order matching.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "construction-and-engineering",
+    "retail-and-hospitality",
+    "local-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Local sites cover the UK, US, Canada, France, Australia, South Africa and others, with regional prices."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 25.21,
+  "pricingNote": "US business plan from $25.21 a month billed annually for 250 documents and 5 users. The AI Assist coding agent is $10.50 extra, and line items and statements are add-ons. Accounting firms pay per client, with a 10 client minimum. Checked 19 December 2026.",
+  "integrations": [
+    "Xero",
+    "QuickBooks Online",
+    "Sage"
+  ],
+  "alternatives": [
+    "QuickBooks Online",
+    "Xero",
+    "AutoEntry"
+  ],
+  "useCases": [
+    {
+      "slug": "bookkeeping",
+      "fitScore": 84,
+      "bestFor": "Getting receipts and bills from many people into the books with evidence attached.",
+      "limitations": "It feeds the ledger instead of being one, and useful extras are charged separately.",
+      "implementationNote": "Set supplier rules for your twenty most common payees and ask everyone to send receipts the same day."
+    },
+    {
+      "slug": "document-extraction",
+      "fitScore": 75,
+      "bestFor": "Reading receipts, invoices and bank statements at small-business volumes.",
+      "limitations": "Built for bookkeeping papers only; other forms need a general extraction tool.",
+      "implementationNote": "Test faded till receipts and multi-page bills during the free trial."
+    },
+    {
+      "slug": "accounts-payable-automation",
+      "fitScore": 68,
+      "bestFor": "Capturing and coding bills for a small firm before approval and payment.",
+      "limitations": "Approvals are basic compared with dedicated payables products.",
+      "implementationNote": "Give suppliers one email address for bills and check statements monthly."
+    }
+  ],
+  "evidence": "IRIS Software bought the company in December 2024, reported by Accounting Today; Dext states over 99% extraction accuracy, which is its own figure.",
+  "sources": [
+    "https://dext.com/us",
+    "https://dext.com/us/business/pricing",
+    "https://dext.com/us/partner/pricing",
+    "https://www.accountingtoday.com/news/iris-to-acquire-dext"
+  ],
+  "checkedAt": "2026-12-19"
+}

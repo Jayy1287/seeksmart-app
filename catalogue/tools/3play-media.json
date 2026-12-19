@@ -1,0 +1,78 @@
+{
+  "slug": "3play-media",
+  "name": "3Play Media",
+  "vendor": "3Play Media",
+  "websiteUrl": "https://www.3playmedia.com/",
+  "slice": "accessibility",
+  "categorySlug": "accessibility",
+  "shortDescription": "Adds checked captions and audio description to video libraries, mixing AI drafts with human review.",
+  "longDescription": "3Play Media makes recorded and live video usable by people who cannot hear or see it. Software drafts captions or a spoken description of what happens on screen, and trained editors correct it to an agreed standard. Its auditing feature scores an existing library, predicts which files are poor and sends only those for human work. Finished files return to the video platform or learning system they came from. Universities, broadcasters and company training teams use it. Organisations choose the mix of AI and human review, so someone should decide which videos carry legal or teaching risk.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It delivers timed caption files and voiced description tracks straight into the video platform, with human editors and a contractual accuracy level. An assistant can draft a transcript but cannot certify or deliver a library.",
+    "assistantInstead": "For one short internal clip, use your video platform's automatic captions and correct the text yourself."
+  },
+  "bestFor": "Universities, broadcasters and training teams with many hours of video and a legal duty to caption and describe it.",
+  "notFor": "Occasional social clips, very small budgets, or private face-to-face conversation.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training",
+    "media-and-creators",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Per-minute rates are personalised by service, turnaround and level of human review; Pro covers 10 hours a year and a one-off Express option exists. Checked 19 December 2026.",
+  "integrations": [
+    "Brightcove",
+    "Kaltura",
+    "Wistia",
+    "Box",
+    "YouTube",
+    "Vimeo",
+    "AWS"
+  ],
+  "alternatives": [
+    "Verbit",
+    "Rev"
+  ],
+  "useCases": [
+    {
+      "slug": "accessible-content",
+      "fitScore": 88,
+      "bestFor": "Captioning and describing large video libraries",
+      "limitations": "Human review makes it dearer than automatic captions",
+      "implementationNote": "Audit the library first and send only public, assessed or heavily watched videos for full review"
+    },
+    {
+      "slug": "video-localization",
+      "fitScore": 70,
+      "bestFor": "Subtitles and dubbing alongside accessibility work",
+      "limitations": "Dubbing is limited to the Enterprise plan",
+      "implementationNote": "Ask for a sample in each language before committing"
+    }
+  ],
+  "evidence": "A company case study names NBC Sports, which captioned over 200 Paris Olympics highlights a day with it, and Campus Technology covered its education tools.",
+  "sources": [
+    "https://www.3playmedia.com/",
+    "https://www.3playmedia.com/plans-pricing/",
+    "https://www.3playmedia.com/services/audio-description/",
+    "https://campustechnology.com/articles/2025/02/04/3play-media-launches-ai-enabled-accessibility-tools.aspx"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "prep-continual-engine",
+  "name": "PREP",
+  "vendor": "Continual Engine",
+  "websiteUrl": "https://www.continualengine.com/prep/",
+  "slice": "accessibility",
+  "categorySlug": "accessibility",
+  "shortDescription": "Tags PDFs with AI so screen readers can follow them, then lets staff correct order, tables and alt text.",
+  "longDescription": "PREP repairs PDFs that a screen reader cannot follow. A user uploads a finished document in the browser; the software marks out headings, lists, tables and reading order, flags errors in the tag structure, and shows a preview of what a screen reader would hear. Staff adjust anything it got wrong and export an accessible PDF or an HTML version. Universities give it to lecturers, web editors and publishing teams working through old files. It does not edit the wording of a document. A trained person, ideally with a screen-reader user, should check complex tables, forms and equations.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It writes the hidden tag structure into the actual PDF and lets staff inspect and correct it tag by tag. An assistant can describe a PDF or rewrite it as text, but seldom returns the original layout properly tagged.",
+    "assistantInstead": "If the original Word file or web page exists, ask an assistant to help fix headings and alt text there, then export again."
+  },
+  "bestFor": "Universities, councils and publishers with a backlog of finished PDFs and staff who are not accessibility specialists.",
+  "notFor": "A handful of simple documents, or highly confidential files that cannot go to an outside web service.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training",
+    "public-sector",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price found; expect a quote. Universities often license it so that staff pay nothing. The vendor's site refused automated reading. Checked 19 December 2026.",
+  "integrations": [
+    "Single sign-on"
+  ],
+  "alternatives": [
+    "Equidox",
+    "Adobe Acrobat",
+    "axesPDF"
+  ],
+  "useCases": [
+    {
+      "slug": "accessible-content",
+      "fitScore": 87,
+      "bestFor": "Clearing a backlog of untagged PDFs",
+      "limitations": "Complex tables and forms still need skilled correction",
+      "implementationNote": "Delete unused PDFs first, then pilot on 20 mixed files and check them with a screen reader"
+    }
+  ],
+  "evidence": "Stanford, Virginia Tech and Miami University each publish staff pages offering it as a campus service; the Stanford page was updated in May 2026.",
+  "sources": [
+    "https://uit.stanford.edu/service/prep",
+    "https://www.assist.vt.edu/services/at-network-software/prep.html",
+    "https://miamioh.teamdynamix.com/TDClient/1813/Portal/KB/Article/164063/Remediate-PDF-accessibility-issues-PREP-PDF-REmediation-Platform"
+  ],
+  "checkedAt": "2026-12-19"
+}

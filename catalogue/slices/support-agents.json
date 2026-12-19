@@ -1,0 +1,177 @@
+{
+  "slice": "support-agents",
+  "checkedAt": "2026-12-19",
+  "summary": "AI now handles repeated, well-documented questions and simple account changes well, at any hour, when it is connected to orders or accounts and can hand over to a person. The gains depend more on clear policies and good help pages than on the model. It is a poor fit for complaints, vulnerable customers, unusual cases and firms with only a few messages a day, where an ordinary assistant is enough.",
+  "useCases": [
+    {
+      "slug": "ai-customer-service-agents",
+      "outcome": "Customers get a correct answer or a completed request at any hour, and a person takes over when the agent is unsure.",
+      "painPoints": [
+        "Customers wait overnight for answers that take a minute",
+        "Old chatbots repeat menus and cannot change anything",
+        "Staff fear a bot will promise refunds or give wrong advice"
+      ],
+      "requiredInputs": [
+        "Current help articles and written policies",
+        "Safe access to orders, bookings or accounts",
+        "A list of topics that must always go to a person"
+      ],
+      "successMetrics": [
+        "Queries solved with no repeat contact within seven days",
+        "Customer rating compared with human replies",
+        "Cost per solved query"
+      ],
+      "implementationSteps": [
+        "Sort last month's questions by topic, volume and risk",
+        "Fix the articles behind the three safest topics",
+        "Test on past questions, then open it to a small share of customers",
+        "Read conversations weekly before adding actions such as refunds"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-8 weeks",
+      "asks": [
+        "People message my shop at midnight and buy somewhere else by morning",
+        "I answer where is my parcel fifty times a day",
+        "Our chat thing on the website is useless and makes people angry",
+        "I want something that can change a delivery address without me doing it",
+        "We cannot afford night staff but customers are all over the world",
+        "I am scared a robot will tell a customer something wrong",
+        "Customers keep asking for a real person and cannot find one",
+        "Can something reply to our WhatsApp messages when we are closed"
+      ]
+    },
+    {
+      "slug": "customer-support",
+      "outcome": "Every customer message has an owner, a timely reply and a history anyone on the team can read.",
+      "painPoints": [
+        "Two people answer the same customer, or nobody does",
+        "Staff search several apps for the order or past conversation",
+        "Reply quality changes with who is on shift"
+      ],
+      "requiredInputs": [
+        "Access to the shared addresses and chat accounts",
+        "An agreed reply time for each kind of request",
+        "Examples of good replies and current policies"
+      ],
+      "successMetrics": [
+        "Time to first useful reply",
+        "Messages left unanswered after one working day",
+        "Repeat contacts about the same problem"
+      ],
+      "implementationSteps": [
+        "Bring the busiest address into one shared inbox",
+        "Agree owners, reply times and four or five labels",
+        "Turn on AI drafts with staff checking every reply",
+        "Review slow and reopened conversations each week"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-3 weeks",
+      "asks": [
+        "Three of us share one email login and we keep missing people",
+        "A customer said they wrote three times and nobody answered",
+        "I never know if my colleague has already replied",
+        "New staff take ages to learn what to say to customers",
+        "Messages come in on email, Instagram and WhatsApp and I lose track",
+        "I spend my whole evening replying to customers",
+        "Clients email the wrong department and it gets passed around for days"
+      ]
+    },
+    {
+      "slug": "help-desk-automation",
+      "outcome": "Repeated questions are settled without a ticket and the rest reach the right person with the facts attached.",
+      "painPoints": [
+        "The same handful of questions fills the queue every week",
+        "Tickets sit in the wrong team until someone notices",
+        "Skilled staff spend time asking for order numbers and screenshots"
+      ],
+      "requiredInputs": [
+        "Three months of past tickets",
+        "A list of teams, skills and urgent cases",
+        "Someone responsible for keeping help articles correct"
+      ],
+      "successMetrics": [
+        "Share of repeated questions solved without staff",
+        "Tickets moved between teams more than once",
+        "Time to solve the tickets that remain"
+      ],
+      "implementationSteps": [
+        "Find the twenty most common questions in past tickets",
+        "Write or correct one clear answer for each",
+        "Check automatic labels against staff choices for a week",
+        "Let labels route tickets, then add automatic answers topic by topic"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "We get the same ten questions every single day",
+        "Urgent problems get buried under silly ones",
+        "I have to forward half the messages because they come to me by mistake",
+        "Customers never read our help page and just email instead",
+        "We always have to write back asking for the order number",
+        "Our product is technical and only two people know the answers",
+        "The queue doubles every Christmas and we cannot hire that fast"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "answer-routine-customer-questions-overnight",
+      "name": "Answer routine customer questions overnight",
+      "description": "Put an agent on website chat, messages or email for a few safe, well-documented topics, with a clear route to a person in the morning.",
+      "painPoint": "Customers with simple questions wait until opening time, then buy elsewhere or send the same message again.",
+      "expectedBenefit": "Quicker answers outside working hours and a shorter queue each morning.",
+      "startingPoint": "Read one week of out-of-hours messages and pick the three questions with a fixed, correct answer.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-4 weeks",
+      "successMetrics": [
+        "Out-of-hours questions solved",
+        "Messages waiting at opening time",
+        "Customers who contact you again within a week"
+      ],
+      "businessFunction": "customer-support",
+      "industries": [
+        "ecommerce",
+        "retail-and-hospitality",
+        "saas-teams",
+        "travel-and-tourism",
+        "education-and-training"
+      ],
+      "useCases": [
+        "ai-customer-service-agents",
+        "help-desk-automation"
+      ]
+    },
+    {
+      "slug": "stop-losing-messages-in-shared-inboxes",
+      "name": "Stop losing messages in shared inboxes",
+      "description": "Replace shared logins and forwarding with one team inbox where each message has an owner, a due time and a suggested reply.",
+      "painPoint": "Important customer messages are missed, answered twice or passed between departments with no one responsible.",
+      "expectedBenefit": "Fewer missed messages, faster replies and easier cover when someone is away.",
+      "startingPoint": "Count unanswered messages older than a day in your busiest shared address, then move that address first.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Unanswered messages older than one day",
+        "Time to first reply"
+      ],
+      "businessFunction": "customer-support",
+      "industries": [
+        "professional-services",
+        "manufacturing-and-logistics",
+        "local-services",
+        "nonprofits",
+        "travel-and-tourism"
+      ],
+      "useCases": [
+        "customer-support",
+        "email-management"
+      ]
+    }
+  ],
+  "gaps": "Independent proof of resolution rates barely exists: nearly every figure is published by a vendor, and definitions of resolved differ. No strong, affordable agent for healthcare enquiries was confirmed; Lorikeet (health, insurance and fintech, from $2,100 a month) is a credible next candidate, but overlaps Gradient Labs. Parloa, PolyAI and NiCE Cognigy were not assessed here and belong with phone agents. Channel Talk (Korea), Zoho Desk (India) and Blip (Brazil) were not researched and should be considered by the regional slices."
+}

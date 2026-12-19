@@ -1,0 +1,71 @@
+{
+  "slug": "ahrefs",
+  "name": "Ahrefs",
+  "vendor": "Ahrefs",
+  "websiteUrl": "https://ahrefs.com",
+  "slice": "search-visibility",
+  "categorySlug": "marketing",
+  "shortDescription": "Runs its own web crawler to show who links to a site, what it ranks for and where AI answers mention it.",
+  "longDescription": "Ahrefs crawls the web continuously and keeps its own index of pages, links and search results going back 16 years. Users type in any website to see the pages that earn its visitors, who links to it and which searches it is missing. A site audit lists technical faults. Brand Radar searches a large store of AI questions and answers to show how often a brand is named or cited, and users can add their own questions to be checked daily, weekly or monthly. It is used by in-house search specialists, freelancers and publishers.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "Its crawler has built an index of hundreds of billions of pages and trillions of links, plus a store of over 600 million AI prompts. An assistant cannot list who links to a rival or how that changed.",
+    "assistantInstead": "If you only need ideas for page titles or help rewriting a page, ChatGPT or Claude will do it without this data."
+  },
+  "bestFor": "People who do search work weekly and care about links, rival research and deep historical data.",
+  "notFor": "Beginners wanting to be told what to write next, or local firms whose customers come from Google Maps.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 29,
+  "pricingNote": "Free for checking your own site. Starter $29 a month with limited data; Lite $129, Standard $249, Advanced $449. Prompt tracking alone from $50 a month and the AI Visibility Index from $199. Extra users cost more. Checked 19 December 2026.",
+  "integrations": [
+    "Google Search Console",
+    "Data Studio",
+    "MCP server"
+  ],
+  "alternatives": [
+    "Semrush",
+    "SE Ranking",
+    "Majestic"
+  ],
+  "useCases": [
+    {
+      "slug": "seo-content",
+      "fitScore": 87,
+      "bestFor": "Finding topics rivals already win and the links needed to compete.",
+      "limitations": "It tells you what to cover but is a weaker writing aid; volumes are estimates.",
+      "implementationNote": "Start with the free site check, fix faults, then study the three rivals that outrank you."
+    },
+    {
+      "slug": "ai-search-visibility",
+      "fitScore": 84,
+      "bestFor": "Known brands that want to see mentions across a ready-made bank of AI questions.",
+      "limitations": "The ready-made index suits names people already search for; new brands must set up their own questions.",
+      "implementationNote": "Use the free AI visibility checker first, then add 20 to 30 buyer questions and check them weekly."
+    }
+  ],
+  "evidence": "Practical Ecommerce tested its search volumes against Google data with mixed results, so treat them as estimates; Ahrefs publishes its index size, 494 billion pages as of November 2026.",
+  "sources": [
+    "https://ahrefs.com/pricing",
+    "https://ahrefs.com/brand-radar",
+    "https://ahrefs.com/big-data",
+    "https://www.practicalecommerce.com/keyword-volume-google-vs-semrush-vs-ahrefs"
+  ],
+  "checkedAt": "2026-12-19"
+}

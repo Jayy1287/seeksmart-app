@@ -1,0 +1,64 @@
+{
+  "slug": "landr",
+  "name": "LANDR",
+  "vendor": "LANDR Audio",
+  "websiteUrl": "https://www.landr.com",
+  "slice": "music",
+  "categorySlug": "audio",
+  "shortDescription": "Upload a finished mix and get a release-ready master in minutes, with distribution to streaming services.",
+  "longDescription": "LANDR is for musicians who have a finished mix and want it made loud, balanced and ready for release without learning mastering. You upload the stereo file, choose a style and loudness, can supply a reference song to aim for, and compare the result with the original. It costs around $10 for one track, or you can take a monthly plan with unlimited masters. The same account can send the finished song to Spotify, Apple Music and other services, and includes samples and plug-ins. A separate plug-in runs the mastering inside music software and gives more control. It cannot repair an unbalanced mix, and for an important album a human engineer is still worth the fee.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output",
+      "acts-in-systems"
+    ],
+    "why": "It processes the audio and returns a mastered file, then can deliver that file to streaming services from the same account. An assistant can only describe what a mastering engineer would do.",
+    "assistantInstead": "Use an assistant to write your release plan, artist biography or track descriptions, which do not need audio processing."
+  },
+  "bestFor": "Independent artists who release singles often and want a quick master and distribution in one subscription.",
+  "notFor": "Engineers who want detailed control, and anyone whose mix has problems that should be fixed first.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 13,
+  "pricingNote": "About $10 per single master. Studio plans are $13, $20 and $25 a month, or $8.25, $12 and $16 on yearly billing, according to a rival's 2026 comparison. Only top plan has unlimited WAV. Checked 2026-12-19.",
+  "integrations": [
+    "Spotify",
+    "Apple Music"
+  ],
+  "alternatives": [
+    "iZotope Ozone",
+    "BandLab Mastering",
+    "RoEx Automix"
+  ],
+  "useCases": [
+    {
+      "slug": "music-production",
+      "fitScore": 82,
+      "bestFor": "A fast, cheap master for singles and demos when hiring an engineer is out of reach.",
+      "limitations": "You get one stereo result with few controls, and cheaper plans limit high-quality WAV files.",
+      "implementationNote": "Leave some headroom in your mix, try two intensity settings and listen to both at equal volume."
+    }
+  ],
+  "evidence": "Sound On Sound recommended LANDR's mastering plug-in to musicians who cannot afford or do mastering themselves. A 2026 comparison by Artistrack still saw value in a human engineer.",
+  "sources": [
+    "https://www.landr.com/online-audio-mastering/",
+    "https://www.soundonsound.com/reviews/landr-mastering-plugin",
+    "https://www.roexaudio.com/blog/best-ai-mixing-and-mastering-services-compared/",
+    "https://artistrack.com/?p=310518"
+  ],
+  "checkedAt": "2026-12-19"
+}

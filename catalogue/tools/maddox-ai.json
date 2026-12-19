@@ -1,0 +1,66 @@
+{
+  "slug": "maddox-ai",
+  "name": "Maddox AI",
+  "vendor": "Maddox AI",
+  "websiteUrl": "https://www.maddox.ai/en/",
+  "slice": "manufacturing",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "German inspection platform that trains defect checks on your parts and bills only after agreed targets are met.",
+  "longDescription": "Maddox AI, based in Tübingen, helps factories replace manual looking-over with trained camera checks. Teams can use the software alone, add it to cameras already fitted, or order a complete station with hardware. Staff label images, train a model, test it against agreed limits and release it to the line, with control over who may change it. A second part of the platform joins defect results with machine and production data to show where faults start, including heatmaps of defect positions. For the two installed options the company sets targets with the customer, runs a trial and charges an annual fee only once those are reached.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It learns the acceptable limits for your parts, inspects each one in production and links faults to machine data. An assistant cannot see the line or keep an approved, access-controlled inspection model.",
+    "assistantInstead": "To write inspection instructions or analyse a small spreadsheet of reject counts, use an assistant."
+  },
+  "bestFor": "European makers of moulded, metal or electronic parts whose older vision system rejects too many good ones.",
+  "notFor": "Anyone wanting to sign up online and start the same day, or a plant far from the company's support area.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "automotive-and-mobility",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "By quote as an annual fee. For installed projects the vendor says payment starts only once agreed targets are met in production. Checked 2026-12-19.",
+  "integrations": [
+    "OPC UA",
+    "MQTT",
+    "REST API"
+  ],
+  "alternatives": [
+    "Cognex",
+    "Overview AI",
+    "Keyence"
+  ],
+  "useCases": [
+    {
+      "slug": "visual-inspection",
+      "fitScore": 85,
+      "bestFor": "Replacing an older vision system with too many false rejects, with the trial risk on the supplier.",
+      "limitations": "A smaller supplier than Cognex or Keyence, and the trial still takes your engineers' time.",
+      "implementationNote": "Agree the false reject and missed defect limits in writing before the trial starts, using your own disputed parts."
+    }
+  ],
+  "evidence": "Managers at Effbe, Hager and Ovesco are named and quoted. A German review site, KI-Syndikat, confirms the packages and trial terms from public sources but did not test the product.",
+  "sources": [
+    "https://www.maddox.ai/en/",
+    "https://wileyindustrynews.com/en/products/maddox-ai-quality-assurance-software-maddox-ai",
+    "https://www.ki-syndikat.de/tools/maddox-ai/"
+  ],
+  "checkedAt": "2026-12-19"
+}

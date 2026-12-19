@@ -1,0 +1,81 @@
+{
+  "slug": "slang-ai",
+  "name": "Slang AI",
+  "vendor": "Slang AI",
+  "websiteUrl": "https://www.slang.ai",
+  "slice": "hospitality-and-travel",
+  "categorySlug": "hospitality-and-travel",
+  "shortDescription": "Phone host for restaurants that books tables in OpenTable, SevenRooms, Resy or Yelp and answers guest questions.",
+  "longDescription": "Slang AI answers the restaurant's phone at any hour. It books, changes and cancels tables directly in the reservation system, answers questions about parking, menus and hours, and texts links to guests. Private event enquiries can be passed to event software, and regular guests can be sent straight to staff. Managers get recordings, summaries and a view of what callers ask. It is built for full-service restaurants and groups, so it texts an ordering link instead of taking food orders by voice.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It picks up every call during service and writes the booking into the live table plan, recognising important guests. An assistant has no phone line and cannot see which tables are free.",
+    "assistantInstead": "For a small café without bookings, a recorded message and an up-to-date Google profile will do."
+  },
+  "bestFor": "Busy full-service restaurants and groups already using a major reservation system.",
+  "notFor": "Takeaways wanting phone orders, or quiet restaurants where a flat fee per site will not pay back.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Pricing, customers and reservation partners are centred on the US and Canada; more languages are on higher plans."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Price by quote for each location; a third-party review lists about $399 a month for Core and $599 for Premium. Checked 19 December 2026.",
+  "integrations": [
+    "OpenTable",
+    "SevenRooms",
+    "Resy",
+    "Yelp",
+    "Tripleseat",
+    "Perfect Venue"
+  ],
+  "alternatives": [
+    "Owner.com",
+    "Rosie"
+  ],
+  "useCases": [
+    {
+      "slug": "restaurant-operations",
+      "fitScore": 85,
+      "bestFor": "Keeping the phone answered and tables filled during a busy service.",
+      "limitations": "Handles calls and bookings only, with no stock, rota or kitchen functions.",
+      "implementationNote": "Start with out-of-hours calls, then add busy periods once staff trust the bookings."
+    },
+    {
+      "slug": "phone-answering",
+      "fitScore": 84,
+      "bestFor": "Reservation and guest question calls for sit-down restaurants.",
+      "limitations": "It does not complete food orders on the call, and is unsuited to other trades.",
+      "implementationNote": "Write answers on allergies carefully and send any allergy question to a person."
+    },
+    {
+      "slug": "guest-service",
+      "fitScore": 74,
+      "bestFor": "Answering the same questions about parking, dress and menus consistently.",
+      "limitations": "Covers the telephone, not guest messages during a hotel stay.",
+      "implementationNote": "Review the unanswered questions weekly and update seasonal hours before holidays."
+    }
+  ],
+  "evidence": "Texas de Brazil's brand director reports 96% caller satisfaction over 90 days in a published quote; the vendor states use by more than 2,000 full-service restaurants.",
+  "sources": [
+    "https://www.slang.ai/",
+    "https://www.slang.ai/pricing",
+    "https://www.perfectvenue.com/post/slang-ai-review"
+  ],
+  "checkedAt": "2026-12-19"
+}

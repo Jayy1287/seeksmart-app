@@ -1,0 +1,66 @@
+{
+  "slug": "snorkl",
+  "name": "Snorkl",
+  "vendor": "Snorkl",
+  "websiteUrl": "https://snorkl.app/",
+  "slice": "teaching",
+  "categorySlug": "education",
+  "shortDescription": "Pupils talk and draw through their reasoning on a whiteboard and get instant comments, while the teacher sees the class.",
+  "longDescription": "A teacher sets a question, and each pupil records their voice while writing or drawing on a digital whiteboard. The AI looks at both the speech and the working, gives two or three comments and scores the explanation from 0 to 4, so the pupil can try again. The teacher edits the criteria, can hide scores, and sees common misconceptions and strong examples across the class. It is used most for maths but also science, languages and humanities. Feedback can be wrong, and an independent review advises against using the scores alone for important grades.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems"
+    ],
+    "why": "It collects spoken and drawn reasoning from every pupil at once, responds to each and shows the teacher class patterns, inside an account set up for children's data rules.",
+    "assistantInstead": "One older student can explain a problem to a voice assistant and get similar comments; the class view is what you would miss."
+  },
+  "bestFor": "Maths and science teachers who want to hear how every pupil is thinking, not just those who raise a hand.",
+  "notFor": "Formal grading, classrooms without microphones, or pupils who are very anxious about recording themselves.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Instructions and feedback are offered in more than 65 languages; check subject vocabulary in translation."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free teacher plan with a limited number of activities. School and district plans are quoted. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Eedi",
+    "Microsoft Reading Progress"
+  ],
+  "useCases": [
+    {
+      "slug": "marking-and-feedback",
+      "fitScore": 80,
+      "bestFor": "Quick feedback on how pupils explain their reasoning",
+      "limitations": "Comments depend on the teacher's criteria and can be inaccurate",
+      "implementationNote": "Answer the task as a pupil first, then tighten the criteria before you assign it"
+    },
+    {
+      "slug": "learning-support-needs",
+      "fitScore": 66,
+      "bestFor": "Letting pupils who struggle with writing answer aloud",
+      "limitations": "Not designed as a support programme and needs a quiet space",
+      "implementationNote": "Offer voice and drawing as an alternative to a written answer"
+    }
+  ],
+  "evidence": "An October 2026 independent teacher review documents its workflow and limits, and the vendor reports use in more than 10,000 schools; no controlled study was found.",
+  "sources": [
+    "https://snorkl.app/",
+    "https://www.educatorstechnology.com/2026/10/snorkl-ai-review-for-teachers.html"
+  ],
+  "checkedAt": "2026-12-19"
+}
