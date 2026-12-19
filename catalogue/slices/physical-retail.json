@@ -1,0 +1,157 @@
+{
+  "slice": "physical-retail",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps in shops where something physical has to be watched or counted: people at the door, gaps on the shelf, items missed at the till, or thousands of size and store combinations. It works only when staff have time to act on what it finds, and cameras bring privacy duties and false alerts. A single small shop can often manage with a hand count, a phone camera and an ordinary assistant.",
+  "useCases": [
+    {
+      "slug": "store-analytics",
+      "outcome": "The shop knows how many people come in, what is missing from the shelves and where stock is being lost, soon enough to do something about it.",
+      "painPoints": [
+        "Nobody knows how many visitors left without buying",
+        "Shelves stay empty while the goods sit in the back room",
+        "Theft and missed scans are found at stocktake, long after the event"
+      ],
+      "requiredInputs": [
+        "Till sales by hour and by store",
+        "Working cameras or doorways suitable for a sensor, with customer notices in place",
+        "Accurate product lists, prices and stock counts"
+      ],
+      "successMetrics": [
+        "Share of visitors who buy, by hour and store",
+        "Gaps found and filled the same day",
+        "Stock loss as a share of sales, with the rate of false alerts"
+      ],
+      "implementationSteps": [
+        "Choose one problem first: visitors, empty shelves or theft",
+        "Check privacy law, put up notices and decide who may see footage",
+        "Pilot in one or two stores and check the counts or alerts by hand",
+        "Give a named person time each day to act, then review after eight weeks"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-12 weeks",
+      "asks": [
+        "People keep nicking things from my shop and I only notice when I count up",
+        "I have cameras but nobody has time to sit and watch them",
+        "Loads of people walk in and walk straight out again and I do not know why",
+        "The shelf was empty all afternoon and the stock was sitting out the back",
+        "I want to know which hours are busy so I can put the right staff on",
+        "People are not scanning everything at the self checkout",
+        "Did my new window display actually bring anyone in",
+        "How do I know if a street is busy enough before I sign a lease there",
+        "One of our branches is doing badly and I cannot tell if it is the staff or the location"
+      ]
+    },
+    {
+      "slug": "retail-merchandising",
+      "outcome": "Each shop carries the right products in the right sizes, laid out in a way that sells, and every branch follows the same plan.",
+      "painPoints": [
+        "Ranges and shelf space are decided by habit or by whoever shouts loudest",
+        "Popular sizes sell out in one branch and sit unsold in another",
+        "Layouts sent from head office are not followed in the stores"
+      ],
+      "requiredInputs": [
+        "At least a year of sales by product, size and store",
+        "Product sizes, pictures, costs and margins",
+        "Shelf and fixture measurements for each store"
+      ],
+      "successMetrics": [
+        "Sales and profit per metre of shelf",
+        "Share of stock sold at full price",
+        "Share of stores following the agreed layout"
+      ],
+      "implementationSteps": [
+        "Clean the sales and product data for one category or collection",
+        "Let the tool draft a layout, range or stock move and have a buyer correct it",
+        "Test in a few stores against similar stores left unchanged",
+        "Keep what worked and review each season"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "4-12 weeks",
+      "asks": [
+        "I do not know what to put at eye level",
+        "My shop is crammed and half of it never sells",
+        "We always run out of mediums and end up with a rail of extra smalls",
+        "One shop has sold out and the other has boxes of the same thing",
+        "How do I decide what to stop selling",
+        "I have to buy next winter's clothes now and I am just guessing what people will like",
+        "Every branch sets out the shelves differently and it looks a mess",
+        "It takes days to work out where everything goes when we open a new shop"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "catch-theft-while-it-happens",
+      "name": "Catch theft while it happens",
+      "description": "Let software watch the cameras you already have and send a short clip to a phone when someone appears to hide an item, so staff can offer help at once. A person always decides what to do.",
+      "painPoint": "Small thefts add up over the year, staff cannot watch screens, and footage is only checked after the loss.",
+      "expectedBenefit": "Lower stock loss and better knowledge of which aisles need attention, without new cameras.",
+      "startingPoint": "List your five worst aisles, check the cameras there show hands clearly, and write down how staff should respond safely.",
+      "effortLevel": "LOW",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 weeks",
+      "successMetrics": [
+        "Stock loss in the watched aisles",
+        "Share of alerts that were false",
+        "Alerts answered within a minute"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "retail-and-hospitality"
+      ],
+      "useCases": [
+        "store-analytics"
+      ]
+    },
+    {
+      "slug": "find-out-who-leaves-without-buying",
+      "name": "Find out who leaves without buying",
+      "description": "Count people through the door and set the number beside till sales for each hour. That shows whether you need more visitors or better service once they are inside.",
+      "painPoint": "Sales figures alone cannot tell a quiet day from a busy day when few people bought.",
+      "expectedBenefit": "Staff on at the right hours and a clear view of which displays, events and adverts bring people in.",
+      "startingPoint": "Count visitors by hand for two typical days, work out the share who bought, then decide whether a sensor is worth its monthly fee.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Share of visitors who buy",
+        "Sales per staff hour",
+        "Visitors before and after a display change"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "retail-and-hospitality",
+        "local-services"
+      ],
+      "useCases": [
+        "store-analytics"
+      ]
+    },
+    {
+      "slug": "give-slow-shelves-to-what-sells",
+      "name": "Give slow shelves to what sells",
+      "description": "Use sales and product sizes to draft a new shelf layout or stock move between branches, then test it in a few stores before changing the rest.",
+      "painPoint": "Slow lines hold the best space while popular products and sizes run out.",
+      "expectedBenefit": "More sales from the same floor space and fewer end-of-season markdowns.",
+      "startingPoint": "Choose one category, measure the shelves, export a year of sales and draft a single layout on a free tier or trial.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "4-8 weeks",
+      "successMetrics": [
+        "Profit per metre of shelf",
+        "Days best sellers are out of stock",
+        "Share sold at full price"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "retail-and-hospitality"
+      ],
+      "useCases": [
+        "retail-merchandising"
+      ]
+    }
+  ],
+  "gaps": "No camera theft tool with a published price was found, and no independent accuracy tests of people counters or theft alerts. DotActiv, PlanoHero, Nextail, Style Arcade and Placer.ai rest on vendor sources. The sites of Focal Systems, Solink, FORM and SeeChange refused automated reading; Solink (video matched to till records) and GoSpotCheck by FORM (shelf photos for brands' field teams) deserve another look. Searches for Indian, Latin American and African shelf-recognition tools found no strong customer evidence, and Increff and LEAFIO were seen but not fully checked."
+}

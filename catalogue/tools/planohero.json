@@ -1,0 +1,61 @@
+{
+  "slug": "planohero",
+  "name": "PlanoHero",
+  "vendor": "Datawiz",
+  "websiteUrl": "https://planohero.com",
+  "slice": "physical-retail",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Builds shelf layouts for a chain, sends them to each store and checks them with photo reports.",
+  "longDescription": "PlanoHero is a web service for planning shelves across a chain. A planner sets up the store plan and fixtures, and the software fills shelves using product sizes, sales and layout rules. On the larger plan, finished planograms go to store staff with a deadline through a phone app, and staff send back a photo so head office can see whether the shelf matches. Reports show which layouts sell and which products should rotate out, and an assistant called Wizora answers questions about the chain's figures. Supermarkets, pharmacies and pet shops use it to replace drawings, email and store visits.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "acts-in-systems"
+    ],
+    "why": "It fills true-to-size shelves from product and sales data, issues each store its own plan and records photo proof that it was done. An assistant can suggest an order for the shelf but cannot run that loop.",
+    "assistantInstead": "For a single shop, sketch the shelf, list your best sellers and ask an assistant how to group them."
+  },
+  "bestFor": "Growing chains that keep opening stores and want one layout standard, with a monthly price they can see.",
+  "notFor": "Single shops, and chains needing range optimisation driven by shopper research rather than layout rules.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The vendor reports chains in more than 35 countries; support is in English and prices are in US dollars."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 199,
+  "pricingNote": "Lite is $199 a month for up to 5,000 products and 100 planograms, with a 14-day free trial. Store app, photo checks and unlimited use need the quoted Enterprise plan. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "DotActiv",
+    "LEAFIO",
+    "Quant Retail"
+  ],
+  "useCases": [
+    {
+      "slug": "retail-merchandising",
+      "fitScore": 82,
+      "bestFor": "Keeping shelf layouts consistent across a growing number of stores.",
+      "limitations": "Sending plans to stores and checking photos needs the Enterprise plan, and product sizes must be right.",
+      "implementationNote": "Use the trial to rebuild one category, time it against your present method, and test it in two stores."
+    }
+  ],
+  "evidence": "Vendor sources only: pet chain E-ZOO's IT director says new stores no longer lose several days testing whether goods will fit, because layouts are ready before opening.",
+  "sources": [
+    "https://planohero.com/en/",
+    "https://planohero.com/en/pricing/",
+    "https://planohero.com/en/blog/e-zoo-and-planohero-collaboration",
+    "https://www.retaildive.com/press-release/20260119-planohero-enters-the-us-market-to-transform-shelf-management-with-advance-1"
+  ],
+  "checkedAt": "2026-12-20"
+}

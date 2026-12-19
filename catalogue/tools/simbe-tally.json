@@ -1,0 +1,64 @@
+{
+  "slug": "simbe-tally",
+  "name": "Simbe Tally",
+  "vendor": "Simbe Robotics",
+  "websiteUrl": "https://www.simberobotics.com",
+  "slice": "physical-retail",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "A robot that roams supermarket aisles, finding empty shelves, wrong prices and misplaced goods.",
+  "longDescription": "Tally is a self-driving robot that travels the aisles during the day, photographing shelves and comparing what it sees with what should be there. It picks out gaps, price label errors and goods in the wrong place, then sends store teams a ranked list of jobs and checks on the next pass that they were done. Fixed sensors cover busy or awkward spots and an RFID version suits clothing. Head office can walk a store remotely and share shelf findings with suppliers. Grocers and large-format stores use it, along with their merchandising and online order teams.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "A physical robot scans the aisles several times a day and turns the images into shelf, price and stock records for each product. An assistant has no eyes in the store and no product-level shelf record.",
+    "assistantInstead": "For a small shop, walk the aisles with a phone and ask an assistant to turn your photos and notes into a job list."
+  },
+  "bestFor": "Supermarket and large-format chains with wide aisles, thousands of products and staff who can act on a daily task list.",
+  "notFor": "Independent shops, narrow or cluttered stores, and chains without clean product, price and planogram data.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Most published customers are North American grocers; ask about support in your country."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; the vendor offers a demo request and shows no prices. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Focal Systems",
+    "VusionGroup Captana"
+  ],
+  "useCases": [
+    {
+      "slug": "store-analytics",
+      "fitScore": 90,
+      "bestFor": "Large grocers that need a true picture of every shelf several times a day.",
+      "limitations": "Needs a store big enough for a robot, reliable product data and staff time to fix what it finds.",
+      "implementationNote": "Trial in a few stores, measure gaps and price errors before and after, and protect time each morning for the task list."
+    },
+    {
+      "slug": "retail-merchandising",
+      "fitScore": 70,
+      "bestFor": "Checking whether stores really follow the agreed shelf layout.",
+      "limitations": "It reports on execution and does not decide the range or draw the layout.",
+      "implementationNote": "Load current planograms first and review repeated misplacements by store each week."
+    }
+  ],
+  "evidence": "Retail trade press reported in December 2026 that grocer Bristol Farms is moving from seven stores to its whole chain after using it since 2023.",
+  "sources": [
+    "https://www.simberobotics.com/",
+    "https://retailtechinnovationhub.com/home/2026/12/15/us-retailer-bristol-farms-expands-simbe-technology-including-tally-robot-chainwide-following-pilot"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "style-arcade",
+  "name": "Style Arcade",
+  "vendor": "Style Arcade",
+  "websiteUrl": "https://www.stylearcade.com",
+  "slice": "physical-retail",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Picture-led planning for fashion buyers: budgets, ranges, size splits and reorders in one place.",
+  "longDescription": "Style Arcade gives fashion buyers a visual workspace linked to their sales and stock systems. They set a season budget, lay out the range as pictures with quantities and margins, and see how similar past styles sold. Its models suggest size splits, forecast demand for seasonal and core lines, and recommend reorders by region, product and size. Image recognition tags each garment with its features so a team can see which details sell. Buyers, planners and founders at growing clothing brands use it instead of spreadsheets and slide decks full of pasted product photos.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It keeps pictures, sales, stock and size history joined for every style and calculates size splits and reorders from them. An assistant starts from a loose export each time and has no shared range plan.",
+    "assistantInstead": "If you buy a few dozen styles a season, a spreadsheet plus an assistant to check your size splits will do."
+  },
+  "bestFor": "Growing clothing and footwear brands with their own buyers, selling online, in shops and to wholesale accounts.",
+  "notFor": "Grocers and general stores, and tiny boutiques for whom a monthly planning platform costs more than the mistakes it prevents.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Australian vendor; most published customers are Australian brands."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "The vendor shows no prices. Software directories have listed plans from about $950 a month, so confirm by quote. Checked 20 December 2026.",
+  "integrations": [
+    "Shopify",
+    "Shopify POS",
+    "NetSuite",
+    "Cin7",
+    "Apparel 21",
+    "Brightpearl",
+    "BigCommerce",
+    "Retail Express"
+  ],
+  "alternatives": [
+    "Nextail",
+    "Toolio",
+    "autone"
+  ],
+  "useCases": [
+    {
+      "slug": "retail-merchandising",
+      "fitScore": 84,
+      "bestFor": "Building a balanced seasonal range and buying the right size split.",
+      "limitations": "Needs product images and clean sales history, and covers fashion only.",
+      "implementationNote": "Load two past seasons, compare suggested size curves with what sold out, then use it for one upcoming category."
+    },
+    {
+      "slug": "demand-forecasting",
+      "fitScore": 72,
+      "bestFor": "Reorder suggestions for core and seasonal clothing.",
+      "limitations": "Forecasting supports buying decisions and is not a full supply planning system.",
+      "implementationNote": "Start with core lines that sell all year, where history is strongest."
+    }
+  ],
+  "evidence": "Vendor sources only: named case studies cover Aje, P.E Nation, White Fox and Meshki, with Meshki reporting a 12% profit uplift from better size splits.",
+  "sources": [
+    "https://www.stylearcade.com/",
+    "https://www.stylearcade.com/case-studies",
+    "https://www.stylearcade.com/integrations"
+  ],
+  "checkedAt": "2026-12-20"
+}

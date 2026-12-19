@@ -1,0 +1,58 @@
+{
+  "slug": "focal-systems",
+  "name": "Focal Systems",
+  "vendor": "Focal Systems",
+  "websiteUrl": "https://focal.systems",
+  "slice": "physical-retail",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Small shelf cameras that check supermarket aisles through the day and send staff to the gaps.",
+  "longDescription": "Focal Systems fits hundreds of small cameras along supermarket shelving. They photograph the shelves at set intervals, and computer vision works out which products are missing or running low. The system compares this with the stock record, so staff are sent to fill gaps where there is stock in the back and are not sent to look for goods the store does not have. It also corrects stock counts that claim an item is there when it is not, which improves the next order. Large grocery chains use it to replace the daily walk around the store looking for gaps.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "Fixed cameras watch every shelf hour after hour and link each gap to the live stock record, which then creates a job for staff. An assistant can read one photo you upload but cannot watch a store.",
+    "assistantInstead": "For one shop, photograph the shelves at opening and closing and ask an assistant to list the gaps it can see."
+  },
+  "bestFor": "Supermarket chains that lose sales to empty shelves and want continuous checks without robots in the aisles.",
+  "notFor": "Independent shops, and chains that cannot justify fitting and maintaining hundreds of cameras in each store.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Known deployments are in the UK, Canada and the US; ask about installation elsewhere."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. The vendor's site refused automated reading, so no price could be checked there on 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Simbe Tally",
+    "VusionGroup Captana"
+  ],
+  "useCases": [
+    {
+      "slug": "store-analytics",
+      "fitScore": 88,
+      "bestFor": "Hourly shelf checks across a large grocery estate.",
+      "limitations": "Heavy installation, and it only pays back when staff have time to act on the jobs it raises.",
+      "implementationNote": "Pilot in a handful of stores in the departments with most gaps, and compare availability with similar stores left alone."
+    }
+  ],
+  "evidence": "The Grocer reported on Morrisons becoming the first UK retailer to use it, and Grocery Dive on Walmart Canada's chain-wide rollout after a 70-store pilot. The vendor's own site could not be read.",
+  "sources": [
+    "https://www.thegrocer.co.uk/news/morrisons-installs-ai-cameras-to-improve-availability/689938.article",
+    "https://www.thegrocer.co.uk/the-grocer-vision/how-retailers-zoom-in-on-success-with-in-store-ai-cameras/709673.article",
+    "https://www.grocerydive.com/news/walmart-canada-turns-to-automated-ai-solution-to-curb-out-of-stocks/631919/"
+  ],
+  "checkedAt": "2026-12-20"
+}

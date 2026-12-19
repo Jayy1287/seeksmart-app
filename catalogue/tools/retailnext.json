@@ -1,0 +1,67 @@
+{
+  "slug": "retailnext",
+  "name": "RetailNext",
+  "vendor": "RetailNext",
+  "websiteUrl": "https://retailnext.net",
+  "slice": "physical-retail",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Ceiling sensors and software that show store traffic, paths, dwell and conversion across a retail chain.",
+  "longDescription": "RetailNext combines its own Aurora ceiling sensor with software for chains. It counts visitors, separates staff from shoppers, and shows which zones people visit and how long they stay. Those figures sit beside sales and staffing, so a chain can see whether a weak store lacks visitors or lacks service. A plain-language question tool, Pulse AI, answers queries from the chain's own figures. A separate asset protection module links video with till events for loss teams. Store operations, property and merchandising teams use it to set staffing, test layouts and compare branches.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "Its own sensors record real movement in each store, tell staff from shoppers, and set results against a large pool of store data. An assistant has no measurement of what happens on the shop floor.",
+    "assistantInstead": "If you already have door counts and till sales in a spreadsheet, an assistant can chart conversion by store and hour."
+  },
+  "bestFor": "Clothing, footwear, jewellery and speciality chains that want the same traffic and layout measures in every branch.",
+  "notFor": "Single shops that only need a door count, and anyone who wants a published price before talking to sales.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The vendor says it works with over 600 brands in more than 100 countries."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; no prices are shown on the pages read on 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Dor",
+    "V-Count",
+    "Sensormatic"
+  ],
+  "useCases": [
+    {
+      "slug": "store-analytics",
+      "fitScore": 89,
+      "bestFor": "Chains that want traffic, shopper paths and conversion measured the same way in every store.",
+      "limitations": "Needs ceiling installation and someone at head office to turn the figures into changes.",
+      "implementationNote": "Start with ten varied stores, agree one definition of conversion, then test a staffing change in half of them."
+    },
+    {
+      "slug": "retail-merchandising",
+      "fitScore": 70,
+      "bestFor": "Testing which layouts and displays draw people in.",
+      "limitations": "It measures how a layout performs but does not plan ranges or draw shelf plans.",
+      "implementationNote": "Move one display at a time and compare dwell and sales with stores that did not change."
+    }
+  ],
+  "evidence": "Retail Insight Network reported in July 2024 that shirt chain UNTUCKit, with 88 shops, saw conversion rise 6.9% after adopting it.",
+  "sources": [
+    "https://retailnext.net/",
+    "https://www.retail-insight-network.com/news/untuckit-retailnext-conversion-rate/",
+    "https://retailnext.net/blog/ai-powered-iot-sensors-transform-japanese-retail-operations-better-together"
+  ],
+  "checkedAt": "2026-12-20"
+}

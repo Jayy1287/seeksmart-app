@@ -1,0 +1,66 @@
+{
+  "slug": "nextail",
+  "name": "Nextail",
+  "vendor": "Nextail Labs",
+  "websiteUrl": "https://nextail.co",
+  "slice": "physical-retail",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Decides which sizes and styles each fashion store receives, and when to move stock between stores.",
+  "longDescription": "Nextail plugs into a fashion retailer's stock and sales systems and forecasts demand for each style and size in each store. From that it proposes the first allocation of a new collection, daily or weekly top-ups, and transfers between shops so that broken size runs are repaired. Merchandisers set rules such as minimum display quantities, review the proposals and send approved moves to the warehouse. It replaces allocation by store group or spreadsheet. Clothing, footwear, jewellery and variety chains use it, mostly with dozens to hundreds of stores.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It forecasts every size in every store from live sales and turns the result into shipment and transfer orders. An assistant cannot hold thousands of changing store and size combinations or send the moves.",
+    "assistantInstead": "For a few shops, give an assistant a sales and stock export once a week and ask which sizes to move where."
+  },
+  "bestFor": "Fashion, footwear and accessories chains with many branches, seasonal ranges and frequent broken size runs.",
+  "notFor": "Single boutiques, grocers, and chains whose store stock counts are too unreliable to base transfers on.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Spanish vendor; published customers are mostly in Europe, with others in India and Australia."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; the site offers contact only. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "autone",
+    "Increff",
+    "RELEX"
+  ],
+  "useCases": [
+    {
+      "slug": "retail-merchandising",
+      "fitScore": 86,
+      "bestFor": "Getting the right sizes and styles to each fashion store during the season.",
+      "limitations": "Works on stock already bought; it does not design the range, and poor stock accuracy undermines it.",
+      "implementationNote": "Clean up stock counts, run it beside manual allocation in one region for a season, and compare full-price sales."
+    },
+    {
+      "slug": "demand-forecasting",
+      "fitScore": 76,
+      "bestFor": "Forecasting by style, size and store for short-lived fashion goods.",
+      "limitations": "Built for fashion and not for grocery, wholesale or online-only sellers.",
+      "implementationNote": "Feed at least a full year of sales by size and store, and flag items that were out of stock."
+    }
+  ],
+  "evidence": "Vendor sources only: Nextail reports that Guess, with over 1,000 stores, gained 5 percentage points in full-price sell-through with 7.5% lower stock coverage.",
+  "sources": [
+    "https://nextail.co/",
+    "https://nextail.co/customer/guess/"
+  ],
+  "checkedAt": "2026-12-20"
+}

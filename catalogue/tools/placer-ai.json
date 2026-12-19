@@ -1,0 +1,68 @@
+{
+  "slug": "placer-ai",
+  "name": "Placer.ai",
+  "vendor": "Placer Labs",
+  "websiteUrl": "https://www.placer.ai",
+  "slice": "physical-retail",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Estimates how many people visit almost any US shop, mall or street, including your competitors.",
+  "longDescription": "Placer.ai estimates visits to shops, malls and districts across the United States using location signals from a panel of mobile devices, scaled up to the whole population. A user looks up an address or chain and sees visit trends, where visitors come from, how long they stay and where else they go, then compares it with rival sites. Retailers use it to choose new locations, judge whether a new branch would take trade from an existing one, and see whether a weak month was local or market-wide. Landlords, city teams and investors use the same data.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It holds visit estimates for individual US addresses back to 2017, including stores you do not own. An assistant can find published averages but has no access to visits at a chosen rival shop.",
+    "assistantInstead": "For a first view of an area, an assistant can gather census figures, transport links and a list of nearby shops."
+  },
+  "bestFor": "US retailers, restaurant groups and landlords comparing possible sites, trade areas and competitors.",
+  "notFor": "Anyone outside the US, single shops on a small budget, and cases that need exact counts through your own door.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "real-estate",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "The device panel covers the 50 US states only and excludes US territories."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; the vendor offers custom subscriptions and no free trial. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Dor",
+    "RetailNext"
+  ],
+  "useCases": [
+    {
+      "slug": "store-analytics",
+      "fitScore": 80,
+      "bestFor": "Comparing your store with rivals and possible new sites.",
+      "limitations": "Figures are estimates from about 7% of people and are weaker for small shops and empty sites.",
+      "implementationNote": "Check its estimate against your own door count or till data at a few stores before trusting it for new sites."
+    },
+    {
+      "slug": "market-intelligence",
+      "fitScore": 78,
+      "bestFor": "Tracking visits to competing chains and shopping centres.",
+      "limitations": "US only, and visits do not tell you what people spent.",
+      "implementationNote": "Watch a fixed group of rivals monthly and look at trends, not single-week numbers."
+    }
+  ],
+  "evidence": "Vendor sources only: Placer.ai reports over 4,000 customers and says flooring chain Floor & Decor improved its estimates of sales moving between stores by 80%.",
+  "sources": [
+    "https://www.placer.ai/",
+    "https://www.placer.ai/pricing",
+    "https://connect.placer.ai/use-cases/location-data-at-placer-ai",
+    "https://www.placer.ai/lp/foot-traffic-data"
+  ],
+  "checkedAt": "2026-12-20"
+}

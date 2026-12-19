@@ -1,0 +1,58 @@
+{
+  "slug": "everseen",
+  "name": "Everseen",
+  "vendor": "Everseen",
+  "websiteUrl": "https://everseen.com",
+  "slice": "physical-retail",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Spots unscanned items at the till, shows the shopper a replay and calls staff only if needed.",
+  "longDescription": "Everseen uses overhead cameras and computer vision to watch what happens at self-checkouts and staffed tills. When an item passes without being scanned, or the wrong product is chosen on screen, it shows the shopper a short replay and asks them to try again. If the second attempt fails, a member of staff is called. Head office sees patterns by store and till. It connects to the cameras, tills and self-checkout machines a retailer already runs. Large supermarket and general merchandise groups use it to cut losses without stopping every shopper. Staff should treat an alert as a possible mistake, not an accusation.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It compares live video of each item with the till record in the moment and steps in before the shopper pays. An assistant is not connected to the till or the camera.",
+    "assistantInstead": "An assistant can help you analyse refund and void reports, or write polite wording for staff dealing with missed scans."
+  },
+  "bestFor": "Supermarkets and large stores with many self-checkouts and measurable losses from missed or wrong scans.",
+  "notFor": "Small shops with one or two staffed tills, and retailers without till and camera systems it can connect to.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Based in Ireland. Check local rules on filming and automated monitoring of shoppers."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; the site offers a demo request only. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "SeeChange",
+    "Veesion"
+  ],
+  "useCases": [
+    {
+      "slug": "store-analytics",
+      "fitScore": 85,
+      "bestFor": "Cutting losses from missed and wrong scans at self-checkout.",
+      "limitations": "Sees the checkout only, and wrong prompts annoy honest shoppers, so error rates must be watched.",
+      "implementationNote": "Test on a few lanes, record how many prompts were wrong, and set a limit before adding stores."
+    }
+  ],
+  "evidence": "The Grocer reported that Morrisons is deploying it after a successful trial, with Kroger, Woolworths Australia and Meijer also named as users.",
+  "sources": [
+    "https://everseen.com/",
+    "https://everseen.com/solutions/evercheck",
+    "https://www.thegrocer.co.uk/news/morrisons-rolling-out-self-checkout-ai-tech-to-detect-mis-scans/722169.article"
+  ],
+  "checkedAt": "2026-12-20"
+}

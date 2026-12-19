@@ -1,0 +1,66 @@
+{
+  "slug": "deeping-source",
+  "name": "Deeping Source",
+  "vendor": "Deeping Source",
+  "websiteUrl": "https://www.deepingsource.io",
+  "slice": "physical-retail",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Uses a shop's existing cameras, with faces masked, to show where shoppers stop and what to restock.",
+  "longDescription": "Deeping Source is a Korean company that reads footage from the cameras a store already has. Its SEAL software masks faces and number plates first, and the system then follows anonymous movement from one camera to the next. Store teams see walking paths, how long people pause at each display and how long a shelf has been empty. Its SAAI products flag a problem, show the evidence and propose a change such as moving a display or restocking earlier, which the manager accepts or holds. Afterwards it measures the same spot again. Convenience stores, showrooms and fashion shops in Korea and Japan are its main users.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It joins several live camera views into one anonymous journey and measures dwell and empty shelves all day. An assistant can comment on a still photo but cannot follow movement across a shop.",
+    "assistantInstead": "If you only want layout ideas, send an assistant a floor sketch and a few photos of the shop and ask for suggestions."
+  },
+  "bestFor": "Convenience, beauty and fashion chains in Korea and Japan that have cameras and want layout evidence without storing faces.",
+  "notFor": "Shops that mainly need theft alerts, sites without usable cameras, and buyers who need a proven local partner in Europe or the Americas.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia",
+      "southeast-asia"
+    ],
+    "note": "Known retail deployments are in Korea and Japan, and the site is offered in Korean, Japanese, Thai and English."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; the site offers a consultation request only. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "RetailNext",
+    "V-Count"
+  ],
+  "useCases": [
+    {
+      "slug": "store-analytics",
+      "fitScore": 79,
+      "bestFor": "Seeing paths, dwell and empty shelves from existing cameras while masking faces.",
+      "limitations": "Public results are few and store names are withheld, so ask for a reference customer.",
+      "implementationNote": "Pick two similar stores, change one display in one of them, and compare dwell and sales before and after."
+    },
+    {
+      "slug": "retail-merchandising",
+      "fitScore": 68,
+      "bestFor": "Testing whether moving a display or shelf changes what people buy.",
+      "limitations": "It proposes small layout changes and does not plan the full range or draw planograms.",
+      "implementationNote": "Change one thing at a time and leave it for at least two weeks."
+    }
+  ],
+  "evidence": "The Bridge carried a KDDI magazine article in August 2025 on its installation at the Lawson store in Takanawa Gateway City, Tokyo. KDDI is not a neutral reviewer.",
+  "sources": [
+    "https://www.deepingsource.io/en",
+    "https://thebridge.jp/2025/08/deeping-source-3-mugenlabo-magazine"
+  ],
+  "checkedAt": "2026-12-20"
+}

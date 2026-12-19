@@ -1,0 +1,60 @@
+{
+  "slug": "dotactiv",
+  "name": "DotActiv",
+  "vendor": "DotActiv",
+  "websiteUrl": "https://www.dotactiv.com",
+  "slice": "physical-retail",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Category management software that drafts shelf layouts, range lists and floor plans from sales data.",
+  "longDescription": "DotActiv is planogram and category management software. A planner loads products, sizes, fixtures and sales, and the Nova feature drafts shelf layouts that the planner then adjusts. Higher tiers add range and store-group planning, floor plans, dashboards, batch automation and photo checks of whether stores followed the plan. The output is a planogram a store team can follow, with reports on how each shelf is doing. Independent shops, suppliers and head office category teams use it, and there is a free tier for testing the idea on a handful of layouts.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It places real products at their true sizes on real fixtures and redraws layouts in bulk from sales data. An assistant can advise on shelf order but cannot produce a to-scale planogram tied to a product database.",
+    "assistantInstead": "If you only need advice on which lines to put at eye level in one small shop, describe the shelf to an assistant."
+  },
+  "bestFor": "Independent stores, suppliers and category teams who want drafted planograms at a published yearly price.",
+  "notFor": "Shops without product sizes or sales by item, and clothing boutiques that display by look rather than by shelf.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 66.67,
+  "pricingNote": "Free tier with 20 credits a month. Lite is $800 per licence per year (about $66.67 a month, billed yearly), Pro $2,000, Enterprise $4,500 and Enterprise AI $7,500. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "PlanoHero",
+    "RELEX"
+  ],
+  "useCases": [
+    {
+      "slug": "retail-merchandising",
+      "fitScore": 84,
+      "bestFor": "Drafting and maintaining shelf layouts without a head office space-planning team.",
+      "limitations": "AI layouts are limited by monthly credits, and range optimisation starts at the Enterprise tier.",
+      "implementationNote": "Use the free tier on one category, check product sizes by hand, then compare sales for eight weeks against a similar shelf."
+    }
+  ],
+  "evidence": "Vendor sources only: DotActiv says South African drinks chain Ultra Liquors raised average sales by 39% in one redesigned flagship store, and lists supermarket and supplier customers.",
+  "sources": [
+    "https://www.dotactiv.com/pricing",
+    "https://dotactiv.com/",
+    "https://www.dotactiv.com/blog/ultra-liquors-case-study"
+  ],
+  "checkedAt": "2026-12-20"
+}

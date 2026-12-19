@@ -1,0 +1,67 @@
+{
+  "slug": "heuritech",
+  "name": "Heuritech",
+  "vendor": "Heuritech (Luxurynsight)",
+  "websiteUrl": "https://heuritech.com",
+  "slice": "physical-retail",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Reads millions of social media pictures to forecast which colours, shapes and fabrics people will wear.",
+  "longDescription": "Heuritech uses image recognition on fashion photos posted to social media to measure how often people wear particular colours, prints, fabrics, cuts and details. It splits the results by region, age group and type of consumer, from early adopters to the mainstream, and forecasts whether each feature will grow or fade up to two years ahead. Buyers and designers use it to decide which trends deserve space in a collection, how deep to buy and which markets will respond. It comes as a web platform or a data feed. The forecasts inform a buyer's judgement and do not replace it.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It measures more than 2,000 clothing details in millions of social images, with ten years of history behind each trend line. An assistant can summarise trend articles but cannot count what people actually wear.",
+    "assistantInstead": "For a mood board or a summary of what the fashion press says about next season, an assistant with web search is enough."
+  },
+  "bestFor": "Fashion, footwear and luxury brands that commit to designs and quantities many months ahead.",
+  "notFor": "Small boutiques that buy from wholesalers each month, and retailers outside clothing and accessories.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Covers 16 regions according to the vendor."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; the site offers a demo request only. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "WGSN",
+    "Trendalytics",
+    "Stylumia"
+  ],
+  "useCases": [
+    {
+      "slug": "retail-merchandising",
+      "fitScore": 80,
+      "bestFor": "Deciding which trends to back, how deeply and in which markets.",
+      "limitations": "Social media over-represents some shoppers, and it does not see your own sales or stock.",
+      "implementationNote": "Check past forecasts against two of your old seasons before using them to set quantities."
+    },
+    {
+      "slug": "consumer-market-research",
+      "fitScore": 74,
+      "bestFor": "Measuring how fast a look is spreading by region and age group.",
+      "limitations": "Covers visible fashion only and does not explain why people like something.",
+      "implementationNote": "Pair each trend line with a few customer conversations before acting."
+    }
+  ],
+  "evidence": "NPR interviewed the company in October 2025, naming New Balance, Skims and Prada as clients and noting that its predicted dotted prints appeared on the Paris runways.",
+  "sources": [
+    "https://heuritech.com/",
+    "https://www.npr.org/2025/10/04/nx-s1-5561128/paris-fashion-week-ai-predict-trends",
+    "https://www.wallpaper.com/fashion-beauty/is-ai-the-future-of-fashion-trend-forecasting"
+  ],
+  "checkedAt": "2026-12-20"
+}

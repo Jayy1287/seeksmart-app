@@ -1,0 +1,61 @@
+{
+  "slug": "dor",
+  "name": "Dor",
+  "vendor": "Dor Technologies",
+  "websiteUrl": "https://www.getdor.com",
+  "slice": "physical-retail",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "A door-frame heat sensor that counts shoppers and shows how many of them went on to buy.",
+  "longDescription": "Dor is a small thermal sensor that fixes to the top of a shop doorway and counts people going in and out. It uses heat rather than pictures, so no customer images are captured. Machine learning adjusts the count to each doorway. The dashboard updates every hour and, once linked to the till, shows what share of visitors bought something. Owners use it to set opening hours and staffing, to see whether a window display or event brought people in, and to compare branches. It is sold at a published monthly price, and suits boutiques and small chains.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It physically counts everyone through the door all day and matches the count with till sales. An assistant has no way to know how many people walked in and left without buying.",
+    "assistantInstead": "If you can do a hand count for two typical weeks, an assistant can help you work out busy hours and conversion from that."
+  },
+  "bestFor": "Independent shops and small chains with ordinary indoor doorways that want visitor numbers without cameras.",
+  "notFor": "Wide mall entrances, outdoor doorways, and stores that want heatmaps or to follow movement around the floor.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Prices are shown in US dollars; ask about shipping and support outside North America."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 150,
+  "pricingNote": "$150 a month, or $135 a month on an annual plan, plus a one-off $300 for hardware. No free trial, but a 30-day money-back guarantee. Checked 20 December 2026.",
+  "integrations": [
+    "Shopify"
+  ],
+  "alternatives": [
+    "RetailNext",
+    "V-Count"
+  ],
+  "useCases": [
+    {
+      "slug": "store-analytics",
+      "fitScore": 84,
+      "bestFor": "Knowing how many visitors each small shop gets and how many buy.",
+      "limitations": "Counts at the door only, does not work on every doorway, and groups entering together can reduce accuracy.",
+      "implementationNote": "Do a hand count for two busy hours to check the sensor, then compare conversion by hour before changing staff rotas."
+    }
+  ],
+  "evidence": "Shopify's app store shows 5.0 out of 5, though from only seven shop reviews, and Dor's pricing page quotes the president of Clothes Mentor and other named shop owners.",
+  "sources": [
+    "https://www.getdor.com/pricing",
+    "https://www.getdor.com/compare/best-people-counters",
+    "https://apps.shopify.com/dor"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "veesion",
+  "name": "Veesion",
+  "vendor": "Veesion",
+  "websiteUrl": "https://veesion.io",
+  "slice": "physical-retail",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Watches a shop's existing security cameras for concealment gestures and sends the clip to staff phones.",
+  "longDescription": "Veesion connects to the recorder behind a shop's existing cameras and looks for movements linked to theft, such as putting an item in a pocket or bag. When it sees one, it sends a short video clip to a phone, tablet or computer so someone can look and decide what to do. Staff mark each alert as useful or not, which tunes later alerts. Missed alerts are brought back for review, and larger plans let managers choose gestures for each camera and give the whole team access. Convenience stores and supermarkets use it where nobody has time to watch a screen. An alert is a reason to check, not proof of theft.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It analyses live footage from every connected camera during opening hours with a model trained on twelve theft gestures, and alerts staff within seconds. An assistant cannot sit on a shop's camera feed.",
+    "assistantInstead": "An assistant is enough for writing a theft policy, planning where to put mirrors or working out what stock loss costs you."
+  },
+  "bestFor": "Convenience stores and supermarkets with working cameras and staff on the floor who can respond to an alert.",
+  "notFor": "Shops with few cameras or a lone worker who cannot safely respond, and anyone expecting alerts to count as proof.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Camera analysis is subject to local privacy law, so check signage and data protection duties first."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public figure. Plans cover 1 to 5 cameras or 6 and more, and the price depends on camera count and country. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Auror",
+    "Everseen"
+  ],
+  "useCases": [
+    {
+      "slug": "store-analytics",
+      "fitScore": 86,
+      "bestFor": "Catching concealment in the aisles while the person is still in the shop.",
+      "limitations": "It does not count visitors or read shelves, and false alerts need a patient human check.",
+      "implementationNote": "Begin with five cameras on the worst aisles, agree who responds and how, and log true and false alerts for a month."
+    }
+  ],
+  "evidence": "Spectrum News reported in December 2026 on a Tampa convenience store owner, losing over $30,000 a year to theft, who uses it on his existing cameras.",
+  "sources": [
+    "https://veesion.io/en/plans/",
+    "https://veesion.io/en/video-surveillance-software/",
+    "https://baynews9.com/fl/tampa/news/2026/12/10/ai-has-its-eye-on-some-holiday-shoplifters-in-tampa-bay",
+    "https://techcentral.co.za/ai-helping-nab-shoplifters-south-africa/246390/"
+  ],
+  "checkedAt": "2026-12-20"
+}
