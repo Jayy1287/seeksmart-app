@@ -12,21 +12,21 @@ import { featuredIndustries } from "@/shared/recommendations/wizard";
 export const metadata: Metadata = {
   title: "Free AI Audit for Small Business",
   description:
-    "Answer eleven questions and get a readiness score, ranked AI opportunities, and a two-week pilot plan for your business. Free with a SeekSmart account.",
+    "Answer twelve questions and get a readiness score, ranked AI opportunities, and a two-week pilot plan for your business. Free with a SeekSmart account.",
   alternates: {
     canonical: "/audit"
   },
   openGraph: {
     title: "Free AI Audit for Small Business",
     description:
-      "Answer eleven questions and get a readiness score, ranked AI opportunities, and a two-week pilot plan. Free with a SeekSmart account.",
+      "Answer twelve questions and get a readiness score, ranked AI opportunities, and a two-week pilot plan. Free with a SeekSmart account.",
     url: "/audit",
     type: "website"
   }
 };
 
 const steps = [
-  { title: "Answer eleven questions", body: "One per screen. About three minutes." },
+  { title: "Answer twelve questions", body: "One per screen. About three minutes." },
   { title: "Get a readiness score", body: "Plus the three workflows that pay back first." },
   { title: "Pilot it in two weeks", body: "Owner, baseline, target and tools to compare." }
 ];

@@ -11,7 +11,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "AI Audit Questions",
   description:
-    "Answer eleven short questions and get a ranked list of AI opportunities for your business. Free with a SeekSmart account.",
+    "Answer twelve short questions and get a ranked list of AI opportunities for your business. Free with a SeekSmart account.",
   robots: {
     index: false,
     follow: false

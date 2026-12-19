@@ -1,3 +1,4 @@
+import type { RegionSlug } from "@/shared/catalogue";
 import {
   auditGoalOptions,
   auditIntegrationNeeds,
@@ -49,13 +50,16 @@ export type AuditWizardAnswers = {
   workflowVolume: AuditWorkflowVolume;
   urgency: AuditUrgency;
   successMetric?: string;
+  problem?: string;
+  region?: RegionSlug;
 };
 
 export const auditWizardLimits = {
   maxGoals: 3,
   maxPainPoints: 4,
   maxIntegrationNeeds: 6,
-  maxSuccessMetricLength: 160
+  maxSuccessMetricLength: 160,
+  maxProblemLength: 400
 } as const;
 
 export type WizardChoice<T extends string> = {
@@ -244,6 +248,8 @@ export function toAuditInput(answers: AuditWizardAnswers): AuditInput {
     dataReadiness: readinessByClarity[answers.processClarity],
     decisionOwner: ownerBySignOff[answers.signOff],
     pilotTimeline: "2 weeks",
-    successMetric: answers.successMetric?.trim() || undefined
+    successMetric: answers.successMetric?.trim() || undefined,
+    problem: answers.problem?.trim() || undefined,
+    region: answers.region
   };
 }

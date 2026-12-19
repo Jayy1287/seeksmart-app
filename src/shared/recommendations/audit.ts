@@ -1,5 +1,7 @@
+import type { RegionSlug } from "@/shared/catalogue";
+
 // Stored with every audit run. Bump it when the rules or what they rank change.
-export const AUDIT_RULE_VERSION = "audit-rules-v3.1";
+export const AUDIT_RULE_VERSION = "audit-rules-v4.0";
 
 export const auditCompanySizes = [
   "solo",
@@ -293,6 +295,9 @@ export type AuditInput = {
   pilotTimeline: string;
   successMetric?: string;
   existingTools?: string;
+  /** The problem in the person's own words. */
+  problem?: string;
+  region?: RegionSlug;
 };
 
 export type AuditToolRecommendation = {
@@ -307,6 +312,9 @@ export type AuditToolRecommendation = {
   reason: string;
   bestFor: string | null;
   limitation: string | null;
+  /** Missing on audits saved before version 4. */
+  whySpecialised?: string | null;
+  assistantInstead?: string | null;
 };
 
 export type AuditPilotPlan = {

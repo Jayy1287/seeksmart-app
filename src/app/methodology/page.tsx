@@ -36,15 +36,18 @@ const weights = [
 ];
 
 const modifiers = [
+  { label: "Matches your own words", sign: "plus" as const },
+  { label: "Made for your industry", sign: "plus" as const },
   { label: "Fast payback", sign: "plus" as const },
   { label: "Specific keywords", sign: "plus" as const },
-  { label: "Other-industry only", sign: "minus" as const }
+  { label: "Other-industry only", sign: "minus" as const },
+  { label: "Wrong company size", sign: "minus" as const }
 ];
 
 const flow = [
-  { title: "Context", body: "Industry, size, pain, budget, risk" },
+  { title: "Context", body: "Your problem, industry, region, size, budget" },
   { title: "Use case", body: "Rules map the problem to workflows" },
-  { title: "Tool fit", body: "Only assessed tools are ranked" },
+  { title: "Tool fit", body: "Only assessed tools offered where you are" },
   { title: "Next move", body: "What to try, measure and avoid" }
 ];
 
@@ -52,6 +55,7 @@ const rules = [
   { title: "Rules, not a chatbot", body: "Same answers, same ranking. Every pick lists its reasons." },
   { title: "Free with an account", body: "Score, ranking and pilot plan, saved to your dashboard." },
   { title: "Industry-aware", body: "Stores, venues and local services get their own questions first." },
+  { title: "More than a chatbot can do", body: "Every researched tool must do something ChatGPT or Claude alone cannot." },
   ...methodologySignals.slice(0, 2).map((signal) => ({
     title: signal.title,
     body: signal.description

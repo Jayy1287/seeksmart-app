@@ -1,3 +1,4 @@
+import { keysOf, REGIONS } from "@/shared/catalogue";
 import {
   auditBudgetRanges,
   auditCompanySizes,
@@ -108,7 +109,9 @@ export function parseAuditInput(searchParams: SearchParams): AuditInput | null {
     pilotTimeline:
       getBoundedText(getSingle(searchParams.timeline), 80) || "2 weeks",
     successMetric: getBoundedText(getSingle(searchParams.metric), 160),
-    existingTools: getBoundedText(getSingle(searchParams.tools), 1200)
+    existingTools: getBoundedText(getSingle(searchParams.tools), 1200),
+    problem: getBoundedText(getSingle(searchParams.problem), 400),
+    region: keysOf(REGIONS).find((region) => region === getSingle(searchParams.region))
   };
 }
 

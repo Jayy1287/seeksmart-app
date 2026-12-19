@@ -112,6 +112,7 @@ export async function getAuditDataset(): Promise<AuditDataset> {
                 effortLevel: true,
                 riskLevel: true,
                 timeToValue: true,
+                asks: true,
                 toolUseCases: {
                   where: {
                     tool: {
@@ -132,7 +133,11 @@ export async function getAuditDataset(): Promise<AuditDataset> {
                         logoUrl: true,
                         pricingType: true,
                         hasFreePlan: true,
-                        popularityScore: true,
+                        audience: true,
+                        regions: true,
+                        edgeWhy: true,
+                        assistantInstead: true,
+                        toolIndustries: { select: { industry: { select: { slug: true } } } },
                         isVerified: true,
                         category: {
                           select: {
@@ -185,13 +190,14 @@ export async function getAuditDataset(): Promise<AuditDataset> {
         effortLevel: useCase.effortLevel,
         riskLevel: useCase.riskLevel,
         timeToValue: useCase.timeToValue,
-        toolFits: useCase.toolUseCases.map((toolUseCase) => ({
-          ...withoutGeneratedFit(toolUseCase),
-          tool: {
-            ...toolUseCase.tool,
-            pricingType: toolUseCase.tool.pricingType
-          }
-        }))
+        asks: useCase.asks,
+        toolFits: useCase.toolUseCases.map((toolUseCase) => {
+          const { toolIndustries, ...tool } = toolUseCase.tool;
+          return {
+            ...withoutGeneratedFit(toolUseCase),
+            tool: { ...tool, industrySlugs: toolIndustries.map(({ industry }) => industry.slug) }
+          };
+        })
       }))
     }))
   };

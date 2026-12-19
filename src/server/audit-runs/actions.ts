@@ -9,6 +9,7 @@ import { createAuditRun } from "@/server/audit-runs/queries";
 import { assertRateLimit, RateLimitError } from "@/server/http/rate-limit";
 import { getAuditDataset } from "@/server/recommendations/queries";
 import { scoreAudit } from "@/server/recommendations/scoring";
+import { keysOf, REGIONS } from "@/shared/catalogue";
 import {
   auditBudgetRanges,
   auditCompanySizes,
@@ -63,7 +64,14 @@ const wizardAnswersSchema = z.object({
     .trim()
     .max(auditWizardLimits.maxSuccessMetricLength)
     .optional()
-    .transform((value) => (value ? value : undefined))
+    .transform((value) => (value ? value : undefined)),
+  problem: z
+    .string()
+    .trim()
+    .max(auditWizardLimits.maxProblemLength)
+    .optional()
+    .transform((value) => (value ? value : undefined)),
+  region: z.enum(keysOf(REGIONS)).optional()
 });
 
 export type SubmitAuditState = {

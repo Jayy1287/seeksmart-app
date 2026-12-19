@@ -65,6 +65,7 @@ const dataset: AuditDataset = {
           effortLevel: "MEDIUM",
           riskLevel: "MEDIUM",
           timeToValue: "2-4 weeks",
+          asks: [],
           toolFits: [
             {
               fitScore: 84,
@@ -79,7 +80,11 @@ const dataset: AuditDataset = {
                 logoUrl: "https://www.google.com/s2/favicons?domain=example.com&sz=128",
                 pricingType: "FREEMIUM",
                 hasFreePlan: true,
-                popularityScore: 70,
+                audience: [],
+                regions: [],
+                industrySlugs: [],
+                edgeWhy: null,
+                assistantInstead: null,
                 isVerified: true,
                 category: {
                   name: "Customer Support"

@@ -345,6 +345,12 @@ function UnlockedSections({ input, result }: { input: AuditInput; result: AuditR
                     </span>
                     <span className="col-span-3 row-start-2 md:col-span-1 md:col-start-3 md:row-start-1">
                       <span className="block text-[0.95rem] leading-relaxed text-ink/60">{tool.reason}</span>
+                      {tool.whySpecialised ? (
+                        <span className="mt-2 block text-[0.9rem] leading-relaxed text-ink/75">
+                          <span className="font-medium">Why not a general assistant: </span>
+                          {tool.whySpecialised}
+                        </span>
+                      ) : null}
                       <span className="mt-2 flex flex-wrap gap-1.5">
                         {ranks.map((rank) => (
                           <span

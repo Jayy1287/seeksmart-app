@@ -15,7 +15,7 @@ import { ScoreDial } from "@/components/ui/score-dial";
 
 const steps = [
   {
-    title: "Answer eleven questions",
+    title: "Answer twelve questions",
     body: "Business type, team size, the work that eats your week. Free account.",
     visual: "questions"
   },
@@ -110,7 +110,7 @@ function StepVisual({ kind }: { kind: (typeof steps)[number]["visual"] }) {
     return (
       <div className="grid gap-4">
         <div className="flex items-center justify-between font-mono text-[0.7rem] uppercase tracking-[0.14em] text-ink/45">
-          <span>Question 1 of 11</span>
+          <span>Question 1 of 12</span>
           <span>~3 min</span>
         </div>
         <div className="meter">

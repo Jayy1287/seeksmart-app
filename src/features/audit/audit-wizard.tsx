@@ -14,6 +14,7 @@ import { ArrowLeft, ArrowRight, Check, CornerDownLeft, Loader2 } from "lucide-re
 import { AnimatePresence, motion } from "motion/react";
 import { trackAuditEvent } from "@/features/audit/audit-analytics";
 import { submitAuditAction } from "@/server/audit-runs/actions";
+import { REGIONS, type RegionSlug } from "@/shared/catalogue";
 import {
   auditGoalOptions,
   type AuditGoalId,
@@ -60,6 +61,7 @@ type StepId =
   | "industry"
   | "companySize"
   | "businessFunction"
+  | "problem"
   | "goals"
   | "painPoints"
   | "integrations"
@@ -73,6 +75,7 @@ const stepOrder: StepId[] = [
   "industry",
   "companySize",
   "businessFunction",
+  "problem",
   "goals",
   "painPoints",
   "integrations",
@@ -87,6 +90,7 @@ const stepSection: Record<StepId, string> = {
   industry: "Business",
   companySize: "Team",
   businessFunction: "Focus",
+  problem: "Problem",
   goals: "Goals",
   painPoints: "Friction",
   integrations: "Systems",
@@ -520,6 +524,44 @@ export function AuditWizard({
                 </Step>
               ) : null}
 
+              {stepId === "problem" ? (
+                <Step
+                  headingRef={headingRef}
+                  title="What takes too long, goes wrong, or gets missed?"
+                  why="Optional. Your own words count for more than any box you tick."
+                >
+                  <label className="block">
+                    <span className="field-label">The problem</span>
+                    <textarea
+                      className="field mt-2 min-h-32"
+                      maxLength={auditWizardLimits.maxProblemLength}
+                      onChange={(event) => update({ problem: event.target.value })}
+                      placeholder="We miss phone calls while we are out on jobs, and people book someone else."
+                      value={draft.problem ?? ""}
+                    />
+                  </label>
+                  <label className="mt-6 block">
+                    <span className="field-label">Where are you?</span>
+                    <select
+                      className="field mt-2"
+                      onChange={(event) =>
+                        update({ region: (event.target.value || undefined) as RegionSlug | undefined })
+                      }
+                      value={draft.region ?? ""}
+                    >
+                      <option value="">Prefer not to say</option>
+                      {Object.entries(REGIONS)
+                        .filter(([slug]) => slug !== "global")
+                        .map(([slug, name]) => (
+                          <option key={slug} value={slug}>
+                            {name}
+                          </option>
+                        ))}
+                    </select>
+                  </label>
+                </Step>
+              ) : null}
+
               {stepId === "goals" ? (
                 <Step
                   headingRef={headingRef}
@@ -785,7 +827,8 @@ export function AuditWizard({
                 onClick={goNext}
                 type="button"
               >
-                {stepId === "integrations" && (draft.integrationNeeds?.length ?? 0) === 0
+                {(stepId === "integrations" && (draft.integrationNeeds?.length ?? 0) === 0) ||
+                (stepId === "problem" && !draft.problem?.trim() && !draft.region)
                   ? "Skip"
                   : "Continue"}
                 <ArrowRight aria-hidden="true" size={18} />
@@ -814,6 +857,7 @@ function isStepComplete(stepId: StepId, draft: Draft) {
       return (draft.goals?.length ?? 0) > 0;
     case "painPoints":
       return (draft.painPoints?.length ?? 0) > 0;
+    case "problem":
     case "integrations":
       return true;
     case "processClarity":

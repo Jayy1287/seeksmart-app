@@ -1,4 +1,6 @@
 import { resolveMediaUrl } from "@/lib/media";
+import { buildSearchIndex, searchIndex } from "@/server/catalogue/search";
+import { isOfferedIn } from "@/shared/catalogue";
 import {
   AUDIT_RULE_VERSION,
   auditGoalOptions,
@@ -53,6 +55,7 @@ export type AuditDataset = {
     }>;
     useCases: Array<
       AuditUseCaseRecommendation & {
+        asks: string[];
         toolFits: AuditDatasetToolFit[];
       }
     >;
@@ -72,7 +75,12 @@ export type AuditDatasetToolFit = {
     logoUrl: string | null;
     pricingType: string;
     hasFreePlan: boolean;
-    popularityScore: number;
+    audience: string[];
+    regions: string[];
+    /** Industries it is built for; empty means any. */
+    industrySlugs: string[];
+    edgeWhy: string | null;
+    assistantInstead: string | null;
     isVerified: boolean;
     category: {
       name: string;
@@ -82,6 +90,32 @@ export type AuditDatasetToolFit = {
 
 const effortWeights = effortLevelWeights;
 const riskWeights = riskLevelWeights;
+const PROBLEM_POINTS = 40;
+
+/** Scores every opportunity against the described problem; null if nothing can be matched. */
+function matchProblem(problem: string | undefined, dataset: AuditDataset) {
+  if (!problem) {
+    return null;
+  }
+  const index = buildSearchIndex(dataset.opportunities, (opportunity) => [
+    { text: opportunity.name, weight: 3 },
+    { text: opportunity.painPoint, weight: 3 },
+    { text: opportunity.description, weight: 2 },
+    { text: opportunity.useCases.map(({ name }) => name).join(" "), weight: 2 },
+    { text: opportunity.useCases.flatMap(({ asks }) => asks).join(" "), weight: 1 }
+  ]);
+  const hits = searchIndex(index, problem);
+  return hits.length > 0
+    ? new Map(hits.map(({ item, score }) => [item.id, score / hits[0].score]))
+    : null;
+}
+
+const audiencesBySize: Record<AuditInput["companySize"], string[]> = {
+  solo: ["individual", "small-team"],
+  "small-team": ["small-team", "individual"],
+  "growing-company": ["small-team", "mid-market"],
+  "mid-market": ["mid-market", "enterprise"]
+};
 
 export function scoreAudit(
   input: AuditInput,
@@ -94,11 +128,14 @@ export function scoreAudit(
     (item) => item.slug === input.businessFunctionSlug
   );
 
+  const problemMatch = matchProblem(input.problem, dataset);
+
   const scoredOpportunities = dataset.opportunities
     .map((opportunity) =>
       scoreOpportunity({
         opportunity,
         input,
+        problemMatch: problemMatch?.get(opportunity.id) ?? (problemMatch ? 0 : null),
         selectedIndustrySlug: industry?.slug,
         selectedFunctionSlug: businessFunction?.slug
       })
@@ -137,11 +174,14 @@ export function scoreAudit(
 function scoreOpportunity({
   opportunity,
   input,
+  problemMatch,
   selectedIndustrySlug,
   selectedFunctionSlug
 }: {
   opportunity: AuditDataset["opportunities"][number];
   input: AuditInput;
+  /** 0-1 against the best match; null when no problem was described. */
+  problemMatch: number | null;
   selectedIndustrySlug?: string;
   selectedFunctionSlug?: string;
 }): AuditOpportunityRecommendation & { industryPriority: number } {
@@ -172,6 +212,13 @@ function scoreOpportunity({
     opportunity.businessFunction?.slug !== selectedFunctionSlug;
 
   let impactScore = 38;
+  // What someone writes themselves says more than any box they tick.
+  if (problemMatch !== null) {
+    impactScore += Math.round(problemMatch * PROBLEM_POINTS);
+    if (problemMatch >= 0.6) {
+      reasons.push("Closely matches the problem you described.");
+    }
+  }
   const industryMatch = opportunity.industries.find(
     (industry) => industry.slug === selectedIndustrySlug
   );
@@ -542,6 +589,11 @@ function recommendTools(
   const fits = opportunity.useCases
     .flatMap((useCase) => useCase.toolFits)
     .filter(isAssessed)
+    .filter(
+      ({ tool }) =>
+        (!input.region || isOfferedIn(tool, input.region)) &&
+        (tool.industrySlugs.length === 0 || tool.industrySlugs.includes(input.industrySlug))
+    )
     .map((fit) => ({
       ...fit,
       adjustedScore: adjustToolFitScore(fit, input)
@@ -550,7 +602,7 @@ function recommendTools(
       if (b.adjustedScore !== a.adjustedScore) {
         return b.adjustedScore - a.adjustedScore;
       }
-      return b.tool.popularityScore - a.tool.popularityScore;
+      return a.tool.name.localeCompare(b.tool.name);
     });
 
   const seen = new Set<string>();
@@ -572,7 +624,9 @@ function recommendTools(
       fitScore: clamp(fit.adjustedScore),
       reason: buildToolReason(fit, opportunity),
       bestFor: fit.bestFor,
-      limitation: fit.limitations
+      limitation: fit.limitations,
+      whySpecialised: fit.tool.edgeWhy,
+      assistantInstead: fit.tool.assistantInstead
     });
     if (recommendations.length === 3) {
       break;
@@ -587,6 +641,15 @@ function adjustToolFitScore(
   input: AuditInput
 ) {
   let score = fit.fitScore;
+  if (fit.tool.industrySlugs.includes(input.industrySlug)) {
+    score += 6;
+  }
+  if (
+    fit.tool.audience.length > 0 &&
+    !fit.tool.audience.some((item) => audiencesBySize[input.companySize].includes(item))
+  ) {
+    score -= 15;
+  }
   if (input.budgetRange === "low") {
     score += fit.tool.hasFreePlan || fit.tool.pricingType === "FREE" ? 8 : -10;
   }
