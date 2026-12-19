@@ -1,0 +1,68 @@
+{
+  "slug": "code-metal",
+  "name": "Code Metal",
+  "vendor": "Code Metal",
+  "websiteUrl": "https://www.codemetal.ai",
+  "slice": "coding",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Translates critical code between languages and chips, with formal checks that behaviour is unchanged.",
+  "longDescription": "Code Metal converts existing software into another language or tunes it for different hardware, for example C++ into Rust or signal-processing code for graphics chips and programmable chips. Separate formal methods check defined properties of the new code, and tests are generated to compare it with the original. Engineers receive evidence they can inspect and decide what is released. Defence, aerospace, electronics and automotive firms use it where a software mistake could stop a vehicle or weapon system. It is sold to organisations through its sales team rather than as a download, so expect a scoped project.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It checks translated code with formal methods that are independent of the language model and hands over inspectable evidence. A coding assistant can translate code and write tests, but it marks its own work.",
+    "assistantInstead": "For translating ordinary business code that has good tests, Claude Code or Codex plus your test suite will normally do."
+  },
+  "bestFor": "Defence, aerospace, automotive and chip teams moving critical code to Rust or to new processors.",
+  "notFor": "Web and business applications, small budgets, or anyone needing a self-service tool today.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "automotive-and-mobility",
+    "public-sector",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are published; sales contact is required. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Embedder",
+    "Imogen"
+  ],
+  "useCases": [
+    {
+      "slug": "legacy-modernisation",
+      "fitScore": 86,
+      "bestFor": "Moving safety- or mission-critical C++ and similar code to memory-safe languages.",
+      "limitations": "Only the properties you define are verified, so your engineers must still judge safety and certification.",
+      "implementationNote": "Write down the behaviour that must not change, then trial one self-contained module."
+    },
+    {
+      "slug": "code-generation",
+      "fitScore": 76,
+      "bestFor": "Producing tuned versions of an algorithm for particular processors and programmable chips.",
+      "limitations": "Aimed at specialist hardware teams; not a general coding aid.",
+      "implementationNote": "Bring timing measurements from your present hardware as the baseline."
+    }
+  ],
+  "evidence": "Dealroom reports L3Harris, RTX, Toshiba and the US Air Force as customers and a 125 million dollar round in February 2026; translation results are the company's own.",
+  "sources": [
+    "https://www.codemetal.ai/",
+    "https://dealroom.co/news/126020-code-metal-raises-125m-series-b-at-1-25b-valuation-to-verify-ai-translat/",
+    "https://salesforceventures.com/perspectives/verified-code-for-mission-critical-systems/"
+  ],
+  "checkedAt": "2026-12-20"
+}

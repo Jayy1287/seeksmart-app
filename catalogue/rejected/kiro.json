@@ -1,0 +1,8 @@
+{
+  "slug": "kiro",
+  "name": "Kiro",
+  "websiteUrl": "https://kiro.dev",
+  "slice": "coding",
+  "reason": "A capable editor and agent from Amazon that plans from written specifications, but it runs Claude and open models, and the same plan-first way of working is available in Claude Code and Codex. Nothing on its pages gives a task result that those cannot.",
+  "checkedAt": "2026-12-20"
+}

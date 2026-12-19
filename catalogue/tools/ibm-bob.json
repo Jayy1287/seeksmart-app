@@ -1,0 +1,73 @@
+{
+  "slug": "ibm-bob",
+  "name": "IBM Bob",
+  "vendor": "IBM",
+  "websiteUrl": "https://bob.ibm.com",
+  "slice": "coding",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Coding assistant with add-ons that connect to IBM mainframe and IBM i systems and can run air-gapped.",
+  "longDescription": "IBM Bob is an editor and command-line coding assistant. Its value lies in paid packages for older IBM systems. The Z package uses application metadata, dependencies and control flow to explain COBOL and PL/I, pull out business rules, split programs into services and convert them to Java with a check on differences in behaviour. The IBM i package connects to a server to read, write, compile and test code. Another package handles Java version upgrades. Enterprise customers can install it on their own premises or with no outside connection. It replaces watsonx Code Assistant for Z in IBM's range.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model"
+    ],
+    "why": "It connects to IBM i servers and uses mainframe application metadata to see across programs, then compiles and tests there. Claude Code and Codex have no built-in link to those systems or that application map.",
+    "assistantInstead": "For everyday web, Python or mobile work, Claude Code or Codex covers the same ground and you do not need this."
+  },
+  "bestFor": "Organisations keeping or gradually changing systems on IBM Z or IBM i, especially where code must stay on site.",
+  "notFor": "Teams with no IBM platforms, and those who want independent proof of results before they buy.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "insurance-operations",
+    "public-sector",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 20,
+  "pricingNote": "Pro costs 20 US dollars a month with the first month free. IBM i is an extra 40 and Java modernisation an extra 20; the Z package and on-site installs need the enterprise route. Checked 20 December 2026.",
+  "integrations": [
+    "IBM Z",
+    "IBM i"
+  ],
+  "alternatives": [
+    "AWS Transform",
+    "Imogen",
+    "Swimm"
+  ],
+  "useCases": [
+    {
+      "slug": "legacy-modernisation",
+      "fitScore": 84,
+      "bestFor": "Explaining, refactoring and converting COBOL, PL/I and IBM i programs while the platform stays in use.",
+      "limitations": "Little independent evidence so far, and large programs need careful set-up.",
+      "implementationNote": "Start with documentation of one application and have a veteran developer mark it for errors."
+    },
+    {
+      "slug": "code-generation",
+      "fitScore": 70,
+      "bestFor": "New code on IBM i or z/OS, and sites that need an on-premises assistant.",
+      "limitations": "Ordinary coding is not its strong point compared with the leading assistants.",
+      "implementationNote": "Buy the matching package; the base plan alone has no IBM platform depth."
+    }
+  ],
+  "evidence": "Vendor sources only: IBM documents the Z and IBM i workflows in detail, and Japanese trade site @IT reports Fujitsu is pairing it with its own converter for COBOL moves.",
+  "sources": [
+    "https://bob.ibm.com/pricing",
+    "https://www.ibm.com/products/ai-coding-agent/mainframe-modernization",
+    "https://atmarkit.itmedia.co.jp/ait/articles/2607/27/news041.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

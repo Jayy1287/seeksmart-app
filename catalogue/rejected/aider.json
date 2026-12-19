@@ -1,0 +1,8 @@
+{
+  "slug": "aider",
+  "name": "Aider",
+  "websiteUrl": "https://aider.chat",
+  "slice": "coding",
+  "reason": "Free open-source terminal assistant that edits code with the model you supply. The latest tagged release on GitHub dates from August 2025 and the last code push from May 2026, and Claude Code and Codex now do the same work with more depth.",
+  "checkedAt": "2026-12-20"
+}

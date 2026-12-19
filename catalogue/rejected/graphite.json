@@ -1,0 +1,8 @@
+{
+  "slug": "graphite",
+  "name": "Graphite",
+  "websiteUrl": "https://graphite.com",
+  "slice": "coding",
+  "reason": "Its distinctive parts, stacked pull requests and a merge queue, are useful workflow tools but not AI. The AI review works only on GitHub and overlaps with CodeRabbit, Greptile and what Claude Code or Codex can already do there. Its cloud agents come from Cursor, now Grok Build.",
+  "checkedAt": "2026-12-20"
+}

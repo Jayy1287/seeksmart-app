@@ -1,0 +1,8 @@
+{
+  "slug": "jetbrains-ai-assistant",
+  "name": "JetBrains AI Assistant",
+  "websiteUrl": "https://www.jetbrains.com/air/ides/",
+  "slice": "coding",
+  "reason": "Now presented under JetBrains Air, which invites users to bring Claude Code, Codex and other agents into the editor. The paid assistant mainly resells the same outside models. The extra value lies in the JetBrains editors themselves, not in a separate AI product.",
+  "checkedAt": "2026-12-20"
+}

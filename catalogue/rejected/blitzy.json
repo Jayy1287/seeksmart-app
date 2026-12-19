@@ -1,0 +1,8 @@
+{
+  "slug": "blitzy",
+  "name": "Blitzy",
+  "websiteUrl": "https://blitzy.com",
+  "slice": "coding",
+  "reason": "Aims at very large codebases, but contracts start at 250,000 US dollars a year for a pilot and 500,000 for normal use, and the proof offered is mainly its own benchmark score. Not enough outside evidence at that price to put it ahead of Devin or AWS Transform.",
+  "checkedAt": "2026-12-20"
+}

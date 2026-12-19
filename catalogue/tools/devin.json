@@ -1,0 +1,76 @@
+{
+  "slug": "devin",
+  "name": "Devin",
+  "vendor": "Cognition",
+  "websiteUrl": "https://devin.ai",
+  "slice": "coding",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Cloud coding agents that take on many tickets or migrations in parallel and open pull requests for review.",
+  "longDescription": "Devin runs software agents on their own cloud machines. A team assigns work from Slack, Jira or Linear, and Devin plans it, edits the code, runs the tests and opens a pull request for a person to check. Large customers start many sessions at once for repeated work such as framework moves, database changes, security fixes and missing tests. It also keeps written documentation of repositories up to date. Devin Desktop, formerly Windsurf, is the editor for hands-on work. Individuals can use it, but its strongest case is a company with a long queue of similar, well-defined jobs.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It is run as a shared team service: dozens of cloud sessions at a time, jobs taken straight from tickets, standing documentation of every repository, and an option to run in your own private cloud.",
+    "assistantInstead": "For one developer working on one project, Claude Code or Codex does the same kind of work, so a second subscription adds little."
+  },
+  "bestFor": "Engineering groups with hundreds of similar, testable jobs, such as service migrations or a vulnerability backlog.",
+  "notFor": "Solo developers already paying for Claude or Codex, or teams without tests to tell good changes from bad ones.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "banking-and-payments",
+    "finance-and-accounting"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 20,
+  "pricingNote": "Free plan with a light quota; Pro is 20 US dollars a month, Max 200, and Teams a flat 80 for up to 100 members with extra usage billed on top. Enterprise by quote. Checked 20 December 2026.",
+  "integrations": [
+    "Slack",
+    "Microsoft Teams",
+    "Jira",
+    "Linear",
+    "GitHub",
+    "GitLab",
+    "Bitbucket"
+  ],
+  "alternatives": [
+    "AWS Transform",
+    "Moderne",
+    "GitHub Copilot"
+  ],
+  "useCases": [
+    {
+      "slug": "software-engineering-agents",
+      "fitScore": 86,
+      "bestFor": "Running many well-defined coding jobs at once across a company.",
+      "limitations": "Overlaps heavily with Claude Code and Codex cloud agents; the gain comes at volume.",
+      "implementationNote": "Give it twenty similar tickets with good tests and count how many merge without rework."
+    },
+    {
+      "slug": "legacy-modernisation",
+      "fitScore": 80,
+      "bestFor": "Moving many services between frameworks, languages or databases.",
+      "limitations": "It has no special mainframe engine, and results depend on your tests.",
+      "implementationNote": "Migrate two services by hand first and hand it those as the pattern to follow."
+    }
+  ],
+  "evidence": "Brazil's Itaú bank is a named customer, reporting 59 services moved from .NET to Java six times faster; the figures are published by Cognition, not audited.",
+  "sources": [
+    "https://devin.ai/pricing",
+    "https://devin.ai/customers/itau"
+  ],
+  "checkedAt": "2026-12-20"
+}

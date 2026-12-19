@@ -1,0 +1,73 @@
+{
+  "slug": "sonarqube",
+  "name": "SonarQube",
+  "vendor": "Sonar",
+  "websiteUrl": "https://www.sonarsource.com/products/sonarqube/",
+  "slice": "coding",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Checks every code change against fixed rules for bugs and weak spots, and blocks merges that fail.",
+  "longDescription": "SonarQube analyses code in more than 35 languages using fixed rules and data-flow checks, so the same code always gives the same findings. It comments on pull requests, tracks problems over time and can stop a merge when a quality gate fails. Newer parts add fix suggestions and an AI reviewer called Gitar, and plug-ins let Claude Code or Codex ask it to check code as they write. It comes as a cloud service or as software you run yourself, with higher plans reporting against standards such as MISRA. Teams use it as an independent check on both human and AI-written code.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "Its analysis engine gives repeatable findings with a rule behind each one and an enforced gate on every merge. An assistant reviewing its own code may miss a fault today that it would find tomorrow.",
+    "assistantInstead": "For a personal script or prototype, ask Claude Code or Codex to review it; you do not need a merge gate."
+  },
+  "bestFor": "Teams merging a lot of AI-written code, or those who must show auditors that the same checks ran every time.",
+  "notFor": "Teams expecting it to judge whether a feature meets the business need, or unwilling to tidy a first long list of findings.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 34,
+  "pricingNote": "Cloud is free for private projects up to 50,000 lines; the Team plan starts at 34 US dollars a month for up to 100,000 lines. Enterprise and the add-on security pack need a quote. Checked 20 December 2026.",
+  "integrations": [
+    "GitHub",
+    "GitLab",
+    "Bitbucket",
+    "Azure DevOps",
+    "Claude Code",
+    "Codex",
+    "Cursor"
+  ],
+  "alternatives": [
+    "CodeScene",
+    "CodeRabbit"
+  ],
+  "useCases": [
+    {
+      "slug": "code-review",
+      "fitScore": 88,
+      "bestFor": "A repeatable quality gate beside human or AI review.",
+      "limitations": "Finds known kinds of fault, not wrong business logic, and old projects start with many findings.",
+      "implementationNote": "Apply the gate to new code only at first, so the backlog does not block work."
+    },
+    {
+      "slug": "ai-code-security-review",
+      "fitScore": 76,
+      "bestFor": "Spotting common security faults and leaked secrets during normal development.",
+      "limitations": "Deeper security checks need a paid add-on and do not replace a penetration test.",
+      "implementationNote": "Connect it to your coding agent so faults are corrected before the pull request."
+    }
+  ],
+  "evidence": "Independent researchers use it as their measure: a 2026 paper ran it over 1,210 merged AI-written bug fixes from 206 Python projects to find newly added problems.",
+  "sources": [
+    "https://www.sonarsource.com/plans-and-pricing/",
+    "https://www.sonarsource.com/products/sonarqube/",
+    "https://arxiv.org/abs/2601.20109"
+  ],
+  "checkedAt": "2026-12-20"
+}

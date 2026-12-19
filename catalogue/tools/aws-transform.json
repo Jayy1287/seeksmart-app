@@ -1,0 +1,70 @@
+{
+  "slug": "aws-transform",
+  "name": "AWS Transform",
+  "vendor": "Amazon Web Services",
+  "websiteUrl": "https://aws.amazon.com/transform/",
+  "slice": "coding",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Analyses and converts mainframe, .NET and other old systems, with most of the migration agents free.",
+  "longDescription": "AWS Transform is a web workspace and command-line service for moving old systems. For mainframes it maps programs and data, groups code by business function, writes out the business rules it finds and produces modern code traceable to the original lines. Other agents port Windows and .NET applications, plan VMware moves and apply custom changes such as runtime upgrades across many repositories. Teams approve plans at set points while agents work. Large companies and consultancies use it when a move to Amazon's cloud is already likely. Business owners and engineers must still test results against the old system.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It combines mainframe dependency analysis and conversion engines with agents that work through millions of lines, keep each rule tied to its source and deploy the result. A chat assistant sees a few files and keeps no such record.",
+    "assistantInstead": "To understand or rewrite a handful of COBOL programs, Claude Code or Codex can read and explain them without a migration project."
+  },
+  "bestFor": "Organisations with mainframe, Windows or .NET estates that expect to land on Amazon's cloud.",
+  "notFor": "Teams staying on the mainframe or moving to another cloud, and small firms with a single old application.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "banking-and-payments",
+    "insurance-operations",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Assessment and the Windows, mainframe and cloud migration agents are free; custom transformations cost 0.035 US dollars per agent minute. Resulting cloud services are billed separately. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "IBM Bob",
+    "Imogen",
+    "Moderne"
+  ],
+  "useCases": [
+    {
+      "slug": "legacy-modernisation",
+      "fitScore": 90,
+      "bestFor": "Mainframe and .NET estates where the destination is Amazon's cloud.",
+      "limitations": "Output leans towards Amazon services, and proving the new system matches the old one remains your job.",
+      "implementationNote": "Run the free assessment first, then pick one small business function with good test data."
+    },
+    {
+      "slug": "software-engineering-agents",
+      "fitScore": 74,
+      "bestFor": "Repeating one upgrade, such as a runtime change, across many repositories.",
+      "limitations": "Paid by agent minute, and unusual changes need a well-written definition.",
+      "implementationNote": "Pilot the change on three repositories and estimate the minutes before scaling."
+    }
+  ],
+  "evidence": "Amazon reports 4.5 billion lines processed in the first year to May 2026 and shows payroll firm ADP's tax system as a customer case; no outside audit was found.",
+  "sources": [
+    "https://aws.amazon.com/transform/",
+    "https://aws.amazon.com/transform/pricing/",
+    "https://aws.amazon.com/transform/mainframe",
+    "https://aws.amazon.com/blogs/migration-and-modernization/aws-transform-one-year-milestone/"
+  ],
+  "checkedAt": "2026-12-20"
+}

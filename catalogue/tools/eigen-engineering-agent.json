@@ -1,0 +1,68 @@
+{
+  "slug": "eigen-engineering-agent",
+  "name": "Eigen Engineering Agent",
+  "vendor": "Siemens",
+  "websiteUrl": "https://www.siemens.com/en-us/products/tia-portal/eigen-engineering-agent/",
+  "slice": "coding",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Writes and tests PLC code and sets up hardware, screens and drives inside Siemens TIA Portal.",
+  "longDescription": "Eigen Engineering Agent is Siemens' assistant for people who program factory controllers. It connects to an open TIA Portal project, reads its blocks, data types and operator screens, and carries out requests there. It writes or adapts SCL and ladder logic, creates test logic, fixes compile errors, comments old code and checks it against a style guide. It can also set up devices and networks, configure drives, convert old screen scripts and build projects from electrical design data. Plant engineers and system integrators use it to cut repetitive set-up. It was formerly sold as Engineering Copilot TIA.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It works inside the live TIA Portal project, so code is created, compiled and corrected there along with device, screen and drive settings. A general assistant only returns text to paste in, without sight of the project.",
+    "assistantInstead": "If you only need one function block explained or drafted in structured text, ChatGPT or Claude can do that and you paste it in."
+  },
+  "bestFor": "Automation engineers and integrators who already build machines or production lines on Siemens controllers.",
+  "notFor": "Plants on Rockwell, Beckhoff or other controllers, and anyone wanting to change safety logic without a qualified engineer.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "energy-and-utilities",
+    "automotive-and-mobility"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Subscription sold through Siemens' online marketplace with a free first month; the product pages read do not show a figure. Checked 20 December 2026.",
+  "integrations": [
+    "Siemens TIA Portal",
+    "WinCC Unified"
+  ],
+  "alternatives": [
+    "Embedder"
+  ],
+  "useCases": [
+    {
+      "slug": "code-generation",
+      "fitScore": 84,
+      "bestFor": "SCL and ladder blocks, test logic and operator screens for Siemens machines.",
+      "limitations": "Only useful inside TIA Portal, and every change needs simulation and sign-off by a controls engineer.",
+      "implementationNote": "Try it on a copy of a finished project and compare its blocks with the ones you shipped."
+    },
+    {
+      "slug": "legacy-modernisation",
+      "fitScore": 71,
+      "bestFor": "Explaining and commenting old controller logic and moving classic screen scripts to WinCC Unified.",
+      "limitations": "It stays within Siemens systems and does not convert other makers' programs.",
+      "implementationNote": "Archive the original project, then document one machine before changing any logic."
+    }
+  ],
+  "evidence": "Vendor sources only: integrator Prism Systems, a pilot partner, reports a documented function block added to a live TIA Portal project faster than by hand.",
+  "sources": [
+    "https://www.siemens.com/de-ch/products/tia-portal/eigen-engineering-agent/",
+    "https://www.siemens.com/en-us/company/insights/prism-systems-automation-engineering-ai/"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "coderabbit",
+  "name": "CodeRabbit",
+  "vendor": "CodeRabbit",
+  "websiteUrl": "https://www.coderabbit.ai",
+  "slice": "coding",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Automatic reviewer that comments on every pull request in GitHub, GitLab, Azure DevOps or Bitbucket.",
+  "longDescription": "CodeRabbit connects to a team's code host and reviews each pull request as it opens or changes. It leaves line comments, a plain summary, diagrams and suggested fixes, and it can hold a merge until checks the team has written are met. It learns from the comments developers accept or dismiss, and can read linked repositories. Higher tiers add security review, a test run of the changed application and continuous scanning. Developers can also run it from the command line or editor before opening the request. Team leads use it to keep a steady first review when more code is arriving than people can read.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It runs on every pull request without anyone asking, across four code hosts, keeps a memory of which comments the team rejected, and can block a merge when a rule is not met.",
+    "assistantInstead": "If you already pay for Claude or Codex and review a few changes a week on GitHub, their own review commands will find much the same bugs."
+  },
+  "bestFor": "Teams with a steady flow of pull requests, especially on GitLab, Azure DevOps or Bitbucket, who want one consistent first reviewer.",
+  "notFor": "Solo developers with few pull requests, or teams who want a reviewer that needs no tuning to keep comments quiet.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Usage based: from 1 US dollar per review on Essentials and 3 dollars on Advanced, with a 14-day trial. Older seat plans start at 30 dollars per developer per month. Checked 20 December 2026.",
+  "integrations": [
+    "GitHub",
+    "GitLab",
+    "Azure DevOps",
+    "Bitbucket",
+    "Jira",
+    "Linear",
+    "Slack"
+  ],
+  "alternatives": [
+    "Greptile",
+    "Qodo",
+    "Graphite"
+  ],
+  "useCases": [
+    {
+      "slug": "code-review",
+      "fitScore": 90,
+      "bestFor": "A dependable first pass on every pull request, on any of the main code hosts.",
+      "limitations": "It still raises minor or mistaken points, and a person must own the final approval.",
+      "implementationNote": "Start with two repositories, write down your review rules, and dismiss poor comments so it learns."
+    }
+  ],
+  "evidence": "In AIMultiple's test on 309 pull requests, scored by ten developers and an AI judge, CodeRabbit ranked first on 51% of them.",
+  "sources": [
+    "https://www.coderabbit.ai/pricing",
+    "https://docs.coderabbit.ai/",
+    "https://aimultiple.com/ai-code-review-tools"
+  ],
+  "checkedAt": "2026-12-20"
+}

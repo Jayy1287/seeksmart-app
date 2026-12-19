@@ -1,0 +1,238 @@
+{
+  "slice": "coding",
+  "checkedAt": "2026-12-20",
+  "summary": "Claude Code and Codex already handle most everyday programming, so separate tools earn their place where they reach something those cannot: real circuit boards, factory controllers, mainframes, SAP systems or hundreds of repositories at once. Review tools help because they check every change without being asked. AI does not remove the need for good tests, and it cannot tell you whether old behaviour was right in the first place.",
+  "useCases": [
+    {
+      "slug": "code-generation",
+      "outcome": "Working code for the exact machine, chip or editor in use, checked before anyone relies on it.",
+      "painPoints": [
+        "General assistants invent chip registers or controller commands that do not exist",
+        "Code looks right but fails on the real device or line",
+        "Developers lose time on repeated set-up and boilerplate"
+      ],
+      "requiredInputs": [
+        "The existing project or repository",
+        "Datasheets, schematics or controller project files where hardware is involved",
+        "A clear example of code your team considers good"
+      ],
+      "successMetrics": [
+        "Share of suggested code kept after a week",
+        "Time from request to a working, tested feature",
+        "Faults found after release"
+      ],
+      "implementationSteps": [
+        "Try your existing assistant first and note where it fails",
+        "Choose a tool built for that chip, controller or editor",
+        "Test on a copy or spare device",
+        "Have an experienced engineer review before release"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I need a program for this little circuit board and ChatGPT keeps getting it wrong",
+        "Can something help me write the code for the machines on our production line",
+        "I want my editor to finish the line I am typing",
+        "We changed the chip in our product and now the software needs rewriting",
+        "I spend half my day typing the same bits of code",
+        "Is there something that can test the code on the actual device",
+        "Our only controls engineer is swamped with new machine set-ups"
+      ]
+    },
+    {
+      "slug": "software-engineering-agents",
+      "outcome": "Long lists of similar, well-defined coding jobs are finished and waiting for a person to approve.",
+      "painPoints": [
+        "The list of small fixes grows faster than the team can clear it",
+        "One upgrade has to be repeated across dozens or hundreds of projects",
+        "Nobody can see which projects have been changed and which have not"
+      ],
+      "requiredInputs": [
+        "A list of tasks with a clear finished state",
+        "Automated tests that show whether a change works",
+        "Access to the repositories with limited permissions"
+      ],
+      "successMetrics": [
+        "Share of agent changes approved without rework",
+        "Days that a small ticket waits",
+        "Cost per completed change"
+      ],
+      "implementationSteps": [
+        "Pick one repeated job with good tests",
+        "Do two by hand as the pattern",
+        "Run ten with the agent and review every one",
+        "Widen only if rework stays low"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "We have hundreds of tiny fixes nobody gets round to",
+        "Can I hand a bug to a computer and get it back fixed",
+        "The same update needs doing in all our projects",
+        "My developers are stuck on boring upkeep",
+        "We cannot hire programmers fast enough",
+        "How do I find every place we use this old bit of code",
+        "Is there something that works through our to-do list overnight"
+      ]
+    },
+    {
+      "slug": "code-review",
+      "outcome": "Every change gets a prompt, consistent check, and people spend their attention on design and risk.",
+      "painPoints": [
+        "Changes wait days for a busy senior colleague",
+        "More AI-written code arrives than people can read",
+        "Different reviewers apply different standards"
+      ],
+      "requiredInputs": [
+        "A code host such as GitHub, GitLab, Azure DevOps or Bitbucket",
+        "Your written coding rules",
+        "Past changes that caused faults, to test the tool with"
+      ],
+      "successMetrics": [
+        "Hours from opening a change to its first useful comment",
+        "Share of comments that lead to a fix",
+        "Faults that reach customers"
+      ],
+      "implementationSteps": [
+        "Run the tool on past changes with known faults",
+        "Switch it on for two repositories as advice only",
+        "Turn off noisy rules",
+        "Make a small set of checks compulsory"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "Nobody has time to check my code before it goes live",
+        "How do I know the code the AI wrote is any good",
+        "Our lead developer is the bottleneck for everything",
+        "A contractor wrote our app and I cannot tell if it is any good",
+        "Bugs keep slipping through to customers",
+        "I want a second pair of eyes on every change",
+        "Our code is getting messier every month",
+        "We are not allowed to send our code to an outside company"
+      ]
+    },
+    {
+      "slug": "legacy-modernisation",
+      "outcome": "The old system is understood, moved in stages to something supported, and shown to give the same results.",
+      "painPoints": [
+        "The people who wrote it have retired or left",
+        "Nobody knows which rules are buried in the code",
+        "A failed switchover could stop the business"
+      ],
+      "requiredInputs": [
+        "The complete source code and database definitions",
+        "Real input and output samples from normal and unusual days",
+        "People who know what the business expects from the system"
+      ],
+      "successMetrics": [
+        "Share of outputs that match between old and new",
+        "Parts of the old system switched off",
+        "Yearly cost of running and supporting it"
+      ],
+      "implementationSteps": [
+        "List the programs and find what is no longer used",
+        "Have the business confirm the rules found in the code",
+        "Move one small function and compare results side by side",
+        "Continue in stages, keeping a way back"
+      ],
+      "effortLevel": "HIGH",
+      "riskLevel": "HIGH",
+      "timeToValue": "3-18 months",
+      "asks": [
+        "Our main program was written in the nineties and the man who built it has retired",
+        "We run the business on an old Access database and it keeps crashing",
+        "Nobody here understands how our old system works any more",
+        "We are stuck on an old computer because the software will not run on a new one",
+        "The bank system is in COBOL and we cannot find anyone who knows it",
+        "Our software supplier says our version is no longer supported",
+        "We have to move to the new SAP and have thousands of our own add-ons",
+        "How do we replace the old system without stopping work"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "rescue-old-business-program",
+      "name": "Rescue an old program the business depends on",
+      "description": "Find out what is inside an ageing desktop or mainframe program, then move it in stages to something current staff can support.",
+      "painPoint": "One old program runs orders, stock or payments, and the person who understood it has gone.",
+      "expectedBenefit": "Less risk of a sudden failure, easier hiring, and a written record of the rules the business runs on.",
+      "startingPoint": "Run a free code scan or assessment to count programs, screens and outside components before discussing price.",
+      "effortLevel": "HIGH",
+      "riskLevel": "HIGH",
+      "timeToValue": "3-18 months",
+      "successMetrics": [
+        "Share of results that match the old system",
+        "Old parts switched off",
+        "Yearly support cost"
+      ],
+      "businessFunction": "product-and-engineering",
+      "industries": [
+        "manufacturing-and-logistics",
+        "insurance-operations",
+        "banking-and-payments",
+        "public-sector"
+      ],
+      "useCases": [
+        "legacy-modernisation"
+      ]
+    },
+    {
+      "slug": "check-ai-written-code",
+      "name": "Check AI-written code before it goes live",
+      "description": "Put an automatic reviewer and a fixed-rule quality gate in front of every change, with a person giving the final approval.",
+      "painPoint": "Code now arrives faster than anyone can read it, and faults are found by customers.",
+      "expectedBenefit": "Quicker feedback for developers, fewer faults released and a record that checks were made.",
+      "startingPoint": "Switch on one reviewer for two repositories as advice only and count which comments are acted on.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Time to first review",
+        "Share of comments acted on",
+        "Faults found after release"
+      ],
+      "businessFunction": "product-and-engineering",
+      "industries": [
+        "saas-teams",
+        "technology-and-cybersecurity",
+        "finance-and-accounting"
+      ],
+      "useCases": [
+        "code-review",
+        "ai-code-security-review"
+      ]
+    },
+    {
+      "slug": "speed-up-machine-and-device-code",
+      "name": "Speed up code for machines and devices",
+      "description": "Use tools that read the chip manual or the controller project and test their work on the real equipment.",
+      "painPoint": "General assistants guess at hardware details, so engineers spend days finding out why code fails on the bench.",
+      "expectedBenefit": "Shorter board and machine set-up, with fewer surprises during commissioning.",
+      "startingPoint": "Choose one finished device or machine block, have the tool recreate it, and compare the result.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "successMetrics": [
+        "Days from new board to working firmware",
+        "Faults found during commissioning",
+        "Engineer hours per machine"
+      ],
+      "businessFunction": "product-and-engineering",
+      "industries": [
+        "manufacturing-and-logistics",
+        "automotive-and-mobility",
+        "energy-and-utilities"
+      ],
+      "useCases": [
+        "code-generation",
+        "software-engineering-agents"
+      ]
+    }
+  ],
+  "gaps": "No independent test comparing modernisation tools was found, and review accuracy figures are mostly published by the sellers. CAST Imaging passed a first look (maps of 450 or more technologies, public prices) but was held back because the slice is full; it is the first reserve. Fully offline coding assistants are thin since Tabnine was absorbed by Tricentis; one search for Mistral and Poolside returned nothing usable. Chinese assistants such as Lingma, Qoder and Trae were searched for, but only weak, repeated blog sources turned up. Fujitsu and NTT DATA offer COBOL services in Japan without enough outside proof yet. Tools from Africa, the Middle East and Latin America were not specifically searched for. No self-service option for very small firms with Access databases was found."
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "github-copilot",
+  "name": "GitHub Copilot",
+  "vendor": "GitHub",
+  "websiteUrl": "https://github.com/features/copilot",
+  "slice": "coding",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Suggests the next lines as you type in most code editors, with agents and review built into GitHub.",
+  "longDescription": "GitHub Copilot sits inside the editor and predicts the next line or edit while a developer types, which is different from handing a whole task to an agent. It works in Visual Studio Code, Visual Studio, Xcode, JetBrains editors and others. On GitHub it can take an issue, work in the cloud and open a pull request, or review one. Organisations control which models and features staff may use and keep audit logs. Paid plans can also run Claude Code and Codex as agents. It suits people who still write much of their own code and companies that already run everything on GitHub.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "Its completion models finish your line or suggest the next edit as you type in almost any editor. Claude Code and Codex work from instructions and do not offer that as-you-type help.",
+    "assistantInstead": "If you describe tasks and let an agent write the code, Claude Code or Codex alone is enough and Copilot mostly repeats it."
+  },
+  "bestFor": "Developers who write code by hand and want quick suggestions in the editor they already use, at a low monthly price.",
+  "notFor": "People who cannot read code, teams needing a fully offline tool, or companies on GitHub Enterprise Server.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 10,
+  "pricingNote": "Free plan with 2,000 completions a month; Pro is 10 US dollars a month, Business 19 per user and Enterprise 39 per user, with credits for heavier agent use. Checked 20 December 2026.",
+  "integrations": [
+    "GitHub",
+    "Visual Studio Code",
+    "Visual Studio",
+    "Xcode",
+    "JetBrains IDEs",
+    "Zed"
+  ],
+  "alternatives": [
+    "Devin",
+    "CodeRabbit"
+  ],
+  "useCases": [
+    {
+      "slug": "code-generation",
+      "fitScore": 85,
+      "bestFor": "Fast line and next-edit suggestions while you write.",
+      "limitations": "Agent features overlap with Claude and Codex and draw on limited credits.",
+      "implementationNote": "Use the free plan for two weeks and see how many suggestions you keep."
+    },
+    {
+      "slug": "code-review",
+      "fitScore": 72,
+      "bestFor": "A light automatic review for teams whose code already lives on GitHub.",
+      "limitations": "Less configurable than dedicated reviewers, and it stays within GitHub.",
+      "implementationNote": "Turn it on for one repository and note which comments lead to a change."
+    },
+    {
+      "slug": "software-engineering-agents",
+      "fitScore": 73,
+      "bestFor": "Assigning small issues to an agent without leaving GitHub.",
+      "limitations": "Larger jobs use up credits quickly.",
+      "implementationNote": "Begin with small bugs that already have a failing test."
+    }
+  ],
+  "evidence": "Vendor sources only: GitHub's documentation sets out plans, supported editors, agents and policy controls in detail, including what is not available.",
+  "sources": [
+    "https://github.com/features/copilot/plans",
+    "https://docs.github.com/en/copilot/get-started/plans"
+  ],
+  "checkedAt": "2026-12-20"
+}

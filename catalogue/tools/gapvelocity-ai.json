@@ -1,0 +1,61 @@
+{
+  "slug": "gapvelocity-ai",
+  "name": "GAPVelocity AI",
+  "vendor": "Growth Acceleration Partners",
+  "websiteUrl": "https://www.gapvelocity.ai",
+  "slice": "coding",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Converts old VB6, Access, PowerBuilder and Delphi applications into modern web or .NET software.",
+  "longDescription": "GAPVelocity AI converts ageing desktop business applications. Its VELO platform and older migration tools take Visual Basic 6, Microsoft Access, PowerBuilder, Delphi, Oracle Forms and similar code and produce C# applications, often for the browser. A free scanner runs on your own computer and counts code, screens and outside components without sending the source away. From that the company gives a rough price. You can license the converter for your own developers or have its engineers finish the job. It suits firms whose key program was written by someone who left and no longer fits current Windows or security needs.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It parses whole VB6, Access or PowerBuilder projects, including forms and controls, and has mapped them to modern equivalents over decades. An assistant can convert single files but often loses screens, controls and links between them.",
+    "assistantInstead": "For a small Access database or one VB6 form, ask Claude or ChatGPT to rebuild it from screenshots, queries and exported code."
+  },
+  "bestFor": "Small and mid-sized firms relying on one important desktop program in a language few developers still know.",
+  "notFor": "Mainframe COBOL systems, or programs whose workflow is so poor that a fresh design would serve better.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "healthcare-operations",
+    "public-sector",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Priced per application by lines of code, with engineering work added; a figure needs a quote. The assessment scanner and first estimate are free. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "AWS Transform",
+    "IBM Bob"
+  ],
+  "useCases": [
+    {
+      "slug": "legacy-modernisation",
+      "fitScore": 87,
+      "bestFor": "Moving a VB6, Access, PowerBuilder or Delphi program to .NET or the web.",
+      "limitations": "The company's own FAQ expects some manual finishing, which adds engineering cost.",
+      "implementationNote": "Run the offline scanner first and list the outside controls, as these cause most manual work."
+    }
+  ],
+  "evidence": "Vendor sources only: named customers JETNET, with about 250,000 lines of VB6, CFM Materials and Hunter Industries describe finished or current moves on video.",
+  "sources": [
+    "https://www.gapvelocity.ai/",
+    "https://www.gapvelocity.ai/resources/faqs/"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "moderne",
+  "name": "Moderne",
+  "vendor": "Moderne",
+  "websiteUrl": "https://www.moderne.ai",
+  "slice": "coding",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Applies the same tested code change across hundreds or thousands of repositories at once.",
+  "longDescription": "Moderne is built by the company behind OpenRewrite, an open-source refactoring tool. It stores each repository as a detailed model of the code, including types and formatting, and runs recipes over it. A recipe makes the same change every time, such as a Java or Spring Boot upgrade or replacing an unsafe library, and raises pull requests for review. Coding agents can search the same model and run or write recipes instead of editing each file. Platform teams at large companies use it to keep a whole estate current. Java has the deepest support, with C#, Python, Kotlin and JavaScript also covered.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "Its recipes are exact programs working on a typed model of the code, so one change is identical and checkable across thousands of repositories. An assistant edits each repository afresh, at higher cost and with varying results.",
+    "assistantInstead": "For one to twenty repositories, use the free OpenRewrite tool together with Claude Code or Codex."
+  },
+  "bestFor": "Companies with hundreds of repositories, mostly Java, facing repeated upgrades and security fixes.",
+  "notFor": "Small teams, or one-off redesigns where every application needs a different decision.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "banking-and-payments",
+    "insurance-operations",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "The company lists about 250,000 US dollars as typical for up to 1,000 developers and 2 million for larger groups; OpenRewrite itself is free. Checked 20 December 2026.",
+  "integrations": [
+    "GitHub Copilot"
+  ],
+  "alternatives": [
+    "Sourcegraph",
+    "AWS Transform"
+  ],
+  "useCases": [
+    {
+      "slug": "legacy-modernisation",
+      "fitScore": 88,
+      "bestFor": "Framework and language upgrades repeated over a large Java estate.",
+      "limitations": "It changes code patterns; it does not redesign a system or recover lost business rules.",
+      "implementationNote": "Try OpenRewrite free on two services, then count how many others need the same change."
+    },
+    {
+      "slug": "software-engineering-agents",
+      "fitScore": 80,
+      "bestFor": "Giving coding agents exact search and bulk edit tools over the whole estate.",
+      "limitations": "Someone has to learn to write and test recipes for in-house patterns.",
+      "implementationNote": "Let an agent draft a recipe and test it on five repositories before running it widely."
+    }
+  ],
+  "evidence": "Duolingo's engineers wrote that OpenRewrite recipes plus AI agents cut weeks from their Java upgrades, while noting one recipe caused a build conflict.",
+  "sources": [
+    "https://www.moderne.ai/",
+    "https://www.moderne.ai/pricing",
+    "https://blog.duolingo.com/automating-jvm-golden-path/"
+  ],
+  "checkedAt": "2026-12-20"
+}

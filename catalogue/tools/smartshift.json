@@ -1,0 +1,65 @@
+{
+  "slug": "smartshift",
+  "name": "smartShift",
+  "vendor": "smartShift Technologies",
+  "websiteUrl": "https://smartshift.com",
+  "slice": "coding",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Automatically corrects custom SAP code for S/4HANA moves, at a fixed price and timetable.",
+  "longDescription": "smartShift deals with the custom ABAP programs that companies add to SAP over many years. Its engine analyses the whole system, shows what is unused, and rewrites code that would fail on HANA or S/4HANA or that breaks security rules. It can keep the old and new systems' code matched during a long project, so work need not freeze. A newer set of agents helps move custom code towards SAP's clean core approach. It is bought as a project with agreed price and dates, often beside a consultancy, and the customer's SAP team tests the result.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It applies thousands of SAP-specific rewrite rules across millions of lines inside the real system landscape and commits to a fixed result. An assistant can correct one ABAP program but cannot see or govern the whole system.",
+    "assistantInstead": "For a few custom reports, an ABAP developer using SAP's own check tools and Claude or ChatGPT can fix them."
+  },
+  "bestFor": "Companies with a heavily customised SAP system planning an S/4HANA move or a major upgrade.",
+  "notFor": "Firms that do not run SAP, or that have very little custom code to carry across.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "automotive-and-mobility",
+    "energy-and-utilities",
+    "pharmaceutical-and-life-sciences"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Fixed-price projects by quote; an initial analysis of your custom code is offered free. Checked 20 December 2026.",
+  "integrations": [
+    "SAP ECC",
+    "SAP S/4HANA"
+  ],
+  "alternatives": [
+    "IBM Bob",
+    "AWS Transform"
+  ],
+  "useCases": [
+    {
+      "slug": "legacy-modernisation",
+      "fitScore": 89,
+      "bestFor": "Custom ABAP code that must work on S/4HANA by a set date.",
+      "limitations": "It covers SAP custom code only, not process redesign, data migration or business testing.",
+      "implementationNote": "Take the free analysis, then retire unused programs before paying to convert them."
+    }
+  ],
+  "evidence": "NTT DATA reports that Deutsche Bahn adapted 15.3 million lines of ABAP with it, averaging four weeks per system; an SAP news article covers BMW's use across 69 system landscapes.",
+  "sources": [
+    "https://smartshift.com/",
+    "https://smartshift.com/how-it-works/",
+    "https://www.nttdata.com/en-us/insights/case-studies/deutsche-bahn-automates-sap-ecc-code-migration-to-s4hana",
+    "https://news.sap.com/africa/2023/07/bmw-boosts-modernisation-productivity-with-automation/"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,8 @@
+{
+  "slug": "qodo",
+  "name": "Qodo",
+  "websiteUrl": "https://www.qodo.ai",
+  "slice": "coding",
+  "reason": "A sound pull request reviewer with cross-repository checks, but its editor plug-in was retired in October 2026 and the remaining product closely matches CodeRabbit and Greptile. The accuracy benchmark it relies on is its own, and no separate reason to choose it was found.",
+  "checkedAt": "2026-12-20"
+}

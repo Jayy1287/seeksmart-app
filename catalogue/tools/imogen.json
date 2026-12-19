@@ -1,0 +1,65 @@
+{
+  "slug": "imogen",
+  "name": "Imogen",
+  "vendor": "Mechanical Orchard",
+  "websiteUrl": "https://www.mechanical-orchard.com/platform",
+  "slice": "coding",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Rewrites mainframe programs in modern code and checks each piece against recorded production data.",
+  "longDescription": "Imogen is a platform for moving mainframe work to modern languages without one risky switchover. It maps programs written in COBOL, PL/1, Assembler, Easytrieve and related systems, then records the data that really flows between them. Those recordings become the test: new code is generated slice by slice and must give the same output as the old program. Old and new parts run side by side while the business moves across in stages. Banks, insurers, manufacturers and consultancies use it for batch jobs, claims and warranty systems. Engineers and business owners still approve each slice before it goes live.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "real-world-input"
+    ],
+    "why": "It captures real production inputs and outputs and proves each rewritten slice matches them while both systems run together. An assistant can translate COBOL but cannot show that the result behaves the same on live data.",
+    "assistantInstead": "If you only need an old program explained or a small utility rewritten, Claude Code or Codex can do it and you can compare the output by hand."
+  },
+  "bestFor": "Large organisations with a critical mainframe workload where a wrong figure in the new system would be costly.",
+  "notFor": "Small companies, systems that are not on a mainframe, or teams that cannot supply production data for comparison.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "insurance-operations",
+    "banking-and-payments",
+    "manufacturing-and-logistics",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are published; the company offers a free proof of concept on your own code. Checked 20 December 2026.",
+  "integrations": [
+    "AWS Transform",
+    "Google Mainframe Assessment Tool"
+  ],
+  "alternatives": [
+    "AWS Transform",
+    "IBM Bob",
+    "Swimm"
+  ],
+  "useCases": [
+    {
+      "slug": "legacy-modernisation",
+      "fitScore": 91,
+      "bestFor": "Rewriting critical mainframe jobs where matching output has to be shown, not assumed.",
+      "limitations": "It reproduces what the old system does, including odd behaviour, so redesign comes afterwards.",
+      "implementationNote": "Choose one batch job with clean input and output files for the free trial conversion."
+    }
+  ],
+  "evidence": "Thoughtworks describes a manufacturer's warranty system, first planned for 18 months, moved in about five using partner tools; insurer SulAmérica spoke about its project at Google Cloud Next 2026.",
+  "sources": [
+    "https://www.mechanical-orchard.com/",
+    "https://www.mechanical-orchard.com/platform",
+    "https://www.thoughtworks.com/clients/mainframe-modernization-ai/leading-manufacturing-company"
+  ],
+  "checkedAt": "2026-12-20"
+}

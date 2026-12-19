@@ -1,0 +1,73 @@
+{
+  "slug": "sourcegraph",
+  "name": "Sourcegraph",
+  "vendor": "Sourcegraph",
+  "websiteUrl": "https://sourcegraph.com",
+  "slice": "coding",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Searches all of a company's code across hosts and rolls one change out to every repository it affects.",
+  "longDescription": "Sourcegraph indexes code from GitHub, GitLab, Bitbucket, Perforce and other hosts in one place. Engineers search it exactly or ask questions in plain language through Deep Search. Batch Changes then applies an upgrade or fix to many repositories and follows every pull request until it is merged; a newer agent version plans the work from a description. Coding agents can query the same index through MCP. Large engineering companies use it to find every use of a risky library, retire an old interface or learn an unfamiliar system. It also includes the Cody assistant, which is no longer sold alone.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It keeps a live index of every repository on every code host, under the right permissions, and tracks one change through to merge in all of them. Claude Code and Codex see only the repositories you open for them.",
+    "assistantInstead": "With a few dozen repositories on one host, clone them and let Claude Code or Codex search and edit them directly."
+  },
+  "bestFor": "Engineering groups with hundreds or thousands of repositories, especially spread over more than one code host.",
+  "notFor": "Small teams, or anyone put off by a minimum annual contract of 16,000 US dollars.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams",
+    "finance-and-accounting"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Enterprise only, from 16,000 US dollars a year as a minimum contract, with credits for AI features included. Checked 20 December 2026.",
+  "integrations": [
+    "GitHub",
+    "GitLab",
+    "Bitbucket",
+    "Perforce"
+  ],
+  "alternatives": [
+    "Moderne",
+    "CAST Imaging"
+  ],
+  "useCases": [
+    {
+      "slug": "software-engineering-agents",
+      "fitScore": 84,
+      "bestFor": "Planning and tracking one change across a very large set of repositories.",
+      "limitations": "The agent version is new; results depend on tests in each repository.",
+      "implementationNote": "Pick an overdue library upgrade, limit it to ten repositories and review every change."
+    },
+    {
+      "slug": "legacy-modernisation",
+      "fitScore": 79,
+      "bestFor": "Finding every use of an old interface before and during its removal.",
+      "limitations": "It finds and changes code but does not recover business rules from mainframe programs.",
+      "implementationNote": "Save a search for the old pattern and watch the count fall each week."
+    }
+  ],
+  "evidence": "Vendor sources only: published customer cases include MathWorks, Booking.com and Coinbase, and Workiva reports 80% less time on large-scale code changes.",
+  "sources": [
+    "https://sourcegraph.com/pricing",
+    "https://sourcegraph.com/agentic-batch-changes",
+    "https://sourcegraph.com/case-studies",
+    "https://sourcegraph.com/docs/batch-changes"
+  ],
+  "checkedAt": "2026-12-20"
+}

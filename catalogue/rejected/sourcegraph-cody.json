@@ -1,0 +1,8 @@
+{
+  "slug": "sourcegraph-cody",
+  "name": "Sourcegraph Cody",
+  "websiteUrl": "https://sourcegraph.com",
+  "slice": "coding",
+  "reason": "Renamed to sourcegraph: the Cody Free, Pro and Enterprise Starter plans ended in July 2025 and the assistant is only supplied inside Sourcegraph Enterprise, which is listed under its own name.",
+  "checkedAt": "2026-12-20"
+}

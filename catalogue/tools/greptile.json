@@ -1,0 +1,71 @@
+{
+  "slug": "greptile",
+  "name": "Greptile",
+  "vendor": "Greptile",
+  "websiteUrl": "https://www.greptile.com",
+  "slice": "coding",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Pull request reviewer that maps the whole codebase and can run inside your own closed network.",
+  "longDescription": "Greptile builds a graph of a repository so that a review considers the callers and related files a change touches, not only the edited lines. It comments on each pull request, learns from past feedback and can draw on linked repositories, Jira, Linear and Notion. A beta feature called TREX runs the changed software to check behaviour. Enterprise customers can install it with Docker Compose or Kubernetes, including in air-gapped networks, and supply their own model provider. It suits engineering groups in defence, health and finance whose code cannot be sent to an outside service.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It keeps a standing map of the codebase for every review and can be installed fully inside an air-gapped network with your own models, which the hosted review features of Claude and Codex do not offer.",
+    "assistantInstead": "If your code can go to a cloud service and you open few pull requests, ask Claude Code or Codex to review the branch before you merge."
+  },
+  "bestFor": "Teams with large or linked repositories, and regulated organisations that must review code without it leaving their network.",
+  "notFor": "Teams on Azure DevOps, which is not on its list of supported hosts, or groups wanting merge queues as well as review.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "technology-and-cybersecurity",
+    "finance-and-accounting"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free for one developer with 50 credits a month. Pro has no seat fee and costs 1 US dollar per credit; a base review uses 1 credit and the deepest uses 10. Self-hosting needs a quote. Checked 20 December 2026.",
+  "integrations": [
+    "GitHub",
+    "GitLab",
+    "Bitbucket",
+    "Gitea",
+    "Perforce",
+    "Jira",
+    "Linear",
+    "Notion"
+  ],
+  "alternatives": [
+    "CodeRabbit",
+    "Qodo",
+    "Graphite"
+  ],
+  "useCases": [
+    {
+      "slug": "code-review",
+      "fitScore": 87,
+      "bestFor": "Catching breakage in code that the pull request did not touch, and review behind a firewall.",
+      "limitations": "Deeper reviews cost several credits each, and the published accuracy figures come from the company.",
+      "implementationNote": "Compare it with your present reviewer on thirty past pull requests where you know which bugs escaped."
+    }
+  ],
+  "evidence": "It was one of four products in AIMultiple's 309-pull-request comparison; its documentation sets out air-gapped, Kubernetes and Perforce installs in detail.",
+  "sources": [
+    "https://www.greptile.com/pricing",
+    "https://www.greptile.com/docs/introduction",
+    "https://aimultiple.com/ai-code-review-tools"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,8 @@
+{
+  "slug": "warp",
+  "name": "Warp",
+  "websiteUrl": "https://www.warp.dev",
+  "slice": "coding",
+  "reason": "A modern terminal with its own coding agent and a service for running groups of agents. It uses the same models at metered rates, and Claude Code and Codex already run in any terminal and in the cloud, so it is a nicer setting and not a distinct ability.",
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "codescene",
+  "name": "CodeScene",
+  "vendor": "CodeScene",
+  "websiteUrl": "https://codescene.com",
+  "slice": "coding",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Scores code health and reads version history to show which files cause the most bugs and delay.",
+  "longDescription": "CodeScene measures how easy each file is to maintain and combines that with version history, so a team can see which tangled files are also changed most often. It shows hotspots, knowledge held by one person, test coverage gaps and trends over time. Checks run on pull requests and in the editor to stop health falling, and an MCP server lets coding agents read the score and correct their own work. Engineering managers use it to argue for repair work, and developers use it to decide where to start. It comes as a cloud service and an installed version.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "Its health score gives the same answer each time, was tested against defect and delivery records, and is tied to years of commit history. An assistant gives a different opinion on each run and no trend.",
+    "assistantInstead": "For one messy file, paste it into Claude or ChatGPT and ask for a refactoring plan."
+  },
+  "bestFor": "Teams with an ageing codebase who need evidence for where repair work will pay off, or who want to keep AI-written code in check.",
+  "notFor": "New or very small projects with little commit history, or teams wanting a tool that mainly hunts for security flaws.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Standard is 18 euros and Pro 27 euros per active author per month on yearly billing, with a free trial. Free for open-source projects. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "CAST Imaging",
+    "Qodo"
+  ],
+  "useCases": [
+    {
+      "slug": "code-review",
+      "fitScore": 82,
+      "bestFor": "Blocking pull requests that make already fragile code worse.",
+      "limitations": "It judges maintainability, not whether the feature is correct, so pair it with a bug-finding reviewer.",
+      "implementationNote": "Set a rule for new code first, then raise the bar on a short list of hotspots."
+    },
+    {
+      "slug": "legacy-modernisation",
+      "fitScore": 78,
+      "bestFor": "Choosing which parts of an old system to repair, rewrite or leave alone.",
+      "limitations": "It finds and ranks trouble spots but does not convert code to another language.",
+      "implementationNote": "Connect the full version history, then review the top ten hotspots with the people who know them."
+    }
+  ],
+  "evidence": "A published study of 39 private codebases using the tool found low-scoring code had 15 times more defects; the authors include the company's founder.",
+  "sources": [
+    "https://codescene.com/pricing",
+    "https://codescene.com/product/behavioral-code-analysis",
+    "https://arxiv.org/abs/2203.04374"
+  ],
+  "checkedAt": "2026-12-20"
+}

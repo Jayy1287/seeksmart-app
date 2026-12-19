@@ -1,0 +1,82 @@
+{
+  "slug": "embedder",
+  "name": "Embedder",
+  "vendor": "Embedder",
+  "websiteUrl": "https://embedder.com",
+  "slice": "coding",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Writes microcontroller firmware from datasheets and schematics, then flashes and tests it on the real board.",
+  "longDescription": "Embedder is an AI workspace for embedded software teams. It reads the board schematic and checks pins, addresses and known chip faults against a library of datasheets and reference manuals, then writes drivers or moves firmware to a new chip. It controls the debug probe, serial console, logic analyser and power profiler, so each change is flashed to the board and checked against what the hardware does. Values in the code cite the manual section they came from, and findings come with the trace or register dump. It works alongside existing editors and from the command line. Electronics, automotive and device makers are the main users.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "real-world-input"
+    ],
+    "why": "It drives probes and analysers connected to your board and checks every register value against a curated chip library, so code is tested on real silicon. General assistants often invent registers and cannot see the hardware respond.",
+    "assistantInstead": "For Arduino hobby projects or common chips with plenty of sample code, Claude or ChatGPT plus your own testing is usually enough."
+  },
+  "bestFor": "Firmware engineers bringing up custom boards, porting to another microcontroller or chasing faults that only appear on hardware.",
+  "notFor": "Web and app developers, or safety-critical teams expecting certified code without their own review and test records.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "automotive-and-mobility",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free for one developer with limited chips and no commercial use. Startup and Enterprise prices need a quote. Checked 20 December 2026.",
+  "integrations": [
+    "Cursor",
+    "Windsurf",
+    "Altium",
+    "KiCad"
+  ],
+  "alternatives": [
+    "Code Metal",
+    "Eigen Engineering Agent"
+  ],
+  "useCases": [
+    {
+      "slug": "code-generation",
+      "fitScore": 88,
+      "bestFor": "Drivers, board bring-up and peripheral code that must match an exact chip and schematic.",
+      "limitations": "Chip coverage varies, and the free plan excludes commercial work.",
+      "implementationNote": "Check your chip is in its library, then try one peripheral on a board you already understand."
+    },
+    {
+      "slug": "software-engineering-agents",
+      "fitScore": 79,
+      "bestFor": "Leaving an agent to build, flash, read the trace and retry on a bench board.",
+      "limitations": "A small company founded in 2025; keep your own copies of tests and scripts.",
+      "implementationNote": "Use a spare board and a current-limited supply while the agent is learning your setup."
+    },
+    {
+      "slug": "legacy-modernisation",
+      "fitScore": 72,
+      "bestFor": "Moving working firmware from a discontinued chip to a new one.",
+      "limitations": "Only for embedded code, and timing behaviour still needs measuring by an engineer.",
+      "implementationNote": "Record the old board's signals first so there is something to compare against."
+    }
+  ],
+  "evidence": "The trade title Microwaves & RF described its hardware catalogue and on-target testing in April 2026; Y Combinator's profile lists a SEGGER partnership and a show award.",
+  "sources": [
+    "https://embedder.com/",
+    "https://embedder.com/pricing",
+    "https://www.ycombinator.com/companies/embedder",
+    "https://www.mwrf.com/technologies/eda/product/55372657/microwaves-rf-embedder-ai-firmware-platform-performs-code-generation-and-verification"
+  ],
+  "checkedAt": "2026-12-20"
+}

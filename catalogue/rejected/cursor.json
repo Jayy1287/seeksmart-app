@@ -1,0 +1,8 @@
+{
+  "slug": "cursor",
+  "name": "Cursor",
+  "websiteUrl": "https://cursor.com",
+  "slice": "coding",
+  "reason": "Renamed Grok Build around 1 December 2026, and its pricing and documentation now redirect to grok.com. Grok Build is a multi-model coding agent and editor that overlaps almost wholly with Claude Code and Codex; as-you-type completion is covered here by GitHub Copilot.",
+  "checkedAt": "2026-12-20"
+}
