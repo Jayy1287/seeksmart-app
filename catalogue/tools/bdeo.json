@@ -1,0 +1,75 @@
+{
+  "slug": "bdeo",
+  "name": "Bdeo",
+  "vendor": "Bdeo",
+  "websiteUrl": "https://bdeo.io/",
+  "slice": "insurance",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Assesses car and home damage from phone photos and compares them with the customer's account of events.",
+  "longDescription": "Bdeo is a Spanish platform that lets a policyholder record car or home damage from a link sent to their phone. It names the damaged part, the type and severity, and estimates the repair cost. For home claims it can recognise the likely cause of water damage, which decides whether the policy pays. A newer set of agents gathers missing documents and highlights where the customer's story does not match the pictures. Insurers also use it to inspect cars and homes before cover begins. Bdeo reports more than 70 insurers and fleets across 30 countries. Data is hosted in the EU by default. A claims handler or loss adjuster should review every refusal and any mismatch flagged by the system.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "real-world-input"
+    ],
+    "why": "It combines damage models trained on real motor and home claims with part-by-part costs, image checks and a full audit log in the claims system. An assistant can discuss photos but cannot run or record a claim.",
+    "assistantInstead": "If you are claiming on your own policy, an assistant can help you list the damage and draft a clear description."
+  },
+  "bestFor": "Insurers in Spain, Latin America and wider Europe that handle both motor and home claims.",
+  "notFor": "Commercial property losses, brokers without claims authority, and buyers who need public prices.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "insurance-operations",
+    "automotive-and-mobility"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The website is mainly in Spanish; most named activity is in Europe and Latin America."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed through a demo; the site shows no prices. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Tractable",
+    "Inspektlabs",
+    "Ravin AI"
+  ],
+  "useCases": [
+    {
+      "slug": "claims-processing",
+      "fitScore": 83,
+      "bestFor": "Settling small motor claims and simple home claims without a visit.",
+      "limitations": "Large or hidden damage still needs an adjuster, and published results are the vendor's own.",
+      "implementationNote": "Pick one claim type, such as glass or minor dents, and set a value above which a person always decides."
+    },
+    {
+      "slug": "underwriting",
+      "fitScore": 73,
+      "bestFor": "Checking the condition of a car or home before a policy starts.",
+      "limitations": "It verifies condition and does not calculate the premium.",
+      "implementationNote": "Use it where applicants claim no existing damage, and tell them how the images will be used."
+    },
+    {
+      "slug": "fraud-detection",
+      "fitScore": 65,
+      "bestFor": "Finding differences between a claimant's account and the photos.",
+      "limitations": "It covers evidence within a claim, not organised fraud across many claims.",
+      "implementationNote": "Have a trained handler call the customer before any mismatch is treated as suspicious."
+    }
+  ],
+  "evidence": "Spanish trade outlet El Referente interviewed the founders and reported about 50 insurers in more than 25 countries in 2023, with Telefónica Seguros and Hollard linked to its funding round.",
+  "sources": [
+    "https://bdeo.io/en/",
+    "https://elreferente.es/entrevistas/bdeo/",
+    "https://elreferente.es/inversiones/la-insurtech-bdeo-cierra-una-ronda-de-75-millones-de-euros-para-impulsar-su-expansion-internacional/"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "evolutioniq",
+  "name": "EvolutionIQ",
+  "vendor": "CCC Intelligent Solutions",
+  "websiteUrl": "https://www.evolutioniq.com/",
+  "slice": "insurance",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Tells injury and disability claims teams which open cases need attention now, and why.",
+  "longDescription": "EvolutionIQ supports claims that last months or years, such as disability, workers' compensation and motor injury. It rereads the whole set of open claims, looks for changes in medical notes and activity, and alerts an examiner when a case is ready for a return-to-work plan, a specialist or a settlement discussion. Its Medhub product condenses long medical files into usable findings. Examiners keep control of every decision. The company has been part of CCC Intelligent Solutions since January 2025. Users quoted on its site include Principal, Reliance Matrix and Sedgwick, and The Standard uses it across its disability products. Claims staff and medical reviewers must check any recommendation that affects a person's benefits.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It watches thousands of open claims all the time and learns from how past injury and disability cases ended. An assistant can summarise one medical file when asked but will not notice that another claim changed overnight.",
+    "assistantInstead": "To understand one medical file or prepare questions for a doctor, use an assistant approved for health data."
+  },
+  "bestFor": "Disability, workers' compensation and motor injury insurers or administrators with large numbers of long-running claims.",
+  "notFor": "Property damage claims, small insurers with few long-term cases, or people seeking help with their own benefits.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Customers and partners seen this session are in the United States, with a reinsurance partner covering Canada."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; no public prices were found. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "ChartSwap Insights (DigitalOwl)",
+    "CLARA Analytics",
+    "Gradient AI"
+  ],
+  "useCases": [
+    {
+      "slug": "claims-processing",
+      "fitScore": 85,
+      "bestFor": "Choosing which injury or disability case an examiner should act on today.",
+      "limitations": "Narrow to long-running injury claims, and a wrong prompt could press someone to return to work too early.",
+      "implementationNote": "Measure recovery and complaint rates alongside claim length so that savings do not come from unfair treatment."
+    }
+  ],
+  "evidence": "The Standard, an Oregon insurer, announced it extended EvolutionIQ to all its disability products after a 2024 trial, while stating that its own experts make every claim decision.",
+  "sources": [
+    "https://www.evolutioniq.com/",
+    "https://www.evolutioniq.com/solutions/disability",
+    "https://www.evolutioniq.com/about",
+    "https://www.standard.com/get-to-know-standard/newsroom/press-releases/standard-expands-partnership-evolutioniq-improve-disability-claims-experience"
+  ],
+  "checkedAt": "2026-12-20"
+}

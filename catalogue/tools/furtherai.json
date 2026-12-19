@@ -1,0 +1,75 @@
+{
+  "slug": "furtherai",
+  "name": "FurtherAI",
+  "vendor": "FurtherAI",
+  "websiteUrl": "https://www.furtherai.com/",
+  "slice": "insurance",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Handles insurance paperwork for brokers and managing agents: policy checks, quote comparison and submissions.",
+  "longDescription": "FurtherAI takes on the document work that fills a commercial insurance office. It compares a new policy with the old one or with the quote and jumps to changed wording. It sets competing quotes side by side, builds a client proposal, cleans property schedules, summarises claims histories and checks submissions against underwriting guidelines. Claims teams use it to take in first reports. It is sold to brokers, managing general agents, insurers and reinsurers, mainly for US business. Leavitt Group, Euclid Program Managers and Upland Capital Group are named customers. A licensed broker or underwriter must read changed clauses and confirm limits, because one missed exclusion can leave a client without cover.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It runs insurance-specific checks across every policy and submission, links results to the source and feeds them into daily workflows. An assistant can compare two policies but needs setting up and checking each time.",
+    "assistantInstead": "To compare two policies now and then, upload both to an approved assistant and ask for a table of changed limits and exclusions."
+  },
+  "bestFor": "Commercial brokers, wholesalers and managing general agents checking hundreds of policies and quotes each month.",
+  "notFor": "Small personal lines agencies, buyers who need public prices, or firms wanting automatic rating models.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "US-focused, with a named claims customer in Canada."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; no public prices were found. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Sixfold",
+    "Cytora",
+    "Patra",
+    "Roots"
+  ],
+  "useCases": [
+    {
+      "slug": "underwriting",
+      "fitScore": 80,
+      "bestFor": "Getting messy submissions, schedules and claims histories ready for review.",
+      "limitations": "It prepares and checks the file more than it judges or prices the risk.",
+      "implementationNote": "Start with policy checking, where errors can be counted, before letting it handle new submissions."
+    },
+    {
+      "slug": "document-extraction",
+      "fitScore": 75,
+      "bestFor": "Reading property schedules, claims histories and policy wordings.",
+      "limitations": "Built for insurance documents, with setup led by the vendor.",
+      "implementationNote": "Keep 50 difficult files aside as a test set and repeat it after each change."
+    },
+    {
+      "slug": "claims-processing",
+      "fitScore": 66,
+      "bestFor": "Taking in and sorting first reports of loss.",
+      "limitations": "Intake and paperwork only; it does not assess physical damage or fraud.",
+      "implementationNote": "Keep a direct route to a person for injured or distressed callers."
+    }
+  ],
+  "evidence": "Vendor sources only: named executives at Leavitt Group and Euclid Program Managers endorse it, but the 95% accuracy figure is the company's own and no independent test was found.",
+  "sources": [
+    "https://www.furtherai.com/",
+    "https://www.furtherai.com/customers",
+    "https://www.furtherai.com/segment/brokers",
+    "https://www.ycombinator.com/companies/furtherai"
+  ],
+  "checkedAt": "2026-12-20"
+}

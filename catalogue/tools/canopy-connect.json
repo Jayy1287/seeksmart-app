@@ -1,0 +1,76 @@
+{
+  "slug": "canopy-connect",
+  "name": "Canopy Connect",
+  "vendor": "Canopy Connect",
+  "websiteUrl": "https://www.usecanopy.com/",
+  "slice": "insurance",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Lets a US insurance agent pull a client's current policies straight from the insurer, with the client's consent.",
+  "longDescription": "Canopy Connect removes the long form at the start of an insurance quote. An agent sends a link, the client signs in to their present insurer, and the agent receives limits, deductibles, premiums, drivers, vehicles, claims history and policy documents. Clients who prefer not to sign in can upload a declarations page, which its DecSight reader turns into structured data, or send it by email. The result goes to a quoting tool, agency system or CRM, and a Chrome extension pastes it into insurer forms. The company says it reaches 400 US insurers. A licensed agent must check the cover and give the advice. Clients should know they are sharing account access and may choose the upload route.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It retrieves verified policy data from hundreds of insurer accounts with the customer's permission and places it in agency systems. An assistant can read an uploaded policy but cannot log in to an insurer to fetch one.",
+    "assistantInstead": "If clients already send you their policy PDFs and you quote only a few a week, an approved assistant can pull out the limits."
+  },
+  "bestFor": "Independent US insurance agencies quoting personal and small commercial policies that lose time collecting details.",
+  "notFor": "Agencies outside the United States, complex specialty risks, or clients who refuse to share insurer logins.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "The insurer connections are for the US market."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 120,
+  "pricingNote": "$120 a month billed monthly, or $100 a month billed yearly, with 30 quote points and 3 users; larger plans $300 and $600 monthly. 14-day trial. Checked 2026-12-20.",
+  "integrations": [
+    "Applied Epic",
+    "EZLynx",
+    "PL Rating",
+    "HawkSoft",
+    "AgencyZoom",
+    "Zapier",
+    "HubSpot"
+  ],
+  "alternatives": [
+    "EZLynx",
+    "Fenris",
+    "Trellis"
+  ],
+  "useCases": [
+    {
+      "slug": "underwriting",
+      "fitScore": 70,
+      "bestFor": "Giving a small agency complete and verified facts before it requests quotes.",
+      "limitations": "It gathers data for a quote and does not assess or price the risk.",
+      "implementationNote": "Offer the login link and the upload option side by side and track which one clients finish."
+    },
+    {
+      "slug": "document-extraction",
+      "fitScore": 73,
+      "bestFor": "Turning US policy declarations pages into structured fields.",
+      "limitations": "Limited to insurance documents; commercial policies need the middle plan or above.",
+      "implementationNote": "Compare extracted limits with the original page before quoting."
+    }
+  ],
+  "evidence": "The company cites SOC 2 Type 2 certification and 30,000 agents. G2 search listings show about 4.9 out of 5 from some 15 reviews, with login trouble a common complaint; the G2 page could not be opened.",
+  "sources": [
+    "https://www.usecanopy.com/agencies",
+    "https://www.usecanopy.com/agencies/agency-pricing",
+    "https://www.usecanopy.com/company/is-canopy-connect-safe",
+    "https://www.usecanopy.com/integrations"
+  ],
+  "checkedAt": "2026-12-20"
+}

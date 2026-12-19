@@ -1,0 +1,162 @@
+{
+  "slice": "insurance",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most where an insurer handles the same evidence thousands of times: photos of damaged cars and homes, broker files, hospital bills and long injury records. It can also score a single building or spot linked fraud across claims. It does not settle who is right, replace a licensed adviser or remove the duty to explain a refusal, and nearly every product is sold to insurers and agencies, not to policyholders.",
+  "useCases": [
+    {
+      "slug": "claims-processing",
+      "outcome": "Simple claims are checked and paid in days, while difficult or sensitive ones reach an experienced person sooner.",
+      "painPoints": [
+        "Customers wait for a visit before anyone decides whether a car or room can be repaired",
+        "Handlers retype details from photos, invoices and medical notes into several systems",
+        "Suspicious bills and missed recoveries are noticed only after the money has gone"
+      ],
+      "requiredInputs": [
+        "Clear photos or video, invoices and the claim form",
+        "Policy wording, limits and agreed repair or treatment prices",
+        "At least a few hundred settled claims to test against"
+      ],
+      "successMetrics": [
+        "Days from first report to decision",
+        "Difference between the first estimate and final bill",
+        "Share of automated decisions overturned on review or complaint"
+      ],
+      "implementationSteps": [
+        "Choose one simple claim type and set a money limit for automation",
+        "Run the tool beside your handlers on settled claims and record disagreements",
+        "Connect it to the claims system, with every refusal decided by a person",
+        "Review errors, complaints and fairness each month before widening its use"
+      ],
+      "effortLevel": "HIGH",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 months",
+      "asks": [
+        "Someone hit my customer's car, how can we tell from photos if it can be fixed?",
+        "We have hundreds of claims waiting and not enough people to go and look",
+        "How do I measure a storm-damaged roof without climbing up there?",
+        "This hospital bill looks too high, how do we check them all?",
+        "Customers keep ringing to ask where their claim has got to",
+        "I think some of these garages are charging for parts they never changed",
+        "We lose track of people who have been off work injured for months",
+        "Two people sent us the same photo of a broken windscreen",
+        "It takes us three weeks to pay for a small dent"
+      ]
+    },
+    {
+      "slug": "underwriting",
+      "outcome": "Underwriters spend their day judging suitable risks with complete facts, and clients get an answer or price sooner.",
+      "painPoints": [
+        "Broker emails arrive with dozens of files and missing facts",
+        "Good business is lost because a quote takes too long",
+        "Prices rest on old spreadsheets or a whole postcode, so careful customers pay for others"
+      ],
+      "requiredInputs": [
+        "Written rules on which risks you accept",
+        "Past submissions or policies with their outcomes",
+        "Approved pricing models and data you are legally allowed to use"
+      ],
+      "successMetrics": [
+        "Hours from submission to quote or refusal",
+        "Share of quotes that become policies",
+        "Loss ratio on accepted business compared with before"
+      ],
+      "implementationSteps": [
+        "Decide whether intake, risk data or pricing is the slowest step",
+        "Test one product line on past cases with known results",
+        "Have actuaries, legal and compliance staff check fairness and local rules",
+        "Go live with an underwriter approving each decision and recording overrides"
+      ],
+      "effortLevel": "HIGH",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 months",
+      "asks": [
+        "Brokers send me thirty attachments and I have to read them all before I can quote",
+        "How do I work out what to charge for an unusual business?",
+        "By the time we reply the client has gone somewhere else",
+        "I need a client's old policy details without making them fill in a long form",
+        "Is this house likely to burn down or lose its roof?",
+        "Can someone check the car before we insure it without sending an inspector?",
+        "Our prices live in a spreadsheet only one person understands",
+        "I have to compare last year's policy with the new one line by line",
+        "Which of these applications should I look at first?"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "settle-small-damage-claims-from-photos",
+      "name": "Settle small damage claims from photos",
+      "description": "Send customers a link to record minor car or home damage, get a first estimate, and let a handler approve repair or payment without a visit.",
+      "painPoint": "Low-value claims wait in the same queue as serious ones because someone has to inspect each item.",
+      "expectedBenefit": "Customers hear back sooner and assessors keep their time for hidden, structural or disputed damage.",
+      "startingPoint": "Test free inspections on 100 settled minor car claims and compare the results with the final repair bills.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-8 weeks",
+      "successMetrics": [
+        "Days from photo to decision",
+        "Gap between estimate and final bill",
+        "Share of cases needing a physical visit"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "insurance-operations",
+        "automotive-and-mobility",
+        "construction-and-engineering"
+      ],
+      "useCases": [
+        "claims-processing",
+        "fraud-detection"
+      ]
+    },
+    {
+      "slug": "collect-policy-details-without-long-forms",
+      "name": "Collect policy details without long forms",
+      "description": "Let insurance clients share their current policy through a secure link or upload, then pass checked details to your quoting system.",
+      "painPoint": "Small agencies chase clients for policy papers and retype limits, vehicles and drivers before they can quote.",
+      "expectedBenefit": "Fewer abandoned quotes and typing errors, with more time for advice about cover.",
+      "startingPoint": "Offer a link to your next 20 new clients, with upload as the choice for anyone who does not want to sign in.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Share of clients who finish sharing",
+        "Minutes of typing per quote",
+        "Corrections found before a policy is issued"
+      ],
+      "businessFunction": "sales",
+      "industries": [
+        "insurance-operations"
+      ],
+      "useCases": [
+        "underwriting",
+        "document-extraction"
+      ]
+    },
+    {
+      "slug": "clear-the-submission-inbox",
+      "name": "Clear the submission inbox",
+      "description": "Have broker files read, completed and ranked against your written appetite before an underwriter opens them.",
+      "painPoint": "Skilled underwriters read and retype long files for risks they were never going to accept.",
+      "expectedBenefit": "Faster answers to brokers and more attention on the risks worth pricing.",
+      "startingPoint": "Write down the acceptance rules for one product and replay 200 past submissions with known decisions.",
+      "effortLevel": "HIGH",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 months",
+      "successMetrics": [
+        "Hours from email to first response",
+        "Agreement with experienced underwriters",
+        "Share of quotes accepted"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "insurance-operations"
+      ],
+      "useCases": [
+        "underwriting",
+        "document-extraction"
+      ]
+    }
+  ],
+  "gaps": "No independent accuracy comparison of car damage tools or underwriting agents was found, and most savings figures are vendor claims. Only Canopy Connect and Hover publish useful prices; Inspektlabs has a free trial. Nothing strong was confirmed for policyholders fighting a refusal, for small brokers outside the United States, or from insurers' suppliers in Japan, China, Korea and Southeast Asia. Crop insurance, marine cargo, and roof imagery outside the United States were not covered in depth. CCC's own estimating product, Cytora, Federato, Earnix and Nearmap were seen but not fully vetted."
+}

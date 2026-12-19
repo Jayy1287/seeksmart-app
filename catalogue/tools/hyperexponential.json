@@ -1,0 +1,70 @@
+{
+  "slug": "hyperexponential",
+  "name": "hyperexponential (hx)",
+  "vendor": "Guidewire",
+  "websiteUrl": "https://www.hyperexponential.com/",
+  "slice": "insurance",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Pricing and underwriting workbench where specialty insurers run their own models on each broker submission.",
+  "longDescription": "hyperexponential, known as hx, replaces the spreadsheets that commercial and specialty insurers use to price unusual risks. Actuaries build and version pricing models in it, and underwriters use the same models when a submission arrives. Its agents read broker files in Excel, Word, PDF, email or image form, fill the pricing tool, rank cases by appetite and prepare renewals. Managers can see rate change and exposure across the portfolio. Aviva, Markel International, Aegis London and DUAL are published customers. Guidewire completed its purchase of the company in December 2026, so buyers should ask about future packaging and support for other core systems. Actuaries must approve models and underwriters must check extracted values before quoting.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "It runs the insurer's own governed pricing models on live submissions, with version control and an audit trail in every quote. An assistant can draft a formula but should not be the place where a specialty insurer prices risk.",
+    "assistantInstead": "For a one-off rating spreadsheet or a check on your formula, an assistant with file upload is enough."
+  },
+  "bestFor": "Commercial and specialty insurers, reinsurers and managing agents that have outgrown pricing in spreadsheets.",
+  "notFor": "Retail brokers, small agencies, and mass-market motor or home insurers focused on automated rate modelling.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; no public prices were found. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Akur8",
+    "Sixfold",
+    "Earnix",
+    "Federato"
+  ],
+  "useCases": [
+    {
+      "slug": "underwriting",
+      "fitScore": 88,
+      "bestFor": "Pricing complex commercial risks from submission to quote.",
+      "limitations": "It needs actuaries to build the models, and its new owner may change the product plan.",
+      "implementationNote": "Move one spreadsheet model first, with the underwriters who use it every day, then add document reading."
+    },
+    {
+      "slug": "document-extraction",
+      "fitScore": 64,
+      "bestFor": "Filling pricing tools from mixed broker files.",
+      "limitations": "Only worthwhile if you price in hx.",
+      "implementationNote": "Set required fields and have staff confirm values that strongly affect the premium."
+    }
+  ],
+  "evidence": "Aviva's commercial underwriting chief and pricing head are named in a case study: 11 pricing tools now read submissions, with the first live in five weeks. IT Brief confirmed the $1.7 billion Guidewire purchase.",
+  "sources": [
+    "https://www.hyperexponential.com/",
+    "https://www.hyperexponential.com/use-cases/submission-triage",
+    "https://www.hyperexponential.com/use-cases/pricing-and-rating",
+    "https://www.hyperexponential.com/customer-stories",
+    "https://www.hyperexponential.com/customer-stories/aviva-ai-ingestion",
+    "https://itbrief.com.au/story/guidewire-completes-usd-1-7-billion-hyperexponential-deal"
+  ],
+  "checkedAt": "2026-12-20"
+}

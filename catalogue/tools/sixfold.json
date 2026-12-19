@@ -1,0 +1,67 @@
+{
+  "slug": "sixfold",
+  "name": "Sixfold",
+  "vendor": "Sixfold AI",
+  "websiteUrl": "https://www.sixfold.ai/",
+  "slice": "insurance",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Reads insurance submissions, checks them against the insurer's own rules and advises the underwriter on each one.",
+  "longDescription": "Sixfold prepares cases for underwriters. It takes in the broker's email, loss history, property schedules or medical evidence, spots what is missing and compares the risk with the insurer's appetite and guidelines. It then scores the case, recommends a next step and links each fact to its source document. It covers commercial property and casualty business as well as life and health, where it summarises prescriptions, laboratory results and driving records. Its AI Underwriter, released in June 2026, also weighs the broker's record and the current portfolio. Named users include Zurich North America, Generali GC&C, AXIS, Guardian and Skyward Specialty. The underwriter must review the advice and own the decision, especially with health data.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model"
+    ],
+    "why": "It remembers the insurer's guidelines, past decisions and portfolio, and applies them the same way to every submission with a trail back to the source. An assistant starts cold each time and has no record for an audit.",
+    "assistantInstead": "If you handle a few submissions a week, an assistant in an approved business account can summarise each pack for you."
+  },
+  "bestFor": "Commercial, specialty, life and health insurers whose underwriters spend hours reading each submission.",
+  "notFor": "Retail brokers, and insurers of simple home or motor policies that already accept business by fixed rules.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; no public prices were found. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "FurtherAI",
+    "Cytora",
+    "Federato",
+    "hyperexponential"
+  ],
+  "useCases": [
+    {
+      "slug": "underwriting",
+      "fitScore": 89,
+      "bestFor": "Preparing and ranking complex submissions with reasons an underwriter can check.",
+      "limitations": "It depends on clear written guidelines and does not calculate the price.",
+      "implementationNote": "Load one line of business with its guidelines and compare its advice with 200 past decisions."
+    },
+    {
+      "slug": "document-extraction",
+      "fitScore": 66,
+      "bestFor": "Pulling facts from loss histories, property schedules and medical files.",
+      "limitations": "Aimed only at underwriting documents.",
+      "implementationNote": "Check every extracted total on a sample before passing data to a rating system."
+    }
+  ],
+  "evidence": "Executives at Zurich North America, Generali GC&C and Guardian are quoted by name, with Guardian citing 50% less review time. Insurance Edge listed the customers from Sixfold's release; no independent test was found.",
+  "sources": [
+    "https://www.sixfold.ai/",
+    "https://www.sixfold.ai/customers",
+    "https://insurance-edge.net/2026/06/15/sixfold-launches-ai-underwriter/"
+  ],
+  "checkedAt": "2026-12-20"
+}

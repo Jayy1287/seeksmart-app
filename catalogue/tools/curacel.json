@@ -1,0 +1,81 @@
+{
+  "slug": "curacel",
+  "name": "Curacel",
+  "vendor": "Curacel",
+  "websiteUrl": "https://www.curacel.co/",
+  "slice": "insurance",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Checks health and motor claims for African insurers, flags suspect bills and runs remote car inspections.",
+  "longDescription": "Curacel is built for insurers and health maintenance organisations in Africa and other emerging markets. Hospitals send their claims through it, and it checks each bill against agreed tariffs and rules, flags odd items and passes clean claims on for payment. It can also handle approval requests before treatment. For motor business, a customer opens a web link and films the car for about a minute, and the system reports damage for a new policy or a claim. Published case studies cover AXA Mansard and Cornerstone in Nigeria and DEFMIS, a scheme for retired defence staff in Kenya. Medical and claims staff must review any rejected bill, since a wrong refusal can delay a patient's care.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model"
+    ],
+    "why": "It sits between hospitals and the insurer, checks bills against local tariffs at volume, and connects to Nigerian motor insurance validity checks. An assistant has none of those links or payment controls.",
+    "assistantInstead": "For a few dozen claims a month, a spreadsheet of agreed prices and an assistant to compare invoices may be enough."
+  },
+  "bestFor": "Health and motor insurers in Nigeria, Kenya and similar markets that still check claims by hand.",
+  "notFor": "Insurers in the US or Europe that need local billing codes, or individuals who want to buy cover.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "insurance-operations",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "sub-saharan-africa",
+      "middle-east-north-africa"
+    ],
+    "note": "Built around African insurers and providers; the site also has an Arabic version for Egypt."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Pay-as-you-go by usage with no upfront cost, according to its product pages; the rate needs a quote. Checked 2026-12-20.",
+  "integrations": [
+    "API"
+  ],
+  "alternatives": [
+    "Smart Applications",
+    "Inspektlabs",
+    "Shift Technology"
+  ],
+  "useCases": [
+    {
+      "slug": "claims-processing",
+      "fitScore": 84,
+      "bestFor": "Vetting hospital bills and motor claims for African insurers.",
+      "limitations": "Accuracy and savings figures are the vendor's own, and results depend on clean tariff lists.",
+      "implementationNote": "Load your agreed hospital prices first, then run it beside manual checks for one month."
+    },
+    {
+      "slug": "fraud-detection",
+      "fitScore": 74,
+      "bestFor": "Finding inflated or repeated items in health claims.",
+      "limitations": "It does not cover payment card or identity fraud.",
+      "implementationNote": "Share the reason for each flag with the hospital so genuine errors can be fixed quickly."
+    },
+    {
+      "slug": "africa-business-operations",
+      "fitScore": 72,
+      "bestFor": "Digitising insurer and hospital claims work in African markets.",
+      "limitations": "Useful only to insurers, health schemes and their partners.",
+      "implementationNote": "Agree an offline fallback with smaller clinics that have poor internet access."
+    }
+  ],
+  "evidence": "In a company announcement carried by Nairametrics, Cornerstone Insurance's deputy technology chief says the car inspection workflow is live. Google also profiled Curacel as an accelerator graduate.",
+  "sources": [
+    "https://www.curacel.co/",
+    "https://www.curacel.co/product-health-claims-detection",
+    "https://www.curacel.co/product-auto",
+    "https://www.curacel.co/case-studies",
+    "https://nairametrics.com/2025/10/20/curacel-partners-with-cornerstone-insurance-plc-to-drive-ai-adoption-for-motor-insurance/",
+    "https://startup.google.com/alumni/stories/curacel/"
+  ],
+  "checkedAt": "2026-12-20"
+}

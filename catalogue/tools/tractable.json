@@ -1,0 +1,70 @@
+{
+  "slug": "tractable",
+  "name": "Tractable",
+  "vendor": "Tractable",
+  "websiteUrl": "https://tractable.ai/",
+  "slice": "insurance",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Reads photos of a damaged car to sort the claim, draft the repair estimate and check garage invoices.",
+  "longDescription": "Tractable looks at photos of a crashed vehicle and judges which parts are damaged and how badly. Insurers use it at several points. When a claim is first reported it sorts the car into repair, total loss or cash settlement. Later it pre-fills the repair estimate, checks estimates sent in by garages against the photos, and reviews recovery demands from other insurers. Each result carries a certainty score, so doubtful cases can go to an engineer. It works through a desktop tool or an API connected to the claims and estimating systems. Covéa in France has used it since 2018 and Foyer in Luxembourg began in 2026 for low-severity damage. A qualified assessor must review structural damage, safety items and any disputed settlement.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "Its vision models were trained on images from millions of motor claims and feed part-level damage results into estimating and claims systems. A chat assistant can describe a dent but cannot produce a repair estimate an insurer can settle on.",
+    "assistantInstead": "If you are a driver who wants to understand an estimate or word a complaint, upload it to ChatGPT or Claude and ask."
+  },
+  "bestFor": "Motor insurers with large volumes of claims and a network of partner garages that send in photos and estimates.",
+  "notFor": "A small broker or a single driver, or claims where the main damage is hidden beneath the panels.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "insurance-operations",
+    "automotive-and-mobility"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; no public prices were found. Checked 2026-12-20.",
+  "integrations": [
+    "API"
+  ],
+  "alternatives": [
+    "Ravin AI",
+    "Bdeo",
+    "Inspektlabs",
+    "CCC Intelligent Solutions"
+  ],
+  "useCases": [
+    {
+      "slug": "claims-processing",
+      "fitScore": 89,
+      "bestFor": "Sorting car damage at first report and checking garage estimates against photos.",
+      "limitations": "Photos cannot show hidden structural damage, so some cars still need a physical inspection.",
+      "implementationNote": "Run it beside your engineers on 500 settled claims and compare the repair or total loss decision before letting it act."
+    },
+    {
+      "slug": "fraud-detection",
+      "fitScore": 64,
+      "bestFor": "Spotting estimates that include parts the photos show as undamaged.",
+      "limitations": "It looks at vehicle images, not at links between people or past claims.",
+      "implementationNote": "Send mismatches to an assessor for a second look and never reject a claim on the score alone."
+    }
+  ],
+  "evidence": "Covéa's head of auto networks says more than 160,000 claims have been finalised with it since 2018; the quote appears in a joint release renewing the contract in April 2026.",
+  "sources": [
+    "https://tractable.ai/",
+    "https://tractable.ai/insurers/",
+    "https://tractable.ai/covea-renewal-tractable/",
+    "https://groupe.foyer.lu/en/news/press/foyer-and-tractable-ai-supporting-automotive-claims-management"
+  ],
+  "checkedAt": "2026-12-20"
+}

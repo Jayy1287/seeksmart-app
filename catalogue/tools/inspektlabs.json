@@ -1,0 +1,79 @@
+{
+  "slug": "inspektlabs",
+  "name": "Inspektlabs",
+  "vendor": "Inspektlabs",
+  "websiteUrl": "https://inspektlabs.com/",
+  "slice": "insurance",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Finds car, truck and motorcycle damage in photos or video, charged per inspection with 100 free to test.",
+  "longDescription": "Inspektlabs turns a short video or a set of photos into a vehicle condition report. It marks dents, scratches and broken parts, estimates repairs, extracts vehicle data, and looks for signs that an image was edited or reused. Insurers use it for claims and also to inspect a car before cover starts. Rental companies, fleets and car sellers use the same reports. It connects through an API and webhooks, and large customers can run it on their own servers. Case studies name Universal Sompo in India, Generali Tranquilidade in Portugal and Solidarity in Bahrain. A trained assessor should review structural damage, rejected claims and any disputed report.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It applies damage models to a whole vehicle in seconds and returns structured results by part that a claims or policy system can use. An assistant gives an uneven written opinion on each photo and no fraud screening.",
+    "assistantInstead": "For a one-time look at damage on your own car, an assistant can tell you which questions to ask the garage."
+  },
+  "bestFor": "Motor insurers, rental firms and fleets that want to test photo inspection at low cost before signing a contract.",
+  "notFor": "Home or liability claims, and cases that need a physical or legally certified inspection.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "insurance-operations",
+    "automotive-and-mobility"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "First 100 inspections are free, then a charge per inspection with volume discounts; the rate needs a quote. Annual licences are offered. Checked 2026-12-20.",
+  "integrations": [
+    "REST API",
+    "Webhooks"
+  ],
+  "alternatives": [
+    "Ravin AI",
+    "Tractable",
+    "Bdeo",
+    "CamCom"
+  ],
+  "useCases": [
+    {
+      "slug": "claims-processing",
+      "fitScore": 82,
+      "bestFor": "Fast damage reports for motor claims, including motorcycles and trucks.",
+      "limitations": "Fewer details are published on accuracy, so your own test matters.",
+      "implementationNote": "Use the free inspections on settled claims from your own market, with its usual cars and photo quality."
+    },
+    {
+      "slug": "underwriting",
+      "fitScore": 74,
+      "bestFor": "Inspecting a vehicle by phone before motor cover begins.",
+      "limitations": "It records condition and does not price the driver.",
+      "implementationNote": "Require inspection only for older cars or lapsed policies so that honest buyers are not slowed down."
+    },
+    {
+      "slug": "vehicle-and-fleet-safety",
+      "fitScore": 63,
+      "bestFor": "Documenting truck and rental car damage between drivers.",
+      "limitations": "It covers condition only, not driving behaviour.",
+      "implementationNote": "Link each report to the vehicle and driver record at handover."
+    }
+  ],
+  "evidence": "Vendor sources only: published case studies name Universal Sompo, Generali Tranquilidade and Solidarity Bahrain using it for motor policy inspections.",
+  "sources": [
+    "https://inspektlabs.com/",
+    "https://inspektlabs.com/pricing",
+    "https://inspektlabs.com/case-studies"
+  ],
+  "checkedAt": "2026-12-20"
+}

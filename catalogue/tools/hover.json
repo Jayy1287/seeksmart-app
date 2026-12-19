@@ -1,0 +1,77 @@
+{
+  "slug": "hover",
+  "name": "Hover",
+  "vendor": "Hover Inc.",
+  "websiteUrl": "https://hover.to/",
+  "slice": "insurance",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Turns phone photos of a house into a measured 3D model for property claims, repairs and estimates.",
+  "longDescription": "Hover builds a scaled 3D model of a building from photos taken on an ordinary phone. An adjuster, contractor or the homeowner follows prompts around the outside or through the rooms. The result includes roof, wall, window and floor measurements, sketches, labelled damage photos and a virtual walk-through. For insurance work the files go into Xactimate or Cotality's claims tools, so nobody has to redraw the house. Remote staff can then review the loss without a second visit, and fewer people need to climb on roofs. Contractors use the same models for takeoffs and design choices. An adjuster must still decide the cause of the damage, what the policy covers and whether hidden damage is likely.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output",
+      "real-world-input"
+    ],
+    "why": "It calculates real dimensions from phone photos and exports sketches and measurements into the estimating software insurers already use. An assistant may guess a size from a picture but cannot make a measured model.",
+    "assistantInstead": "For one small room, a tape measure and an assistant to total the areas will do the job."
+  },
+  "bestFor": "Independent adjusters, US property insurers and repair contractors who measure damaged homes every week.",
+  "notFor": "Motor or injury claims, or disputes that need a structural engineer's inspection.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "insurance-operations",
+    "construction-and-engineering",
+    "local-services"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Its insurance integrations and customers seen this session are in North America."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "First 3 projects free, then per project: exteriors $59 to $139 and interiors $29 to $89. Pro costs $999 a year and Business $2,999 a year plus lower job rates. Checked 2026-12-20.",
+  "integrations": [
+    "Verisk Xactimate",
+    "Cotality Claims Workspace",
+    "SettleAssist"
+  ],
+  "alternatives": [
+    "Polycam",
+    "EagleView",
+    "DocuSketch"
+  ],
+  "useCases": [
+    {
+      "slug": "claims-processing",
+      "fitScore": 85,
+      "bestFor": "Measuring and recording home damage without hand sketches.",
+      "limitations": "It supplies evidence and dimensions; cover and cause remain the adjuster's decision.",
+      "implementationNote": "Use the free projects on a house you have already measured and compare the two sets of figures."
+    },
+    {
+      "slug": "construction-takeoff",
+      "fitScore": 78,
+      "bestFor": "Roof, siding and window quantities for exterior repair jobs.",
+      "limitations": "Best for houses and not for large or complex commercial sites.",
+      "implementationNote": "Order models only for quotes with a good chance of winning, because you pay per project."
+    }
+  ],
+  "evidence": "Verisk, which owns the widely used Xactimate estimating software, announced Hover's measurements, inspections and guided estimates are available inside that product.",
+  "sources": [
+    "https://hover.to/insurance/",
+    "https://hover.to/pricing",
+    "https://hover.to/independent-adjusters",
+    "https://help.hover.to/en/articles/12641171-hover-for-insurance",
+    "https://www.verisk.com/company/newsroom/hover-expands-offerings-within-verisks-xactimate-to-advance-property-claims-efficiency/"
+  ],
+  "checkedAt": "2026-12-20"
+}

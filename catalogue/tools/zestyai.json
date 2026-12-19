@@ -1,0 +1,68 @@
+{
+  "slug": "zestyai",
+  "name": "ZestyAI",
+  "vendor": "ZestyAI",
+  "websiteUrl": "https://zesty.ai/",
+  "slice": "insurance",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Scores individual US homes for wildfire, hail, wind and water loss using aerial images and past claims.",
+  "longDescription": "ZestyAI gives US property insurers a risk score for a single building instead of a whole postcode. Its wildfire model, Z-FIRE, was trained on more than 2,000 past fires and weighs vegetation near the house, slope, building materials and nearby fire behaviour. Separate models cover hail, wind, severe storms, water leaks and ordinary house fires, and a property product reports roof and plot condition. Insurers use the scores to accept, price or limit business and to support rate filings with state regulators. The company also offers tools for searching competitor filings. Users include the California FAIR Plan, Kingstone and DUAL North America. Underwriters and actuaries remain responsible for decisions, and homeowners should have a way to correct wrong property facts.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "regulated"
+    ],
+    "why": "It holds property-level features for nearly every US home and peril models that state insurance regulators have reviewed in rate filings. An assistant has neither the imagery nor a model you could file with a regulator.",
+    "assistantInstead": "A homeowner who wants to lower wildfire risk can ask an assistant for a checklist and use the state's free hazard map."
+  },
+  "bestFor": "US home and commercial property insurers writing in areas exposed to wildfire, hail or wind.",
+  "notFor": "Insurers outside the United States, motor or liability lines, and individual homeowners.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Property data and regulatory approvals are for the United States only."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; no public prices were found. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Nearmap",
+    "Cape Analytics",
+    "Verisk",
+    "Climate X"
+  ],
+  "useCases": [
+    {
+      "slug": "underwriting",
+      "fitScore": 88,
+      "bestFor": "Accepting and pricing homes one by one in wildfire and storm areas.",
+      "limitations": "US only, and each state decides how a score may be used in pricing.",
+      "implementationNote": "Back-test the score on your own past losses by state before filing it or changing who you accept."
+    },
+    {
+      "slug": "climate-risk",
+      "fitScore": 72,
+      "bestFor": "Judging present-day wildfire and storm exposure of US buildings.",
+      "limitations": "It is built for insurance decisions now, not long-range climate scenarios.",
+      "implementationNote": "Use it for current exposure and pair it with a scenario tool if you need 2050 projections."
+    }
+  ],
+  "evidence": "Insurance Journal reports the California FAIR Plan extended its use of Z-FIRE for four years and that the state's insurance department reviewed the model in approved rate filings.",
+  "sources": [
+    "https://zesty.ai/",
+    "https://www.insurancejournal.com/news/west/2025/06/17/827986.htm",
+    "https://www.carriermanagement.com/news/2026/09/03/291681.htm"
+  ],
+  "checkedAt": "2026-12-20"
+}

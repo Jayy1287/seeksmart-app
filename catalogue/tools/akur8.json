@@ -1,0 +1,69 @@
+{
+  "slug": "akur8",
+  "name": "Akur8",
+  "vendor": "Akur8",
+  "websiteUrl": "https://www.akur8.com/",
+  "slice": "insurance",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Builds explainable insurance pricing models and rate tables for actuaries, plus reserving and life modelling.",
+  "longDescription": "Akur8 is the workbench an insurer's pricing actuaries use to decide what each customer should pay. It cleans the data, then automatically builds the statistical models that actuaries already know, generalised linear models, and lets them adjust every curve by hand. Further modules estimate customer reaction to price, turn models into a rate table, store versions and send rates to live systems. Its Discover module searches US rate filings to show what competitors have changed. Separate products cover claims reserves and life insurance modelling. Akur8 states that more than 350 insurers use it. A qualified actuary must review and sign off models, and check local rules on unfair discrimination and price optimisation.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output",
+      "proprietary-data"
+    ],
+    "why": "Its own algorithms fit transparent pricing models to millions of policies and keep the full audit record a regulator expects. An assistant can write modelling code but gives no governed rate table or filing history.",
+    "assistantInstead": "For a one-off model on a small data set, ask an assistant to write R or Python code and have an actuary check it."
+  },
+  "bestFor": "Actuarial teams at general insurers that want faster modelling without a model nobody can explain.",
+  "notFor": "Brokers, underwriters judging one-off complex risks, or insurers without their own policy and claims data.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The competitor filing search covers US filings only, and the price optimisation module is offered only where law permits."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; no public prices were found. Checked 2026-12-20.",
+  "integrations": [
+    "API"
+  ],
+  "alternatives": [
+    "Earnix",
+    "hyperexponential",
+    "WTW Radar"
+  ],
+  "useCases": [
+    {
+      "slug": "underwriting",
+      "fitScore": 84,
+      "bestFor": "Setting prices for high-volume home and motor policies.",
+      "limitations": "It prices whole portfolios and does not read broker submissions or judge single complex risks.",
+      "implementationNote": "Rebuild one existing model in it and compare fit, time taken and the explanation given to your regulator."
+    },
+    {
+      "slug": "predictive-modelling",
+      "fitScore": 72,
+      "bestFor": "Producing explainable frequency and severity models.",
+      "limitations": "Designed for insurance data, so it suits few other fields.",
+      "implementationNote": "Give it a clean policy and claims extract with at least several years of history."
+    }
+  ],
+  "evidence": "Canadian mutual Portage Mutual told Insurance Innovation Reporter that models which took days in the past were built in hours during its pilot for home and motor.",
+  "sources": [
+    "https://www.akur8.com/",
+    "https://www.akur8.com/pricing",
+    "https://iireporter.com/portage-mutual-selects-akur8-for-pricing-modernization/"
+  ],
+  "checkedAt": "2026-12-20"
+}
