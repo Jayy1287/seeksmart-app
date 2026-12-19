@@ -1,0 +1,70 @@
+{
+  "slug": "appfolio",
+  "name": "AppFolio Property Manager",
+  "vendor": "AppFolio",
+  "websiteUrl": "https://www.appfolio.com",
+  "slice": "real-estate",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Runs rent, accounts, repairs and lettings for property managers, with agents that carry out the routine steps.",
+  "longDescription": "AppFolio is the main system a property management company works in: rent collection, accounts, adverts, applications, repairs and owner reports. Its Realm-X layer acts on that data. Staff can ask in plain words for a list of leases ending soon, add a charge to every tenant in a building or send a bulk message. Realm-X Flows run set procedures such as move-in paperwork, while agents called Performers answer leasing messages, sort repair requests and, more recently, take phone calls. Staff set the permissions and review the results. Screening, notices and fee changes need checking against local housing law.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "Realm-X acts inside the live ledger, leases and repair queue with each user's permissions, so a request ends in a posted charge or a booked repair. An assistant without that system can only tell you the steps.",
+    "assistantInstead": "If you manage a few homes in a spreadsheet, ask ChatGPT or Claude to draft notices and build a rent tracker instead."
+  },
+  "bestFor": "American residential managers with roughly 50 homes or more who want accounts, lettings and repairs in one place.",
+  "notFor": "Landlords with under 50 homes, or firms that do not want to move their accounting system.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "real-estate"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Set up for American residential accounting and tenancy practice."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "From $1.49 per home a month on Core, $3.20 on Plus and $5.00 on Max, with a 50-home minimum and a minimum spend. Checked 20 December 2026.",
+  "integrations": [
+    "Claude"
+  ],
+  "alternatives": [
+    "Buildium",
+    "DoorLoop",
+    "Yardi Voyager"
+  ],
+  "useCases": [
+    {
+      "slug": "tenant-and-lease-management",
+      "fitScore": 85,
+      "bestFor": "Handling rent, repairs, renewals and tenant messages in one system that can act on requests.",
+      "limitations": "You must move your records into it, and workflow automation starts at the Plus plan.",
+      "implementationNote": "Clean up lease dates and charges before the move, then automate one process, such as move-in paperwork."
+    },
+    {
+      "slug": "phone-answering",
+      "fitScore": 62,
+      "bestFor": "Having calls to a letting office answered and passed on at any hour.",
+      "limitations": "The phone agent is new and works only within AppFolio.",
+      "implementationNote": "Listen to a sample of its calls each week before extending the hours."
+    }
+  ],
+  "evidence": "Vendor sources only: Eucalyptus Real Estate, with nearly 14,000 homes, is reported to settle 53% of repair requests without a work order.",
+  "sources": [
+    "https://www.appfolio.com/pricing",
+    "https://www.appfolio.com/ai",
+    "https://www.appfolio.com/newsroom/appfolio-introduces-the-new-realm-x",
+    "https://propmodo.com/how-proptechs-biggest-platforms-are-taking-different-approaches-to-ai-agents/"
+  ],
+  "checkedAt": "2026-12-20"
+}

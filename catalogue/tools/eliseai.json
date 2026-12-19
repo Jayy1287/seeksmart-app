@@ -1,0 +1,65 @@
+{
+  "slug": "eliseai",
+  "name": "EliseAI",
+  "vendor": "EliseAI",
+  "websiteUrl": "https://eliseai.com",
+  "slice": "real-estate",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Answers renters by phone, text, email and chat, books viewings and follows up for large apartment operators.",
+  "longDescription": "EliseAI handles the messages that reach an apartment building's leasing office. It answers enquiries about homes and prices, books tours, chases incomplete applications, and later deals with repair requests, rent reminders and renewals. It speaks seven languages and writes in 51, and works from the operator's own property systems. Staff take over conversations that need a person. It also runs inside Zillow Rentals listings as AI Assist. Operators must set the wording on eligibility, fees and disability requests, and have someone responsible for fair housing review those conversations.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously",
+      "real-world-input"
+    ],
+    "why": "It picks up the phone at any hour, knows live availability, books the tour and records the conversation against the renter. An assistant can write a reply but does not answer calls or update the building's records.",
+    "assistantInstead": "If you let a few homes, save some replies written with ChatGPT or Claude and use a free booking calendar for viewings."
+  },
+  "bestFor": "American apartment operators with hundreds or thousands of homes and more enquiries than the leasing team can answer.",
+  "notFor": "Independent landlords, small agencies, or sales agents; there is no self-serve plan.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "real-estate"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Product and customers are centred on American rental housing."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. Zillow offers AI Assist at no extra cost to multifamily partners with more than 450 units. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "AppFolio Realm-X",
+    "Funnel Leasing"
+  ],
+  "useCases": [
+    {
+      "slug": "tenant-and-lease-management",
+      "fitScore": 90,
+      "bestFor": "Answering every rental enquiry and booking viewings day and night across many buildings.",
+      "limitations": "Aimed at large portfolios, and prices are not published.",
+      "implementationNote": "Start with after-hours messages at two buildings and read a sample of transcripts each week."
+    },
+    {
+      "slug": "phone-answering",
+      "fitScore": 76,
+      "bestFor": "Taking leasing and repair calls around the clock in seven languages.",
+      "limitations": "Only suits housing and medical offices.",
+      "implementationNote": "Test awkward calls yourself, including a disability adjustment request, before going live."
+    }
+  ],
+  "evidence": "Equity Residential credits it with $14m in payroll savings; a joint study with Zillow Rentals found users 43% more likely to apply, though that is company data.",
+  "sources": [
+    "https://eliseai.com/",
+    "https://eliseai.com/blog/eliseai-and-zillow-rentals-case-study-press-release"
+  ],
+  "checkedAt": "2026-12-20"
+}

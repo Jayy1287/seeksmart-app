@@ -1,0 +1,69 @@
+{
+  "slug": "housecanary",
+  "name": "HouseCanary",
+  "vendor": "HouseCanary",
+  "websiteUrl": "https://www.housecanary.com",
+  "slice": "real-estate",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Values almost any American home from listing and county records, with a confidence score and comparable sales.",
+  "longDescription": "HouseCanary estimates what a home in the United States would sell for, including homes not on the market. It combines live data from more than 300 listing services with county assessor and sales records, then models prices down to the census block. Each figure comes with a range and a confidence score. Agents and investors use the website to build comparison reports and ask questions through its CanaryAI assistant. Lenders and large landlords take the same figures through an API or monitor a portfolio. An estimate is not an appraisal, so a licensed appraiser must still sign off where the law or a lender requires one.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "As a licensed brokerage it receives direct listing feeds that the open web does not show, and its valuation models are recalibrated monthly. Every estimate carries a measured error range, which an assistant cannot produce.",
+    "assistantInstead": "If you only want a rough idea of one home's price, free portal estimates and a chat with ChatGPT about recent nearby sales will do."
+  },
+  "bestFor": "American agents, small investors and lenders who need priced evidence for a specific address rather than a general market view.",
+  "notFor": "Homes outside the United States, commercial buildings, or any situation that legally calls for a signed appraisal.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "real-estate",
+    "banking-and-payments",
+    "private-equity-and-investing"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "United States homes only; Canada is not covered."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 19,
+  "pricingNote": "Basic is $19 a month with 2 custom valuation reports; Pro is $79 and includes 15. Yearly billing is about 17% less. Agents have separate plans from $79. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "PriceHubble",
+    "Zillow Zestimate",
+    "Cotality"
+  ],
+  "useCases": [
+    {
+      "slug": "property-valuation",
+      "fitScore": 92,
+      "bestFor": "Pricing a named American home, on or off the market, with comparable sales and a confidence range.",
+      "limitations": "Its own figures show off-market estimates miss the sale price by a median 6.8%, and more where sales are few.",
+      "implementationNote": "Run ten homes you have already sold through it and compare the estimates with the final prices before relying on it."
+    },
+    {
+      "slug": "underwriting",
+      "fitScore": 72,
+      "bestFor": "Giving mortgage and rental lenders a tested value and confidence score through an API.",
+      "limitations": "Covers the property value only, not the borrower, and needs your own validation under federal rules.",
+      "implementationNote": "Ask for the testing memo in its trust centre and set a confidence cut-off below which a person reviews."
+    }
+  ],
+  "evidence": "Vendor sources only: it reports a median 6.8% error on off-market homes, quarterly tests by two outside firms, and use by 6 of the top 10 single-family rental and mortgage groups.",
+  "sources": [
+    "https://www.housecanary.com/pricing",
+    "https://www.housecanary.com/resources/our-data-and-avm"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "pricehubble",
+  "name": "PriceHubble",
+  "vendor": "PriceHubble",
+  "websiteUrl": "https://www.pricehubble.com",
+  "slice": "real-estate",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Gives European agents, lenders and insurers instant home values, rents and signs that an owner may sell.",
+  "longDescription": "PriceHubble values homes across a group of European countries and Japan. In the United Kingdom it draws on Land Registry sales, energy certificates, property portals and agreed rents from tenant checks. It returns a price, a range, a confidence score and comparable sales. Agents use it to prepare a valuation meeting and to keep past clients informed, while lenders feed the figures into mortgage decisions and portfolio checks. It can also flag customers likely to move or refinance. Estimates support a surveyor or valuer; they do not replace a signed valuation.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It licenses data that is not openly available, such as rents actually agreed rather than advertised, and joins it to national sales records. Each value has an auditable confidence score that regulated lenders can check.",
+    "assistantInstead": "For a single British home, look up sold prices on the free Land Registry site and ask ChatGPT or Claude to help you compare them."
+  },
+  "bestFor": "Estate agency groups, lenders and insurers in Europe that need consistent home values across many addresses.",
+  "notFor": "Private sellers wanting one estimate, and firms needing prices for offices, shops or land.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "real-estate",
+    "banking-and-payments",
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "uk-ireland",
+      "europe",
+      "east-asia"
+    ],
+    "note": "Its request form lists Austria, Belgium, Czech Republic, France, Germany, Italy, Japan, Netherlands, Slovakia, Spain, Switzerland and the United Kingdom. Features differ by country."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public prices; a demo and quote are needed. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "HouseCanary",
+    "Casafari"
+  ],
+  "useCases": [
+    {
+      "slug": "property-valuation",
+      "fitScore": 87,
+      "bestFor": "Pricing homes for sale or rent across several European countries with one method.",
+      "limitations": "Sold by quote to firms, and the data behind each country's figures differs.",
+      "implementationNote": "Ask for a back-test against your own completed sales in each area before rolling it out to branches."
+    },
+    {
+      "slug": "underwriting",
+      "fitScore": 74,
+      "bestFor": "Checking property value during a mortgage or home insurance application.",
+      "limitations": "Covers the building only; affordability and borrower checks sit elsewhere.",
+      "implementationNote": "Agree which confidence scores trigger a physical valuation with your risk team first."
+    }
+  ],
+  "evidence": "Vendor sources only: buy-to-let lender Landbay, LSL Land & New Homes, Uinsure and Von Poll Immobilien are named customers with quoted results.",
+  "sources": [
+    "https://www.pricehubble.com/uk",
+    "https://www.pricehubble.com/uk/use-cases/automated-valuation-model-uk",
+    "https://www.pricehubble.com/uk/blog"
+  ],
+  "checkedAt": "2026-12-20"
+}

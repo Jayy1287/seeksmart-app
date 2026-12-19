@@ -1,0 +1,69 @@
+{
+  "slug": "prophia",
+  "name": "Prophia",
+  "vendor": "Prophia",
+  "websiteUrl": "https://www.prophia.com",
+  "slice": "real-estate",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Turns commercial leases and amendments into checked, source-linked data on rents, dates and tenant rights.",
+  "longDescription": "Prophia reads the leases, amendments and loan papers behind offices, shops and industrial buildings. It pulls out up to 215 fields such as rent steps, options, expiry dates and rights that restrict other tenants, and links each one to the passage it came from. Property specialists at the company check the results. Owners then see stacking plans, critical dates and rent roll mismatches across the portfolio, and can ask questions in plain language. Buyers use it to get through a data room before a deadline. Legal advisers should still review the clauses that a purchase or dispute depends on.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It follows a chain of amendments to the current position, has specialists verify it, and keeps the result up to date beside Yardi or MRI. An assistant gives a one-off summary that nobody maintains or stands behind.",
+    "assistantInstead": "For one or two short leases, upload them to Claude or ChatGPT, ask for key dates and rent with page references, and check them yourself."
+  },
+  "bestFor": "Owners, asset managers and buyers of American offices, shops and warehouses with dozens of leases or more.",
+  "notFor": "Flats and houses, which it does not support, or a landlord with a handful of simple leases.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "real-estate",
+    "private-equity-and-investing"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Built around American commercial lease practice; ask before using it on leases from elsewhere."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Essentials is an annual subscription charged per tenant, with unlimited users; figures are by quote. Checked 20 December 2026.",
+  "integrations": [
+    "Yardi",
+    "MRI"
+  ],
+  "alternatives": [
+    "MRI Contract Intelligence",
+    "Yardi Virtuoso"
+  ],
+  "useCases": [
+    {
+      "slug": "tenant-and-lease-management",
+      "fitScore": 88,
+      "bestFor": "Keeping rents, options and key dates accurate across a commercial portfolio.",
+      "limitations": "Commercial only, works from PDFs, and is priced for portfolios.",
+      "implementationNote": "Start with one building whose leases you know well and count the differences from your own abstract."
+    },
+    {
+      "slug": "diligence-document-analysis",
+      "fitScore": 80,
+      "bestFor": "Reading every lease in a building before buying it and spotting missing papers.",
+      "limitations": "Covers leases and loans, not surveys, tax or company records.",
+      "implementationNote": "Load the data room early so missing amendments surface while the seller can still supply them."
+    }
+  ],
+  "evidence": "Vendor sources only: Nuveen grew from one tower to over 10 million square feet on it, and URG is reported to have processed over 100 leases in 10 days.",
+  "sources": [
+    "https://www.prophia.com/",
+    "https://www.prophia.com/pricing"
+  ],
+  "checkedAt": "2026-12-20"
+}

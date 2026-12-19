@@ -1,0 +1,76 @@
+{
+  "slug": "lais",
+  "name": "Lais",
+  "vendor": "Lastro",
+  "websiteUrl": "https://lais.ai",
+  "slice": "real-estate",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Answers Brazilian property enquiries on WhatsApp, suggests homes, books visits and handles tenant requests.",
+  "longDescription": "Lais is a WhatsApp assistant for Brazilian estate and letting agencies. It replies to people who arrive from portals and Meta adverts, asks what they need, suggests homes from the agency's own list and sends a link to book a visit. Those ready to talk go to a broker through the agency's customer system. It also messages owners to keep listings current, sends tenants a copy of their rent bill and logs problems. Managers can read any conversation and take it over. Price negotiation stays with a person, and the agency remains responsible for how it handles personal data under Brazilian law.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It works all day inside the agency's WhatsApp line with its live property list, customer system and rent bills. An assistant can draft a reply in Portuguese, but somebody still has to be awake to send it and record the result.",
+    "assistantInstead": "If you receive only a few messages a day, write standard Portuguese replies with ChatGPT or Claude and send them yourself."
+  },
+  "bestFor": "Brazilian agencies that pay for portal or Meta leads and lose enquiries at night and at weekends.",
+  "notFor": "Agencies outside Brazil, private owners, or firms that do not use WhatsApp as their main channel.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "real-estate"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america"
+    ],
+    "note": "Built for Brazil: Portuguese, local portals and local rent bills."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public prices; a demo is needed. Checked 20 December 2026.",
+  "integrations": [
+    "WhatsApp",
+    "Meta Ads",
+    "Zap Imóveis"
+  ],
+  "alternatives": [
+    "Morada.ai",
+    "EliseAI"
+  ],
+  "useCases": [
+    {
+      "slug": "tenant-and-lease-management",
+      "fitScore": 82,
+      "bestFor": "Replying to rental enquiries and routine tenant requests in Portuguese at any hour.",
+      "limitations": "Covers messages and bills, not lease drafting or accounts.",
+      "implementationNote": "Connect a clean property list first, since wrong availability quickly annoys callers."
+    },
+    {
+      "slug": "latin-america-business",
+      "fitScore": 80,
+      "bestFor": "Running an agency's WhatsApp desk in Brazil without a night shift.",
+      "limitations": "Serves property agencies only.",
+      "implementationNote": "Route one portal's leads to it for a month and compare booked visits with your own team."
+    },
+    {
+      "slug": "property-marketing",
+      "fitScore": 66,
+      "bestFor": "Following up people who answer property adverts and have gone quiet.",
+      "limitations": "It works the leads; it does not create photos, tours or listings.",
+      "implementationNote": "Feed in one Meta campaign and track visits rather than replies."
+    }
+  ],
+  "evidence": "Startupi reported a R$85m funding round led by Prosus Ventures, an OLX shareholder, in September 2025; the vendor counts over 1,500 agencies as customers.",
+  "sources": [
+    "https://lais.ai/",
+    "https://startupi.com.br/lastro-capta-r-85-milhoes/"
+  ],
+  "checkedAt": "2026-12-20"
+}

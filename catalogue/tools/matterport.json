@@ -1,0 +1,76 @@
+{
+  "slug": "matterport",
+  "name": "Matterport",
+  "vendor": "CoStar Group",
+  "websiteUrl": "https://matterport.com",
+  "slice": "real-estate",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Scans a building into a 3D model that buyers can walk through online, with photos, plans and measurements.",
+  "longDescription": "Matterport builds a measured 3D copy of a property. Someone walks round with a phone, a 360-degree camera or Matterport's own laser scanner, and the service joins the images into a model. Viewers move from room to room, see the whole building from above and take measurements. From one scan the agent also gets still photos, video clips, a guided tour, room sizes and a draft description, and can digitally remove furniture. Floor plans and files for design software cost extra. Agents, commercial landlords and facilities teams use it. Surveyors should confirm any dimension used for building work or a contract.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It turns camera and laser captures of a real building into a navigable, measurable 3D model, with exports for design software. An assistant cannot reconstruct a space that nobody has scanned.",
+    "assistantInstead": "If good photos and a written description are enough for the listing, use your phone and ask ChatGPT or Claude for the text."
+  },
+  "bestFor": "Agents and landlords with larger, distant or high-value properties where viewers need to understand the layout first.",
+  "notFor": "American agents who depend on Zillow for tours, or anyone listing only one or two modest homes a year.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "real-estate",
+    "construction-and-engineering",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Sold worldwide. In the United States, Zillow has not shown Matterport tours since October 2025."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free for one active space. Professional covers 10 to 500 spaces; the plans page hid its price, while a February 2026 vendor article says from $14 a month. Floor plans from $14.99 each. Checked 20 December 2026.",
+  "integrations": [
+    "Autodesk",
+    "Procore",
+    "AWS"
+  ],
+  "alternatives": [
+    "Giraffe360",
+    "Realsee",
+    "Zillow 3D Home"
+  ],
+  "useCases": [
+    {
+      "slug": "property-marketing",
+      "fitScore": 89,
+      "bestFor": "Giving remote buyers or tenants a realistic walk through a property.",
+      "limitations": "Active tours need a continuing subscription, and Zillow does not display them.",
+      "implementationNote": "Check which portals your buyers use accept the tours, then scan one listing on the free plan."
+    },
+    {
+      "slug": "interior-and-space-visualisation",
+      "fitScore": 70,
+      "bestFor": "Showing an existing space measured, and with its furniture removed.",
+      "limitations": "It records what is there; new designs need other tools.",
+      "implementationNote": "Scan before refurbishment and share the model with your designer."
+    }
+  ],
+  "evidence": "The Close, an agents' trade site, wrote in June 2026 that it is widely considered the gold standard for property tours, while noting cost and a learning curve.",
+  "sources": [
+    "https://matterport.com/plans",
+    "https://matterport.com/blog/best-virtual-tour-software-for-real-estate",
+    "https://matterport.com/blog/matterport-calls-on-zillow-to-lift-its-ban-on-matterport-tours",
+    "https://theclose.com/matterport-competitors/"
+  ],
+  "checkedAt": "2026-12-20"
+}

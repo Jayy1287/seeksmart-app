@@ -1,0 +1,67 @@
+{
+  "slug": "sre-ai-satei-cloud",
+  "name": "SRE AI Satei Cloud",
+  "vendor": "SRE Holdings",
+  "websiteUrl": "https://sre-group.co.jp",
+  "slice": "real-estate",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Values Japanese flats, houses and land in minutes and prepares the appraisal report an agent hands the owner.",
+  "longDescription": "SRE AI Satei Cloud (SRE AI査定CLOUD) is a valuation service for Japanese estate agents and banks. Staff enter an address or building name, or load a registry PDF, and it suggests a price using both machine learning and the comparable sales method. Income and cost methods are paid options. It then builds the report that an agent gives the owner when competing for a sale. The models draw on private transaction records from SRE's own brokerage business. A package for banks, launched in March 2026, covers first checks on mortgage security. A licensed appraiser is still needed where Japanese law calls for a formal appraisal.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "Its price model learns from sales completed by SRE's own brokerage, which are not published, and from a national database of apartment buildings. An assistant would have only advertised asking prices to work from.",
+    "assistantInstead": "A home owner curious about one property can ask for a free agent estimate, then use ChatGPT or Claude to explain the report."
+  },
+  "bestFor": "Japanese brokerages that prepare sale valuations every week, and lenders checking residential security.",
+  "notFor": "Property outside Japan, users who cannot work in Japanese, or very unusual buildings with few comparable sales.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "real-estate",
+    "banking-and-payments"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Japan only, with a Japanese interface and reports."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No current official price was found. A September 2024 Japanese article gave prices from ¥17,800 a month (about $110). Ask for a quote. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "PriceHubble",
+    "HowMa"
+  ],
+  "useCases": [
+    {
+      "slug": "property-valuation",
+      "fitScore": 88,
+      "bestFor": "Producing a supported sale price and owner report for a Japanese home in minutes.",
+      "limitations": "Japanese only; income and cost methods cost extra.",
+      "implementationNote": "Value twenty recent completed sales and record the error by building type before changing your process."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 74,
+      "bestFor": "Standardising property valuations across branches in Japan.",
+      "limitations": "Useful only to firms that value property.",
+      "implementationNote": "Let junior staff draft reports with it and have a senior agent sign each one for the first month."
+    }
+  ],
+  "evidence": "Vendor sources only: this Tokyo-listed firm reports over 2 million valuations, more than 5,000 paying companies and a 5.6% average error in its own use (June 2026).",
+  "sources": [
+    "https://prtimes.jp/main/html/rd/p/000000060.000068060.html",
+    "https://voix.jp/business-cards/sre-ai-assessment-cloud-launch/",
+    "https://xexeq.jp/blogs/media/ai-tool358"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,200 @@
+{
+  "slice": "real-estate",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most where it holds data or a connection you lack: recorded sale prices, planning and ownership records, a scan of the rooms, or the phone line and rent ledger. It is also good at reading long commercial leases. It does not replace a licensed valuer, a solicitor or a fair decision about who gets a home, and the strongest products are local to one country or region.",
+  "useCases": [
+    {
+      "slug": "property-valuation",
+      "outcome": "A price range for a property or site backed by real sales, with a clear measure of how sure the estimate is.",
+      "painPoints": [
+        "Valuations rest on a few remembered sales and differ between colleagues",
+        "Owners arrive with an online figure that the agent cannot explain or challenge",
+        "Good sites are found late because ownership and planning records sit in separate places"
+      ],
+      "requiredInputs": [
+        "The full address or site boundary",
+        "Property type, size and condition",
+        "Your own recent sales to test the estimates against"
+      ],
+      "successMetrics": [
+        "Median gap between estimate and final sale price",
+        "Time to prepare a valuation report",
+        "Share of sourced sites that reach an offer"
+      ],
+      "implementationSteps": [
+        "Choose a tool that covers your country and property type",
+        "Run 20 completed sales through it and record the errors",
+        "Set a confidence level below which a person inspects",
+        "Use it in live valuations, with a qualified valuer where the law requires one"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "What is my house really worth right now?",
+        "The agent says one price and the website says another, who do I believe?",
+        "How do I know if I am overpaying for this flat?",
+        "I need to show a seller why their asking price is too high",
+        "How can I find land to build on before everyone else does?",
+        "Who owns that empty plot down the road?",
+        "Could I fit two houses on this block of land?",
+        "It takes me half a day to put a valuation report together",
+        "What rent should I be asking for this place?"
+      ]
+    },
+    {
+      "slug": "property-marketing",
+      "outcome": "A complete listing with clear photos, a floor plan and a walk-through, ready soon after the visit and honest about the home.",
+      "painPoints": [
+        "Empty or cluttered rooms look poor in photos and attract few viewings",
+        "Buyers travel to homes whose layout was never going to suit them",
+        "Plans, photos and tours come from different suppliers and delay the listing"
+      ],
+      "requiredInputs": [
+        "Access to a tidy, well-lit property",
+        "A recent phone, 360-degree camera or existing photos",
+        "The owner's permission and your local rules on edited images"
+      ],
+      "successMetrics": [
+        "Days from visit to live listing",
+        "Enquiries and viewings per listing",
+        "Offers per viewing"
+      ],
+      "implementationSteps": [
+        "Pick one listing and add a floor plan first",
+        "Scan or stage it only where that answers a buyer's question",
+        "Label every altered photo and keep the original beside it",
+        "Compare enquiries with similar listings before paying for a plan"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "My house is empty and looks sad in the photos",
+        "How do I get a floor plan without paying someone to come and measure?",
+        "Can I show people round without being there every time?",
+        "We keep getting viewers who leave after two minutes",
+        "Can I make the living room look furnished in the pictures?",
+        "The tenant's stuff is everywhere and I need to advertise the flat",
+        "Buyers live abroad and cannot come to see it",
+        "My listing has been up for weeks and nobody is calling"
+      ]
+    },
+    {
+      "slug": "tenant-and-lease-management",
+      "outcome": "Every enquiry answered, applicants checked consistently, and lease dates and rents known without digging through files.",
+      "painPoints": [
+        "Enquiries arrive at night and go cold before anyone replies",
+        "Forged payslips lead to unpaid rent and a long eviction",
+        "Rent reviews, break dates and renewals are missed inside long leases"
+      ],
+      "requiredInputs": [
+        "An accurate list of available homes and prices",
+        "Signed leases with every amendment",
+        "Written screening criteria that meet fair housing and privacy law"
+      ],
+      "successMetrics": [
+        "Share of enquiries answered within five minutes",
+        "Arrears or fraud found after move-in",
+        "Missed lease dates per year"
+      ],
+      "implementationSteps": [
+        "Choose one problem: enquiries, screening or lease records",
+        "Clean the property list or collect missing lease papers",
+        "Run the tool beside your current process for a month",
+        "Review refusals, complaints and transcripts with a responsible person before widening use"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "3-8 weeks",
+      "asks": [
+        "People message about the flat at midnight and by morning they have gone elsewhere",
+        "How can I tell if these payslips are fake?",
+        "I have a drawer full of leases and no idea when they end",
+        "Tenants ring me all day about the same things",
+        "We missed a rent review and lost a year of increases",
+        "I need somebody to answer the phone when the office is shut",
+        "How do I check a tenant properly without being unfair?",
+        "We are buying a building and have a hundred leases to read by Friday",
+        "Chasing late rent takes up my whole week"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "answer-rental-enquiries-after-hours",
+      "name": "Answer rental enquiries after hours",
+      "description": "Let an assistant reply to messages and calls, share homes that are available, and book viewings when the office is closed.",
+      "painPoint": "Renters contact several agents at once and choose whoever replies first, often in the evening.",
+      "expectedBenefit": "More viewings from the same advertising spend, with staff free for visits and difficult conversations.",
+      "startingPoint": "Count last month's enquiries by hour and reply time, then trial after-hours cover on one building or portal.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "3-6 weeks",
+      "successMetrics": [
+        "Enquiries answered within five minutes",
+        "Viewings booked outside office hours",
+        "Conversations a person had to correct"
+      ],
+      "businessFunction": "customer-support",
+      "industries": [
+        "real-estate",
+        "local-services"
+      ],
+      "useCases": [
+        "tenant-and-lease-management",
+        "phone-answering"
+      ]
+    },
+    {
+      "slug": "put-every-lease-date-in-one-place",
+      "name": "Put every lease date in one place",
+      "description": "Turn a pile of commercial leases and amendments into one checked list of rents, expiry dates, options and restrictions, each linked to its page.",
+      "painPoint": "Key dates are buried in old scans, and only one or two people know where to look.",
+      "expectedBenefit": "Fewer missed reviews and renewals, and quicker answers for lenders and buyers.",
+      "startingPoint": "Pick one building, gather every amendment, and compare the extracted terms with a lease you know well.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "3-6 weeks",
+      "successMetrics": [
+        "Leases with confirmed key dates",
+        "Missing documents found",
+        "Errors found in a sample check"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "real-estate",
+        "private-equity-and-investing",
+        "retail-and-hospitality"
+      ],
+      "useCases": [
+        "tenant-and-lease-management",
+        "diligence-document-analysis"
+      ]
+    },
+    {
+      "slug": "give-every-listing-a-floor-plan",
+      "name": "Give every listing a floor plan",
+      "description": "Scan each home with a phone during the first visit so that a floor plan goes live with the photos.",
+      "painPoint": "Plans are kept for expensive homes, so many buyers visit places with the wrong layout.",
+      "expectedBenefit": "Better-informed viewers and fewer wasted trips, at little or no cost per home.",
+      "startingPoint": "Scan your next five listings, check a few room sizes with a tape measure, and compare viewings with earlier listings.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1 week",
+      "successMetrics": [
+        "Listings published with a plan",
+        "Viewings per offer"
+      ],
+      "businessFunction": "marketing",
+      "industries": [
+        "real-estate",
+        "individuals-and-households"
+      ],
+      "useCases": [
+        "property-marketing"
+      ]
+    }
+  ],
+  "gaps": "Independent accuracy tests are scarce: nearly every valuation figure comes from the vendor. We found no strong choice for landlords with a handful of homes, and no lease-reading tool with good evidence outside American commercial property. Searches on India, the Gulf and wider proptech turned up news but no product we could verify; Africa and Southeast Asia were not searched specifically. Casafari is the closest reserve for European sourcing. CubiCasa's own site refused automated access, and current official prices for SRE AI Satei Cloud and Matterport could not be confirmed."
+}

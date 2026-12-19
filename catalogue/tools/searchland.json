@@ -1,0 +1,71 @@
+{
+  "slug": "searchland",
+  "name": "Searchland",
+  "vendor": "Searchland",
+  "websiteUrl": "https://searchland.co.uk",
+  "slice": "real-estate",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Finds British development land by ownership, planning history and constraints, then helps you contact owners.",
+  "longDescription": "Searchland maps more than 28 million freehold and leasehold titles with 30 years of planning applications. Filters narrow the country to plots that fit a brief, such as size, use, flood risk or distance from a settlement edge. Its Ask AI assistant takes the same request in plain English, shows the results on the map and searches planning committee papers. Users then check sold prices and land values, create a title report and post tracked letters to owners. Developers, land agents and planners use it. A solicitor must confirm title, and a planning consultant should test any view on consent.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It links title boundaries, owners, planning records and constraints for each plot, with licensed Ordnance Survey mapping. ChatGPT cannot search that joined data or return every matching parcel on a map.",
+    "assistantInstead": "For one known plot, buy the title from the Land Registry, read the council's planning portal and ask Claude to summarise the papers."
+  },
+  "bestFor": "Small and mid-sized British developers, land agents and planners who look for off-market sites every week.",
+  "notFor": "Home buyers, people buying a single plot, or anyone working outside the United Kingdom.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "real-estate",
+    "construction-and-engineering",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "uk-ireland"
+    ],
+    "note": "United Kingdom land and planning data; some layers, such as land values, cover England only."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 249,
+  "pricingNote": "Standard is £195 a month when paid annually (about $249), before VAT; Pro and MAX need a quote. Official titles cost £7 each. Checked 20 December 2026.",
+  "integrations": [
+    "Ordnance Survey",
+    "HM Land Registry",
+    "Rightmove"
+  ],
+  "alternatives": [
+    "LandTech LandInsight",
+    "Nimbus Maps"
+  ],
+  "useCases": [
+    {
+      "slug": "property-valuation",
+      "fitScore": 87,
+      "bestFor": "Sourcing off-market British sites and finding who owns them.",
+      "limitations": "Residential comparables and strategic land data need the dearer Pro plan.",
+      "implementationNote": "Set one tight search for your usual site type, then check how many of the first twenty results you would really pursue."
+    },
+    {
+      "slug": "geospatial-analysis",
+      "fitScore": 64,
+      "bestFor": "Layering planning, ownership and environmental constraints over a British site.",
+      "limitations": "Limited to its own datasets and property questions.",
+      "implementationNote": "Compare two sites you know well before trusting the constraint layers."
+    }
+  ],
+  "evidence": "Vendor sources only: it names TerraQuest, operator of the Planning Portal, as data partner and quotes Landvest's acquisitions director on its searches.",
+  "sources": [
+    "https://searchland.co.uk/",
+    "https://searchland.co.uk/pricing"
+  ],
+  "checkedAt": "2026-12-20"
+}

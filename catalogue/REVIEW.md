@@ -25,6 +25,7 @@ it is settled.
 - image-creation: Adobe, Canva, Imagen and Midjourney prices are third-party; Magnific and Meitu use approximate exchange rates
 - design-and-brand: Adobe, Gamma and PandaDoc prices are from reviews; Pacdora, MasterGo and WRITER prices unknown
 - writing-and-publishing: Paperpal, Markup AI and CopyKiller prices not visible
+- real-estate: SRE AI Satei Cloud and Matterport
 - video-editing: Premiere and Jumper prices are from a March 2026 guide; Vrew's phone-app closure from search results
 - legal-contracts-research: Beck-Noxtua price is from a comparison site; the Jus IA study was run by its maker
 - tax-and-audit: Optro's Forrester marks come from its own page; Avalara's starting price only applies to some sellers
@@ -57,6 +58,7 @@ it is settled.
 - design-and-brand: Templafy, Prezent, Frontify
 - writing-and-publishing: Markup AI, Hypotenuse AI, Describely; thin for Spark Mail
 - healthcare-administration: Klinik; Doctolib rests on trade press
+- real-estate: HouseCanary, PriceHubble, Prophia, Searchland, AppFolio, SRE AI Satei Cloud
 - recruiting: LinkedIn Hiring Assistant
 - customer-insight: Appbot, Chattermill, Conjointly, Dovetail, Enterpret, Lyssna, Tastewise
 
@@ -80,7 +82,7 @@ social-and-influence.
 - Rogervoice: conditional FCC certification ends 13 January 2027
 
 ## Candidates
-- First reserves: Abnormal AI, SuperAnnotate, CAST Imaging, TestGorilla, Moka AI (for the Asia areas), Entropik Decode, Nabla, HeartFlow, Track3D, Lorikeet
+- First reserves: Casafari, Abnormal AI, SuperAnnotate, CAST Imaging, TestGorilla, Moka AI (for the Asia areas), Entropik Decode, Nabla, HeartFlow, Track3D, Lorikeet
 - Site blocked, vet by hand: Hyro, Infinitus, Google Flow (Veo), NodeZero and McAfee (accepted from independent coverage), Tableau, Julius AI, Superblocks, Rossum, Happy Scribe, Leena AI, EvenUp, Jus AI (accepted from outside reviews), Drata (accepted from trade press), Vincent by Clio, Medallia (pricing page only), Riskified (rejected partly for this), Buildxact, Hand Talk, INDmoney, Envision
 - Suggested for another slice: Tennsa (region-africa), Scaleway and Nebius (region-europe, price pages blocked), ElevenLabs (voice-and-audio), Dify, UMU (region-east-asia), Synthesia (video-generation), Keeper and Basis (tax-and-audit), Botpress (ai-infrastructure)
 - Not vetted: Adobe GenStudio, Dubverse, AudioStack, Narakeet, Veo (match camera), Clipchamp, Final Cut Pro, Mindbreeze, Stack Internal, Lark, ServiceNow, ManageEngine, Darwinbox, Buk, Flip, 7shifts (restaurants), Corsearch, CompuMark, MikeLegal, Rocket Lawyer, Klak, OpenCFO, Treasy, LeverPro, Abacum, Runway, Byron, Magnetic, 11x, Orum, Lusha, FullEnrich, Adobe LLM Optimizer, BrightLocal, Replicant, Level AI, Krisp, Bloomreach, Coveo, Inriver, Plytix, FASHN, Cognigy, Channel Talk, Zoho Desk, Lunit, Harrison.ai
@@ -98,3 +100,4 @@ social-and-influence.
 - Live or dubbed African and indigenous Latin American languages
 - Rights clearance for publishers
 - Healthcare administration for the Gulf, India, Africa, Latin America and Australia
+- Very small landlords; lease reading outside US commercial property

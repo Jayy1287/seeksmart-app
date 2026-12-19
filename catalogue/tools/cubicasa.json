@@ -1,0 +1,61 @@
+{
+  "slug": "cubicasa",
+  "name": "CubiCasa",
+  "vendor": "CubiCasa",
+  "websiteUrl": "https://www.cubi.casa",
+  "slice": "real-estate",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Makes a measured floor plan from a five-minute walk through a home with an ordinary phone.",
+  "longDescription": "CubiCasa turns a phone video walk into a floor plan. You open the app, walk through each room for about five minutes, and a drawn plan with room sizes normally arrives within 24 hours; there is no sketching or laser measuring. The free Lite version gives a plain black and white plan for homes up to 5,000 square feet. Paid versions add furniture, total area, your own logo, 3D plans, a rendered video and CAD files. Estate agents, photographers and appraisers use the plans in listings and reports. Phone measurements are approximate, so a surveyor should measure where area affects price, tax or a legal document.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It turns a phone scan of the actual rooms into a scaled plan, delivered as an image, vector or CAD file. An assistant cannot measure a home from a conversation or a few snapshots.",
+    "assistantInstead": "If you already have an accurate plan and only need a written description of the layout, ChatGPT or Claude can produce it."
+  },
+  "bestFor": "Agents, landlords and photographers who want a plan for every listing without buying a scanner.",
+  "notFor": "Building work, boundary questions or very large properties that need survey-grade measurements.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "real-estate",
+    "architecture-and-design"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The app is listed in many countries; plan labels come in 14 languages. Free terms may differ by country."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Lite plans are free and unlimited for homes up to 5,000 sq ft, per the United States App Store listing. Extras are charged per scan. Its pricing page refused automated access. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Matterport",
+    "Giraffe360"
+  ],
+  "useCases": [
+    {
+      "slug": "property-marketing",
+      "fitScore": 88,
+      "bestFor": "Adding a clear floor plan to every listing at little or no cost.",
+      "limitations": "Delivery is up to a day, reviewers report some accuracy slips, and furnished or 3D versions cost extra.",
+      "implementationNote": "Scan your own home first and check three rooms with a tape measure."
+    }
+  ],
+  "evidence": "HousingWire reported in September 2026 that over 200,000 companies and more than 100 American listing services use it; the vendor's own site could not be read.",
+  "sources": [
+    "https://apps.apple.com/us/app/cubicasa-2d-3d-floor-plans/id1439879192",
+    "https://www.housingwire.com/articles/cubicasa-restb-ai-expand-floor-plan-services-for-mlss/",
+    "https://www.realestatenews.com/2026/01/15/cubicasa-realtor-com-partner-property-shield-picks-up-colorado-mls"
+  ],
+  "checkedAt": "2026-12-20"
+}

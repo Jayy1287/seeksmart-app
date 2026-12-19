@@ -1,0 +1,67 @@
+{
+  "slug": "snappt",
+  "name": "Snappt",
+  "vendor": "Snappt",
+  "websiteUrl": "https://snappt.com",
+  "slice": "real-estate",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Checks rental applicants' payslips, bank statements and identity for tampering before a lease is signed.",
+  "longDescription": "Snappt sits between the rental application and the decision. Applicants link payroll or a bank account, or upload payslips, statements and tax papers. Software trained on millions of real and altered documents looks for editing or fabrication, and a forensic team reviews escalated cases. It also checks identity documents, calculates income from several sources and can contact employers or past landlords. The leasing team receives a verified income figure and a fraud finding. It supports a decision rather than making one: staff must apply fair housing and screening law, and give applicants a way to challenge a result.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input",
+      "acts-in-systems"
+    ],
+    "why": "It inspects the hidden structure of a file and compares it with more than 20 million past documents, then confirms income at the payroll or bank source. An assistant can read a payslip but cannot tell whether it was forged.",
+    "assistantInstead": "A landlord with one flat can phone the employer, ask for a reference and use ChatGPT or Claude to list sensible checks."
+  },
+  "bestFor": "American apartment operators handling steady application volume in areas where forged income papers are common.",
+  "notFor": "Landlords outside the United States, or anyone wanting a full credit and criminal background report from one supplier.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "real-estate"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Built for American rentals, payroll systems and tax records."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Three bundles, Standard, Professional and Enterprise, all priced by quote from portfolio size. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Findigs",
+    "SmartMove"
+  ],
+  "useCases": [
+    {
+      "slug": "tenant-and-lease-management",
+      "fitScore": 86,
+      "bestFor": "Catching altered payslips and bank statements before handing over keys.",
+      "limitations": "Covers income, identity and rent history, not the whole leasing process; prices need a quote.",
+      "implementationNote": "Run it beside your current checks for a month, and write down who handles an applicant's appeal."
+    },
+    {
+      "slug": "fraud-detection",
+      "fitScore": 74,
+      "bestFor": "Spotting forged income documents sent with a rental application.",
+      "limitations": "Tuned to American rental paperwork, so it is not a general fraud system.",
+      "implementationNote": "Agree what staff do with each result so that a flag never leads to an automatic refusal."
+    }
+  ],
+  "evidence": "Multifamily Executive reported in August 2026 that Snappt assessed over 700,000 applicants in six months and found fraud in 3.8%; the figures come from Snappt.",
+  "sources": [
+    "https://snappt.com/",
+    "https://snappt.com/pricing/",
+    "https://www.multifamilyexecutive.com/technology/fraud-persists-across-multifamily-ai-fueled-schemes-evolve"
+  ],
+  "checkedAt": "2026-12-20"
+}
