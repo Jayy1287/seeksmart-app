@@ -1,0 +1,8 @@
+{
+  "slug": "elementary-data",
+  "name": "Elementary",
+  "websiteUrl": "https://www.elementary-data.com/",
+  "slice": "data-and-ml-engineering",
+  "reason": "Useful dbt-based data monitoring, but its site announces it is joining Boomi, prices are by quote only, and the future of the separate product is unclear. Monte Carlo covers the need with less uncertainty.",
+  "checkedAt": "2026-12-20"
+}

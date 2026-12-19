@@ -1,0 +1,68 @@
+{
+  "slug": "dbt",
+  "name": "dbt",
+  "vendor": "dbt Labs (Fivetran)",
+  "websiteUrl": "https://www.getdbt.com/",
+  "slice": "data-and-ml-engineering",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Builds, tests and documents the tables behind your reports, with an agent that knows how they all connect.",
+  "longDescription": "dbt turns raw warehouse data into clean, tested tables using SQL files kept under version control. Its agent, dbt Wizard, reads the map of how every table depends on the others before it changes anything. Ask it to rename a column, add a metric or explain an inherited project, and it edits each affected file, asks before running commands, rebuilds the affected tables and lists what changed. It is offered in the browser, as a desktop app and in the terminal. The output is reviewed code, tests and written documentation. Analytics engineers use it on top of whichever data warehouse the company has.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It holds a full index of your project, rebuilds the tables after a change and runs the tests, then keeps the jobs running on schedule. An assistant edits one pasted file and cannot see what breaks downstream.",
+    "assistantInstead": "For a one-off query or a first lesson in SQL, ask an assistant. You do not need a project around it."
+  },
+  "bestFor": "Teams with a data warehouse whose reports disagree because the logic lives in scattered queries.",
+  "notFor": "Anyone without a warehouse, or teams wanting a fully finished agent today, since Wizard is still labelled beta or preview.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 100,
+  "pricingNote": "Developer plan is free for one seat and 3,000 model builds a month. Starter is $100 per user a month with five seats. Wizard has a 30-day trial with $100 of credit, then charges by tokens used. Checked 2026-12-20.",
+  "integrations": [
+    "Snowflake",
+    "Databricks",
+    "GitHub",
+    "GitLab",
+    "Azure OpenAI",
+    "MCP"
+  ],
+  "alternatives": [
+    "Snowflake CoCo",
+    "Databricks Genie Code",
+    "Altimate Code",
+    "Coalesce"
+  ],
+  "useCases": [
+    {
+      "slug": "data-engineering-assistance",
+      "fitScore": 87,
+      "bestFor": "Safe changes across a large set of connected tables, with tests and documentation kept in step.",
+      "limitations": "The agent is in beta or preview and metered by token. The wider benefit needs the project discipline dbt asks for.",
+      "implementationNote": "Try it on a column rename in a copy of your project and compare its list of affected files with your own."
+    }
+  ],
+  "evidence": "An Information Lab analytics engineer tested Wizard on their own project: it carried a column rename through every file, rebuilt the tables and found a broken test they had missed.",
+  "sources": [
+    "https://www.getdbt.com/pricing",
+    "https://www.getdbt.com/product/dbt-wizard",
+    "https://docs.getdbt.com/docs/platform/wizard-platform?version=2.0",
+    "https://www.theinformationlab.co.uk/community/blog/inside-dbt-wizard-the-agent-built-for-analytics-engineers/"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "cvat",
+  "name": "CVAT",
+  "vendor": "CVAT.ai",
+  "websiteUrl": "https://www.cvat.ai/",
+  "slice": "data-and-ml-engineering",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Draws and checks boxes, outlines and tracks on images, video and 3D scans to train vision models.",
+  "longDescription": "CVAT is a drawing and checking desk for image data. People mark objects with boxes, outlines, skeleton points or 3D cuboids, and the software follows an object between video frames so it need not be redrawn each time. Built-in segmentation models outline an object from a click, and a batch run can pre-mark a whole set. Reviewers leave comments, and hidden test images measure how accurate each person is. It exports to the common formats used for training. You can use the website, or run the free version on your own server. Computer vision engineers, university labs and outsourced labelling teams use it, and it now handles audio clips too.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It produces pixel-accurate masks and frame-by-frame tracks in training formats, with accuracy checks on each person. An assistant can describe a photo but does not return reliable outlines across thousands of frames.",
+    "assistantInstead": "To count or describe objects in a few photos, upload them to an assistant. No training set is needed."
+  },
+  "bestFor": "Vision teams and labs on a budget who have their own people to do the marking.",
+  "notFor": "Text-heavy projects, or companies that want dataset search and model error analysis in the same place.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 33,
+  "pricingNote": "Community edition is free to self-host. Online has a small free tier. Solo is $33 a month, or $23 billed yearly. Team is $33 per user with a two-seat minimum. Enterprise is quoted. Checked 2026-12-20.",
+  "integrations": [
+    "Amazon S3",
+    "Azure Blob Storage",
+    "Google Cloud Storage",
+    "SAM 2",
+    "SAM 3"
+  ],
+  "alternatives": [
+    "Label Studio",
+    "Encord",
+    "Roboflow"
+  ],
+  "useCases": [
+    {
+      "slug": "data-labelling",
+      "fitScore": 87,
+      "bestFor": "Image, video and 3D scan marking at a low price, hosted or on your own server.",
+      "limitations": "Little help choosing which images to label. The free hosted tier allows one project and no image export.",
+      "implementationNote": "Mark 100 images by hand first, then test whether automatic pre-marking really saves correction time."
+    }
+  ],
+  "evidence": "Open-source project with about 17,300 GitHub stars and a release on 14 December 2026. Rework's independent guide picks it for vision teams on a budget.",
+  "sources": [
+    "https://www.cvat.ai/pricing/cvat-online",
+    "https://www.cvat.ai/resources/case-studies",
+    "https://resources.rework.com/tools/ai-data-infra/best-data-labeling-platforms-2026"
+  ],
+  "checkedAt": "2026-12-20"
+}

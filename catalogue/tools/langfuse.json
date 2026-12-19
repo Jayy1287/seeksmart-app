@@ -1,0 +1,76 @@
+{
+  "slug": "langfuse",
+  "name": "Langfuse",
+  "vendor": "Langfuse (ClickHouse)",
+  "websiteUrl": "https://langfuse.com/",
+  "slice": "data-and-ml-engineering",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Records every step an AI feature takes, with its cost and score, on their cloud or on your own servers.",
+  "longDescription": "Langfuse shows a team what its chatbot or AI agent really did. A few lines of code send each question, model call, tool use, delay and cost to one place, where a bad answer can be opened and read step by step. Samples of live traffic can be scored automatically by another model, by rules, by users or by staff in a review queue. Poor answers become test cases, so a new prompt can be compared with the old one before release. Alerts and charts follow cost and quality over time. Product engineers use it daily, and support or subject experts use the review screens. The main code is open source and can be run in house.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It captures every live conversation with its steps, cost and score, and keeps the history for comparison. An assistant can judge one pasted answer but never sees what your customers were told yesterday.",
+    "assistantInstead": "If your AI feature is a prototype with ten test questions, paste the answers into an assistant and compare them by eye."
+  },
+  "bestFor": "Teams running a chatbot or AI agent in production who want low cost or must keep conversations in house.",
+  "notFor": "Forecasting or scoring models built on tables, where changes in the input data matter more than wording.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 29,
+  "pricingNote": "Free cloud plan covers 50,000 units a month and two users. Core is $29 a month with 100,000 units, then $8 per extra 100,000. Self-hosting is free, with a licence key for some add-ons. Checked 2026-12-20.",
+  "integrations": [
+    "OpenTelemetry",
+    "OpenAI",
+    "Anthropic",
+    "LiteLLM",
+    "PostHog",
+    "Mixpanel",
+    "Slack"
+  ],
+  "alternatives": [
+    "Arize AX",
+    "Braintrust",
+    "LangSmith",
+    "Giskard"
+  ],
+  "useCases": [
+    {
+      "slug": "ml-monitoring",
+      "fitScore": 91,
+      "bestFor": "Tracing, scoring and comparing live chatbot and agent answers at a low entry price.",
+      "limitations": "Weak fit for classic prediction models. Running it yourself means looking after several databases.",
+      "implementationNote": "Log one feature for two weeks, read 50 poor answers, and only then write automatic scoring rules."
+    },
+    {
+      "slug": "agent-building",
+      "fitScore": 66,
+      "bestFor": "Versioning prompts and testing changes to an agent before release.",
+      "limitations": "It does not build or host the agent. It shows and tests what your own code does.",
+      "implementationNote": "Keep prompts in Langfuse and require a test run on saved cases before each change goes live."
+    }
+  ],
+  "evidence": "InfoWorld reported ClickHouse buying it in January 2026 with a promise to keep it open source. Canva, Khan Academy, Merck and the German bank DKB appear in named case studies.",
+  "sources": [
+    "https://langfuse.com/pricing",
+    "https://langfuse.com/users",
+    "https://langfuse.com/self-hosting",
+    "https://www.infoworld.com/article/4118621/clickhouse-buys-langfuse-as-data-platforms-race-to-own-the-ai-feedback-loop.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

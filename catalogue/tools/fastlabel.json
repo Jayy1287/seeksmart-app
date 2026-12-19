@@ -1,0 +1,70 @@
+{
+  "slug": "fastlabel",
+  "name": "FastLabel",
+  "vendor": "FastLabel Inc.",
+  "websiteUrl": "https://fastlabel.ai/",
+  "slice": "data-and-ml-engineering",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Japanese platform and labelling service that prepares training data for factories, vehicles and robots.",
+  "longDescription": "FastLabel offers Japanese companies two routes to training data. A team can use its browser-based tool to label images, video, audio, text and 3D scans, with automatic first passes and an approval step. Or it can hand the job to FastLabel's own staff, who agree the rules, do the labelling and check it in stages. Many buyers mix the two. The company also helps collect data, and a 2026 research project with a car maker is recording how skilled workers do their jobs. Finished sets come out in common formats for training. Manufacturers, car makers, builders and research bodies use it, mostly where documents, staff and support need to be in Japanese.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "professional-output"
+    ],
+    "why": "Trained people collect and check labelled data from real Japanese workplaces, with software that keeps the approval trail. An assistant cannot gather that data or stand behind the accuracy of 100,000 labels.",
+    "assistantInstead": "To sort a few hundred Japanese texts into groups, an assistant will do it in minutes."
+  },
+  "bestFor": "Japanese companies that need training data made or checked by people who speak the language of the work.",
+  "notFor": "Buyers outside Japan, small hobby projects, or anyone who wants to sign up online and see a price.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "automotive-and-mobility",
+    "construction-and-engineering",
+    "science-and-academia"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Japanese company with service, documentation and sales in Japanese. No evidence of sales outside Japan was found."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only. A Japanese review site mentions simple image boxes from 5 yen each as a rough guide, with medical, 3D and language work priced quite differently. Vendor pricing could not be read. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Encord",
+    "SuperAnnotate",
+    "Label Studio"
+  ],
+  "useCases": [
+    {
+      "slug": "data-labelling",
+      "fitScore": 82,
+      "bestFor": "Outsourced or shared labelling of Japanese images, video, speech and sensor data.",
+      "limitations": "Sold through sales staff in Japanese, with no public price or instant sign-up.",
+      "implementationNote": "Send a 200-item sample with your own answers and compare their first delivery before signing for volume."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 61,
+      "bestFor": "Japanese manufacturers turning skilled workers' know-how into data for robots and AI.",
+      "limitations": "Covers only the data preparation stage, and the skilled-worker project is still research.",
+      "implementationNote": "Start with one task a retiring expert does, and film it under an agreed consent policy."
+    }
+  ],
+  "evidence": "Panasonic said in 2024 that it uses the service and is investing in it. In May 2026 Japan's industry ministry and NEDO chose it for a factory data project. The vendor's site could not be read.",
+  "sources": [
+    "https://news.panasonic.com/global/press/en240909-8",
+    "https://prtimes.com/main/html/rd/p/000000198.000065427.html",
+    "https://thebridge.jp/2024/09/fastlabel-series-b2-round-funding",
+    "https://saiteki-ai.com/development/ai-model/fastlabel-how-to-use/"
+  ],
+  "checkedAt": "2026-12-20"
+}

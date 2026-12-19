@@ -1,0 +1,8 @@
+{
+  "slug": "braintrust",
+  "name": "Braintrust",
+  "websiteUrl": "https://www.braintrust.dev/",
+  "slice": "data-and-ml-engineering",
+  "reason": "A capable testing and tracing platform for AI products, but it overlaps heavily with Langfuse and Arize AX, whose paid plans start at $29 and $50 a month against $249 here, and on-premises hosting is limited to its enterprise plan. A close near miss.",
+  "checkedAt": "2026-12-20"
+}

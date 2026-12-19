@@ -1,0 +1,73 @@
+{
+  "slug": "monte-carlo",
+  "name": "Monte Carlo",
+  "vendor": "Monte Carlo Data",
+  "websiteUrl": "https://montecarlo.ai/",
+  "slice": "data-and-ml-engineering",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Watches company data and AI agents around the clock, warns when something looks wrong and traces the cause.",
+  "longDescription": "Monte Carlo connects to a data warehouse, its loading jobs and its dashboards, then learns what normal looks like for each table. When a table is late, half empty or full of odd values, it sends an alert that shows which reports are affected. Its agents suggest what to watch and gather query history and changes to explain a fault. The same platform now watches machine learning models and AI agents as well. Output is a queue of incidents with probable causes and a map of what depends on what. Data teams at mid-size and large companies use it so that they hear about bad numbers before the finance director does.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It checks thousands of tables day and night against learned patterns and follows a fault upstream through live job history. An assistant looks only when asked, at whatever you show it.",
+    "assistantInstead": "To sanity-check one spreadsheet or write a few data tests, an assistant will do the job."
+  },
+  "bestFor": "Mid-size and large data teams with many tables, several systems and people who lose trust when a report is wrong.",
+  "notFor": "Small teams with a handful of tables, or anyone who needs a public price before speaking to sales.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Credit-based, with Start, Scale and Enterprise tiers. Start covers up to 10 users and 1,000 monitors. No prices are shown, so a quote is needed. Checked 2026-12-20.",
+  "integrations": [
+    "Databricks",
+    "Snowflake",
+    "LangChain",
+    "PostgreSQL",
+    "SQL Server",
+    "MySQL",
+    "Azure Data Lake"
+  ],
+  "alternatives": [
+    "Metaplane",
+    "Anomalo",
+    "Elementary"
+  ],
+  "useCases": [
+    {
+      "slug": "data-engineering-assistance",
+      "fitScore": 80,
+      "bestFor": "Finding and explaining broken or late data across a large warehouse.",
+      "limitations": "It diagnoses faults and leaves the repair to you. Reviewers report noisy alerts until it is tuned.",
+      "implementationNote": "Begin with the twenty tables behind your most-read reports and tune alerts before adding more."
+    },
+    {
+      "slug": "ml-monitoring",
+      "fitScore": 73,
+      "bestFor": "Teams whose model problems usually start with bad incoming data.",
+      "limitations": "Agent and model watching is newer here than table monitoring, and evaluation depth is less than in specialist tools.",
+      "implementationNote": "Link each model to its source tables so a bad load and a bad answer show up in one incident."
+    }
+  ],
+  "evidence": "G2's August 2026 guide reports over 500 reviews averaging 4.3 of 5, with 87% willing to recommend it. The same reviewers complain of noisy alerts early on.",
+  "sources": [
+    "https://montecarlo.ai/request-for-pricing",
+    "https://montecarlo.ai/customers",
+    "https://learn.g2.com/best-data-observability-software",
+    "https://resources.rework.com/tools/ai-agents/best-ai-agents-for-data-engineering-2026"
+  ],
+  "checkedAt": "2026-12-20"
+}

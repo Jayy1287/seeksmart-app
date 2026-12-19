@@ -1,0 +1,72 @@
+{
+  "slug": "label-studio",
+  "name": "Label Studio",
+  "vendor": "HumanSignal",
+  "websiteUrl": "https://labelstud.io/",
+  "slice": "data-and-ml-engineering",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Free, self-hosted workbench where people tag text, audio, images or AI answers to create training data.",
+  "longDescription": "Label Studio gives a team one screen for marking up examples that a model will learn from. You load text, PDFs, recordings, photos, video or sensor readings, pick or design the marking screen, and share out the work. A model can propose tags first so that people only correct them. It is also used to score chatbot answers side by side. Finished work exports in standard formats or passes to a training job through its programming interface. The community edition runs on your own computer or server. Paid plans add hosting, reviewer roles and quality checks. Researchers, machine learning engineers and small annotation teams use it most.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It shares thousands of items among several people, keeps every decision and reviewer correction, and exports clean records for training. An assistant can guess labels but cannot run or record a human review process.",
+    "assistantInstead": "For a few hundred short texts with obvious categories, ask an assistant to tag a pasted table and spot-check it."
+  },
+  "bestFor": "Teams handling mixed data types, or private data that must stay on their own servers.",
+  "notFor": "Large 3D or long-video projects, or teams that need to hire the people who do the labelling.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 99,
+  "pricingNote": "Community edition is free under the Apache 2.0 licence. Hosted Starter is $99 a month plus $49 for each extra user, up to 12 users. Enterprise is quoted. Checked 2026-12-20.",
+  "integrations": [
+    "Databricks Unity Catalog",
+    "Amazon S3",
+    "Azure Blob Storage",
+    "Google Cloud Storage",
+    "Python SDK"
+  ],
+  "alternatives": [
+    "CVAT",
+    "Encord",
+    "SuperAnnotate"
+  ],
+  "useCases": [
+    {
+      "slug": "data-labelling",
+      "fitScore": 88,
+      "bestFor": "Text, audio and mixed data labelled by your own people, including side-by-side rating of AI answers.",
+      "limitations": "The free edition has no reviewer roles or sign-on control, and running it safely on a server is your job.",
+      "implementationNote": "Write a one-page labelling guide and have two people tag the same 50 items before scaling up."
+    },
+    {
+      "slug": "ml-monitoring",
+      "fitScore": 62,
+      "bestFor": "Adding human review to samples of live AI output.",
+      "limitations": "It collects judgements but does not watch live traffic or raise alerts, so pair it with a monitoring tool.",
+      "implementationNote": "Send a weekly random sample plus every low-rated answer to reviewers."
+    }
+  ],
+  "evidence": "The open-source project has about 28,900 GitHub stars with code changes this week. Rework's December 2026 buyer guide names it first choice for teams with their own annotators.",
+  "sources": [
+    "https://humansignal.com/pricing/",
+    "https://labelstud.io/",
+    "https://github.com/HumanSignal/label-studio",
+    "https://resources.rework.com/tools/ai-data-infra/best-data-labeling-platforms-2026"
+  ],
+  "checkedAt": "2026-12-20"
+}

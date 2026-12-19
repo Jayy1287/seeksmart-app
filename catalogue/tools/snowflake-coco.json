@@ -1,0 +1,65 @@
+{
+  "slug": "snowflake-coco",
+  "name": "Snowflake CoCo",
+  "vendor": "Snowflake",
+  "websiteUrl": "https://www.snowflake.com/en/product/features/cortex-code/",
+  "slice": "data-and-ml-engineering",
+  "categorySlug": "data-analysis",
+  "shortDescription": "A coding agent for Snowflake that queries your live account, builds dbt projects and tracks what queries cost.",
+  "longDescription": "CoCo, first released as Cortex Code, works in the Snowflake web console, as a desktop editor and in a terminal. It connects with your existing sign-in and follows your role, so it sees only the tables you may see. It can list what is in an account, write and run queries, create dbt models with tests, work on files in a local project and report which queries burn the most credits. In the web console, proposed changes appear as a before-and-after view for approval. Results are SQL, Python, dbt files and small data apps. Data engineers and analysts use it, and account administrators use it to look into spending.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It runs queries in your own account, reads the catalogue and query history, and checks its work against real results. An assistant can only guess at table names, costs and permissions.",
+    "assistantInstead": "For general SQL syntax questions, or code that never touches Snowflake, an assistant is enough."
+  },
+  "bestFor": "Engineers and analysts who spend most of the day in Snowflake, with or without dbt.",
+  "notFor": "Teams with no Snowflake account, or anyone needing a fixed monthly bill for heavy use.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Needs cross-region inference enabled. The desktop and terminal versions are not offered to government or sovereign accounts."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Account holders pay by tokens used, plus normal computing charges. An individual subscription with a 30-day trial also exists, but its price could not be read because the sign-up page blocks automated reading. One reviewer's month came to about $215 in credits. Checked 2026-12-20.",
+  "integrations": [
+    "dbt",
+    "Apache Airflow",
+    "VS Code",
+    "JetBrains",
+    "Microsoft Excel (preview)",
+    "Google Sheets (preview)"
+  ],
+  "alternatives": [
+    "Databricks Genie Code",
+    "dbt",
+    "Altimate Code"
+  ],
+  "useCases": [
+    {
+      "slug": "data-engineering-assistance",
+      "fitScore": 91,
+      "bestFor": "Writing, running and tuning Snowflake SQL and building dbt projects from a plain request.",
+      "limitations": "Costs add up in long sessions, and it will happily scan a huge table on too small a warehouse.",
+      "implementationNote": "Set the daily credit limit per user first, then trial it on a copy of one real project."
+    }
+  ],
+  "evidence": "A Capital One Software writer ran it across five test areas on a 10TB public benchmark and published the prompts. It built a 21-file dbt project and failed openly when queries timed out, though costs mounted.",
+  "sources": [
+    "https://docs.snowflake.com/en/user-guide/cortex-code/cortex-code",
+    "https://docs.snowflake.com/en/user-guide/cortex-code/credit-usage-limit",
+    "https://capitalonesoftware.com/blog/snowflake-coco-cli"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,8 @@
+{
+  "slug": "metaplane",
+  "name": "Metaplane",
+  "websiteUrl": "https://www.metaplane.dev/",
+  "slice": "data-and-ml-engineering",
+  "reason": "Well reviewed, with a free tier for 10 tables, but it now belongs to Datadog and the newest entry seen in its own change log is dated February 2025. No evidence was found that the standalone product is still being developed.",
+  "checkedAt": "2026-12-20"
+}

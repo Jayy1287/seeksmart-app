@@ -1,0 +1,70 @@
+{
+  "slug": "arize-ax",
+  "name": "Arize AX",
+  "vendor": "Arize AI (Dynatrace)",
+  "websiteUrl": "https://arize.com/",
+  "slice": "data-and-ml-engineering",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Monitors both prediction models and AI agents, flags recurring faults and tests whether a fix really helped.",
+  "longDescription": "Arize AX covers two kinds of AI in one account. For prediction models, such as price or fraud scores, a team logs predictions and real outcomes, and the service charts accuracy, drift and data faults and traces a drop to the slice of customers or records behind it. For chatbots and agents it records each run, scores the answers and groups repeated failures into issues with suggested fixes. Experiments then compare the old and new version on the same cases. Staff can add their own ratings through review queues. Machine learning and AI product teams at larger companies use it, and a free tier lets one developer try it.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It compares live predictions with real outcomes day after day and finds the group of cases where quality fell. An assistant has no view of your model traffic and cannot warn you when behaviour shifts.",
+    "assistantInstead": "For a one-time check of a model's results, upload a sample file to an assistant and ask for error rates by group."
+  },
+  "bestFor": "Companies running prediction models and AI agents side by side that want one place to watch both.",
+  "notFor": "Teams that want the whole product on their own servers without an enterprise contract.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 50,
+  "pricingNote": "Free plan has 25,000 trace steps a month kept 15 days. Pro is $50 a month for 50,000 steps kept 30 days. Enterprise, including self-hosting, is quoted. Checked 2026-12-20.",
+  "integrations": [
+    "OpenTelemetry",
+    "MCP"
+  ],
+  "alternatives": [
+    "Langfuse",
+    "Braintrust",
+    "Fiddler",
+    "Evidently"
+  ],
+  "useCases": [
+    {
+      "slug": "ml-monitoring",
+      "fitScore": 92,
+      "bestFor": "Watching classic prediction models and AI agents together, with drift, accuracy and cause-finding.",
+      "limitations": "Prediction model features must be switched on in settings. Dynatrace is the new owner, so packaging may change.",
+      "implementationNote": "Log one model's predictions and outcomes first, and agree who acts when an alert fires."
+    },
+    {
+      "slug": "agent-building",
+      "fitScore": 65,
+      "bestFor": "Comparing versions of an agent on saved cases before release.",
+      "limitations": "Its main job is testing and watching. Features for running managed agents are limited to the enterprise plan.",
+      "implementationNote": "Turn real failures into a standing test set and rerun it at every change."
+    }
+  ],
+  "evidence": "TechTarget reported Dynatrace's $915m deal for Arize in August 2026 with outside analyst comment. Uber, Booking.com, Tripadvisor and LG Uplus appear in named case studies.",
+  "sources": [
+    "https://arize.com/pricing/",
+    "https://arize.com/customers/",
+    "https://arize.com/docs/ax/machine-learning",
+    "https://www.techtarget.com/it-strategy/news/366648773/Dynatrace-acquires-Arize-for-AI-agent-development"
+  ],
+  "checkedAt": "2026-12-20"
+}

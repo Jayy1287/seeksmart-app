@@ -1,0 +1,8 @@
+{
+  "slug": "sagemaker-ground-truth",
+  "name": "Amazon SageMaker Ground Truth",
+  "websiteUrl": "https://aws.amazon.com/sagemaker/groundtruth/",
+  "slice": "data-and-ml-engineering",
+  "reason": "A December 2026 buyer guide reports that AWS has closed it to new customers and plans no new features, so a new reader cannot start using it.",
+  "checkedAt": "2026-12-20"
+}

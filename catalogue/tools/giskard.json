@@ -1,0 +1,73 @@
+{
+  "slug": "giskard",
+  "name": "Giskard",
+  "vendor": "Giskard AI",
+  "websiteUrl": "https://www.giskard.ai/",
+  "slice": "data-and-ml-engineering",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Attacks and quizzes your chatbot before the public does, then reports what to fix and retests it.",
+  "longDescription": "Giskard, based in France, finds the ways an AI assistant can be tricked or give wrong answers. Automated probes try to make it leak private data, ignore its rules, agree with false claims or refuse fair questions, including over several messages. It also builds test questions from your own documents to check accuracy. Staff who know the subject can review the results on screen without code. You receive ranked findings and a clear release or fix verdict, and tests can be repeated on a schedule. A newer product blocks unsafe replies in live use. Banks, insurers and manufacturers use it before opening a chatbot to customers. Security and compliance staff should review its findings.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It runs a maintained library of multi-step attacks against your live chatbot and repeats them as new tricks appear. An assistant can suggest a few trick questions but will not run or score hundreds of them.",
+    "assistantInstead": "For an internal prototype with no private data, ask an assistant for twenty awkward questions and try them yourself."
+  },
+  "bestFor": "Organisations about to put a chatbot in front of customers, especially in regulated European sectors.",
+  "notFor": "Classic prediction models, or teams that mainly want daily cost and speed charts.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "insurance-operations",
+    "healthcare-operations",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "A basic open-source Python version is free. The professional platform is priced on request, and startups were being offered one free audit. Checked 2026-12-20.",
+  "integrations": [
+    "Python SDK"
+  ],
+  "alternatives": [
+    "Fiddler",
+    "Langfuse",
+    "Promptfoo"
+  ],
+  "useCases": [
+    {
+      "slug": "ml-monitoring",
+      "fitScore": 80,
+      "bestFor": "Finding unsafe or wrong chatbot answers before launch and retesting after every change.",
+      "limitations": "Built for chat and agent systems, with less on live cost and speed. No public price for the full platform.",
+      "implementationNote": "Test a staging copy first, agree which failures block release, and schedule a rerun after each update."
+    },
+    {
+      "slug": "penetration-testing",
+      "fitScore": 70,
+      "bestFor": "Attack testing aimed at AI assistants, such as rule-breaking and data leaks.",
+      "limitations": "It does not test your network, website or wider systems, and a clean scan is no guarantee of safety.",
+      "implementationNote": "Add it to the normal security test before release, not in place of it."
+    }
+  ],
+  "evidence": "Tech.eu reported in May 2026 that Mistral, BNP Paribas, AXA and Doctolib use its testing platform. The French bank BPCE is a detailed case study, though published by Giskard.",
+  "sources": [
+    "https://www.giskard.ai/",
+    "https://www.giskard.ai/pricing",
+    "https://docs.giskard.ai/",
+    "https://tech.eu/2026/05/07/meet-the-french-startup-fixing-the-guardrail-gap-holding-enterprise-AI-back"
+  ],
+  "checkedAt": "2026-12-20"
+}

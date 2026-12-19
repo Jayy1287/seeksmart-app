@@ -1,0 +1,8 @@
+{
+  "slug": "databricks-assistant",
+  "name": "Databricks Assistant",
+  "websiteUrl": "https://www.databricks.com/product/databricks-assistant",
+  "slice": "data-and-ml-engineering",
+  "reason": "Renamed to databricks-genie-code. Databricks Assistant is now Genie Code, and the old product and documentation addresses lead to Genie Code pages.",
+  "checkedAt": "2026-12-20"
+}

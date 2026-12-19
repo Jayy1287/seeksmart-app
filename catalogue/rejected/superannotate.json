@@ -1,0 +1,8 @@
+{
+  "slug": "superannotate",
+  "name": "SuperAnnotate",
+  "websiteUrl": "https://www.superannotate.com/",
+  "slice": "data-and-ml-engineering",
+  "reason": "A strong labelling platform with a services arm and recent named customers. Left out only because Encord covers complex media, Label Studio covers text and answer rating, and its plan prices are not published. First choice if the slice gains a place.",
+  "checkedAt": "2026-12-20"
+}

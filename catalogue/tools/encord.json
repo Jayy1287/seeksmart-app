@@ -1,0 +1,76 @@
+{
+  "slug": "encord",
+  "name": "Encord",
+  "vendor": "Cord Technologies",
+  "websiteUrl": "https://encord.com/",
+  "slice": "data-and-ml-engineering",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Labels and sorts large sets of video, medical scans and robot sensor data, and finds the examples worth labelling.",
+  "longDescription": "Encord covers the stages before and after labelling as well as the labelling itself. Teams connect their cloud storage, search millions of images or clips for duplicates, odd cases and gaps, and send only the useful ones to be marked. Labelling handles video, audio, documents, medical scan files and laser scans, with object tracking and several review steps. After training, it compares model predictions with the labels to show where the model fails and what to collect next. The output is a versioned dataset with a record of who approved what. Robotics, vehicle, medical device and sports analysis teams use it.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It searches, marks and checks video, medical scan and laser data at a scale of millions of items, then shows where a model fails. An assistant cannot open most of these files or hold such a collection.",
+    "assistantInstead": "If you have a small folder of ordinary photos or text, a free labelling tool or an assistant is enough."
+  },
+  "bestFor": "Product teams building vision or robot models from large amounts of video, scans or sensor data.",
+  "notFor": "Students, one-off projects and buyers who need to see a price before talking to anyone.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "automotive-and-mobility",
+    "healthcare-operations",
+    "manufacturing-and-logistics",
+    "agriculture-and-food",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Starter, Team and Enterprise plans are listed without prices, so a quote is needed. Medical scan, laser scan and private hosting options cost extra. Checked 2026-12-20.",
+  "integrations": [
+    "Segment Anything Model 2",
+    "API and SDK"
+  ],
+  "alternatives": [
+    "CVAT",
+    "V7 Darwin",
+    "SuperAnnotate",
+    "Label Studio"
+  ],
+  "useCases": [
+    {
+      "slug": "data-labelling",
+      "fitScore": 90,
+      "bestFor": "Complex video, medical and sensor data where choosing the right examples matters as much as marking them.",
+      "limitations": "No public price, and several data types are paid extras. Reviewers find the automation fiddly to set up.",
+      "implementationNote": "Ask for a pilot on your hardest 500 clips and measure review corrections, not only speed."
+    },
+    {
+      "slug": "ml-monitoring",
+      "fitScore": 66,
+      "bestFor": "Vision teams wanting to find which kinds of image a model gets wrong before retraining.",
+      "limitations": "It assesses models on datasets. It is not a live alerting service for production traffic.",
+      "implementationNote": "Load last quarter's failures and compare them with the training set to see what was missing."
+    }
+  ],
+  "evidence": "SiliconANGLE reported a $60m round in February 2026 and named Woven by Toyota, Zipline and Skydio as clients. G2 shows 4.8 of 5 from over 60 reviews.",
+  "sources": [
+    "https://encord.com/pricing/",
+    "https://encord.com/customers/",
+    "https://siliconangle.com/2026/02/26/physical-ai-data-infrastructure-startup-encord-lands-60m-accelerate-intelligent-robot-drone-development/",
+    "https://learn.g2.com/best-data-labeling-tools"
+  ],
+  "checkedAt": "2026-12-20"
+}

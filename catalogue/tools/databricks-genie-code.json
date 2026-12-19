@@ -1,0 +1,69 @@
+{
+  "slug": "databricks-genie-code",
+  "name": "Databricks Genie Code",
+  "vendor": "Databricks",
+  "websiteUrl": "https://www.databricks.com/product/genie/code",
+  "slice": "data-and-ml-engineering",
+  "categorySlug": "data-analysis",
+  "shortDescription": "An agent inside Databricks that writes and runs pipelines, queries and notebooks against your governed tables.",
+  "longDescription": "Genie Code replaced Databricks Assistant in 2026. It sits beside notebooks, the SQL editor, the pipeline editor, dashboards and the machine learning tracking screens. Given a task, it looks up the right tables and their history, plans the steps, runs code, reads the result and fixes its own errors. An engineer can ask it to build a pipeline, explain a failed job or draft a dashboard. It works under the permissions of the person asking, and each action can be set to need approval. The output is ordinary Databricks code and assets that a colleague can review. Data engineers, analysts and data scientists whose company already runs on Databricks are the natural users.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It runs code against your real tables, under your own access rights, with table definitions and lineage to hand. An assistant sees only the snippets you paste and cannot run or check the pipeline.",
+    "assistantInstead": "For explaining a Spark error or drafting a single query with no sensitive data, paste it into ChatGPT or Claude."
+  },
+  "bestFor": "Data teams whose tables, notebooks and scheduled jobs already live in Databricks.",
+  "notFor": "Companies on another data platform, or a lone analyst with a few spreadsheets.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Full agent features depend on the workspace region. Outside the Americas and Europe, the Databricks-hosted model needs cross-region processing switched on."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Each named user gets 150 DBUs of model use a month free, worth $10.50 in US East, then pays by consumption. Computing time is billed separately. Choosing a specific model costs 1.2 times its list price with no free allowance. Checked 2026-12-20.",
+  "integrations": [
+    "Unity Catalog",
+    "MLflow",
+    "Lakeflow",
+    "MCP servers"
+  ],
+  "alternatives": [
+    "Snowflake CoCo",
+    "dbt",
+    "Altimate Code"
+  ],
+  "useCases": [
+    {
+      "slug": "data-engineering-assistance",
+      "fitScore": 90,
+      "bestFor": "Building and repairing pipelines and notebooks on tables governed in Databricks.",
+      "limitations": "Of no use outside Databricks. Some regions need cross-region processing for the full agent.",
+      "implementationNote": "Start with approval of each action switched on and set a monthly budget before opening it to the whole team."
+    },
+    {
+      "slug": "predictive-modelling",
+      "fitScore": 74,
+      "bestFor": "Data scientists who track experiments in MLflow and want help with features, training code and comparison.",
+      "limitations": "It speeds up the code but does not decide whether the target or the test set is sensible.",
+      "implementationNote": "Give it one past project with a known answer and compare its model with yours."
+    }
+  ],
+  "evidence": "InfoWorld reported the March 2026 launch with several outside analysts judging it useful for pipeline work. The measured success rates found are Databricks' own.",
+  "sources": [
+    "https://docs.databricks.com/aws/en/genie-code/",
+    "https://www.databricks.com/product/pricing/genie",
+    "https://www.infoworld.com/article/4144820/databricks-launches-genie-code-to-automate-data-science-and-engineering-tasks.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

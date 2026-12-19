@@ -1,0 +1,205 @@
+{
+  "slice": "data-and-ml-engineering",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps here when it is connected to the live data: it can trace a column through hundreds of tables, rebuild and test them, or watch a model every day. Labelling tools make human judgement faster and easier to check, but people still set the rules. No tool here can decide what a number should mean, whether a label is fair, or who must act on a warning.",
+  "useCases": [
+    {
+      "slug": "data-engineering-assistance",
+      "outcome": "Reports rest on tested tables that can be changed without breaking something else.",
+      "painPoints": [
+        "One small change breaks three reports nobody knew were linked",
+        "The only person who understands the queries is always busy",
+        "Wrong numbers are spotted by the boss before the data team"
+      ],
+      "requiredInputs": [
+        "Access to the data warehouse with a read-only login to start",
+        "The existing queries or project files under version control",
+        "An agreed definition for the main business figures"
+      ],
+      "successMetrics": [
+        "Time from request to working table",
+        "Reports broken by a change each month",
+        "Data faults found by the team before users"
+      ],
+      "implementationSteps": [
+        "Pick one pipeline that often causes trouble",
+        "Connect the agent to a test copy with limited rights",
+        "Have an engineer review every change and test result",
+        "Set a spending limit, then widen access"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "Our sales report and finance report never show the same number",
+        "The guy who built our database left and nobody dares touch it",
+        "I changed one column and half the dashboards went blank",
+        "It takes three weeks to get a new report out of the data team",
+        "I spend all day copying data from one system into another",
+        "How do I find out a number is wrong before my boss does?",
+        "Nobody ever wrote down what any of these tables mean",
+        "Our cloud data bill keeps going up and I cannot tell why"
+      ]
+    },
+    {
+      "slug": "data-labelling",
+      "outcome": "A checked set of examples that teaches a model the right answer, with a record of who decided what.",
+      "painPoints": [
+        "Two people label the same item differently",
+        "Thousands of photos or calls sit unused because nobody has sorted them",
+        "Private data cannot be sent to an outside website"
+      ],
+      "requiredInputs": [
+        "A few hundred typical and awkward examples",
+        "A written guide saying what each label means",
+        "People who know the subject and time set aside for checking"
+      ],
+      "successMetrics": [
+        "Agreement between two people on the same items",
+        "Labels corrected at review",
+        "Cost per accepted item"
+      ],
+      "implementationSteps": [
+        "Write the rules with ten clear and ten difficult examples",
+        "Have two people label the same 50 items and settle differences",
+        "Add automatic first guesses only once people agree",
+        "Check a random sample of every batch"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-8 weeks",
+      "asks": [
+        "We have thousands of photos and someone needs to mark what is in each one",
+        "I want a computer to recognise our products but it needs examples first",
+        "My team keeps disagreeing about which pile things belong in",
+        "How do I teach it what a bad weld looks like?",
+        "We recorded hundreds of calls and need them tagged by topic",
+        "I need people to draw round the tumour on each scan for our research",
+        "Is there somewhere to pay people to sort all this for us?",
+        "These files are confidential so they cannot go on some website"
+      ]
+    },
+    {
+      "slug": "ml-monitoring",
+      "outcome": "Bad predictions and wrong AI answers are noticed and fixed before they hurt many people.",
+      "painPoints": [
+        "The chatbot said something wrong and you heard about it from a customer",
+        "A model that worked last year has slowly become worse",
+        "Nobody can tell whether the latest change helped or harmed"
+      ],
+      "requiredInputs": [
+        "A log of what the AI was asked and what it answered or predicted",
+        "Real outcomes or a sample of human ratings",
+        "A named person who can pause or roll back the system"
+      ],
+      "successMetrics": [
+        "Time between a fault starting and someone noticing",
+        "Share of sampled answers rated acceptable",
+        "Faults found in testing compared with live use"
+      ],
+      "implementationSteps": [
+        "Log one live AI feature, with personal data removed where possible",
+        "Read 50 real answers and list the kinds of failure",
+        "Build tests and alerts for the failures that matter",
+        "Rerun the tests before every change"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-4 weeks",
+      "asks": [
+        "Our chatbot told a customer something that was completely wrong",
+        "How do I know what the website assistant is saying to people?",
+        "The forecasts used to be good and now they are way off",
+        "Someone tricked our bot into offering a silly discount",
+        "We changed the instructions and now I cannot tell if it is better or worse",
+        "Can I test it properly before we let the public use it?",
+        "The AI bill doubled this month and nobody knows what caused it",
+        "My manager wants proof that the computer is treating people fairly"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "catch-wrong-ai-answers-early",
+      "name": "Catch wrong AI answers before customers complain",
+      "description": "Record what a live chatbot or model says, score a sample every day and turn each failure into a test that runs before the next change.",
+      "painPoint": "Most teams learn about a bad answer from an angry customer, with no record of what was said or why.",
+      "expectedBenefit": "Faults are seen within hours, and changes are judged on evidence instead of opinion.",
+      "startingPoint": "Log one AI feature for two weeks and have a subject expert rate 50 answers.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Hours from first bad answer to detection",
+        "Share of sampled answers rated acceptable",
+        "Repeat failures after a fix"
+      ],
+      "businessFunction": "data-and-analytics",
+      "industries": [
+        "saas-teams",
+        "banking-and-payments",
+        "technology-and-cybersecurity",
+        "ecommerce"
+      ],
+      "useCases": [
+        "ml-monitoring",
+        "ai-customer-service-agents"
+      ]
+    },
+    {
+      "slug": "fix-mismatched-report-numbers",
+      "name": "Fix reports that show different numbers",
+      "description": "Move scattered report queries into one tested set of tables, with an agent that traces each figure to its source and a person who approves every definition.",
+      "painPoint": "Two departments bring different totals to the same meeting because each report has its own hidden logic.",
+      "expectedBenefit": "One agreed figure, and changes that show which reports they will affect.",
+      "startingPoint": "Choose one disputed number and trace it through every report that uses it.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-8 weeks",
+      "successMetrics": [
+        "Disputed figures per month",
+        "Hours spent reconciling reports",
+        "Data faults found before users notice"
+      ],
+      "businessFunction": "data-and-analytics",
+      "industries": [
+        "finance-and-accounting",
+        "ecommerce",
+        "saas-teams",
+        "manufacturing-and-logistics"
+      ],
+      "useCases": [
+        "data-engineering-assistance",
+        "bi-dashboard-analysis"
+      ]
+    },
+    {
+      "slug": "turn-expert-judgement-into-training-data",
+      "name": "Turn expert judgement into training data",
+      "description": "Capture how your best inspectors, clinicians or agents judge real cases in a shared labelling tool, so that a model can learn from agreed examples.",
+      "painPoint": "Know-how sits in a few experienced heads, and unlabelled photos, calls and scans pile up unused.",
+      "expectedBenefit": "A reusable, reviewed dataset and a clear view of where even experts disagree.",
+      "startingPoint": "Ask two experts to label the same 50 cases and discuss every difference.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "3-8 weeks",
+      "successMetrics": [
+        "Agreement between experts",
+        "Accepted labels per hour",
+        "Model errors on a held-back set"
+      ],
+      "businessFunction": "data-and-analytics",
+      "industries": [
+        "manufacturing-and-logistics",
+        "healthcare-operations",
+        "agriculture-and-food",
+        "science-and-academia"
+      ],
+      "useCases": [
+        "data-labelling",
+        "visual-inspection"
+      ]
+    }
+  ],
+  "gaps": "No labelling provider from Africa, India or Latin America was accepted: iMerit, Sama and Karya were looked at through two searches only, and no clear buying route or price was found. iMerit is also reported to have been bought by EXL in August 2026. This deserves another pass. FastLabel rests on secondary sources because its site could not be read. Independent tests are scarce for data engineering agents, where most accuracy figures come from vendors. Standalone data monitoring for small teams is thin since Metaplane joined Datadog, and nothing cheap was found with strong evidence. Several monitoring firms changed owner in 2026, so prices and packaging need rechecking."
+}

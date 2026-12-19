@@ -1,0 +1,68 @@
+{
+  "slug": "evidently",
+  "name": "Evidently",
+  "vendor": "Evidently AI",
+  "websiteUrl": "https://www.evidentlyai.com/",
+  "slice": "data-and-ml-engineering",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Free Python library that tests whether data or model results have drifted and draws the report to prove it.",
+  "longDescription": "Evidently is for people who can run Python and want to know whether a model still works. You give it an older set of data and a recent one, and it applies statistical tests to each column, checks for missing or odd values and measures accuracy where real outcomes are known. The result is a visual report, or a pass or fail that can stop a pipeline. It includes more than 100 measures and also scores chatbot answers. Reports can be scheduled and collected on a self-hosted dashboard. Data scientists, small machine learning teams and students use it, often as the first monitoring they ever put in place.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "specialised-model"
+    ],
+    "why": "It runs the same fixed statistical tests on every batch inside your pipeline, so results can be repeated and compared over months. An assistant gives a one-off opinion that may differ each time you ask.",
+    "assistantInstead": "If you just want to compare two small spreadsheets once, an assistant with file upload can chart the differences."
+  },
+  "bestFor": "Data scientists with table-based models who want dependable drift checks without buying a platform.",
+  "notFor": "Teams without Python skills, or those wanting a supplier to run it and answer the phone.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Open source under the Apache 2.0 licence. The address for its old pricing page now leads to the home page, so no current paid plan price could be confirmed. Checked 2026-12-20.",
+  "integrations": [
+    "Python"
+  ],
+  "alternatives": [
+    "NannyML",
+    "Arize AX",
+    "Fiddler"
+  ],
+  "useCases": [
+    {
+      "slug": "ml-monitoring",
+      "fitScore": 85,
+      "bestFor": "Drift and data quality checks for prediction models, free and inside your own systems.",
+      "limitations": "You must schedule it, host the dashboard and decide thresholds. The last release seen was in September 2026.",
+      "implementationNote": "Start with a weekly report on the five inputs that matter most, and set limits after a month of normal results."
+    },
+    {
+      "slug": "predictive-modelling",
+      "fitScore": 61,
+      "bestFor": "Checking a new model before launch and explaining its errors to colleagues.",
+      "limitations": "It evaluates models but does not train or improve them.",
+      "implementationNote": "Save the report from each training run beside the model so later drift has a baseline."
+    }
+  ],
+  "evidence": "An independent 2024 benchmark of three open-source tools on real building data (D3Bench) found Evidently the strongest for general drift detection. DeepL and Wise staff are quoted as users.",
+  "sources": [
+    "https://www.evidentlyai.com/",
+    "https://www.evidentlyai.com/ml-monitoring",
+    "https://github.com/evidentlyai/evidently",
+    "https://arxiv.org/abs/2404.18673"
+  ],
+  "checkedAt": "2026-12-20"
+}

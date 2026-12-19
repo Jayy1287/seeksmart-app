@@ -1,0 +1,8 @@
+{
+  "slug": "argilla",
+  "name": "Argilla",
+  "websiteUrl": "https://argilla.io/",
+  "slice": "data-and-ml-engineering",
+  "reason": "Open-source feedback and labelling tool that a December 2026 buyer guide reports is in maintenance mode, with its last release in March 2025 and no new features planned. Label Studio covers the same work.",
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "altimate-code",
+  "name": "Altimate Code",
+  "vendor": "Altimate AI",
+  "websiteUrl": "https://www.altimate.ai/",
+  "slice": "data-and-ml-engineering",
+  "categorySlug": "developer-tools",
+  "shortDescription": "Free toolkit that checks SQL, traces columns and tests dbt work inside VS Code or beside your coding agent.",
+  "longDescription": "Altimate makes two linked tools for people who write SQL and dbt. The first is a free VS Code extension, Power User for dbt, which previews query results, draws a map of where each column comes from, drafts documentation and estimates BigQuery cost before a run. The second, Altimate Code, is an open-source terminal agent. It parses SQL with fixed rules instead of guessing, compares tables row by row across warehouses, translates between SQL dialects and reports costly queries. It can run alone or hand its checks to Claude Code or Codex. Data engineers in small teams use it to bring warehouse knowledge into the editor they already have.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model"
+    ],
+    "why": "It connects to the warehouse and uses exact parsers for column tracing and row-by-row comparison, so the answer is computed, not guessed. An assistant alone has neither the schema nor the comparison engine.",
+    "assistantInstead": "If you have one query to tidy and no dbt project, paste it into an assistant and skip the setup."
+  },
+  "bestFor": "Small data teams using dbt with VS Code, especially across more than one warehouse or on a tight budget.",
+  "notFor": "Analysts who avoid the terminal, or companies wanting a supplier with long-established enterprise support.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 29,
+  "pricingNote": "Extension and open-source agent are free, with a one-time 1M token allowance or your own model key. Pro is $29 a seat a month with 20M tokens. Enterprise is quoted. Checked 2026-12-20.",
+  "integrations": [
+    "dbt",
+    "VS Code",
+    "Snowflake",
+    "BigQuery",
+    "Databricks",
+    "Redshift",
+    "Claude Code",
+    "Codex"
+  ],
+  "alternatives": [
+    "dbt",
+    "Snowflake CoCo",
+    "Databricks Genie Code"
+  ],
+  "useCases": [
+    {
+      "slug": "data-engineering-assistance",
+      "fitScore": 83,
+      "bestFor": "Column tracing, dbt tests and cross-warehouse comparison without changing platform.",
+      "limitations": "Accuracy figures come from the maker. The free no-signup model logs requests, so connect your own for private code.",
+      "implementationNote": "Install the VS Code extension first, then point the agent at a read-only warehouse login."
+    },
+    {
+      "slug": "legacy-modernisation",
+      "fitScore": 64,
+      "bestFor": "Translating SQL between warehouses and proving the new tables match the old row by row.",
+      "limitations": "It handles SQL and data only, not applications or a managed migration project.",
+      "implementationNote": "Run the comparison on one finance table before moving anything else."
+    }
+  ],
+  "evidence": "Microsoft's marketplace shows 566,249 installs of the dbt extension, and the open-source agent had a release on 12 December 2026. No independent accuracy test was found.",
+  "sources": [
+    "https://altimate.ai/pricing",
+    "https://github.com/AltimateAI/altimate-code",
+    "https://marketplace.visualstudio.com/items?itemName=innoverio.vscode-dbt-power-user"
+  ],
+  "checkedAt": "2026-12-20"
+}
