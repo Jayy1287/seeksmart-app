@@ -1,0 +1,73 @@
+{
+  "slug": "thinkcell",
+  "name": "thinkcell",
+  "vendor": "think-cell",
+  "websiteUrl": "https://www.thinkcell.com",
+  "slice": "design-and-brand",
+  "categorySlug": "presentations",
+  "shortDescription": "PowerPoint add-in that builds waterfall, Gantt and other business charts linked to Excel, with AI slide drafting.",
+  "longDescription": "thinkcell sits inside desktop PowerPoint and is aimed at people who present numbers for a living. It draws more than 40 chart types, including waterfalls, Mekkos and Gantt plans, and keeps them tied to the Excel workbook, so the slide follows when figures change. Labels, totals and text boxes arrange themselves. The AI Suite adds a chat that proposes an outline for approval, builds slides, reads Excel data to suggest charts, shortens text and translates whole decks. The outcome is an ordinary PowerPoint file. Consultants, finance teams and bankers use it for board papers and client reports that go through many rounds of changes.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "acts-in-systems"
+    ],
+    "why": "Charts stay live, editable PowerPoint objects linked to the source workbook, with layout rules for waterfalls and Gantts. An assistant makes a one-off slide, which has to be rebuilt when the numbers change.",
+    "assistantInstead": "For a few simple bar charts in a deck you will present once, ask an assistant for a PowerPoint file."
+  },
+  "bestFor": "Consulting, finance and strategy teams producing number-heavy PowerPoint decks every week.",
+  "notFor": "People who work in Google Slides, or who make occasional decks with pictures and few figures.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "consulting-and-agencies",
+    "finance-and-accounting",
+    "private-equity-and-investing",
+    "banking-and-payments"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Prices load by region and were not readable on the vendor page. A December 2026 roundup lists the AI Suite at $46.54 per user a month, billed annually, with a 30-day trial. Checked 20 December 2026.",
+  "integrations": [
+    "Microsoft PowerPoint",
+    "Microsoft Excel"
+  ],
+  "alternatives": [
+    "Beautiful.ai",
+    "Templafy",
+    "Prezent"
+  ],
+  "useCases": [
+    {
+      "slug": "presentation-creation",
+      "fitScore": 90,
+      "bestFor": "Recurring board, client or investor decks built from Excel figures.",
+      "limitations": "Needs desktop PowerPoint, costs more than general slide tools and takes practice to learn.",
+      "implementationNote": "Link one monthly report to its workbook first, then time how long the next update takes."
+    },
+    {
+      "slug": "executive-reporting",
+      "fitScore": 76,
+      "bestFor": "Monthly packs where the same charts are refreshed with new numbers.",
+      "limitations": "It presents the figures but does not gather or reconcile them.",
+      "implementationNote": "Agree one clean Excel layout per report before linking charts to it."
+    }
+  ],
+  "evidence": "Dupple's December 2026 comparison of ten presentation tools puts the AI Suite first for teams that turn Excel data into PowerPoint decks.",
+  "sources": [
+    "https://www.thinkcell.com/en",
+    "https://www.thinkcell.com/en/order/new",
+    "https://dupple.com/learn/best-presentation-software"
+  ],
+  "checkedAt": "2026-12-20"
+}

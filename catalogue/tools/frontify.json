@@ -1,0 +1,65 @@
+{
+  "slug": "frontify",
+  "name": "Frontify",
+  "vendor": "Frontify",
+  "websiteUrl": "https://www.frontify.com",
+  "slice": "design-and-brand",
+  "categorySlug": "design",
+  "shortDescription": "Online home for brand rules, logos and templates, with AI that answers staff questions and checks new artwork.",
+  "longDescription": "Frontify is a brand portal from Switzerland. The brand team keeps guidelines, approved images, logos and locked templates in one place, and staff or agencies find what they need by searching. A brand assistant answers questions from those guidelines, such as which logo goes on a dark background. A review agent compares new creative work with the rules before a person approves it. AI also tags files, spots duplicates and translates. Connected AI tools can read the same approved rules. It is bought by companies with many markets, sub-brands or outside agencies that keep using old logos and asking the same questions.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It is the live, permissioned store of approved assets, and checks can run whenever new work is added. An assistant knows only the guideline file one person uploaded and cannot stop an old logo being used.",
+    "assistantInstead": "With one brand, a short guide and a few users, keep the guide in a shared folder and give it to an assistant."
+  },
+  "bestFor": "Companies whose many teams, countries or agencies need the same current brand rules and files.",
+  "notFor": "Small firms without a brand owner, or teams that mainly need new campaign ideas.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. Cost is based on monthly active users, averaged over six months. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Templafy",
+    "Typeface",
+    "Adobe GenStudio"
+  ],
+  "useCases": [
+    {
+      "slug": "governed-brand-content",
+      "fitScore": 91,
+      "bestFor": "One current source of brand rules and assets for global teams and agencies.",
+      "limitations": "Automatic brand checks are newer than the portal, and people must still approve the work.",
+      "implementationNote": "Clear out old assets before loading, and write rules as plain do and do not statements."
+    },
+    {
+      "slug": "design-assets",
+      "fitScore": 74,
+      "bestFor": "Letting local teams adapt approved templates without a designer.",
+      "limitations": "Templates limit freedom by design; original artwork is made elsewhere.",
+      "implementationNote": "Turn the five most requested local formats into locked templates first."
+    }
+  ],
+  "evidence": "Vendor sources only: DAZN reports saving over 13,000 hours in six months, USANA over 4,000 hours a year across 25 markets; Nestlé and Lufthansa staff are quoted.",
+  "sources": [
+    "https://www.frontify.com/en/pricing",
+    "https://www.frontify.com/en/artificial-intelligence",
+    "https://www.frontify.com/en/customer-stories",
+    "https://www.frontify.com/en/kitchen/brand-check-with-specs-the-reviewer-that-knows-your-guidelines"
+  ],
+  "checkedAt": "2026-12-20"
+}

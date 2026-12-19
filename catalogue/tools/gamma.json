@@ -1,0 +1,59 @@
+{
+  "slug": "gamma",
+  "name": "Gamma",
+  "vendor": "Gamma",
+  "websiteUrl": "https://gamma.app",
+  "slice": "design-and-brand",
+  "categorySlug": "presentations",
+  "shortDescription": "Builds decks, documents and simple web pages from notes, shared as a link that shows which slides people read.",
+  "longDescription": "Gamma starts from a prompt, pasted notes or an outline and lays the content out as cards instead of fixed slides. The result can be presented, sent as a link or published as a page, and it adapts to a phone screen. You then edit by typing, swapping layouts or asking the agent. On the Pro plan the owner sees how many people opened it, how far they got and where they spent time. Files also export to PDF, PowerPoint and Google Slides, although fonts and spacing can shift. Founders, teachers, marketers and consultants use it when the message matters more than exact slide control.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "acts-in-systems"
+    ],
+    "why": "The finished piece is hosted, adapts to screen size and reports reading by slide after it is sent. An assistant hands over a static file and cannot tell you whether the client opened it.",
+    "assistantInstead": "If the person receiving it only wants a PowerPoint file, an assistant can make that directly."
+  },
+  "bestFor": "Individuals and small teams who share decks by link and want a presentable version quickly.",
+  "notFor": "Companies that require exact PowerPoint templates or complex charts tied to spreadsheets.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Gamma's pricing page could not be read. A December 2026 roundup lists a free plan with 400 one-time credits, Plus at $8 to $9 a month, Pro $18 and Team $20 per user, billing terms unclear. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Beautiful.ai",
+    "Pitch",
+    "thinkcell"
+  ],
+  "useCases": [
+    {
+      "slug": "presentation-creation",
+      "fitScore": 86,
+      "bestFor": "Pitch, teaching and client decks sent as a link and read on any device.",
+      "limitations": "PowerPoint exports can differ from the screen, and reading figures need the Pro plan.",
+      "implementationNote": "Paste your own finished outline instead of a one-line prompt, then cut the cards by a third."
+    }
+  ],
+  "evidence": "The Next Web reported in August 2026 that Gamma has over 100 million users, $100 million in yearly revenue and some customers with tens of thousands of staff on it.",
+  "sources": [
+    "https://thenextweb.com/news/gamma-grant-lee-profitable-ai-startup",
+    "https://dupple.com/learn/best-presentation-software",
+    "https://help.gamma.app/en/articles/11047329-how-do-i-track-my-gamma-s-performance-using-analytics",
+    "https://help.gamma.app/en/articles/15939201-why-doesn-t-my-exported-pdf-or-powerpoint-match-what-i-see-in-gamma"
+  ],
+  "checkedAt": "2026-12-20"
+}

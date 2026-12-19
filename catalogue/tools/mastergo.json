@@ -1,0 +1,66 @@
+{
+  "slug": "mastergo",
+  "name": "MasterGo",
+  "vendor": "Beijing Chuangzuo Meihao Technology",
+  "websiteUrl": "https://mastergo.com",
+  "slice": "design-and-brand",
+  "categorySlug": "design",
+  "shortDescription": "Chinese-language screen design tool with AI drafting, code handover and an option to run on your own servers.",
+  "longDescription": "MasterGo, known in China as Mogao Design, is a shared canvas for drawing app and web screens. A product manager can describe a page or supply a picture and get an editable prototype, which designers then refine with shared components. Developers open the same file to read sizes and copy CSS or React. It imports Figma, Sketch and Adobe XD files, so existing work can be moved across. Larger customers get single sign-on, activity logs and a private version hosted on their own servers. Chinese internet, car, logistics and state-owned companies use it when they want a local supplier and support in Chinese.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "AI output lands as editable layers in the team's live design file, using its own component library and access rules. It can also be installed inside a company network, which a general chat assistant does not offer.",
+    "assistantInstead": "For a rough page to discuss with one colleague, an assistant can produce a clickable mock-up."
+  },
+  "bestFor": "Product teams in China who need a local design platform, or one installed on private servers.",
+  "notFor": "Teams working in English or with outside partners who already share Figma files.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Website, support and contracts are in Chinese and aimed at companies in mainland China."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free starter edition for up to 3 people with 3 pages per file. Team, Enterprise and private-server editions are paid; prices were not shown on the page read. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Figma",
+    "Modao",
+    "JsDesign"
+  ],
+  "useCases": [
+    {
+      "slug": "interface-design",
+      "fitScore": 84,
+      "bestFor": "Chinese product, design and development teams sharing one set of screens.",
+      "limitations": "Interface, help and support are in Chinese, and first AI drafts depend heavily on the description.",
+      "implementationNote": "Import one live Figma or Sketch file first and check fonts and components before moving the rest."
+    },
+    {
+      "slug": "app-prototyping",
+      "fitScore": 72,
+      "bestFor": "Product managers who need a clickable draft before a designer is free.",
+      "limitations": "It makes prototypes and front-end code, not a working system with data.",
+      "implementationNote": "Load the company component library before asking for screens, so that drafts match the product."
+    }
+  ],
+  "evidence": "A July 2025 hands-on test on Chinese product site Woshipm found its AI drafts editable but limited to one page at a time. China Telecom and Sangfor are named as customers by the vendor.",
+  "sources": [
+    "https://mastergo.com/",
+    "https://mastergo.com/pricing",
+    "https://www.woshipm.com/share/6238146.html",
+    "https://www.sohu.com/a/1033859201_109800"
+  ],
+  "checkedAt": "2026-12-20"
+}

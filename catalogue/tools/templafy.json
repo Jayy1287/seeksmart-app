@@ -1,0 +1,82 @@
+{
+  "slug": "templafy",
+  "name": "Templafy",
+  "vendor": "Templafy",
+  "websiteUrl": "https://www.templafy.com",
+  "slice": "design-and-brand",
+  "categorySlug": "presentations",
+  "shortDescription": "Puts approved templates, wording and company data into Office documents so staff decks and proposals stay on brand.",
+  "longDescription": "Templafy connects to Word, PowerPoint and Outlook and controls what staff start from. Head office loads the approved templates, slides, legal text and logos, then builds document agents that ask a few questions and assemble a proposal, presentation, report or contract. Fixed rules decide which entity name, disclaimer or layout appears, while AI drafts the variable parts. Larger customers can pull client facts from business systems such as a CRM, target content by department or region, and see what gets used. The output is a normal Office file. It suits consulting, banking, insurance and engineering firms where hundreds of people send documents under one name.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "It applies central templates, rules and permissions inside Office for every employee and fills in data from company systems. An assistant follows brand instructions for one person, with nothing enforced across the firm.",
+    "assistantInstead": "If one or two people make the documents, give an assistant your template and a short style note."
+  },
+  "bestFor": "Firms with many offices whose staff send client documents that must carry the right branding and legal text.",
+  "notFor": "Creative campaign design, or small teams without agreed templates to load.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "consulting-and-agencies",
+    "banking-and-payments",
+    "insurance-operations",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 40,
+  "pricingNote": "Free for up to 25 seats with 50 slides across the workspace. Business $40 per seat a month with unlimited slides. Enterprise, which holds the brand controls and rules, is by quote. Checked 20 December 2026.",
+  "integrations": [
+    "Microsoft Office",
+    "Claude",
+    "ChatGPT",
+    "Microsoft Copilot"
+  ],
+  "alternatives": [
+    "Prezent",
+    "Beautiful.ai",
+    "Frontify"
+  ],
+  "useCases": [
+    {
+      "slug": "governed-brand-content",
+      "fitScore": 89,
+      "bestFor": "Keeping everyday Office documents correct across countries, brands and departments.",
+      "limitations": "Central controls need the Enterprise plan, and somebody has to own and prune the templates.",
+      "implementationNote": "Begin with the one document that causes most corrections, such as the standard proposal."
+    },
+    {
+      "slug": "presentation-creation",
+      "fitScore": 82,
+      "bestFor": "Staff who must assemble client decks from approved slides.",
+      "limitations": "It favours consistency over original design or storytelling.",
+      "implementationNote": "Retire old slide libraries on the day the new one opens, or people will keep using them."
+    },
+    {
+      "slug": "proposal-and-rfp-response",
+      "fitScore": 70,
+      "bestFor": "Proposals put together from standard sections and client data.",
+      "limitations": "It does not manage long questionnaires or score bids as a tender tool does.",
+      "implementationNote": "Map which sections are fixed, which are chosen and which are written each time."
+    }
+  ],
+  "evidence": "Vendor sources only: named customer cases include BDO Canada, which reports saving $1.65 million in one year, plus Ipsos, Ramboll and Tieto.",
+  "sources": [
+    "https://www.templafy.com/",
+    "https://www.templafy.com/home/pricing/",
+    "https://www.templafy.com/home/customer-cases/"
+  ],
+  "checkedAt": "2026-12-20"
+}

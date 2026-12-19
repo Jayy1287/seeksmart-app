@@ -1,0 +1,58 @@
+{
+  "slug": "vectorizer-ai",
+  "name": "Vectorizer.AI",
+  "vendor": "Cedar Lake Ventures",
+  "websiteUrl": "https://vectorizer.ai",
+  "slice": "design-and-brand",
+  "categorySlug": "design",
+  "shortDescription": "Redraws a blurry logo, scan or sketch as clean vector artwork for printing, vinyl cutting or engraving.",
+  "longDescription": "Vectorizer.AI takes a PNG, JPG, GIF, BMP or WebP picture and rebuilds it as shapes. It fits true circles, rounded rectangles, corners and smooth curves instead of outlining blocks of pixels, so the file has fewer points to tidy. You upload the picture, zoom into a free preview, adjust the colours and then download SVG, EPS, PDF or DXF. Presets cover editing, cutting and engraving. Sign makers, print shops, embroiderers and small firms use it when the only copy of a logo is a small image from an old email. A separate API handles large numbers of files.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It runs networks trained by the maker for tracing plus a geometry engine, and returns EPS and DXF files a print shop or cutting machine can use. Assistants redraw the logo loosely and change its details.",
+    "assistantInstead": "If the logo is only a plain word in a known font or a few basic shapes, an assistant can help you rebuild it."
+  },
+  "bestFor": "Print, sign and craft businesses that receive poor image files and need exact, cuttable artwork.",
+  "notFor": "Creating a new logo from an idea, or turning detailed photographs into tidy line art.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 9.99,
+  "pricingNote": "Upload and preview are free; downloads need a plan. Unlimited web use is $9.99 a month. API plans start at $9.99 a month for 50 images. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Vector Magic",
+    "Adobe Illustrator",
+    "Inkscape"
+  ],
+  "useCases": [
+    {
+      "slug": "vector-and-logo-design",
+      "fitScore": 88,
+      "bestFor": "Recovering a usable master file from a small or scanned logo.",
+      "limitations": "It copies what is there; very small or blurred lettering still needs checking and may need retyping.",
+      "implementationNote": "Start from the largest copy you can find and compare the free preview at high zoom before paying."
+    }
+  ],
+  "evidence": "A 2026 comparison by xTool's Atomm, which ranks its own free tracer first, still says Vectorizer.AI leads on raw trace quality.",
+  "sources": [
+    "https://vectorizer.ai/",
+    "https://vectorizer.ai/pricing",
+    "https://www.atomm.com/blog/2506-best-image-vectorizer"
+  ],
+  "checkedAt": "2026-12-20"
+}

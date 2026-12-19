@@ -1,0 +1,70 @@
+{
+  "slug": "recraft",
+  "name": "Recraft",
+  "vendor": "Recraft",
+  "websiteUrl": "https://www.recraft.ai",
+  "slice": "design-and-brand",
+  "categorySlug": "design",
+  "shortDescription": "Draws icons, illustrations and logo ideas as real vector files whose points, curves and colours can be edited.",
+  "longDescription": "Recraft is a browser studio built around its own image models. Choose the vector type, describe an icon, badge or illustration, and it draws shapes instead of pixels. The result opens in a point and curve editor, where each part can be moved, recoloured or reordered before export as SVG or PDF. You can save a style from your own pictures and use it again so that a whole icon set matches. It also turns PNG or JPG artwork into vectors and makes mockups and ordinary images. Designers, sellers and small teams use it for first drafts of artwork that will be printed, resized or handed to a developer.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "Its models are trained to output layered vector paths, and the studio lets you edit those paths. An assistant can write simple SVG code, but detailed drawings come out crude, and its pictures are pixels.",
+    "assistantInstead": "For a very simple geometric icon, or only to talk through logo ideas, an assistant can write the SVG or a brief."
+  },
+  "bestFor": "Designers and sellers who need matching icons, spot art or logo drafts they can edit and scale.",
+  "notFor": "Anyone wanting a finished, legally checked brand mark without a designer tidying and clearing it.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 12,
+  "pricingNote": "Free plan: images are public, owned by Recraft and not for commercial use. Basic $12 a month for 1,000 credits, Pro from $20, Teams from $22; about 20% less billed yearly. API priced per image. Checked 20 December 2026.",
+  "integrations": [
+    "Claude",
+    "ChatGPT",
+    "Cursor"
+  ],
+  "alternatives": [
+    "Kittl",
+    "Vectorizer.AI",
+    "Adobe Illustrator"
+  ],
+  "useCases": [
+    {
+      "slug": "vector-and-logo-design",
+      "fitScore": 91,
+      "bestFor": "Making a family of icons, badges or illustrations that share one look.",
+      "limitations": "Logo drafts still need hand clean-up, spacing work and a trademark search.",
+      "implementationNote": "Save one approved style first, then generate the whole set from it instead of one picture at a time."
+    },
+    {
+      "slug": "design-assets",
+      "fitScore": 82,
+      "bestFor": "Small teams that need reusable artwork for sites, packaging and shops.",
+      "limitations": "Monthly credits do not roll over, and free-plan images cannot be used commercially.",
+      "implementationNote": "Pay for a plan before making anything you intend to sell, then export the master as SVG."
+    }
+  ],
+  "evidence": "Tools for Humans' March 2026 review rates it 3.8 out of 5, praising native SVG output for client work and warning that credits run down fast.",
+  "sources": [
+    "https://www.recraft.ai/pricing",
+    "https://www.recraft.ai/docs/plans-and-billing/paid-plans.md",
+    "https://www.recraft.ai/docs/recraft-studio/image-editing/vector-editor.md",
+    "https://www.toolsforhumans.ai/ai-tools/recraft-ai"
+  ],
+  "checkedAt": "2026-12-20"
+}

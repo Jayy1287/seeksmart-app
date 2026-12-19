@@ -1,0 +1,240 @@
+{
+  "slice": "design-and-brand",
+  "checkedAt": "2026-12-20",
+  "summary": "Assistants can now draft a fair slide deck, page or logo idea, so the useful specialist tools are those that produce files a printer, developer or board can rely on, or that hold a whole company to the same rules. AI helps most with slides built from live figures, editable vector artwork and checks against brand rules. It does not settle whether a logo is original, a design is easy to use or a claim is true.",
+  "useCases": [
+    {
+      "slug": "presentation-creation",
+      "outcome": "Clear slides reach the audience sooner, look consistent and can still be edited by colleagues.",
+      "painPoints": [
+        "Evenings go on moving boxes and fixing fonts instead of on the argument",
+        "Charts must be rebuilt by hand each time the numbers change",
+        "Every team sends decks that look as if they came from different companies"
+      ],
+      "requiredInputs": [
+        "The decision or action you want from the audience",
+        "Checked figures in one clean spreadsheet",
+        "Your logo, fonts, colours and one deck people liked"
+      ],
+      "successMetrics": [
+        "Hours from outline to agreed deck",
+        "Number of correction rounds before sending",
+        "Share of slides reused without rebuilding"
+      ],
+      "implementationSteps": [
+        "Write the message of each slide as one plain sentence",
+        "Choose the tool by where the deck must end up: PowerPoint file or shared link",
+        "Remake one real deck and time it against the old way",
+        "Have someone check every figure, source and claim before it goes out"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I've got a presentation on Monday and only a page of notes",
+        "I spend all night making PowerPoint look nice",
+        "The numbers changed again and I have to redo every chart",
+        "How do I make a pitch for investors when I'm no good at design?",
+        "Our sales people all send out ugly slides with the old logo",
+        "I need to turn a long report into ten slides for the board",
+        "I sent a customer our proposal and have no idea if they opened it",
+        "I have to explain our study results to doctors and it looks a mess",
+        "Slides for my lesson that the children can follow on a phone"
+      ]
+    },
+    {
+      "slug": "governed-brand-content",
+      "outcome": "Staff and agencies in every office use current logos, wording and claims without waiting for one busy reviewer.",
+      "painPoints": [
+        "Old logos, banned words and expired claims keep turning up",
+        "The brand team is a queue for small questions and tiny fixes",
+        "More AI-written content is produced than anyone can check"
+      ],
+      "requiredInputs": [
+        "Current brand rules written as clear do and do not statements",
+        "Approved logos, images, terms and legal wording with owners",
+        "A list of who may create, change and approve each kind of content"
+      ],
+      "successMetrics": [
+        "Share of items passing review first time",
+        "Days from draft to approval",
+        "Number of outdated assets found in use"
+      ],
+      "implementationSteps": [
+        "Delete or archive old files and agree who owns the rules",
+        "Pick one document or content type that causes most corrections",
+        "Set up templates and checks, then test them on past mistakes",
+        "Keep a person responsible for legal, health and financial claims"
+      ],
+      "effortLevel": "HIGH",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-3 months",
+      "asks": [
+        "People keep using our old logo",
+        "Every branch makes its own posters and they all look different",
+        "I'm the only one who checks the leaflets and I can't keep up",
+        "Staff are writing things with ChatGPT and it doesn't sound like us",
+        "We got in trouble because an advert said something we can't promise",
+        "Where do I find the right logo for a dark background?",
+        "Our franchise shops need their own flyers but they must match",
+        "Different offices call the same product by different names"
+      ]
+    },
+    {
+      "slug": "interface-design",
+      "outcome": "A team agrees on screens people can understand before developers spend time building them.",
+      "painPoints": [
+        "Arguments about layout are settled by the most senior opinion",
+        "Developers build from unclear drawings and then rebuild",
+        "Customers miss the button or price that matters"
+      ],
+      "requiredInputs": [
+        "The one task a visitor must complete on each screen",
+        "Any existing screens, colours and components",
+        "Five or more people like your customers who will try it"
+      ],
+      "successMetrics": [
+        "Share of testers who finish the task without help",
+        "Screens changed after development starts",
+        "Days from request to agreed design"
+      ],
+      "implementationSteps": [
+        "Look at how several well-known apps handle the same step",
+        "Draw the main path first, using existing components",
+        "Check where eyes are likely to go, then watch real people try it",
+        "Agree empty, error and small-screen versions before handing over"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "2-4 weeks",
+      "asks": [
+        "People get to our booking page and then give up",
+        "I want to show a developer what my app should look like",
+        "How do other apps do their sign-up page?",
+        "Nobody notices the pay button on my site",
+        "My boss and I can't agree which layout is better",
+        "Our old system has so many buttons the nurses get lost",
+        "I need to draw a screen but I'm not a designer",
+        "我们公司不能用国外的设计软件，有什么可以代替的？"
+      ]
+    },
+    {
+      "slug": "vector-and-logo-design",
+      "outcome": "Artwork stays sharp at any size and arrives in a file a printer, sign maker or cutting machine accepts.",
+      "painPoints": [
+        "The only copy of the logo is a small blurry picture",
+        "The printer rejects the file or charges to redraw it",
+        "An AI picture of a logo cannot be edited or recoloured"
+      ],
+      "requiredInputs": [
+        "The largest existing copy of the artwork, or a short written brief",
+        "Size, material and file type requested by the printer",
+        "Proof that you may use any fonts, images or names involved"
+      ],
+      "successMetrics": [
+        "Files accepted by the printer first time",
+        "Cost and days per finished artwork",
+        "Number of redraws after the first proof"
+      ],
+      "implementationSteps": [
+        "Ask the printer exactly which file and size they need",
+        "Redraw old artwork or create new shapes, then tidy the curves by hand",
+        "Search for similar trade marks before using a new logo",
+        "Order one printed sample before the full run"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "The sign man says my logo is too blurry",
+        "The printer wants a vector file and I don't know what that is",
+        "I need a logo for my bakery but can't pay a designer",
+        "I drew something on paper and want it on T-shirts",
+        "How do I get a box made for my candles?",
+        "My embroidery shop needs the school badge redrawn",
+        "I need a set of little matching icons for my menu",
+        "I want to cut this picture out on my vinyl machine",
+        "Our logo looks fine on the phone but terrible on the van"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "stop-rebuilding-monthly-slides",
+      "name": "Stop rebuilding the same slides every month",
+      "description": "Link the charts in a recurring report to its spreadsheet, and keep the layout fixed, so that only the message needs rewriting each month.",
+      "painPoint": "Skilled staff spend days copying figures into charts, and mistakes slip in with each late change.",
+      "expectedBenefit": "Fewer copying errors and more time to explain what the numbers mean.",
+      "startingPoint": "Take one monthly report, tidy its spreadsheet and link three charts before touching the rest.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1 month",
+      "successMetrics": [
+        "Hours spent per monthly deck",
+        "Number of figure corrections after circulation"
+      ],
+      "businessFunction": "finance",
+      "industries": [
+        "consulting-and-agencies",
+        "finance-and-accounting",
+        "private-equity-and-investing"
+      ],
+      "useCases": [
+        "presentation-creation",
+        "executive-reporting"
+      ]
+    },
+    {
+      "slug": "get-print-ready-artwork",
+      "name": "Get artwork the printer will accept",
+      "description": "Turn old logos, sketches and packaging ideas into clean vector files at the right size, with one sample checked before the full order.",
+      "painPoint": "Small businesses pay for redraws or delay orders because their only file is a small picture.",
+      "expectedBenefit": "One reliable master file that works on signs, labels, clothing and boxes.",
+      "startingPoint": "Find the best copy of your logo, preview a redraw at high zoom and send it to your printer for a check.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1 week",
+      "successMetrics": [
+        "Files accepted first time",
+        "Money spent on redraws"
+      ],
+      "businessFunction": "creative-production",
+      "industries": [
+        "ecommerce",
+        "local-services",
+        "retail-and-hospitality"
+      ],
+      "useCases": [
+        "vector-and-logo-design",
+        "design-assets"
+      ]
+    },
+    {
+      "slug": "keep-every-office-on-brand",
+      "name": "Keep every office on the same brand rules",
+      "description": "Put current rules, logos and approved wording in one controlled place, and check new work against them before a person signs it off.",
+      "painPoint": "Branches and agencies use old files, while a few reviewers answer the same questions all day.",
+      "expectedBenefit": "Less rework and fewer outdated claims, with reviewers free for the difficult cases.",
+      "startingPoint": "List the ten mistakes reviewers correct most often and write a clear rule for each.",
+      "effortLevel": "HIGH",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-3 months",
+      "successMetrics": [
+        "Share of work approved first time",
+        "Days from draft to approval",
+        "Outdated assets removed"
+      ],
+      "businessFunction": "marketing",
+      "industries": [
+        "retail-and-hospitality",
+        "pharmaceutical-and-life-sciences",
+        "banking-and-payments"
+      ],
+      "useCases": [
+        "governed-brand-content",
+        "design-assets"
+      ]
+    }
+  ],
+  "gaps": "No AI tool was found that settles whether a logo is original; trade mark search is a separate job. Prompt-to-screen generators (UX Pilot, Uizard, Google Stitch, Magic Patterns, Banani) were looked at through one comparison and some vendor pages, and not added because their output is close to what an assistant can draw. Adobe GenStudio could not be assessed: Adobe's site refused access and outside evidence was thin. MiriCanvas in Korea and Japanese slide tools were scouted but not fully assessed; Latin America, Africa, India and Arabic-speaking markets were not searched. No predicted-attention tool had independent proof good enough to list. No independent test was found for Pacdora's dieline accuracy, and G2, Trustpilot and several trade sites refused access."
+}

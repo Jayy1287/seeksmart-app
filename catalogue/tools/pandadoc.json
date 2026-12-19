@@ -1,0 +1,69 @@
+{
+  "slug": "pandadoc",
+  "name": "PandaDoc",
+  "vendor": "PandaDoc",
+  "websiteUrl": "https://www.pandadoc.com",
+  "slice": "sales-execution",
+  "categorySlug": "sales",
+  "shortDescription": "Builds proposals and quotes from your CRM, then tracks, signs and takes payment for them in one document.",
+  "longDescription": "PandaDoc covers the steps between agreeing a price and getting it signed. A salesperson opens a template, the customer details and products fill in from HubSpot, Salesforce or Pipedrive, and locked blocks protect approved wording. The customer receives a link, reads, comments, signs and can pay. The seller sees what was opened, and reminders or approvals run on their own. The Enterprise plan adds rules for complex pricing. AI features are secondary, helping with wording and renewal dates. Small and mid-sized sales teams and service firms use it instead of a mix of Word, PDF and a separate signing service. Contracts still need a lawyer where terms are unusual.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It fills documents from live customer records, records a legally traceable signature, collects payment and chases unsigned documents. An assistant can write the proposal but cannot run those steps.",
+    "assistantInstead": "If you send a few proposals a year, let an assistant draft them and use any basic signing service."
+  },
+  "bestFor": "Small and mid-sized sales teams sending similar quotes and proposals every week.",
+  "notFor": "Answering long tender questionnaires, or contracts negotiated clause by clause with tracked changes.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "professional-services",
+    "consulting-and-agencies",
+    "saas-teams",
+    "local-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 35,
+  "pricingNote": "Free plan for basic signing, 5 documents a month. Starter $35 monthly or $19 billed annually; Business $65 or $49, per user. Enterprise by quote; extra documents cost more. Taken from reviews as PandaDoc's site could not be read. Checked 20 December 2026.",
+  "integrations": [
+    "HubSpot",
+    "Salesforce",
+    "Pipedrive",
+    "Stripe",
+    "Square",
+    "PayPal"
+  ],
+  "alternatives": [
+    "Qwilr",
+    "Proposify"
+  ],
+  "useCases": [
+    {
+      "slug": "proposal-and-rfp-response",
+      "fitScore": 78,
+      "bestFor": "Short sales proposals and quotes that end in a signature or payment.",
+      "limitations": "It does not answer tender questions from a library, and edits after sending usually mean sending again.",
+      "implementationNote": "Build one template for your commonest sale and connect the CRM fields before adding others."
+    }
+  ],
+  "evidence": "ZoomInfo's June 2026 review, written to promote its own product alongside, cites over 68,000 customers and reports weak points: imprecise editing, spam filtering and no tracked changes.",
+  "sources": [
+    "https://pipeline.zoominfo.com/sales/pandadoc-review",
+    "https://eversign.com/blog/pandadoc-pricing-guide",
+    "https://www.activepieces.com/blog/pandadoc-pricing-2026-plans-costs-and-totals.md"
+  ],
+  "checkedAt": "2026-12-20"
+}

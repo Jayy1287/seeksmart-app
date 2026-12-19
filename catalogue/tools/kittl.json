@@ -1,0 +1,69 @@
+{
+  "slug": "kittl",
+  "name": "Kittl",
+  "vendor": "Kittl",
+  "websiteUrl": "https://www.kittl.com",
+  "slice": "design-and-brand",
+  "categorySlug": "design",
+  "shortDescription": "Browser design tool for T-shirts, labels and logos, strong on decorative lettering and print-ready vector files.",
+  "longDescription": "Kittl is made for designs that end up on a product. You start from a template or a blank page, bend and shade lettering in ways that normally take specialist software, add artwork, and preview it on a shirt, mug or package. AI tools draw pictures and vector artwork, remove backgrounds, enlarge, and trace a flat picture into scalable shapes. Paid plans export print-size PNG and JPG as well as PDF and SVG. People selling through Etsy or print-on-demand services are the core users, along with small drinks, food and craft brands. The template library is smaller than Canva's, and there is no phone app, according to a reviewer. Search for trade marks before you sell a design.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "proprietary-data"
+    ],
+    "why": "It gives curved and shaded lettering that stays editable, licensed templates and 300 dpi or vector files a printer will accept. Assistants supply a flat picture whose lettering cannot be changed or scaled cleanly.",
+    "assistantInstead": "If you want rough T-shirt ideas to show friends, ask an assistant for pictures and only move to Kittl when one is worth printing."
+  },
+  "bestFor": "Print-on-demand sellers and small brands designing merchandise, labels and badges.",
+  "notFor": "General office design, or teams needing a phone app and a very large template library.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 15,
+  "pricingNote": "Pro is $15 a month or $144 a year, Expert $35 and Max $65, as listed by an independent review. The free plan exports only 800-pixel images for personal use. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Canva",
+    "Adobe Illustrator",
+    "Recraft",
+    "Placeit"
+  ],
+  "useCases": [
+    {
+      "slug": "design-assets",
+      "fitScore": 82,
+      "bestFor": "Merchandise, labels and posters that depend on decorative type.",
+      "limitations": "Free files are too small to print, and AI tokens run out on heavy use.",
+      "implementationNote": "Ask your printer for file size and colour rules first, then order one sample before listing the design."
+    },
+    {
+      "slug": "vector-and-logo-design",
+      "fitScore": 78,
+      "bestFor": "Badge-style logos and lettering exported as scalable files.",
+      "limitations": "Template-based logos may not be distinctive enough to register.",
+      "implementationNote": "Start from your own sketch and change more than the name in any template."
+    }
+  ],
+  "evidence": "Techpresso's 2026 review found Pro worth paying for if you sell merchandise, citing 300 dpi and SVG export, but noted the smaller template library and lack of a phone app.",
+  "sources": [
+    "https://www.kittl.com/pricing",
+    "https://academy.techpresso.co/reviews/is-kittl-worth-it",
+    "https://www.activepieces.com/blog/kittl-pricing-2026-plans-tokens-and-export-limits"
+  ],
+  "checkedAt": "2026-12-20"
+}

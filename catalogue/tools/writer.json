@@ -1,0 +1,69 @@
+{
+  "slug": "writer",
+  "name": "WRITER",
+  "vendor": "Writer",
+  "websiteUrl": "https://writer.com",
+  "slice": "design-and-brand",
+  "categorySlug": "marketing",
+  "shortDescription": "Company-wide AI workspace that applies brand voice, approved terms and access rules to everything staff write.",
+  "longDescription": "WRITER is bought by large organisations that want many departments using AI under one set of rules. Administrators load brand voice profiles, approved and banned terms and company knowledge, then decide who may use which agents, connectors and data. Staff work in its chat or inside programs such as Word and Outlook. Repeated jobs, such as turning a product brief into web, email and sales copy, become shared playbooks that can run on a schedule. Activity is logged for audit. It uses its own Palmyra models and can work with others. Marketing, support and legal teams use it for high volumes of regulated or technical content; a named person should still approve claims.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model"
+    ],
+    "why": "Voice, terminology, permissions and logs are set centrally and follow every user and automated job into connected systems. A personal assistant relies on each person pasting the right style guide.",
+    "assistantInstead": "For a small team, a shared project in ChatGPT or Claude with your style guide covers most of this."
+  },
+  "bestFor": "Large marketing, support and product teams writing at volume under strict naming and compliance rules.",
+  "notFor": "Small firms, or anyone whose main need is images, layouts or finished design files.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Starter for up to 5 users with a 14-day trial, no card needed; its price was not shown. Enterprise, which holds audit logs, department voices and single sign-on, is by quote. Checked 20 December 2026.",
+  "integrations": [
+    "Microsoft Word",
+    "Microsoft Outlook",
+    "Figma"
+  ],
+  "alternatives": [
+    "Typeface",
+    "Jasper",
+    "Markup AI"
+  ],
+  "useCases": [
+    {
+      "slug": "governed-brand-content",
+      "fitScore": 88,
+      "bestFor": "Keeping wording, product names and claims consistent across departments.",
+      "limitations": "Audit logs, department voices and brand controls sit in the Enterprise plan, which needs real set-up work.",
+      "implementationNote": "Start with one content type and a list of approved and banned terms agreed with legal."
+    },
+    {
+      "slug": "copywriting",
+      "fitScore": 74,
+      "bestFor": "Producing many versions of approved product and campaign copy.",
+      "limitations": "More system than a lone copywriter needs, and first drafts still want an editor.",
+      "implementationNote": "Build the playbook from your three best past examples, not from a general brief."
+    }
+  ],
+  "evidence": "WRITER reports that Forrester named it a Leader in its Q4 2026 Wave for content creation; the full report is paid. Its Qualcomm case cites 1,200 managed terms and 2,400 hours saved a month.",
+  "sources": [
+    "https://writer.com/",
+    "https://writer.com/plans/",
+    "https://writer.com/blog/forrester-wave-writer-leader/",
+    "https://writer.com/blog/qualcomm-customer-story/"
+  ],
+  "checkedAt": "2026-12-20"
+}

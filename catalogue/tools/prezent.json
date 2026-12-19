@@ -1,0 +1,65 @@
+{
+  "slug": "prezent",
+  "name": "Prezent",
+  "vendor": "Prezent",
+  "websiteUrl": "https://www.prezent.ai",
+  "slice": "design-and-brand",
+  "categorySlug": "presentations",
+  "shortDescription": "Turns clinical and scientific material into company-branded slides, with human designers available overnight.",
+  "longDescription": "Prezent makes presentations, scientific posters, literature reviews and diagrams for life sciences companies. A user supplies study data, papers or a rough deck to its agent, Astrid, which drafts slides in the company template with citations. It can also convert an old deck to a new template, read Excel files and draw on a library of expert-made slides. When a draft is not enough, customers send it to human specialists for an overnight turnaround or a fixed-price project. Medical affairs, clinical and commercial teams use it for field training, advisory boards and launch meetings. Company medical, legal and regulatory reviewers still need to approve the result.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It pairs industry-tuned slide models and expert-designed brand templates with human presentation staff who finish work overnight. An assistant can draft the science but supplies no accountable design team.",
+    "assistantInstead": "For an internal update built from a few papers, an assistant with your template is cheaper and quick enough."
+  },
+  "bestFor": "Biopharma medical, clinical and commercial teams that currently pay agencies for decks and posters.",
+  "notFor": "Small firms or general business decks, given the price and the focus on life sciences.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "pharmaceutical-and-life-sciences"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 399,
+  "pricingNote": "Lite is $399 per user a month plus tax, or 15% less billed yearly, with 300 slide downloads a year. Premium, Pro and Custom are by quote. Free trial offered. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Templafy",
+    "thinkcell"
+  ],
+  "useCases": [
+    {
+      "slug": "presentation-creation",
+      "fitScore": 83,
+      "bestFor": "Scientific and medical decks that must follow a strict corporate template.",
+      "limitations": "Expensive, and every claim and citation still needs medical, legal and regulatory review.",
+      "implementationNote": "Trial it on a real deck an agency has already priced, then compare corrections and cost."
+    },
+    {
+      "slug": "governed-brand-content",
+      "fitScore": 70,
+      "bestFor": "Converting old slide libraries to a new corporate template.",
+      "limitations": "It covers presentations and related documents, not campaigns or other channels.",
+      "implementationNote": "Agree the master template with the brand team before converting anything in bulk."
+    }
+  ],
+  "evidence": "Vendor sources only: Prezent says 45 of the top 50 biopharma companies use it, and publishes a case of one top-10 company cutting deck time by 80%.",
+  "sources": [
+    "https://www.prezent.ai/",
+    "https://www.prezent.ai/pricing",
+    "https://prezent.ai/solutions/biopharma"
+  ],
+  "checkedAt": "2026-12-20"
+}

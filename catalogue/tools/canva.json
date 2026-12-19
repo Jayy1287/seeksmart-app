@@ -1,0 +1,75 @@
+{
+  "slug": "canva",
+  "name": "Canva",
+  "vendor": "Canva",
+  "websiteUrl": "https://www.canva.com",
+  "slice": "design-and-brand",
+  "categorySlug": "design",
+  "shortDescription": "Template-based design program for posters, posts, slides and print, with AI that returns designs you can still edit.",
+  "longDescription": "Canva lets people without design training make posters, social posts, menus, slides, videos and printed items by changing a ready-made layout. Its AI can draft a design from a description, remove backgrounds, erase objects, translate text and resize one design for many places, and what it makes stays editable piece by piece. Teams keep logos, colours and fonts in a shared brand kit and comment on the same file. Posts can be scheduled and sent out from inside the program. Schools, charities, shops and marketing teams use it daily. Popular templates look familiar, so change pictures and type. Trained designers will miss the finer control of professional software.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "acts-in-systems",
+      "proprietary-data"
+    ],
+    "why": "Every result is a live design with separate text, pictures and brand colours that colleagues can correct, resize, print or schedule, backed by a licensed picture and font library. Assistants mostly return a flat image.",
+    "assistantInstead": "If you need one picture for one post and will never edit it again, ask ChatGPT or Gemini for it."
+  },
+  "bestFor": "Small businesses, schools, charities and marketing teams making frequent everyday designs together.",
+  "notFor": "Professional designers needing exact print, vector or photo control, or brands wanting a wholly original look.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 18,
+  "pricingNote": "Free plan. Pro is $18 a month or $144 a year; Business is $25 a person a month or $250 a year, as listed by Style Factory. The vendor's page could not be read. Checked 20 December 2026.",
+  "integrations": [
+    "YouTube"
+  ],
+  "alternatives": [
+    "Adobe Express",
+    "Kittl",
+    "Meitu Design Studio"
+  ],
+  "useCases": [
+    {
+      "slug": "design-assets",
+      "fitScore": 90,
+      "bestFor": "Regular posters, posts and print pieces made by people who are not designers.",
+      "limitations": "Common templates are easy to recognise, and fine typography is limited.",
+      "implementationNote": "Load your logo, colours and fonts first, then build five locked templates for the jobs you repeat most."
+    },
+    {
+      "slug": "governed-brand-content",
+      "fitScore": 78,
+      "bestFor": "Keeping branches or volunteers on the right logo, colours and fonts.",
+      "limitations": "Stronger controls sit in the dearer team plans.",
+      "implementationNote": "Give most people templates with locked parts and let only two or three edit the brand kit."
+    },
+    {
+      "slug": "social-media-content",
+      "fitScore": 80,
+      "bestFor": "Making one design into every post size and scheduling it.",
+      "limitations": "Reporting and reply handling are thinner than in a dedicated social tool.",
+      "implementationNote": "Design a month of posts in one file so that the series looks related."
+    }
+  ],
+  "evidence": "The US App Store shows 4.9 out of 5 from 3.7 million ratings and an Editors' Choice mark, with the app offered in 86 languages. The vendor's own site blocked automated reading.",
+  "sources": [
+    "https://apps.apple.com/us/app/canva/id897446215",
+    "https://stylefactoryproductions.com/canva-pricing/"
+  ],
+  "checkedAt": "2026-12-20"
+}

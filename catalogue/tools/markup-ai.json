@@ -1,0 +1,78 @@
+{
+  "slug": "markup-ai",
+  "name": "Markup AI",
+  "vendor": "Markup AI (formerly Acrolinx)",
+  "websiteUrl": "https://markup.ai/",
+  "slice": "design-and-brand",
+  "categorySlug": "writing",
+  "shortDescription": "Checks company content against its own style guide and approved terms before anything is published.",
+  "longDescription": "Markup AI, the new name for Acrolinx, turns a company's style guide, approved terms and tone into checks that run on every draft, whether a person or an AI wrote it. Writers see a score and one-click fixes inside Word, Google Docs or a documentation system; developers can run the same checks on files in GitHub or on text coming out of ChatGPT and Claude. A content audit scans existing libraries in batches. Technical documentation teams are its traditional users, because a wrong part name or unclear warning can cause harm, and marketing teams use it to keep to brand rules. Someone has to own the rules and keep them up to date, and subject experts must still confirm that the content is correct.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It applies one set of rules to every document from every author inside the publishing system and keeps scores over time. An assistant may follow a pasted style guide today and miss a term tomorrow.",
+    "assistantInstead": "For a team of two with a one-page style guide, a saved project in ChatGPT or Claude does the job."
+  },
+  "bestFor": "Firms with many writers, product manuals or translated content who must keep terms and style the same.",
+  "notFor": "Freelancers and small firms, since every plan starts with a sales call and the rules take work to set up.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "manufacturing-and-logistics",
+    "pharmaceutical-and-life-sciences"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are shown. Starter (teams of 1 to 3), Business and Enterprise plans all start with a call. Checked 2026-12-20.",
+  "integrations": [
+    "Microsoft Word",
+    "Google Docs",
+    "GitHub",
+    "AEM Guides",
+    "Contentful",
+    "MadCap Flare",
+    "Claude",
+    "ChatGPT"
+  ],
+  "alternatives": [
+    "Grammarly",
+    "Jasper",
+    "Writer"
+  ],
+  "useCases": [
+    {
+      "slug": "governed-brand-content",
+      "fitScore": 84,
+      "bestFor": "Holding many writers and AI drafts to the same words, tone and style.",
+      "limitations": "Needs a well-kept style guide and an owner; smaller teams will not recover the effort.",
+      "implementationNote": "Start with your 50 most misused terms and one document type, then add style rules."
+    },
+    {
+      "slug": "writing-assistant",
+      "fitScore": 70,
+      "bestFor": "Technical writers who need consistent wording across large manuals.",
+      "limitations": "It checks and corrects; it is not the place to plan or draft.",
+      "implementationNote": "Run an audit on one product's existing manual to see how many terms already clash."
+    }
+  ],
+  "evidence": "Vendor sources only: a published case study says a ten-person Thomson Reuters team uses it inside Adobe's documentation system for more than 200 products.",
+  "sources": [
+    "https://markup.ai/",
+    "https://markup.ai/pricing/",
+    "https://markup.ai/case-studies/"
+  ],
+  "checkedAt": "2026-12-20"
+}

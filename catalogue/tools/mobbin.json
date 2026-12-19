@@ -1,0 +1,63 @@
+{
+  "slug": "mobbin",
+  "name": "Mobbin",
+  "vendor": "Mobbin",
+  "websiteUrl": "https://mobbin.com",
+  "slice": "design-and-brand",
+  "categorySlug": "design",
+  "shortDescription": "Searchable library of over 600,000 real app and website screens, showing how live products handle each step.",
+  "longDescription": "Mobbin collects screens from released apps and websites and labels them by type, step and element. A designer can search for cancellation pages, sign-up steps or empty carts and see whole sequences from known products, including animations and older versions. Screens can be saved into shared collections or copied into Figma. A connector lets ChatGPT, Claude, Cursor or Figma search the library, so that an AI design starts from working examples. Product designers, founders and developers use it before drawing, to see what customers already understand. It shows what companies shipped, not whether a design performed well.",
+  "edge": {
+    "types": [
+      "proprietary-data"
+    ],
+    "why": "It holds a maintained collection of screens from inside apps, many behind a login or limited to one country. An assistant describes common patterns from memory and cannot show the actual current sequence.",
+    "assistantInstead": "To learn general rules for a form or menu, or to critique a screenshot you already have, use an assistant."
+  },
+  "bestFor": "Designers and product teams researching how established apps solve a particular step.",
+  "notFor": "People who want screens drawn for them, or proof that a pattern raises sales.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 10,
+  "pricingNote": "Free plan with limited content. Toolradar read Pro at $10 and Team at $16 per member a month on 13 December 2026; the vendor page shows yearly billing and, when opened here, rupee prices. Checked 20 December 2026.",
+  "integrations": [
+    "Figma",
+    "ChatGPT",
+    "Claude",
+    "Cursor"
+  ],
+  "alternatives": [
+    "Page Flows",
+    "Refero"
+  ],
+  "useCases": [
+    {
+      "slug": "interface-design",
+      "fitScore": 83,
+      "bestFor": "Studying real sign-up, payment or settings steps before drawing your own.",
+      "limitations": "Reference only: it does not draw screens, and popular does not mean effective.",
+      "implementationNote": "Collect five examples of one step and write down what they share before opening a design tool."
+    }
+  ],
+  "evidence": "A September 2026 review by UXMagic, which sells a rival design generator, says the library is hard to match by hand for research, while noting Figma gets flat images.",
+  "sources": [
+    "https://mobbin.com/",
+    "https://mobbin.com/pricing",
+    "https://toolradar.com/tools/mobbin",
+    "https://uxmagic.ai/blog/mobbin-review-2026"
+  ],
+  "checkedAt": "2026-12-20"
+}

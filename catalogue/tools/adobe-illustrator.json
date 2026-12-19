@@ -1,0 +1,65 @@
+{
+  "slug": "adobe-illustrator",
+  "name": "Adobe Illustrator",
+  "vendor": "Adobe",
+  "websiteUrl": "https://www.adobe.com/products/illustrator.html",
+  "slice": "design-and-brand",
+  "categorySlug": "design",
+  "shortDescription": "Professional drawing app for logos and print artwork, with AI that fills shapes, extends art and turns objects.",
+  "longDescription": "Illustrator is the desktop program most print shops and designers expect vector files from. Its drawing, type and colour tools give exact control over every curve. AI features sit beside them: one fills an outline with vector artwork from a description, another extends a drawing past its edges, and Turntable makes other viewing angles of a flat drawing so that a character or product can be shown from the side. Image Trace converts pictures to paths. Everything stays in a working file that can be corrected by hand and sent to print. Brand designers, illustrators and packaging artists use it daily.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "specialised-model"
+    ],
+    "why": "The AI writes editable vector shapes inside a professional file with exact type, colour and print control. An assistant returns a picture, or simple SVG code, which a designer must redraw before printing.",
+    "assistantInstead": "If you only need an idea to show a designer, or a small web icon, an assistant will do."
+  },
+  "bestFor": "Designers and print teams who need full control over final logo, label and illustration files.",
+  "notFor": "Occasional users who want a logo in ten minutes without learning a complex drawing program.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 23,
+  "pricingNote": "TechRadar's April 2026 review gives $23 a month for Illustrator alone and $69.99 for Creative Cloud Pro on a 12-month plan. Generative features spend monthly credits. Adobe's site could not be read. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Affinity",
+    "Recraft",
+    "Kittl"
+  ],
+  "useCases": [
+    {
+      "slug": "vector-and-logo-design",
+      "fitScore": 92,
+      "bestFor": "Finishing brand marks, labels and illustrations to a printer's exact requirements.",
+      "limitations": "Steep to learn, sold by subscription, and the app does not show how many AI credits remain.",
+      "implementationNote": "Use AI for rough shapes and extra angles, then redraw key curves and letters by hand."
+    },
+    {
+      "slug": "design-assets",
+      "fitScore": 84,
+      "bestFor": "Design teams producing original artwork that others will resize and reuse.",
+      "limitations": "It needs a trained person; casual staff are better served by templates.",
+      "implementationNote": "Keep one master file per asset with named layers before handing it to other teams."
+    }
+  ],
+  "evidence": "TechRadar's April 2026 hands-on review of version 30.3 calls it the leader for vector work; Turntable results ranged from odd to perfect, and Generative Expand needed small fixes.",
+  "sources": [
+    "https://www.techradar.com/pro/software-services/adobe-illustrator-2026-review",
+    "https://www.atomm.com/blog/2506-best-image-vectorizer"
+  ],
+  "checkedAt": "2026-12-20"
+}

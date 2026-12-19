@@ -1,0 +1,68 @@
+{
+  "slug": "pacdora",
+  "name": "Pacdora",
+  "vendor": "Pacdora",
+  "websiteUrl": "https://www.pacdora.com",
+  "slice": "design-and-brand",
+  "categorySlug": "design",
+  "shortDescription": "Designs boxes, pouches and labels on accurate cutting templates, with a 3D preview and files for the printer.",
+  "longDescription": "Pacdora is a browser tool for packaging. You pick from more than 3,000 dielines, the flat cutting and folding templates for a box or pouch, and set your own size. Artwork is placed on the flat sheet while a 3D model of the finished pack updates beside it. Its AI Creation feature makes artwork already fitted to the folds and bleed edges. You can export the dieline as PDF or Illustrator format and the mockup as a picture or video for a shop page. Small food, cosmetics and gift brands use it before they can afford a packaging agency, and designers use it to save drawing templates from scratch.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "proprietary-data"
+    ],
+    "why": "It holds a library of sized, foldable dielines and ties artwork to them, so the file has cut and crease lines. An assistant can picture a box but cannot give a printer a dependable flat template.",
+    "assistantInstead": "For early ideas about colours, wording or the mood of a pack, an assistant with image generation is enough."
+  },
+  "bestFor": "Small product brands and freelance designers preparing cartons, mailers, pouches and labels.",
+  "notFor": "Unusual structures or food-contact and legal labelling checks, which need a packaging engineer or adviser.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "ecommerce",
+    "agriculture-and-food",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free, Lite, Pro and Business plans with a 7-day trial; amounts did not load when checked. Lite and Pro are for personal use only, commercial use needs Business. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Adobe Illustrator",
+    "Kittl"
+  ],
+  "useCases": [
+    {
+      "slug": "vector-and-logo-design",
+      "fitScore": 84,
+      "bestFor": "Print-ready packaging for standard box, pouch and label shapes.",
+      "limitations": "Commercial rights start on the Business plan, and the printer must still confirm size and material.",
+      "implementationNote": "Ask your printer for its own template first, compare the two, then order one physical sample."
+    },
+    {
+      "slug": "product-photography",
+      "fitScore": 66,
+      "bestFor": "Showing a pack online before the first print run exists.",
+      "limitations": "It shows packaging models, not the real product or how it looks in use.",
+      "implementationNote": "Replace mockups with real photographs once stock arrives."
+    }
+  ],
+  "evidence": "Packaging Gateway reported over six million users in September 2025; a search listing showed 4.5 out of 5 from 36 G2 reviews. No independent test of dieline accuracy was found.",
+  "sources": [
+    "https://www.pacdora.com/pricing",
+    "https://www.packaging-gateway.com/newsletters/pacdora-ai-powered-solution/",
+    "https://vir.com.vn/pacdora-launches-ai-packaging-design-for-production-151265.html"
+  ],
+  "checkedAt": "2026-12-20"
+}
