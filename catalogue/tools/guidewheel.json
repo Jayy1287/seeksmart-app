@@ -1,0 +1,79 @@
+{
+  "slug": "guidewheel",
+  "name": "Guidewheel",
+  "vendor": "Guidewheel",
+  "websiteUrl": "https://www.guidewheel.com/",
+  "slice": "manufacturing",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Clips a sensor round the power cable of any machine, old or new, to show when it runs, idles or stops.",
+  "longDescription": "Guidewheel gives factories a live picture of their machines without touching the controls. A sensor clips round the power cable and reads electricity use, from which the software works out running, idle and stopped time, cycle speed and energy use. Operators add the reason for each stop, and supervisors see output against plan on shared screens. It sends alerts on unusual patterns, and the company's own manufacturing staff help customers decide what to fix first. It suits plastics, packaging and other plants with a mix of old and new equipment, and can connect to business and maintenance systems already in use.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It measures what every machine is doing minute by minute from its power draw, including decades-old presses with no data port. An assistant can only work on figures somebody has already written down.",
+    "assistantInstead": "If you already log stoppages in a spreadsheet and want the main causes ranked, an assistant can do that in minutes."
+  },
+  "bestFor": "Plants with mixed-age machines, paper downtime logs and no IT staff spare for a long installation.",
+  "notFor": "Shops wanting deep data from modern machine controllers, or a full system that also runs orders and stock.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote based on machines, sites, contract length and hardware. The pricing page shows no amount. Checked 2026-12-19.",
+  "integrations": [
+    "SAP",
+    "Oracle",
+    "Epicor",
+    "Workato"
+  ],
+  "alternatives": [
+    "MachineMetrics",
+    "Vorne XL",
+    "Evocon"
+  ],
+  "useCases": [
+    {
+      "slug": "production-optimisation",
+      "fitScore": 85,
+      "bestFor": "Finding hidden idle time and late starts across a floor of mixed old and new machines.",
+      "limitations": "Power draw shows that a machine stopped, not why, so operators must add reasons. Scrap needs separate entry.",
+      "implementationNote": "Fit it to the bottleneck line first and review the top three stop reasons every morning for a month."
+    },
+    {
+      "slug": "energy-optimisation",
+      "fitScore": 72,
+      "bestFor": "Seeing which machines burn power while idle, next to what they produced.",
+      "limitations": "Shows use and waste by machine but does not control equipment or buy energy.",
+      "implementationNote": "Compare idle power on nights and weekends before changing any shutdown rules."
+    },
+    {
+      "slug": "predictive-maintenance",
+      "fitScore": 63,
+      "bestFor": "An early hint that a machine is drawing power in an unusual way.",
+      "limitations": "Not a fault diagnosis: there is no vibration analysis naming the failing part.",
+      "implementationNote": "Treat alerts as a prompt to inspect, and add vibration monitoring on critical machines."
+    }
+  ],
+  "evidence": "Pretium Packaging's president is quoted and its 25-plus sites are named, as are Penn Color and Weatherables. RFP.wiki lists a 4.9 rating from only eight Software Advice reviews.",
+  "sources": [
+    "https://www.guidewheel.com/",
+    "https://www.guidewheel.com/pricing",
+    "https://www.rfp.wiki/vendors/guidewheel"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "otterlyai",
+  "name": "OtterlyAI",
+  "vendor": "OtterlyAI",
+  "websiteUrl": "https://otterly.ai",
+  "slice": "search-visibility",
+  "categorySlug": "marketing",
+  "shortDescription": "Low-cost daily check of whether AI assistants mention and cite a brand, from 16 buyer questions upwards.",
+  "longDescription": "OtterlyAI asks AI assistants a short list of buyer questions every day and reports whether your brand is named, how it is described and which pages are cited. Rivals are charted alongside. It also audits your pages and suggests a few changes each week. You pick four of eleven engines, including Naver and DeepSeek, on the standard plans. The entry plan is among the cheapest of its kind, which makes it a sensible first test for a small firm before paying for a larger platform. Agencies can move up to multiple workspaces.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It repeats the same questions daily across several AI engines and keeps a record of mentions and cited pages. An assistant cannot check its rivals' answers or show how yours changed last month.",
+    "assistantInstead": "For a handful of questions you can open ChatGPT, Gemini and Claude once a month and keep the answers in a spreadsheet."
+  },
+  "bestFor": "Small firms, freelancers and first-time buyers who want to test whether AI visibility matters to them.",
+  "notFor": "Teams tracking hundreds of questions, where the jump from the entry plan to the next is steep.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 33,
+  "pricingNote": "Lite €29 a month for 16 questions on four engines, about $33 (our approximate conversion); Standard €189 for 120; Premium €489 for 403. Free trial. Checked 19 December 2026.",
+  "integrations": [
+    "Data Studio",
+    "MCP server"
+  ],
+  "alternatives": [
+    "Peec AI",
+    "SE Ranking",
+    "Rankscale"
+  ],
+  "useCases": [
+    {
+      "slug": "ai-search-visibility",
+      "fitScore": 83,
+      "bestFor": "A first, cheap look at AI mentions for one brand.",
+      "limitations": "Sixteen questions is a small sample and three suggestions a week is the entry limit.",
+      "implementationNote": "Spend the 16 questions on your main service and town or sector, then decide after two months."
+    }
+  ],
+  "evidence": "Vendor sources only: OtterlyAI publishes customer accounts including Bacula and Instant, and full plan limits; independent research finds AI brand lists vary from run to run.",
+  "sources": [
+    "https://otterly.ai/pricing/",
+    "https://otterly.ai/",
+    "https://www.searchenginejournal.com/ai-recommendations-change-with-nearly-every-query-sparktoro/566242/"
+  ],
+  "checkedAt": "2026-12-19"
+}

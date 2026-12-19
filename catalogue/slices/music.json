@@ -77,7 +77,8 @@
         "I need the sheet music for a recording my choir loves",
         "We lost the old studio tapes and only have the finished song",
         "I cannot sing but need someone to sing my demo",
-        "Slow this guitar solo down so I can learn it"
+        "Slow this guitar solo down so I can learn it",
+        "I have nobody to play tabla while I practise my singing"
       ]
     }
   ],
@@ -134,5 +135,5 @@
       ]
     }
   ],
-  "gaps": "No independent listening test of automatic multitrack mixing was found. Udio is left out while downloads are disabled. Sheet music from dense, swung or old recordings is still unreliable. No tool built for African, Indian or Latin American music traditions was found, and that area was not searched in depth. Prices for Epidemic Sound, LANDR, Ozone and Synthesizer V rest on third-party pages."
+  "gaps": "No automatic multitrack mixing service had independent proof of quality, so none is listed; RoEx Automix came closest. Udio is left out while downloads are disabled. Sheet music from dense, swung or old recordings is still unreliable. Indian music is covered by one app, but nothing with good evidence was found for African, Arabic or Latin American traditions, and that search was brief. Prices for Epidemic Sound, LANDR, Ozone and Synthesizer V rest on third-party pages."
 }

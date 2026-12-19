@@ -1,0 +1,64 @@
+{
+  "slug": "system1-test-your-ad",
+  "name": "System1 Test Your Ad",
+  "vendor": "System1 Group",
+  "websiteUrl": "https://system1group.com/test-your-ad",
+  "slice": "advertising",
+  "categorySlug": "marketing",
+  "shortDescription": "Shows your advert to real consumers, records how they feel second by second, and predicts its effect on sales and brand growth.",
+  "longDescription": "Test Your Ad measures how real people respond to an advert before the media money is committed. Viewers record their emotions as they watch, and the result becomes a star rating, a short-term sales prediction and a measure of how quickly the brand is recognised. Results are compared with a large bank of earlier tests. A quicker AI screen estimates the likely response in minutes, so weak versions can be dropped before testing with people. It covers television, online, social, outdoor, audio and print adverts. Brand teams and agencies use it to choose, edit and defend campaigns.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It collects fresh emotional reactions from real viewers and compares them with more than 120,000 tested ads. An assistant can only give an opinion, with no audience and no benchmark.",
+    "assistantInstead": "For early comments on a script or storyboard, ask an assistant to play a sceptical viewer, but do not treat that as a test."
+  },
+  "bestFor": "Brands about to spend heavily on a television or video campaign and wanting evidence from viewers before they commit.",
+  "notFor": "Small social advertisers, who can learn faster and more cheaply by running two live versions against each other.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price is shown; access starts with a demonstration request and time-limited access to key features. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Kantar LINK AI",
+    "Neurons",
+    "CreativeX"
+  ],
+  "useCases": [
+    {
+      "slug": "ad-creative-production",
+      "fitScore": 87,
+      "bestFor": "Choosing between finished or near-finished campaign ads using real viewers' reactions.",
+      "limitations": "It predicts response but does not make the advert, and the AI screen estimates feelings rather than collecting them.",
+      "implementationNote": "Use the AI screen on rough cuts, test the best two with people, and keep time in the schedule for an edit."
+    },
+    {
+      "slug": "consumer-market-research",
+      "fitScore": 70,
+      "bestFor": "Measuring feelings about ads and how fast people recognise a brand.",
+      "limitations": "Focused on advertising and related ideas; it is not a general survey tool.",
+      "implementationNote": "Test your main competitor's current advert alongside your own so the score has a useful comparison."
+    }
+  ],
+  "evidence": "PPC Land reported in April 2026 on its consumer method and 100,000-ad database; the vendor names Aldi, Pfizer, KAYAK and Mazda as customers.",
+  "sources": [
+    "https://system1group.com/test-your-ad",
+    "https://ppc.land/system1-adds-ai-layer-to-test-your-ad-as-creative-measurement-race-heats-up/"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "creativex",
+  "name": "CreativeX",
+  "vendor": "CreativeX",
+  "websiteUrl": "https://www.creativex.com",
+  "slice": "advertising",
+  "categorySlug": "marketing",
+  "shortDescription": "Checks every advert a large company makes against its own brand rules and each platform's good practice, across all markets.",
+  "longDescription": "CreativeX uses image and video recognition to look at each advert a company produces and score it against set rules, such as whether the brand appears early enough or the sound-off version makes sense. Scores can be given before an ad runs and afterwards, then joined to media spend and results. Head offices use it to compare markets and agencies, spot money going behind weak versions, and train local teams. It connects to advertising platforms and asset libraries. Typical buyers are consumer goods, drinks and telecoms groups with many brands and countries.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It inspects thousands of images and videos in the same way every time and links each score to the media money behind it, across ad accounts and countries that no single person can see.",
+    "assistantInstead": "To check a few ads against a one-page brand checklist, upload them to ChatGPT, Claude or Gemini with the checklist."
+  },
+  "bestFor": "Global brand owners with many markets and agencies who need one consistent standard for ads before money is spent.",
+  "notFor": "Single-market firms and small shops, which can review every advert by eye and have no governance problem to solve.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price is published; buyers ask for a demonstration and a quote. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Motion",
+    "System1 Test Your Ad",
+    "Smartly"
+  ],
+  "useCases": [
+    {
+      "slug": "ad-creative-production",
+      "fitScore": 82,
+      "bestFor": "Scoring large volumes of ads against agreed rules before and after launch.",
+      "limitations": "Scores show whether good practice was followed, not whether the idea is any good or will sell.",
+      "implementationNote": "Start with one region and five clear rules, and confirm on your own sales data that higher scores pay off."
+    },
+    {
+      "slug": "governed-brand-content",
+      "fitScore": 84,
+      "bestFor": "Checking that local teams and agencies follow brand and platform standards.",
+      "limitations": "It covers advertising images and video rather than all company writing or documents.",
+      "implementationNote": "Let each market see its own scores and reasons, and treat them as training rather than as a league table."
+    }
+  ],
+  "evidence": "Vodafone's global director of brands and media told AdExchanger in 2024 that it uses the score with a baseline of 80; CreativeX also publishes Nestlé, Heineken and Haleon results.",
+  "sources": [
+    "https://www.creativex.com/",
+    "https://www.adexchanger.com/creative/why-vodafone-is-giving-out-grades-for-its-creative/"
+  ],
+  "checkedAt": "2026-12-19"
+}

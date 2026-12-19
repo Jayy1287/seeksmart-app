@@ -8,6 +8,9 @@ import { createSeekSmartMcpServer } from "./server";
 // and against a fixture, so it needs no database and no network.
 
 const support = { name: "Customer Support", slug: "customer-support" };
+const ecommerce = { name: "Ecommerce", slug: "ecommerce" };
+const farming = { name: "Farming", slug: "farming" };
+const herd = { name: "Livestock monitoring", slug: "livestock" };
 const finance = { name: "Finance", slug: "finance" };
 
 function tool(overrides: Partial<CatalogueTool> & { name: string; slug: string }): CatalogueTool {
@@ -25,6 +28,15 @@ function tool(overrides: Partial<CatalogueTool> & { name: string; slug: string }
     notFor: null,
     integrations: [],
     features: [],
+    edgeTypes: [],
+    edgeWhy: null,
+    assistantInstead: null,
+    audience: [],
+    industries: [],
+    regions: [],
+    regionNote: null,
+    evidence: null,
+    sources: [],
     contentUpdatedAt: null,
     isResearched: true,
     useCaseFits: [],
@@ -47,6 +59,7 @@ function makeUseCase(name: string, slug: string, painPoint: string) {
     requiredInputs: [],
     successMetrics: [],
     implementationSteps: ["Collect examples."],
+    asks: [] as string[],
     effortLevel: "LOW",
     riskLevel: "LOW",
     timeToValue: null,
@@ -57,7 +70,7 @@ function makeUseCase(name: string, slug: string, painPoint: string) {
 const catalogue = buildCatalogue({
   businessFunctions: [support, finance],
   categories: [support, finance],
-  industries: [{ name: "Ecommerce", slug: "ecommerce" }],
+  industries: [ecommerce, farming],
   opportunities: [
     ["Second", "second", 1],
     ["First", "first", 0]
@@ -105,9 +118,30 @@ const catalogue = buildCatalogue({
       category: finance,
       notFor: "Answering customer emails.",
       useCaseFits: [fit(80, finance)]
+    }),
+    tool({
+      name: "Cow Collar",
+      slug: "cow-collar",
+      shortDescription: "Collar that spots sick cows.",
+      edgeWhy: "It measures each animal all day.",
+      assistantInstead: "Ask an assistant to explain a vet's report.",
+      industries: [farming],
+      regions: ["europe"],
+      useCaseFits: [fit(90, herd)]
+    }),
+    tool({
+      name: "Barn Camera",
+      slug: "barn-camera",
+      industries: [farming],
+      regions: ["global"],
+      useCaseFits: [fit(75, herd)]
     })
   ],
   useCases: [
+    {
+      ...makeUseCase("Livestock monitoring", "livestock", "Illness is seen late"),
+      asks: ["My cows fall ill and nobody sees it in time"]
+    },
     makeUseCase("Customer Support", "customer-support", "Customers wait too long"),
     makeUseCase("Invoice processing", "finance", "Invoices are typed by hand")
   ]
@@ -138,7 +172,7 @@ async function main() {
 
   assert.equal(client.getServerCapabilities()?.tools?.listChanged, false);
   const { tools } = await client.listTools();
-  assert.equal(tools.length, 6);
+  assert.equal(tools.length, 7);
   for (const definition of tools) {
     assert.ok(definition.name.startsWith("seeksmart_"));
     assert.equal(definition.annotations?.readOnlyHint, true);
@@ -165,10 +199,10 @@ async function main() {
   ]);
 
   const firstPage = await call<ToolPage>("seeksmart_search_tools", { limit: 2 });
-  assert.equal(firstPage.data.total, 4);
+  assert.equal(firstPage.data.total, 6);
   assert.equal(firstPage.data.next_offset, 2);
-  const lastPage = await call<ToolPage>("seeksmart_search_tools", { limit: 2, offset: 2 });
-  assert.deepEqual(slugs(lastPage), ["unrated", "ledger"]);
+  const lastPage = await call<ToolPage>("seeksmart_search_tools", { limit: 2, offset: 4 });
+  assert.deepEqual(slugs(lastPage), ["cow-collar", "barn-camera"]);
   assert.equal(lastPage.data.next_offset, null);
 
   const detail = await call<{ alternatives: Array<{ slug: string }> }>("seeksmart_get_tool", {
@@ -205,6 +239,35 @@ async function main() {
     opportunities.data.opportunities.map(({ slug }) => slug),
     ["first", "second"]
   );
+
+  // Discovery: from a problem or an industry to jobs, then tools offered there.
+  type Discovery = {
+    next_step: string;
+    use_cases: Array<{
+      slug: string;
+      tools: Array<{ slug: string; built_for_this_industry: boolean; why_specialised: string | null }>;
+    }>;
+  };
+  const discovered = async (args: Record<string, unknown>) =>
+    (await call<Discovery>("seeksmart_discover", args)).data.use_cases.map((useCase) => [
+      useCase.slug,
+      ...useCase.tools.map((entry) => entry.slug)
+    ]);
+  assert.deepEqual(await discovered({ problem: "my cows are ill" }), [
+    ["livestock", "cow-collar", "barn-camera"]
+  ]);
+  assert.deepEqual(await discovered({ problem: "my cows are ill", region: "south-asia" }), [
+    ["livestock", "barn-camera"]
+  ]);
+  assert.deepEqual(await discovered({ industry: "farming" }), [
+    ["livestock", "cow-collar", "barn-camera"]
+  ]);
+  // A tool built only for farms must not be offered to a shop.
+  assert.deepEqual(await discovered({ problem: "my cows are ill", industry: "ecommerce" }), []);
+  const nothing = await call<Discovery>("seeksmart_discover", { problem: "zzz qqq" });
+  assert.ok(nothing.data.next_step.startsWith("Nothing matched"));
+  const noInput = await call("seeksmart_discover", {});
+  assert.ok(noInput.isError && noInput.text.includes("farming"));
 
   // Errors must tell the model what to do next.
   const badCategory = await call("seeksmart_search_tools", { category: "nope" });

@@ -28,11 +28,16 @@ const B = 0.6;
 
 const stopWords = new Set(
   (
-    "a about ai all am an and any are as at be been best but by can could do does " +
-    "for from get good has have help how i in into is it its like looking make me " +
-    "more most my need of on or our so some something that the their them then " +
-    "there these they thing this to tool tools up us use using want we what when " +
-    "which who will with would you your"
+    "a about afford again ai all always am an and any anyone are as at be because been " +
+    "before being best but by can cannot could d did didn do does doesn don else " +
+    "even every few for from get good got had has have he help her him his how i " +
+    "if in into is isn it its just keep know let like ll looking lot lots m make " +
+    "many me more most much my myself need never no not now of off often on one " +
+    "only or other our out over re s same she since so some something still such t " +
+    "take takes than that the their them then there these they thing this those " +
+    "through to too tool tools try trying until up us use using ve very want way " +
+    "we were what when where which while who why will with without won would yet " +
+    "you your"
   ).split(" ")
 );
 

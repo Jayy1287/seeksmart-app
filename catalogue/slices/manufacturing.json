@@ -1,0 +1,193 @@
+{
+  "slice": "manufacturing",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most here when it is attached to something physical: a camera over a line, a sensor on a motor, or the live readings of a furnace. It also helps shops whose schedule has outgrown a spreadsheet. It does little for plants that keep no records, act on no alerts, or have one machine and one product.",
+  "useCases": [
+    {
+      "slug": "visual-inspection",
+      "outcome": "Faulty parts are caught at the station that made them, before they reach the customer.",
+      "painPoints": [
+        "Tired eyes miss small flaws late in a shift",
+        "Customers send back whole batches for one defect",
+        "An old vision system throws away good parts"
+      ],
+      "requiredInputs": [
+        "Photos or samples of good and bad parts",
+        "A fixed spot on the line with steady lighting",
+        "An agreed limit for what counts as a defect"
+      ],
+      "successMetrics": [
+        "Defects reaching customers per thousand parts",
+        "Good parts wrongly rejected",
+        "Inspection hours per shift"
+      ],
+      "implementationSteps": [
+        "Pick the one defect that costs you most",
+        "Collect good, bad and borderline samples",
+        "Run the camera beside human inspectors and compare",
+        "Let it reject parts only once both error rates are acceptable"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-12 weeks",
+      "asks": [
+        "We keep getting parts sent back with scratches we never noticed",
+        "My inspectors get tired and miss things by the end of the shift",
+        "Can a camera check every bottle has its cap and label on straight?",
+        "Our old camera system rejects loads of perfectly good pieces",
+        "I can't find enough people to stand and look at parts all day",
+        "How do I stop bad parts getting to the customer?",
+        "Something to spot tiny cracks before we ship"
+      ]
+    },
+    {
+      "slug": "predictive-maintenance",
+      "outcome": "Maintenance staff fix machines at a planned time instead of during a breakdown.",
+      "painPoints": [
+        "A failed motor stops the whole line",
+        "Parts are replaced on a calendar whether worn or not",
+        "Pumps that are buried or submerged cannot be checked"
+      ],
+      "requiredInputs": [
+        "A list of machines whose failure stops production",
+        "A record of past breakdowns",
+        "Someone named to act on each alert"
+      ],
+      "successMetrics": [
+        "Hours of unplanned stoppage",
+        "Share of alerts confirmed by a technician",
+        "Emergency repair spend"
+      ],
+      "implementationSteps": [
+        "Rank machines by the cost of a stoppage",
+        "Match the sensing method to each machine",
+        "Fit a small first group and learn normal behaviour",
+        "Record what technicians find after every alert"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "1-3 months",
+      "asks": [
+        "Our machines always break down at the worst possible time",
+        "How can I tell a motor is about to go before it does?",
+        "We lost a whole day because one bearing failed",
+        "The pump is down a well and nobody can get to it to check",
+        "My best mechanic could hear when something was wrong and he's retiring",
+        "We change parts every six months even when they look fine",
+        "Is there something that warns me before the conveyor stops?"
+      ]
+    },
+    {
+      "slug": "production-optimisation",
+      "outcome": "The plant makes more good product from the same machines, people and materials.",
+      "painPoints": [
+        "One rush job wrecks the week's plan",
+        "Nobody knows how long machines really sit idle",
+        "Expensive ingredients are added just to be safe"
+      ],
+      "requiredInputs": [
+        "Open orders with routings and realistic run times",
+        "Machine running data or process readings",
+        "Quality results matched to batches"
+      ],
+      "successMetrics": [
+        "Orders delivered on time",
+        "Machine running time as a share of planned time",
+        "Material or energy cost per unit"
+      ],
+      "implementationSteps": [
+        "Decide whether the loss is in scheduling, idle time or process settings",
+        "Measure the present position for a month",
+        "Trial one tool on the bottleneck",
+        "Review its advice daily with the people who run the line"
+      ],
+      "effortLevel": "HIGH",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-6 months",
+      "asks": [
+        "I spend every morning redoing the job list on a whiteboard",
+        "We're always late and I can't work out why",
+        "How do I know which machine should do which job next?",
+        "The machines look busy but we never make enough",
+        "One urgent order and the whole week falls apart",
+        "We waste a lot of material getting the mix right",
+        "Every shift runs the kiln differently and we get different results",
+        "I want to get more out of the old presses without buying new ones"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "watch-the-machines-that-stop-the-line",
+      "name": "Catch failing machines before they stop the line",
+      "description": "Put continuous monitoring on the few motors, pumps and gearboxes whose failure halts production, and make one person responsible for every alert.",
+      "painPoint": "Breakdowns arrive without warning and repairs are done in a rush at the highest cost.",
+      "expectedBenefit": "More repairs done in planned stops, with fewer emergency call-outs and lost shifts.",
+      "startingPoint": "List last year's stoppages, pick the ten costliest machines and ask two suppliers to quote for those only.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "1-3 months",
+      "successMetrics": [
+        "Unplanned stoppage hours",
+        "Alerts confirmed as real faults"
+      ],
+      "businessFunction": "production-and-field",
+      "industries": [
+        "manufacturing-and-logistics",
+        "energy-and-utilities",
+        "agriculture-and-food"
+      ],
+      "useCases": [
+        "predictive-maintenance"
+      ]
+    },
+    {
+      "slug": "check-every-part-with-a-camera",
+      "name": "Check every part at one station with a camera",
+      "description": "Replace spot checks for a single costly defect with a trained camera that looks at each part and flags or rejects the bad ones.",
+      "painPoint": "Faults are found by the customer, or after a whole batch has been made.",
+      "expectedBenefit": "Fewer returns and earlier warning when a process starts to drift.",
+      "startingPoint": "Gather samples of one defect, including disputed ones, and run a camera beside your inspector for two weeks.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-12 weeks",
+      "successMetrics": [
+        "Customer returns for that defect",
+        "Good parts wrongly rejected"
+      ],
+      "businessFunction": "production-and-field",
+      "industries": [
+        "manufacturing-and-logistics",
+        "automotive-and-mobility",
+        "pharmaceutical-and-life-sciences"
+      ],
+      "useCases": [
+        "visual-inspection"
+      ]
+    },
+    {
+      "slug": "find-hidden-machine-time",
+      "name": "Find lost hours on the machines you already own",
+      "description": "Measure when machines really run, then fix the biggest causes of idle time and plan jobs around true capacity.",
+      "painPoint": "Orders run late while managers guess at where the time goes.",
+      "expectedBenefit": "More output and steadier delivery dates without buying another machine.",
+      "startingPoint": "Measure one bottleneck machine for four weeks before changing the schedule or buying equipment.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 months",
+      "successMetrics": [
+        "Running time on the bottleneck",
+        "Orders shipped on time"
+      ],
+      "businessFunction": "production-and-field",
+      "industries": [
+        "manufacturing-and-logistics",
+        "automotive-and-mobility"
+      ],
+      "useCases": [
+        "production-optimisation"
+      ]
+    }
+  ],
+  "gaps": "Few vendors publish prices: only Overview AI, Roboflow and Skody do. No low-cost predictive maintenance tool for very small workshops was confirmed. One search for East Asian and European scheduling tools found nothing usable, and Latin America, Africa and textiles were not searched separately. MachineMetrics is a credible option for CNC shops left out to stay within target. Independent measured results are scarce; most figures come from vendors or studies they paid for."
+}

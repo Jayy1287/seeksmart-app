@@ -1,0 +1,77 @@
+{
+  "slug": "cresta",
+  "name": "Cresta",
+  "vendor": "Cresta",
+  "websiteUrl": "https://cresta.com",
+  "slice": "phone-voice-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Listens to contact-centre conversations as they happen, prompts the agent, scores quality and shows what top sellers do.",
+  "longDescription": "Cresta analyses every call and chat in a large contact centre. While an agent is talking it offers guidance, finds the right knowledge article and writes the summary afterwards. Managers get automatic quality scores, coaching suggestions and answers to questions about why customers call or leave. It also offers AI agents that take some conversations themselves. Sales, retention and debt collection teams are the clearest fit because results can be measured. Published customers include United Airlines, Cox Communications and Brinks Home. Salesforce agreed to buy the company in late 2026.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It follows the live audio and puts the next useful prompt on the agent's screen within the call, then scores all conversations, not a sample.",
+    "assistantInstead": "If a supervisor only wants feedback on a few transcripts, a general assistant with your scorecard can give it."
+  },
+  "bestFor": "Large sales, retention and collections centres that can measure whether live prompts change results.",
+  "notFor": "Centres with a few dozen agents, or buyers who need certainty about product direction during the Salesforce takeover.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "insurance-operations",
+    "travel-and-tourism",
+    "automotive-and-mobility"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public prices; sold by demo and quote. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Observe.AI",
+    "Balto",
+    "Level AI",
+    "CallMiner"
+  ],
+  "useCases": [
+    {
+      "slug": "call-centre-quality",
+      "fitScore": 91,
+      "bestFor": "Large centres wanting live prompts, full scoring and coaching in one system.",
+      "limitations": "Salesforce has agreed to buy it, so contract terms and support for other phone systems need written assurance.",
+      "implementationNote": "Run prompts for half of one team and compare sales, handling time and complaints with the other half."
+    },
+    {
+      "slug": "sales-call-coaching",
+      "fitScore": 80,
+      "bestFor": "Phone sales teams learning from what their strongest sellers say.",
+      "limitations": "Built for high-volume contact centres, not field sellers with a few long meetings.",
+      "implementationNote": "Choose two behaviours to coach, such as asking for the sale, and track only those at first."
+    },
+    {
+      "slug": "ai-customer-service-agents",
+      "fitScore": 71,
+      "bestFor": "Firms already using its analysis that want to automate the simplest calls next.",
+      "limitations": "Automated agents are a newer part of the range than its live guidance for staff.",
+      "implementationNote": "Use its call analysis to find one simple, frequent request before automating anything."
+    }
+  ],
+  "evidence": "Forrester analysts, writing in November 2026 on Salesforce's planned purchase, called it one of the market's most technically innovative providers.",
+  "sources": [
+    "https://cresta.com",
+    "https://cresta.com/customers",
+    "https://www.forrester.com/blogs/cresta-fills-an-important-gap-in-salesforces-customer-service-ai-story/"
+  ],
+  "checkedAt": "2026-12-19"
+}

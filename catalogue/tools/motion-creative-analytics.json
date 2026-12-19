@@ -1,0 +1,66 @@
+{
+  "slug": "motion-creative-analytics",
+  "name": "Motion",
+  "vendor": "Motion",
+  "websiteUrl": "https://motionapp.com",
+  "slice": "advertising",
+  "categorySlug": "marketing",
+  "shortDescription": "Shows which hooks, formats and images in your Meta, TikTok, YouTube and LinkedIn ads earn their spend, and drafts the next round.",
+  "longDescription": "Motion connects to a company's ad accounts and places each picture or video beside its results. It groups copies of the same ad, tags each one by hook, format and angle, and shows where viewers stop watching. Teams use it to see which ideas are fading and to agree what to film next. An agent called Runneth reads customer reviews and ad results, proposes angles, drafts ads and reports on them. There is also a searchable library of competitors' ads. The main users are in-house growth teams and agencies that put out new ads every week.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It reads live spend and results for every ad in connected accounts, tags the creative itself and keeps reports current. It also searches a library the company puts at over 31 million ads.",
+    "assistantInstead": "If you run fewer than ten ads a month, export the results to a spreadsheet and ask ChatGPT or Claude what the winners share."
+  },
+  "bestFor": "Online brands and agencies that test new Meta or TikTok ads every week and need designers and buyers to see the same results.",
+  "notFor": "Small advertisers with a handful of ads, where there is too little data to show a pattern and the cost is hard to justify.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "ecommerce",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price: Professional and Enterprise are sold through a call, and a free Community plan is marked as coming soon. The home page offers a free trial. Checked 19 December 2026.",
+  "integrations": [
+    "Meta Ads",
+    "TikTok Ads",
+    "YouTube",
+    "LinkedIn Ads",
+    "Northbeam",
+    "Slack"
+  ],
+  "alternatives": [
+    "CreativeX",
+    "Smartly"
+  ],
+  "useCases": [
+    {
+      "slug": "ad-creative-production",
+      "fitScore": 89,
+      "bestFor": "Finding which hooks and formats work across many social ads, then briefing the next batch.",
+      "limitations": "It explains past results, so it needs steady spend before patterns mean anything, and shared traits are not proof of cause.",
+      "implementationNote": "Agree a naming rule for ads first, then review winners and fading ads in one weekly meeting."
+    }
+  ],
+  "evidence": "Vendor sources only: the company reports 2,100 customer teams and shows named use by HexClad, Ridge, Jones Road Beauty and Cozy Earth.",
+  "sources": [
+    "https://motionapp.com/",
+    "https://motionapp.com/pricing/"
+  ],
+  "checkedAt": "2026-12-19"
+}

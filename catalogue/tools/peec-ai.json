@@ -1,0 +1,61 @@
+{
+  "slug": "peec-ai",
+  "name": "Peec AI",
+  "vendor": "Peec AI",
+  "websiteUrl": "https://peec.ai",
+  "slice": "search-visibility",
+  "categorySlug": "marketing",
+  "shortDescription": "Asks AI assistants your buyers' questions daily and shows which brands and sources appear in the answers.",
+  "longDescription": "Peec AI runs a set of buyer questions through the AI assistants you choose each day and stores the answers. The dashboard shows how often your brand is named against rivals, the tone used, and the websites the answers rely on, so a team knows which publications or pages to work on. It can flag claims about your business that are wrong. It reads what a real user would see on screen rather than the developer version of each model. The Berlin company serves marketing teams and agencies, and every plan allows unlimited users.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It collects thousands of on-screen AI answers a month, by country and assistant, and keeps the history. Asking an assistant once gives one sample that will probably differ next time.",
+    "assistantInstead": "If you only want a one-off impression, ask each assistant the same question five times yourself and count how often you are named."
+  },
+  "bestFor": "Marketing teams that want clear AI visibility reporting at a published price, including outside English.",
+  "notFor": "Firms with no one to act on the findings, or those needing ordinary Google rankings in the same tool.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 95,
+  "pricingNote": "Starter $95 a month for 50 questions, three assistants and one country; Pro $245; Advanced $495; Enterprise by quote. Free trial offered. Checked 19 December 2026.",
+  "integrations": [
+    "Looker Studio"
+  ],
+  "alternatives": [
+    "Profound",
+    "OtterlyAI",
+    "SE Ranking"
+  ],
+  "useCases": [
+    {
+      "slug": "ai-search-visibility",
+      "fitScore": 88,
+      "bestFor": "Seeing which outside websites shape the answers about your market.",
+      "limitations": "Mostly measures rather than fixes; three assistants and one country on the entry plan.",
+      "implementationNote": "Write 50 questions as buyers would ask them, leave your brand name out of most, and review sources monthly."
+    }
+  ],
+  "evidence": "The Next Web reports over $10m in yearly recurring revenue 16 months after launch and clients such as Axel Springer, Chanel and TUI, but questions how defensible monitoring alone is.",
+  "sources": [
+    "https://peec.ai/pricing",
+    "https://peec.ai/",
+    "https://thenextweb.com/news/peec-ai-200m-valuation-geo-ai-search",
+    "https://www.searchenginejournal.com/ai-recommendations-change-with-nearly-every-query-sparktoro/566242/"
+  ],
+  "checkedAt": "2026-12-19"
+}

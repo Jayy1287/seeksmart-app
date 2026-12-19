@@ -63,6 +63,18 @@ async function loadCatalogue(): Promise<Catalogue> {
           bestFor: true,
           notFor: true,
           integrations: true,
+          edgeTypes: true,
+          edgeWhy: true,
+          assistantInstead: true,
+          audience: true,
+          regions: true,
+          regionNote: true,
+          evidence: true,
+          sources: true,
+          toolIndustries: {
+            where: { industry: published },
+            select: { industry: nameAndSlug }
+          },
           contentUpdatedAt: true,
           category: nameAndSlug,
           toolFeatures: { select: { feature: { select: { name: true } } } },
@@ -90,6 +102,7 @@ async function loadCatalogue(): Promise<Catalogue> {
           requiredInputs: true,
           successMetrics: true,
           implementationSteps: true,
+          asks: true,
           effortLevel: true,
           riskLevel: true,
           timeToValue: true,
@@ -149,10 +162,11 @@ async function loadCatalogue(): Promise<Catalogue> {
         useCases: opportunityUseCases.map(({ useCase }) => useCase)
       })
     ),
-    tools: tools.map(({ toolFeatures, toolUseCases, sourceTools, ...tool }) => ({
+    tools: tools.map(({ toolFeatures, toolIndustries, toolUseCases, sourceTools, ...tool }) => ({
       ...tool,
       alternativeSlugs: sourceTools.map(({ alternativeTool }) => alternativeTool.slug),
       contentUpdatedAt: tool.contentUpdatedAt?.toISOString().slice(0, 10) ?? null,
+      industries: toolIndustries.map(({ industry }) => industry),
       features: toolFeatures.map(({ feature }) => feature.name),
       isResearched: hasRichToolContent(tool),
       startingPrice: tool.startingPrice === null ? null : Number(tool.startingPrice),

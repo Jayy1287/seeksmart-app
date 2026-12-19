@@ -1,0 +1,69 @@
+{
+  "slug": "inventory-planner",
+  "name": "Inventory Planner",
+  "vendor": "Sage",
+  "websiteUrl": "https://www.inventory-planner.com",
+  "slice": "ecommerce-operations",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Forecasts stock needs and purchase orders for retailers selling through several channels and warehouses.",
+  "longDescription": "Inventory Planner, owned by Sage, joins sales and stock data from online stores, marketplaces, warehouses and accounting systems. It forecasts each item by location, recommends what to reorder or move, and prepares purchase orders. Reports show overstock, lost sales and profit by item, so buyers can free up cash as well as avoid gaps. Sage Copilot answers questions about the figures. The vendor says set-up takes five to six weeks. Buying and merchandising teams at established online and wholesale retailers use it.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It keeps a joined record of stock and sales from several shops, marketplaces and warehouses and turns it into orders by location. An assistant cannot hold those live connections.",
+    "assistantInstead": "For a one-off check of slow sellers, upload a stock report to an assistant and ask for items with too many weeks of cover."
+  },
+  "bestFor": "Retailers selling on Shopify, Amazon and other channels from more than one warehouse.",
+  "notFor": "Small single-channel shops, or buyers who want a published price and same-day set-up.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The Shopify listing offers the app in English only."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; the price depends on the volume of stock managed, with unlimited users. Checked 19 December 2026.",
+  "integrations": [
+    "Shopify",
+    "Amazon",
+    "WooCommerce",
+    "BigCommerce",
+    "NetSuite",
+    "QuickBooks",
+    "Cin7",
+    "Linnworks"
+  ],
+  "alternatives": [
+    "Prediko",
+    "Netstock",
+    "RELEX"
+  ],
+  "useCases": [
+    {
+      "slug": "demand-forecasting",
+      "fitScore": 84,
+      "bestFor": "Multi-channel retailers that have outgrown a single-shop app.",
+      "limitations": "Price is by quote, set-up takes weeks, and about one Shopify review in twelve gives a single star.",
+      "implementationNote": "Clean up supplier, pack-size and lead-time data before the onboarding sessions start."
+    }
+  ],
+  "evidence": "The Shopify App Store shows 4.3 from 154 reviews, 84 per cent five-star and 8 per cent one-star; the vendor claims more than 2,600 brands.",
+  "sources": [
+    "https://www.inventory-planner.com/",
+    "https://www.inventory-planner.com/pricing/",
+    "https://apps.shopify.com/inventory-planner"
+  ],
+  "checkedAt": "2026-12-19"
+}

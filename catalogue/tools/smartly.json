@@ -1,0 +1,71 @@
+{
+  "slug": "smartly",
+  "name": "Smartly",
+  "vendor": "Smartly",
+  "websiteUrl": "https://www.smartly.io",
+  "slice": "advertising",
+  "categorySlug": "marketing",
+  "shortDescription": "Builds thousands of ad versions from templates and product data, then launches and adjusts them across social, video and web.",
+  "longDescription": "Smartly joins ad production and media buying for large advertisers. Designers set up templates, the system fills them with products, prices, languages or local weather, and finished versions go straight into campaigns. Rules and predictive budget tools then shift money as results arrive. It covers the main social networks, Google, connected television and open web buying platforms. The output is live campaigns and reporting, not only design files. Travel firms, retailers, delivery apps and agencies with many markets use it to replace manual resizing and repeated campaign set-up.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output",
+      "runs-continuously"
+    ],
+    "why": "It turns a live product feed into finished ads, publishes them to several advertising networks and changes budgets while they run, which needs account access and constant operation.",
+    "assistantInstead": "For a few static ads, make the images and copy with an assistant and upload them yourself in Meta or Google."
+  },
+  "bestFor": "Large advertisers with big catalogues or many countries, whose teams spend weeks resizing, translating and uploading ads.",
+  "notFor": "Shops with a small monthly budget or a few products, because set-up effort and contract cost outweigh the time saved.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "travel-and-tourism",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price is published and the pricing address returns no page; a demonstration and quote are needed. Checked 19 December 2026.",
+  "integrations": [
+    "Google Performance Max",
+    "Snapchat"
+  ],
+  "alternatives": [
+    "Motion",
+    "Skai",
+    "Adobe GenStudio"
+  ],
+  "useCases": [
+    {
+      "slug": "ad-creative-production",
+      "fitScore": 90,
+      "bestFor": "Producing and launching localised versions from a product feed at high volume.",
+      "limitations": "Templates need skilled design at the start, and more versions do not repair a weak idea.",
+      "implementationNote": "Begin with one template family and one clean product feed, then add languages once approvals run smoothly."
+    },
+    {
+      "slug": "ad-spend-optimisation",
+      "fitScore": 80,
+      "bestFor": "Moving budget between campaigns and social platforms from the same place as the ads.",
+      "limitations": "It is strongest in social advertising; search specialists may prefer a dedicated search tool.",
+      "implementationNote": "Set spending limits and a holdout group before letting predictive budget rules act alone."
+    }
+  ],
+  "evidence": "Vendor sources only: published cases include Just Eat Takeaway.com cutting production from eight weeks to five minutes and talabat lowering Google cost per action by 15%.",
+  "sources": [
+    "https://www.smartly.io/",
+    "https://www.smartly.io/resource-categories/case-studies"
+  ],
+  "checkedAt": "2026-12-19"
+}

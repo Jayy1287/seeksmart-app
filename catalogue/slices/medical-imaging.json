@@ -1,0 +1,195 @@
+{
+  "slice": "medical-imaging",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most as a second reader or a queue sorter: putting urgent scans first, sharing mammogram reading, screening for tuberculosis or diabetic eye disease where specialists are scarce, and spotting ward patients at risk. Results depend heavily on the local population and on someone acting quickly on the alert. It does not replace the clinician who signs the report, and false alarms remain the main cost of monitoring tools.",
+  "useCases": [
+    {
+      "slug": "medical-imaging-analysis",
+      "outcome": "Urgent or easily missed findings reach a qualified reader sooner, and no scan waits unread because of its place in the queue.",
+      "painPoints": [
+        "Scans wait hours or days because there are too few people to read them",
+        "Small breaks, nodules or bleeds are missed at night or when staff are tired",
+        "Remote clinics can take an X-ray but have nobody to interpret it"
+      ],
+      "requiredInputs": [
+        "Digital scans in the standard DICOM format and access to the viewing system",
+        "A qualified clinician who reviews every flagged and unflagged result",
+        "Past local cases with known answers for testing"
+      ],
+      "successMetrics": [
+        "Time from scan to report for urgent cases",
+        "Missed findings discovered on later review",
+        "False alerts per 100 scans"
+      ],
+      "implementationSteps": [
+        "Pick one finding with a clear treatment path, such as stroke or fractures",
+        "Check the tool is cleared in your country for your patients and equipment",
+        "Run it silently on local scans and compare with final reports",
+        "Go live with a named person for each alert and review errors monthly"
+      ],
+      "effortLevel": "HIGH",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 months",
+      "asks": [
+        "We have X-rays piling up and nobody to read them",
+        "I work nights in A&E and worry I will miss a small fracture",
+        "Our village clinic has an X-ray machine but no radiologist",
+        "How can we find TB cases faster when the specialist is hours away?",
+        "We need two doctors to read every mammogram and cannot hire enough",
+        "Stroke patients lose time while we wait for someone to look at the scan",
+        "My diabetic patients never go for their eye check",
+        "Can a computer double check scans before they go out?"
+      ]
+    },
+    {
+      "slug": "pathology-and-lab-analysis",
+      "outcome": "Slides, blood smears and ECGs get a consistent first or second look, so serious results are acted on sooner and fewer are missed.",
+      "painPoints": [
+        "Specialists are few and slides have to be posted between sites",
+        "Counting cells by eye is slow and differs between people",
+        "Unusual heart attack patterns on an ECG are missed outside cardiology"
+      ],
+      "requiredInputs": [
+        "Good quality slides, smears or 12-lead ECG traces",
+        "A slide scanner or digital microscope, or a phone camera for ECGs",
+        "A pathologist, cardiologist or other trained person to confirm results"
+      ],
+      "successMetrics": [
+        "Agreement with the specialist's final result",
+        "Time from sample or trace to a confirmed answer",
+        "Serious findings picked up on second look"
+      ],
+      "implementationSteps": [
+        "Choose one test with enough weekly volume",
+        "Compare the tool with manual results on your own samples",
+        "Write down what happens when the tool and the person disagree",
+        "Start as a second check before using it to order the work"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-4 months",
+      "asks": [
+        "I have an ECG in front of me and no cardiologist to ask",
+        "Our lab sends blood slides to the city and waits days",
+        "I am a paramedic and want a second opinion on a heart trace",
+        "We count blood cells by eye and everyone gets a different number",
+        "The pathologist only visits once a week",
+        "I am worried we missed a tiny cancer in a biopsy",
+        "Is there something that can look at slides before the doctor does?"
+      ]
+    },
+    {
+      "slug": "remote-patient-monitoring",
+      "outcome": "Staff notice a patient getting worse hours earlier, on the ward or at home, and can step in before an emergency.",
+      "painPoints": [
+        "Ward patients are checked only every few hours and can get worse in between",
+        "People stay in hospital only because nobody can watch them at home",
+        "Staff ignore alarms because so many are false"
+      ],
+      "requiredInputs": [
+        "Regular vital signs from devices or the patient record",
+        "A named team that answers alerts, including at night",
+        "Agreed limits for calling a doctor or an ambulance"
+      ],
+      "successMetrics": [
+        "Unplanned moves to intensive care",
+        "Alerts per patient per day and the share that needed action",
+        "Hospital bed days or repeat admissions avoided"
+      ],
+      "implementationSteps": [
+        "Choose one ward or one condition to follow at home",
+        "Set alert limits and who responds in and out of hours",
+        "Run beside normal checks and count false alarms",
+        "Adjust limits, then extend only if staff can answer every alert"
+      ],
+      "effortLevel": "HIGH",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 months",
+      "asks": [
+        "One nurse is looking after thirty patients and cannot check them all",
+        "Patients go downhill overnight and we find out in the morning",
+        "How can we send people home sooner but still keep an eye on them?",
+        "My father has heart failure and keeps ending up back in hospital",
+        "We have no monitors on our general ward",
+        "Our alarms go off all day so nobody listens any more",
+        "I want to know which of my patients needs me first"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "read-urgent-scans-first",
+      "name": "Read the most urgent scans first",
+      "description": "Let software check each new emergency scan in the background and move suspected strokes, bleeds and clots to the top of the reading list.",
+      "painPoint": "Scans are read in the order they arrive, so a dangerous one can sit behind routine work.",
+      "expectedBenefit": "Shorter waits for the patients who lose most from delay, without changing who makes the diagnosis.",
+      "startingPoint": "Measure how long your last 50 urgent scans waited, then trial one finding on past cases.",
+      "effortLevel": "HIGH",
+      "riskLevel": "HIGH",
+      "timeToValue": "3-6 months",
+      "successMetrics": [
+        "Minutes from scan to specialist review",
+        "False alerts per day",
+        "Urgent cases not flagged"
+      ],
+      "businessFunction": "clinical-care",
+      "industries": [
+        "healthcare-operations"
+      ],
+      "useCases": [
+        "medical-imaging-analysis"
+      ]
+    },
+    {
+      "slug": "bring-screening-to-local-clinics",
+      "name": "Bring screening to local clinics",
+      "description": "Use cleared software to check chest X-rays for TB or eye photos for diabetic damage where people already attend, and refer only those who need a specialist.",
+      "painPoint": "People miss checks because the specialist is far away or the waiting list is long.",
+      "expectedBenefit": "More people checked on the day, with specialist time kept for those likely to need it.",
+      "startingPoint": "Pick one site with a camera or X-ray machine and secure referral slots before the first session.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-4 months",
+      "successMetrics": [
+        "People checked per month",
+        "Flagged people who reach a specialist",
+        "Unreadable images"
+      ],
+      "businessFunction": "clinical-care",
+      "industries": [
+        "healthcare-operations",
+        "public-sector",
+        "nonprofits"
+      ],
+      "useCases": [
+        "medical-imaging-analysis",
+        "pathology-and-lab-analysis"
+      ]
+    },
+    {
+      "slug": "catch-ward-patients-getting-worse",
+      "name": "Catch patients getting worse sooner",
+      "description": "Watch vital signs or records continuously, on the ward or at home, and alert a named team when someone's risk climbs.",
+      "painPoint": "Between manual checks, a patient can get worse for hours before anyone notices.",
+      "expectedBenefit": "Earlier reviews and fewer emergency transfers, if staff have time to answer the alerts.",
+      "startingPoint": "Review the last 20 unplanned intensive care transfers and ask what signs were there beforehand.",
+      "effortLevel": "HIGH",
+      "riskLevel": "HIGH",
+      "timeToValue": "3-6 months",
+      "successMetrics": [
+        "Unplanned intensive care transfers",
+        "Time from alert to bedside review",
+        "False alerts per nurse per shift"
+      ],
+      "businessFunction": "clinical-care",
+      "industries": [
+        "healthcare-operations"
+      ],
+      "useCases": [
+        "remote-patient-monitoring",
+        "clinical-decision-support"
+      ]
+    }
+  ],
+  "gaps": "HeartFlow (blood flow from heart CT) has good NHS evidence and was left out only to stay within the target; it is the first to add. Almost no imaging vendor publishes prices. Independent proof that AI risk scores in home monitoring improve outcomes was thin. No MRI, ultrasound guidance, long-term heart rhythm or Latin American product was researched deeply enough to list, and Lunit and Harrison.ai deserve a later look."
+}

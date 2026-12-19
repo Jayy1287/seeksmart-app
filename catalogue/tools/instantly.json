@@ -1,0 +1,69 @@
+{
+  "slug": "instantly",
+  "name": "Instantly",
+  "vendor": "Instantly",
+  "websiteUrl": "https://instantly.ai",
+  "slice": "sales-prospecting",
+  "categorySlug": "sales",
+  "shortDescription": "Sends cold email campaigns from many mailboxes at once, warms them up and gathers the replies in one inbox.",
+  "longDescription": "Instantly is built for sending first-contact business email in volume. You connect several mailboxes, and it spreads the sending across them, builds their reputation gradually with warm-up messages and stops a sequence when someone answers. All replies arrive in one shared inbox, where an AI agent can sort or answer them on higher plans. A contact database of more than 450 million leads is sold through credits. Founders, freelancers and lead generation agencies use it when email is their main way of reaching business buyers.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously",
+      "proprietary-data"
+    ],
+    "why": "It rotates live mailboxes, protects their sending reputation and runs follow-ups day after day. An assistant can write the messages but has no means to send thousands safely or watch where they land.",
+    "assistantInstead": "For twenty or thirty careful messages, draft them with ChatGPT or Claude and send them from your normal mailbox."
+  },
+  "bestFor": "Founders and small agencies who rely on email alone and want to be sending quickly.",
+  "notFor": "Anyone emailing consumers, or businesses in countries that require consent before a sales email.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "consulting-and-agencies",
+    "saas-teams",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 47,
+  "pricingNote": "The sending-only Growth plan is $47 a month for 5,000 emails and 1,000 contacts. A bundle with lead credits and the AI sales agent is $94. Mailboxes and domains are extra. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Smartlead",
+    "lemlist",
+    "Apollo.io"
+  ],
+  "useCases": [
+    {
+      "slug": "sales-outreach",
+      "fitScore": 82,
+      "bestFor": "High-volume first-contact email with automatic follow-up.",
+      "limitations": "Email only in practice, and careless volume can get your domains blocked.",
+      "implementationNote": "Buy separate domains, warm them up for several weeks and keep each mailbox to a small daily number."
+    },
+    {
+      "slug": "sales-email-personalization",
+      "fitScore": 66,
+      "bestFor": "Varying the opening line across a large list.",
+      "limitations": "Personal detail is only as good as the uploaded data, and volume works against relevance.",
+      "implementationNote": "Add one researched column to the list before upload, and read a sample of 30 finished emails before launch."
+    }
+  ],
+  "evidence": "A 90-day comparison with 50 mailboxes per tool measured 89% inbox placement and 2.3% replies; the publisher sells mailboxes, so treat it as indicative.",
+  "sources": [
+    "https://instantly.ai/pricing",
+    "https://instantly.ai/",
+    "https://puzzleinbox.com/blog/smartlead-vs-instantly-vs-lemlist-2026-three-way"
+  ],
+  "checkedAt": "2026-12-19"
+}

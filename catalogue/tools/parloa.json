@@ -1,0 +1,77 @@
+{
+  "slug": "parloa",
+  "name": "Parloa",
+  "vendor": "Parloa",
+  "websiteUrl": "https://www.parloa.com",
+  "slice": "phone-voice-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Berlin platform on which large companies build, test and supervise AI agents that answer customer calls in many languages.",
+  "longDescription": "Parloa lets a large service department design phone agents, run simulated calls against them, put them live and watch how they behave. Agents identify the caller's need, answer it or route the call with context to the right team, and the same platform covers messaging. Customer service staff can change an agent without relying on IT for each edit. It is strong among German-speaking insurers, energy suppliers and retailers: Berlin airport answers passengers in four languages, and AUTO1 describes a roll-out across nine countries. Regulated firms should keep staff responsible for claims and financial decisions.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It runs live phone agents for whole countries at once, with test calls before each change and monitoring afterwards, which a chat assistant has no means to do.",
+    "assistantInstead": "For rewriting a phone menu or summarising complaint themes from an export, a general assistant is enough."
+  },
+  "bestFor": "Large European service departments that need several languages, regional data handling and formal testing before launch.",
+  "notFor": "Small firms, or teams without a project owner, since there is no public price or self-service sign-up.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "insurance-operations",
+    "energy-and-utilities",
+    "retail-and-hospitality",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Strongest customer base is in German-speaking Europe; also sells in the United States."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public prices; sold after a demo, so a quote is needed. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "PolyAI",
+    "Cognigy",
+    "Sierra",
+    "Decagon"
+  ],
+  "useCases": [
+    {
+      "slug": "phone-answering",
+      "fitScore": 89,
+      "bestFor": "Insurers, utilities and retailers handling routine calls across several European languages.",
+      "limitations": "Expect a formal project with sales, security review and integration work before the first live call.",
+      "implementationNote": "Start by having it recognise the reason for calling and route correctly, then add full answers."
+    },
+    {
+      "slug": "ai-customer-service-agents",
+      "fitScore": 82,
+      "bestFor": "Voice-led service departments that want their own staff to manage the agents.",
+      "limitations": "Headline savings on its site are broad vendor ranges, not audited results.",
+      "implementationNote": "Ask for a reference customer in your sector and agree how a resolved call will be counted."
+    },
+    {
+      "slug": "europe-business-operations",
+      "fitScore": 75,
+      "bestFor": "Regulated European companies that need control over where call data is processed.",
+      "limitations": "Regional hosting terms must be confirmed in the contract for your country and use.",
+      "implementationNote": "Bring your works council and data protection officer in before recording any calls."
+    }
+  ],
+  "evidence": "TechCrunch reported a $350 million round at a $3 billion valuation in January 2026 and named Allianz, Booking.com, SAP and Swiss Life as live customers.",
+  "sources": [
+    "https://www.parloa.com",
+    "https://www.parloa.com/customers",
+    "https://techcrunch.com/2026/01/15/parloa-triples-its-valuation-in-8-months-to-3b-with-350m-raise"
+  ],
+  "checkedAt": "2026-12-19"
+}

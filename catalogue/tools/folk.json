@@ -1,0 +1,83 @@
+{
+  "slug": "folk",
+  "name": "folk",
+  "vendor": "folk",
+  "websiteUrl": "https://www.folk.app",
+  "slice": "sales-execution",
+  "categorySlug": "sales",
+  "shortDescription": "A light contact manager that saves people from LinkedIn, Gmail and WhatsApp, then reminds you to follow up.",
+  "longDescription": "folk gathers the people you deal with from LinkedIn, Gmail, Outlook and WhatsApp into shared lists. A browser button saves a profile in one click, and the app looks up an email address or phone number. It records each exchange, shows who in the team knows someone best, and flags conversations that have gone quiet with a reply already drafted. Personalised emails can go to a whole group. Phone calls made in the mobile app are recorded and summarised. Agencies, recruiters, founders and partnership teams use it in place of a heavier sales system.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "proprietary-data"
+    ],
+    "why": "It is connected to your mailbox, calendar and WhatsApp, so it knows when each person was last in touch and by whom. An assistant keeps no shared, up-to-date record of your contacts.",
+    "assistantInstead": "If you track fewer than fifty people, keep a spreadsheet and ask ChatGPT or Claude to draft follow-ups from it."
+  },
+  "bestFor": "Agencies and small teams whose work comes from relationships, LinkedIn and referrals.",
+  "notFor": "Phone-led sales floors, or firms that need complex forecasting and many approval steps.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "consulting-and-agencies",
+    "professional-services",
+    "human-resources-and-staffing"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 24,
+  "pricingNote": "Standard is shown at $24 per user a month on yearly billing, which the page says is 20% below paying monthly. Premium, needed for email sequences, is $48. 14-day trial. Checked 19 December 2026.",
+  "integrations": [
+    "Gmail",
+    "Google Calendar",
+    "Outlook",
+    "Microsoft 365",
+    "WhatsApp",
+    "LinkedIn",
+    "Zapier",
+    "Make"
+  ],
+  "alternatives": [
+    "Pipedrive",
+    "Close",
+    "Attio"
+  ],
+  "useCases": [
+    {
+      "slug": "crm-update-automation",
+      "fitScore": 80,
+      "bestFor": "Logging emails, meetings and WhatsApp chats against each contact.",
+      "limitations": "Deals and dashboards need the Premium plan, and reporting is simple.",
+      "implementationNote": "Connect one mailbox first, remove private contacts, then agree who owns each list."
+    },
+    {
+      "slug": "sales-outreach",
+      "fitScore": 74,
+      "bestFor": "Warm, small-batch messages to people you already know or have met.",
+      "limitations": "Timed sequences cost twice the entry price and there is no bulk calling.",
+      "implementationNote": "Group contacts by relationship, write one message per group and check the merge fields before sending."
+    },
+    {
+      "slug": "lead-enrichment",
+      "fitScore": 67,
+      "bestFor": "Finding an email address for someone saved from LinkedIn.",
+      "limitations": "Monthly lookups are capped at 500 on Standard, and it is not a searchable prospect database.",
+      "implementationNote": "Save people as you meet them and run lookups only for those you plan to contact."
+    }
+  ],
+  "evidence": "Vendor sources only: folk reports more than 5,000 client companies and displays ratings of 4.5 on G2 and 4.9 on Product Hunt.",
+  "sources": [
+    "https://www.folk.app/pricing",
+    "https://www.folk.app/integrations"
+  ],
+  "checkedAt": "2026-12-19"
+}

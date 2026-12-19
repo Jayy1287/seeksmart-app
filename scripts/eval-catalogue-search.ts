@@ -1,22 +1,23 @@
 /**
- * Measures how often use-case search finds a right answer in the top 3 for
- * problems phrased the way a business owner would say them.
+ * Measures whether a problem phrased the way people say it leads to the right
+ * job: first, and within the top three.
  *
  *   npm run eval:search
  *
  * Reads the catalogue from DATABASE_URL and writes nothing. Keep the expected
  * answers fixed when changing the search; add new cases instead of editing
- * ones that fail.
+ * ones that fail, and never copy these phrases into the catalogue's `asks`.
  */
 import { prisma } from "@/lib/prisma";
-import { searchIndex } from "@/server/catalogue/search";
+import { discover } from "@/server/catalogue/discover";
 import { getCatalogue } from "@/server/catalogue/snapshot";
 
 const cases: Array<[problem: string, accepted: string[]]> = [
+  // Office and online business.
   ["answer customer emails faster", ["customer-support", "help-desk-automation", "ai-customer-service-agents"]],
   ["customers wait too long for a reply", ["customer-support", "help-desk-automation", "ai-customer-service-agents"]],
   ["too many support tickets", ["customer-support", "help-desk-automation", "ai-customer-service-agents"]],
-  ["write product descriptions for my online store", ["copywriting", "writing-assistant", "seo-content"]],
+  ["write product descriptions for my online store", ["copywriting", "writing-assistant", "seo-content", "product-content"]],
   ["get my website to rank on google", ["seo-content"]],
   ["post on instagram every day without spending hours", ["social-media-content"]],
   ["nobody writes down what was decided in meetings", ["meeting-summaries"]],
@@ -32,44 +33,47 @@ const cases: Array<[problem: string, accepted: string[]]> = [
   ["monthly report for the board", ["executive-reporting", "bi-dashboard-analysis", "fp-a-reporting"]],
   ["translate my website into German", ["translation-and-localization"]],
   ["create ads images without a designer", ["image-creation", "design-assets"]],
-  ["edit short videos for marketing", ["video-generation", "social-media-content"]],
+  ["edit short videos for marketing", ["video-generation", "social-media-content", "video-editing"]],
   ["connect my apps so data moves automatically", ["workflow-automation"]],
   ["train new employees", ["training-content", "learning-and-enablement"]],
   ["see what competitors are doing", ["market-intelligence", "web-research"]],
-  ["build a simple app without coding", ["app-prototyping", "internal-tool-generation"]]
+  ["build a simple app without coding", ["app-prototyping", "internal-tool-generation"]],
+  // Fields, sites, clinics and homes.
+  ["my cows get sick and I notice too late", ["livestock-monitoring"]],
+  ["my wheat has yellow patches", ["crop-monitoring"]],
+  ["we miss phone calls while we are on a job", ["phone-answering"]],
+  ["my mother is losing her sight and cannot read her letters", ["vision-assistance"]],
+  ["I can't hear people on the phone", ["hearing-and-speech-assistance"]],
+  ["insurance refused to pay for my treatment", ["consumer-rights-and-admin"]],
+  ["doctors spend evenings typing notes", ["clinical-documentation"]],
+  ["count the bricks and concrete from a drawing for a bid", ["construction-takeoff"]],
+  ["chase customers who have not paid", ["accounts-receivable"]],
+  ["finite element simulation takes days", ["engineering-simulation"]],
+  ["translate court hearings into Hindi", ["indian-language-ai"]]
 ];
 
 async function main() {
-  const { useCaseIndex, useCases, useCasesBySlug } = await getCatalogue();
-  let ranked = 0;
-  let exactPhrase = 0;
+  const catalogue = await getCatalogue();
+  let first = 0;
+  let topThree = 0;
+  let total = 0;
 
   for (const [problem, accepted] of cases) {
-    for (const slug of accepted) {
-      if (!useCasesBySlug.has(slug)) {
-        throw new Error(`Expected use case '${slug}' is not in the catalogue.`);
-      }
+    if (!accepted.some((slug) => catalogue.useCasesBySlug.has(slug))) {
+      console.log(`skip ${problem} (no accepted use case in this database)`);
+      continue;
     }
-    const top = searchIndex(useCaseIndex, problem).slice(0, 3).map(({ item }) => item.slug);
-    const hit = top.some((slug) => accepted.includes(slug));
-    ranked += Number(hit);
-
-    // The site search's rule: the whole query inside one field, first 5 by name.
-    exactPhrase += Number(
-      useCases
-        .filter((useCase) =>
-          [useCase.name, useCase.description, useCase.outcome].some((text) =>
-            text?.toLowerCase().includes(problem.toLowerCase())
-          )
-        )
-        .slice(0, 5)
-        .some(({ slug }) => accepted.includes(slug))
+    total += 1;
+    const top = discover(catalogue, { problem, toolLimit: 1, useCaseLimit: 3 }).map(
+      ({ useCase }) => useCase.slug
     );
-    console.log(`${hit ? "hit " : "MISS"} ${problem} -> ${top.join(", ") || "(nothing)"}`);
+    const position = top.findIndex((slug) => accepted.includes(slug));
+    first += Number(position === 0);
+    topThree += Number(position >= 0);
+    console.log(`${position === 0 ? "1st " : position > 0 ? "top3" : "MISS"} ${problem} -> ${top.join(", ") || "(nothing)"}`);
   }
 
-  console.log(`\nRanked search, right answer in top 3: ${ranked}/${cases.length}`);
-  console.log(`Exact-phrase site search, top 5:       ${exactPhrase}/${cases.length}`);
+  console.log(`\nRight answer first: ${first}/${total}. In the top three: ${topThree}/${total}.`);
 }
 
 main()

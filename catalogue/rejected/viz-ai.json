@@ -1,0 +1,8 @@
+{
+  "slug": "viz-ai",
+  "name": "Viz.ai",
+  "websiteUrl": "https://www.viz.ai/",
+  "slice": "medical-imaging",
+  "reason": "A capable, widely used alert and care-team platform, but its main jobs overlap with Aidoc for multi-condition triage and Brainomix for stroke, both listed with stronger independent evidence for those needs. Mostly sold to US hospitals. Reconsider if a US stroke-network option is wanted.",
+  "checkedAt": "2026-12-19"
+}

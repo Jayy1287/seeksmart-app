@@ -1,0 +1,68 @@
+{
+  "slug": "naadsadhana",
+  "name": "NaadSadhana",
+  "vendor": "Sandeep Ranade",
+  "websiteUrl": "https://www.naadsadhana.com",
+  "slice": "music",
+  "categorySlug": "audio",
+  "shortDescription": "iPhone and iPad app that listens as you sing or play and accompanies you in raga and tala like live musicians.",
+  "longDescription": "NaadSadhana is a practice and performance app built by a singer trained in Indian music. You choose a raga, a key and a rhythm cycle, then sing or play while tabla, tanpura, harmonium and other virtual players respond to you in real time. It covers 413 ragas and scales and 27 instruments, along with several world and contemporary styles. While you practise, it shows how accurate your notes are and offers guided exercises for pitch and rhythm. You can also record sound and video on separate tracks, and the app mixes and masters the result. Students use it for daily riyaz, and some singers use it on stage. Audio is processed on the device.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input",
+      "professional-output"
+    ],
+    "why": "It hears your voice through the microphone, judges the pitch against the chosen raga and plays matching accompaniment at once. An assistant can explain a raga but cannot accompany you in time.",
+    "assistantInstead": "Use an assistant to learn the theory or history of a raga, or to plan what to practise each week."
+  },
+  "bestFor": "Singers and players of Indian classical, devotional or light music who practise or perform without accompanists.",
+  "notFor": "Android users, people who want finished songs made for them, and students who need a teacher's correction of style.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "education-and-training",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 9.99,
+  "pricingNote": "Free to download. The US App Store lists Pro at $9.99 a month, $49.99 a year or $399.99 for life, with Family Sharing. Prices differ by country. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Riyaz",
+    "iTabla Pandit"
+  ],
+  "useCases": [
+    {
+      "slug": "music-production",
+      "fitScore": 83,
+      "bestFor": "Rehearsing and recording Indian music with responsive tabla and melody players.",
+      "limitations": "iPhone and iPad only, and reviewers asked for better mixing control and links to other music software.",
+      "implementationNote": "Use wired earphones, because the app needs to hear you clearly and stay in time."
+    },
+    {
+      "slug": "tutoring",
+      "fitScore": 72,
+      "bestFor": "Daily pitch and rhythm practice between lessons, with immediate feedback on each note.",
+      "limitations": "It measures notes and timing, not expression or style, so a guru or teacher is still needed.",
+      "implementationNote": "Fix your Sa first, then repeat one guided exercise for a week before changing raga."
+    }
+  ],
+  "evidence": "Apple gave it the 2021 Design Award for Innovation, describing real-time note feedback and backing. The US App Store shows 4.7 from 209 ratings and an update on 20 November 2026.",
+  "sources": [
+    "https://www.naadsadhana.com",
+    "https://apps.apple.com/us/app/id1348181386",
+    "https://www.apple.com/newsroom/2021/06/apple-announces-winners-of-the-2021-apple-design-awards/"
+  ],
+  "checkedAt": "2026-12-19"
+}

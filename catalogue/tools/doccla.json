@@ -1,0 +1,68 @@
+{
+  "slug": "doccla",
+  "name": "Doccla",
+  "vendor": "Doccla",
+  "websiteUrl": "https://www.doccla.com/",
+  "slice": "medical-imaging",
+  "categorySlug": "healthcare",
+  "shortDescription": "Runs virtual wards: sends patients monitoring kits, tracks readings at home and flags who may be getting worse.",
+  "longDescription": "Doccla lets hospitals and community services look after people at home who would otherwise be in a bed or at risk of admission. It posts out devices such as oxygen, blood pressure and ECG monitors, helps patients set them up by phone, chases missed readings and shows everything to clinicians on one screen. Machine-learning models help pick out people who may be getting worse. Buyers can use their own clinical team or pay for Doccla's registered nurses and doctors to review alerts. It is commonly used for lung disease, heart failure and frailty. Clinicians decide on treatment and emergency calls still go to the ambulance service.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It supplies the medical devices, patient support line and record-system links needed to watch someone at home every day. A general assistant has no readings, no equipment and no clinical team behind it.",
+    "assistantInstead": "If you only need to write a home monitoring leaflet or plan a pathway on paper, use a general assistant."
+  },
+  "bestFor": "Hospitals and community health services in the UK and Europe opening or growing a virtual ward.",
+  "notFor": "Families buying for one relative, or hospitals wanting software only for patients already on a ward.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "uk-ireland",
+      "europe"
+    ],
+    "note": "Works in 11 European countries with local logistics and clinical rules; strongest presence is in the NHS."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public monthly price. Sold by contract, including through the UK government's G-Cloud list, where a limited free trial may be offered to NHS bodies. Checked 19 December 2026.",
+  "integrations": [
+    "EHR systems",
+    "Bluetooth medical devices",
+    "Clinician dashboard"
+  ],
+  "alternatives": [
+    "Huma",
+    "Current Health",
+    "Dozee"
+  ],
+  "useCases": [
+    {
+      "slug": "remote-patient-monitoring",
+      "fitScore": 85,
+      "bestFor": "Looking after people with lung disease, heart failure or frailty at home",
+      "limitations": "Savings come from the company or a small pilot, and little is published on how accurate the risk models are",
+      "implementationNote": "Agree who reviews readings out of hours and start with one condition and one referral route"
+    }
+  ],
+  "evidence": "An evaluation of its Leicestershire pilot, described by Doccla as independent, estimated fewer admissions, but recruitment fell short and break-even needed about 95 patients.",
+  "sources": [
+    "https://www.doccla.com/",
+    "https://www.doccla.com/post/proactive-care-that-reduces-demand-and-keeps-patients-safer-at-home",
+    "https://securitybrief.co.uk/story/doccla-ai-virtual-wards-ease-nhs-backlog-admissions",
+    "https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/328530321990871",
+    "https://www.resultsense.com/news/2026-05-08-doccla-nhs-virtual-care-ai/"
+  ],
+  "checkedAt": "2026-12-19"
+}

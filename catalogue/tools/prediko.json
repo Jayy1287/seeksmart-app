@@ -1,0 +1,66 @@
+{
+  "slug": "prediko",
+  "name": "Prediko",
+  "vendor": "Prediko",
+  "websiteUrl": "https://www.prediko.io",
+  "slice": "ecommerce-operations",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Forecasts demand for each product in a Shopify shop and drafts purchase orders before stock runs out.",
+  "longDescription": "Prediko reads sales and stock from a Shopify store and builds a forecast for each product and variant, which the owner can adjust against a revenue target. It then shows what to buy, how much and when, and turns that into purchase orders or transfers between locations. It can also plan raw materials for brands that make their own goods, and it handles stocktakes and barcodes. An agent called Pia answers stock questions and sends alerts. Founders and stock managers at growing consumer brands use it in place of a reorder spreadsheet.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It stays in step with live Shopify stock across locations, recalculates reorder needs as sales change, and raises purchase orders. An assistant works only from whatever export you last gave it.",
+    "assistantInstead": "With a few dozen products and one supplier, export your sales and ask an assistant to work out reorder points in a spreadsheet."
+  },
+  "bestFor": "Shopify brands with many variants, long supplier lead times and nobody whose full-time job is stock planning.",
+  "notFor": "Shops that are not on Shopify, or brand-new products with no sales history to learn from.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Needs a Shopify store; the app is offered in ten languages."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 49,
+  "pricingNote": "From $49 a month for shops under $100,000 in annual sales, rising with revenue. Raw materials planning is a $20 add-on. 14-day trial. Checked 19 December 2026.",
+  "integrations": [
+    "Shopify",
+    "Amazon",
+    "Etsy",
+    "Faire",
+    "Xero",
+    "QuickBooks"
+  ],
+  "alternatives": [
+    "Inventory Planner",
+    "Netstock"
+  ],
+  "useCases": [
+    {
+      "slug": "demand-forecasting",
+      "fitScore": 90,
+      "bestFor": "Reorder planning for small and growing Shopify brands.",
+      "limitations": "Tied to Shopify, and the fee climbs with your sales even if your stock stays simple.",
+      "implementationNote": "Enter true supplier lead times first, then compare its suggested orders with your own for one buying cycle."
+    }
+  ],
+  "evidence": "The Shopify App Store shows 4.9 from 271 reviews, 96 per cent of them five-star, including one from the Victoria Beckham store.",
+  "sources": [
+    "https://www.prediko.io/",
+    "https://www.prediko.io/pricing",
+    "https://apps.shopify.com/prediko"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -6,7 +6,7 @@
   "slice": "music",
   "categorySlug": "audio",
   "shortDescription": "Family of music and sound models you can run on your own computer, call by API or train on your own recordings.",
-  "longDescription": "Stable Audio 3.0 is a set of models that create instrumental music and sound effects from a text description or an audio sample. The smaller three can be downloaded and run on a laptop or server, while the largest is reached through an API or an enterprise licence. The bigger models write pieces of up to about six minutes, and can rework part of a track or continue it. Labels, studios and game teams can also fine-tune a model on their own recordings so new material keeps a house sound. Stability AI says all training data was licensed, though a musician sued the company and a library partner in December 2025. The people who get most from it are developers and technically confident producers.",
+  "longDescription": "Stable Audio 3.0 is a set of models that create instrumental music and sound effects from a text description or an audio sample. The smaller three can be downloaded and run on a laptop or server, while the largest is reached through an API or an enterprise licence. The bigger models write pieces of up to about six minutes, and can rework part of a track or continue it. Labels, studios and game teams can also fine-tune a model on their own recordings so new material keeps a house sound. Stability AI says all training data was licensed, and a US district court has rejected one musician's claim that his library tracks were used without permission. The people who get most from it are developers and technically confident producers.",
   "edge": {
     "types": [
       "specialised-model",
@@ -65,7 +65,8 @@
     "https://platform.stability.ai/pricing",
     "https://stability.ai/license",
     "https://techcrunch.com/2026/05/20/stability-ai-release-a-new-audio-model-that-can-create-six-minute-songs/",
-    "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models"
+    "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models",
+    "https://chatgptiseatingtheworld.com/category/anders-v-stability-ai/"
   ],
   "checkedAt": "2026-12-19"
 }

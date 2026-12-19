@@ -1,0 +1,88 @@
+{
+  "slug": "fonio-ai",
+  "name": "fonio",
+  "vendor": "fonio.ai",
+  "websiteUrl": "https://www.fonio.ai",
+  "slice": "phone-voice-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Viennese phone assistant that answers, books and forwards calls for small European firms in German and many other languages.",
+  "longDescription": "fonio answers a firm's phone in German, English, French, Italian, Polish and dozens of other languages. The owner writes what the assistant should know and do, picks a voice, and links it to a fonio number or the existing phone system. During the call it can check a calendar, book or move an appointment, or forward the caller. Afterwards it sends the transcript and puts details into the CRM or spreadsheet in use. Connections include salon, garage and clinic diaries common in Europe, such as Phorest, soft-nrg and eTermin. Medical practices, law firms, trades and hotels are typical users. Clinics should have staff review any health message it takes.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems"
+    ],
+    "why": "It answers a real line on servers in Europe and books directly into regional diary systems such as eTermin and soft-nrg while the caller waits.",
+    "assistantInstead": "If you only want a polite German voicemail text or a call script for reception staff, a general assistant will do."
+  },
+  "bestFor": "Small and medium firms in Austria, Germany, Switzerland and nearby countries that get up to about 100 calls a day.",
+  "notFor": "Very small firms with one or two calls a day, or anyone wanting a human operator to step in from the same supplier.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "local-services",
+    "healthcare-operations",
+    "legal-services",
+    "automotive-and-mobility",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "europe",
+      "uk-ireland"
+    ],
+    "note": "Available more widely, but hosting, calendar links and customers are centred on Europe."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 127,
+  "pricingNote": "Solo €119 a month (about $127) for 1,000 minutes and one call at a time; Team €359 with three at once; €99 and €299 if paid yearly. Checked 2026-12-19.",
+  "integrations": [
+    "Google Calendar",
+    "Calendly",
+    "Cal.com",
+    "SimplyBook.me",
+    "eTermin",
+    "soft-nrg",
+    "Phorest",
+    "WhatsApp Business"
+  ],
+  "alternatives": [
+    "Parloa",
+    "Moneypenny",
+    "Retell AI"
+  ],
+  "useCases": [
+    {
+      "slug": "phone-answering",
+      "fitScore": 87,
+      "bestFor": "German-speaking practices, garages and offices with a line that is busy at peak times.",
+      "limitations": "The Solo plan cannot take two calls at once, so a busy reception needs the much dearer Team plan.",
+      "implementationNote": "Start with overflow calls, tell callers they are speaking to an AI, and test names and dialect."
+    },
+    {
+      "slug": "appointment-businesses",
+      "fitScore": 77,
+      "bestFor": "Letting callers book into an existing European salon, garage or clinic diary.",
+      "limitations": "It fills the diary but does not handle deposits, staff rotas or client records itself.",
+      "implementationNote": "Check that your exact diary is on the integrations page and test changing and cancelling, not only booking."
+    },
+    {
+      "slug": "europe-business-operations",
+      "fitScore": 73,
+      "bestFor": "Firms that need call data kept on European servers and staff who answer in several languages.",
+      "limitations": "Data protection duties such as caller notices and recording consent remain with the business.",
+      "implementationNote": "Sign the data processing agreement and have your data protection adviser approve the greeting."
+    }
+  ],
+  "evidence": "Austrian press agency APA reported a seed round of over $17 million in June 2026 led by 20VC, with Volkswagen, BRITA and Hagebau given by the firm as customers.",
+  "sources": [
+    "https://www.fonio.ai/en",
+    "https://www.fonio.ai/en/pricing",
+    "https://www.fonio.ai/en/integrations",
+    "https://www.vol.at/dieses-wiener-startup-soll-millionen-telefonate-uebernehmen/10238927"
+  ],
+  "checkedAt": "2026-12-19"
+}

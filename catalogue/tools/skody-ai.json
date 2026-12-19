@@ -1,0 +1,63 @@
+{
+  "slug": "skody-ai",
+  "name": "Skody AI",
+  "vendor": "Skody AI",
+  "websiteUrl": "https://skody.ai/",
+  "slice": "manufacturing",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Builds and rebuilds the job schedule for machine shops around real machines, people, setups and due dates.",
+  "longDescription": "Skody sits beside a machine shop's existing order system, or a spreadsheet, and works out which job should run next on which machine. It respects limits such as routings, setups, pallets, materials and outside processing, and can include which operators are qualified where that is configured. Planners review the proposed plan, override it when they know better, test changes such as a lost machine or an added shift, and recalculate when things move. Dashboards point to late jobs and bottlenecks. It is aimed at US shops making many different parts, including aerospace and defence suppliers that need controlled hosting.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It solves the whole shop's schedule against finite machine and labour limits using order data, and recalculates when jobs change. An assistant loses track of hundreds of interlocking operations and gives a different plan each time.",
+    "assistantInstead": "A patient team with stable, simple rules can have an assistant help write its own scheduling script. Purdue's manufacturing service describes one firm doing so over three months."
+  },
+  "bestFor": "US job shops with many part types, late deliveries and a planner rebuilding a spreadsheet each morning.",
+  "notFor": "Very small shops where the monthly fee outweighs the time saved, or plants running the same few products all year.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "automotive-and-mobility"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Customers, hosting and export-control features are centred on US manufacturers. No service outside North America was described."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 1500,
+  "pricingNote": "From $1,500 a month for machine-only scheduling with fewer than 10 work locations. Larger shops and workforce scheduling are by quote. Checked 2026-12-19.",
+  "integrations": [
+    "ProShop",
+    "Microsoft Excel"
+  ],
+  "alternatives": [
+    "PlanetTogether",
+    "MachineMetrics",
+    "SigmaSCHEDULE"
+  ],
+  "useCases": [
+    {
+      "slug": "production-optimisation",
+      "fitScore": 86,
+      "bestFor": "High-mix machine shops where one rush job throws out the whole week.",
+      "limitations": "Only as good as the routings and time estimates you feed it, and a young supplier.",
+      "implementationNote": "Clean up routings and run times for one cell first, then run its schedule beside your own for a month."
+    }
+  ],
+  "evidence": "Three Sigma Manufacturing, Yeager Manufacturing and Zimmer are named customers, and Three Sigma reports 15% fewer delays. Modern Machine Shop has also covered the first two, though its page blocked automated reading.",
+  "sources": [
+    "https://skody.ai/",
+    "https://skody.ai/pricing",
+    "https://mep.purdue.edu/news-folder/small-steps-big-logic-how-dayton-phoenix-cracked-the-scheduling-code-using-ai/"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "imubit",
+  "name": "Imubit",
+  "vendor": "Imubit",
+  "websiteUrl": "https://imubit.com/",
+  "slice": "manufacturing",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Adjusts refinery, chemical and kiln settings automatically, minute by minute, within limits the engineers set.",
+  "longDescription": "Imubit controls continuous processes such as refinery crackers, chemical units, cement lines and rotary kilns. It learns how the plant responds from its own history, then works out the best safe settings and sends them to the existing control system, all the time. Engineers decide the limits and goals, such as yield, fuel use or product quality, and operators stay in charge of the unit. A mapping stage first shows where daily decisions drift from the production plan. Buyers are large process plants that already have modern controls and want to close the gap between plan and practice.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It changes live set points on a running unit through the plant's own control system, inside engineered limits. An assistant must never be given that role and has no model of how the unit responds.",
+    "assistantInstead": "For explaining control theory or drafting a study of one unit's constraints, an assistant is enough."
+  },
+  "bestFor": "Refineries, chemical works and kiln operators where a one per cent yield gain is worth millions.",
+  "notFor": "Discrete manufacturers, small plants, or sites without reliable instruments and an existing control system.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "energy-and-utilities",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price. Sold as an enterprise project after an assessment. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Fero Labs",
+    "AspenTech",
+    "Honeywell"
+  ],
+  "useCases": [
+    {
+      "slug": "production-optimisation",
+      "fitScore": 88,
+      "bestFor": "Continuous processes where operators choose key settings differently on every shift.",
+      "limitations": "A long, engineering-led project that suits only large instrumented plants. Process safety review is essential.",
+      "implementationNote": "Run it in advice-only mode first, with control engineers and process safety staff approving every limit."
+    },
+    {
+      "slug": "energy-optimisation",
+      "fitScore": 78,
+      "bestFor": "Cutting fuel use in kilns and refinery units while holding product quality.",
+      "limitations": "Energy savings depend on what the plant chooses to optimise, and published ranges come from the vendor.",
+      "implementationNote": "Agree the fuel baseline per tonne and the quality limits before any automatic control begins."
+    }
+  ],
+  "evidence": "Trade site Digital Refining reported Preem choosing it for the Lysekil refinery in 2025. Oxbow and MOL Group are named customers, with Oxbow's 1 to 3% yield gain published by Imubit.",
+  "sources": [
+    "https://imubit.com/",
+    "https://imubit.com/customers",
+    "https://www.digitalrefining.com/news/1008254/preem-selects-closed-loop-aio-technology-from-imubit"
+  ],
+  "checkedAt": "2026-12-19"
+}

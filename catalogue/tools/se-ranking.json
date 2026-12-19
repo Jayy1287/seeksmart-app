@@ -6,7 +6,7 @@
   "slice": "search-visibility",
   "categorySlug": "marketing",
   "shortDescription": "Checks a site's search rankings daily and reports mentions in AI answers, with client reports for agencies.",
-  "longDescription": "SE Ranking records where a website appears for chosen searches each day, across search engines and places. It audits pages for faults, researches rivals' keywords and links, and gives writers a content editor. Plans also include 25 questions checked daily across five AI engines, reported through its companion product, SE Visible. Agencies can add branded reports and client logins. It covers much the same ground as the larger suites with less depth, and includes many more tracked keywords at its entry price. The interface comes in nine languages.",
+  "longDescription": "SE Ranking records where a website appears for chosen searches each day, across search engines and places. It audits pages for faults, researches rivals' keywords and links, and gives writers a content editor. Plans also include 25 questions checked daily across five AI engines, reported through its companion product, SE Visible. Agencies can add branded reports and client logins. It covers much the same ground as the larger suites with less depth, and includes many more tracked keywords at its entry price. The interface comes in ten languages.",
   "edge": {
     "types": [
       "proprietary-data",
@@ -60,7 +60,7 @@
       "implementationNote": "Split the 25 questions between general buyer questions and ones naming your firm."
     }
   ],
-  "evidence": "G2 lists a 4.7 rating from more than 1,500 reviews, and TechRadar praises its broad toolkit but notes higher prices than before and a smaller link database than rivals.",
+  "evidence": "TechRadar's February 2026 review calls it one of the most balanced tools for agencies and growing firms, while noting higher prices than before and a smaller link database than rivals.",
   "sources": [
     "https://seranking.com/subscription.html",
     "https://visible.seranking.com/",

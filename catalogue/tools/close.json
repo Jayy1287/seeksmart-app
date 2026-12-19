@@ -1,0 +1,72 @@
+{
+  "slug": "close",
+  "name": "Close",
+  "vendor": "Close",
+  "websiteUrl": "https://www.close.com",
+  "slice": "sales-prospecting",
+  "categorySlug": "sales",
+  "shortDescription": "A sales system with calling, text messages and email built in, so small teams can work through leads by phone.",
+  "longDescription": "Close keeps leads, calls, emails and texts on one screen. A rep opens a list and the system dials the next person when a call ends; on the top plan it rings several lines at once and passes over whoever answers. Calls are recorded and can be transcribed, and higher plans update the customer record from what was said. Timed follow-up by email and text runs until the person replies. AI agents that qualify leads and book meetings are offered as a beta. Small inside sales teams in software, lending, education and home services are typical users.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "real-world-input"
+    ],
+    "why": "It places and records real phone calls from a lead list, logs the result and triggers the next text or email. An assistant can write a call script but cannot dial, record or remember whom to ring tomorrow.",
+    "assistantInstead": "If you make a handful of calls a week, a phone, a spreadsheet and a script from ChatGPT or Claude are enough."
+  },
+  "bestFor": "Small teams that sell mainly by telephone and want calling and customer records in one subscription.",
+  "notFor": "Large firms needing heavily customised records, or sellers who rarely phone anyone.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "saas-teams",
+    "education-and-training",
+    "local-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 19,
+  "pricingNote": "Solo is $19 a month for one user; Essentials is $49 and Growth, which adds the power dialler, is $109 per user, all month to month. Call and text charges are extra. Checked 19 December 2026.",
+  "integrations": [
+    "ChatGPT",
+    "Claude",
+    "WhatsApp"
+  ],
+  "alternatives": [
+    "Pipedrive",
+    "Nooks",
+    "HubSpot"
+  ],
+  "useCases": [
+    {
+      "slug": "sales-outreach",
+      "fitScore": 85,
+      "bestFor": "Ringing through a lead list and following up by text and email.",
+      "limitations": "The automatic dialler starts on the $109 plan and call minutes are billed on top.",
+      "implementationNote": "Load one clean list, agree five call outcomes, and check local rules on recording and do-not-call lists first."
+    },
+    {
+      "slug": "crm-update-automation",
+      "fitScore": 74,
+      "bestFor": "Keeping lead records current from calls without typing notes.",
+      "limitations": "Automatic field updates need the Growth plan, and AI use draws on monthly credits.",
+      "implementationNote": "Choose three or four fields worth updating, then compare the AI entries with call recordings for two weeks."
+    }
+  ],
+  "evidence": "Close cites a 4.7 rating from over 2,000 G2 reviews, and its customer Vangates reports 109% more dials an hour and up to 70% more meetings per rep.",
+  "sources": [
+    "https://www.close.com/pricing",
+    "https://www.close.com/customers"
+  ],
+  "checkedAt": "2026-12-19"
+}

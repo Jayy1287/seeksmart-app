@@ -18,6 +18,18 @@ export type CatalogueTool = {
   notFor: string | null;
   integrations: string[];
   features: string[];
+  /** What it does that a general assistant cannot; empty until researched. */
+  edgeTypes: string[];
+  edgeWhy: string | null;
+  /** When a general assistant is the better choice. */
+  assistantInstead: string | null;
+  audience: string[];
+  /** Industries it is built for; empty means it is not industry-specific. */
+  industries: NamedRef[];
+  regions: string[];
+  regionNote: string | null;
+  evidence: string | null;
+  sources: string[];
   /** Date the write-up and pricing were last checked, YYYY-MM-DD. */
   contentUpdatedAt: string | null;
   /** False for base entries that only have a short description. */
@@ -40,6 +52,8 @@ export type CatalogueUseCase = NamedRef & {
   requiredInputs: string[];
   successMetrics: string[];
   implementationSteps: string[];
+  /** The problem in the words people use for it. */
+  asks: string[];
   effortLevel: string;
   riskLevel: string;
   timeToValue: string | null;
@@ -91,6 +105,8 @@ export function buildCatalogue(data: CatalogueData): Catalogue {
       { text: tool.bestFor, weight: 2 },
       { text: tool.useCaseFits.map((fit) => fit.useCase.name).join(" "), weight: 2 },
       { text: tool.useCaseFits.map((fit) => fit.bestFor ?? "").join(" "), weight: 1 },
+      { text: tool.industries.map(({ name }) => name).join(" "), weight: 1 },
+      { text: tool.edgeWhy, weight: 1 },
       { text: tool.features.join(" "), weight: 1 },
       { text: tool.integrations.join(" "), weight: 1 },
       { text: tool.vendor, weight: 1 },
@@ -98,6 +114,7 @@ export function buildCatalogue(data: CatalogueData): Catalogue {
     ]),
     useCaseIndex: buildSearchIndex(data.useCases, (useCase) => [
       { text: useCase.name, weight: 4 },
+      { text: useCase.asks.join(" "), weight: 2 },
       { text: useCase.painPoints.join(" "), weight: 2 },
       { text: useCase.description, weight: 2 },
       { text: useCase.outcome, weight: 2 },

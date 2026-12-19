@@ -1,0 +1,89 @@
+{
+  "slug": "polyai",
+  "name": "PolyAI",
+  "vendor": "PolyAI",
+  "websiteUrl": "https://poly.ai",
+  "slice": "phone-voice-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Voice agents for busy phone lines at hotels, utilities, banks and restaurants, now with a self-serve plan for small firms.",
+  "longDescription": "PolyAI builds agents that hold a full phone conversation: checking who is calling, taking a booking, handling a bill or passing the caller to the right team. The Cambridge spin-out trains its own speech recognition and dialogue models. Large organisations have agents built by PolyAI or a partner and connected to their contact centre, while smaller ones can describe an agent in plain English and publish it themselves. Every call gets a summary and a score, and the software suggests fixes. Published customers include Pacific Gas and Electric, UniCredit, Hawksmoor and Carter's.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input",
+      "acts-in-systems"
+    ],
+    "why": "Its speech models are built for noisy phone calls, and it runs at very high volume: one health transport customer reports a million calls a month.",
+    "assistantInstead": "If you want to draft answers to common caller questions before choosing a phone system, a general assistant will do it."
+  },
+  "bestFor": "Organisations with thousands of routine calls a month, especially bookings, billing questions and account checks.",
+  "notFor": "Firms whose calls are mostly unusual or emotional, or small clinics needing a US health privacy agreement, which is Enterprise only.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "energy-and-utilities",
+    "banking-and-payments",
+    "healthcare-operations",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 49,
+  "pricingNote": "Essentials $49 a month with 250 minutes, then 30c a minute; Plus $199; Scale $299 per location; Enterprise by quote. Checked 2026-12-19.",
+  "integrations": [
+    "Genesys Cloud",
+    "NICE CXone",
+    "Five9",
+    "Salesforce",
+    "OpenTable",
+    "Zendesk",
+    "Epic",
+    "Google Calendar"
+  ],
+  "alternatives": [
+    "Parloa",
+    "Sierra",
+    "Decagon",
+    "Retell AI"
+  ],
+  "useCases": [
+    {
+      "slug": "phone-answering",
+      "fitScore": 92,
+      "bestFor": "High-volume lines where callers book, pay, prove identity or need routing.",
+      "limitations": "The low-cost plans are newer than the enterprise service and leave you to build and check the agent.",
+      "implementationNote": "Pick your three commonest call reasons, automate one, and compare repeat calls before and after."
+    },
+    {
+      "slug": "ai-customer-service-agents",
+      "fitScore": 80,
+      "bestFor": "Service teams whose customers still mostly telephone.",
+      "limitations": "It also covers chat, but firms that mainly handle email and tickets have better choices.",
+      "implementationNote": "Connect the agent to read account data first and allow changes only after a monitored trial."
+    },
+    {
+      "slug": "guest-service",
+      "fitScore": 76,
+      "bestFor": "Hotel and restaurant groups losing bookings to unanswered phones.",
+      "limitations": "Links to some hotel systems are only on the Enterprise plan.",
+      "implementationNote": "Give it parking, menus and opening times per site, then review a weekend of calls."
+    }
+  ],
+  "evidence": "Microsoft's UK newsroom profiled its work with Metro Bank, Whitbread and PG&E; a Forrester return study exists but PolyAI paid for it.",
+  "sources": [
+    "https://poly.ai/pricing",
+    "https://poly.ai/customers",
+    "https://ukstories.microsoft.com/features/how-polyai-voice-agents-are-reinventing-customer-service/"
+  ],
+  "checkedAt": "2026-12-19"
+}

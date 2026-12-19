@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
+import { EDGES, REGIONS } from "../src/shared/catalogue";
 import { readBaseToolFits } from "./base-fits";
 
 // Guards the catalogue data itself: every score must be a distinct, sourced
@@ -32,5 +33,13 @@ assert.ok(
   flat.length <= scored.length * 0.1,
   `Too many tools score the same for every use case: ${flat.map((entry) => entry.slug).join(", ")}`
 );
+
+const taxonomy = JSON.parse(readFileSync("catalogue/taxonomy.json", "utf8"));
+assert.deepEqual(
+  taxonomy.regions,
+  Object.entries(REGIONS).map(([slug, name]) => ({ slug, name })),
+  "regions differ between taxonomy.json and src/shared/catalogue.ts"
+);
+assert.deepEqual(taxonomy.edges, Object.keys(EDGES), "edges differ from src/shared/catalogue.ts");
 
 console.log(`Base tool fit data tests passed (${entries.length} tools).`);

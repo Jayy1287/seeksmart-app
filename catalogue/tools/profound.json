@@ -1,0 +1,75 @@
+{
+  "slug": "profound",
+  "name": "Profound",
+  "vendor": "Profound",
+  "websiteUrl": "https://www.tryprofound.com",
+  "slice": "search-visibility",
+  "categorySlug": "marketing",
+  "shortDescription": "Tracks how up to 11 AI answer engines describe a large brand, and which AI crawlers and visitors reach its site.",
+  "longDescription": "Profound asks AI answer engines a chosen set of questions every day, in different countries and languages, and records which brands are named, how they are described and which pages are cited. It links to a site's hosting or delivery network to show which AI crawlers read which pages and how many visitors AI answers send. It also sells figures on what people ask AI tools, and agents that draft content or suggest fixes. Large marketing teams use it to compare themselves with rivals and correct wrong claims. It is now sold only as a custom contract.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It samples up to 11 engines daily and reads the site's own server traffic to see AI crawlers at work. An assistant sees one answer in one account and has no view of visits from other AI tools.",
+    "assistantInstead": "To hear how AI describes you today, ask ChatGPT, Claude and Gemini the same ten buyer questions several times and note the answers."
+  },
+  "bestFor": "Large brands with several markets or products, and a team that can act on what it finds each week.",
+  "notFor": "Small firms and anyone wanting a published price; a tracker from about $30 a month is a better first step.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Custom quote only; the pricing page shows a single Enterprise plan with no figure. Checked 19 December 2026.",
+  "integrations": [
+    "Google Analytics",
+    "Cloudflare",
+    "Akamai",
+    "AWS",
+    "Fastly",
+    "Vercel",
+    "WordPress",
+    "Netlify"
+  ],
+  "alternatives": [
+    "Peec AI",
+    "Semrush",
+    "Conductor"
+  ],
+  "useCases": [
+    {
+      "slug": "ai-search-visibility",
+      "fitScore": 90,
+      "bestFor": "Daily tracking by country and engine, tied to real crawler visits and referrals.",
+      "limitations": "Costly, quote only, and AI answers shift between runs, so small movements mean little.",
+      "implementationNote": "Connect the site's traffic logs first, agree a fixed question set, then report monthly frequency of mentions."
+    },
+    {
+      "slug": "seo-content",
+      "fitScore": 70,
+      "bestFor": "Drafting or refreshing pages to fill gaps found in AI answers.",
+      "limitations": "Not a keyword research tool; drafts still need an editor who knows the subject.",
+      "implementationNote": "Limit the agents to a few page types and require approval before publishing."
+    }
+  ],
+  "evidence": "The Next Web reports a $180m round led by Sequoia and Kleiner Perkins in September 2026, with revenue undisclosed; named customer stories include MongoDB, Plaid and Intuit.",
+  "sources": [
+    "https://www.tryprofound.com/pricing",
+    "https://www.tryprofound.com/customers",
+    "https://thenextweb.com/news/profound-180m-series-d-ai-answer-engine-optimisation",
+    "https://www.searchenginejournal.com/ai-recommendations-change-with-nearly-every-query-sparktoro/566242/"
+  ],
+  "checkedAt": "2026-12-19"
+}

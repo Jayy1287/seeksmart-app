@@ -1,0 +1,59 @@
+{
+  "slug": "fero-labs",
+  "name": "Fero Labs",
+  "vendor": "Fero Labs",
+  "websiteUrl": "https://www.ferolabs.com/",
+  "slice": "manufacturing",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Shows process engineers why quality drifted and which settings or ingredients to change, strongest in steel.",
+  "longDescription": "Fero Labs builds models from a plant's own production records to explain what drives quality, cost and emissions. Process engineers use one part to trace why a batch or shift went wrong, another to try settings on a virtual copy of the process, and a third to advise operators during live production. In steel, it can work out how much costly alloy a given scrap melt really needs while still meeting specification. The reasoning is shown, so engineers can challenge it before acting. Steel is the main field, with chemicals, cement and consumer goods also served.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It fits explainable models to years of plant records and recommends settings for the batch in progress. An assistant can run a one-off regression but is not tied to the furnace or checked against live results.",
+    "assistantInstead": "For a single study on one clean spreadsheet, an assistant with data analysis can test which variables matter."
+  },
+  "bestFor": "Steel mills and other batch processes with variable raw materials and several years of stored production data.",
+  "notFor": "Assembly or machining work, or plants that have not been recording process and quality data together.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price. Ask for a quote after a data review. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Imubit",
+    "Augury",
+    "Sight Machine"
+  ],
+  "useCases": [
+    {
+      "slug": "production-optimisation",
+      "fitScore": 87,
+      "bestFor": "Cutting alloy and raw material cost per batch while staying within specification.",
+      "limitations": "Needs well-kept process and quality history, and engineers with time to use it.",
+      "implementationNote": "Choose one product grade, join its process and test records, and check past recommendations before going live."
+    }
+  ],
+  "evidence": "Fastmarkets reported in 2022 that Gerdau's North American plants used it, with the chief executive claiming $3 to $6 saved per ton. CELSA Nordic's chief executive is quoted on the current site.",
+  "sources": [
+    "https://www.ferolabs.com/",
+    "https://www.fastmarkets.com/insights/optimization-software-cuts-steelmakers-costs-carbon-fero-labs/"
+  ],
+  "checkedAt": "2026-12-19"
+}

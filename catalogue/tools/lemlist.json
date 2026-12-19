@@ -1,0 +1,80 @@
+{
+  "slug": "lemlist",
+  "name": "lemlist",
+  "vendor": "lemlist",
+  "websiteUrl": "https://www.lemlist.com",
+  "slice": "sales-prospecting",
+  "categorySlug": "sales",
+  "shortDescription": "Combines email, LinkedIn, phone, SMS and WhatsApp steps in one follow-up plan for each prospect.",
+  "longDescription": "lemlist lets a salesperson plan a series of contacts that moves between channels: an email, then a LinkedIn visit or voice note, then a call or text. It includes a database of more than 650 million leads and looks up emails and phone numbers from over 25 outside providers. AI agents watch for buying signals, research the account and draft the messages, which the user can review. Replies and results by campaign are reported together. Founders and small sales teams use it for lower volumes of more personal outreach, with the interface in several European languages.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It carries out the steps in your mailbox, LinkedIn account and phone line, in order, and stops on a reply. An assistant can draft each message but cannot coordinate five channels or look up numbers from paid sources.",
+    "assistantInstead": "If you only message people on LinkedIn by hand, ask ChatGPT or Claude for drafts and skip the subscription."
+  },
+  "bestFor": "Small sales teams sending modest volumes who want email, LinkedIn and calls in a single plan.",
+  "notFor": "Agencies running hundreds of mailboxes, or firms unwilling to risk LinkedIn limiting an automated account.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "saas-teams",
+    "consulting-and-agencies",
+    "human-resources-and-staffing"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 69,
+  "pricingNote": "Email plan $69 a month; Multichannel, with LinkedIn and SMS, $109 a month, both month to month. Extra data credits from $20 a month, and dialler and WhatsApp are add-ons. 14-day trial. Checked 19 December 2026.",
+  "integrations": [
+    "LinkedIn",
+    "Gmail",
+    "WhatsApp"
+  ],
+  "alternatives": [
+    "Reply.io",
+    "Instantly",
+    "La Growth Machine"
+  ],
+  "useCases": [
+    {
+      "slug": "sales-outreach",
+      "fitScore": 87,
+      "bestFor": "Mixing email, LinkedIn and calls in one planned sequence.",
+      "limitations": "LinkedIn may restrict accounts that automate activity, and add-ons raise the bill.",
+      "implementationNote": "Begin with email plus manual LinkedIn tasks, then automate slowly while watching for account warnings."
+    },
+    {
+      "slug": "sales-email-personalization",
+      "fitScore": 84,
+      "bestFor": "Tailored messages drawn from account research and recent signals.",
+      "limitations": "Drafts still need a person to check facts and tone.",
+      "implementationNote": "Pick one signal, such as a new hire, and write a message around it before letting the agent draft variations."
+    },
+    {
+      "slug": "lead-enrichment",
+      "fitScore": 72,
+      "bestFor": "Finding emails and phone numbers for a chosen list.",
+      "limitations": "Phone lookups are costly: 2,000 credits buy about 80 numbers.",
+      "implementationNote": "Look up emails first and spend phone credits only on people who open or reply."
+    }
+  ],
+  "evidence": "The site shows 4.8 out of 5 from 2,586 reviews and names ElevenLabs as a customer; a mailbox seller’s 90-day comparison gave it the highest reply rate of three tools, 2.6%.",
+  "sources": [
+    "https://www.lemlist.com/pricing",
+    "https://puzzleinbox.com/blog/smartlead-vs-instantly-vs-lemlist-2026-three-way"
+  ],
+  "checkedAt": "2026-12-19"
+}

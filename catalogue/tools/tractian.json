@@ -38,7 +38,10 @@
   "hasFreePlan": false,
   "startingPrice": null,
   "pricingNote": "Custom quote based on the machines covered and their risk. The page offers a form, with no figures shown. Checked 2026-12-19.",
-  "integrations": [],
+  "integrations": [
+    "Power BI",
+    "SQL"
+  ],
   "alternatives": [
     "Augury",
     "AssetWatch",

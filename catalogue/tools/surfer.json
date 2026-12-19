@@ -1,0 +1,68 @@
+{
+  "slug": "surfer",
+  "name": "Surfer",
+  "vendor": "Surfer",
+  "websiteUrl": "https://surfer.ai",
+  "slice": "search-visibility",
+  "categorySlug": "marketing",
+  "shortDescription": "Scores a draft against pages already ranking for a search, and tracks whether AI answers mention the brand.",
+  "longDescription": "Surfer studies the pages that currently rank for a search and tells the writer which subjects, questions, headings and length they share. The draft is scored as it is written, or an existing page is checked for gaps. It reads Google Search Console to find pages that have slipped or get few clicks, and higher plans add internal linking and warnings about competing pages. A separate tracker checks AI assistants for brand mentions daily or weekly. Freelance writers, content teams and agencies use it to brief and refresh articles at a steady rate.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It analyses the live results page for each search and monitors your pages and AI mentions over time. An assistant can write the article but does not measure it against everything already ranking.",
+    "assistantInstead": "If you publish a page or two a month, ask Claude to compare your draft with the top three results you paste in."
+  },
+  "bestFor": "Writers and content teams producing or refreshing several search articles each month.",
+  "notFor": "Anyone expecting a high score to guarantee a ranking, or needing link data and wider site audits.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 59,
+  "pricingNote": "Discovery $49 a month billed yearly, about $59 month to month by the stated $120 saving; Standard $119, Pro $219, Peace of Mind $359. AI tracking alone $95. Offers were running. Checked 19 December 2026.",
+  "integrations": [
+    "Google Search Console",
+    "MCP server"
+  ],
+  "alternatives": [
+    "Clearscope",
+    "Frase",
+    "NeuronWriter"
+  ],
+  "useCases": [
+    {
+      "slug": "seo-content",
+      "fitScore": 84,
+      "bestFor": "Briefing and refreshing articles against what ranks today.",
+      "limitations": "Scores relate only weakly to rankings, and chasing them can make every article sound alike.",
+      "implementationNote": "Use the topic list, ignore the last ten points of the score, and add facts only your firm knows."
+    },
+    {
+      "slug": "ai-search-visibility",
+      "fitScore": 76,
+      "bestFor": "Teams already writing in Surfer who want AI mentions alongside.",
+      "limitations": "The Standard plan refreshes 25 questions only weekly.",
+      "implementationNote": "Track questions matched to articles you plan to update, so you can see a before and after."
+    }
+  ],
+  "evidence": "A small study by rival Ahrefs of 20 searches found its content scores had a very weak but positive link with rankings; Surfer itself cites 4.8 out of 5 from 546 G2 reviews.",
+  "sources": [
+    "https://surfer.ai/pricing/",
+    "https://surfer.ai/",
+    "https://ahrefs.com/blog/seo-content-score-study/"
+  ],
+  "checkedAt": "2026-12-19"
+}

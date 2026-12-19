@@ -1,6 +1,7 @@
 import { McpServer } from "@modelcontextprotocol/server";
 import { z } from "zod";
 import { absoluteUrl } from "@/lib/site";
+import { AUDIENCES, isOfferedIn, keysOf, REGIONS } from "@/shared/catalogue";
 import type {
   Catalogue,
   CatalogueOpportunity,
@@ -8,14 +9,16 @@ import type {
   CatalogueUseCase,
   NamedRef
 } from "@/server/catalogue/catalogue";
+import { discover } from "@/server/catalogue/discover";
 import { searchIndex, type SearchIndex } from "@/server/catalogue/search";
 import { byFitScore } from "@/shared/recommendations/fits";
 
-const instructions = `SeekSmart is a curated catalogue of AI tools for small businesses, organised by the job to be done.
+const instructions = `SeekSmart is a curated catalogue of specialised AI tools. Each does something a general assistant like you cannot do alone: it has data you lack, a model trained for the job, or it acts in real systems. It covers many industries, regions and personal tasks.
 
-Suggested path: turn the user's problem into a use case (seeksmart_search_use_cases, or seeksmart_search_opportunities when they do not know where AI fits), open it with seeksmart_get_use_case for tools ranked by fit, then compare two to four finalists with seeksmart_compare_tools.
+Start with seeksmart_discover whenever someone describes a problem, a kind of work, or asks where AI could help, even if they name no tool. Pass their industry, region and size when you know them. Then use seeksmart_get_tool for details or seeksmart_compare_tools for two to four finalists.
 
-- Search is keyword-based. Use a few concrete words ("support email replies"), and try other wording if results look weak. matched_terms shows which words hit.
+- If you can do the job well yourself, say so and do it. when_an_assistant_is_enough tells you where that line is for each tool.
+- Search is keyword-based. Describe the problem in concrete words, in English ("cows get sick and I notice too late"). If results look off, try other wording. matched_terms shows which words hit; few or generic words mean a weak match, so do not force a recommendation.
 - Fit scores (0-100) are SeekSmart's editorial judgement for one use case, not user ratings or benchmarks. fit_score null means the tool is listed for that job but has not been assessed.
 - Prices are in USD and were checked on pricing_checked_on. Tell the user to confirm on the vendor's site.
 - Tell the user about not_for and limitations, not only the strengths.
@@ -39,6 +42,10 @@ const toolSummarySchema = z.object({
   pricing: z.enum(["FREE", "PAID", "FREEMIUM"]),
   starting_price_usd: z.number().nullable(),
   has_free_plan: z.boolean(),
+  why_specialised: z
+    .string()
+    .nullable()
+    .describe("What it does that a general assistant cannot; null if not yet assessed"),
   seeksmart_url: z.string()
 });
 
@@ -64,6 +71,13 @@ const toolDetailSchema = toolSummarySchema.extend({
   pricing_checked_on: z.string().nullable(),
   integrations: z.array(z.string()),
   features: z.array(z.string()),
+  when_an_assistant_is_enough: z.string().nullable(),
+  built_for_industries: z.array(refSchema).describe("Empty if it is not industry-specific"),
+  regions: z.array(z.string()).describe("Where it is offered; empty if not recorded"),
+  region_note: z.string().nullable(),
+  suits: z.array(z.string()).describe("Sizes of buyer it suits"),
+  evidence: z.string().nullable().describe("Best proof found that it works, and how independent it is"),
+  sources: z.array(z.string()),
   use_case_fits: z.array(toolFitSchema),
   alternatives: z.array(refSchema),
   detail_level: z
@@ -113,6 +127,13 @@ const querySchema = z
   .optional()
   .describe("A few concrete words, e.g. 'invoice data entry'. Omit to browse by filters");
 const slugSchema = z.string().trim().toLowerCase().min(1).max(120);
+const industrySchema = slugSchema
+  .optional()
+  .describe("Industry slug, e.g. 'agriculture-and-food', 'local-services'. A wrong one returns the full list");
+const regionSchema = z
+  .enum(keysOf(REGIONS))
+  .optional()
+  .describe("Where the user is. Keeps tools offered there or worldwide");
 const limitSchema = (fallback: number) =>
   z.number().int().min(1).max(25).default(fallback).describe("Results per page");
 const offsetSchema = z.number().int().min(0).max(1000).default(0).describe("Results to skip");
@@ -134,12 +155,99 @@ export function createSeekSmartMcpServer(getCatalogue: () => Promise<Catalogue>)
   );
 
   server.registerTool(
+    "seeksmart_discover",
+    {
+      title: "Discover where AI can help",
+      description: `Turn a problem in plain words into jobs AI can do, each with specialised tools that suit the user's industry, region and size. Start here.
+
+Pass problem, industry, or both. With only an industry ("I run a vet clinic, where could AI help?") it returns the jobs that matter most there. Each tool says why a general assistant is not enough, and when it is.`,
+      inputSchema: z.strictObject({
+        problem: z
+          .string()
+          .trim()
+          .min(3)
+          .max(500)
+          .optional()
+          .describe("The problem in concrete English words, e.g. 'we miss calls while on a job'"),
+        industry: industrySchema,
+        region: regionSchema,
+        audience: z
+          .enum(keysOf(AUDIENCES))
+          .optional()
+          .describe("Who will use it. Leave out if unknown"),
+        free_plan_only: z.boolean().default(false),
+        use_case_limit: z.number().int().min(1).max(8).default(3).describe("How many jobs to return"),
+        tools_per_use_case: z.number().int().min(1).max(8).default(3)
+      }),
+      outputSchema: z.object({
+        use_cases: z.array(
+          useCaseSummarySchema.extend({
+            first_steps: z.array(z.string()),
+            tools: z.array(
+              toolSummarySchema.extend({
+                fit_score: fitScoreSchema,
+                built_for_this_industry: z.boolean(),
+                limitations: z.string().nullable(),
+                when_an_assistant_is_enough: z.string().nullable(),
+                region_note: z.string().nullable()
+              })
+            ),
+            ...matchedTerms
+          })
+        ),
+        next_step: z.string()
+      }),
+      annotations: readOnly
+    },
+    async (input) => {
+      const catalogue = await getCatalogue();
+      assertKnown(catalogue.industries, input.industry, "industry");
+      if (!input.problem && !input.industry) {
+        throw new Error(
+          `Pass a problem, an industry, or both. Industries: ${catalogue.industries
+            .map(({ slug }) => slug)
+            .join(", ")}.`
+        );
+      }
+      const found = discover(catalogue, {
+        audience: input.audience,
+        freeOnly: input.free_plan_only,
+        industry: input.industry,
+        problem: input.problem,
+        region: input.region,
+        toolLimit: input.tools_per_use_case,
+        useCaseLimit: input.use_case_limit
+      });
+
+      return jsonResult({
+        use_cases: found.map(({ matchedTerms, tools, useCase }) => ({
+          ...toUseCaseSummary(useCase, catalogue),
+          first_steps: useCase.implementationSteps.slice(0, 3),
+          matched_terms: matchedTerms,
+          tools: tools.map(({ fit, madeForIndustry, tool }) => ({
+            ...toToolSummary(tool),
+            built_for_this_industry: madeForIndustry,
+            fit_score: fit.fitScore,
+            limitations: fit.limitations ?? tool.notFor,
+            region_note: tool.regionNote,
+            when_an_assistant_is_enough: tool.assistantInstead
+          }))
+        })),
+        next_step:
+          found.length > 0
+            ? "Check that the job matches what the user meant, then call seeksmart_get_tool for prices, proof and sources."
+            : "Nothing matched. Describe the task and the things involved in other words, or drop a filter."
+      });
+    }
+  );
+
+  server.registerTool(
     "seeksmart_search_tools",
     {
       title: "Search AI tools",
       description: `Search SeekSmart's AI tools by keyword and filters, best match first. With use_case and no query, results are ordered by fit for that use case.
 
-Use when the user names a tool type, budget, or integration ("free tools that work with Shopify"). If they describe a business problem, start with seeksmart_search_use_cases: its results are ranked by fit for the job. Returns short entries; call seeksmart_get_tool for pricing notes and limitations.`,
+Use when the user names a tool type, budget, or integration ("free tools that work with Shopify"). If they describe a problem, start with seeksmart_discover. Returns short entries; call seeksmart_get_tool for pricing notes and limitations.`,
       inputSchema: z.strictObject({
         query: querySchema,
         category: slugSchema.optional().describe("Category slug, e.g. 'customer-support', 'finance'"),
@@ -151,6 +259,8 @@ Use when the user names a tool type, budget, or integration ("free tools that wo
           .max(60)
           .optional()
           .describe("Product it must integrate with, e.g. 'Shopify'. Only researched entries list integrations"),
+        industry: industrySchema,
+        region: regionSchema,
         pricing: z.enum(["FREE", "PAID", "FREEMIUM"]).optional(),
         free_plan_only: z.boolean().default(false).describe("Only tools that are free or have a free plan"),
         max_starting_price_usd: z
@@ -171,6 +281,8 @@ Use when the user names a tool type, budget, or integration ("free tools that wo
       const catalogue = await getCatalogue();
       assertKnown(catalogue.categories, input.category, "category");
       assertKnown(catalogue.useCases, input.use_case, "use_case");
+      assertKnown(catalogue.industries, input.industry, "industry");
+      const { industry, region } = input;
       const integration = input.integration?.toLowerCase();
       const maxPrice = input.max_starting_price_usd;
       const fitFor = (tool: CatalogueTool) =>
@@ -180,6 +292,8 @@ Use when the user names a tool type, budget, or integration ("free tools that wo
         ({ item: tool }) =>
           (!input.category || tool.category.slug === input.category) &&
           (!input.use_case || fitFor(tool)) &&
+          (!industry || tool.industries.some(({ slug }) => slug === industry)) &&
+          (!region || isOfferedIn(tool, region)) &&
           (!integration ||
             tool.integrations.some((name) => name.toLowerCase().includes(integration))) &&
           (!input.pricing || tool.pricingType === input.pricing) &&
@@ -277,7 +391,7 @@ Use when the user names a tool type, budget, or integration ("free tools that wo
     {
       title: "Search AI use cases",
       description:
-        "Find the use case (job to be done) that matches a business problem, e.g. 'customers wait too long for replies'. Start here when the user describes a problem, then pass the slug to seeksmart_get_use_case. Omit query to list them all.",
+        "Find the use case (job to be done) that matches a business problem, e.g. 'customers wait too long for replies'. Use it to browse or list jobs; seeksmart_discover also returns tools. Omit query to list them all.",
       inputSchema: z.strictObject({
         query: querySchema,
         business_function: slugSchema
@@ -320,7 +434,7 @@ Use when the user names a tool type, budget, or integration ("free tools that wo
       description:
         "Everything needed to act on one use case: pain points, inputs to prepare, implementation steps, success metrics, and the best tools for it, ranked by fit score with limitations.",
       inputSchema: z.strictObject({
-        use_case: slugSchema.describe("Use-case slug from seeksmart_search_use_cases"),
+        use_case: slugSchema.describe("Use-case slug from seeksmart_discover or seeksmart_search_use_cases"),
         tool_limit: z.number().int().min(1).max(20).default(8).describe("How many ranked tools to return")
       }),
       outputSchema: useCaseSummarySchema.extend({
@@ -369,7 +483,7 @@ Use when the user names a tool type, budget, or integration ("free tools that wo
     {
       title: "Find where AI fits a business",
       description:
-        "Find business opportunities for AI by industry, business function, or keywords. Use when the user asks where to start with AI rather than for a specific tool. With an industry and no query, results follow SeekSmart's priority order for that industry. Each result links to use cases that list tools.",
+        "Find business opportunities for AI by industry, business function, or keywords. Use for planning: each has a first step, expected benefit and measures of success. With an industry and no query, results follow SeekSmart's priority order for that industry. Each result links to use cases that list tools.",
       inputSchema: z.strictObject({
         query: querySchema,
         industry: slugSchema
@@ -487,6 +601,7 @@ function toToolSummary(tool: CatalogueTool): z.infer<typeof toolSummarySchema> {
     pricing: tool.pricingType,
     starting_price_usd: tool.startingPrice,
     has_free_plan: tool.hasFreePlan,
+    why_specialised: tool.edgeWhy,
     seeksmart_url: absoluteUrl(`/tools/${tool.slug}`)
   };
 }
@@ -505,6 +620,13 @@ function toToolDetail(
     pricing_checked_on: tool.contentUpdatedAt,
     integrations: tool.integrations,
     features: tool.features,
+    when_an_assistant_is_enough: tool.assistantInstead,
+    built_for_industries: tool.industries.map(toRef),
+    regions: tool.regions,
+    region_note: tool.regionNote,
+    suits: tool.audience,
+    evidence: tool.evidence,
+    sources: tool.sources,
     use_case_fits: tool.useCaseFits.map((fit) => ({
       use_case: toRef(fit.useCase),
       fit_score: fit.fitScore,

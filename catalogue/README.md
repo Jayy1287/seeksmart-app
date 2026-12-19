@@ -32,10 +32,13 @@ tokens and 5 to 10 minutes.
 ## Plan
 1. [x] Standard, taxonomy, checker
 2. [ ] Research every slice (`status` shows progress)
-3. [ ] Cross-slice review: duplicates, score calibration, thin use cases, dead links
-4. [ ] Schema, migration and loader for edge, region, industry and audience;
-       unpublish rejected tools and the general assistants
-5. [ ] MCP discovery from a plain-language problem, by industry and region
+3. [ ] Cross-slice review: duplicates, score calibration, thin use cases, dead links;
+       settle [REVIEW.md](REVIEW.md)
+4. [x] Schema, migration and loader (`npm run db:seed:catalogue`). It archives rejected
+       tools and the general assistants. Still to do: redirects for renamed tools, and
+       the 80-row limit on the admin tools list
+5. [x] MCP discovery from a plain-language problem, by industry and region
+       (`seeksmart_discover`). Run `npm run eval:search` again once research is finished
 6. [ ] Audit and site: industry, region and "why not just ChatGPT?"
 7. [ ] Logos, full checks, then production (needs the owner's approval)
 
