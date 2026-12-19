@@ -35,7 +35,7 @@
       "middle-east-north-africa",
       "south-asia"
     ],
-    "note": "Trade press reported withdrawal from the UK and EU in April 2026. A free version for about 100 low and middle-income countries was announced in September 2026, so check your own country."
+    "note": "Trade press reported withdrawal from the UK and EU in April 2026, though a September report still called it free in Europe. A free version for about 100 low and middle-income countries was announced then, so check your own country."
   },
   "pricingType": "FREE",
   "hasFreePlan": true,
@@ -66,7 +66,8 @@
     "https://arxiv.org/html/2606.28960",
     "https://telecareaware.com/b/AoM",
     "https://heise.de/-11334580",
-    "https://thenextweb.com/news/anthropic-openevidence-free-medical-ai"
+    "https://thenextweb.com/news/anthropic-openevidence-free-medical-ai",
+    "https://www.amboss.com/us/newsroom/noharm"
   ],
   "checkedAt": "2026-12-19"
 }

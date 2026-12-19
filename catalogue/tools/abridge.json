@@ -6,7 +6,7 @@
   "slice": "clinical-documentation",
   "categorySlug": "healthcare",
   "shortDescription": "Turns patient visits into draft notes inside the hospital record, built for large US health systems using Epic.",
-  "longDescription": "Abridge records the conversation between clinician and patient and places a draft note in the electronic record for review. It covers outpatient, emergency and inpatient work, and carries the same conversation into coding and billing checks. Health systems buy it centrally and roll it out by specialty, with Kaiser Permanente, Johns Hopkins and Duke Health among the named customers. Its speech and note models are developed partly in-house for clinical talk. Doctors, advanced practitioners and revenue teams use the output, but the treating clinician must still read, correct and sign each note.",
+  "longDescription": "Abridge records the conversation between clinician and patient and places a draft note in the electronic record for review. It covers clinic visits and inpatient work, and carries the same conversation into coding and billing checks. Health systems buy it centrally and roll it out by specialty, with Kaiser Permanente, Johns Hopkins and Duke Health among the named customers. Its speech and note models are developed partly in-house for clinical talk. Doctors, advanced practitioners and revenue teams use the output, but the treating clinician must still read, correct and sign each note.",
   "edge": {
     "types": [
       "specialised-model",

@@ -1880,6 +1880,13 @@
    "description": "E-invoicing, multi-country rules and languages.",
    "businessFunction": "operations",
    "slice": "region-europe"
+  },
+  {
+   "slug": "email-marketing",
+   "name": "Email and message marketing",
+   "description": "Send each customer the right message at the right time.",
+   "businessFunction": "marketing",
+   "slice": "advertising"
   }
  ],
  "slices": [
@@ -1944,11 +1951,12 @@
   },
   {
    "id": "advertising",
-   "name": "Advertising",
+   "name": "Advertising and email marketing",
    "target": 13,
    "useCases": [
     "ad-creative-production",
-    "ad-spend-optimisation"
+    "ad-spend-optimisation",
+    "email-marketing"
    ]
   },
   {

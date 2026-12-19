@@ -56,12 +56,12 @@
     {
       "slug": "east-asian-language-ai",
       "fitScore": 70,
-      "bestFor": "Japanese medical speech",
+      "bestFor": "Recognising Japanese medical speech in clinics and hospitals",
       "limitations": "Limited to healthcare conversations and documents",
       "implementationNote": "Try it with the specialist terms and accents heard in your clinic"
     }
   ],
-  "evidence": "St. Marianna University Hospital adopted it in June 2026, aiming for about 200 doctors, and is first verifying results in one department.",
+  "evidence": "St. Marianna University Hospital adopted it in June 2026, aiming for about 200 doctors. The vendor's own site showed no readable text, so this rests on press releases.",
   "sources": [
     "https://digitalpr.jp/r/147826",
     "https://prtimes.jp/main/html/rd/p/000000029.000124331.html"

@@ -51,6 +51,11 @@ Fewer excellent tools beat a full quota. A slice's target is a ceiling.
    tool you drop, and useful for well-known near misses.
 5. If a tool file already exists from another slice, do not rewrite it; add your
    use cases to its `useCases` only if they truly fit.
+   An existing tool you re-vet that belongs to another field gets that field's
+   `slice`; it does not count towards your target. If that slice is already full,
+   still keep the tool when it passes the bar.
+   A renamed product is filed under its current name, with a rejected record for
+   the old slug saying "renamed to <new-slug>".
 6. Last, write `catalogue/slices/<slice>.json` (it marks the slice finished) and
    run `node scripts/catalogue.mjs check <slice>` until it passes.
 
@@ -80,6 +85,8 @@ Fewer excellent tools beat a full quota. A slice's target is a ceiling.
 }
 ```
 - `startingPrice`: lowest paid monthly price in USD seen on the page, else null.
+  Use the month-to-month price; if only annual billing is shown, divide by 12 and
+  say so in `pricingNote`.
   Use null for per-use, per-acre, per-animal, hardware or one-off prices and put
   the real figure in `pricingNote`.
   Convert other currencies and say so in `pricingNote`.
@@ -89,6 +96,11 @@ Fewer excellent tools beat a full quota. A slice's target is a ceiling.
 - `useCases`: 1 to 4 slugs from the taxonomy, any slice.
 - Rejected record: `{"slug","name","websiteUrl","slice","reason","checkedAt"}` with
   a specific reason of 30-400 chars.
+
+- `evidence`: if every source is the vendor, start with "Vendor sources only:" so
+  an editor can find it. Try for one independent source first.
+- `integrations`, prices and clearances: only what you saw on a page this session,
+  never from memory. An empty list is fine.
 
 ## 4. Fit score (for that use case, not overall quality)
 - 88-95 core job and among the strongest choices anywhere

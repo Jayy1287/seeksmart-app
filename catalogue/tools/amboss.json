@@ -9,8 +9,7 @@
   "longDescription": "AMBOSS joins a physician-written medical library, a drug database, calculators and an exam question bank. Its AI Mode searches that library and a selected set of outside guidelines, then gives a short summary with links beside each statement. It says when sources disagree and is designed to say when it cannot find an answer. Residents use it on the ward and while preparing for exams; practising clinicians use it for drug doses, differential diagnosis and management steps. Articles also work offline in the phone app. A qualified clinician must verify the linked source before relying on an answer.",
   "edge": {
     "types": [
-      "proprietary-data",
-      "professional-output"
+      "proprietary-data"
     ],
     "why": "It answers from its own edited library, drug database and chosen guidelines, and shows where sources conflict, alongside offline articles and an exam question bank that a general assistant does not hold.",
     "assistantInstead": "For a simple explanation of a disease or a set of practice questions, ChatGPT or Claude may be enough."

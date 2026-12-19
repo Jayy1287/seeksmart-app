@@ -46,11 +46,11 @@
       "slug": "clinical-decision-support",
       "fitScore": 85,
       "bestFor": "Organisation-wide answers from one editor-reviewed reference",
-      "limitations": "General models scored higher in a Nature Medicine comparison, and it can decline questions outside its content",
+      "limitations": "General models scored higher in a Nature Medicine study, where it also refused 19% of one set of real questions",
       "implementationNote": "Check whether your hospital licence already includes it before buying a personal one"
     }
   ],
-  "evidence": "Independent tests exist but are mixed: a 2026 Nature Medicine study scored it below leading general models, so its case rests on editorial control.",
+  "evidence": "The vendor's site blocked automated reading. Press coverage confirms the product, and a 2026 Nature Medicine study scored it below leading general models, so its case rests on editorial control.",
   "sources": [
     "https://hitconsultant.net/2025/09/24/wolters-kluwer-health-launches-uptodate-expert-ai-to-accelerate-clinical-decisions",
     "https://heise.de/-11334580",

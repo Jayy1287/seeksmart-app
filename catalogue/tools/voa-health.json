@@ -60,11 +60,12 @@
       "implementationNote": "Follow the link to the guideline or study before changing treatment"
     }
   ],
-  "evidence": "The company reports over 4 million visits handled, and published prices and a free tier make it easy to check; no independent accuracy study was found.",
+  "evidence": "The company reports over 4 million visits, and Prosus Ventures led a US$3 million investment in 2025; no independent accuracy study was found.",
   "sources": [
     "https://voa.health/precos",
     "https://www.voahealth.com/",
-    "https://medicinasa.com.br/voa-health-ia/"
+    "https://medicinasa.com.br/voa-health-ia/",
+    "https://braziljournal.com/a-proxima-consulta-sera-diferente-a-startup-que-leva-a-ai-para-os-medicos/"
   ],
   "checkedAt": "2026-12-19"
 }
