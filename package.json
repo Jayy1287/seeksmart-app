@@ -22,6 +22,7 @@
     "start": "next start",
     "lint": "eslint .",
     "test:recommendations": "tsx src/server/recommendations/scoring.test.ts",
+    "test:catalogue": "tsx prisma/base-fits.test.ts",
     "test:mcp": "tsx src/server/mcp/server.test.ts",
     "eval:search": "tsx scripts/eval-catalogue-search.ts",
     "test:smoke": "node scripts/smoke.mjs",
@@ -29,7 +30,8 @@
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate dev",
     "prisma:studio": "prisma studio",
-    "db:seed": "tsx prisma/seed.ts"
+    "db:seed": "tsx prisma/seed.ts",
+    "db:seed:fits": "tsx prisma/seed-base-fits.ts"
   },
   "dependencies": {
     "@auth/prisma-adapter": "^2.11.2",

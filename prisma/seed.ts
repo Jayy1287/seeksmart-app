@@ -5,6 +5,7 @@ import {
   PublishStatus,
   RiskLevel
 } from "@prisma/client";
+import { applyBaseToolFits } from "./base-fits";
 import { slugify } from "../src/lib/slug";
 
 const prisma = new PrismaClient();
@@ -3947,23 +3948,11 @@ async function main() {
       }
     });
 
+    // Scores come from applyBaseToolFits below; a mapping alone is unassessed.
     await prisma.toolUseCase.createMany({
       data: tool.useCases.map((useCase) => ({
         toolId: record.id,
-        useCaseId: getRecordId(useCaseRecords, useCase, "use case"),
-        fitScore: tool.isFeatured ? 86 : 74,
-        recommendationNote: `${tool.name} is mapped to ${useCase.toLowerCase()} based on current curated use-case data.`,
-        bestFor: tool.hasFreePlan
-          ? "Teams that want to pilot this use case before committing budget."
-          : "Teams with a clear workflow and budget for a paid tool.",
-        limitations: tool.isVerified
-          ? "Validate fit against your workflow before rollout."
-          : "Needs additional editorial verification before high-confidence adoption.",
-        implementationNote:
-          "Start with one narrow workflow, define a review point, and measure time saved.",
-        pricingSuitability: tool.hasFreePlan
-          ? "Good fit for early experiments."
-          : "Best after the workflow value is validated."
+        useCaseId: getRecordId(useCaseRecords, useCase, "use case")
       })),
       skipDuplicates: true
     });
@@ -4075,6 +4064,7 @@ function getRecordId(
 }
 
 main()
+  .then(() => applyBaseToolFits(prisma))
   .then(async () => {
     await prisma.$disconnect();
   })

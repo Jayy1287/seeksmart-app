@@ -1,0 +1,2965 @@
+[
+  {
+    "slug": "ada",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://docs.ada.cx/docs/handoffs/llms.txt",
+      "https://docs.ada.cx/docs/handoffs/handoff-management.md",
+      "https://docs.ada.cx/docs/knowledge/llms.txt",
+      "https://docs.ada.cx/docs/knowledge/content-ingestion/knowledge-integration.md",
+      "https://www.dialpad.com/press/dialpad-and-ada/",
+      "https://www.eesel.ai/blog/ada-cx"
+    ],
+    "note": "Ada and Dialpad announced on 4 November 2026 that they are combining; existing contracts and pricing are reported to carry over.",
+    "useCases": [
+      {
+        "slug": "ai-customer-service-agents",
+        "fitScore": 80,
+        "bestFor": "Larger service teams needing one AI agent across chat, email and voice, with playbooks and controlled handoffs.",
+        "limitations": "Buying goes through sales and setup involves playbooks, API tools and handoffs, which suits larger teams with an owner.",
+        "implementationNote": "List your five most frequent requests and ask Ada to show one of them running end to end, including the handoff, in the demo."
+      },
+      {
+        "slug": "help-desk-automation",
+        "fitScore": 74,
+        "bestFor": "Resolving routine contacts before they reach agents, then opening a Zendesk or Salesforce case for the rest.",
+        "limitations": "It sits in front of a help desk rather than replacing one, so you pay for both and must set up each handoff.",
+        "implementationNote": "Connect your Zendesk or Salesforce knowledge base, then set up one handoff that creates a ticket outside office hours."
+      },
+      {
+        "slug": "customer-support",
+        "fitScore": 72,
+        "bestFor": "Companies with heavy repeat contact across chat, email and voice that already run Zendesk or Salesforce.",
+        "limitations": "It is sold through a demo and custom quote with no public price, which makes it a poor match for a small support team.",
+        "implementationNote": "Before booking a demo, export a month of contacts by channel and topic so the quote reflects your real volume."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "adobe-firefly",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.adobe.com/products/firefly.html"
+    ],
+    "useCases": [
+      {
+        "slug": "image-creation",
+        "fitScore": 84,
+        "bestFor": "Businesses that need images for commercial use from models trained on licensed and public domain content.",
+        "limitations": "The commercial-safety claim covers Adobe’s own models, so images from partner models need a separate check.",
+        "implementationNote": "Choose an Adobe Firefly model rather than a partner one, then test five real briefs on the free plan."
+      },
+      {
+        "slug": "design-assets",
+        "fitScore": 82,
+        "bestFor": "Teams already using Photoshop or other Adobe apps that want generated images and vectors to flow into that work.",
+        "limitations": "Work is metered by monthly credits, and the wide set of tools is more than an occasional user needs.",
+        "implementationNote": "Create one mood board in Firefly Boards, pick a direction, and export a test asset as SVG or PNG."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "airtable-ai",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.airtable.com/platform/ai",
+      "https://www.airtable.com/platform/automations",
+      "https://airtable.com/pricing",
+      "https://support.airtable.com/articles/8052242094-using-airtable-ai-in-fields",
+      "https://support.airtable.com/articles/1744327578-using-omni-ai-in-airtable"
+    ],
+    "useCases": [
+      {
+        "slug": "workflow-automation",
+        "fitScore": 84,
+        "bestFor": "Teams tracking requests, campaigns or leads in Airtable that want records triaged, enriched and routed on triggers.",
+        "limitations": "The process has to live in an Airtable base, and every person with edit rights on paid plans needs a seat.",
+        "implementationNote": "Ask Omni to draft one automation; it stays switched off until you have reviewed the trigger and actions."
+      },
+      {
+        "slug": "spreadsheet-automation",
+        "fitScore": 70,
+        "bestFor": "Teams ready to move a messy shared spreadsheet into structured tables with AI-filled columns and formula help.",
+        "limitations": "It does not work inside Excel or Google Sheets, and multi-tab files must be exported to CSV one tab at a time.",
+        "implementationNote": "Upload one CSV, name the tables and columns you expect, and check that every row was populated."
+      },
+      {
+        "slug": "data-analysis",
+        "fitScore": 68,
+        "bestFor": "Operations teams asking quick questions about records already held in a base and charting the results.",
+        "limitations": "Airtable's own help page says Omni sometimes struggles with calculation-based queries, so verify the numbers.",
+        "implementationNote": "Ask Omni for a dashboard of one pipeline by stage, then check the totals against a rollup field."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "alphasense",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.alpha-sense.com/platform/",
+      "https://www.alpha-sense.com/pricing/",
+      "https://www.alpha-sense.com/resources/product-articles/what-is-alphasense/",
+      "https://www.alpha-sense.com/resources/product-articles/due-diligence-workspace/"
+    ],
+    "useCases": [
+      {
+        "slug": "market-intelligence",
+        "fitScore": 82,
+        "bestFor": "Strategy or investment teams that need broker research, expert call transcripts and filings in one search.",
+        "limitations": "Plans are quoted by sales and aimed at enterprises, which is hard to justify for occasional research.",
+        "implementationNote": "Use the free trial to monitor three named competitors and compare the findings with your current sources."
+      },
+      {
+        "slug": "diligence-document-analysis",
+        "fitScore": 78,
+        "bestFor": "Deal teams checking data room files against outside filings, broker notes and expert calls.",
+        "limitations": "The pricing page lists internal content under the Enterprise Suite only, which puts it beyond many small firms.",
+        "implementationNote": "Ask for a demo using one closed deal and sync its data room folder into a Due Diligence Workspace."
+      }
+    ],
+    "removed": [
+      {
+        "slug": "web-research",
+        "reason": "It searches a licensed library of filings, broker research, news and expert calls, and says its results do not come from the open web."
+      }
+    ]
+  },
+  {
+    "slug": "apollo",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.apollo.io",
+      "https://www.apollo.io/pricing",
+      "https://www.apollo.io/ai/assistant",
+      "https://www.apollo.io/product/sales-engagement",
+      "https://www.apollo.io/solutions/b2b-data-enrichment"
+    ],
+    "useCases": [
+      {
+        "slug": "sales-outreach",
+        "fitScore": 89,
+        "bestFor": "Small sales teams that want prospect data, email sequences and a dialler in one subscription.",
+        "limitations": "Several advanced pieces, including AI features and call recording, are positioned in the Professional plan.",
+        "implementationNote": "Build one sequence mixing email and call steps for a narrow customer profile before adding more lists."
+      },
+      {
+        "slug": "lead-enrichment",
+        "fitScore": 86,
+        "bestFor": "Filling missing contact and company fields in a CRM or CSV from the same database used for prospecting.",
+        "limitations": "Usage is limited by plan credits, and coverage should be tested for your region before you rely on it.",
+        "implementationNote": "Upload a CSV of current customers and check how many emails and job titles come back correct."
+      },
+      {
+        "slug": "sales-email-personalization",
+        "fitScore": 79,
+        "bestFor": "Reps who want drafts based on contact and account data inside the tool that sends the sequence.",
+        "limitations": "Drafts lean on the product and audience details you supply, so thin context produces thin emails.",
+        "implementationNote": "Fill in the AI context centre with your product and audience, then edit the first ten drafts by hand."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "beautiful-ai",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.beautiful.ai/",
+      "https://www.beautiful.ai/pricing"
+    ],
+    "useCases": [
+      {
+        "slug": "presentation-creation",
+        "fitScore": 84,
+        "bestFor": "Teams without a designer that want slide layouts to realign themselves as content changes.",
+        "limitations": "The Pro plan covers one person; shared slide libraries and live co-editing need the dearer Team plan.",
+        "implementationNote": "Build your theme with brand colours, fonts and logo, then remake one existing sales deck in the trial."
+      }
+    ],
+    "removed": [
+      {
+        "slug": "design-assets",
+        "reason": "It makes presentations; its AI images, icons and brand themes serve slides rather than standalone visuals such as ads, logos or social graphics."
+      }
+    ]
+  },
+  {
+    "slug": "bolt-new",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://bolt.new",
+      "https://support.bolt.new/building/intro-bolt",
+      "https://support.bolt.new/bolt-cloud/database/server-functions",
+      "https://support.bolt.new/integrations/git",
+      "https://bolt.new/pricing"
+    ],
+    "useCases": [
+      {
+        "slug": "app-prototyping",
+        "fitScore": 87,
+        "bestFor": "Small teams wanting a working website or app prototype with hosting, database and login included in one place.",
+        "limitations": "Tokens are spent each time Bolt reads your project files, plans or writes code, and the free plan has a daily token cap.",
+        "implementationNote": "Pick a template close to your idea, use Plan to agree the screens, then build the first version and share the preview."
+      },
+      {
+        "slug": "code-generation",
+        "fitScore": 78,
+        "bestFor": "Building JavaScript web apps from prompts while keeping a code view, GitHub branches and a choice of framework.",
+        "limitations": "It is geared to JavaScript web frameworks, with mobile apps going through Expo, so Python or Java teams gain little.",
+        "implementationNote": "Import a small GitHub repository, create a branch for the change, and use Plan Mode before letting Bolt edit files."
+      }
+    ],
+    "removed": [
+      {
+        "slug": "workflow-automation",
+        "reason": "Bolt builds websites and apps. Its server functions can receive webhooks inside an app you build, but it offers no automation builder for routing work between business tools."
+      }
+    ]
+  },
+  {
+    "slug": "canva",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.stylefactoryproductions.com/blog/canva-review",
+      "https://www.canva.dev/docs/apps/rest-apis/"
+    ],
+    "useCases": [
+      {
+        "slug": "design-assets",
+        "fitScore": 91,
+        "bestFor": "Non-designers producing social posts, flyers and adverts that must keep to the same logo, colours and fonts.",
+        "limitations": "Limited export formats mean projects cannot always be edited later in other professional design software.",
+        "implementationNote": "Load your logo, palette and fonts into a brand kit, then turn your most-used post into a template."
+      },
+      {
+        "slug": "presentation-creation",
+        "fitScore": 84,
+        "bestFor": "Small teams that want good-looking slides quickly from templates with their own logo, colours and fonts.",
+        "limitations": "Chart types are more basic than PowerPoint's, so data-heavy or financial decks may need another tool.",
+        "implementationNote": "Set up your brand kit first, then build one reusable deck from a template and share it with the team."
+      },
+      {
+        "slug": "image-creation",
+        "fitScore": 79,
+        "bestFor": "Marketers who need a generated picture placed straight into a social post or flyer they are already designing.",
+        "limitations": "An independent review still suggests dedicated generators such as Midjourney for those focused on image quality.",
+        "implementationNote": "Generate one campaign image in the editor, then use the resolution boost before placing it in a layout."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "chatgpt",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://chatgpt.com/pricing/",
+      "https://openai.com/business/pricing/",
+      "https://openai.com/codex/"
+    ],
+    "useCases": [
+      {
+        "slug": "general-assistant",
+        "fitScore": 90,
+        "bestFor": "One assistant for mixed daily work such as drafting, file analysis, images, voice and scheduled tasks.",
+        "limitations": "Free and Go plans limit uploads and deep research, and Go may show ads, so regular work use needs a higher plan.",
+        "implementationNote": "Create a project for one recurring job and add its reference files before asking for the first output."
+      },
+      {
+        "slug": "code-generation",
+        "fitScore": 88,
+        "bestFor": "Developers who want Codex to change a repository from the editor, terminal or cloud and review pull requests.",
+        "limitations": "On Business plans, Codex and ChatGPT move to a shared usage limit, so heavy coding can eat into everyday chat.",
+        "implementationNote": "Install the Codex IDE extension and give it one small, well-tested bug to fix."
+      },
+      {
+        "slug": "writing-assistant",
+        "fitScore": 86,
+        "bestFor": "Drafting and reworking emails, proposals and reports from rough notes, including inside Word.",
+        "limitations": "It is a general chat tool, so house style has to be supplied and checked rather than enforced.",
+        "implementationNote": "Add two approved samples to a project and ask for a rewrite of one live draft in that style."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "claude",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://claude.com/pricing",
+      "https://support.claude.com/en/articles/9517075-what-are-projects",
+      "https://support.claude.com/en/articles/12489464-use-enterprise-search",
+      "https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features"
+    ],
+    "useCases": [
+      {
+        "slug": "general-assistant",
+        "fitScore": 88,
+        "bestFor": "People who work through long documents and want files, documents and slides produced from the same chat.",
+        "limitations": "Usage resets every five hours and weekly on most plans, so long sessions can be cut off mid-task.",
+        "implementationNote": "Set up one project with your reference files and instructions, then run a real weekly task in it."
+      },
+      {
+        "slug": "writing-assistant",
+        "fitScore": 86,
+        "bestFor": "Long drafts and careful rewrites where project instructions and skills keep the tone consistent.",
+        "limitations": "There is no fixed style checker, so tone depends on the samples and instructions you give it.",
+        "implementationNote": "Write a short tone guide into the project instructions and test it on one client email."
+      },
+      {
+        "slug": "knowledge-management",
+        "fitScore": 70,
+        "bestFor": "Teams that want cited answers across Slack, Microsoft 365 and Google files through one shared project.",
+        "limitations": "It searches knowledge held elsewhere rather than acting as a wiki, and company search needs a Team plan.",
+        "implementationNote": "Have an owner set up Ask Your Org with one document connector and one chat connector."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "clay",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.clay.com",
+      "https://www.clay.com/pricing",
+      "https://www.clay.com/waterfall-enrichment",
+      "https://www.clay.com/sequencer",
+      "https://www.clay.com/use-cases/crm-enrichment"
+    ],
+    "useCases": [
+      {
+        "slug": "lead-enrichment",
+        "fitScore": 91,
+        "bestFor": "Outbound teams whose single data provider leaves gaps in work emails, phone numbers or company details.",
+        "limitations": "Usage draws on both data credits and actions, so large lists need careful budgeting, and phone lookups need a paid plan.",
+        "implementationNote": "Run a waterfall on 50 known contacts and compare the match rate with your current provider."
+      },
+      {
+        "slug": "sales-email-personalization",
+        "fitScore": 84,
+        "bestFor": "Teams that want each cold email drafted from the research and signals already held in their lead table.",
+        "limitations": "Results depend on well-built tables and prompts, so it takes more set-up than a plain email sequencer.",
+        "implementationNote": "Write one template with a single AI snippet and review 20 drafts before sending through the Sequencer."
+      },
+      {
+        "slug": "crm-update-automation",
+        "fitScore": 72,
+        "bestFor": "Keeping CRM account and contact fields complete with scheduled refreshes, scoring and deduplication.",
+        "limitations": "It fills in third-party data rather than logging calls or meetings, and CRM record syncing starts at the Growth plan.",
+        "implementationNote": "Choose three CRM fields that are often blank and set up a scheduled enrichment for those only."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "cocounsel",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.thomsonreuters.com/en/cocounsel",
+      "https://legal.thomsonreuters.com/en/products/cocounsel-legal",
+      "https://tax.thomsonreuters.com/en/products/cocounsel-audit-accounting"
+    ],
+    "useCases": [
+      {
+        "slug": "legal-research",
+        "fitScore": 88,
+        "bestFor": "Law firms that need research answers grounded in Westlaw and Practical Law, with links to check each citation.",
+        "limitations": "Much of its value comes from Westlaw and Practical Law content, so it ties your research to Thomson Reuters.",
+        "implementationNote": "Run a question from a closed matter and check every linked citation before using it on live work."
+      },
+      {
+        "slug": "contract-review",
+        "fitScore": 80,
+        "bestFor": "Lawyers who want to ask the same questions across a stack of contracts and get answers traced to source text.",
+        "limitations": "It is built for lawyers and bought through a sales representative, so it is heavy for a business checking occasional contracts.",
+        "implementationNote": "Load a set of contracts you have already reviewed, ask your usual questions as a table, and compare the answers."
+      },
+      {
+        "slug": "compliance-evidence-collection",
+        "fitScore": 62,
+        "bestFor": "Accounting firms that need client documents summarised and drafted into audit workpapers for review.",
+        "limitations": "This sits in the separate Audit & Accounting product and does not continuously monitor a company's own controls.",
+        "implementationNote": "Ask for a CoCounsel Audit & Accounting demo using one past engagement, including its trial balance and client files."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "coda-ai",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://coda.io/product/ai",
+      "https://coda.io/product/trackers-and-apps",
+      "https://blog.superhuman.com/superhuman-launches-superhuman-docs/",
+      "https://blog.superhuman.com/introducing-superhuman-docs/",
+      "https://superhuman.com/docs"
+    ],
+    "note": "Coda was renamed Superhuman Docs on 8 July 2026; existing Coda docs carried over and the assistant is now called Docs AI.",
+    "useCases": [
+      {
+        "slug": "knowledge-management",
+        "fitScore": 78,
+        "bestFor": "Teams that want a hub where written guidance sits beside live project tables and AI answers.",
+        "limitations": "Flexible docs need an owner, as tables, formulas and pages can sprawl without an agreed structure.",
+        "implementationNote": "Start from a team hub template and move in one department's guides before inviting everyone."
+      },
+      {
+        "slug": "workflow-automation",
+        "fitScore": 75,
+        "bestFor": "Teams replacing spreadsheet trackers with docs that have buttons, approvals and automated updates.",
+        "limitations": "Automations are built around its own docs and tables, so it is not a neutral router between other apps.",
+        "implementationNote": "Rebuild one approval tracker as a table, then add a button and a single automated reminder."
+      },
+      {
+        "slug": "executive-reporting",
+        "fitScore": 70,
+        "bestFor": "Recurring business reviews where the narrative and charts draw on live Salesforce or Jira data.",
+        "limitations": "Reports are only as good as the connected tables, and the custom AI views are still in closed beta.",
+        "implementationNote": "Connect one source table and ask Docs AI to draft a single quarterly review page from it."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "consensus",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://consensus.app/home/resources/how-consensus-works/",
+      "https://consensus.app/home/blog/deep-search/"
+    ],
+    "useCases": [
+      {
+        "slug": "research-synthesis",
+        "fitScore": 88,
+        "bestFor": "Checking what peer-reviewed studies say about a health, science or policy claim, with cited papers.",
+        "limitations": "It covers scholarly papers only, so your own interviews and industry reports need another tool.",
+        "implementationNote": "Ask one narrow yes or no question, then open the top cited papers to confirm the summary."
+      }
+    ],
+    "removed": [
+      {
+        "slug": "web-research",
+        "reason": "It searches a corpus of academic papers rather than general web pages, news or company sites."
+      },
+      {
+        "slug": "market-intelligence",
+        "reason": "It summarises scholarly studies and has no documented tracking of competitors, companies or market data."
+      }
+    ]
+  },
+  {
+    "slug": "copy-ai",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.copy.ai/",
+      "https://www.copy.ai/prices",
+      "https://www.copy.ai/fullcast-acquires-copy-ai",
+      "https://www.copy.ai/use-cases/prospecting-cockpit",
+      "https://www.copy.ai/use-cases/content-creation",
+      "https://www.copy.ai/platform/what-are-workflows"
+    ],
+    "note": "Acquired by Fullcast (announced October 2025). Copy.ai's site and plans are still live, and its workflows are also offered as Fullcast Propel (powered by Copy.ai).",
+    "useCases": [
+      {
+        "slug": "copywriting",
+        "fitScore": 78,
+        "bestFor": "Small marketing teams that want shared chat drafting with a saved brand voice and company information.",
+        "limitations": "The product now centres on sales and marketing workflows for larger companies rather than quick copy templates.",
+        "implementationNote": "Set up Brand Voice and Infobase with your best existing pages before asking for any new copy."
+      },
+      {
+        "slug": "sales-outreach",
+        "fitScore": 72,
+        "bestFor": "Sales teams that want account research, contact enrichment and a tailored first message produced in one workflow.",
+        "limitations": "It prepares research and message drafts, so check how sending, follow-up and reply tracking will be handled.",
+        "implementationNote": "Run the prospecting workflow on a short list of accounts you know well and check the facts in each draft."
+      },
+      {
+        "slug": "workflow-automation",
+        "fitScore": 68,
+        "bestFor": "Sales and marketing teams turning repeat jobs such as account research or content briefs into set workflows.",
+        "limitations": "It covers go-to-market tasks only, and plans listing workflow credits cost far more than the small-team Chat plan.",
+        "implementationNote": "Map one repeat task, such as writing an account brief, and compare its credits used with the time it saves."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "cursor",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://cursor.com/",
+      "https://grok.com/product/build",
+      "https://docs.grok.com/build",
+      "https://docs.grok.com/build/agents-window/bugbot",
+      "https://grok.com/pricing",
+      "https://americanbazaaronline.com/2026/12/01/spacex-rebrands-cursor-grok-build-ai-coding-493530/"
+    ],
+    "note": "Acquired by SpaceX in August 2026 and rebranded as Grok Build around 1 December 2026; cursor.com is still live, but its pricing and docs redirect to grok.com.",
+    "useCases": [
+      {
+        "slug": "code-generation",
+        "fitScore": 90,
+        "bestFor": "Developers who want an editor where agents plan, write and test changes across an existing codebase.",
+        "limitations": "It is mid-rebrand to Grok Build, and third-party models are billed separately on the listed Grok plans.",
+        "implementationNote": "Open one existing repository, use Plan Mode on a small feature, and edit the plan before any code is written."
+      },
+      {
+        "slug": "code-review",
+        "fitScore": 80,
+        "bestFor": "Teams on GitHub, GitLab, Bitbucket or Azure DevOps who want Bugbot to comment on each pull request automatically.",
+        "limitations": "Reviews are billed by usage, and pull requests above the default size limit are skipped until they are split.",
+        "implementationNote": "Connect one repository to Bugbot, add a short rules file, and compare its comments with your own for two weeks."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "databricks-assistant",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.databricks.com/product/genie/code",
+      "https://docs.databricks.com/aws/en/genie-code",
+      "https://docs.databricks.com/aws/en/genie-code/features-capabilities",
+      "https://docs.databricks.com/aws/en/dashboards/manage/dashboard-agent"
+    ],
+    "note": "Databricks Assistant is now Genie Code; the old product and documentation URLs redirect to Genie Code pages.",
+    "useCases": [
+      {
+        "slug": "data-engineering-assistance",
+        "fitScore": 90,
+        "bestFor": "Teams building Spark pipelines and SQL in Databricks that want help writing, debugging and maintaining them.",
+        "limitations": "Its code is tuned for Databricks compute, so it offers little if your pipelines run on another platform.",
+        "implementationNote": "Ask it to diagnose one failing pipeline, and set a budget since use beyond the free allowance is billed."
+      },
+      {
+        "slug": "data-analysis",
+        "fitScore": 74,
+        "bestFor": "Analysts already working in Databricks notebooks who want multi-step exploration planned, run and corrected for them.",
+        "limitations": "Aimed at technical practitioners, and Databricks points business users to a separate product, Genie One.",
+        "implementationNote": "Open a notebook, reference one Unity Catalog table and ask for an exploration plan before letting it run code."
+      },
+      {
+        "slug": "bi-dashboard-analysis",
+        "fitScore": 70,
+        "bestFor": "Data teams that need AI/BI dashboards drafted from catalogue tables, including datasets, filters and charts.",
+        "limitations": "It mainly helps authors build dashboards, and it needs partner-powered AI features and a supported region.",
+        "implementationNote": "Name the source table in your prompt and approve each dataset it proposes before it adds visualisations."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "datarails",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.datarails.com/",
+      "https://www.datarails.com/pricing/"
+    ],
+    "useCases": [
+      {
+        "slug": "fp-a-reporting",
+        "fitScore": 85,
+        "bestFor": "Finance teams that run budgets, forecasts and variance reviews in Excel and need several entities consolidated.",
+        "limitations": "There is no public price, and the team must connect and map its systems before any report is useful.",
+        "implementationNote": "Start with a budget versus actual report for one entity, then add further entities once the figures reconcile."
+      },
+      {
+        "slug": "executive-reporting",
+        "fitScore": 76,
+        "bestFor": "Finance leads who send the same monthly profit, cash flow and KPI pack to leadership and want it to update itself.",
+        "limitations": "Reports centre on finance data from connected systems, and pricing is by custom quote rather than a public list.",
+        "implementationNote": "Rebuild your current leadership pack as one live dashboard and check every figure against the last manual version."
+      },
+      {
+        "slug": "spreadsheet-automation",
+        "fitScore": 74,
+        "bestFor": "Finance teams that want Excel or Google Sheets models to refresh from accounting, CRM and bank data.",
+        "limitations": "It automates finance models on connected data, so it is a poor fit for general spreadsheet clean-up elsewhere.",
+        "implementationNote": "Pick one workbook you rebuild every month and map its accounts and departments to the connected source data."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "decagon",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://decagon.ai/",
+      "https://decagon.ai/product/overview"
+    ],
+    "useCases": [
+      {
+        "slug": "ai-customer-service-agents",
+        "fitScore": 81,
+        "bestFor": "Larger support operations that want non-engineers to define agent behaviour in plain language with version control.",
+        "limitations": "There is no self-serve sign-up or public price on its site, and its customer stories are mostly big brands.",
+        "implementationNote": "Draft the refund and identity-check steps as plain-language procedures and bring them to the demo."
+      },
+      {
+        "slug": "help-desk-automation",
+        "fitScore": 74,
+        "bestFor": "Support teams with an existing ticketing platform that want routine chat, voice and email requests resolved first.",
+        "limitations": "It connects to your ticketing platform and other systems, so it adds a layer to run beside the help desk.",
+        "implementationNote": "Write one Agent Operating Procedure for a common ticket type and run it through simulated conversations."
+      },
+      {
+        "slug": "customer-feedback-analysis",
+        "fitScore": 64,
+        "bestFor": "Teams already running Decagon agents that want recurring friction points drawn out of support conversations.",
+        "limitations": "The product page describes insights from support conversations, with no mention of public reviews or surveys.",
+        "implementationNote": "Set Watchtower criteria for one known complaint, then compare its flags with a manual sample of chats."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "deepl",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.deepl.com/en/products/write",
+      "https://www.deepl.com/en/products/translator",
+      "https://www.deepl.com/en/pro",
+      "https://www.deepl.com/en/use-cases/customer-support",
+      "https://www.deepl.com/en/teams/customer-service"
+    ],
+    "useCases": [
+      {
+        "slug": "translation-and-localization",
+        "fitScore": 90,
+        "bestFor": "Small teams translating documents, web copy and messages that must keep their formatting and agreed terminology.",
+        "limitations": "Lower plans cap the number of file translations each month, so document-heavy teams may need a higher plan.",
+        "implementationNote": "Start a Team trial, load a glossary of your key terms, and translate one real document for a native speaker to check."
+      },
+      {
+        "slug": "writing-assistant",
+        "fitScore": 76,
+        "bestFor": "Staff writing business emails and reports in a second language who need grammar, tone and phrasing fixed.",
+        "limitations": "DeepL Write handles far fewer languages than the translator, and Write Pro is charged as an add-on to DeepL Pro.",
+        "implementationNote": "Install the browser extension and try DeepL Write on a week of customer emails before paying for Write Pro."
+      },
+      {
+        "slug": "customer-support",
+        "fitScore": 64,
+        "bestFor": "Support teams that answer customers in several languages and need replies translated with consistent product terms.",
+        "limitations": "It translates and polishes replies but has no ticket queue or inbox, so you still need a help desk alongside it.",
+        "implementationNote": "Build a glossary of product names and support terms, then test it on recent tickets in your busiest language."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "descript",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.descript.com",
+      "https://www.descript.com/pricing",
+      "https://www.descript.com/transcription",
+      "https://www.descript.com/rooms",
+      "https://www.descript.com/ai/translate-video",
+      "https://help.descript.com/hc/en-us/articles/21908844644621-Underlord-s-Publishing-Actions",
+      "https://www.descript.com/tools/video-summarizer"
+    ],
+    "useCases": [
+      {
+        "slug": "audio-transcription",
+        "fitScore": 83,
+        "bestFor": "Podcasters and interviewers who will edit the audio or video as well as read the transcript.",
+        "limitations": "Plans cap media hours each month, which is poor value if you only need plain text transcripts.",
+        "implementationNote": "Upload one interview with two speakers and correct the names and jargon before judging accuracy."
+      },
+      {
+        "slug": "video-generation",
+        "fitScore": 77,
+        "bestFor": "Turning recorded talks, demos and interviews into edited videos by changing the transcript.",
+        "limitations": "It is an editor first, and generating video with the latest AI models is listed from the Creator plan upwards.",
+        "implementationNote": "Import one webinar recording, delete the weak passages in the transcript and export a short clip."
+      },
+      {
+        "slug": "meeting-summaries",
+        "fitScore": 54,
+        "bestFor": "Summarising an occasional recorded call that you also plan to edit or clip.",
+        "limitations": "The Summarize action works on a project after import; no automatic action items or meeting bot are described.",
+        "implementationNote": "Import one call recording, run Summarize and ask in the prompt for decisions as bullet points."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "devin",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://devin.ai/",
+      "https://devin.ai/pricing",
+      "https://docs.devin.ai/work-with-devin/devin-review",
+      "https://docs.devin.ai/essential-guidelines/when-to-use-devin.md"
+    ],
+    "useCases": [
+      {
+        "slug": "software-engineering-agents",
+        "fitScore": 91,
+        "bestFor": "Teams with a backlog of scoped fixes, migrations or upgrades that can run in parallel and return as pull requests.",
+        "limitations": "Its guidance suggests splitting work beyond about three hours, so large projects still need human planning.",
+        "implementationNote": "Connect one repository, set up its build environment and assign a bug that already has a failing test."
+      },
+      {
+        "slug": "code-review",
+        "fitScore": 82,
+        "bestFor": "Teams facing large pull requests that want changes grouped, explained and checked for bugs and security issues.",
+        "limitations": "After a free trial each analysis uses credits, so automatic review on every push needs a spending limit.",
+        "implementationNote": "Comment /devin review on one open pull request and judge the findings before turning on automatic reviews."
+      },
+      {
+        "slug": "code-generation",
+        "fitScore": 80,
+        "bestFor": "Developers who would rather hand over a described feature and get a pull request than write it line by line.",
+        "limitations": "Vague requests lower the success rate, so quick edits can take longer to specify than to type yourself.",
+        "implementationNote": "Start with a task that has passing tests as its finish line and point Devin to a similar file in the repo."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "eightfold-ai",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://eightfold.ai/",
+      "https://eightfold.ai/products/",
+      "https://eightfold.ai/products/talent-acquisition/",
+      "https://eightfold.ai/products/talent-management/"
+    ],
+    "useCases": [
+      {
+        "slug": "talent-intelligence",
+        "fitScore": 82,
+        "bestFor": "Large organisations that want to match employees to roles, projects and training based on skills.",
+        "limitations": "It depends on large sets of employee data and HR integrations, so small companies will see little benefit.",
+        "implementationNote": "Connect one HR system and test internal role matching in a single department before a company-wide launch."
+      },
+      {
+        "slug": "recruiting-automation",
+        "fitScore": 72,
+        "bestFor": "Large employers with high applicant volumes that want AI interviews and candidate matching beside their current ATS.",
+        "limitations": "It is built for enterprise hiring and relies on links to existing HR systems, which is too much for a small team.",
+        "implementationNote": "Pilot the AI Interviewer on one high-volume role and have recruiters check every summary it produces."
+      },
+      {
+        "slug": "executive-reporting",
+        "fitScore": 50,
+        "bestFor": "HR chiefs at large employers who must give the board a quarterly figure on how ready the workforce is for AI.",
+        "limitations": "It covers workforce measures only, so it cannot report on finance, sales or other operating results.",
+        "implementationNote": "Agree which workforce readiness measure the board wants, then check which employee data is needed to produce it."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "elevenlabs",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://elevenlabs.io",
+      "https://elevenlabs.io/docs/overview/intro",
+      "https://elevenlabs.io/text-to-speech",
+      "https://elevenlabs.io/docs/eleven-creative/playground/image-video",
+      "https://elevenlabs.io/pricing"
+    ],
+    "useCases": [
+      {
+        "slug": "voice-generation",
+        "fitScore": 92,
+        "bestFor": "Narration, adverts and audiobooks where expressive delivery, voice cloning and a wide choice of languages matter.",
+        "limitations": "The free plan has no commercial licence, and monthly credits limit how much long-form narration you can produce.",
+        "implementationNote": "Paste a short script into Text to Speech, compare three voices on it, then move the chosen one into a Studio project."
+      },
+      {
+        "slug": "video-generation",
+        "fitScore": 68,
+        "bestFor": "Creators already voicing content here who need short AI clips with lip-sync and a soundtrack in the same editor.",
+        "limitations": "Video needs a paid plan, clips are only seconds long, and some models or upload features are restricted in the United States.",
+        "implementationNote": "Generate one short clip in Image & Video, send it to Studio, and add a voiceover and music track there."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "elicit",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://elicit.com",
+      "https://elicit.com/pricing",
+      "https://elicit.com/solutions/search",
+      "https://elicit.com/solutions/reports",
+      "https://elicit.com/solutions/research-agent",
+      "https://elicit.com/industries/cpg",
+      "https://support.elicit.com/en/articles/11241729"
+    ],
+    "useCases": [
+      {
+        "slug": "research-synthesis",
+        "fitScore": 91,
+        "bestFor": "Teams answering a question from published studies who need every claim linked to a quoted passage.",
+        "limitations": "The dedicated systematic review workflow starts at the Pro plan, and the corpus is academic rather than general business.",
+        "implementationNote": "Run one Report on a question you already know well, then adjust its screening criteria and compare the results."
+      },
+      {
+        "slug": "market-intelligence",
+        "fitScore": 62,
+        "bestFor": "Science-led firms that need a competitor landscape built from papers, trials, filings and press releases.",
+        "limitations": "Geared to scientific evidence, and its consumer goods page still lists competitive landscape monitoring as coming soon.",
+        "implementationNote": "Ask the Research Agent for a competitor comparison table and check the cited passage behind each row."
+      }
+    ],
+    "removed": [
+      {
+        "slug": "legal-research",
+        "reason": "Its documented sources are academic papers, clinical trials, regulatory filings and press releases; no case law or legislation database is described."
+      }
+    ]
+  },
+  {
+    "slug": "fathom",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.fathom.ai/",
+      "https://www.fathom.ai/pricing"
+    ],
+    "note": "The website now redirects from fathom.video to fathom.ai.",
+    "useCases": [
+      {
+        "slug": "meeting-summaries",
+        "fitScore": 90,
+        "bestFor": "Individuals and small teams that want unlimited recorded meetings and quick summaries on a free plan.",
+        "limitations": "Team search, CRM field sync and coaching sit in paid plans, and bot-free capture is still in beta on Mac.",
+        "implementationNote": "Start on the free plan, pick a summary template that suits your calls, and review the action items for a week."
+      },
+      {
+        "slug": "audio-transcription",
+        "fitScore": 72,
+        "bestFor": "Teams that need searchable transcripts of their video calls, with clips and highlights they can share.",
+        "limitations": "It is built around capturing meetings, so it is a weak choice for transcribing existing audio files.",
+        "implementationNote": "Record one call with several speakers and check names and technical terms in the transcript before relying on it."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "fireflies-ai",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://fireflies.ai/pricing",
+      "https://fireflies.ai/use-cases/sales"
+    ],
+    "useCases": [
+      {
+        "slug": "meeting-summaries",
+        "fitScore": 87,
+        "bestFor": "Small teams that want recaps, action items and answers about past calls without writing notes themselves.",
+        "limitations": "The free plan limits AI summaries, and video recording only starts on the Pro plan.",
+        "implementationNote": "Connect one recurring meeting and choose a summary template that matches how you record decisions."
+      },
+      {
+        "slug": "audio-transcription",
+        "fitScore": 82,
+        "bestFor": "Teams that want every Zoom, Meet or Teams call transcribed automatically and searchable alongside uploaded recordings.",
+        "limitations": "It is built around meetings, and the free plan caps storage at 400 minutes for the whole team.",
+        "implementationNote": "Upload one recent call recording and check names and jargon before connecting your calendar."
+      },
+      {
+        "slug": "sales-outreach",
+        "fitScore": 64,
+        "bestFor": "Reps who need a follow-up email drafted and CRM fields filled in straight after a sales call.",
+        "limitations": "It follows up on conversations and does not run cold email sequences; CRM autofill needs the Business plan.",
+        "implementationNote": "Connect your CRM, then review the follow-up draft from one discovery call before sending it."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "gamma",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://help.gamma.app/en/articles/8022861-what-s-the-easiest-way-to-export-my-gamma",
+      "https://help.gamma.app/en/articles/11047840-how-can-i-import-slides-or-content-into-gamma",
+      "https://developers.gamma.app/",
+      "https://developers.gamma.app/llms.txt"
+    ],
+    "useCases": [
+      {
+        "slug": "presentation-creation",
+        "fitScore": 88,
+        "bestFor": "Founders who need a styled deck from a prompt or existing document and will present it or share it from Gamma.",
+        "limitations": "Free plan PDF and PowerPoint exports carry a Made by Gamma badge, so client decks need a paid plan.",
+        "implementationNote": "Import an existing PowerPoint deck, then export one slide back to PPTX to check the layout survives."
+      },
+      {
+        "slug": "design-assets",
+        "fitScore": 66,
+        "bestFor": "Turning deck content into matching social posts and simple on-brand images without opening a design tool.",
+        "limitations": "Images and social posts sit beside a deck and page builder, so it is a poor choice for logos or detailed artwork.",
+        "implementationNote": "Create a custom theme with your fonts, colours and logo, then generate one social post from it."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "gemini",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://gemini.google/overview/deep-research/",
+      "https://gemini.google/subscriptions/",
+      "https://gemini.google/overview/canvas/"
+    ],
+    "useCases": [
+      {
+        "slug": "web-research",
+        "fitScore": 88,
+        "bestFor": "Competitor or supplier reports that combine public web pages with your own Gmail and Drive notes.",
+        "limitations": "Deep Research takes minutes and writes multi-page reports, which is slow for a quick factual check.",
+        "implementationNote": "Run Deep Research on one competitor, edit the proposed plan first, then check its key sources."
+      },
+      {
+        "slug": "general-assistant",
+        "fitScore": 87,
+        "bestFor": "Teams on Gmail and Drive that want one assistant able to draw on their Google files and messages.",
+        "limitations": "Gemini inside Gmail and other Google apps comes with paid plans, so free use stays mostly in the chat app.",
+        "implementationNote": "Try one weekly task that needs both a Drive file and web facts before paying for a plan."
+      },
+      {
+        "slug": "writing-assistant",
+        "fitScore": 79,
+        "bestFor": "Drafting and adjusting the tone or length of a document in Canvas, starting from research or notes.",
+        "limitations": "Canvas text style and format can only be edited in the desktop web app, not on mobile.",
+        "implementationNote": "Open Canvas, paste one rough proposal and use the quick tools to shorten a single section."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "github-copilot",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://github.com/features/copilot",
+      "https://docs.github.com/en/copilot/concepts/agents/code-review"
+    ],
+    "useCases": [
+      {
+        "slug": "code-generation",
+        "fitScore": 91,
+        "bestFor": "Developers on GitHub who want completions, chat and agents in the editor they already use, from VS Code to Xcode.",
+        "limitations": "Chat and agent work draw on monthly credits, so long sessions on costly models can exhaust the allowance early.",
+        "implementationNote": "Enable the free plan in one editor, then add repository instructions describing your coding conventions."
+      },
+      {
+        "slug": "code-review",
+        "fitScore": 83,
+        "bestFor": "Teams whose pull requests already sit on GitHub and who want a first-pass review without adding a vendor.",
+        "limitations": "Each review uses AI credits plus Actions minutes, and GitHub advises backing it up with a human review.",
+        "implementationNote": "Request Copilot as reviewer on a few pull requests before enabling automatic reviews for the repository."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "glean",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.glean.com/",
+      "https://www.glean.com/enterprise-search",
+      "https://www.glean.com/solutions/departments/customer-service",
+      "https://docs.glean.com/"
+    ],
+    "useCases": [
+      {
+        "slug": "internal-knowledge-search",
+        "fitScore": 80,
+        "bestFor": "Companies using dozens of work apps that want one search showing each person only what they may open.",
+        "limitations": "It is built and marketed for large enterprises, so setup and buying effort can outweigh the gain for a small team.",
+        "implementationNote": "Audit sharing settings in your main file store first, because search results follow those existing permissions."
+      },
+      {
+        "slug": "knowledge-management",
+        "fitScore": 66,
+        "bestFor": "Larger companies whose knowledge is spread over many apps and who want to find it without moving it.",
+        "limitations": "It mainly searches content held elsewhere, so you still need a separate place to write and maintain documents.",
+        "implementationNote": "List the sources people trust most, connect those first, and archive outdated documents before indexing them."
+      },
+      {
+        "slug": "customer-support",
+        "fitScore": 64,
+        "bestFor": "Support agents who need past resolutions, runbooks and draft replies drawn from internal company systems.",
+        "limitations": "It assists agents beside a help desk rather than replacing one, so ticketing and queues need another product.",
+        "implementationNote": "Connect your help desk and product docs, then have two agents compare its draft replies with their own."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "gorgias-ai-agent",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.gorgias.com/ai-agent",
+      "https://www.gorgias.com/pricing",
+      "https://www.gorgias.com/product/rules"
+    ],
+    "useCases": [
+      {
+        "slug": "customer-support",
+        "fitScore": 88,
+        "bestFor": "Online shops answering order, sizing and returns questions across email, chat and social from one inbox.",
+        "limitations": "Built around ecommerce data, so service firms and software companies get little from its order-based features.",
+        "implementationNote": "Connect the store and help centre, then set the brand voice before switching on replies for one channel."
+      },
+      {
+        "slug": "help-desk-automation",
+        "fitScore": 86,
+        "bestFor": "Ecommerce teams buried in order-status and returns tickets that need auto-replies, tagging and assignment rules.",
+        "limitations": "Each AI-resolved conversation is charged on top of the helpdesk plan, so costs climb during peak season.",
+        "implementationNote": "Create an order-status rule with a macro, then choose which intents the AI Agent owns and which go to staff."
+      },
+      {
+        "slug": "workflow-automation",
+        "fitScore": 76,
+        "bestFor": "Shopify stores that want refunds, cancellations, address edits and returns carried out from inside a support ticket.",
+        "limitations": "Automation centres on support tickets and store orders, so finance, HR or internal approval processes fall outside it.",
+        "implementationNote": "Pick one action, such as address changes before fulfilment, and test it in sandbox mode on real tickets."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "grammarly",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.grammarly.com",
+      "https://www.grammarly.com/plans",
+      "https://www.grammarly.com/business/marketing",
+      "https://www.grammarly.com/business/brand-tones"
+    ],
+    "note": "The product keeps the Grammarly name, but its Enterprise plan is now sold through Superhuman Go.",
+    "useCases": [
+      {
+        "slug": "writing-assistant",
+        "fitScore": 91,
+        "bestFor": "Teams wanting grammar, clarity and tone fixes inside the browser, email and desktop apps they already use.",
+        "limitations": "Full-sentence rewrites and tone adjustment need a paid plan, and the Free plan limits AI text generation to 100 prompts.",
+        "implementationNote": "Install the browser extension for two people and add your product names to the style guide."
+      },
+      {
+        "slug": "copywriting",
+        "fitScore": 66,
+        "bestFor": "Polishing marketing drafts so different writers follow one style guide and brand tone.",
+        "limitations": "It improves and drafts text but the pages reviewed show no conversion scoring or ad and landing page workflows.",
+        "implementationNote": "Set up one brand tone profile and run your latest landing page copy through it."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "granola",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.granola.ai/",
+      "https://www.granola.ai/pricing",
+      "https://www.granola.ai/integrations",
+      "https://docs.granola.ai/help-center/sharing/integrations/hub-spot",
+      "https://docs.granola.ai/help-center/sharing/integrations/attio",
+      "https://www.granola.ai/blog/hubspot-meeting-notes-integration"
+    ],
+    "useCases": [
+      {
+        "slug": "meeting-summaries",
+        "fitScore": 88,
+        "bestFor": "People in back-to-back calls who jot rough notes and want them filled out without a bot joining.",
+        "limitations": "Audio is deleted after transcription, so there is no recording to replay when a note looks wrong.",
+        "implementationNote": "Use it for a few calls, typing only key points, and tell attendees they are being transcribed."
+      },
+      {
+        "slug": "knowledge-management",
+        "fitScore": 64,
+        "bestFor": "Small teams whose decisions are mostly made in meetings and who want to question shared folders of notes.",
+        "limitations": "It only knows what was said in meetings, and the free plan shows just the last 30 days of history.",
+        "implementationNote": "Create a shared folder for one project and agree which meeting notes everyone will add to it."
+      },
+      {
+        "slug": "crm-update-automation",
+        "fitScore": 62,
+        "bestFor": "Teams on HubSpot, Attio or Salesforce that want meeting notes attached to the matching contact or deal.",
+        "limitations": "It attaches notes rather than filling in deal fields, and it can overwrite edits made to the synced note.",
+        "implementationNote": "Link one Granola folder to your CRM, add a new meeting note, and confirm it lands on the right record."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "greenhouse-ai",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.greenhouse.com/",
+      "https://www.greenhouse.com/ai-recruiting",
+      "https://www.greenhouse.com/pricing",
+      "https://www.greenhouse.com/talent-sourcing",
+      "https://support.greenhouse.io/hc/en-us/articles/200913945-Access-your-internal-job-board"
+    ],
+    "note": "Greenhouse AI is a set of features inside the Greenhouse hiring platform, not a separate product.",
+    "useCases": [
+      {
+        "slug": "recruiting-support",
+        "fitScore": 85,
+        "bestFor": "Teams running structured interviews that want recordings turned into notes matched to each scorecard question.",
+        "limitations": "Pricing is by custom quote, and some advanced AI features are limited to the higher plans.",
+        "implementationNote": "Build one scorecard for an open role, then use Notetaker in two interviews and check the notes it fills in."
+      },
+      {
+        "slug": "recruiting-automation",
+        "fitScore": 82,
+        "bestFor": "Growing companies with several open roles that want scheduling, first voice interviews and follow-up in one ATS.",
+        "limitations": "The entry plan covers the basics, while deeper automation starts on Plus, and every plan needs a sales quote.",
+        "implementationNote": "Set up interview stages for one role, then add a scheduling rule and an auto-reject rule and watch the results."
+      },
+      {
+        "slug": "talent-intelligence",
+        "fitScore": 55,
+        "bestFor": "Companies that want to find past applicants again and let current staff apply for internal openings.",
+        "limitations": "The pages reviewed describe no skills inventory or workforce planning, only candidate search and internal job posts.",
+        "implementationNote": "Post your next opening to the internal job board and search past applicants before paying for new adverts."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "gumloop",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.gumloop.com",
+      "https://docs.gumloop.com",
+      "https://docs.gumloop.com/core-concepts/agent_triggers.md",
+      "https://docs.gumloop.com/core-concepts/credits.md",
+      "https://www.gumloop.com/pricing",
+      "https://www.gumloop.com/use-cases/lead-generation-agent",
+      "https://www.gumloop.com/use-cases/ai-invoice-processing-agent"
+    ],
+    "note": "Gumloop now presents itself as an enterprise AI agent platform rather than mainly a workflow builder.",
+    "useCases": [
+      {
+        "slug": "workflow-automation",
+        "fitScore": 82,
+        "bestFor": "Teams wanting AI agents that run on a schedule, an incoming email or a webhook and act across Slack, Gmail and a CRM.",
+        "limitations": "Agent runs have variable credit costs depending on model, tools and time, so a monthly bill is hard to forecast.",
+        "implementationNote": "Build one agent with a scheduled trigger, such as a weekly account summary to Slack, and check its credit use after a few runs."
+      },
+      {
+        "slug": "lead-enrichment",
+        "fitScore": 80,
+        "bestFor": "Sales teams enriching inbound lists or target accounts with company and contact details, then writing them to HubSpot.",
+        "limitations": "Contact data comes from connected sources such as Apollo, so coverage depends on those tools and on any accounts they need.",
+        "implementationNote": "Connect Apollo and your CRM, then run the agent on a small list and compare the results with records you know are right."
+      },
+      {
+        "slug": "document-extraction",
+        "fitScore": 77,
+        "bestFor": "Pulling vendor, dates, line items and totals from emailed invoice PDFs, including scans, into a Google Sheet.",
+        "limitations": "The ready-made agent is built around invoices, so other document types need your own instructions and checks.",
+        "implementationNote": "Start from the Invoice Processor agent, test it on ten past invoices, and keep the step that shows data before logging it."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "guru",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.getguru.com/solutions/ai-enterprise-search",
+      "https://www.getguru.com/pricing",
+      "https://www.getguru.com/features",
+      "https://www.getguru.com/customers/employee-onboarding-guru",
+      "https://www.getguru.com/customers/hirevue-cuts-onboarding-time",
+      "https://www.getguru.com/blog/guru-typeform-a-better-way-to-make-knowledge-sticky"
+    ],
+    "useCases": [
+      {
+        "slug": "enterprise-knowledge-search",
+        "fitScore": 84,
+        "bestFor": "Companies that need one search across Drive, SharePoint, Slack and Confluence that keeps existing permissions.",
+        "limitations": "Answer quality relies on experts keeping content verified, and the package is sized through a sales conversation.",
+        "implementationNote": "Connect two main sources and test the same question from accounts with different access before going further."
+      },
+      {
+        "slug": "internal-knowledge-search",
+        "fitScore": 80,
+        "bestFor": "Support or operations teams that need cited answers in Slack, Teams or the browser from content experts have verified.",
+        "limitations": "Pricing is now a tailored package agreed with sales, which makes it hard for a small team to try or budget for.",
+        "implementationNote": "Give your twenty most-asked answers an owner and an expiry date before connecting any other source."
+      },
+      {
+        "slug": "learning-and-enablement",
+        "fitScore": 60,
+        "bestFor": "Teams that want new starters to follow a reading path and look up answers while they work.",
+        "limitations": "Guru’s own guide uses Typeform for quizzes, so formal courses and knowledge checks need another tool.",
+        "implementationNote": "Build one onboarding folder of cards for a single role and note which questions new starters still ask."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "harvey",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.harvey.ai",
+      "https://www.harvey.ai/platform/vault",
+      "https://www.harvey.ai/platform/contract-intelligence",
+      "https://www.harvey.ai/platform/knowledge"
+    ],
+    "useCases": [
+      {
+        "slug": "diligence-document-analysis",
+        "fitScore": 83,
+        "bestFor": "Deal teams pulling change-of-control, termination and other key terms from a large data room into one table.",
+        "limitations": "It is sold by demo to law firms and legal departments, which makes it hard to justify for a single small deal.",
+        "implementationNote": "Sync one closed deal folder to a vault and build a review table with a column for each diligence question."
+      },
+      {
+        "slug": "legal-research",
+        "fitScore": 82,
+        "bestFor": "Legal teams researching across several jurisdictions who want cited answers from case law, regulators and filings.",
+        "limitations": "Depth depends on partner databases such as LexisNexis, so check which sources your contract and region include.",
+        "implementationNote": "List the jurisdictions and databases you rely on and confirm each one is available during the demo."
+      },
+      {
+        "slug": "contract-review",
+        "fitScore": 80,
+        "bestFor": "In-house legal teams with a steady flow of NDAs, MSAs and DPAs to check against their own playbook.",
+        "limitations": "Access starts with a demo request, and reviews depend on having written playbook positions for each clause.",
+        "implementationNote": "Write down your standard, fallback and unacceptable positions for NDAs, then test them on signed examples."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "hebbia",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.hebbia.com/",
+      "https://www.hebbia.com/product",
+      "https://www.hebbia.com/matrix/",
+      "https://www.hebbia.com/integrations/"
+    ],
+    "useCases": [
+      {
+        "slug": "diligence-document-analysis",
+        "fitScore": 83,
+        "bestFor": "Deal and legal teams extracting terms and risks across a full data room with sentence-level citations.",
+        "limitations": "There is no self-serve sign-up or public price, so a small firm faces a sales process before testing it.",
+        "implementationNote": "Request a demo with a past data room and compare its extracted terms with your own memo."
+      },
+      {
+        "slug": "research-synthesis",
+        "fitScore": 75,
+        "bestFor": "Asking the same questions of hundreds of reports and getting a table traced back to each source sentence.",
+        "limitations": "Access starts with a demo request and the product is shaped for finance and legal firms, not general research.",
+        "implementationNote": "List the ten questions you ask of every report and bring them to the demo as Matrix columns."
+      },
+      {
+        "slug": "market-intelligence",
+        "fitScore": 68,
+        "bestFor": "Finance teams screening many public companies at once using filings, earnings calls and licensed data feeds.",
+        "limitations": "It is built for deal work, and several sources such as PitchBook or FactSet are outside data providers.",
+        "implementationNote": "In the demo, ask for a Matrix comparing five companies you already know well."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "hex",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://hex.tech/",
+      "https://hex.tech/pricing/",
+      "https://learn.hex.tech/docs/share-insights/scheduled-runs",
+      "https://learn.hex.tech/docs/explore-data/notebook-view/notebook-agent"
+    ],
+    "useCases": [
+      {
+        "slug": "data-analysis",
+        "fitScore": 87,
+        "bestFor": "Small data teams that mix SQL, Python and an AI agent in shared notebooks connected to a warehouse.",
+        "limitations": "Agent edits arrive as notebook cells to confirm or undo, which suits people who can read SQL or Python.",
+        "implementationNote": "Connect one data source, start a notebook and ask the agent a question whose answer you already know."
+      },
+      {
+        "slug": "bi-dashboard-analysis",
+        "fitScore": 78,
+        "bestFor": "Teams that want analysts' notebooks published as interactive apps colleagues can filter and question.",
+        "limitations": "Visual exploration and drill-down start at the Team plan, and the notebook agent does not run in published apps.",
+        "implementationNote": "Rebuild one existing dashboard as a Hex app and share it with a few regular users before moving others."
+      },
+      {
+        "slug": "executive-reporting",
+        "fitScore": 68,
+        "bestFor": "Data teams sending leaders a refreshed metrics app each week or month with alerts in Slack.",
+        "limitations": "Someone must build and maintain the underlying notebook, and custom schedules need the Team plan or above.",
+        "implementationNote": "Publish one KPI app, save a leadership view and add a weekly scheduled run with a notification."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "heygen",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.heygen.com",
+      "https://www.heygen.com/pricing",
+      "https://www.heygen.com/translate",
+      "https://www.heygen.com/translate/ai-dubbing",
+      "https://www.heygen.com/localization"
+    ],
+    "useCases": [
+      {
+        "slug": "video-localization",
+        "fitScore": 90,
+        "bestFor": "Translating presenter videos into several languages while keeping the speaker's voice and lip movement.",
+        "limitations": "Editing and proofreading translated scripts is listed from the Pro plan, so cheaper plans limit quality checks.",
+        "implementationNote": "Translate one existing video into your largest foreign market's language and have a native speaker review it."
+      },
+      {
+        "slug": "video-generation",
+        "fitScore": 88,
+        "bestFor": "Founders and marketers who want regular talking-head videos using an avatar of themselves.",
+        "limitations": "Shared workspaces start at the Business plan, and Free videos are watermarked and limited to a minute each.",
+        "implementationNote": "Record one custom avatar on the Free plan and compare a scripted clip with real footage of you."
+      },
+      {
+        "slug": "voice-dubbing",
+        "fitScore": 86,
+        "bestFor": "Replacing the spoken track of finished videos with a cloned voice in another language, with or without lip sync.",
+        "limitations": "It is built around video translation, so audio-only narration projects get less from it than from a voice studio.",
+        "implementationNote": "Use the Precision engine for clips showing a face and audio dubbing for screen recordings."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "hubspot-breeze",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.hubspot.com/products/artificial-intelligence",
+      "https://www.hubspot.com/products/sales/ai-prospecting-agent",
+      "https://www.hubspot.com/products/marketing/social-inbox"
+    ],
+    "note": "HubSpot now presents its AI agents under the name Agent Hub; Breeze remains the in-app assistant through which agents are reached.",
+    "useCases": [
+      {
+        "slug": "crm-update-automation",
+        "fitScore": 84,
+        "bestFor": "Sales teams already on HubSpot that want record updates suggested after each meeting for a rep to approve.",
+        "limitations": "It updates HubSpot's own CRM, so it is little help if your customer records live in another system.",
+        "implementationNote": "Switch on smart deal progression for one rep and compare its suggested updates with their own call notes."
+      },
+      {
+        "slug": "sales-outreach",
+        "fitScore": 82,
+        "bestFor": "HubSpot users who want accounts watched for buying signals and outreach drafted from their CRM records.",
+        "limitations": "It only makes sense inside HubSpot, and each lead recommended for outreach is charged through HubSpot Credits.",
+        "implementationNote": "Enrol a small contact list with email review switched on, and read every draft before allowing automatic sending."
+      },
+      {
+        "slug": "social-media-content",
+        "fitScore": 74,
+        "bestFor": "HubSpot marketing teams that want to draft, publish and report on social posts next to their campaigns.",
+        "limitations": "The AI post generator is marked as beta, and the social tools come as part of the wider Marketing Hub.",
+        "implementationNote": "Connect one social account, draft a week of posts from a recent blog article, and edit them before publishing."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "intercom-fin",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://fin.ai",
+      "https://fin.ai/pricing",
+      "https://fin.ai/capabilities",
+      "https://fin.ai/train",
+      "https://fin.ai/integrations/helpdesk",
+      "https://www.intercom.com/help/en/articles/9440354-knowledge-sources-to-power-ai-agents-and-self-serve-support"
+    ],
+    "note": "Fin now has its own site at fin.ai (intercom.com/fin redirects there) and also works with help desks other than Intercom.",
+    "useCases": [
+      {
+        "slug": "customer-support",
+        "fitScore": 87,
+        "bestFor": "Teams with good help articles that want chat and email questions answered without replacing their current help desk.",
+        "limitations": "Pricing is per outcome, so the bill rises with volume, and weak or outdated help articles lead to weak answers.",
+        "implementationNote": "Set a monthly spending limit, connect your help articles, and test Fin with real past questions before it goes live."
+      },
+      {
+        "slug": "help-desk-automation",
+        "fitScore": 85,
+        "bestFor": "Deflecting repeat questions and multi-step requests such as refunds, with written rules for when a person takes over.",
+        "limitations": "Multi-step requests need procedures and data connections set up first; without them Fin can only answer from content.",
+        "implementationNote": "Write one procedure for your most common request, add an escalation rule, and run simulated conversations before launch."
+      },
+      {
+        "slug": "knowledge-management",
+        "fitScore": 66,
+        "bestFor": "Support teams keeping help articles, internal notes and PDFs in one place that feeds both Fin and agent answers.",
+        "limitations": "It is built around support content, not a company wiki, and website content synced by URL is refreshed only weekly.",
+        "implementationNote": "Open Knowledge, then Sources, connect Notion or Confluence, and set which items Fin, Copilot and the Help Center may use."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "ironclad-ai",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://ironcladapp.com/product/ironclad-ai",
+      "https://ironcladapp.com/product/ai-based-contract-management",
+      "https://support.ironcladapp.com/en-us/articles/18171167-extract-metadata-overview",
+      "https://ironcladapp.com/resources/articles/contract-intelligence",
+      "https://ironcladapp.com/journal/contract-management/compliance-risk-management"
+    ],
+    "useCases": [
+      {
+        "slug": "contract-review",
+        "fitScore": 82,
+        "bestFor": "Legal teams that want incoming contracts redlined against playbooks inside the same system that routes approvals.",
+        "limitations": "You adopt a whole contract management platform, sold by demo, so it is too much if you only need redlines.",
+        "implementationNote": "Pick one contract type, such as inbound NDAs, and set up its AI playbook before adding other agreements."
+      },
+      {
+        "slug": "document-extraction",
+        "fitScore": 74,
+        "bestFor": "Teams moving old signed contracts into Ironclad who need renewal dates, notice periods and values as fields.",
+        "limitations": "It extracts from contracts in the Ironclad repository, needs a paid entitlement, and is not for invoices or forms.",
+        "implementationNote": "Select a small batch of imported contracts, extract only renewal terms and notice periods, and check the excerpts."
+      }
+    ],
+    "removed": [
+      {
+        "slug": "compliance-evidence-collection",
+        "reason": "Ironclad manages contracts and tracks the obligations in them; its pages do not show it collecting audit or control evidence."
+      }
+    ]
+  },
+  {
+    "slug": "jasper",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.jasper.ai",
+      "https://www.jasper.ai/pricing",
+      "https://www.jasper.ai/solutions/seo-aeo-geo",
+      "https://www.jasper.ai/solutions/personalization"
+    ],
+    "useCases": [
+      {
+        "slug": "copywriting",
+        "fitScore": 86,
+        "bestFor": "Marketers producing ads, emails and articles who need every draft to follow a saved brand voice.",
+        "limitations": "The self-serve Pro plan limits brand voices, knowledge files and audiences; lifting those needs a custom contract.",
+        "implementationNote": "Use the free Pro trial to train one brand voice on your best copy, then rewrite a live campaign with it."
+      },
+      {
+        "slug": "seo-content",
+        "fitScore": 76,
+        "bestFor": "Content teams that want search articles drafted, scored and refreshed in the same place as their brand rules.",
+        "limitations": "Keyword data comes through a Semrush connection, and the more advanced search agents run on Business plan credits.",
+        "implementationNote": "Take one page that has slipped in search, refresh it in Jasper, and track its position for a month."
+      },
+      {
+        "slug": "sales-outreach",
+        "fitScore": 60,
+        "bestFor": "Marketing teams writing account-specific emails and follow-ups that a separate sales tool will send.",
+        "limitations": "It writes the messages but is not a sales engagement tool, so sequences and replies must be run elsewhere.",
+        "implementationNote": "Create an audience profile for one target segment and draft a short email sequence to paste into your sending tool."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "julius-ai",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://fritz.ai/julius-ai-review/",
+      "https://dupple.com/reviews/julius-ai",
+      "https://www.eesel.ai/blog/en/julius-ai.md",
+      "https://coefficient.io/julius-ai-pricing"
+    ],
+    "useCases": [
+      {
+        "slug": "data-analysis",
+        "fitScore": 84,
+        "bestFor": "Non-technical staff who want charts and answers from an uploaded CSV or Excel file without writing code.",
+        "limitations": "Reviewers report that ambiguous questions can trigger the wrong analysis, so results need checking.",
+        "implementationNote": "Upload an export with totals you already know and compare its answers before relying on new findings."
+      },
+      {
+        "slug": "spreadsheet-automation",
+        "fitScore": 72,
+        "bestFor": "People who repeat the same analysis on fresh exports and want to rerun it through a saved notebook.",
+        "limitations": "Work happens in Julius rather than in your workbook, so live formulas and cell edits stay a manual job.",
+        "implementationNote": "Turn one monthly spreadsheet report into a notebook and rerun it with last month's file to compare."
+      },
+      {
+        "slug": "document-extraction",
+        "fitScore": 54,
+        "bestFor": "Occasional cases where a table trapped in a PDF or image needs turning into data for analysis.",
+        "limitations": "Reviews list PDFs and table images as inputs for analysis, not a field-capture workflow with checks or routing.",
+        "implementationNote": "Try one clean PDF table and compare every extracted row with the original before using the figures."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "lavender",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://lavender.ai/",
+      "https://lavender.ai/coach",
+      "https://lavender.ai/ora",
+      "https://www.zoominfo.com/newsroom/press-releases/zoominfo-acquires-lavender",
+      "https://finviz.com/news/432308/zoominfo-acquires-lavender-so-its-gtm-ai-agents-know-what-earns-an-email-reply"
+    ],
+    "note": "ZoomInfo announced on 10 December 2026 that it has acquired Lavender. Lavender's site says the email coach retires on 31 December 2026, and ZoomInfo says Lavender will not be a separate product or SKU.",
+    "useCases": [],
+    "removed": [
+      {
+        "slug": "copywriting",
+        "reason": "It scored and coached one-to-one sales emails, not marketing copy, and the email coach retires on 31 December 2026."
+      },
+      {
+        "slug": "sales-outreach",
+        "reason": "The coach retires on 31 December 2026 and ZoomInfo says Lavender will not continue as a separate product, so new buyers should not adopt it."
+      },
+      {
+        "slug": "sales-email-personalization",
+        "reason": "This was its core job, but the coach retires on 31 December 2026 and the technology moves into ZoomInfo's GTM One and GTM.ai."
+      }
+    ]
+  },
+  {
+    "slug": "leonardo-ai",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://docs.leonardo.ai/docs/getting-started",
+      "https://docs.leonardo.ai/llms.txt",
+      "https://www.bandt.com.au/canvas-previously-benched-leonardo-rolls-out-new-products/",
+      "https://www.techradar.com/pro/canva-unveils-new-image-generator-powered-by-leonardo-ai"
+    ],
+    "note": "Owned by Canva and still operating under its own name. Its main site blocked automated access, so this was assessed from its documentation and press coverage.",
+    "useCases": [
+      {
+        "slug": "image-creation",
+        "fitScore": 83,
+        "bestFor": "Teams that want to compare many image models, including Leonardo’s own, without a subscription to each one.",
+        "limitations": "The long list of models takes time to learn, and API access is paid for separately from the web app plans.",
+        "implementationNote": "Run the same product prompt through three models, then keep the best one as your default for that image style."
+      },
+      {
+        "slug": "design-assets",
+        "fitScore": 72,
+        "bestFor": "Marketers who need generated visuals with the background removed or enlarged for large-format print.",
+        "limitations": "Its documentation covers making and refining images, not laying out finished designs with text and logos.",
+        "implementationNote": "Generate one campaign image, remove its background, upscale it, and finish the layout in your design tool."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "lindy",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.lindy.ai",
+      "https://docs.lindy.ai",
+      "https://docs.lindy.ai/teammate/meeting-library.md",
+      "https://docs.lindy.ai/teammate/routines.md",
+      "https://docs.lindy.ai/use-cases",
+      "https://www.lindy.ai/integrations/hubspot",
+      "https://www.lindy.ai/pricing"
+    ],
+    "note": "Lindy now markets itself as an AI employee that works through chat, Slack and scheduled routines.",
+    "useCases": [
+      {
+        "slug": "meeting-summaries",
+        "fitScore": 80,
+        "bestFor": "People who want call notes and action items turned straight into follow-up emails, tasks or a HubSpot update.",
+        "limitations": "Every active user is billed and work draws on credits, which is a lot to pay if meeting notes are all you need.",
+        "implementationNote": "Choose which calendar meetings Lindy joins, add summary instructions, and limit the email recap to yourself at first."
+      },
+      {
+        "slug": "workflow-automation",
+        "fitScore": 80,
+        "bestFor": "Owners handing over recurring admin, such as daily briefs or invoice reminders, by describing it in plain English.",
+        "limitations": "Routines follow a written prompt rather than fixed, visible steps, so exact rule-based processes are harder to check.",
+        "implementationNote": "Create one routine with a weekday schedule, such as a summary of unread email, and review its output for a week."
+      },
+      {
+        "slug": "crm-update-automation",
+        "fitScore": 77,
+        "bestFor": "Sales teams whose HubSpot deals fall behind because call notes never get copied into the record.",
+        "limitations": "You have to write the update rules yourself and review changes, as an agent can misread a deal stage from call notes.",
+        "implementationNote": "Connect HubSpot and ask Lindy to list the deal changes it would make from this week's calls before allowing any edits."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "lovable",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://docs.lovable.dev/introduction/welcome",
+      "https://docs.lovable.dev/features/create-images.md",
+      "https://docs.lovable.dev/integrations/github.md",
+      "https://docs.lovable.dev/introduction/credits-and-usage"
+    ],
+    "useCases": [
+      {
+        "slug": "app-prototyping",
+        "fitScore": 88,
+        "bestFor": "Founders turning a plain-English idea into a hosted web app with backend, login and editable code, without a developer.",
+        "limitations": "Building, chatting and running the app all draw on one credit balance, so repeated revisions make costs hard to predict.",
+        "implementationNote": "Write a one-page brief listing the users, screens and data to store, then paste it in as the first prompt of a new project."
+      },
+      {
+        "slug": "code-generation",
+        "fitScore": 76,
+        "bestFor": "Non-developers who need a new full-stack web app with database and login, and want the code synced to a repository.",
+        "limitations": "Git sync only creates a new repository, so an existing codebase must be uploaded as a ZIP and copied into a new project.",
+        "implementationNote": "Describe one small app in a new project, then connect GitHub so Lovable creates a synced repository before you build further."
+      },
+      {
+        "slug": "design-assets",
+        "fitScore": 66,
+        "bestFor": "Making a logo, social post or hero image in the same place you are already building the app or site it belongs to.",
+        "limitations": "Images can be too small for large print such as posters or packaging, and longer text inside an image may come out misspelled.",
+        "implementationNote": "Open Chats, attach your logo and a product photo, and ask for one social post with the exact headline in quotes."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "luma-dream-machine",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://lumalabs.ai/dream-machine",
+      "https://lumalabs.ai/pricing",
+      "https://lumalabs.ai/models/luma-dream-machine-evolved-into-luma-agents",
+      "https://lumalabs.ai/create/brand-character-kit"
+    ],
+    "note": "Dream Machine has been succeeded by Luma Agents: Luma says it remains available to existing users while new users start with Luma Agents, and the old product URL now redirects to the Luma app page.",
+    "useCases": [
+      {
+        "slug": "video-generation",
+        "fitScore": 83,
+        "bestFor": "Creative teams making short cinematic clips from text or images, with several video models in one account.",
+        "limitations": "Clips are priced in credits that climb steeply with resolution, so 1080p drafts use up an allowance quickly.",
+        "implementationNote": "Draft at 540p in Luma Agents, then regenerate only the chosen shot at 1080p."
+      },
+      {
+        "slug": "social-media-content",
+        "fitScore": 73,
+        "bestFor": "Producing captioned short video ads and variants in different formats from one creative brief.",
+        "limitations": "The pages reviewed describe making assets, not scheduling posts or keeping a content calendar.",
+        "implementationNote": "Give the agent one product brief and ask for three hooks in the format of your main channel."
+      },
+      {
+        "slug": "governed-brand-content",
+        "fitScore": 69,
+        "bestFor": "Keeping logos, colours, products and characters consistent across generated campaign images and video.",
+        "limitations": "The Brand Kit steers generation but its page describes no approval step, and SSO is limited to business plans.",
+        "implementationNote": "Upload your brand guidelines, correct the draft Brand Kit, then test it on a past campaign brief."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "make",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://help.make.com/scenarios",
+      "https://help.make.com/credits",
+      "https://help.make.com/how-features-use-credits",
+      "https://help.make.com/make-ai-agents",
+      "https://help.make.com/manage-ai-agents",
+      "https://apps.make.com/zendesk"
+    ],
+    "useCases": [
+      {
+        "slug": "workflow-automation",
+        "fitScore": 88,
+        "bestFor": "Operations people who want branching, multi-step scenarios laid out visually, with error handling and reusable subscenarios.",
+        "limitations": "Each module operation uses a credit, so scenarios that process many records need care, and data mapping takes time to learn.",
+        "implementationNote": "Start from a template, run the scenario once with a single record, and check the credits used before scheduling it."
+      },
+      {
+        "slug": "customer-support",
+        "fitScore": 60,
+        "bestFor": "Teams on Zendesk who want tickets created, updated or commented on automatically from events in their other apps.",
+        "limitations": "It only moves and drafts support work; customers and agents still need a separate help desk, and you design every step.",
+        "implementationNote": "Set up a scenario with the Zendesk Watch Tickets trigger and add an AI step that writes a draft as a ticket comment."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "microsoft-365-copilot",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.microsoft.com/en-us/copilot/pricing/business",
+      "https://support.microsoft.com/en-us/teams/copilot/catch-up-on-meetings-with-microsoft-365-copilot-in-teams",
+      "https://support.microsoft.com/en-us/excel/copilot/get-started-with-copilot-in-excel"
+    ],
+    "note": "Microsoft's current pages mostly call it Microsoft Copilot; the small business plan is still sold as Microsoft 365 Copilot Business.",
+    "useCases": [
+      {
+        "slug": "spreadsheet-automation",
+        "fitScore": 86,
+        "bestFor": "Excel users who want formulas, PivotTables, charts and repeat clean-up jobs built directly in the workbook.",
+        "limitations": "Edits are applied without approving each one, so someone must review the changes or undo them afterwards.",
+        "implementationNote": "Copy one monthly workbook, use plan mode to outline the clean-up, then save the steps as a custom skill."
+      },
+      {
+        "slug": "general-assistant",
+        "fitScore": 82,
+        "bestFor": "Businesses already on Microsoft 365 that want help inside Outlook, Word and Teams using their own work data.",
+        "limitations": "The standalone Copilot Business plan excludes the Office apps, and some advanced features are billed by usage.",
+        "implementationNote": "Start with a few licences and compare Copilot on the same weekly Outlook and Word tasks."
+      },
+      {
+        "slug": "meeting-summaries",
+        "fitScore": 79,
+        "bestFor": "Companies that run most of their meetings in Teams and want decisions and action items pulled out.",
+        "limitations": "It does not work in meetings hosted outside your organisation, and later questions need a transcript.",
+        "implementationNote": "Set Allow Copilot to During and after the meeting on one recurring Teams meeting and turn on transcription."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "midjourney",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://zapier.com/blog/how-to-use-midjourney/",
+      "https://similarlabs.com/blog/midjourney-review",
+      "https://releasebot.io/updates/midjourney"
+    ],
+    "note": "Midjourney’s own site and docs blocked automated access, so this was assessed from independent reviews and a third-party copy of its release notes.",
+    "useCases": [
+      {
+        "slug": "image-creation",
+        "fitScore": 85,
+        "bestFor": "Creative teams that want striking concept art, mood images or campaign ideas and can spend time refining prompts.",
+        "limitations": "There is no dependable free trial, and images are public unless you pay for a higher plan with private generation.",
+        "implementationNote": "Take the entry plan for a month, test ten real briefs in the web app, and keep confidential work out of it."
+      },
+      {
+        "slug": "design-assets",
+        "fitScore": 62,
+        "bestFor": "Designers who need background art or illustrations that will be finished in a separate layout tool.",
+        "limitations": "A 2026 review found text inside images unreliable, so logos, labels and headlines must be added elsewhere.",
+        "implementationNote": "Generate the artwork without any wording, then add your text and logo in a design editor before publishing."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "murf-ai",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://murf.ai",
+      "https://murf.ai/text-to-speech",
+      "https://murf.ai/ai-dubbing",
+      "https://murf.ai/pricing"
+    ],
+    "useCases": [
+      {
+        "slug": "voice-generation",
+        "fitScore": 85,
+        "bestFor": "Training and marketing teams adding voiceovers to slides and product videos through PowerPoint or Canva integrations.",
+        "limitations": "The free Studio plan allows no downloads or commercial use, and paid Studio plans cap voice generation hours per year.",
+        "implementationNote": "Put one training script into Murf Studio, set the tone and speed, and check how it says your product names."
+      },
+      {
+        "slug": "voice-dubbing",
+        "fitScore": 82,
+        "bestFor": "Small teams dubbing narrated videos or audio on pay-as-you-go credits, with no subscription for occasional jobs.",
+        "limitations": "Human-checked dubbing is reserved for Enterprise, so on other plans your own team has to catch translation errors.",
+        "implementationNote": "Use the free dubbing credits on a typical clip, correct the translated script, then compare the result with the original."
+      },
+      {
+        "slug": "video-localization",
+        "fitScore": 74,
+        "bestFor": "Translating existing training or product videos into new languages with a dubbed track and a translated transcript.",
+        "limitations": "Lip-sync is limited to the Enterprise plan or marked as coming soon, so on-camera speakers may look out of step.",
+        "implementationNote": "Upload one short video, dub it into a single language, and have a native speaker review the translation before export."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "n8n",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://n8n.io",
+      "https://n8n.io/pricing/",
+      "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.extractfromfile/",
+      "https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.information-extractor/",
+      "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.hubspot/",
+      "https://n8n.io/workflows/categories/document-extraction/"
+    ],
+    "useCases": [
+      {
+        "slug": "workflow-automation",
+        "fitScore": 87,
+        "bestFor": "Technically confident teams who want to self-host, or to pay per workflow run however many steps each one has.",
+        "limitations": "Credentials, expressions and webhooks assume some technical knowledge, and self-hosting means running your own server.",
+        "implementationNote": "Start a cloud trial, import a community template close to your process, and test it with sample data before activating."
+      },
+      {
+        "slug": "crm-update-automation",
+        "fitScore": 70,
+        "bestFor": "Creating or updating HubSpot contacts, companies and deals from forms, emails or other apps under your own rules.",
+        "limitations": "There is no ready-made CRM upkeep: you build the field matching, duplicate checks and error handling yourself.",
+        "implementationNote": "Build a form-to-HubSpot workflow using the Create/Update contact operation, then test it with an existing email address."
+      },
+      {
+        "slug": "document-extraction",
+        "fitScore": 68,
+        "bestFor": "Turning text-based PDFs, spreadsheets and CSV files into structured fields inside a larger automated workflow.",
+        "limitations": "You chain file, AI and output steps yourself, and scanned pages need an extra OCR service added to the workflow.",
+        "implementationNote": "Link Extract From File to the Information Extractor node, define the fields you need, and test it with five sample PDFs."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "notebooklm",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/",
+      "https://notebook.google/",
+      "https://support.google.com/gemininotebook/answer/16215270?hl=en",
+      "https://support.google.com/gemininotebook/answer/16206563?hl=en",
+      "https://support.google.com/gemininotebook/answer/16213268?hl=en"
+    ],
+    "note": "Renamed Gemini Notebook on 16 July 2026; it remains a standalone Google product.",
+    "useCases": [
+      {
+        "slug": "training-content",
+        "fitScore": 79,
+        "bestFor": "Turning existing manuals into quizzes, flashcards, slide decks and audio or video overviews for new staff.",
+        "limitations": "Outputs do not update when a source changes, so training material must be generated again.",
+        "implementationNote": "Load one onboarding manual, generate a quiz and a video overview, and have a manager check both."
+      },
+      {
+        "slug": "web-research",
+        "fitScore": 78,
+        "bestFor": "Building a chosen set of web sources on one topic, then questioning only those sources.",
+        "limitations": "Web imports take page text only, and paywalled pages are not supported.",
+        "implementationNote": "Run Fast Research on one question and deselect weak results before importing the rest."
+      },
+      {
+        "slug": "internal-knowledge-search",
+        "fitScore": 68,
+        "bestFor": "Answering questions from a defined set of policies or project files kept in Google Drive.",
+        "limitations": "Each notebook is separate and cannot search the others, so it does not cover a whole company's files.",
+        "implementationNote": "Create one notebook for HR policies from Drive and share it with a few colleagues as viewers."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "notion-ai",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.notion.com/product/ai",
+      "https://www.notion.com/pricing",
+      "https://www.notion.com/help/how-to-use-notion-notetaker"
+    ],
+    "useCases": [
+      {
+        "slug": "knowledge-management",
+        "fitScore": 88,
+        "bestFor": "Small companies that want wiki, project notes and AI answers held in one shared workspace.",
+        "limitations": "Search across connected apps such as Slack is a beta on the Business plan, and answers rely on tidy pages.",
+        "implementationNote": "Move your ten most asked-about policies into one teamspace and mark the current ones as verified."
+      },
+      {
+        "slug": "meeting-summaries",
+        "fitScore": 80,
+        "bestFor": "Teams that want bot-free meeting notes saved beside the projects and tasks they relate to.",
+        "limitations": "Browser and mobile capture only hears the microphone, so video calls really need the desktop app.",
+        "implementationNote": "Install the desktop app, type /meet on a project page and test it on one internal call."
+      },
+      {
+        "slug": "writing-assistant",
+        "fitScore": 76,
+        "bestFor": "Teams drafting specs, briefs and updates in Notion with context from their existing pages.",
+        "limitations": "Free and Plus plans only include a trial of the AI, so steady use means paying for Business.",
+        "implementationNote": "Ask the agent to draft one project update from an existing Notion page, then edit it in place."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "otter-ai",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://otter.ai/",
+      "https://otter.ai/pricing"
+    ],
+    "useCases": [
+      {
+        "slug": "meeting-summaries",
+        "fitScore": 84,
+        "bestFor": "Teams on Zoom, Teams or Google Meet that want action items assigned and past meetings searchable by chat.",
+        "limitations": "Free-plan conversations stop at 30 minutes, and some CRM features are kept for Enterprise customers.",
+        "implementationNote": "Connect one calendar, let Otter join a week of internal meetings, and check who receives the shared notes."
+      },
+      {
+        "slug": "audio-transcription",
+        "fitScore": 82,
+        "bestFor": "People who record interviews or meetings often and want live, searchable transcripts with speaker names.",
+        "limitations": "Free and Pro plans cap monthly minutes, session length and file imports, so long recordings can need Business.",
+        "implementationNote": "Add your names and jargon to the custom vocabulary, then upload one clear and one noisy recording to compare."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "paradox",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.paradox.ai/",
+      "https://www.paradox.ai/products/conversational-ats",
+      "https://www.paradox.ai/products/conversational-scheduling",
+      "https://www.paradox.ai/llms.txt",
+      "https://newsroom.workday.com/2025-10-01-Workday-Completes-Acquisition-of-Paradox"
+    ],
+    "note": "Acquired by Workday on 1 October 2025; it is still sold under the Paradox name through Workday or Paradox.",
+    "useCases": [
+      {
+        "slug": "recruiting-automation",
+        "fitScore": 82,
+        "bestFor": "Employers hiring many frontline staff who want screening, interview booking and reminders handled by chat or text.",
+        "limitations": "It is designed for high-volume employers, so a company filling a few roles a year will struggle to justify it.",
+        "implementationNote": "Start with one frequently hired role, write its screening questions, and connect the hiring manager’s calendar."
+      },
+      {
+        "slug": "recruiting-support",
+        "fitScore": 56,
+        "bestFor": "Hiring managers in shops or restaurants who need a text prompt to leave candidate feedback after an interview.",
+        "limitations": "It gathers notes that interviewers write themselves, and no AI interview summaries or scorecards are described.",
+        "implementationNote": "Switch on the post-interview feedback prompt for one role and agree the three questions managers must answer."
+      }
+    ],
+    "removed": [
+      {
+        "slug": "meeting-summaries",
+        "reason": "Paradox schedules interviews and chats with candidates; its pages describe no meeting recording, transcription or summary feature."
+      }
+    ]
+  },
+  {
+    "slug": "perplexity",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.perplexity.ai/help-center/en/articles/10352895-how-does-perplexity-work",
+      "https://www.perplexity.ai/help-center/en/articles/10738684-what-is-research-mode"
+    ],
+    "useCases": [
+      {
+        "slug": "web-research",
+        "fitScore": 90,
+        "bestFor": "Quick, cited answers to market or supplier questions, with longer reports when many sources are needed.",
+        "limitations": "Deep Research is a paid feature with a monthly limit, and further runs may use credits.",
+        "implementationNote": "Ask one live supplier question in Search, open each citation, then repeat it with Deep Research."
+      },
+      {
+        "slug": "general-assistant",
+        "fitScore": 75,
+        "bestFor": "People whose daily questions mostly need current facts with links they can check.",
+        "limitations": "It is centred on search, and building files or apps from a prompt is part of the paid Pro plan.",
+        "implementationNote": "Use it for a week of factual questions and note which tasks still send you to another assistant."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "pika",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://pika.art",
+      "https://pika.art/pricing",
+      "https://pika.art/apps/dynamic-captions",
+      "https://pika.art/apps/speech-studio",
+      "https://pika.art/apps/pika-speech",
+      "https://pika.art/apps/language-swap"
+    ],
+    "useCases": [
+      {
+        "slug": "video-generation",
+        "fitScore": 84,
+        "bestFor": "Creators who want to try many video models and quick effects in one low-cost workspace.",
+        "limitations": "The Free plan carries no commercial licence, and priority queueing is kept for the top Fancy plan.",
+        "implementationNote": "Run the same prompt through two models in Video Studio and note the credits each one uses."
+      },
+      {
+        "slug": "social-media-content",
+        "fitScore": 81,
+        "bestFor": "Making short clips, product ads and word-timed animated captions ready to post.",
+        "limitations": "It creates individual assets and the pages reviewed show no scheduling, calendar or post analytics.",
+        "implementationNote": "Upload one talking clip to Dynamic Captions and check the transcribed wording before posting."
+      },
+      {
+        "slug": "video-localization",
+        "fitScore": 66,
+        "bestFor": "Translating a single speaking clip with a matched voice and lip sync, using the Language Swap app.",
+        "limitations": "Its page lists no supported languages or transcript editing, and tells users to check pronunciation and meaning.",
+        "implementationNote": "Try Language Swap on one short clip and ask a native speaker to review it before publishing."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "power-bi-copilot",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-introduction",
+      "https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-create-narrative",
+      "https://learn.microsoft.com/en-us/power-bi/explore-reports/copilot-pane-summarize-content",
+      "https://www.microsoft.com/en-us/microsoft-fabric/features/power-bi/pricing"
+    ],
+    "note": "Microsoft is retiring the standalone and app-scoped Copilot in Power BI; Copilot within reports is not affected.",
+    "useCases": [
+      {
+        "slug": "bi-dashboard-analysis",
+        "fitScore": 82,
+        "bestFor": "Organisations with Power BI reports already in use that want staff to ask questions about the report they have open.",
+        "limitations": "A Pro or Premium Per User licence is not enough; Copilot needs paid Fabric capacity or Power BI Premium capacity.",
+        "implementationNote": "Confirm the workspace sits on F2 capacity or higher, then tidy names in one semantic model before testing."
+      },
+      {
+        "slug": "executive-reporting",
+        "fitScore": 76,
+        "bestFor": "Finance or operations leads who want a written summary placed on a report page and added to email subscriptions.",
+        "limitations": "The narrative visual reads what is on the report canvas, so unclear titles or missing visuals weaken the summary.",
+        "implementationNote": "Add a narrative visual to your monthly KPI page with a custom prompt setting the tone and the metrics to cover."
+      }
+    ],
+    "removed": [
+      {
+        "slug": "spreadsheet-automation",
+        "reason": "Copilot works on Power BI reports, semantic models and DAX measures; it does not clean or automate spreadsheets."
+      }
+    ]
+  },
+  {
+    "slug": "qodo",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.qodo.ai/",
+      "https://www.qodo.ai/pricing/",
+      "https://docs.qodo.ai/code-review/overview.md",
+      "https://docs.qodo.ai/code-review/comment-anatomy.md",
+      "https://docs.qodo.ai/qodo-ide-plugin-deprecation.md"
+    ],
+    "note": "The Qodo IDE plugin was retired on 30 October 2026; the current product is Qodo code review plus the Agentic Toolbox.",
+    "useCases": [
+      {
+        "slug": "code-review",
+        "fitScore": 89,
+        "bestFor": "Teams merging a lot of AI-written code that want every pull request checked against their own standards.",
+        "limitations": "There is no permanent free tier, and larger pull requests draw more from the monthly credit pool.",
+        "implementationNote": "Install the trial on one busy repository and compare its findings with your last few human reviews."
+      },
+      {
+        "slug": "ai-code-security-review",
+        "fitScore": 64,
+        "bestFor": "Teams that want possible vulnerabilities and data exposure flagged among other pull request findings.",
+        "limitations": "Security is one finding category in a general review, so keep a dedicated scanner for dependencies and secrets.",
+        "implementationNote": "Add your secure coding rules as Review Standards, then open a test pull request that breaks one of them."
+      }
+    ],
+    "removed": [
+      {
+        "slug": "code-generation",
+        "reason": "Qodo now reviews and governs code; its IDE plugin with completions was retired and the Toolbox supports other coding agents."
+      }
+    ]
+  },
+  {
+    "slug": "ramp-intelligence",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://ramp.com/intelligence",
+      "https://ramp.com/accounts-payable",
+      "https://ramp.com/pricing",
+      "https://ramp.com/reporting"
+    ],
+    "note": "Ramp describes Ramp Intelligence as an AI layer across all its products, not a separate product to buy.",
+    "useCases": [
+      {
+        "slug": "spend-policy-review",
+        "fitScore": 90,
+        "bestFor": "Companies on Ramp cards that want routine expenses approved and doubtful ones flagged against their own policy.",
+        "limitations": "It covers spend that goes through Ramp, cards need credit approval, and procurement is a paid add-on.",
+        "implementationNote": "Load your expense policy, then have the agent recommend decisions for a month before it approves anything."
+      },
+      {
+        "slug": "accounts-payable-automation",
+        "fitScore": 85,
+        "bestFor": "Small and growing companies that want invoice capture, line-item coding, approvals and payment beside their cards.",
+        "limitations": "The AI works only inside Ramp, so you must run bill payments through its platform to benefit.",
+        "implementationNote": "Upload ten recent bills, correct the suggested coding, and set one approval route before switching on payments."
+      },
+      {
+        "slug": "fp-a-reporting",
+        "fitScore": 60,
+        "bestFor": "Teams that want live budget versus actual tracking and quick answers about card, bill and procurement spend.",
+        "limitations": "It reports on spend rather than revenue or full forecasts, so board-ready finance commentary needs another tool.",
+        "implementationNote": "Enter budgets for two departments and schedule a monthly export to the spreadsheet that holds your forecast."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "relativity-air",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.relativity.com/",
+      "https://www.relativity.com/platform/",
+      "https://www.relativity.com/solutions/lawyers/",
+      "https://www.relativity.com/platform/contracts/",
+      "https://help.relativity.com/RelativityaiR/Content/Relativity/aiR_Review/aiR_Review.htm",
+      "https://help.relativity.com/RelativityaiR/Content/Relativity/Privilege/Privilege.htm",
+      "https://help.relativity.com/RelativityaiR/Content/Relativity/Case_Strategy/Case_Strategy.htm"
+    ],
+    "note": "RelativityOne has been renamed Relativity aiR, so the name now covers the whole platform; aiR for Review is now aiR Review and aiR for Privilege is now Privilege. The catalogue URL /relativityair/ returns a 404; use https://www.relativity.com/platform/.",
+    "useCases": [
+      {
+        "slug": "ediscovery-review",
+        "fitScore": 86,
+        "bestFor": "Litigation teams that need first-pass relevance, issue and privilege calls with a cited reason for each document.",
+        "limitations": "Sales-led with usage-based charges, and review prompts must be tested and validated before a full run.",
+        "implementationNote": "Run aiR Review on a sample your reviewers have already coded, then refine the prompt criteria where they differ."
+      },
+      {
+        "slug": "diligence-document-analysis",
+        "fitScore": 70,
+        "bestFor": "Firms already using Relativity that need to compare clauses and pull data points from many deal contracts.",
+        "limitations": "The platform is designed around litigation and investigations, and its models and fields need setting up for deals.",
+        "implementationNote": "Ask for a walkthrough of Relativity Contracts using a sample of agreements from a finished transaction."
+      }
+    ],
+    "removed": [
+      {
+        "slug": "legal-research",
+        "reason": "It searches and analyses the documents in your own matter; its pages do not describe researching case law or legislation."
+      }
+    ]
+  },
+  {
+    "slug": "replit",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://docs.replit.com/features/agent/overview",
+      "https://docs.replit.com/chat/routines",
+      "https://replit.com/pricing"
+    ],
+    "useCases": [
+      {
+        "slug": "code-generation",
+        "fitScore": 80,
+        "bestFor": "Non-developers or small teams who want a working web or mobile app built and hosted from a plain-language description.",
+        "limitations": "Usage beyond the free mode draws on paid credits, so long or complex builds can cost more than the base subscription.",
+        "implementationNote": "Ask for a plan first, approve the task list, then let it build one small app and use checkpoints to undo mistakes."
+      },
+      {
+        "slug": "workflow-automation",
+        "fitScore": 70,
+        "bestFor": "Recurring jobs such as a weekday inbox summary or a Slack feedback digest that run on a schedule and report back to a chat.",
+        "limitations": "Routines run hourly at most, are personal to one user, and Core plans allow only five active ones.",
+        "implementationNote": "Connect Gmail or Slack, then create one daily Routine with a per-run budget and check its first few results."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "retool-ai",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://retool.com/ai",
+      "https://retool.com/os",
+      "https://docs.retool.com/agents",
+      "https://docs.retool.com/workflows",
+      "https://docs.retool.com/agents/guides/triggers",
+      "https://retool.com/pricing"
+    ],
+    "note": "Retool AI is now a set of features within Retool; RetoolOS (public beta) is the recommended way to build agents, ahead of Retool Agents.",
+    "useCases": [
+      {
+        "slug": "internal-tool-generation",
+        "fitScore": 86,
+        "bestFor": "Generating admin panels and dashboards from a prompt on top of a live Postgres, Salesforce or Databricks connection.",
+        "limitations": "It assumes your data already sits in connected systems and someone understands the schema, so non-technical owners will struggle.",
+        "implementationNote": "Connect a read-only copy of your main database and prompt for a single customer lookup screen before adding write actions."
+      },
+      {
+        "slug": "workflow-automation",
+        "fitScore": 74,
+        "bestFor": "Teams with some SQL or API skills automating scheduled jobs, alerts and data syncs across their own databases.",
+        "limitations": "Workflows are assembled from query blocks against your data sources, which is harder for non-technical staff than app connectors.",
+        "implementationNote": "Connect one database, build a workflow that queries it on a schedule, and send the result as an alert."
+      },
+      {
+        "slug": "ai-customer-service-agents",
+        "fitScore": 60,
+        "bestFor": "Teams that want a custom support agent reading their own database and raising tickets inside tools they built themselves.",
+        "limitations": "You assemble the agent, its tools and its escalation rules yourself, and the recommended agent builder is still in beta.",
+        "implementationNote": "Build an agent with an email trigger, give it read-only access to order data, and have staff approve replies at first."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "runway",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://runway.com/",
+      "https://runway.com/pricing",
+      "https://runway.com/product/ai-image-generator",
+      "https://runway.com/product/agent",
+      "https://runway.com/solutions/use-cases/marketing-distribution"
+    ],
+    "note": "The site now runs at runway.com; runwayml.com redirects there.",
+    "useCases": [
+      {
+        "slug": "video-generation",
+        "fitScore": 89,
+        "bestFor": "Small creative teams that need generated shots plus text-based editing of existing footage.",
+        "limitations": "Credits run down quickly: the Standard plan's monthly allowance equals 52 seconds of Gen-4.5 video.",
+        "implementationNote": "Use the one-time free credits to test a real shot, then work out credits per finished second."
+      },
+      {
+        "slug": "design-assets",
+        "fitScore": 73,
+        "bestFor": "Creating campaign images and product shots that will sit alongside generated video.",
+        "limitations": "Output is generated imagery, not layered layouts or templates, and Brand Kits begin on the Pro plan.",
+        "implementationNote": "Upload a product photo as a reference and generate variations, then edit the backdrop only."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "salesforce-agentforce",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.salesforce.com/agentforce/",
+      "https://www.salesforce.com/agentforce/pricing/",
+      "https://www.salesforce.com/agentforce/use-cases/",
+      "https://www.salesforce.com/sales/ai-sales-agent/",
+      "https://www.salesforce.com/service/ai/",
+      "https://www.salesforce.com/service/fin/",
+      "https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/"
+    ],
+    "note": "Salesforce completed its acquisition of Fin (formerly Intercom) on 10 September 2026 and now sells Fin as a customer service agent alongside Agentforce.",
+    "useCases": [
+      {
+        "slug": "sales-and-service-agents",
+        "fitScore": 84,
+        "bestFor": "Companies running both sales and support in Salesforce that want agents sharing the same customer records.",
+        "limitations": "Value depends on existing Salesforce data and set-up work, which is heavy for a team without an administrator.",
+        "implementationNote": "Use the free Salesforce Foundations allowance to build one inbound lead agent in Agentforce Builder."
+      },
+      {
+        "slug": "ai-customer-service-agents",
+        "fitScore": 79,
+        "bestFor": "Salesforce service teams wanting an agent that handles orders and bookings, then passes cases to staff with context.",
+        "limitations": "Several pricing models, including credits, conversations and resolutions, make the monthly bill hard for a small team to predict.",
+        "implementationNote": "Pick one frequent request, such as order status, and model its credit use before building the agent."
+      },
+      {
+        "slug": "crm-update-automation",
+        "fitScore": 76,
+        "bestFor": "Sales teams already on Salesforce who want deal stages and next steps filled in from calls and emails.",
+        "limitations": "It updates Salesforce opportunities, so it offers little to a team whose records live in another CRM.",
+        "implementationNote": "Start in suggestive mode so reps approve each proposed opportunity update before switching to autonomous."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "sana",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://sanalabs.com/",
+      "https://sanalabs.com/products/sana-learn/",
+      "https://sanalabs.com/products/sana-learn/pricing",
+      "https://sanalabs.com/products/sana/",
+      "https://sanalabs.com/products/sana/integrations",
+      "https://support.sana.ai/en/articles/148543-integrations-101"
+    ],
+    "note": "Now part of Workday. Sana Learn is still sold separately to companies that do not use Workday, and the main site moved from sana.ai to sanalabs.com.",
+    "useCases": [
+      {
+        "slug": "learning-and-enablement",
+        "fitScore": 82,
+        "bestFor": "Mid-sized and larger companies that want courses, live sessions, an AI tutor and compliance reminders together.",
+        "limitations": "Listed prices assume a three-year contract and exclude a one-off setup fee, which is a lot for a small team.",
+        "implementationNote": "Automate enrolment for one compulsory course and check completion rates before moving your whole catalogue."
+      },
+      {
+        "slug": "training-content",
+        "fitScore": 78,
+        "bestFor": "Training teams that want to turn existing PDFs, documents or SCORM files into interactive courses in many languages.",
+        "limitations": "Course authoring comes as part of a full learning platform, so it is costly if you only need a few lessons.",
+        "implementationNote": "Convert one existing onboarding PDF into a course and have a new starter test it before moving other material."
+      },
+      {
+        "slug": "enterprise-knowledge-search",
+        "fitScore": 74,
+        "bestFor": "Companies that want staff to ask questions across Google Drive, SharePoint and other apps through AI agents.",
+        "limitations": "Shared integrations do not copy source permissions, so a careless setup can show files to the wrong people.",
+        "implementationNote": "Use private or centralised integrations first, since both respect each user’s existing file permissions."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "sierra",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://sierra.ai/",
+      "https://sierra.ai/product",
+      "https://sierra.ai/product/horizon"
+    ],
+    "useCases": [
+      {
+        "slug": "ai-customer-service-agents",
+        "fitScore": 80,
+        "bestFor": "High-volume service operations that need tested, monitored agents able to complete tasks in order and CRM systems.",
+        "limitations": "Outcome-based pricing is not published, so a small team cannot estimate the bill without talking to sales.",
+        "implementationNote": "Feed Ghostwriter your written support procedures and review the guardrails it drafts before any live traffic."
+      },
+      {
+        "slug": "sales-and-service-agents",
+        "fitScore": 74,
+        "bestFor": "Companies that want service agents to follow up over days, book appointments and prompt customers to take next steps.",
+        "limitations": "Works on customer conversations, not on account planning or pipeline support for an in-house sales team.",
+        "implementationNote": "Choose one multi-step outcome, such as booking a referred appointment, and define its trigger and end state."
+      },
+      {
+        "slug": "customer-support",
+        "fitScore": 72,
+        "bestFor": "Large consumer brands wanting one agent to handle claims, returns and account requests over voice, chat and email.",
+        "limitations": "Sold through a demo with deployments measured in weeks, which is heavy for a team that only needs a shared inbox.",
+        "implementationNote": "List your most frequent support requests and the systems each one touches before booking the demo."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "snyk",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://snyk.io",
+      "https://snyk.io/product/snyk-code/",
+      "https://snyk.io/plans/",
+      "https://docs.snyk.io/scan-with-snyk/snyk-code",
+      "https://docs.snyk.io/scan-with-snyk/pull-requests/pull-request-checks",
+      "https://docs.snyk.io/scan-with-snyk/snyk-open-source",
+      "https://docs.snyk.io/manage-risk/reporting",
+      "https://docs.snyk.io/scan-fix-and-prevent/prevent/analytics/reports-tab/compliance-reports"
+    ],
+    "useCases": [
+      {
+        "slug": "ai-code-security-review",
+        "fitScore": 91,
+        "bestFor": "Development teams that want their own code and open source dependencies scanned in the editor and pull requests.",
+        "limitations": "Free and Team plans cap monthly code tests, and the newer Evo agent security features need an Enterprise subscription.",
+        "implementationNote": "Import your main repository on the Free plan and fix the critical dependency findings first."
+      },
+      {
+        "slug": "code-review",
+        "fitScore": 66,
+        "bestFor": "Adding an automatic security check and summary comment to each pull request beside human review.",
+        "limitations": "It looks for security and licence issues, not design, readability or general logic, so it cannot replace a reviewer.",
+        "implementationNote": "Turn on pull request checks for one repository and fail only on newly introduced high severity issues."
+      },
+      {
+        "slug": "compliance-automation",
+        "fitScore": 54,
+        "bestFor": "Showing auditors how application vulnerabilities map to OWASP Top 10 or PCI DSS requirements.",
+        "limitations": "Reports need an Enterprise plan and cover application security only, not policies, staff or wider controls.",
+        "implementationNote": "Confirm with your auditor which vulnerability reports they accept before paying for Enterprise reporting."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "sourcegraph-cody",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://sourcegraph.com/docs/cody",
+      "https://sourcegraph.com/docs/cody/faq",
+      "https://sourcegraph.com/docs/cody/clients/enable-cody-enterprise",
+      "https://sourcegraph.com/docs/cody/capabilities/prompts",
+      "https://sourcegraph.com/docs/cody/capabilities/agentic-context-fetching"
+    ],
+    "note": "Cody Free, Pro and Enterprise Starter plans ended on 23 July 2025; Cody is now offered only with Sourcegraph Enterprise.",
+    "useCases": [
+      {
+        "slug": "code-generation",
+        "fitScore": 68,
+        "bestFor": "Companies already on Sourcegraph Enterprise whose developers need completions informed by many repositories.",
+        "limitations": "Individuals and small teams cannot buy it, since the Free, Pro and Enterprise Starter plans were withdrawn.",
+        "implementationNote": "Ask your Sourcegraph administrator to enable Cody, then install the VS Code or JetBrains extension."
+      },
+      {
+        "slug": "code-review",
+        "fitScore": 52,
+        "bestFor": "Sourcegraph Enterprise users who want to spot code smells or draft unit tests before asking for a review.",
+        "limitations": "The Cody docs list chat, edits and prompts but no automatic pull request review, so reviewers work as before.",
+        "implementationNote": "Run the built-in find-code-smells and generate-unit-tests prompts on a changed file before you push."
+      }
+    ],
+    "removed": [
+      {
+        "slug": "software-engineering-agents",
+        "reason": "Cody is an in-editor assistant; its agentic feature gathers context for chat answers rather than completing delegated tasks."
+      }
+    ]
+  },
+  {
+    "slug": "suno",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://suno.com",
+      "https://suno.com/pricing",
+      "https://help.suno.com/en/articles/2416769",
+      "https://help.suno.com/en/articles/14661121",
+      "https://help.suno.com/en/articles/14662785"
+    ],
+    "useCases": [
+      {
+        "slug": "music-generation",
+        "fitScore": 90,
+        "bestFor": "Owners needing original jingles or background tracks, with or without vocals, from a short text description.",
+        "limitations": "Songs made on the free plan cannot be used commercially, and even paid plans limit how many songs you download monthly.",
+        "implementationNote": "Subscribe before making anything you plan to publish, then prompt with genre, mood and tempo and split out the stems."
+      },
+      {
+        "slug": "social-media-content",
+        "fitScore": 55,
+        "bestFor": "Making a custom song and a matching short video clip or cover image for a music-led social post.",
+        "limitations": "It has no documented post calendar or caption writing, and images and video use separate Visual credits from songs.",
+        "implementationNote": "Create a short track on a paid plan, then choose Create Visual from the song menu to make a clip for your next post."
+      }
+    ],
+    "removed": [
+      {
+        "slug": "governed-brand-content",
+        "reason": "Suno generates songs and music visuals. The pages opened show no brand rules, approval steps or campaign copy controls."
+      }
+    ]
+  },
+  {
+    "slug": "surfer",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://surfer.ai/",
+      "https://surfer.ai/pricing/",
+      "https://surfer.ai/content-editor/"
+    ],
+    "note": "The website has moved from surferseo.com to surfer.ai, and the product is now described as an AI visibility platform alongside its SEO content tools.",
+    "useCases": [
+      {
+        "slug": "seo-content",
+        "fitScore": 90,
+        "bestFor": "Small content teams that plan topics, write to a live content score and refresh pages that lose ranking.",
+        "limitations": "Chasing the content score can lead to formulaic pages, and document allowances vary by plan.",
+        "implementationNote": "Run Content Audit on your site and improve one quick-win page before commissioning any new articles."
+      },
+      {
+        "slug": "writing-assistant",
+        "fitScore": 62,
+        "bestFor": "Writers of web articles who want rephrasing help and a live score while they edit for search.",
+        "limitations": "Its guidance is about ranking and citations, so it offers little for emails, reports or other daily writing.",
+        "implementationNote": "Paste one existing article into Content Editor and use Surfy to rework the weakest section in your own voice."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "synthesia",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.synthesia.io",
+      "https://www.synthesia.io/pricing",
+      "https://www.synthesia.io/tools/ai-presentation-maker",
+      "https://www.synthesia.io/customer-service",
+      "https://www.synthesia.io/features/avatars/interactive-avatars"
+    ],
+    "useCases": [
+      {
+        "slug": "video-generation",
+        "fitScore": 87,
+        "bestFor": "Training, onboarding and product explainers where a presenter reads a script that changes often.",
+        "limitations": "The avatar presenter format suits instruction better than cinematic or fast-paced social footage.",
+        "implementationNote": "Turn one existing training document into a short video and have a colleague check the pronunciation."
+      },
+      {
+        "slug": "presentation-creation",
+        "fitScore": 66,
+        "bestFor": "Turning an existing PowerPoint or document into a narrated video presentation with an avatar.",
+        "limitations": "The result is a video to watch or embed, so it suits live presenting and editable slide decks poorly.",
+        "implementationNote": "Import a short PowerPoint file and rewrite the speaker notes as a script before generating."
+      },
+      {
+        "slug": "customer-support",
+        "fitScore": 61,
+        "bestFor": "Adding a talking website agent that answers from your documents, or producing customer how-to videos.",
+        "limitations": "It is not a help desk: there is no shared inbox or ticket queue described, and live avatars use credits per minute.",
+        "implementationNote": "Load a small set of help articles into one interactive avatar and test the handover to a person."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "tabnine",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.tricentis.com/news/tricentis-acquires-tabnine",
+      "https://docs.tabnine.com/main",
+      "https://docs.tabnine.com/main/getting-started/code-completion.md",
+      "https://docs.tabnine.com/main/welcome/readme/tabnine-subscription-plans/enterprise-saas.md",
+      "https://docs.tabnine.com/main/getting-started/tabnine-cli/examples/code-review.md",
+      "https://marketplace.visualstudio.com/items?itemName=TabNine.tabnine-vscode",
+      "https://www.calcalistech.com/ctechnews/article/1o1nf7vd3"
+    ],
+    "note": "Acquired by Tricentis on 30 July 2026; tabnine.com now redirects to tricentis.com, the public VS Code plugin is marked legacy and closed to new users, and only enterprise plans are documented.",
+    "useCases": [
+      {
+        "slug": "code-generation",
+        "fitScore": 52,
+        "bestFor": "Existing enterprise customers who need code completion and an agent running on their own servers or private cloud.",
+        "limitations": "The public VS Code plugin no longer accepts new users, and the new owner is folding the technology into testing tools.",
+        "implementationNote": "Ask Tricentis in writing how long the standalone coding assistant will be supported before signing or renewing."
+      },
+      {
+        "slug": "code-review",
+        "fitScore": 50,
+        "bestFor": "Existing enterprise users who want to prompt an agent to check chosen files against their own coding guidelines.",
+        "limitations": "The documented review workflow uses the Tabnine CLI, which gets only critical updates until 31 December 2026.",
+        "implementationNote": "Test the replacement OpenCode plugin on one recent change before relying on it for any review step."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "thoughtspot-spotter",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.thoughtspot.com/product/conversational-analytics",
+      "https://www.thoughtspot.com/pricing"
+    ],
+    "useCases": [
+      {
+        "slug": "bi-dashboard-analysis",
+        "fitScore": 82,
+        "bestFor": "Business users who want to question a live dashboard and drill into why a figure moved without asking an analyst.",
+        "limitations": "The conversational agent is missing from the Essentials plan, so smaller teams must step up to Pro to use it.",
+        "implementationNote": "Build one Liveboard on live warehouse data and ask Spotter the five questions people raise about it most."
+      },
+      {
+        "slug": "data-analysis",
+        "fitScore": 78,
+        "bestFor": "Teams with a cloud data warehouse that want plain-language answers whose metrics and filters can be checked.",
+        "limitations": "It queries governed warehouse data, so a business working from loose spreadsheets must build that layer first.",
+        "implementationNote": "Model one subject area, such as sales, with agreed metric definitions before inviting business users."
+      },
+      {
+        "slug": "executive-reporting",
+        "fitScore": 72,
+        "bestFor": "Leaders who want the same KPI question rerun on fresh data and delivered by email or Slack on a schedule.",
+        "limitations": "Output is scheduled answers and dashboards, so a written board narrative still needs editing elsewhere.",
+        "implementationNote": "Schedule one weekly revenue answer to the leadership channel and check its figures against your current report."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "tl-dv",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://tldv.io/",
+      "https://tldv.io/teams/sales/sales-managers/",
+      "https://tldv.io/teams/product/",
+      "https://tldv.io/amplifying-the-voice-of-the-customer/",
+      "https://tldv.io/ai-agents-for-sales/"
+    ],
+    "useCases": [
+      {
+        "slug": "meeting-summaries",
+        "fitScore": 86,
+        "bestFor": "Multilingual teams that want call notes in their own template, with EU data storage and a bot-free option.",
+        "limitations": "Many of its extra features, such as scorecards and coaching, are aimed at sales teams and may go unused.",
+        "implementationNote": "Choose a template for your most common meeting type and set a recording rule that covers only those calls."
+      },
+      {
+        "slug": "customer-feedback-analysis",
+        "fitScore": 70,
+        "bestFor": "Product teams looking for repeated requests and objections across recorded customer calls, with quotes attached.",
+        "limitations": "It analyses recorded conversations, so feedback held in reviews, surveys or support tickets needs another tool.",
+        "implementationNote": "Put recent customer calls in one folder and ask which feature requests recur, then check the linked moments."
+      },
+      {
+        "slug": "sales-outreach",
+        "fitScore": 60,
+        "bestFor": "Reps who want a follow-up email drafted from what was said on the call, plus deal fields filled in.",
+        "limitations": "It helps only after a conversation has taken place; it does not find prospects or run cold email sequences.",
+        "implementationNote": "Connect HubSpot, Salesforce or Pipedrive and review the drafted follow-up after your next few sales calls."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "tome",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://tome.app/",
+      "https://www.chatslide.ai/articles/tome-ai-shut-down-what-happened"
+    ],
+    "note": "Presentation product closed on 30 April 2025; tome.app now returns a 404 and the team reportedly moved on to Lightfield, a CRM.",
+    "useCases": [],
+    "removed": [
+      {
+        "slug": "presentation-creation",
+        "reason": "The presentation product was shut down on 30 April 2025 and tome.app returns a 404."
+      },
+      {
+        "slug": "design-assets",
+        "reason": "The product no longer exists, and the successor company makes a sales CRM rather than visuals."
+      }
+    ]
+  },
+  {
+    "slug": "typeface",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.typeface.ai",
+      "https://www.typeface.ai/product/brand-agent",
+      "https://www.typeface.ai/product/arc-agents",
+      "https://www.typeface.ai/solutions/marketing"
+    ],
+    "useCases": [
+      {
+        "slug": "governed-brand-content",
+        "fitScore": 81,
+        "bestFor": "Companies with several brands that want banned terms blocked and style rules applied as content is written.",
+        "limitations": "Setup means turning brand books into checked rules, and buying is sales-led, which is heavy for one small brand.",
+        "implementationNote": "Gather your brand book, style guide and writing samples, and settle any conflicting rules before importing them."
+      },
+      {
+        "slug": "copywriting",
+        "fitScore": 70,
+        "bestFor": "Large marketing teams that need ad, email and web copy adapted for many audiences and regions at once.",
+        "limitations": "It is an enterprise platform sold by demo with no public self-serve plan, so it suits few small teams.",
+        "implementationNote": "Bring one real campaign brief to the demo and ask to see the copy produced for two different audiences."
+      },
+      {
+        "slug": "social-media-content",
+        "fitScore": 66,
+        "bestFor": "Brands that need designed social posts and ads in many versions that all follow the same visual rules.",
+        "limitations": "It focuses on creating assets and campaigns, so it is a poor swap for a simple posting calendar and inbox.",
+        "implementationNote": "Supply an approved social layout and ask for versions by channel and audience during the demo."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "v0",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://v0.app",
+      "https://v0.app/docs",
+      "https://v0.app/docs/github",
+      "https://v0.app/docs/design-mode",
+      "https://v0.app/docs/design-systems-2",
+      "https://v0.app/pricing"
+    ],
+    "note": "v0 by Vercel now lives at v0.app rather than v0.dev.",
+    "useCases": [
+      {
+        "slug": "app-prototyping",
+        "fitScore": 86,
+        "bestFor": "Product managers and designers turning a Figma file or screenshot into a live, clickable prototype to show stakeholders.",
+        "limitations": "The free plan has a daily message limit, and paid use is metered by tokens, so long revision sessions use up credits.",
+        "implementationNote": "Upload a screenshot or Figma frame, ask v0 to rebuild it as a working page, then adjust spacing and colour in Design mode."
+      },
+      {
+        "slug": "code-generation",
+        "fitScore": 82,
+        "bestFor": "Teams on React or Next.js who want generated interface code pushed to a working branch and reviewed as a pull request.",
+        "limitations": "One-click publishing targets Vercel and the defaults are Tailwind and shadcn/ui, so other stacks get less out of it.",
+        "implementationNote": "Import a GitHub repository, ask for one small component, and review the pull request v0 opens against your base branch."
+      },
+      {
+        "slug": "design-assets",
+        "fitScore": 60,
+        "bestFor": "Designing web page layouts and interface components that follow your own design system and end up as working code.",
+        "limitations": "The output is web interface code; it is not a layout tool for print pieces, brand packs or batches of social graphics.",
+        "implementationNote": "Create a design system from your component package or tokens, then ask for a landing page that uses it."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "vanta",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.vanta.com",
+      "https://www.vanta.com/pricing",
+      "https://www.vanta.com/products/audit",
+      "https://www.vanta.com/products/automated-compliance",
+      "https://www.vanta.com/resources/vanta-and-aws-vulnerability-management",
+      "https://www.vanta.com/resources/whats-new-in-vanta-snyk-azure-devops-redesigned-people-page-and-more"
+    ],
+    "useCases": [
+      {
+        "slug": "compliance-automation",
+        "fitScore": 89,
+        "bestFor": "Small software firms that need SOC 2 or a similar framework monitored all year, not just before the audit.",
+        "limitations": "Pricing is by quote after a demo, and the entry Essentials plan covers only one compliance framework.",
+        "implementationNote": "Decide which single framework your customers ask for, then request a quote on that scope alone."
+      },
+      {
+        "slug": "compliance-evidence-collection",
+        "fitScore": 87,
+        "bestFor": "Start-ups preparing for a SOC 2 or ISO 27001 audit whose evidence sits across cloud, HR and code tools.",
+        "limitations": "Automatic collection only covers connected systems, so evidence from other tools still has to be added by hand.",
+        "implementationNote": "Connect your cloud provider and identity provider first, then list the evidence requests still unfilled."
+      }
+    ],
+    "removed": [
+      {
+        "slug": "ai-code-security-review",
+        "reason": "It does not scan code itself; it takes in findings from scanners such as Amazon Inspector and tracks owners, deadlines and fixes for compliance."
+      }
+    ]
+  },
+  {
+    "slug": "vic-ai",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.vic.ai/",
+      "https://www.vic.ai/llms.txt",
+      "https://www.vic.ai/frequently-asked-questions",
+      "https://www.vic.ai/accounts-payable/invoice-processing",
+      "https://www.vic.ai/accounts-payable/po-matching",
+      "https://www.vic.ai/expense-management-corporate-card"
+    ],
+    "useCases": [
+      {
+        "slug": "accounts-payable-automation",
+        "fitScore": 80,
+        "bestFor": "Mid-sized finance teams with heavy invoice volume that want coding, purchase order matching, approvals and payment together.",
+        "limitations": "It is aimed at mid-market and enterprise finance teams and sold through a demo, so it is heavy for a small business.",
+        "implementationNote": "Set a high confidence threshold at first so that only clear-cut invoices post without someone reviewing them."
+      },
+      {
+        "slug": "document-extraction",
+        "fitScore": 70,
+        "bestFor": "Finance teams that need header and line-item data read from supplier invoices without building a template per vendor.",
+        "limitations": "Extraction is built around invoices and receipts, so it will not suit contracts, forms or other general documents.",
+        "implementationNote": "Run a batch of last month’s invoices through a trial and compare the extracted fields with what was posted."
+      },
+      {
+        "slug": "spend-policy-review",
+        "fitScore": 66,
+        "bestFor": "US companies already using Vic.ai for invoices that want card charges checked against a written policy.",
+        "limitations": "Policy checks apply to spend on its own VicCard, which is pre-funded and available only to US companies today.",
+        "implementationNote": "Write your card policy in plain words, then issue one vendor-locked virtual card to test how charges are checked."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "windsurf",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://devin.ai/desktop",
+      "https://devin.ai/pricing"
+    ],
+    "note": "Windsurf is now Devin Desktop from Cognition; windsurf.com redirects to devin.ai/desktop and pricing is shared with Devin.",
+    "useCases": [
+      {
+        "slug": "code-generation",
+        "fitScore": 86,
+        "bestFor": "Developers who want an editor with tab completion and a choice of models alongside local coding agents.",
+        "limitations": "The free plan has a light agent quota and limited models, so regular agent use means a paid plan.",
+        "implementationNote": "Install Devin Desktop, open an existing project and try tab completion before giving an agent a small change."
+      },
+      {
+        "slug": "software-engineering-agents",
+        "fitScore": 85,
+        "bestFor": "Engineers running several local and cloud agents at once who need one place to track their pull requests.",
+        "limitations": "Cloud agents are not part of the free plan, and supervising parallel sessions adds review work of its own.",
+        "implementationNote": "Start one local session on a flaky test, then hand it to the cloud to see how context carries over."
+      },
+      {
+        "slug": "code-review",
+        "fitScore": 72,
+        "bestFor": "Developers who want to check a diff for bugs in the same editor where the code was written.",
+        "limitations": "Review comes from the built-in Devin Review feature, so teams wanting only pull request checks gain little here.",
+        "implementationNote": "Run the built-in review on your next branch before opening the pull request and note any false alarms."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "writer",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://writer.com",
+      "https://writer.com/plans/",
+      "https://writer.com/product/enterprise-brain/",
+      "https://writer.com/product/playbooks/",
+      "https://writer.com/product/connectors/",
+      "https://dev.writer.com/home/knowledge-graph"
+    ],
+    "useCases": [
+      {
+        "slug": "governed-brand-content",
+        "fitScore": 85,
+        "bestFor": "Regulated or larger marketing teams that need voice, terminology and compliance rules applied to every draft.",
+        "limitations": "Departmental brand profiles and detailed controls need Enterprise; Starter gives only one team profile.",
+        "implementationNote": "Set up a single team voice profile on Starter and run past approved and rejected copy through it."
+      },
+      {
+        "slug": "workflow-automation",
+        "fitScore": 76,
+        "bestFor": "Marketing and revenue teams that want multi-step content and research work saved as shared playbooks.",
+        "limitations": "The Starter plan allows only five users and five playbooks, and wider orchestration is kept for Enterprise.",
+        "implementationNote": "Use the free Starter trial to describe one weekly task as a playbook and have a colleague run it unaided."
+      },
+      {
+        "slug": "enterprise-knowledge-search",
+        "fitScore": 66,
+        "bestFor": "Organisations that want agents to answer from company files assigned to particular teams in a Knowledge Graph.",
+        "limitations": "Search is a supporting feature here, and full Knowledge Graph access and data sources need the Enterprise plan.",
+        "implementationNote": "Load one team's approved documents into a Knowledge Graph and test it with questions that have known answers."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "writesonic",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://writesonic.com",
+      "https://writesonic.com/pricing",
+      "https://writesonic.com/ai-article-writer",
+      "https://writesonic.com/ai-content-agent"
+    ],
+    "note": "Writesonic now sells itself as an AI search visibility platform; article and content writing remain as agents within it.",
+    "useCases": [
+      {
+        "slug": "seo-content",
+        "fitScore": 84,
+        "bestFor": "Teams wanting researched articles written for Google and for citation in AI answers, with gaps ranked by impact.",
+        "limitations": "The pricing page reviewed does not state an article allowance, so confirm the writing limits before you buy.",
+        "implementationNote": "Pick one gap from the Action Center and run it through the Article Writer with your own source documents."
+      },
+      {
+        "slug": "copywriting",
+        "fitScore": 72,
+        "bestFor": "Drafting ads, product pages, newsletters and LinkedIn posts from one stored brand voice.",
+        "limitations": "Plans are now built around tracked AI search prompts, so it is a costly choice if you only need copy.",
+        "implementationNote": "Use the 7-day trial to draft one ad and one product page, and compare them with your current copy."
+      },
+      {
+        "slug": "writing-assistant",
+        "fitScore": 60,
+        "bestFor": "Marketing teams already using it for search visibility who also need emails or posts drafted in brand voice.",
+        "limitations": "It drafts whole pieces from a brief and is not described as an inline editor for everyday writing in other apps.",
+        "implementationNote": "Load your brand voice and banned phrases, then draft one sales email in the Content Agent."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "zapier",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://zapier.com",
+      "https://zapier.com/pricing",
+      "https://zapier.com/agents",
+      "https://zapier.com/solutions/customer-support-management",
+      "https://zapier.com/solutions/lead-management",
+      "https://zapier.com/solutions/sales-pipeline-management"
+    ],
+    "note": "Zapier Forms, a side product, is due to shut down on 15 March 2027; the core automation product is unaffected.",
+    "useCases": [
+      {
+        "slug": "workflow-automation",
+        "fitScore": 92,
+        "bestFor": "Non-technical teams connecting everyday apps such as Gmail, Slack and HubSpot without writing code.",
+        "limitations": "Plans are priced by task volume and the free plan is limited to two-step Zaps, so busy multi-step workflows get expensive.",
+        "implementationNote": "Automate one handoff first, such as a new form entry creating a CRM contact and posting a Slack message."
+      },
+      {
+        "slug": "sales-outreach",
+        "fitScore": 64,
+        "bestFor": "Passing new leads to the right rep at once and triggering a follow-up email or task from your existing sales apps.",
+        "limitations": "It is not a sending platform: prospect lists, email sequences and deliverability all have to come from other tools.",
+        "implementationNote": "Build a Zap that takes new lead form entries, creates the CRM record and drafts a first reply in Gmail for a rep to check."
+      },
+      {
+        "slug": "customer-support",
+        "fitScore": 62,
+        "bestFor": "Connecting an existing help desk to other apps so tickets are routed, summarised or given a drafted first reply.",
+        "limitations": "It has no shared support inbox of its own, so you still need a help desk such as Freshdesk, Zendesk or Help Scout.",
+        "implementationNote": "Create a Zap that sends each new ticket to an AI step for a draft reply and saves it as an internal note."
+      }
+    ],
+    "removed": []
+  },
+  {
+    "slug": "zendesk-ai",
+    "checkedAt": "2026-12-19",
+    "sources": [
+      "https://www.zendesk.com/service/ai/",
+      "https://www.zendesk.com/pricing/",
+      "https://www.zendesk.com/service/quality-assurance/",
+      "https://support.zendesk.com/hc/en-us/articles/4964463770650-About-intelligent-triage",
+      "https://support.zendesk.com/hc/en-us/articles/7934127855002-Overview-of-the-Intelligent-triage-dashboard"
+    ],
+    "note": "Zendesk AI is not a separate purchase: AI agents come with Zendesk Suite plans, and further tools are in the Copilot add-on.",
+    "useCases": [
+      {
+        "slug": "help-desk-automation",
+        "fitScore": 87,
+        "bestFor": "Busy ticket queues that need sorting by topic, language and sentiment and sending to the right team automatically.",
+        "limitations": "Using the AI ticket classifications in routing workflows requires the Copilot add-on on a Professional plan or above.",
+        "implementationNote": "Turn on intelligent triage, check its topic labels against a week of tickets, then add one routing rule for a clear topic."
+      },
+      {
+        "slug": "customer-support",
+        "fitScore": 85,
+        "bestFor": "Growing support teams handling email, chat and phone in one place, with AI agents answering common questions.",
+        "limitations": "Suite plans are charged per agent and Copilot is an extra add-on, so costs climb quickly for a very small team.",
+        "implementationNote": "Trial a Suite plan, connect your support email, and load your top help articles before turning on an AI agent."
+      },
+      {
+        "slug": "customer-feedback-analysis",
+        "fitScore": 66,
+        "bestFor": "Seeing which topics drive tickets and how customer sentiment shifts, using support conversations you already hold.",
+        "limitations": "The triage dashboard reports on support tickets, not public reviews or surveys, and needs a Professional plan or above.",
+        "implementationNote": "Enable intelligent triage, let tickets build up, then review the Topic and Sentiment tabs of its dashboard each month."
+      }
+    ],
+    "removed": []
+  }
+]

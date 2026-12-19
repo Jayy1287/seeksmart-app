@@ -141,10 +141,14 @@ adjustments for budget, technical comfort and the systems already in use.
    "slow response", so free text cannot be used as input.
 3. **The weights are judgement, not measurement.** No labelled examples exist
    to show that one set of weights beats another.
-4. **A third of the catalogue has made-up fit scores.** `prisma/seed.ts` gives
-   its 90 base tools 86 if featured and 74 if not, for every use case. The audit
-   treats these as real, so DeepL (translation) can rank near the top for
-   customer support. The MCP server reports them as not assessed.
+4. **Fit scores are desk research.** Each one is a judgement from the vendor's
+   public pages, not hands-on testing, and nothing rechecks them over time.
+
+A fit score may be null, meaning the tool is listed for a job but not assessed.
+The audit ranks only assessed fits and ignores the rest when it works out
+confidence; pages and the MCP server show them as not assessed, after the scored
+ones. Nothing supplies a default score. (Before `audit-rules-v3.1` the base seed
+gave 90 tools a constant 86 or 74, so DeepL could be shortlisted for support.)
 
 ## 7. Search
 
@@ -205,7 +209,9 @@ Research JSON -> `merge-tool-research.mjs` (validate, dedupe) ->
 fetch logos, capture screenshots and upload both to Supabase Storage.
 
 186 tools come from this researched file and 90 from the thinner base seed in
-`prisma/seed.ts`. Prices were checked in October 2026 and nothing refreshes them.
+`prisma/seed.ts`. The base tools' fits live in `prisma/data/base-tool-fits.json`
+with their sources, check date and any removed mappings. `npm run db:seed` loads
+them, and `npm run db:seed:fits` updates them without reseeding. Prices were checked in October 2026 and nothing refreshes them.
 
 ## 11. Quality checks
 

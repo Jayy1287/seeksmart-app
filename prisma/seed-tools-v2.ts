@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { PricingType, PrismaClient, PublishStatus } from "@prisma/client";
 import { slugify } from "../src/lib/slug";
+import { pricingSuitability } from "./base-fits";
 
 // Loads the researched tool catalogue (prisma/data/tools-v2.json) on top of
 // the base seed. Idempotent: tools are matched by slug, mappings are replaced.
@@ -115,12 +116,7 @@ async function main() {
           limitations: fit.limitations,
           implementationNote: fit.implementationNote,
           recommendationNote: fit.bestFor,
-          pricingSuitability:
-            tool.pricingType === "FREE" || tool.hasFreePlan
-              ? "low"
-              : (tool.startingPrice ?? 0) > 100
-                ? "flexible"
-                : "moderate"
+          pricingSuitability: pricingSuitability(tool)
         }
       });
     }
