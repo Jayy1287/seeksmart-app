@@ -1,0 +1,77 @@
+{
+  "slug": "attensi",
+  "name": "Attensi",
+  "vendor": "Attensi",
+  "websiteUrl": "https://attensi.com",
+  "slice": "workplace-learning",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Game-like workplace simulations and AI role-play for shops, hotels, restaurants and other large frontline workforces.",
+  "longDescription": "Attensi builds training that staff play on a phone: they serve a customer, handle a safety problem or lead a hard conversation in a realistic setting, then try again for a better score. Its RealTalk part uses AI characters that can disagree, and afterwards comments on wording, tone and whether the facts given were right. Companies can commission bespoke simulations or use the authoring tool to make and translate their own. Managers see where knowledge is weak by site or team. The Norwegian firm serves chains such as Circle K and Meliá Hotels, and its website is offered in six languages.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It combines animated workplace simulations, spoken AI characters, fact checking against your own material and results by site. An assistant can act out a chat but cannot produce a scored simulation for thousands of shop staff.",
+    "assistantInstead": "For a single team of ten, write a few customer scenarios with ChatGPT or Claude and act them out together."
+  },
+  "bestFor": "Retail, hospitality and service chains that want staff to repeat training willingly and can measure the result in stores.",
+  "notFor": "Small firms, or anyone wanting a published price and a product ready this afternoon.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "travel-and-tourism",
+    "healthcare-operations",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public prices; sold by quote, with a free trial of the AI role-play offered on the site. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Axonify",
+    "Yoodli",
+    "Mursion"
+  ],
+  "useCases": [
+    {
+      "slug": "roleplay-practice",
+      "fitScore": 88,
+      "bestFor": "Customer and sales conversations for frontline staff on their phones.",
+      "limitations": "Bespoke scenarios need design time and good source material from your own experts.",
+      "implementationNote": "Pick one behaviour with a sales or complaint figure attached and compare trained with untrained sites."
+    },
+    {
+      "slug": "learning-and-enablement",
+      "fitScore": 84,
+      "bestFor": "Induction and product knowledge across many branches.",
+      "limitations": "The game style will not suit every workforce or subject.",
+      "implementationNote": "Run it in ten branches first and check whether people replay without being told to."
+    },
+    {
+      "slug": "training-content",
+      "fitScore": 70,
+      "bestFor": "Making and translating short interactive lessons in house.",
+      "limitations": "The authoring tool mainly makes sense for existing Attensi customers.",
+      "implementationNote": "Let one trainer build a lesson unaided before assuming you can drop outside help."
+    }
+  ],
+  "evidence": "Brandon Hall Group, after interviewing the company, reported 275 enterprise customers and four repeats per user on average; DNV, B&Q and Circle K publish stories.",
+  "sources": [
+    "https://attensi.com/platform/",
+    "https://attensi.com/customers/",
+    "https://brandonhall.com/when-game-mechanics-drive-business-results-inside-attensis-approach-to-corporate-learning/",
+    "https://aws.amazon.com/solutions/case-studies/attensi/"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "360learning",
+  "name": "360Learning",
+  "vendor": "360Learning",
+  "websiteUrl": "https://360learning.com",
+  "slice": "workplace-learning",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Learning system where ordinary staff, not only trainers, turn what they know into courses that are assigned and tracked.",
+  "longDescription": "360Learning is a company learning system built around staff teaching each other. An expert uploads a document or describes a topic, AI drafts a course with scenario questions, and colleagues comment and suggest changes. The system then enrols the right people, sends reminders and reports completion, with translation for international teams. Staff without a work email can sign in by username. It started in France and is sold widely, from firms with under 100 people on a monthly plan to groups such as Heineken and Michelin. In December 2026 it bought Simbel, which handles the paperwork for classroom training.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It keeps the register of staff, assigns courses by rule, chases completion and stores proof, while many colleagues edit the same course. An assistant can draft content but holds none of those records.",
+    "assistantInstead": "If ten people need one short guide, draft it with ChatGPT or Claude and ask everyone to confirm by email that they have read it."
+  },
+  "bestFor": "Firms of 30 to a few thousand whose know-how sits with busy staff and not with a training department.",
+  "notFor": "Training that needs elaborate simulations, or companies where nobody has time to check staff-written courses.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 8,
+  "pricingNote": "Team plan is $8 per user a month for up to 100 users, billed monthly with no yearly commitment, after a 30-day trial. Business and Enterprise are by quote, usually yearly. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Sana Learn",
+    "Docebo",
+    "TalentLMS"
+  ],
+  "useCases": [
+    {
+      "slug": "learning-and-enablement",
+      "fitScore": 89,
+      "bestFor": "Induction and compliance training for a growing firm without a large training team.",
+      "limitations": "The fixed monthly price stops at 100 users, and larger plans need a quote.",
+      "implementationNote": "Move one induction programme first and name a person to approve every new course."
+    },
+    {
+      "slug": "training-content",
+      "fitScore": 83,
+      "bestFor": "Turning colleagues' documents and know-how into courses.",
+      "limitations": "Course layouts are simpler than those from specialist software such as Storyline.",
+      "implementationNote": "Ask three experts to build one lesson each, then agree a house style from the best."
+    },
+    {
+      "slug": "knowledge-management",
+      "fitScore": 66,
+      "bestFor": "Catching practical know-how from experienced staff as short lessons.",
+      "limitations": "It is organised around courses, so it is not a replacement for a company wiki.",
+      "implementationNote": "Invite questions under each lesson and ask its author to update it twice a year."
+    }
+  ],
+  "evidence": "Brandon Hall Group saw a live demonstration and reported yearly revenue near $80 million with Heineken and HelloFresh as customers; SiliconANGLE reported 2,500+ customers in December 2026.",
+  "sources": [
+    "https://360learning.com/pricing/",
+    "https://360learning.com/product/learning-management-system/",
+    "https://360learning.com/customers/",
+    "https://brandonhall.com/collaborative-learning-has-grown-up-and-360learning-is-proof/",
+    "https://siliconangle.com/2026/12/15/360learning-acquires-simbel-to-automate-the-administration-of-in-person-training/"
+  ],
+  "checkedAt": "2026-12-19"
+}

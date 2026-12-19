@@ -1,0 +1,71 @@
+{
+  "slug": "mursion",
+  "name": "Mursion",
+  "vendor": "Mursion",
+  "websiteUrl": "https://www.mursion.com",
+  "slice": "workplace-learning",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Practice for hard leadership and care conversations, with a trained person speaking through the on-screen characters.",
+  "longDescription": "Mursion runs practice sessions in which managers, clinicians or service staff talk with on-screen characters about performance reviews, bad news or workplace change. In live sessions a trained specialist voices the characters, so they react to hesitation and tone the way people do. An on-demand version uses AI characters for extra repetition, and coaches can review past sessions with the learner. Feedback and progress appear on a dashboard, with video and a transcript in some programmes. Large employers, hospitals and universities use it for leadership and other people skills where a wrong word has real consequences.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "A trained human performs the characters live and adapts to the learner, with AI sessions for repetition between. An assistant tends to be agreeable and cannot supply that person, the scenario design or the coaching record.",
+    "assistantInstead": "To prepare for one difficult talk, describe the person to ChatGPT or Claude and rehearse your opening lines by voice."
+  },
+  "bestFor": "Large organisations training managers or clinicians for a small number of high-stakes conversations.",
+  "notFor": "Small budgets, or teams needing unlimited self-service practice for thousands of sales staff.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "education-and-training",
+    "professional-services",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public prices. Live, on-demand and coaching products are sold by quote to organisations, after a demonstration. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Yoodli",
+    "Attensi",
+    "Virti"
+  ],
+  "useCases": [
+    {
+      "slug": "roleplay-practice",
+      "fitScore": 90,
+      "bestFor": "Emotionally difficult conversations where human unpredictability matters.",
+      "limitations": "Live sessions must be scheduled and will cost more than AI-only practice, with no published price.",
+      "implementationNote": "Choose three conversations your managers avoid and give each person at least two attempts."
+    },
+    {
+      "slug": "learning-and-enablement",
+      "fitScore": 68,
+      "bestFor": "The practice stage of a leadership or patient-care programme.",
+      "limitations": "It does not deliver courses or hold your compliance records.",
+      "implementationNote": "Agree before the first session which behaviour managers should see change on the job."
+    }
+  ],
+  "evidence": "An independent trainers' guide, whose author used a live session, lists Oracle, Kaiser Permanente and T-Mobile as clients; a 2022 paper linked to its technology found weaker communicators improved with repetition.",
+  "sources": [
+    "https://www.mursion.com/",
+    "https://www.mursion.com/platform/",
+    "https://www.mursion.com/faq/how-do-training-simulations-work/",
+    "https://sites.google.com/view/tech-for-trainers/games-and-simulations/mursion",
+    "https://arxiv.org/abs/2205.02875"
+  ],
+  "checkedAt": "2026-12-19"
+}

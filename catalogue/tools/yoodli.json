@@ -1,0 +1,73 @@
+{
+  "slug": "yoodli",
+  "name": "Yoodli",
+  "vendor": "Yoodli",
+  "websiteUrl": "https://yoodli.ai",
+  "slice": "workplace-learning",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Practise sales calls, feedback talks, interviews and presentations out loud with an AI character that scores you.",
+  "longDescription": "Yoodli lets people rehearse spoken conversations with an AI character and get feedback straight afterwards. A person can practise an interview, pitch or speech on the individual plans. Companies build their own characters and marking guides, set practice for a whole team, and see how scores change over time. It can also review uploaded recordings of real calls. Large sales and partner teams use it to certify staff before they speak to customers, and training firms offer it to their own clients. Feedback covers both what was said and how it was delivered, and business plans connect to learning and customer systems.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It listens to live speech, plays a set character and scores each attempt against a fixed guide, then shows managers results across a team. An assistant's voice mode has no shared scoring, assignments or record.",
+    "assistantInstead": "For one practice run before a meeting, ask ChatGPT's voice mode to play the other person and then critique you."
+  },
+  "bestFor": "Sales, partner and customer teams that must practise and be signed off, and individuals who want regular speaking practice.",
+  "notFor": "Situations needing a human observer, or staff uneasy about recorded practice being scored.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 8,
+  "pricingNote": "Free plan with five sessions in total. Pro is $8 and Advanced $20 a month when billed yearly; the monthly rate was not readable. Team plans by quote, per person, billed yearly. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Attensi",
+    "Mursion",
+    "Virti"
+  ],
+  "useCases": [
+    {
+      "slug": "roleplay-practice",
+      "fitScore": 91,
+      "bestFor": "Repeated spoken practice with consistent scoring, for one person or thousands.",
+      "limitations": "A good score shows delivery against your guide, not that someone will cope with a real person.",
+      "implementationNote": "Write the marking guide with your best performers and test it on ten real recordings first."
+    },
+    {
+      "slug": "sales-call-coaching",
+      "fitScore": 82,
+      "bestFor": "Certifying sellers on a new pitch before they meet customers.",
+      "limitations": "It sits apart from deal data, so it will not say which live deals need attention.",
+      "implementationNote": "Use one scenario per product launch and compare manager marks with the tool's for a month."
+    },
+    {
+      "slug": "learning-and-enablement",
+      "fitScore": 70,
+      "bestFor": "Adding a speaking exercise after a course on feedback or customer service.",
+      "limitations": "It is practice only; courses and compliance records live elsewhere.",
+      "implementationNote": "Place the practice within a week of the course and let people retry in private."
+    }
+  ],
+  "evidence": "TechCrunch reported a December 2025 funding round valuing it above $300 million with most revenue from companies; Yoodli says 15,000+ sellers were certified at Google Cloud.",
+  "sources": [
+    "https://yoodli.ai/",
+    "https://yoodli.ai/pricing",
+    "https://techcrunch.com/2025/12/05/ex-googlers-yoodli-triples-valuation-to-300m-with-ai-built-to-assist-not-replace-people"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,198 @@
+{
+  "slice": "workplace-learning",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most with three things here: recording how work is done as it happens, giving people unlimited safe practice at hard conversations, and bringing back what each worker has forgotten. Assistants already write course outlines, quizzes and policies well, so a paid tool has to add tracking, video, live speech or a link to staff records. Evidence that training changes behaviour is still thin and mostly comes from vendors, so compare a trained group with an untrained one before rolling out.",
+  "useCases": [
+    {
+      "slug": "learning-and-enablement",
+      "outcome": "New starters do the job correctly sooner, and existing staff keep what they learned.",
+      "painPoints": [
+        "New people learn by interrupting whoever is nearby",
+        "Training is done once, then forgotten",
+        "Nobody can prove who has been trained"
+      ],
+      "requiredInputs": [
+        "A list of roles and what each must know",
+        "Current procedures and policies",
+        "Staff records with start dates and sites"
+      ],
+      "successMetrics": [
+        "Days until a new starter works unaided",
+        "Error or incident rate at trained and untrained sites",
+        "Share of required training finished on time"
+      ],
+      "implementationSteps": [
+        "Choose one role and one mistake worth fixing",
+        "Record the current error rate or time to competence",
+        "Run the training with one group for a month",
+        "Compare with a similar group before buying more widely"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "4-8 weeks",
+      "asks": [
+        "New staff keep asking me the same questions every day",
+        "It takes months before a new person is any use",
+        "I told them all this in their first week and they forgot it",
+        "Half my team don't read English very well and the training is all in English",
+        "The inspector asked who had done the safety training and I couldn't say",
+        "My shop staff don't have a computer, so how do I train them",
+        "We brought in a new system and nobody uses it properly",
+        "Every branch does things a different way"
+      ]
+    },
+    {
+      "slug": "training-content",
+      "outcome": "Clear, current training material made by the people who know the work.",
+      "painPoints": [
+        "Guides are out of date as soon as they are written",
+        "Filming a training video is slow and costly",
+        "The person who knows the job has no time to write it down"
+      ],
+      "requiredInputs": [
+        "The process, policy or recording to teach",
+        "An expert who will check the result",
+        "Languages and devices staff use"
+      ],
+      "successMetrics": [
+        "Hours to produce one finished lesson",
+        "Share of guides reviewed in the last six months",
+        "Repeat questions on topics already covered"
+      ],
+      "implementationSteps": [
+        "List the ten questions asked most often",
+        "Record or draft material for three of them",
+        "Have an expert and a beginner each try it",
+        "Set an owner and review date before making more"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I need to write down how we do things before Sandra retires",
+        "I want a training video but I hate being on camera",
+        "Our handbook is 80 pages and nobody reads it",
+        "How do I make instructions with pictures of every step on the screen",
+        "We change the process and then every guide is wrong",
+        "I have a pile of slides and need a proper course out of them",
+        "I need the same training in Polish and Spanish",
+        "I have to put a course into the client's training system and don't know how"
+      ]
+    },
+    {
+      "slug": "roleplay-practice",
+      "outcome": "People walk into difficult conversations having already tried them aloud and heard feedback.",
+      "painPoints": [
+        "Role-play in front of colleagues is embarrassing",
+        "Managers put off hard conversations",
+        "Practice depends on a trainer being free"
+      ],
+      "requiredInputs": [
+        "Two or three real situations",
+        "A clear description of what good sounds like",
+        "Agreement on who may see recordings and scores"
+      ],
+      "successMetrics": [
+        "Attempts per person before the real conversation",
+        "Change in manager or customer ratings",
+        "Complaints or repeat contacts on the practised topic"
+      ],
+      "implementationSteps": [
+        "Pick one conversation people avoid",
+        "Write the marking guide with someone who does it well",
+        "Let people practise privately at least twice",
+        "Follow up with a human discussion of what was hard"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "asks": [
+        "I have to tell someone they are not doing well and I'm dreading it",
+        "I freeze when a customer starts shouting",
+        "I want to practise asking for a pay rise",
+        "Our new managers avoid giving honest feedback",
+        "I'm a student nurse and worried about breaking bad news",
+        "My sales people only practise on real customers",
+        "I get nervous speaking in front of people and want to rehearse",
+        "Role-play on training days makes everyone cringe"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "capture-know-how-before-people-leave",
+      "name": "Capture know-how before people leave",
+      "description": "Record experienced staff doing their regular computer tasks, turn each recording into a checked guide, and use the guides to train the next person.",
+      "painPoint": "One or two people hold the working knowledge, and it goes when they do.",
+      "expectedBenefit": "Shorter handovers, fewer interruptions and less disruption when someone is away or leaves.",
+      "startingPoint": "Ask the person whose absence would hurt most to record the five tasks only they can do.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Critical tasks with a tested guide",
+        "Handover days for a new starter"
+      ],
+      "businessFunction": "human-resources",
+      "industries": [
+        "professional-services",
+        "finance-and-accounting",
+        "healthcare-operations"
+      ],
+      "useCases": [
+        "training-content",
+        "knowledge-management"
+      ]
+    },
+    {
+      "slug": "rehearse-hard-conversations-first",
+      "name": "Rehearse hard conversations first",
+      "description": "Give new managers and customer-facing staff private spoken practice on a few difficult situations, followed by a short talk with an experienced colleague.",
+      "painPoint": "People meet their first angry customer or poor-performance talk with no practice.",
+      "expectedBenefit": "Calmer, earlier conversations and fewer problems that grow because nobody spoke up.",
+      "startingPoint": "Choose one situation from last month's complaints and write down what a good response sounds like.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Staff completing two or more attempts",
+        "Complaints on the chosen situation",
+        "Manager confidence before and after"
+      ],
+      "businessFunction": "human-resources",
+      "industries": [
+        "retail-and-hospitality",
+        "healthcare-operations",
+        "professional-services"
+      ],
+      "useCases": [
+        "roleplay-practice",
+        "learning-and-enablement"
+      ]
+    },
+    {
+      "slug": "stop-frontline-training-fading",
+      "name": "Stop frontline training from fading",
+      "description": "Replace the yearly training day with a few questions each shift that return to what each person gets wrong.",
+      "painPoint": "Safety and product training is forgotten within weeks, and the gaps show up as accidents or lost sales.",
+      "expectedBenefit": "Fewer repeated mistakes and early warning of which sites need help.",
+      "startingPoint": "Take one common accident or error and test a month of short daily questions at two sites.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "4-8 weeks",
+      "successMetrics": [
+        "Incidents or errors per site",
+        "Staff taking part each week"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "retail-and-hospitality",
+        "manufacturing-and-logistics"
+      ],
+      "useCases": [
+        "learning-and-enablement"
+      ]
+    }
+  ],
+  "gaps": "No African or Latin American product with enough independent evidence was found, although Brazilian firms offer training over WhatsApp. UMU is well established in Japan, but independent pages could not be read; the East Asia slice should look at it. Independent trials of AI role-play are scarce, and no product with public prices serves a frontline team of fewer than 50 well. Synthesia was left to the video slice."
+}

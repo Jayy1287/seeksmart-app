@@ -1,0 +1,72 @@
+{
+  "slug": "colossyan",
+  "name": "Colossyan",
+  "vendor": "Colossyan",
+  "websiteUrl": "https://www.colossyan.com",
+  "slice": "workplace-learning",
+  "categorySlug": "video",
+  "shortDescription": "Turns policies, slides and scripts into presenter-led training videos with quizzes, ready for a learning system.",
+  "longDescription": "Colossyan makes staff training videos without filming. You upload a policy, slide deck or script, approve a suggested plan, and it builds scenes with an on-screen presenter, narration and captions. Up to four presenters can talk to each other, so you can stage a customer complaint or an appraisal. Quizzes and branching choices can be added by hand, and the result can be translated into other languages. Finished work is shared by link, downloaded as video, or exported as a SCORM package, the file format that lets a company learning system record who finished. Training teams use it for induction, safety and policy updates that change often.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "specialised-model"
+    ],
+    "why": "It renders presenter video in many languages and packages it as SCORM 1.2 or 2004 with scoring, so a learning system can record completion. An assistant can write the script but cannot produce that trackable video.",
+    "assistantInstead": "If a written guide or a slide deck is enough, ask ChatGPT or Claude to draft it from your policy and skip the video."
+  },
+  "bestFor": "Training teams that update the same induction, safety or policy videos several times a year, often in several languages.",
+  "notFor": "Emotional or leadership topics where a real person matters, or teams wanting polished promotional video.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 59,
+  "pricingNote": "Free plan with 20 minutes a month. Professional is shown at $59 a month for one editor, under a yearly 34% saving, so month-to-month costs more; enterprise by quote. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Synthesia",
+    "Elai",
+    "Vyond"
+  ],
+  "useCases": [
+    {
+      "slug": "training-content",
+      "fitScore": 89,
+      "bestFor": "Video lessons with quizzes that must report completion to a learning system.",
+      "limitations": "Interactive scenes are still built by hand, and rendering is slow according to one reviewer.",
+      "implementationNote": "Start with one policy video, have its owner check every line, then test the SCORM file in your learning system."
+    },
+    {
+      "slug": "avatar-video",
+      "fitScore": 82,
+      "bestFor": "Two or more presenters acting out a workplace conversation.",
+      "limitations": "Facial expressions do not always match the script, and the newest presenter model is rationed on Professional.",
+      "implementationNote": "Make a two-minute sample with your own script and show it to five staff before buying."
+    },
+    {
+      "slug": "video-localization",
+      "fitScore": 72,
+      "bestFor": "Offering the same induction video to staff who speak different languages.",
+      "limitations": "Automatic translations are capped each month below Enterprise and need a fluent checker.",
+      "implementationNote": "Ask a native-speaking colleague to approve each language before it is released."
+    }
+  ],
+  "evidence": "Unite.AI tested it and found a policy PDF became an accurate nine-scene video without invented rules, but criticised slow rendering and stiff expressions.",
+  "sources": [
+    "https://www.colossyan.com/pricing/",
+    "https://www.colossyan.com/features/scorm",
+    "https://www.unite.ai/colossyan-creator-review/"
+  ],
+  "checkedAt": "2026-12-19"
+}

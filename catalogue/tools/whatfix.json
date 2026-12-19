@@ -1,0 +1,78 @@
+{
+  "slug": "whatfix",
+  "name": "Whatfix",
+  "vendor": "Whatfix",
+  "websiteUrl": "https://whatfix.com",
+  "slice": "workplace-learning",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Shows staff what to click inside company software, and lets them train first on a safe copy of the same system.",
+  "longDescription": "Whatfix helps large organisations get staff using new software correctly. A layer over the live system shows pop-up tips, step-by-step walkthroughs and a searchable help panel, and records where people get stuck. A separate product, Mirror, makes a safe copy of the system in which new starters practise before touching real records. Mirror can add an AI caller or chat customer, so a service agent rehearses the conversation and the screens together, then is assessed. It works on web, desktop and mobile software. Founded in India and sold worldwide, it is used for large system launches and customer support teams.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It runs inside your live business software, responds to the screen a person is on, and clones that software for practice. An assistant cannot sit over every employee's screen or create a safe replica to train on.",
+    "assistantInstead": "If staff need help with a common product such as Excel, asking ChatGPT or Claude directly is quicker and cheaper."
+  },
+  "bestFor": "Large employers launching or replacing a major system, and support centres with long induction periods.",
+  "notFor": "Small teams with a handful of simple web tools, where a recorded guide from Scribe is enough.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "insurance-operations",
+    "healthcare-operations",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only. Guidance, analytics and Mirror are priced as separate products with Standard, Premium and Enterprise plans; AI role-play is a paid add-on. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "WalkMe",
+    "Scribe",
+    "Pendo"
+  ],
+  "useCases": [
+    {
+      "slug": "learning-and-enablement",
+      "fitScore": 88,
+      "bestFor": "Teaching staff a complicated system before and after it goes live.",
+      "limitations": "Content must be maintained each time the underlying software changes.",
+      "implementationNote": "Start with the five tasks that cause most help requests and measure errors before and after."
+    },
+    {
+      "slug": "roleplay-practice",
+      "fitScore": 76,
+      "bestFor": "Service agents practising a call and the matching screens at once.",
+      "limitations": "The role-play feature was new in 2026, with only three customers named as live in March.",
+      "implementationNote": "Use your ten commonest call types and have team leaders check the AI's marking."
+    },
+    {
+      "slug": "employee-support",
+      "fitScore": 70,
+      "bestFor": "Answering how-do-I questions on the screen where they arise.",
+      "limitations": "It covers software questions, not pay, leave or HR policy.",
+      "implementationNote": "Connect existing help articles first, then write walkthroughs only for gaps."
+    }
+  ],
+  "evidence": "Training Industry and IT Brief reported the March 2026 role-play launch and $3 million in yearly Mirror revenue, but noted detailed results were undisclosed; Whatfix claims 700+ customers.",
+  "sources": [
+    "https://whatfix.com/",
+    "https://whatfix.com/products/mirror/",
+    "https://whatfix.com/pricing/",
+    "https://trainingindustry.com/press-release/artificial-intelligence/whatfix-launches-ai-roleplay-for-frontline-teams/",
+    "https://itbrief.co.uk/story/whatfix-boosts-mirror-with-ai-roleplay-training-tools"
+  ],
+  "checkedAt": "2026-12-19"
+}

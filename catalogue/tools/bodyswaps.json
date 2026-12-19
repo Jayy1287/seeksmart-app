@@ -1,0 +1,71 @@
+{
+  "slug": "bodyswaps",
+  "name": "Bodyswaps",
+  "vendor": "Bodyswaps",
+  "websiteUrl": "https://bodyswaps.co",
+  "slice": "workplace-learning",
+  "categorySlug": "education",
+  "shortDescription": "Soft-skills role-play for students, care staff and jobseekers on a computer, phone or virtual reality headset.",
+  "longDescription": "Bodyswaps lets a learner speak to an on-screen character in situations such as calming an angry patient, listening to an upset colleague or giving a presentation. The AI responds, then gives feedback on empathy, questions, eye contact and body language, followed by a reflection exercise with an AI coach. There are over 100 ready-made lessons, and a tutor can describe a new situation to create a custom one. Class tools show progress across a cohort. Based in London, it is used mainly by colleges, universities and nursing courses, with separate plans for employers, hospitals and charities.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It uses the learner's voice and camera or headset to judge delivery and body language inside a structured lesson, then reports on a whole class. An assistant has no teaching sequence or cohort results.",
+    "assistantInstead": "For one interview rehearsal, ChatGPT's voice mode with the job advert pasted in will do."
+  },
+  "bestFor": "Colleges, nursing courses, employability services and care employers with at least 25 learners.",
+  "notFor": "Sales teams needing detailed product conversations, or a single person practising alone.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training",
+    "healthcare-operations",
+    "nonprofits",
+    "human-resources-and-staffing"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Priced by users, from 25 upwards; figures appear only after giving contact details. Free 14-day trial, and the pricing page shows 10% off for education and 25% for charities. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Virti",
+    "Yoodli",
+    "Mursion"
+  ],
+  "useCases": [
+    {
+      "slug": "roleplay-practice",
+      "fitScore": 86,
+      "bestFor": "Teaching empathy, listening and presenting to groups of learners.",
+      "limitations": "Content and language lean towards students, so office managers may find it less relevant.",
+      "implementationNote": "Set two attempts per learner, since the published trial found repeat use mattered."
+    },
+    {
+      "slug": "learning-and-enablement",
+      "fitScore": 68,
+      "bestFor": "Adding practice to care, nursing or employability courses.",
+      "limitations": "It covers people skills only and connects to a learning system only on larger plans.",
+      "implementationNote": "Follow each session with a short group discussion led by a tutor."
+    }
+  ],
+  "evidence": "A randomised trial by WhatWorked Education in five further education colleges, reported by the vendor, found higher independent ratings for presentations (effect size 0.45).",
+  "sources": [
+    "https://bodyswaps.co/",
+    "https://bodyswaps.co/pricing",
+    "https://bodyswaps.co/resources/research",
+    "https://bodyswaps.co/resources/download-what-worked"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "workera",
+  "name": "Workera",
+  "vendor": "Workera",
+  "websiteUrl": "https://www.workera.ai",
+  "slice": "workplace-learning",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Tests what staff can really do with AI, data and other work skills, then shows gaps by person, role and team.",
+  "longDescription": "Workera measures skills by having people perform tasks, not rate themselves. An employee might solve a coding exercise, work through a whiteboard problem or hold a role-play with a simulated manager, talking through their reasoning as they go. Software scores the answers and compares them with benchmarks, giving the person a level and the employer a view of gaps by role. There are more than 100 ready-made assessments and a studio for building others, with checks against cheating for hiring. Large companies use it to target training and to verify AI skills. Pearson agreed to buy the firm in September 2026.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It holds validated assessments and benchmark results from other people, so a score means something beyond one test. An assistant can write a quiz but has no comparison data, supervision or agreed standard.",
+    "assistantInstead": "To check your own understanding of a topic, ask ChatGPT or Claude to quiz you and explain each wrong answer."
+  },
+  "bestFor": "Large employers that need proof of AI, data or technical skill before spending on training or moving people.",
+  "notFor": "Small companies, or teams looking for the courses themselves rather than measurement.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "consulting-and-agencies",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only, through a sales call. Ask how the Pearson purchase, expected to close by the end of 2026, affects contract terms. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Degreed",
+    "iMocha",
+    "TestGorilla"
+  ],
+  "useCases": [
+    {
+      "slug": "learning-and-enablement",
+      "fitScore": 82,
+      "bestFor": "Finding out who needs which training before buying it.",
+      "limitations": "It measures rather than teaches, and ownership is changing hands.",
+      "implementationNote": "Assess one job family, share results privately with staff, then repeat after training."
+    },
+    {
+      "slug": "talent-intelligence",
+      "fitScore": 78,
+      "bestFor": "A verified picture of AI and technical skill across a large workforce.",
+      "limitations": "Coverage is strongest in technology work, and scores should not decide promotion alone.",
+      "implementationNote": "Agree with HR how scores may be used before anyone sits an assessment."
+    }
+  ],
+  "evidence": "Reworked reported in September 2026 that Pearson was buying the roughly 60-person firm, whose customers include ServiceNow, Accenture and the US Space Force.",
+  "sources": [
+    "https://www.workera.ai/",
+    "https://www.reworked.co/learning-development/pearson-acquires-ai-skills-verification-platform-workera/"
+  ],
+  "checkedAt": "2026-12-19"
+}

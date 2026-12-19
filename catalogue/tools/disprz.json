@@ -1,0 +1,73 @@
+{
+  "slug": "disprz",
+  "name": "Disprz",
+  "vendor": "Disprz",
+  "websiteUrl": "https://disprz.ai",
+  "slice": "workplace-learning",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Low-cost company learning system from India for office and frontline staff, with AI-built lessons and skills checks.",
+  "longDescription": "Disprz delivers and tracks training for large workforces, including shop, branch and field staff who mainly use a phone. Employers assign induction, compliance and product courses, run classroom and on-the-job training, and see who is certified. Its Turo assistant turns company documents into lessons in several formats, with a person approving the result. Higher plans add role-based skill assessments and suggested career paths. The company is based in India, with customers across South and Southeast Asia and the Gulf, including Starbucks Malaysia, Telkomsel and Traveloka.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It assigns, reminds, tests and certifies thousands of people on their phones and keeps the audit record. An assistant can draft the lesson but has no register of staff, deadlines or results.",
+    "assistantInstead": "For one short course for a small shop team, have ChatGPT or Claude write it and share it in your group chat."
+  },
+  "bestFor": "Employers of 1,000 or more in India, Southeast Asia or the Gulf with many branch or field staff.",
+  "notFor": "Very small firms, and buyers who want every feature in the entry price.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "banking-and-payments",
+    "insurance-operations",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "south-asia",
+      "southeast-asia",
+      "middle-east-north-africa",
+      "north-america"
+    ],
+    "note": "Published customers are concentrated in India, Southeast Asia and the Gulf, with a presence in the United States."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 2,
+  "pricingNote": "Essentials starts at $2 per learner a month. Enterprise is by quote, and AI lesson writing uses separate credits. Skills, gamification and other parts are add-ons on Essentials. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Sana Learn",
+    "360Learning",
+    "Axonify"
+  ],
+  "useCases": [
+    {
+      "slug": "learning-and-enablement",
+      "fitScore": 87,
+      "bestFor": "Induction, certification and product training across many branches in Asia or the Gulf.",
+      "limitations": "Many useful parts are add-ons, so the $2 entry price understates a full set-up.",
+      "implementationNote": "Ask for a written price covering every add-on you saw in the demonstration."
+    },
+    {
+      "slug": "training-content",
+      "fitScore": 75,
+      "bestFor": "Turning company documents into phone-sized lessons.",
+      "limitations": "AI authoring is charged by usage, and translations need local review.",
+      "implementationNote": "Trial it on one product launch and have a branch manager approve each lesson."
+    }
+  ],
+  "evidence": "Company release of September 2026 claims 500+ enterprises and ₹130 crore yearly revenue; it publishes named stories from Telkomsel, AIA Singapore and Starbucks Malaysia.",
+  "sources": [
+    "https://disprz.ai/",
+    "https://disprz.ai/pricing",
+    "https://disprz.ai/case-studies",
+    "https://www.uniindia.com/prnewswire/disprz-crosses-130-crore-arr-and-launches-autonomous-enablement-os-pioneering-a-new-category-beyond/195255"
+  ],
+  "checkedAt": "2026-12-19"
+}

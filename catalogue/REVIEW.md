@@ -34,6 +34,7 @@ it is settled.
 - compliance-and-risk: thin for RegASK, Comp AI; TeamLease RegTech usage figures
 - legal-disputes-ip: Solve Intelligence, Supio, Mary, MarqVision
 - people-operations: Quinyx
+- workplace-learning: outcome claims, above all Bodyswaps and Axonify; Yoodli's monthly price
 - recruiting: LinkedIn Hiring Assistant
 - customer-insight: Appbot, Chattermill, Conjointly, Dovetail, Enterpret, Lyssna, Tastewise
 
@@ -45,6 +46,7 @@ social-and-influence.
 
 ## Ownership changes
 - Fin: a researcher reports Salesforce completed its purchase on 10 September 2026; `intercom-fin` still names Intercom
+- Workera: reported as being bought by Pearson; TechWolf: reported as bought by SAP
 - Cresta: reported as being bought by Salesforce
 
 ## Recheck on a date
@@ -53,7 +55,7 @@ social-and-influence.
 ## Candidates
 - First reserves: TestGorilla, Moka AI (for the Asia areas), Entropik Decode, Nabla, HeartFlow, Track3D, Lorikeet
 - Site blocked, vet by hand: Leena AI, EvenUp, Jus AI (accepted from outside reviews), Drata (accepted from trade press), Vincent by Clio, Medallia (pricing page only), Riskified (rejected partly for this), Buildxact, Hand Talk, INDmoney, Envision
-- Suggested for another slice: Keeper and Basis (tax-and-audit), Botpress (ai-infrastructure)
+- Suggested for another slice: UMU (region-east-asia), Synthesia (video-generation), Keeper and Basis (tax-and-audit), Botpress (ai-infrastructure)
 - Not vetted: Darwinbox, Buk, Flip, 7shifts (restaurants), Corsearch, CompuMark, MikeLegal, Rocket Lawyer, Klak, OpenCFO, Treasy, LeverPro, Abacum, Runway, Byron, Magnetic, 11x, Orum, Lusha, FullEnrich, Adobe LLM Optimizer, BrightLocal, Replicant, Level AI, Krisp, Bloomreach, Coveo, Inriver, Plytix, FASHN, Cognigy, Channel Talk, Zoho Desk, Lunit, Harrison.ai
 
 ## Gaps found

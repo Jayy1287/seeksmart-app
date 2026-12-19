@@ -1,0 +1,66 @@
+{
+  "slug": "articulate-360",
+  "name": "Articulate 360",
+  "vendor": "Articulate",
+  "websiteUrl": "https://www.articulate.com",
+  "slice": "workplace-learning",
+  "categorySlug": "education",
+  "shortDescription": "Professional course-making software that drafts lessons with AI and exports tracked, interactive training packages.",
+  "longDescription": "Articulate 360 is the standard kit of many people who make training for a living. Rise builds clean lessons that fit any screen, while Storyline makes detailed interactive courses with branching, simulations and scoring. AI drafts a course, quiz or scene from your source documents, which the designer then shapes. Colleagues comment on drafts online, and finished courses export as SCORM or xAPI packages for a learning system, or are sent by link through a simple built-in one. A cheaper product called Frontline helps non-specialists turn a document into a guide, short course and video.",
+  "edge": {
+    "types": [
+      "professional-output"
+    ],
+    "why": "It produces editable, interactive course files with scoring that run in almost any learning system, including custom software simulations. An assistant can draft lesson text or a simple page but not maintain that kind of course library.",
+    "assistantInstead": "For a short policy explainer with five quiz questions, ChatGPT or Claude plus an online form is enough."
+  },
+  "bestFor": "Training designers and firms that build many detailed courses and must deliver them into a client's learning system.",
+  "notFor": "Someone making one or two courses a year, or Mac users who need Storyline without running Windows.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Articulate 360 AI lists at $1,749 a seat a year for teams, shown at $1,198 on a special offer. Frontline starts at $500 a year with unlimited seats. Translation and avatar video use paid credits. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Easygenerator",
+    "Adobe Captivate",
+    "iSpring Suite"
+  ],
+  "useCases": [
+    {
+      "slug": "training-content",
+      "fitScore": 92,
+      "bestFor": "Detailed interactive courses made by a training specialist.",
+      "limitations": "It costs far more than lighter course makers, and Storyline runs only on Windows.",
+      "implementationNote": "Use Rise for most lessons and keep Storyline for the few that need real simulation."
+    },
+    {
+      "slug": "learning-and-enablement",
+      "fitScore": 66,
+      "bestFor": "Sending courses to staff by link when there is no learning system.",
+      "limitations": "Enrolment, HR links and compliance records are thinner than in a full learning system.",
+      "implementationNote": "Check how many learners the built-in delivery allows before relying on it."
+    }
+  ],
+  "evidence": "Rival Easygenerator's review counted only 13 of 953 G2 reviews below four stars, with cost the top complaint; LATAM Airlines makes about 90% of its online courses with it.",
+  "sources": [
+    "https://www.articulate.com/pricing/",
+    "https://www.articulate.com/360/",
+    "https://www.articulate.com/br/resources/case-studies/latam-airlines-reaches-a-workforce-across-continents/",
+    "https://www.easygenerator.com/en/blog/e-learning/articulate-360-review/"
+  ],
+  "checkedAt": "2026-12-19"
+}

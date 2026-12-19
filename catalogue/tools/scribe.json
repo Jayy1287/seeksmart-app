@@ -1,0 +1,73 @@
+{
+  "slug": "scribe",
+  "name": "Scribe",
+  "vendor": "Scribe",
+  "websiteUrl": "https://scribe.com",
+  "slice": "workplace-learning",
+  "categorySlug": "knowledge-management",
+  "shortDescription": "Watches you do a task on screen and writes the step-by-step guide, with a marked-up screenshot for each click.",
+  "longDescription": "Scribe records a process as you carry it out and produces a written guide with a screenshot and instruction for every step. You tidy the wording, hide private details, then share a link, embed the guide in your help pages or export it as a PDF. It can also play the guide as a walkthrough on the screen where the work happens. An Autocapture option documents work across business software without anyone pressing record. Operations leads, software trainers and small firms use it to write down how jobs are done, so new starters can follow along without interrupting a colleague.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "It captures real clicks and screens inside your own software as the work happens. An assistant never sees those screens, so someone would have to take, crop and label each screenshot by hand.",
+    "assistantInstead": "For processes that do not happen on a screen, describe the steps to ChatGPT or Claude and have it write the checklist."
+  },
+  "bestFor": "Teams that keep explaining the same software tasks to new starters and want usable guides the same day.",
+  "notFor": "Hands-on physical work, or firms that need to assign, track and chase each run of a process.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 35,
+  "pricingNote": "Free for browser tasks, up to 10 guides. Pro Personal is $35 a month; Pro Team is $17 per person a month with a five-seat minimum; yearly billing is cheaper. Enterprise by quote. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Tango",
+    "Guidde",
+    "Whatfix"
+  ],
+  "useCases": [
+    {
+      "slug": "training-content",
+      "fitScore": 90,
+      "bestFor": "Written how-to guides for software tasks, made by the person who does them.",
+      "limitations": "Guides age when the software changes, and desktop capture is only on paid plans.",
+      "implementationNote": "List the ten questions new starters ask most and record one guide for each."
+    },
+    {
+      "slug": "knowledge-management",
+      "fitScore": 78,
+      "bestFor": "Getting undocumented routines out of one employee's head before they leave.",
+      "limitations": "It records steps, not the reasons behind them, so judgement still needs writing down.",
+      "implementationNote": "Give each guide an owner and a review date, and delete duplicates every quarter."
+    },
+    {
+      "slug": "learning-and-enablement",
+      "fitScore": 73,
+      "bestFor": "Walking staff through a new system while they use it.",
+      "limitations": "There are no lessons or certificates, so it supplements a training programme.",
+      "implementationNote": "Link guides from the screen or team channel where the question usually comes up."
+    }
+  ],
+  "evidence": "Rival Tallyfy's review confirms it turns recorded tasks into guides and on-screen walkthroughs; Scribe names Northern Trust, New York Life and PwC Belgium as customers.",
+  "sources": [
+    "https://scribe.com/pricing",
+    "https://scribe.com/customers",
+    "https://tallyfy.com/scribe-review/"
+  ],
+  "checkedAt": "2026-12-19"
+}

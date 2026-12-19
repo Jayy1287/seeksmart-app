@@ -1,0 +1,74 @@
+{
+  "slug": "sana-learn",
+  "name": "Sana Learn",
+  "vendor": "Sana, a Workday company",
+  "websiteUrl": "https://sanalabs.com/products/sana-learn",
+  "slice": "workplace-learning",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Company learning system with AI course building, live classes, an AI tutor and automatic enrolment from HR records.",
+  "longDescription": "Sana Learn replaces a company's learning system, course-writing tool and virtual classroom with one product. Training staff give it documents and it drafts interactive courses, which they edit together and translate. It enrols people automatically from HR data, such as job, country or start date, reminds them and reports who has finished. Learners can search company material and ask an AI tutor questions about a course. Workday bought Sana in November 2025, but Sana Learn still connects to other HR systems and is sold separately. It suits companies of several hundred people or more with a dedicated learning team.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It links to live HR records, enrols the right people, chases them and keeps the completion record. An assistant can draft a course but cannot assign it to 2,000 staff or prove who finished.",
+    "assistantInstead": "If you only need one course outline or quiz, ChatGPT or Claude can draft it for a document or shared drive."
+  },
+  "bestFor": "Companies with 300 or more staff replacing an older learning system and several separate course tools.",
+  "notFor": "Firms under 300 people, or those wanting a short contract and public fixed prices.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Plans start at 300 users. The site gives an indicative price per person by country and headcount, based on a three-year contract plus a one-off set-up fee. Checked 19 December 2026.",
+  "integrations": [
+    "Workday HCM",
+    "SAP SuccessFactors",
+    "BambooHR",
+    "Personio",
+    "Salesforce",
+    "Microsoft Teams",
+    "Go1",
+    "Okta"
+  ],
+  "alternatives": [
+    "360Learning",
+    "Docebo",
+    "Disprz"
+  ],
+  "useCases": [
+    {
+      "slug": "learning-and-enablement",
+      "fitScore": 91,
+      "bestFor": "Induction and continuing training for a large, spread-out workforce.",
+      "limitations": "The minimum size and three-year pricing rule out small firms, and moving old courses takes effort.",
+      "implementationNote": "Pilot new-starter training in one country, with enrolment driven by your HR data."
+    },
+    {
+      "slug": "training-content",
+      "fitScore": 82,
+      "bestFor": "Several experts building and translating interactive courses together.",
+      "limitations": "Drafted courses still need an expert to check facts and cut padding.",
+      "implementationNote": "Turn one existing slide deck into a course and compare the hours with your current method."
+    }
+  ],
+  "evidence": "Analyst Josh Bersin, whose firm is a customer and partner, runs 750+ courses on it and says programmes take days, not months; Workday completed its purchase in November 2025.",
+  "sources": [
+    "https://sanalabs.com/products/sana-learn/",
+    "https://sanalabs.com/products/sana-learn/pricing",
+    "https://sanalabs.com/products/sana-learn/integrations",
+    "https://joshbersin.com/2025/09/workday-acquires-sana-to-transform-its-learning-platform-and-much-more/"
+  ],
+  "checkedAt": "2026-12-19"
+}

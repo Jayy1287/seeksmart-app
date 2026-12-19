@@ -1,0 +1,78 @@
+{
+  "slug": "axonify",
+  "name": "Axonify",
+  "vendor": "Axonify",
+  "websiteUrl": "https://axonify.com",
+  "slice": "workplace-learning",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Daily few-minute training for shop, warehouse and call-centre staff that keeps asking each person what they forget.",
+  "longDescription": "Axonify gives frontline workers a few short questions each shift and adapts them to what that person keeps getting wrong, so knowledge is refreshed and not taught once. Points and leaderboards encourage people to return. The same app carries announcements, an assistant that answers procedure questions from approved company material in more than 60 languages, and, on the top package, store checks that trigger follow-up tasks or training. Max Coach, released in September 2026, adds AI role-play for customer conversations. Managers see which sites and topics are weak. Large grocery, retail, logistics and finance employers use it.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It remembers every worker's answers over months, picks tomorrow's questions from them and shows weak spots by site. An assistant has no lasting record of a workforce and nobody opens it at the start of each shift.",
+    "assistantInstead": "For a one-off quiz before a busy season, ask ChatGPT or Claude to write questions and use a free form tool."
+  },
+  "bestFor": "Employers with many hourly staff where mistakes cost money or cause injury, such as grocery, warehousing and retail.",
+  "notFor": "Office teams, small shops, or training that calls for long study and discussion.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "manufacturing-and-logistics",
+    "banking-and-payments"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only, in three packages: Core, Pro and Premium. Max Coach role-play starts at Pro, and store checks come only with Premium. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Attensi",
+    "Disprz",
+    "eduMe"
+  ],
+  "useCases": [
+    {
+      "slug": "learning-and-enablement",
+      "fitScore": 90,
+      "bestFor": "Keeping safety, product and service knowledge fresh across shifts and sites.",
+      "limitations": "It needs managers to allow a few paid minutes each shift, or use falls away.",
+      "implementationNote": "Choose one costly mistake, load questions about it and track incidents at pilot and comparison sites."
+    },
+    {
+      "slug": "employee-support",
+      "fitScore": 71,
+      "bestFor": "Answering procedure questions on the shop floor in many languages.",
+      "limitations": "Answers are only as good as the approved documents loaded, and pay queries need HR.",
+      "implementationNote": "Load the twenty most used procedures and review unanswered questions weekly."
+    },
+    {
+      "slug": "roleplay-practice",
+      "fitScore": 68,
+      "bestFor": "Adding brief customer practice for staff who already use Axonify.",
+      "limitations": "Released only in September 2026, with no published results yet.",
+      "implementationNote": "Attach one scenario to an existing course and compare scores on the second attempt."
+    }
+  ],
+  "evidence": "Training Industry covered its November 2026 release; the widely quoted fall in Walmart warehouse injuries is Axonify's own case study, and AT&T, Kroger and Foot Locker give named endorsements.",
+  "sources": [
+    "https://axonify.com/",
+    "https://axonify.com/platform/",
+    "https://axonify.com/pricing/",
+    "https://axonify.com/customers/",
+    "https://axonify.com/platform/whats-new/",
+    "https://trainingindustry.com/press-release/measurement-and-analytics/axonify-launches-analytics-assistant-putting-actionable-real-time-frontline-data-a-question-away/"
+  ],
+  "checkedAt": "2026-12-19"
+}
