@@ -1,0 +1,162 @@
+{
+  "slice": "video-editing",
+  "checkedAt": "2026-12-20",
+  "summary": "AI is a real help with the slow parts of editing: logging footage, cutting speech by its transcript, captions, repairing weak pictures and pulling short clips from long recordings. It is much weaker at judging story, humour and context, so a person should choose the moments and watch every clip before it goes out. Sports and broadcast teams gain most at volume; someone making one video a month may need only a free editor.",
+  "useCases": [
+    {
+      "slug": "video-editing",
+      "outcome": "Raw footage becomes a clear, watchable video with clean sound and captions in far less time.",
+      "painPoints": [
+        "Hours go on finding usable shots and cutting out pauses and mistakes",
+        "Dark, blurry or noisy footage cannot be filmed again",
+        "Professional editing programs take weeks to learn"
+      ],
+      "requiredInputs": [
+        "The original footage and sound files, with a backup copy",
+        "A short note of who the video is for and how long it should be",
+        "Permission from the people shown, and rights to any music"
+      ],
+      "successMetrics": [
+        "Hours from filming to finished video",
+        "Number of correction rounds before approval",
+        "Share of viewers still watching at the halfway point"
+      ],
+      "implementationSteps": [
+        "Pick one real video and write down how long it takes to edit now",
+        "Choose a phone, transcript-based or full editor to match the footage, and use its free version or trial",
+        "Let the software do the first cut and captions, then fix story, names and sound yourself",
+        "Watch the full export on a phone and a computer, and compare the time spent"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I've got hours of filming on my phone and no idea how to turn it into a video",
+        "How do I cut out all the ums and long pauses from my talk?",
+        "Our wedding video came out dark and grainy, can anything fix it?",
+        "I have my grandad's old tapes and want them to look better on the telly",
+        "I need writing on the screen so people can watch with the sound off",
+        "It takes me all weekend to edit one ten-minute lesson",
+        "I filmed three interviews and need to make one short film out of them",
+        "Where is that shot of the red boat? I have two hundred files to look through"
+      ]
+    },
+    {
+      "slug": "clip-repurposing",
+      "outcome": "One long recording yields several short clips that make sense on their own and fit each social network.",
+      "painPoints": [
+        "Good moments stay buried in hour-long recordings",
+        "Wide video looks wrong on a phone held upright",
+        "Cutting and captioning each clip by hand takes longer than the event itself"
+      ],
+      "requiredInputs": [
+        "A finished long recording with clear speech or action",
+        "Agreement from speakers, players or guests that clips may be shared",
+        "A caption style, a logo and the places you plan to post"
+      ],
+      "successMetrics": [
+        "Usable clips produced from each hour of recording",
+        "Minutes of staff time spent on each clip",
+        "Views or enquiries compared with your usual posts"
+      ],
+      "implementationSteps": [
+        "Load one past recording and mark the five moments you would choose yourself",
+        "Run a clipping tool and compare its choices with yours",
+        "Watch each clip in full, checking that it starts and ends sensibly and is fair to the speaker",
+        "Post two clips a week for a month and keep the style that does best"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-3 days",
+      "asks": [
+        "I do an hour-long podcast and want little bits of it for Instagram",
+        "Can something pick the best parts of our Sunday sermon for Facebook?",
+        "We recorded a webinar and nobody will sit through the whole thing",
+        "I want the goals from our match without watching it all again",
+        "How do people make those upright videos with the words popping up?",
+        "My video is wide and the heads get chopped off on TikTok",
+        "We have twenty years of old programmes and can't find anything in them",
+        "I spoke at a conference and need a one-minute version to send people"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "turn-recordings-into-weekly-clips",
+      "name": "Turn one recording into a month of short clips",
+      "description": "Use talks, podcasts, lessons or services you already record as the source for regular short posts. Software proposes and captions the clips; one person approves them.",
+      "painPoint": "Long recordings take effort to make and are then seen by very few people.",
+      "expectedBenefit": "Steady posts from work already done, with less need to film something new each week.",
+      "startingPoint": "Take your best recording from this year and ask a clipping tool for ten clips. Keep only the ones you would be happy to share.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1 week",
+      "successMetrics": [
+        "Approved clips per recording",
+        "Staff minutes per published clip",
+        "Views compared with ordinary posts"
+      ],
+      "businessFunction": "creative-production",
+      "industries": [
+        "media-and-creators",
+        "education-and-training",
+        "nonprofits",
+        "consulting-and-agencies"
+      ],
+      "useCases": [
+        "clip-repurposing",
+        "social-media-content"
+      ]
+    },
+    {
+      "slug": "speed-up-first-interview-cut",
+      "name": "Shorten the first cut of interview films",
+      "description": "Let software transcribe, label and assemble a first version of interview footage, then have an editor shape the story in the usual program.",
+      "painPoint": "Editors spend days logging interviews before any creative work starts.",
+      "expectedBenefit": "More of the editor's time goes on story, pace and sound rather than searching and sorting.",
+      "startingPoint": "Rerun a finished project and compare the software's chosen quotes with the ones your editor used.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Hours from filming to first cut",
+        "Share of suggested quotes kept in the final film"
+      ],
+      "businessFunction": "creative-production",
+      "industries": [
+        "media-and-creators",
+        "consulting-and-agencies",
+        "education-and-training"
+      ],
+      "useCases": [
+        "video-editing"
+      ]
+    },
+    {
+      "slug": "reopen-video-archive",
+      "name": "Make an old video archive searchable",
+      "description": "Index years of programmes, matches or event footage so staff can find moments by describing them and reuse them in new work.",
+      "painPoint": "Valuable footage sits on drives because nobody knows what is there.",
+      "expectedBenefit": "Faster answers to footage requests and new material from film you already own.",
+      "startingPoint": "Index one series or season, then test it with twenty requests your team has had before. Check rights before reusing anything.",
+      "effortLevel": "HIGH",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-3 months",
+      "successMetrics": [
+        "Minutes taken to find a requested shot",
+        "Archive clips reused each month"
+      ],
+      "businessFunction": "creative-production",
+      "industries": [
+        "media-and-creators",
+        "games-and-entertainment",
+        "public-sector"
+      ],
+      "useCases": [
+        "clip-repurposing",
+        "video-editing"
+      ]
+    }
+  ],
+  "gaps": "Veo, the camera that films amateur matches and clips goals, was the strongest candidate left out: its pages showed no prices and the only independent article opened dates from 2021. Sermon and game-stream clippers had mostly vendor-written or mixed evidence. One search in Portuguese for Brazilian clipping tools found none with independent proof, and no Indian, African or Arabic editor was tested in depth. Final Cut Pro and Clipchamp were not researched in full. Adobe and Jumper prices rest partly on a March 2026 guide."
+}

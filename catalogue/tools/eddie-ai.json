@@ -1,0 +1,79 @@
+{
+  "slug": "eddie-ai",
+  "name": "Eddie AI",
+  "vendor": "Eddie AI",
+  "websiteUrl": "https://www.heyeddie.ai",
+  "slice": "video-editing",
+  "categorySlug": "video",
+  "shortDescription": "Logs interview footage and builds a rough cut you can finish in Premiere, Resolve, Final Cut or Avid.",
+  "longDescription": "Eddie AI does the work an assistant editor does before the real edit begins. You load interviews and supporting shots, and it transcribes every speaker, labels each clip, lines up several cameras and finds strong quotes. You then describe the story or supply a script, and it lays out a first cut in sections that you can revise by typing notes. The timeline goes to Premiere Pro, DaVinci Resolve, Final Cut Pro or Avid with the original files reconnected. It runs on the web, Mac, Windows and iPhone, and can be directed from Claude or ChatGPT. Documentary makers, corporate video teams, universities and churches use it on hours of talking footage. A person still has to check that cut-down quotes keep their meaning.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It watches and transcribes hours of footage, keeps the timecode and hands over an editable timeline tied to the original files. A chat assistant can direct it, but does not hold the media or make the timeline.",
+    "assistantInstead": "If you already have a transcript and just want the best quotes marked, ChatGPT or Claude can list them for you to find by hand."
+  },
+  "bestFor": "Editors and producers with hours of interviews who lose days to logging and the first assembly.",
+  "notFor": "Music videos, drama and action pieces where the pictures rather than the words decide the cut.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "media-and-creators",
+    "consulting-and-agencies",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 25,
+  "pricingNote": "500 free credits. Web plans start at $25 a month for 4 edits. Desktop and plug-ins use credits that do not expire: $15 for 1,500, about two hours of footage before editing. Checked 20 December 2026.",
+  "integrations": [
+    "Adobe Premiere Pro",
+    "DaVinci Resolve",
+    "Final Cut Pro",
+    "Avid Media Composer",
+    "Frame.io",
+    "iconik",
+    "Google Drive",
+    "Dropbox"
+  ],
+  "alternatives": [
+    "Quickture",
+    "Descript",
+    "Jumper"
+  ],
+  "useCases": [
+    {
+      "slug": "video-editing",
+      "fitScore": 85,
+      "bestFor": "Logging and first rough cuts of interviews, documentaries and corporate films.",
+      "limitations": "Stops at a rough cut for demanding work, and the credit cost rises with hours imported and changes asked for.",
+      "implementationNote": "Run one finished project through it and compare its selects with yours before using it on paid work."
+    },
+    {
+      "slug": "clip-repurposing",
+      "fitScore": 75,
+      "bestFor": "Cutting captioned upright clips from footage it has already logged.",
+      "limitations": "A dedicated clipping service is quicker if you have one finished recording and no need for an editing program.",
+      "implementationNote": "Write down who the clip is for and the one point it must make, then ask for three versions."
+    }
+  ],
+  "evidence": "Jonny Elwyn tested it for MASV in 2026: three hours of interviews loaded in about 15 minutes, with an accurate summary. CineD covered its August 2026 update separately.",
+  "sources": [
+    "https://www.heyeddie.ai/",
+    "https://www.heyeddie.ai/pricing",
+    "https://masv.io/blog/best-ai-video-editor",
+    "https://www.cined.com/eddie-ai-overhauled-pay-as-you-go-pricing-editing-from-claude-and-chatgpt-and-an-iphone-app/"
+  ],
+  "checkedAt": "2026-12-20"
+}

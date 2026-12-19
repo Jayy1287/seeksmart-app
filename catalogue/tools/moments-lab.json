@@ -1,0 +1,70 @@
+{
+  "slug": "moments-lab",
+  "name": "Moments Lab",
+  "vendor": "Moments Lab",
+  "websiteUrl": "https://www.momentslab.com",
+  "slice": "video-editing",
+  "categorySlug": "video",
+  "shortDescription": "Indexes a broadcaster's whole video archive so staff can find a moment by describing it, then cut and publish it.",
+  "longDescription": "Moments Lab is for organisations sitting on thousands of hours of programmes, news or event footage. It analyses speech, faces, places and action across the archive and new material, and learns the characters and running stories in a series. Producers ask for a moment in ordinary words, get matching clips, assemble them in a browser, add captions and branding, reframe for phones and publish. Original files can stay in existing storage, and a panel brings the search into Premiere Pro. News channels, production companies, sports federations and event organisers use it. Descriptions made by the software can be wrong, so staff should confirm who and what is shown before using a clip, above all in news.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It continuously indexes very large private video archives by picture and sound and connects to the storage and editing systems already in use. An assistant cannot watch or search thousands of hours of your own footage.",
+    "assistantInstead": "If you have a few recordings with transcripts, upload the text to ChatGPT or Claude and ask where the useful passages are."
+  },
+  "bestFor": "Broadcasters, producers, sports bodies and large brands with years of footage that nobody can search.",
+  "notFor": "Individual creators and small firms with a handful of videos, for whom a clipping service costs far less.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are published; a demonstration and quotation are needed. Checked 20 December 2026.",
+  "integrations": [
+    "Adobe Premiere Pro",
+    "Amazon S3"
+  ],
+  "alternatives": [
+    "WSC Sports",
+    "Jumper",
+    "TwelveLabs"
+  ],
+  "useCases": [
+    {
+      "slug": "clip-repurposing",
+      "fitScore": 86,
+      "bestFor": "Finding and cutting moments across a whole back catalogue rather than one file at a time.",
+      "limitations": "Priced and set up for organisations, and results depend on how well the archive is loaded and labelled.",
+      "implementationNote": "Index one well-known series first and test it with twenty searches your archive staff already know the answers to."
+    },
+    {
+      "slug": "media-monitoring",
+      "fitScore": 60,
+      "bestFor": "Searching your own incoming and archived news footage.",
+      "limitations": "Covers only video you hold or feed in; it does not track what other outlets publish.",
+      "implementationNote": "Connect the daily news feed and agree how long footage stays searchable."
+    }
+  ],
+  "evidence": "Broadcast magazine reported in April 2026 that ITN uses it across 5 News to index the entire archive and daily video, with people kept in the loop.",
+  "sources": [
+    "https://www.momentslab.com/",
+    "https://www.broadcastnow.co.uk/tech/itn-deploys-moments-lab-ai-for-5-news-archive/5215718.article"
+  ],
+  "checkedAt": "2026-12-20"
+}

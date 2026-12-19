@@ -1,0 +1,70 @@
+{
+  "slug": "wsc-sports",
+  "name": "WSC Sports",
+  "vendor": "WSC Sports",
+  "websiteUrl": "https://wsc-sports.com",
+  "slice": "video-editing",
+  "categorySlug": "video",
+  "shortDescription": "Turns live and archived sports broadcasts into highlights for leagues, clubs and broadcasters within minutes.",
+  "longDescription": "WSC Sports watches a live match feed and identifies goals, baskets, saves and other events with models trained for dozens of sports. Rules set by the league or broadcaster then build finished videos: a match recap, every action by one player, a sponsor version or an upright cut for phones. Staff can adjust clips in its own editor, search past seasons, and send the results to apps, websites and social channels in several languages. It is used by leagues, rights holders and broadcasters that need many versions of every fixture during and straight after play. An editor should still check names, scores and disputed incidents before anything goes out.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously",
+      "professional-output"
+    ],
+    "why": "It recognises events in a live broadcast for each sport and issues finished clips for every player and channel without an editor cutting each one. A chat assistant cannot monitor a live feed at that scale.",
+    "assistantInstead": "If you film one local match a week, pick the moments yourself and ask an assistant to write the captions and match report."
+  },
+  "bestFor": "Leagues, federations, clubs and broadcasters with rights to many fixtures and a small digital team.",
+  "notFor": "Amateur clubs and parents filming one team, who need a camera and a low price more than a broadcast platform.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are published; contact WSC Sports for a demonstration and quotation. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Magnifi",
+    "Opta Pulse",
+    "Spiideo",
+    "Grabyo"
+  ],
+  "useCases": [
+    {
+      "slug": "clip-repurposing",
+      "fitScore": 92,
+      "bestFor": "Automatic highlights from many live fixtures, in versions for each player and channel.",
+      "limitations": "Sport only, sold by quotation to organisations that hold broadcast rights.",
+      "implementationNote": "Start with one competition, agree the rules for what counts as a highlight, and have an editor review the first month."
+    },
+    {
+      "slug": "social-media-content",
+      "fitScore": 70,
+      "bestFor": "Feeding a league's social channels during and after play.",
+      "limitations": "Does not plan campaigns, answer comments or handle posts that are not about match footage.",
+      "implementationNote": "Decide which clips may go out without approval and which must wait for a person."
+    }
+  ],
+  "evidence": "Sportcal reported in December 2025 that more than 490 leagues, teams and broadcasters use it, and that the Swiss National League signed for six years with all 14 clubs.",
+  "sources": [
+    "https://wsc-sports.com/",
+    "https://wsc-sports.com/platform/",
+    "https://www.sportcal.com/news/wsc-sports-and-swiss-ice-hockey-league-partner-in-long-term-deal/",
+    "https://www.sportcal.com/media/nwsl-partners-with-wsc-sports-on-ai-content/"
+  ],
+  "checkedAt": "2026-12-20"
+}

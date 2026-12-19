@@ -1,0 +1,74 @@
+{
+  "slug": "adobe-premiere",
+  "name": "Adobe Premiere",
+  "vendor": "Adobe",
+  "websiteUrl": "https://www.adobe.com/products/premiere.html",
+  "slice": "video-editing",
+  "categorySlug": "video",
+  "shortDescription": "The standard paid editor for professional video, with footage search, text-based cutting and generated fill shots.",
+  "longDescription": "Adobe Premiere is the program many broadcasters, agencies and film editors work in every day. You cut camera files on a timeline or by editing the transcript, then finish colour, sound and captions and export for any channel. Trained tools search footage by describing a shot, cut a person or object out of a moving picture, reframe for phones, translate captions and separate two people talking over each other. Its assistant sorts media into folders, renames clips and lays out a rough cut. Newer tools generate a missing shot or sound effect inside the timeline. It connects with After Effects and Photoshop, and hundreds of plug-ins exist for it. Teams choose it when files must pass between several editors and suppliers.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "specialised-model"
+    ],
+    "why": "It works on your original footage inside a full editing timeline, tracking objects frame by frame and exporting files that broadcasters accept. An assistant cannot open, cut or deliver that project.",
+    "assistantInstead": "If you need a script, shot list, interview questions or an explanation of an export setting, an assistant answers without a subscription."
+  },
+  "bestFor": "Working editors, agencies and media teams who swap project files with others and already use Adobe programs.",
+  "notFor": "Occasional users, who will pay every month for far more than they need and face a long learning curve.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 34.49,
+  "pricingNote": "MASV's March 2026 guide lists the single app at $34.49 a month, with a lower rate for a yearly commitment. Adobe's page shows $35.99 per business licence and a 7-day trial; its personal price changes by country. Checked 20 December 2026.",
+  "integrations": [
+    "After Effects",
+    "Photoshop",
+    "Illustrator"
+  ],
+  "alternatives": [
+    "DaVinci Resolve",
+    "Final Cut Pro",
+    "Avid Media Composer"
+  ],
+  "useCases": [
+    {
+      "slug": "video-editing",
+      "fitScore": 90,
+      "bestFor": "Professional editing where projects move between several people and Adobe programs.",
+      "limitations": "Costs a subscription for as long as you need to open your projects, and takes real practice.",
+      "implementationNote": "Try the transcript editing and footage search on one live project during the trial before moving a team over."
+    },
+    {
+      "slug": "clip-repurposing",
+      "fitScore": 66,
+      "bestFor": "Reframing and captioning versions of a film you have already edited there.",
+      "limitations": "You choose the moments yourself; it is not built to pull a week of posts from one recording.",
+      "implementationNote": "Duplicate the finished sequence, shorten it by hand, then let it reframe and check every shot."
+    }
+  ],
+  "evidence": "Zapier's October 2026 guide, drawn from more than 90 editors, picks it as the best professional editor overall while calling it expensive and complex to master.",
+  "sources": [
+    "https://www.adobe.com/products/premiere.html",
+    "https://blog.adobe.com/en/publish/2026/09/08/generate-create-directly-in-your-timeline-with-new-ai-powered-innovations-in-premiere-after-effects",
+    "https://zapier.com/blog/best-video-editing-software/",
+    "https://masv.io/blog/best-ai-video-editor"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "davinci-resolve",
+  "name": "DaVinci Resolve",
+  "vendor": "Blackmagic Design",
+  "websiteUrl": "https://www.blackmagicdesign.com/products/davinciresolve",
+  "slice": "video-editing",
+  "categorySlug": "video",
+  "shortDescription": "Desktop program for cutting, colouring, mixing and finishing film and video, with a strong free version.",
+  "longDescription": "DaVinci Resolve puts editing, colour correction, visual effects, motion graphics, sound mixing and now photo work in one desktop program. Editors import camera files, cut them on a timeline, match colour between shots and deliver masters for cinema, broadcast or the web. The paid Studio version adds trained models that cut a person out of a shot, separate a voice from background noise, reduce picture noise, enlarge low-resolution clips and search footage by content. Several people can work on one project at once. Film crews, colourists, freelancers and students use it. Work stays on your own computer, and the computer needs a good graphics card for the heavier tools.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "specialised-model"
+    ],
+    "why": "It processes the original camera files on your own machine with models for masking, noise reduction and voice separation, then renders broadcast-grade masters. An assistant cannot grade or deliver footage.",
+    "assistantInstead": "If you only need an explanation of a colour or sound problem, or a list of steps to try, ask ChatGPT or Claude and apply it in the editor you have."
+  },
+  "bestFor": "Anyone willing to learn a full editing program who wants professional colour and sound without a subscription.",
+  "notFor": "People who want a finished clip in ten minutes, or whose laptop is old or has weak graphics.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "The standard version is free. DaVinci Resolve Studio, which holds most of the AI tools, is a one-off $295. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Adobe Premiere",
+    "Final Cut Pro",
+    "Avid Media Composer"
+  ],
+  "useCases": [
+    {
+      "slug": "video-editing",
+      "fitScore": 93,
+      "bestFor": "Full editing, colour and sound finishing in one program, at no cost to start.",
+      "limitations": "Takes weeks to learn, and most of the AI tools need the paid Studio version.",
+      "implementationNote": "Finish one short project in the free version first, and pay for Studio only when you hit a tool you need."
+    },
+    {
+      "slug": "audio-cleanup",
+      "fitScore": 74,
+      "bestFor": "Pulling a voice out of background noise while the sound is still attached to the picture.",
+      "limitations": "Voice isolation and the dialogue separator are in the paid version, and setting them well takes practice.",
+      "implementationNote": "Work on a copy of the track and compare it with the original on headphones before you commit."
+    }
+  ],
+  "evidence": "Film editor Jonny Elwyn's March 2026 comparison for MASV picks it as best for colourists and says its free version has the most powerful feature set of any free editor.",
+  "sources": [
+    "https://www.blackmagicdesign.com/products/davinciresolve",
+    "https://www.blackmagicdesign.com/products/davinciresolve/studio",
+    "https://masv.io/blog/best-ai-video-editor"
+  ],
+  "checkedAt": "2026-12-20"
+}

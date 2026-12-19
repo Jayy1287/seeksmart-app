@@ -19,6 +19,7 @@ it is settled.
 - advertising: Optmyzr rating came from a search summary
 - ecommerce-growth: Photoroom price; Channable read through OMR and Shopify; Botika price is the yearly rate
 - sales-prospecting: Econodata price
+- video-editing: Premiere and Jumper prices are from a March 2026 guide; Vrew's phone-app closure from search results
 - legal-contracts-research: Beck-Noxtua price is from a comparison site; the Jus IA study was run by its maker
 - tax-and-audit: Optro's Forrester marks come from its own page; Avalara's starting price only applies to some sellers
 
@@ -69,7 +70,7 @@ social-and-influence.
 - First reserves: Abnormal AI, SuperAnnotate, CAST Imaging, TestGorilla, Moka AI (for the Asia areas), Entropik Decode, Nabla, HeartFlow, Track3D, Lorikeet
 - Site blocked, vet by hand: NodeZero and McAfee (accepted from independent coverage), Tableau, Julius AI, Superblocks, Rossum, Happy Scribe, Leena AI, EvenUp, Jus AI (accepted from outside reviews), Drata (accepted from trade press), Vincent by Clio, Medallia (pricing page only), Riskified (rejected partly for this), Buildxact, Hand Talk, INDmoney, Envision
 - Suggested for another slice: Tennsa (region-africa), Scaleway and Nebius (region-europe, price pages blocked), ElevenLabs (voice-and-audio), Dify, UMU (region-east-asia), Synthesia (video-generation), Keeper and Basis (tax-and-audit), Botpress (ai-infrastructure)
-- Not vetted: Mindbreeze, Stack Internal, Lark, ServiceNow, ManageEngine, Darwinbox, Buk, Flip, 7shifts (restaurants), Corsearch, CompuMark, MikeLegal, Rocket Lawyer, Klak, OpenCFO, Treasy, LeverPro, Abacum, Runway, Byron, Magnetic, 11x, Orum, Lusha, FullEnrich, Adobe LLM Optimizer, BrightLocal, Replicant, Level AI, Krisp, Bloomreach, Coveo, Inriver, Plytix, FASHN, Cognigy, Channel Talk, Zoho Desk, Lunit, Harrison.ai
+- Not vetted: Veo (match camera), Clipchamp, Final Cut Pro, Mindbreeze, Stack Internal, Lark, ServiceNow, ManageEngine, Darwinbox, Buk, Flip, 7shifts (restaurants), Corsearch, CompuMark, MikeLegal, Rocket Lawyer, Klak, OpenCFO, Treasy, LeverPro, Abacum, Runway, Byron, Magnetic, 11x, Orum, Lusha, FullEnrich, Adobe LLM Optimizer, BrightLocal, Replicant, Level AI, Krisp, Bloomreach, Coveo, Inriver, Plytix, FASHN, Cognigy, Channel Talk, Zoho Desk, Lunit, Harrison.ai
 
 ## Gaps found
 - Bangladesh, Nepal and Sri Lanka; Latin American and Arabic music and healthcare

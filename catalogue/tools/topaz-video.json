@@ -1,0 +1,64 @@
+{
+  "slug": "topaz-video",
+  "name": "Topaz Video",
+  "vendor": "Topaz Labs",
+  "websiteUrl": "https://www.topazlabs.com/topaz-video",
+  "slice": "video-editing",
+  "categorySlug": "video",
+  "shortDescription": "Repairs soft, noisy or low-resolution video and enlarges it, including old family and archive footage.",
+  "longDescription": "Topaz Video improves the picture in footage you already have. It enlarges low-resolution clips to 4K, reduces noise from dark scenes, sharpens soft focus, creates extra frames for slow motion and converts ordinary video to HDR. You choose a model, preview a few seconds, compare settings and render the whole clip. It works as a Mac or Windows program, or as a plug-in for After Effects and DaVinci Resolve, and a web version does the processing on Topaz's servers. Documentary makers, archivists, wedding filmmakers and families with old tapes use it. The models guess missing detail, so faces and small text can come out wrong; do not treat the result as evidence of what was there.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "More than 20 models trained for restoring and enlarging moving pictures work on every frame and export a new file. Chat assistants have no equivalent for rescuing a full-length clip.",
+    "assistantInstead": "If you want to know why your footage looks bad or how to film better next time, an assistant can explain that for nothing."
+  },
+  "bestFor": "Rescuing footage that cannot be filmed again, such as archive reels, weddings and dark event video.",
+  "notFor": "Cutting or assembling a film, or anyone with a basic laptop and hours of video to process.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "media-and-creators",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 29,
+  "pricingNote": "Web version $29 a month with 200 cloud credits; the Topaz Video desktop app is $59 a month; the bundle of all apps is $69 a month. Standard licences limit commercial use to firms under $1M revenue. Checked 20 December 2026.",
+  "integrations": [
+    "After Effects",
+    "DaVinci Resolve",
+    "Adobe Premiere"
+  ],
+  "alternatives": [
+    "DaVinci Resolve Studio",
+    "Adobe Premiere"
+  ],
+  "useCases": [
+    {
+      "slug": "video-editing",
+      "fitScore": 84,
+      "bestFor": "Restoring, enlarging and slowing down weak footage before or after the edit.",
+      "limitations": "Not an editor. Rendering is slow on ordinary computers and the models can invent detail.",
+      "implementationNote": "Test ten seconds that include a face and some lettering, and view at full size before rendering the rest."
+    }
+  ],
+  "evidence": "Jonny Elwyn's 2026 MASV comparison found it saved shots on his own projects and notes the film Secret Mall Apartment used it to turn 320 x 240 footage into 4K.",
+  "sources": [
+    "https://www.topazlabs.com/topaz-video",
+    "https://www.topazlabs.com/pricing",
+    "https://masv.io/blog/best-ai-video-editor"
+  ],
+  "checkedAt": "2026-12-20"
+}

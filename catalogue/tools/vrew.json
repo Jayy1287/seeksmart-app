@@ -1,0 +1,66 @@
+{
+  "slug": "vrew",
+  "name": "Vrew",
+  "vendor": "VoyagerX",
+  "websiteUrl": "https://vrew.ai/en/",
+  "slice": "video-editing",
+  "categorySlug": "video",
+  "shortDescription": "Korean editor that cuts video by editing its subtitles, popular in Korea and Japan for talking videos.",
+  "longDescription": "Vrew turns speech into text and ties each phrase to the picture, so removing a line from the text removes it from the video and leaves the subtitles in place. It also cuts silences, reduces noise, translates subtitles and can replace a misspoken phrase using a copy of the speaker's voice. Newer tools make a first draft from a written idea, with generated pictures, music and narration. The main editor runs on a computer; the phone app closed in July 2026. Teachers, small firms and YouTube creators in Korea and Japan use it for lessons, explainers and subtitled talks. Read the subtitles through before publishing, since names and technical words are often misheard, and copy a voice only with that person's permission.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "specialised-model"
+    ],
+    "why": "It listens to your recording, keeps subtitles and picture in step as you cut, and exports the finished video. An assistant can correct a transcript but leaves the matching video cuts to you.",
+    "assistantInstead": "If you need subtitles translated or proofread and already have the text file, ChatGPT or Claude can do that directly."
+  },
+  "bestFor": "Teachers, small firms and creators making subtitled talking videos in Korean or Japanese on a tight budget.",
+  "notFor": "Music, drama or sport with little speech, people who edit on a phone, and English-only teams who need shared editing.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "media-and-creators",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 9.92,
+  "pricingNote": "Free plan has 200 credits a month, up to 200 minutes of transcription, with a watermark. Light is $118.99 a year, which is $9.92 a month; the month-to-month price was not visible. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Descript",
+    "CapCut"
+  ],
+  "useCases": [
+    {
+      "slug": "video-editing",
+      "fitScore": 80,
+      "bestFor": "Cutting and subtitling Korean or Japanese speech by editing text.",
+      "limitations": "Simple picture tools compared with a full editor, and credits are shared between every AI feature.",
+      "implementationNote": "Start with a ten-minute talk, correct names in the text, cut silences, then read every subtitle once at normal speed."
+    },
+    {
+      "slug": "east-asian-language-ai",
+      "fitScore": 74,
+      "bestFor": "Making subtitled video in Korean and Japanese.",
+      "limitations": "It is a video editor, not a general language service, and translated subtitles need a native reader.",
+      "implementationNote": "Compare its transcript of one real recording with your present subtitle method before paying."
+    }
+  ],
+  "evidence": "The Japanese trade site ITmedia reviewed it in June 2025 and reported 1.5 million sign-ups, about 60% in Korea and 30% in Japan; release notes show version 5.0 out by December 2026.",
+  "sources": [
+    "https://vrew.ai/en/",
+    "https://www.itmedia.co.jp/news/articles/2506/26/news115.html",
+    "https://docs.channel.io/vrew-us/en/articles/Vrew-500-Update-8fc4450f"
+  ],
+  "checkedAt": "2026-12-20"
+}
