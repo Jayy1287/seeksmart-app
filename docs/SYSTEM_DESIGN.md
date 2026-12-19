@@ -141,12 +141,37 @@ adjustments for budget, technical comfort and the systems already in use.
    "slow response", so free text cannot be used as input.
 3. **The weights are judgement, not measurement.** No labelled examples exist
    to show that one set of weights beats another.
+4. **A third of the catalogue has made-up fit scores.** `prisma/seed.ts` gives
+   its 90 base tools 86 if featured and 74 if not, for every use case. The audit
+   treats these as real, so DeepL (translation) can rank near the top for
+   customer support. The MCP server reports them as not assessed.
 
 ## 7. Search
 
 The site search and `/api/v1/search` use a case-insensitive substring match.
 The whole query must appear in one field. `chatbot` finds tools, while
 `answer customer emails faster` returns nothing.
+
+The MCP server does not use this. It has its own ranked search, described next.
+
+### MCP server
+
+`/api/mcp` lets AI assistants use the catalogue through six read-only tools.
+See [MCP.md](MCP.md) for setup.
+
+```text
+POST /api/mcp -> origin and rate checks -> createSeekSmartMcpServer
+              -> getCatalogue (in-memory copy, refreshed every 10 minutes)
+              -> searchIndex (BM25: rare words count more, word order ignored)
+```
+
+- **The calling assistant supplies the AI.** SeekSmart only returns data, so a
+  call has no model cost.
+- **Requests rarely touch Postgres.** One load per server instance serves
+  everything for ten minutes. If a refresh fails, the old copy keeps serving.
+- **Stateless.** Each request builds a fresh server, which suits serverless.
+- **`notFor` and limitations are not searched.** They name jobs a tool is bad
+  at, so matching them would recommend the wrong tool.
 
 ## 8. Rendering and caching
 
@@ -184,9 +209,10 @@ fetch logos, capture screenshots and upload both to Supabase Storage.
 
 ## 11. Quality checks
 
-CI runs lint, typecheck and one scoring test file. `npm run test:smoke` checks
-that the main routes respond. There are no tests for search, auth, submissions
-or admin, and no measure of recommendation quality.
+CI runs lint, typecheck, the scoring tests and the MCP server tests. `npm run test:smoke` checks
+that the main routes respond. `npm run eval:search` scores
+catalogue search on 24 fixed problems. There are no tests for site search, auth,
+submissions or admin, and no measure of audit recommendation quality.
 
 ## 12. Working safely
 

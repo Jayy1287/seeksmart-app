@@ -33,6 +33,29 @@ for (const path of paths) {
   console.log(`${response.status} ${path}`);
 }
 
+// The MCP endpoint must answer a real tool call, which also reads the database.
+const mcpResponse = await fetch(new URL("/api/mcp", baseUrl), {
+  body: JSON.stringify({
+    id: 1,
+    jsonrpc: "2.0",
+    method: "tools/call",
+    params: { arguments: { tool: "chatgpt" }, name: "seeksmart_get_tool" }
+  }),
+  headers: {
+    Accept: "application/json, text/event-stream",
+    "Content-Type": "application/json"
+  },
+  method: "POST"
+});
+const mcpBody = await mcpResponse.text();
+const mcpOk = mcpResponse.ok && mcpBody.includes("pricing_checked_on");
+
+if (!mcpOk) {
+  failures.push(`${mcpResponse.status} POST /api/mcp`);
+}
+
+console.log(`${mcpResponse.status} POST /api/mcp ${mcpOk ? "(tool call ok)" : mcpBody.slice(0, 200)}`);
+
 // Running the audit needs an account: anonymous visitors must be sent to login.
 const gatedPaths = ["/audit/questions", "/audit/questions?industry=ecommerce"];
 

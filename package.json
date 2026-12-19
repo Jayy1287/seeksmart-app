@@ -22,6 +22,8 @@
     "start": "next start",
     "lint": "eslint .",
     "test:recommendations": "tsx src/server/recommendations/scoring.test.ts",
+    "test:mcp": "tsx src/server/mcp/server.test.ts",
+    "eval:search": "tsx scripts/eval-catalogue-search.ts",
     "test:smoke": "node scripts/smoke.mjs",
     "typecheck": "next typegen && tsc --noEmit",
     "prisma:generate": "prisma generate",
@@ -31,6 +33,7 @@
   },
   "dependencies": {
     "@auth/prisma-adapter": "^2.11.2",
+    "@modelcontextprotocol/server": "^2.6.0",
     "@prisma/client": "^5.22.0",
     "@radix-ui/react-dialog": "^1.1.15",
     "clsx": "^2.1.1",
@@ -43,10 +46,11 @@
     "posthog-node": "^5.34.6",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "zod": "^3.24.1"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.2.0",
+    "@modelcontextprotocol/client": "^2.6.0",
     "@types/node": "^22.10.2",
     "@types/react": "^19.0.2",
     "@types/react-dom": "^19.0.2",

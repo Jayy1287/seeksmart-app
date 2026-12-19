@@ -1,0 +1,127 @@
+// Ranked keyword search (BM25F-style) over small in-memory collections.
+// Pure functions: no database, clock, or framework imports.
+
+export type SearchField = { text: string | null | undefined; weight: number };
+
+type IndexedDocument = {
+  length: number;
+  /** Stemmed term -> weighted frequency across all fields. */
+  terms: Map<string, number>;
+};
+
+export type SearchIndex<T> = {
+  averageLength: number;
+  documentFrequency: Map<string, number>;
+  documents: IndexedDocument[];
+  items: T[];
+};
+
+export type SearchHit<T> = {
+  item: T;
+  score: number;
+  /** Query words that matched, so a caller can judge how strong the hit is. */
+  matchedTerms: string[];
+};
+
+const K1 = 1.2;
+const B = 0.6;
+
+const stopWords = new Set(
+  (
+    "a about ai all am an and any are as at be been best but by can could do does " +
+    "for from get good has have help how i in into is it its like looking make me " +
+    "more most my need of on or our so some something that the their them then " +
+    "there these they thing this to tool tools up us use using want we what when " +
+    "which who will with would you your"
+  ).split(" ")
+);
+
+/** Light suffix stripping so "emails"/"email" and "replies"/"reply" meet. */
+export function stem(word: string) {
+  if (word.length <= 3) {
+    return word;
+  }
+  let value = word;
+  if (value.endsWith("ies") && value.length > 4) {
+    value = `${value.slice(0, -3)}y`;
+  } else if (value.endsWith("s") && !/(ss|us|is)$/.test(value)) {
+    value = value.slice(0, -1);
+  }
+  if (value.endsWith("ing") && value.length > 5) {
+    value = undouble(value.slice(0, -3));
+  } else if (value.endsWith("ed") && value.length > 4) {
+    value = undouble(value.slice(0, -2));
+  }
+  return value.length > 3 && value.endsWith("e") ? value.slice(0, -1) : value;
+}
+
+function undouble(value: string) {
+  return /([bdgmnprt])\1$/.test(value) ? value.slice(0, -1) : value;
+}
+
+export function tokenize(text: string) {
+  return (text.toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? []).filter(
+    (word) => !stopWords.has(word)
+  );
+}
+
+export function buildSearchIndex<T>(
+  items: T[],
+  toFields: (item: T) => SearchField[]
+): SearchIndex<T> {
+  const documentFrequency = new Map<string, number>();
+  const documents = items.map((item) => {
+    const terms = new Map<string, number>();
+    let length = 0;
+    for (const { text, weight } of toFields(item)) {
+      for (const word of tokenize(text ?? "")) {
+        const term = stem(word);
+        terms.set(term, (terms.get(term) ?? 0) + weight);
+        length += weight;
+      }
+    }
+    for (const term of terms.keys()) {
+      documentFrequency.set(term, (documentFrequency.get(term) ?? 0) + 1);
+    }
+    return { length, terms };
+  });
+  const totalLength = documents.reduce((sum, { length }) => sum + length, 0);
+
+  return {
+    averageLength: totalLength / Math.max(documents.length, 1) || 1,
+    documentFrequency,
+    documents,
+    items
+  };
+}
+
+/** Best match first. Ties keep the order the items were indexed in. */
+export function searchIndex<T>(
+  index: SearchIndex<T>,
+  query: string
+): SearchHit<T>[] {
+  const queryTerms = new Map(tokenize(query).map((word) => [stem(word), word]));
+  const count = index.documents.length;
+  const hits: SearchHit<T>[] = [];
+
+  index.documents.forEach((document, position) => {
+    let score = 0;
+    const matchedTerms: string[] = [];
+    for (const [term, word] of queryTerms) {
+      const frequency = document.terms.get(term);
+      if (!frequency) {
+        continue;
+      }
+      const containing = index.documentFrequency.get(term) ?? 0;
+      const rarity = Math.log(1 + (count - containing + 0.5) / (containing + 0.5));
+      const lengthPenalty = 1 - B + B * (document.length / index.averageLength);
+      score += (rarity * frequency * (K1 + 1)) / (frequency + K1 * lengthPenalty);
+      matchedTerms.push(word);
+    }
+    if (score > 0) {
+      hits.push({ item: index.items[position], matchedTerms, score });
+    }
+  });
+
+  return hits.sort((a, b) => b.score - a.score);
+}

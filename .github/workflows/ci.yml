@@ -23,3 +23,4 @@ jobs:
       - run: npm run lint
       - run: npm run typecheck
       - run: npm run test:recommendations
+      - run: npm run test:mcp
