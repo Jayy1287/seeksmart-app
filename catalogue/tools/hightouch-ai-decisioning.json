@@ -1,0 +1,73 @@
+{
+  "slug": "hightouch-ai-decisioning",
+  "name": "Hightouch AI Decisioning",
+  "vendor": "Hightouch",
+  "websiteUrl": "https://hightouch.com/platform/ai-decisioning",
+  "slice": "advertising",
+  "categorySlug": "marketing",
+  "shortDescription": "Learns which message, offer, channel and time suits each customer, and sends through the mailing system you already own.",
+  "longDescription": "Hightouch sits between a company's data warehouse and its existing email, text and push tools. Marketers supply approved messages and offers, set a goal and say what is not allowed. The system then tries different combinations for each customer, learns from what they do, and decides what to send next, including whether to send nothing. Results are compared with a group left out of the programme. Reports show which content works for which kinds of people. It suits data teams that do not want to move customer records into another marketing product.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "A reinforcement learning system makes and revises a separate decision for every customer from warehouse data, then acts through your sender. A chat assistant cannot learn from millions of live responses.",
+    "assistantInstead": "If you send a few campaigns a month, ask an assistant to help plan ordinary A/B tests in your current mailer."
+  },
+  "bestFor": "Companies with a well-kept data warehouse, an existing sending tool and many repeat customers.",
+  "notFor": "Firms without a data team or with small lists, because the system needs volume and clean records to learn.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "banking-and-payments",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Usage-based with no public figure; a demonstration is needed. A free tier exists only for basic data syncing, not for this product. Checked 19 December 2026.",
+  "integrations": [
+    "Snowflake",
+    "Databricks",
+    "Google BigQuery",
+    "AWS Redshift"
+  ],
+  "alternatives": [
+    "Braze",
+    "MoEngage"
+  ],
+  "useCases": [
+    {
+      "slug": "email-marketing",
+      "fitScore": 84,
+      "bestFor": "Replacing fixed journeys with per-customer choices while keeping the present mailer.",
+      "limitations": "It does not send messages itself, so you pay for it on top of a sending tool.",
+      "implementationNote": "Pick one measurable goal such as repeat purchase, supply at least ten approved variants and keep a holdout group."
+    },
+    {
+      "slug": "sales-email-personalization",
+      "fitScore": 68,
+      "bestFor": "Choosing product offers for existing customers at high volume.",
+      "limitations": "Made for consumer programmes rather than individual sales emails to business contacts.",
+      "implementationNote": "Limit the first trial to one offer family and set a weekly cap on messages for each person."
+    }
+  ],
+  "evidence": "Vendor sources only: WHOOP is named with a 10% lift in cross-sell conversions, and its lifecycle lead says six weeks taught more than a year of manual tests.",
+  "sources": [
+    "https://hightouch.com/platform/ai-decisioning",
+    "https://hightouch.com/customers",
+    "https://hightouch.com/pricing"
+  ],
+  "checkedAt": "2026-12-19"
+}

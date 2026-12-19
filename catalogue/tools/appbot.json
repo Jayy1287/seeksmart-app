@@ -1,0 +1,71 @@
+{
+  "slug": "appbot",
+  "name": "Appbot",
+  "vendor": "Appbot",
+  "websiteUrl": "https://appbot.co",
+  "slice": "customer-insight",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Follows app store ratings and reviews, sorts them by topic and feeling, and drafts or sends replies.",
+  "longDescription": "Appbot is for companies whose customers speak through app stores. It collects reviews for a firm's own apps and those of rivals from the Apple, Google Play and Microsoft stores, then groups them by topic and by how people feel. Teams can watch ratings change after a release, read common complaints about crashes or billing, and send alerts to Slack or Teams. Higher plans allow replies from inside the tool, with drafts or fixed rules, and questions in plain English. Product managers use it to pick fixes, while support staff use it to answer unhappy users before ratings fall further.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It gathers new reviews for your app and competing apps every day and reads them with a model trained on over 400 million app reviews. An assistant has no steady access to full store review histories.",
+    "assistantInstead": "For a small app with a few reviews a week, copy them into an assistant each month."
+  },
+  "bestFor": "App teams with regular store reviews that want release problems, rival ratings and replies handled in one place.",
+  "notFor": "Businesses without a mobile app, or teams needing to join reviews with sales calls and survey data.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "games-and-entertainment",
+    "banking-and-payments",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 59,
+  "pricingNote": "Small is $59 month to month, or $49 a month billed yearly, for one user. Replies and plain-English questions need Large, from $219 month to month. 14-day free trial. Checked 19 December 2026.",
+  "integrations": [
+    "Slack",
+    "Microsoft Teams",
+    "Zendesk",
+    "Zapier",
+    "Google Chat",
+    "Trello",
+    "Tableau"
+  ],
+  "alternatives": [
+    "AppFollow",
+    "Enterpret",
+    "Chattermill"
+  ],
+  "useCases": [
+    {
+      "slug": "customer-feedback-analysis",
+      "fitScore": 82,
+      "bestFor": "Seeing why app ratings dropped and which complaint appeared after a release.",
+      "limitations": "Covers app stores rather than all customer contact, and useful reply features sit on dearer plans.",
+      "implementationNote": "Add your app and two rivals, then compare the weeks before and after your last release."
+    }
+  ],
+  "evidence": "Vendor sources only: it says more than a quarter of Fortune 100 companies use it and claims 93% accuracy in judging feeling, without publishing the test on the pages read.",
+  "sources": [
+    "https://appbot.co/",
+    "https://appbot.co/plans/"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "brandwatch",
+  "name": "Brandwatch Consumer Research",
+  "vendor": "Brandwatch (Cision)",
+  "websiteUrl": "https://www.brandwatch.com/products/consumer-research/",
+  "slice": "social-and-influence",
+  "categorySlug": "marketing",
+  "shortDescription": "Lets analysts search public posts back to 2008 and sort them by topic, tone, audience and image content.",
+  "longDescription": "Brandwatch Consumer Research is an archive and analysis desk for public online conversation. An analyst writes a query for a brand, product or subject, and the service returns matching posts from social networks, forums, blogs, reviews and news going back to 2008. Posts can be sorted by tone, theme, audience group and pictures containing a logo. Teams can train their own classifiers by example, build dashboards and set alerts for unusual spikes. Its Iris assistant helps write queries and summarises charts. Research, insight and communications teams at large brands and agencies use it for market questions as well as reputation.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It holds over 1.4 trillion posts and adds hundreds of millions a day, with image recognition and trainable classifiers on top. Web search in an assistant returns a handful of pages, not a measurable sample.",
+    "assistantInstead": "For a quick sense of how people talk about a product, ask ChatGPT or Claude to search reviews and forum threads and summarise them."
+  },
+  "bestFor": "Insight and communications teams who ask research questions of years of conversation and have an analyst to run it.",
+  "notFor": "Small firms that only want to know when they are mentioned; the cost and query-writing are out of proportion.",
+  "audience": [
+    "enterprise",
+    "mid-market"
+  ],
+  "industries": [
+    "consulting-and-agencies",
+    "retail-and-hospitality",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are published; each product needs a sales quotation. Checked 19 December 2026.",
+  "integrations": [
+    "Claude and other assistants via Cision MCP"
+  ],
+  "alternatives": [
+    "Lumen by Talkwalker",
+    "YouScan",
+    "Sprinklr",
+    "Meltwater"
+  ],
+  "useCases": [
+    {
+      "slug": "social-listening",
+      "fitScore": 91,
+      "bestFor": "Deep, historical analysis of brands, categories and audiences.",
+      "limitations": "Needs a trained user to write good queries, and network access rules limit what can be collected.",
+      "implementationNote": "Agree three business questions first, then have one analyst build and test the queries against a hand-checked sample."
+    },
+    {
+      "slug": "consumer-market-research",
+      "fitScore": 80,
+      "bestFor": "Seeing how opinion on a product or habit has shifted over years.",
+      "limitations": "People who post publicly are not a fair sample of all buyers, so pair it with surveys.",
+      "implementationNote": "Compare one finding with existing survey data before using it for a product decision."
+    }
+  ],
+  "evidence": "The BBC is a quoted customer, and Gartner's 2026 review notes its strength in turning conversation into insight, though it ranks the wider suite as a Niche Player.",
+  "sources": [
+    "https://www.brandwatch.com/products/consumer-research/",
+    "https://www.brandwatch.com/plans/",
+    "https://www.cxtoday.com/community-social-engagement/gartner-magic-quadrant-for-social-media-management-and-listening-2026-the-rundown/"
+  ],
+  "checkedAt": "2026-12-19"
+}

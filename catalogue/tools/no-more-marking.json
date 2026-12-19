@@ -51,10 +51,11 @@
       "implementationNote": "Run one year group with a 10% human share and read the cases where people and AI disagree"
     }
   ],
-  "evidence": "Vendor sources only: company figures reported by the press show AI agreeing with teachers 81% of the time in an early writing trial and 77% in history, against 85 to 87% between people.",
+  "evidence": "Vendor sources only: in a company trial of 70,000 scripts from 177 UK secondary schools, AI agreed with 83% of teachers' decisions, about the same as teachers with each other; in history it was 77%.",
   "sources": [
     "https://www.nomoremarking.com/pricing",
     "https://nomoremarking.com/cj-ai",
+    "https://www.edtechinnovationhub.com/news/ai-matches-teacher-judgments-in-new-no-more-marking-writing-assessment-trial",
     "https://help.nomoremarking.com/en/article/work-with-no-more-marking-in-2026-27-england-wales-aa22ma/",
     "https://www.edtechinnovationhub.com/news/no-more-marking-reports-new-findings-from-national-ai-assessment-projects"
   ],

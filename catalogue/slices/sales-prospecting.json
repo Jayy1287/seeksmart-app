@@ -1,0 +1,175 @@
+{
+  "slice": "sales-prospecting",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most where it sits on data an assistant cannot reach: contact databases, building permits, shop records and website visits. It also helps with steady follow-up by email and phone. It does not fix a weak offer, accuracy varies a lot by country, and sending more messages often lowers replies and can break local marketing law.",
+  "useCases": [
+    {
+      "slug": "lead-enrichment",
+      "outcome": "A short, checked list of the right companies and people, with working contact details and a reason to approach each one.",
+      "painPoints": [
+        "Hours go on hunting for names and phone numbers one website at a time",
+        "Bought lists are out of date, so emails bounce and calls reach the wrong person",
+        "Nobody can tell which prospects are worth ringing first"
+      ],
+      "requiredInputs": [
+        "A description of your best existing customers",
+        "The regions, sectors and job roles you sell to",
+        "A do-not-contact list and your present customer list"
+      ],
+      "successMetrics": [
+        "Share of emails that bounce",
+        "Share of calls that reach the right person",
+        "Hours spent building each list"
+      ],
+      "implementationSteps": [
+        "Write down what your ten best customers have in common",
+        "Test two sources on the same 100 prospects and count the errors",
+        "Buy credits only for the source that works in your market",
+        "Recheck details before each campaign and delete people who object"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I need more customers but I do not know who to contact",
+        "How do I find the phone number of the person who decides",
+        "I want a list of builders in my area who are busy right now",
+        "We bought a list and half the emails bounced",
+        "How can I see which companies looked at my website",
+        "I sell to online shops, where do I find them all",
+        "Our customer list is full of people who have left their jobs",
+        "Find me firms like my best customers"
+      ]
+    },
+    {
+      "slug": "sales-outreach",
+      "outcome": "Every suitable prospect gets a timely first contact and a sensible number of follow-ups, and nobody who replies is forgotten.",
+      "painPoints": [
+        "Follow-up stops after one try because everyone is busy",
+        "Calls are mostly voicemail, so a morning yields two conversations",
+        "Messages land in spam and nobody notices"
+      ],
+      "requiredInputs": [
+        "A checked contact list",
+        "A clear offer and a reason to get in touch",
+        "A separate sending domain or phone line, and the marketing rules for each country"
+      ],
+      "successMetrics": [
+        "Replies and meetings per 100 people contacted",
+        "Live conversations per hour of calling",
+        "Complaints and opt-outs"
+      ],
+      "implementationSteps": [
+        "Choose one channel your buyers really answer",
+        "Write three to five short steps and set them to stop on any reply",
+        "Start with 20 to 30 people a day and watch bounces and complaints",
+        "Review replies weekly and drop what does not work"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "3-6 weeks",
+      "asks": [
+        "I never get round to chasing people who asked for a price",
+        "I hate cold calling and only ever reach voicemail",
+        "How do I email a lot of businesses without ending up in spam",
+        "People say call me next month and I forget",
+        "I am on my own and have no time to look for new work",
+        "How do I contact companies politely without being a pest",
+        "We need more meetings but cannot afford another sales person",
+        "Is there something that rings people for me and puts me on when they pick up"
+      ]
+    },
+    {
+      "slug": "sales-email-personalization",
+      "outcome": "Messages that mention something true and relevant about the reader, written in minutes and checked by a person.",
+      "painPoints": [
+        "Everyone gets the same email and nobody answers",
+        "Researching each company properly takes twenty minutes",
+        "AI-written emails sound alike and sometimes state wrong facts"
+      ],
+      "requiredInputs": [
+        "Examples of your own emails that got replies",
+        "One or two reliable facts about each prospect",
+        "A person to approve drafts before sending"
+      ],
+      "successMetrics": [
+        "Reply rate against your standard email",
+        "Minutes spent per message",
+        "Factual errors found when checking"
+      ],
+      "implementationSteps": [
+        "Pick one kind of fact that matters to your offer, such as a new site or hire",
+        "Have the tool find it with a link to the source",
+        "Draft short messages from your own examples",
+        "Send half with the fact and half without, then compare replies"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "Nobody answers my emails",
+        "I do not know what to write to a company I have never met",
+        "How do I make my emails sound less like a robot",
+        "It takes me all morning to write five good emails",
+        "I want to mention something about their business but have no time to look it up",
+        "My sales letters all sound the same",
+        "What do I say to get a reply from a busy manager"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "find-buyers-before-rivals",
+      "name": "Find buyers before rivals do",
+      "description": "Use live records, such as building permits, shop app changes or visits to your own website, to contact firms at the moment they are likely to need you.",
+      "painPoint": "By the time you hear about a job, someone else has already quoted.",
+      "expectedBenefit": "Fewer, better-timed approaches and more conversations that start with a real need.",
+      "startingPoint": "Pick one signal that came before your last five sales, and test it on a free plan for a month.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Share of approaches that become conversations",
+        "Days between the signal and first contact"
+      ],
+      "businessFunction": "sales",
+      "industries": [
+        "construction-and-engineering",
+        "manufacturing-and-logistics",
+        "ecommerce",
+        "professional-services"
+      ],
+      "useCases": [
+        "lead-enrichment",
+        "sales-outreach"
+      ]
+    },
+    {
+      "slug": "stop-losing-warm-enquiries",
+      "name": "Stop losing people who showed interest",
+      "description": "Set automatic reminders, calls and messages so that every enquiry and past quote is followed up until the person says yes or no.",
+      "painPoint": "Quotes and enquiries go quiet because nobody has time to ring back.",
+      "expectedBenefit": "More work from enquiries already paid for, without buying new lists.",
+      "startingPoint": "List every quote from the last ninety days without an answer and put those people through a three-step follow-up.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Share of quotes followed up within three days",
+        "Work won from older enquiries"
+      ],
+      "businessFunction": "sales",
+      "industries": [
+        "professional-services",
+        "local-services",
+        "saas-teams",
+        "consulting-and-agencies"
+      ],
+      "useCases": [
+        "sales-outreach",
+        "sales-email-personalization"
+      ]
+    }
+  ],
+  "gaps": "We found no rigorous independent test of contact accuracy across suppliers; most comparisons are written by rivals. Search ran out before we could vet Japanese, Indian, African and Middle Eastern sales databases, fully automatic AI sales agents such as 11x, or Orum, Lusha and FullEnrich. Nothing good enough was found for firms selling to consumers or very small local businesses outside the United States."
+}

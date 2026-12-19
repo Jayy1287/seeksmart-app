@@ -1,0 +1,78 @@
+{
+  "slug": "datasnipper",
+  "name": "DataSnipper",
+  "vendor": "DataSnipper",
+  "websiteUrl": "https://www.datasnipper.com/",
+  "slice": "tax-and-audit",
+  "categorySlug": "finance",
+  "shortDescription": "Excel add-in that matches audit samples to source documents and leaves a clickable reference behind every figure.",
+  "longDescription": "DataSnipper works inside Excel, where most audit testing is documented. You import invoices, contracts, bank statements or confirmations, and it reads them, finds the amounts and dates that match your sample, and links each cell to the exact spot on the page. A reviewer clicks the cell to see the proof. Higher plans add AI extraction across mixed documents, question answering with references, prebuilt agents for common tests, and a cloud workspace where agents run a procedure and wait for review. Extra modules check financial statements and collect client documents. The auditor still reviews each match and signs the work.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "acts-in-systems"
+    ],
+    "why": "It matches hundreds of documents to a sample and writes traceable links into the Excel workpaper, so a reviewer can verify each tick. An assistant can read a few PDFs, but leaves no cell-level evidence trail that an inspector can follow.",
+    "assistantInstead": "For checking a handful of invoices against a list once, upload them to an assistant and spot-check its answers."
+  },
+  "bestFor": "External, internal and government auditors who document tests of detail and controls in Excel.",
+  "notFor": "Teams that do not work in Excel, or that want whole-ledger risk analysis instead of document matching.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "professional-services",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Three plans, Start, Accelerate and Elevate, all by quote; AI features begin at Accelerate. Checked 19 December 2026.",
+  "integrations": [
+    "Microsoft Excel"
+  ],
+  "alternatives": [
+    "Trullion",
+    "Fieldguide",
+    "MindBridge"
+  ],
+  "useCases": [
+    {
+      "slug": "audit-automation",
+      "fitScore": 93,
+      "bestFor": "Vouching samples and controls to documents with a reference for every tick.",
+      "limitations": "Poor scans reduce match quality, and the AI features need a higher plan.",
+      "implementationNote": "Pilot on one high-volume test, such as revenue or expenses, and time it against last year."
+    },
+    {
+      "slug": "compliance-evidence-collection",
+      "fitScore": 74,
+      "bestFor": "Testing internal controls, including SOX work, against gathered evidence.",
+      "limitations": "It tests evidence you supply; client collection is an extra module.",
+      "implementationNote": "Save the test as a template so the next quarter repeats it."
+    },
+    {
+      "slug": "document-extraction",
+      "fitScore": 71,
+      "bestFor": "Pulling figures from invoices, contracts and forms into Excel.",
+      "limitations": "Made for audit and finance staff, not for feeding other systems at volume.",
+      "implementationNote": "Check totals with its sum tool before relying on extracted tables."
+    }
+  ],
+  "evidence": "Top 20 US firm Armanino uses it and, in April 2026, began implementing it for clients' internal audit teams, as reported by CPA Practice Advisor.",
+  "sources": [
+    "https://www.datasnipper.com/",
+    "https://www.datasnipper.com/pricing",
+    "https://www.cpapracticeadvisor.com/2026/04/14/armanino-partners-with-datasnipper-to-advance-agentic-ai-in-internal-audit-and-risk-advisory/181634/"
+  ],
+  "checkedAt": "2026-12-19"
+}

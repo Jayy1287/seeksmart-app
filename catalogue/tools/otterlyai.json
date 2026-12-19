@@ -31,8 +31,8 @@
   },
   "pricingType": "PAID",
   "hasFreePlan": false,
-  "startingPrice": 33,
-  "pricingNote": "Lite €29 a month for 16 questions on four engines, about $33 (our approximate conversion); Standard €189 for 120; Premium €489 for 403. Free trial. Checked 19 December 2026.",
+  "startingPrice": 31,
+  "pricingNote": "Lite €29 a month for 16 questions on four engines, about $31 at the 19 December exchange rate; Standard €189 for 120; Premium €489 for 403. Free trial. Checked 19 December 2026.",
   "integrations": [
     "Data Studio",
     "MCP server"

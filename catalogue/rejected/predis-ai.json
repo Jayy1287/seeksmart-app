@@ -1,0 +1,8 @@
+{
+  "slug": "predis-ai",
+  "name": "Predis.ai",
+  "websiteUrl": "https://predis.ai",
+  "slice": "social-and-influence",
+  "reason": "Makes template posts and adverts from third-party image and video models and then schedules them. A ChatGPT or Claude user with Buffer gets a similar result, and the only support found for its quality was the vendor's own user counts (6.4 million on one page, over 2 million on another).",
+  "checkedAt": "2026-12-19"
+}

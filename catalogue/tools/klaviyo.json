@@ -63,6 +63,13 @@
       "bestFor": "Product suggestions inside email and text messages.",
       "limitations": "It does not change search or product pages on the shop itself.",
       "implementationNote": "Sync the full product feed, exclude out-of-stock lines, and hold back a control group to measure extra sales."
+    },
+    {
+      "slug": "email-marketing",
+      "fitScore": 91,
+      "bestFor": "Online shops sending basket, restock and win-back messages from order history.",
+      "limitations": "Price follows the number of active profiles, so large quiet lists become expensive.",
+      "implementationNote": "Begin with the abandoned basket and welcome messages, then judge each flow by sales against a group not sent it."
     }
   ],
   "evidence": "The Shopify App Store shows a 4.7 rating from 3,530 reviews since 2012, and the company reports over 200,000 brands; ThirdLove reports 15 times return on SMS spending.",

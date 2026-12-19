@@ -1,0 +1,76 @@
+{
+  "slug": "zoho-crm",
+  "name": "Zoho CRM",
+  "vendor": "Zoho",
+  "websiteUrl": "https://www.zoho.com/crm/",
+  "slice": "sales-execution",
+  "categorySlug": "sales",
+  "shortDescription": "Low-cost CRM whose built-in AI, Zia, scores leads, transcribes calls and spots unusual sales patterns.",
+  "longDescription": "Zoho CRM stores leads, deals and customer history and includes its own AI, called Zia, rather than selling it as a separate licence. Zia ranks leads by their chance of buying, predicts whether a deal will close, suggests the best time to call, fills gaps from email signatures and the web, and flags a sudden change in sales. It can transcribe and summarise recorded calls, and sales agents can handle first replies and book meetings. The wider Zoho range adds accounts, support and marketing. Small and mid-sized firms in many countries use it, particularly where price matters.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "Its models learn from the firm's own past deals and act on live records, scoring every new lead as it arrives. An assistant has no running history of which leads became customers and cannot update the pipeline.",
+    "assistantInstead": "To find patterns once, export last year's deals to a spreadsheet and ask ChatGPT or Claude what the winners shared."
+  },
+  "bestFor": "Cost-conscious small and mid-sized firms that want a full CRM with AI included and room to add other Zoho apps.",
+  "notFor": "Teams that need dependable hands-on support, or that sell mainly through long, coached video calls.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "manufacturing-and-logistics",
+    "professional-services",
+    "real-estate"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 14,
+  "pricingNote": "Free for 3 users. TechRadar lists Standard at $14, Professional $23, Enterprise $40 and Ultimate $52 a user a month. We could not read figures on Zoho's own page, and AI features vary by edition. Checked 19 December 2026.",
+  "integrations": [
+    "QuickBooks",
+    "Google Ads",
+    "ChatGPT",
+    "Claude"
+  ],
+  "alternatives": [
+    "HubSpot Agent Hub",
+    "Attio",
+    "Pipedrive"
+  ],
+  "useCases": [
+    {
+      "slug": "sales-and-service-agents",
+      "fitScore": 80,
+      "bestFor": "Small firms wanting AI lead scoring and first-reply agents without a separate AI licence.",
+      "limitations": "TechRadar found support quality uneven, and better AI features sit in higher editions.",
+      "implementationNote": "Check the edition table for the two AI features you want before choosing a plan."
+    },
+    {
+      "slug": "crm-update-automation",
+      "fitScore": 76,
+      "bestFor": "Filling contact gaps from signatures and transcribing calls into the record.",
+      "limitations": "Predictions need a good stock of closed deals before they mean much, and call minutes are capped.",
+      "implementationNote": "Clean up closed deals from the past year first so the scores have something to learn from."
+    }
+  ],
+  "evidence": "TechRadar's review praises its feature range and forecasting but marks it down for inconsistent support; Zoho reports more than 350,000 businesses as users.",
+  "sources": [
+    "https://www.zoho.com/crm/zohocrm-pricing.html",
+    "https://www.zoho.com/crm/zia/",
+    "https://www.zoho.com/crm/",
+    "https://www.techradar.com/reviews/zoho-crm"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,8 +1,0 @@
-{
-  "slug": "brevo",
-  "name": "Brevo",
-  "websiteUrl": "https://www.brevo.com",
-  "slice": "workflow-automation",
-  "reason": "Good-value email, SMS and CRM suite, but its AI mostly drafts and segments. Its core job, sending campaigns, has no use case in the map, and Klaviyo is stronger on behaviour-based messages.",
-  "checkedAt": "2026-12-19"
-}

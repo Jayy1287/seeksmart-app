@@ -1,0 +1,67 @@
+{
+  "slug": "prisync",
+  "name": "Prisync",
+  "vendor": "Prisync",
+  "websiteUrl": "https://prisync.com",
+  "slice": "ecommerce-operations",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Checks competitors' prices and stock several times a day and can change your own prices by rule.",
+  "longDescription": "Prisync watches the same products on rival websites and marketplaces. You add competitor links, or pay to have whole channels such as Google Shopping or Amazon searched for matches. It updates prices and stock up to three times a day, shows where you are dearest or cheapest, and sends alerts or Excel reports. On higher plans, rules can move your own prices within limits you set. Suppliers can also use it to see which shops sell below the recommended price. Small and mid-sized online retailers use it when checking rival sites by hand has become a daily chore.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It collects prices and stock from the rival pages you choose up to three times a day, keeps them side by side and can push new prices to your shop. An assistant checks only when asked and keeps no record.",
+    "assistantInstead": "To compare ten products with two rivals once a month, ask an assistant with web search and check the results yourself."
+  },
+  "bestFor": "Online shops selling branded goods that buyers compare across several sites.",
+  "notFor": "Makers of one-off or own-brand goods with no like-for-like product to match.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The vendor says it can track any site or currency; the Shopify app is in English only."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 39,
+  "pricingNote": "Shopify app from about $39 a month for 100 products, converted from ₹3,599.94 at the listing's own rate. Plans bought on the vendor's site start at $99. 14-day trial. Checked 19 December 2026.",
+  "integrations": [
+    "Shopify",
+    "Amazon",
+    "Google Shopping",
+    "Magento"
+  ],
+  "alternatives": [
+    "Omnia Retail",
+    "Price2Spy",
+    "PriceShape"
+  ],
+  "useCases": [
+    {
+      "slug": "dynamic-pricing",
+      "fitScore": 89,
+      "bestFor": "Small and mid-sized shops that want competitor prices without building anything.",
+      "limitations": "Rules copy or undercut rivals; it does not predict how many more you would sell at a given price.",
+      "implementationNote": "Begin with your fifty best sellers, check each match by eye, and set a floor price before switching on automatic changes."
+    }
+  ],
+  "evidence": "The Shopify App Store shows 4.9 from 243 reviews, 96 per cent of them five-star, for an app listed since 2015.",
+  "sources": [
+    "https://prisync.com/",
+    "https://prisync.com/compare-plans/",
+    "https://apps.shopify.com/prisync-ai-dynamic-pricing",
+    "https://prisync.com/portfolio/"
+  ],
+  "checkedAt": "2026-12-19"
+}

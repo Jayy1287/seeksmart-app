@@ -1,0 +1,72 @@
+{
+  "slug": "chattermill",
+  "name": "Chattermill",
+  "vendor": "Chattermill",
+  "websiteUrl": "https://chattermill.com",
+  "slice": "customer-insight",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Brings surveys, reviews, support tickets and social comments together and shows which problems move customer scores.",
+  "longDescription": "Chattermill is used by customer experience teams at large consumer companies. It connects survey tools, help desks, review sites, social channels and data warehouses, then labels each comment by theme and feeling. Teams can see which themes pull satisfaction scores up or down, get warnings when a problem grows, and compare countries or product lines. Uber began with it in Latin America in 2018 and later spread it across five regions. An agent answers questions about the data and sends findings to the right people. Results also reach ChatGPT and Claude through a connector.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It labels a constant flow of comments from dozens of connected systems the same way each month, so trends and score changes can be trusted. An assistant labels one uploaded file and may use different themes next time.",
+    "assistantInstead": "For one survey export of a few hundred comments, an assistant can group the answers well enough for a first look."
+  },
+  "bestFor": "Large consumer brands with feedback in many countries and channels, and a team responsible for satisfaction scores.",
+  "notFor": "Small firms with light feedback volume, or teams wanting to sign up online and pay monthly.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "travel-and-tourism",
+    "banking-and-payments",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are shown; the pricing page leads to a demo booking. Checked 19 December 2026.",
+  "integrations": [
+    "Bazaarvoice",
+    "Braze",
+    "Capterra",
+    "ChatGPT",
+    "Claude",
+    "Databricks",
+    "Delighted",
+    "Dixa"
+  ],
+  "alternatives": [
+    "Enterpret",
+    "Thematic",
+    "Unwrap"
+  ],
+  "useCases": [
+    {
+      "slug": "customer-feedback-analysis",
+      "fitScore": 90,
+      "bestFor": "Explaining changes in satisfaction scores across many channels and markets.",
+      "limitations": "Needs a sales process, steady volume and someone to own the themes.",
+      "implementationNote": "Start with one journey, such as delivery, and check 200 labelled comments by hand before sharing charts."
+    }
+  ],
+  "evidence": "Vendor sources only: a detailed Uber case study names staff and describes use since 2018 across five regions; HelloFresh and E.ON Next are also named.",
+  "sources": [
+    "https://chattermill.com/customer-stories/from-regional-success-to-global-strategy-how-uber-scaled-cx-intelligence-with-chattermill",
+    "https://chattermill.com/platform/integrations",
+    "https://chattermill.com/book-a-demo"
+  ],
+  "checkedAt": "2026-12-19"
+}

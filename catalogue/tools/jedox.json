@@ -1,0 +1,61 @@
+{
+  "slug": "jedox",
+  "name": "Jedox",
+  "vendor": "Jedox",
+  "websiteUrl": "https://www.jedox.com/en/",
+  "shortDescription": "Budgeting, forecasting and group consolidation with an Excel-like feel, run by finance without much IT help.",
+  "longDescription": "Jedox, from Germany, stores plans and actuals in a multidimensional database that people reach through Excel, a web page or a phone. Finance teams build budgets, rolling forecasts, reports and scenarios on it, and can add consolidation, workforce or ESG packages. Its agents help with analysis, reporting, scenario modelling and turning a raw data file into a proposed model, which a person reviews. A forecasting model is included in the higher package, and outside AI tools can connect under the same permissions. Manufacturers, retailers and restaurant groups in Europe, the Gulf and North America use it. Finance must check forecasts and mappings before budgets are approved.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model"
+    ],
+    "why": "Plans sit in a calculating database with roles, approvals and links to ERP data, and forecasting models run inside it. An assistant can write a formula but does not hold a controlled plan for many users.",
+    "assistantInstead": "If you need a one-off budget template or help with a forecasting formula, an assistant in Excel will do."
+  },
+  "bestFor": "Mid-sized and larger groups, especially in Europe, replacing a budget spread over many Excel files.",
+  "notFor": "Small firms with one ledger, or teams without anyone able to own a planning model.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Sales lines are listed for the US, UK, Germany, Singapore, Australia and the UAE."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Business, Professional and Performance packages, all by quote and split by user type. Forecasting model comes with Professional. Checked 19 December 2026.",
+  "integrations": [
+    "Microsoft Excel"
+  ],
+  "alternatives": [
+    "Board",
+    "Pigment",
+    "Anaplan"
+  ],
+  "useCases": [
+    {
+      "slug": "fp-a-reporting",
+      "fitScore": 86,
+      "bestFor": "Budgets and forecasts across many sites, shops or subsidiaries.",
+      "limitations": "The assisted forecasting model needs a higher package, and design choices made early are costly to undo.",
+      "implementationNote": "Start with one standard model and real data for a single region, then add sites."
+    }
+  ],
+  "evidence": "Jedox reports 4.63 out of 5 for satisfaction in the independent 2026 BPM Pulse survey, and the operator of over 130 Papa John's restaurants in the Gulf says it now forecasts three times as often.",
+  "sources": [
+    "https://www.jedox.com/en/platform/ai/",
+    "https://www.jedox.com/en/platform/pricing/",
+    "https://www.jedox.com/en/customers/papajohns/",
+    "https://www.jedox.com/en/about/newsroom/bpm-partners-2026-pulse-jedox/",
+    "https://barc.com/about-the-planning-survey/"
+  ],
+  "checkedAt": "2026-12-19",
+  "slice": "financial-planning",
+  "categorySlug": "finance",
+  "industries": []
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "store-leads",
+  "name": "Store Leads",
+  "vendor": "Lochside Software",
+  "websiteUrl": "https://storeleads.app",
+  "slice": "sales-prospecting",
+  "categorySlug": "sales",
+  "shortDescription": "A weekly updated list of online shops, searchable by platform, apps used, country, products and estimated sales.",
+  "longDescription": "Store Leads tracks more than 14 million active online shops across 430 shop platforms. Each record shows the country, category, number of products, estimated monthly sales, shipping carriers and the apps installed, with dates when an app was added or removed. Users combine about 60 filters, for example clothing shops on Shopify in one country that have just dropped a rival app, and export the list or send it to a CRM. General shop emails, phone numbers and social accounts are included. Marketing agencies, app makers, couriers and suppliers use it to find shops likely to need them.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It scans millions of shops every week and keeps a history of their apps and size. An assistant can look at one shop at a time but cannot list every shop that matches your description.",
+    "assistantInstead": "If you need twenty local shops to approach, a web search and ChatGPT or Claude can collect them in an hour."
+  },
+  "bestFor": "Agencies, app developers, packaging firms and couriers whose customers are online shops.",
+  "notFor": "Anyone selling to offices, trades or the public, or who needs named personal emails without another service.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "ecommerce",
+    "consulting-and-agencies",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 75,
+  "pricingNote": "A free account gives a limited preview. Paid plans are $75, $250, $450 and $950 a month, with extra users at $35 each. Checked 19 December 2026.",
+  "integrations": [
+    "HubSpot",
+    "Salesforce",
+    "Pipedrive",
+    "Outreach",
+    "Apollo.io",
+    "Cognism",
+    "FullEnrich"
+  ],
+  "alternatives": [
+    "BuiltWith",
+    "Apollo.io",
+    "Clay"
+  ],
+  "useCases": [
+    {
+      "slug": "lead-enrichment",
+      "fitScore": 86,
+      "bestFor": "Building precise lists of online shops by size, platform and apps.",
+      "limitations": "Sales figures are estimates, and personal contacts need a separate paid provider.",
+      "implementationNote": "Describe your three best shop customers as filters, export 50 matches and check them by eye before buying more."
+    },
+    {
+      "slug": "market-intelligence",
+      "fitScore": 70,
+      "bestFor": "Seeing which shop platforms, apps and categories are growing.",
+      "limitations": "It shows what a shop runs, not its real accounts or profits.",
+      "implementationNote": "Use the free reports first, then track one category over several months."
+    }
+  ],
+  "evidence": "Vendor sources only: it claims over 1,300 monthly customers and publishes its counts openly: 14,627,918 active stores and 430 platforms when checked, so coverage can be sampled free.",
+  "sources": [
+    "https://storeleads.app/",
+    "https://storeleads.app/help/integrations"
+  ],
+  "checkedAt": "2026-12-19"
+}

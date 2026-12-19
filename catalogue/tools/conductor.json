@@ -1,0 +1,71 @@
+{
+  "slug": "conductor",
+  "name": "Conductor",
+  "vendor": "Conductor",
+  "websiteUrl": "https://www.conductor.com",
+  "slice": "search-visibility",
+  "categorySlug": "marketing",
+  "shortDescription": "Search and AI visibility platform for large firms, with constant site monitoring and content drafting.",
+  "longDescription": "Conductor brings together search rankings, mentions in AI answers, site health and content drafting for large organisations. It watches websites around the clock, including how AI crawlers read them, and warns when a change breaks something. Writers get drafts and scores inside the same system, and results are linked to traffic and revenue for management reports. Its data can also be used inside ChatGPT, Claude and Copilot. Search, content and web teams share it across regions. Plans are sized by pages, keywords and drafts rather than by the number of users.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It monitors very large sites round the clock, notices when AI crawlers are blocked and ties search data to revenue. An assistant has no standing watch over a site or record of who changed what.",
+    "assistantInstead": "To check one page for obvious faults or rewrite its introduction, paste it into ChatGPT or Claude instead."
+  },
+  "bestFor": "Large organisations with several websites, regions and teams who need one shared record and support.",
+  "notFor": "Small and mid-sized firms wanting a listed price or a quick start without a sales process.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed: three plans are described with limits but no prices. The smallest can be tried free. Checked 19 December 2026.",
+  "integrations": [
+    "ChatGPT",
+    "Claude",
+    "Microsoft Copilot",
+    "MCP server",
+    "API"
+  ],
+  "alternatives": [
+    "Semrush",
+    "Profound",
+    "BrightEdge"
+  ],
+  "useCases": [
+    {
+      "slug": "ai-search-visibility",
+      "fitScore": 84,
+      "bestFor": "Connecting AI mentions with site faults and business results across regions.",
+      "limitations": "Quote only, and the published allowance of AI credits is yearly, so check how many questions it covers.",
+      "implementationNote": "Ask for a pilot on one site and one market, with agreed reports, before a yearly contract."
+    },
+    {
+      "slug": "seo-content",
+      "fitScore": 82,
+      "bestFor": "Briefing, drafting and checking content across many teams.",
+      "limitations": "Too much process for a team publishing a few pages a month.",
+      "implementationNote": "Start with the pages that earn money and have slipped, and set an approval step."
+    }
+  ],
+  "evidence": "Forrester named it a leader in its Q3 2025 review of search optimisation products, praising its reporting and interface; this was read on Conductor's own page about the report.",
+  "sources": [
+    "https://www.conductor.com/",
+    "https://www.conductor.com/pricing/",
+    "https://www.conductor.com/lp/forrester-wave-seo-2025/"
+  ],
+  "checkedAt": "2026-12-19"
+}

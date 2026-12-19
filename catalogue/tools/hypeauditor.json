@@ -1,0 +1,65 @@
+{
+  "slug": "hypeauditor",
+  "name": "HypeAuditor",
+  "vendor": "HypeAuditor",
+  "websiteUrl": "https://hypeauditor.com",
+  "slice": "social-and-influence",
+  "categorySlug": "marketing",
+  "shortDescription": "Scores how real a creator's audience is, so brands can spot bought followers before they pay for a post.",
+  "longDescription": "HypeAuditor covers finding creators, checking their audiences, planning campaigns and reporting. Each Instagram account gets an audience quality score out of 100, drawn from engagement, follower types, growth pattern and how genuine the comments look. Reports show where followers live, sudden jumps in growth and how far two creators' audiences overlap. The database holds more than 228 million accounts across six networks and can be filtered by audience or creator place. Brands can also see which creators a rival pays and estimate a plan's reach. Agencies, beauty and gaming brands use it to defend their choices to clients and finance.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It analyses follower types, growth history and comment patterns across millions of accounts to flag suspicious audiences. An assistant sees only the public follower count, which is exactly what can be bought.",
+    "assistantInstead": "For one small local creator, ask them for screenshots of their own account statistics and have ChatGPT or Claude explain the figures."
+  },
+  "bestFor": "Brands and agencies about to spend real money on creators who need written evidence that the audience is genuine.",
+  "notFor": "Occasional gifting to a few friends of the brand, where a conversation and a small test will do.",
+  "audience": [
+    "mid-market",
+    "enterprise",
+    "small-team"
+  ],
+  "industries": [
+    "consulting-and-agencies",
+    "retail-and-hospitality",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 299,
+  "pricingNote": "A free workspace has planning tools and demonstrations only. Basic is reported at $299 a month billed yearly; audience quality filters need a higher, quoted tier. The vendor lists no prices. Checked 19 December 2026.",
+  "integrations": [
+    "Zapier",
+    "PayPal",
+    "Claude and ChatGPT via MCP"
+  ],
+  "alternatives": [
+    "Modash",
+    "Traackr",
+    "CreatorIQ"
+  ],
+  "useCases": [
+    {
+      "slug": "influencer-discovery",
+      "fitScore": 90,
+      "bestFor": "Checking audience quality before signing a creator.",
+      "limitations": "A score is an estimate, not proof of fraud, and the best filters cost more than the Basic plan.",
+      "implementationNote": "Run your last ten paid creators through it and compare the scores with the sales or visits they actually brought."
+    }
+  ],
+  "evidence": "Influencer Marketing Hub's review, updated December 2026, details its audience quality score and lists limits; the vendor publishes case studies from MSI and Notino.",
+  "sources": [
+    "https://hypeauditor.com/pricing/",
+    "https://influencermarketinghub.com/hypeauditor/"
+  ],
+  "checkedAt": "2026-12-19"
+}

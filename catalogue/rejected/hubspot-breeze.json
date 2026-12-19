@@ -1,0 +1,8 @@
+{
+  "slug": "hubspot-breeze",
+  "name": "HubSpot Breeze",
+  "websiteUrl": "https://www.hubspot.com/products/artificial-intelligence",
+  "slice": "sales-execution",
+  "reason": "renamed to hubspot-agent-hub: HubSpot now presents its AI agents as Agent Hub, so the tool is filed under that name.",
+  "checkedAt": "2026-12-19"
+}

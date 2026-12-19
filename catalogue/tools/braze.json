@@ -1,0 +1,69 @@
+{
+  "slug": "braze",
+  "name": "Braze",
+  "vendor": "Braze",
+  "websiteUrl": "https://www.braze.com",
+  "slice": "advertising",
+  "categorySlug": "marketing",
+  "shortDescription": "Runs email, app, text and WhatsApp messaging for large consumer brands, with agents that choose each person's message.",
+  "longDescription": "Braze keeps a live profile of each customer from app, website and purchase activity, and uses it to send messages while that activity is still fresh. Teams draw up journeys, such as first week, lapsed user or renewal, across email, push, text, WhatsApp and in-app notices. Its Decisioning Studio goes further: agents test channel, offer, timing and frequency for each person and learn which mix raises a chosen business goal, measured against a control group. Reasons for each choice can be traced. Restaurant chains, streaming services, retailers and banks with large customer teams use it.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It reacts to live customer events at large volume and its learning agents run constant controlled trials for each person. An assistant has neither the customer stream nor the means to send and learn.",
+    "assistantInstead": "For planning a customer journey or writing the messages in it, an assistant is enough; you need this to run it."
+  },
+  "bestFor": "Consumer brands with an app, very large audiences and a dedicated team for customer messaging and data.",
+  "notFor": "Small firms and newsletter senders, as it needs technical set-up, a negotiated contract and people to run it.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "media-and-creators",
+    "banking-and-payments",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices shown. Contracts combine an edition (Go, Select, Pro or Enterprise), monthly active users and message credits. Checked 19 December 2026.",
+  "integrations": [
+    "WhatsApp",
+    "LINE",
+    "KakaoTalk"
+  ],
+  "alternatives": [
+    "MoEngage",
+    "Hightouch",
+    "Klaviyo",
+    "Iterable"
+  ],
+  "useCases": [
+    {
+      "slug": "email-marketing",
+      "fitScore": 90,
+      "bestFor": "Coordinated messages across app, email and text at very large scale.",
+      "limitations": "Cost and set-up are heavy, and the decisioning agents need large volumes and a clear goal to learn from.",
+      "implementationNote": "Connect live events first, launch one onboarding journey, and add decisioning only with a permanent control group."
+    }
+  ],
+  "evidence": "A listed company with $738m revenue in its latest year according to its annual filing, as cited by Wikipedia; Pizza Hut reports a 21% rise in revenue on the vendor's site.",
+  "sources": [
+    "https://www.braze.com/",
+    "https://www.braze.com/pricing",
+    "https://www.braze.com/product/brazeai-decisioning-studio",
+    "https://en.wikipedia.org/wiki/Braze,_Inc."
+  ],
+  "checkedAt": "2026-12-19"
+}

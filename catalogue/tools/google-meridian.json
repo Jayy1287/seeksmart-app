@@ -1,0 +1,66 @@
+{
+  "slug": "google-meridian",
+  "name": "Google Meridian",
+  "vendor": "Google",
+  "websiteUrl": "https://developers.google.com/meridian",
+  "slice": "advertising",
+  "categorySlug": "marketing",
+  "shortDescription": "Free, open-source model that estimates what each advertising channel adds to sales and suggests how to split the budget.",
+  "longDescription": "Meridian is a statistical model for working out how much television, search, social and other spending contributes to sales, after allowing for season, price and existing demand. An analyst feeds in a few years of weekly spending and sales, ideally by region, and the model returns estimated returns with a range of uncertainty, plus budget scenarios. A companion called GeoX helps run regional tests whose results make the model more reliable. The code runs on the company's own computers, so sales data need not be handed to a supplier. Analysts at larger advertisers and agencies use it.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "It is a tested model built for this exact question, with uncertainty ranges and a way to include experiment results. An assistant improvising a spreadsheet regression would give false confidence.",
+    "assistantInstead": "If you use only one or two channels, compare sales with spending in a spreadsheet and ask an assistant to help."
+  },
+  "bestFor": "Advertisers with an analyst, several channels and at least a couple of years of weekly figures who want no licence fee.",
+  "notFor": "Teams without a data scientist; installing it, checking the model and explaining the results all need that skill.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free under the Apache 2.0 licence. You pay for your own computing, with a graphics processor recommended, and for analysts or a partner. Checked 19 December 2026.",
+  "integrations": [
+    "Google Ads data",
+    "YouTube reach data"
+  ],
+  "alternatives": [
+    "Haus",
+    "Recast",
+    "Meta Robyn"
+  ],
+  "useCases": [
+    {
+      "slug": "ad-spend-optimisation",
+      "fitScore": 79,
+      "bestFor": "Yearly or quarterly budget planning across online and offline channels.",
+      "limitations": "It makes no live changes, needs skilled staff, and comes from a company that sells two of the channels it measures.",
+      "implementationNote": "Gather weekly regional data first, then check the model against one real regional test before moving money."
+    },
+    {
+      "slug": "predictive-modelling",
+      "fitScore": 70,
+      "bestFor": "Building a marketing response model with open, inspectable code.",
+      "limitations": "Useful only for marketing spend, not as a general forecasting package.",
+      "implementationNote": "Have a second analyst review the starting assumptions, because they can sway results when data are thin."
+    }
+  ],
+  "evidence": "Forrester reviewed it in January 2025 and judged it a sound industry-standard method, but suited to firms with strong data science; the code is public on GitHub.",
+  "sources": [
+    "https://developers.google.com/meridian",
+    "https://github.com/google/meridian",
+    "https://www.forrester.com/blogs/is-googles-meridian-the-right-open-source-mmm-solution-for-you/"
+  ],
+  "checkedAt": "2026-12-19"
+}

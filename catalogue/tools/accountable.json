@@ -1,0 +1,75 @@
+{
+  "slug": "accountable",
+  "name": "Accountable",
+  "vendor": "Accountable",
+  "websiteUrl": "https://www.accountable.eu/en-be/",
+  "slice": "tax-and-audit",
+  "categorySlug": "finance",
+  "shortDescription": "Tax and bookkeeping app for self-employed people in Germany and Belgium that files returns and covers its own errors.",
+  "longDescription": "Accountable handles invoices, receipts, banking and tax for people who work for themselves in Germany or Belgium. It reads scanned expenses, keeps a live estimate of tax owed and fills in VAT, income and trade tax declarations from those records. In Germany the return goes straight to the tax office through the official ELSTER interface. Automated checks look for mistakes first, and an AI adviser answers questions using content vetted by tax staff. Human tax coaches reply by chat on paid plans. A guarantee pays back-taxes caused by an app error, up to set limits. Unusual cases, such as foreign income, still need a tax adviser.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "regulated",
+      "runs-continuously"
+    ],
+    "why": "It turns a year of your own invoices and expenses into declarations and sends them through the tax office's official channel, with a guarantee for its errors. An assistant can explain the form but cannot submit it.",
+    "assistantInstead": "For understanding what reverse charge VAT means or reading one tax office letter, an assistant can help."
+  },
+  "bestFor": "Freelancers and sole traders in Germany or Belgium, including those who prefer to work in English.",
+  "notFor": "Limited companies with staff, employees with only a salary, or anyone taxed elsewhere.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "finance-and-accounting",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "europe"
+    ],
+    "note": "Germany and Belgium only; plans differ by country."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 13,
+  "pricingNote": "German prices: free mobile invoicing; paid from €12.40 a month (about $13) plus VAT; €24.90 for bookkeeping, €37.40 for all tax filings. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "WISO Steuer",
+    "Sorted",
+    "Lexware Office"
+  ],
+  "useCases": [
+    {
+      "slug": "tax-compliance",
+      "fitScore": 84,
+      "bestFor": "VAT, income and trade tax filing for a one-person business.",
+      "limitations": "All tax filings need the higher plan, and the guarantee has limits per filing.",
+      "implementationNote": "Start at the beginning of a quarter so VAT figures come from complete records."
+    },
+    {
+      "slug": "bookkeeping",
+      "fitScore": 76,
+      "bestFor": "Receipts, invoices and bank matching for a sole trader.",
+      "limitations": "No payroll or full double-entry accounts for companies.",
+      "implementationNote": "Photograph receipts as you go instead of saving them up."
+    },
+    {
+      "slug": "europe-business-operations",
+      "fitScore": 70,
+      "bestFor": "Sending the e-invoices Germany and Belgium now expect.",
+      "limitations": "Covers Germany and Belgium only, so not a firm trading across several countries.",
+      "implementationNote": "Check whether your clients need XRechnung, ZUGFeRD or Peppol format."
+    }
+  ],
+  "evidence": "Vendor sources only: it cites 50,000 users in Belgium and 4.7 out of 5 from more than 6,500 App Store reviews, and files through the official ELSTER interface.",
+  "sources": [
+    "https://www.accountable.eu/en-be/",
+    "https://www.accountable.de/en/pricing/",
+    "https://www.accountable.de/en/income-tax/"
+  ],
+  "checkedAt": "2026-12-19"
+}

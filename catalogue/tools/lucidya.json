@@ -1,0 +1,69 @@
+{
+  "slug": "lucidya",
+  "name": "Lucidya",
+  "vendor": "Lucidya",
+  "websiteUrl": "https://www.lucidya.com",
+  "slice": "social-and-influence",
+  "categorySlug": "marketing",
+  "shortDescription": "Listens to Arabic and English social posts and judges mood across 17 Arabic dialects, for Gulf and wider MENA brands.",
+  "longDescription": "Lucidya is a Saudi service that follows brand names, hashtags and rivals across the main social networks in Arabic and English. Its language models were built for the way people write online in Saudi, Gulf, Egyptian, Levantine, Iraqi and Maghrebi Arabic, so a sarcastic comment is less likely to be filed as praise. Teams get alerts when talk spikes, can compare their share of conversation with competitors, and receive scheduled reports. Companion modules cover news and television, surveys, customer profiles and a shared reply inbox. Banks, airlines, telecoms firms and government bodies in the region are its typical buyers.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "Its sentiment models were trained on Arabic social posts in 17 dialects and run continuously over live mentions. An assistant can translate a comment you paste but does not watch the networks or count opinion at scale.",
+    "assistantInstead": "For understanding a handful of comments in an unfamiliar dialect, paste them into ChatGPT or Claude and check the reading with a local colleague."
+  },
+  "bestFor": "Larger organisations in Saudi Arabia, the Gulf and Egypt whose customers complain and praise in everyday Arabic.",
+  "notFor": "Small businesses wanting a published price, and brands with no Arabic-speaking audience.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "banking-and-payments",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "middle-east-north-africa"
+    ],
+    "note": "Built for Arabic-speaking markets; English is also covered, but the dialect models are the reason to choose it."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price for social listening is published; a demonstration and quotation are needed. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Brandwatch",
+    "Lumen by Talkwalker",
+    "Sprinklr"
+  ],
+  "useCases": [
+    {
+      "slug": "social-listening",
+      "fitScore": 86,
+      "bestFor": "Measuring opinion in Gulf, Egyptian and other spoken Arabic.",
+      "limitations": "The 92 per cent accuracy figure is the company's own, and there is no public price or self-service trial.",
+      "implementationNote": "Have two native speakers label 200 of your own mentions, then compare their view with the tool's before buying."
+    },
+    {
+      "slug": "arabic-language-ai",
+      "fitScore": 82,
+      "bestFor": "Sorting large volumes of informal Arabic by mood and topic.",
+      "limitations": "It analyses customer conversation and is not a general Arabic writing or translation tool.",
+      "implementationNote": "List the dialects your customers use and test each one separately, as results will not be equal."
+    }
+  ],
+  "evidence": "Vendor sources only: it reports a $30 million Series B in 2025 led by Impact46, over 100 enterprise and government clients in 11 countries, and a Frost & Sullivan category leader rating.",
+  "sources": [
+    "https://www.lucidya.com/products/social-listening",
+    "https://www.lucidya.com/our-company/investors",
+    "https://www.lucidya.com/our-company/news-media"
+  ],
+  "checkedAt": "2026-12-19"
+}

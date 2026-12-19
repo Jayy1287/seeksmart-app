@@ -1,0 +1,75 @@
+{
+  "slug": "govdash",
+  "name": "GovDash",
+  "vendor": "GovDash",
+  "websiteUrl": "https://www.govdash.com",
+  "slice": "sales-execution",
+  "categorySlug": "sales",
+  "shortDescription": "Finds, prices and drafts bids for United States federal contracts in a secured government-grade system.",
+  "longDescription": "GovDash covers the path a company takes to win United States federal work. It searches public notices and forecasts and scores how well each fits the firm. Teams then track the pursuit, build a price workbook from the solicitation, and generate a first proposal that follows the required structure, working in Word and Excel. After award it keeps an inventory of contracts and obligations. Its assistant can review the pipeline each morning and run saved tasks. Defence and civilian contractors use it, including those handling controlled information.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems",
+      "regulated"
+    ],
+    "why": "It joins live federal contract notices to your pursuit, pricing and proposal files. The vendor states FedRAMP Moderate equivalence and support for controlled information rules, which a normal assistant account does not meet.",
+    "assistantInstead": "To understand one public solicitation, download it from SAM.gov and ask ChatGPT or Claude for a checklist of instructions."
+  },
+  "bestFor": "American firms that depend on federal contracts and need one secured place for finding, pricing and bidding.",
+  "notFor": "Anyone outside United States federal contracting, or a business testing the market with its first small bid.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "technology-and-cybersecurity",
+    "construction-and-engineering",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Designed for United States federal contracting rules, notices and security requirements."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed: a price per seat with included AI credits, available from its sales team. Checked 19 December 2026.",
+  "integrations": [
+    "Microsoft Teams",
+    "Word",
+    "Excel",
+    "PowerPoint"
+  ],
+  "alternatives": [
+    "AutogenAI",
+    "Responsive"
+  ],
+  "useCases": [
+    {
+      "slug": "proposal-and-rfp-response",
+      "fitScore": 88,
+      "bestFor": "Drafting compliant federal proposals next to the notice, price and past performance.",
+      "limitations": "Useful only for United States federal work, with prices given on request.",
+      "implementationNote": "Confirm its security papers with your compliance officer, then trial it on one re-bid."
+    },
+    {
+      "slug": "market-intelligence",
+      "fitScore": 66,
+      "bestFor": "Watching public notices and agency forecasts for suitable work.",
+      "limitations": "Covers government buyers only, not your commercial market.",
+      "implementationNote": "Save three narrow searches and review the match scores weekly for a month."
+    }
+  ],
+  "evidence": "Vendor sources only: it reports an outside assessor tested 323 security controls with no findings, use by 10,000 contracting professionals and over $15bn in customer wins.",
+  "sources": [
+    "https://www.govdash.com/",
+    "https://www.govdash.com/pricing",
+    "https://www.govdash.com/security"
+  ],
+  "checkedAt": "2026-12-19"
+}

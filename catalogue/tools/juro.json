@@ -1,0 +1,66 @@
+{
+  "slug": "juro",
+  "name": "Juro",
+  "vendor": "Juro",
+  "websiteUrl": "https://juro.com",
+  "slice": "legal-contracts-research",
+  "categorySlug": "legal",
+  "shortDescription": "Contract platform where sales, HR and legal create, negotiate, sign and track agreements with AI review built in.",
+  "longDescription": "Juro holds the whole life of a contract in one place: templates controlled by legal, approval routes, negotiation, electronic signature and a searchable store. Business staff can start an agreement from Salesforce, HubSpot or an applicant tracking system without emailing a lawyer. Its review agent marks up incoming documents in Word according to rules the legal team sets, and its assistant, Operator, answers questions about signed contracts and cites the source. Growing companies use it to take routine agreements off a small legal team. A lawyer should set the playbook and approve anything that departs from it.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It carries out the work inside live contract records: starting agreements from the CRM, applying approval rules, collecting signatures and reporting what was agreed, with legal in control.",
+    "assistantInstead": "If you handle only a few contracts a month, a shared folder, an e-signature tool and ChatGPT for first-pass questions will do."
+  },
+  "bestFor": "Growing companies with a small legal team and steady volumes of sales, hiring and supplier contracts.",
+  "notFor": "Law firms reviewing client documents, or businesses that sign only a handful of agreements each year.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only, shaped by contract volume, integrations and support. No figures on the pricing page on 2026-12-19.",
+  "integrations": [
+    "Microsoft Word",
+    "Salesforce",
+    "HubSpot",
+    "Slack",
+    "Docusign",
+    "Greenhouse",
+    "Google Drive",
+    "Claude"
+  ],
+  "alternatives": [
+    "Ironclad AI",
+    "Spellbook",
+    "LegalOn"
+  ],
+  "useCases": [
+    {
+      "slug": "contract-review",
+      "fitScore": 82,
+      "bestFor": "Letting business teams handle standard agreements while legal sees only the exceptions.",
+      "limitations": "You must move contracts and templates into Juro before it pays off, and the price is not public.",
+      "implementationNote": "Start with one high-volume document, such as an NDA or order form, before moving the rest."
+    }
+  ],
+  "evidence": "Vendor sources only: customer accounts name Deliveroo, Paddle, Luno and Funnel, with Paddle reporting about 25 minutes saved on each sales contract.",
+  "sources": [
+    "https://juro.com/",
+    "https://juro.com/pricing",
+    "https://juro.com/integrations",
+    "https://juro.com/ai-contract-review"
+  ],
+  "checkedAt": "2026-12-19"
+}

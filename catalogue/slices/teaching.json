@@ -1,0 +1,168 @@
+{
+  "slice": "teaching",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most where a class produces more work than one adult can hear or read: reading aloud, practice essays, large exam sets and quick checks for misunderstandings. Trials show modest gains and real time savings, not transformation. General assistants already write worksheets, plans and letters well, so most lesson generators add little, and a teacher still has to check facts, marks and any sign of a learning difficulty.",
+  "useCases": [
+    {
+      "slug": "lesson-planning",
+      "outcome": "Lessons that fit the curriculum and target what pupils misunderstand, with less evening preparation.",
+      "painPoints": [
+        "Planning eats evenings and weekends",
+        "Teaching outside your own subject",
+        "Worksheets found online do not fit the class or curriculum"
+      ],
+      "requiredInputs": [
+        "Curriculum or scheme of work",
+        "Year group and prior learning",
+        "Pupils' recent mistakes or quiz results"
+      ],
+      "successMetrics": [
+        "Preparation minutes per week",
+        "Share of plans used with only light edits",
+        "Pupils correct on the exit question"
+      ],
+      "implementationSteps": [
+        "Pick one unit and time how long you spend planning now",
+        "Plan two lessons with the tool and check every fact",
+        "Teach them and note what needed changing",
+        "Keep it only for the lesson types where it saved time"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I spend my whole Sunday planning lessons",
+        "I have to teach science next term and it is not my subject",
+        "How do I find out what my class did not understand in maths",
+        "I need slides, a quiz and a worksheet for tomorrow",
+        "My trainee teachers are drowning in planning",
+        "I want music homework I can actually check",
+        "The resources I find online never match our curriculum"
+      ]
+    },
+    {
+      "slug": "marking-and-feedback",
+      "outcome": "Pupils get useful comments sooner, and marks stay consistent while a teacher keeps the final say.",
+      "painPoints": [
+        "Piles of exams and essays every half term",
+        "Two teachers give the same work different marks",
+        "Comments arrive after pupils have moved on"
+      ],
+      "requiredInputs": [
+        "Mark scheme or rubric",
+        "A sample of work already marked by teachers",
+        "Permission to upload pupils' work"
+      ],
+      "successMetrics": [
+        "Days from hand-in to feedback",
+        "Agreement between AI and teacher marks",
+        "Hours spent marking per class"
+      ],
+      "implementationSteps": [
+        "Choose one type of work, such as short answers or essays",
+        "Mark a sample by hand without looking at the AI result",
+        "Compare, and adjust the rubric where they differ",
+        "Go wider with spot checks and a way for pupils to query a mark"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "I have 120 exam papers to mark by Friday",
+        "My students only get feedback weeks later",
+        "Our teachers all mark writing differently",
+        "I want pupils to write more essays but I cannot mark them all",
+        "Can something help me grade handwritten maths",
+        "How does our school's writing compare with other schools",
+        "I want to hear how each child worked out the answer"
+      ]
+    },
+    {
+      "slug": "learning-support-needs",
+      "outcome": "Pupils who are falling behind are noticed early and get regular practice, with specialists deciding what it means.",
+      "painPoints": [
+        "No time to hear every child read",
+        "Quiet pupils who struggle go unnoticed",
+        "Long waits for a specialist assessment"
+      ],
+      "requiredInputs": [
+        "Parent or student consent for recordings",
+        "Headsets or webcams and a quiet space",
+        "Existing reading scores to compare with"
+      ],
+      "successMetrics": [
+        "Pupils checked each term",
+        "Reading accuracy and words per minute",
+        "Days from concern to support"
+      ],
+      "implementationSteps": [
+        "Agree consent, storage and who sees the results",
+        "Check one year group and compare with teacher judgement",
+        "Refer pupils who worry you to a specialist",
+        "Repeat each term and review whether the support is working"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "4-8 weeks",
+      "asks": [
+        "Some of my pupils still cannot read properly",
+        "I cannot listen to 30 children read every week",
+        "I think my son might be dyslexic and the waiting list is a year",
+        "I have ADHD and cannot keep up in lectures",
+        "A girl in my class is quiet and I think she is hiding that she cannot read",
+        "How do I show parents that reading is improving",
+        "My students who struggle to write know more than they can put on paper"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "hear-every-child-read",
+      "name": "Hear every child read each week",
+      "description": "Pupils record a short passage on a school device and the teacher reviews flagged errors instead of listening to everyone in turn.",
+      "painPoint": "One adult cannot listen to a full class often enough to spot who is slipping behind.",
+      "expectedBenefit": "Reading problems show up within weeks, and adult time goes to the pupils who need it.",
+      "startingPoint": "Run one class for half a term with the free Teams tool and check its marking against your own.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Pupils recorded each week",
+        "Agreement with teacher scoring",
+        "Words read correctly per minute"
+      ],
+      "businessFunction": "teaching-and-research",
+      "industries": [
+        "education-and-training"
+      ],
+      "useCases": [
+        "learning-support-needs"
+      ]
+    },
+    {
+      "slug": "return-marked-work-in-days",
+      "name": "Return marked work in days, not weeks",
+      "description": "Group similar exam answers or use AI judges on essays so that staff make fewer, better checked decisions.",
+      "painPoint": "Large cohorts wait weeks for marks, and standards drift between markers.",
+      "expectedBenefit": "Faster feedback and steadier marks, with a person still approving the result.",
+      "startingPoint": "Choose one exam or writing task and have teachers mark a blind sample for comparison.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-8 weeks",
+      "successMetrics": [
+        "Days to return work",
+        "Difference between markers",
+        "Marks changed on review"
+      ],
+      "businessFunction": "teaching-and-research",
+      "industries": [
+        "education-and-training",
+        "science-and-academia"
+      ],
+      "useCases": [
+        "marking-and-feedback"
+      ]
+    }
+  ],
+  "gaps": "Not good enough or not found: symbol-based resources for special schools with real AI behind them; independent proof for dyslexia screeners sold to parents; AI support-plan (IEP) writers, where Panorama Solara has promising district reports but was not vetted in full. Japanese exam scanning such as DNP Realtendant is used in thousands of schools and should be checked in the East Asia slice. Indian reading and worksheet tools reach millions but only through state programmes. No strong lesson tool was confirmed for Africa, the Middle East or Southeast Asia."
+}

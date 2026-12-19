@@ -1,0 +1,74 @@
+{
+  "slug": "callminer",
+  "name": "CallMiner",
+  "vendor": "CallMiner",
+  "websiteUrl": "https://callminer.com",
+  "slice": "phone-voice-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Conversation analysis for very large or regulated service centres that must prove how every customer was treated.",
+  "longDescription": "CallMiner records or imports calls, chats and messages, then scores them against detailed rules written by the organisation's own analysts. Scores can combine what was said with data from other systems, for example whether the agent also made the promised account change. Teams use it to check regulatory duties, find root causes of complaints, coach agents and spot possible fraud. A live product prompts agents during calls. British Gas used it to move quality and regulatory checks from small manual samples to automatic scoring across about 20 million yearly contacts. Compliance staff remain responsible for judging breaches.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "specialised-model"
+    ],
+    "why": "It applies hundreds of auditable rules to millions of recorded conversations and links them with account data, far beyond a file upload.",
+    "assistantInstead": "For a one-off look at why a few dozen customers complained, upload the transcripts to a general assistant."
+  },
+  "bestFor": "Energy, finance, insurance and collections companies that answer to a regulator and employ conversation analysts.",
+  "notFor": "Centres without someone to build and maintain scoring rules, or those wanting results within a few days.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "energy-and-utilities",
+    "banking-and-payments",
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public prices; the pricing address leads to a product page and demo request. Quote needed. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "evaluagent",
+    "Cresta",
+    "Observe.AI"
+  ],
+  "useCases": [
+    {
+      "slug": "call-centre-quality",
+      "fitScore": 89,
+      "bestFor": "Proving regulatory and quality standards across millions of contacts.",
+      "limitations": "Powerful but heavy: British Gas needed several teams and long testing before launch.",
+      "implementationNote": "Do not go live until automated and human scores agree on most calls; British Gas set 80% as its minimum."
+    },
+    {
+      "slug": "customer-feedback-analysis",
+      "fitScore": 80,
+      "bestFor": "Tracing a rise in complaints to a policy, bill or product fault.",
+      "limitations": "Needs trained analysts to frame the questions and check the categories.",
+      "implementationNote": "Start with one complaint type and confirm the finding against account records."
+    },
+    {
+      "slug": "compliance-automation",
+      "fitScore": 70,
+      "bestFor": "Checking that required statements and vulnerability steps happen on calls.",
+      "limitations": "Covers conversations only, not policies, training records or wider evidence.",
+      "implementationNote": "Map each scoring rule to the exact licence or policy clause it is meant to check."
+    }
+  ],
+  "evidence": "British Gas describes millions of automated assessments and quality scores up about 10%, in a detailed case study published by CallMiner.",
+  "sources": [
+    "https://callminer.com/customers/stories/british-gas-scales-quality-and-regulatory-assurance",
+    "https://callminer.com/products/eureka",
+    "https://callminer.com"
+  ],
+  "checkedAt": "2026-12-19"
+}

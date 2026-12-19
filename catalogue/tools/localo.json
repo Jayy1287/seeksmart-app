@@ -1,0 +1,74 @@
+{
+  "slug": "localo",
+  "name": "Localo",
+  "vendor": "Localo",
+  "websiteUrl": "https://localo.com",
+  "slice": "search-visibility",
+  "categorySlug": "marketing",
+  "shortDescription": "Shows a local business where it ranks on Google Maps street by street, then gives weekly tasks to improve.",
+  "longDescription": "Localo connects to a Google Business Profile and checks where the business appears on the map for chosen searches from many points around town. It audits the profile, watches nearby competitors and turns what it finds into a short weekly task list. It can draft and schedule posts, gather reviews and prepare replies, warn of unwanted edits to the profile, and find directories where rivals are listed. Owners of a single shop, clinic or trade firm can use it without search knowledge, and small agencies use the larger plan for many client profiles.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It checks map positions from many places around a town, watches rivals' profiles and publishes to the live Google profile. An assistant cannot see local map rankings or guard the listing against edits.",
+    "assistantInstead": "To write a profile description, a few posts or replies to reviews, ChatGPT or Claude is enough and Google's own profile page is free."
+  },
+  "bestFor": "Owners of one local business who want to be told what to do next, not handed a dashboard of figures.",
+  "notFor": "Online-only firms, or agencies needing the most detailed map scans or a full listings service.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "local-services",
+    "retail-and-hospitality",
+    "dental-and-veterinary",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 49,
+  "pricingNote": "Single Business $49 a month, or $39 billed yearly; Pro $169, or $149 billed yearly, for agencies. Tax extra. 14-day trial without a card and a 30-day refund for new users. Checked 19 December 2026.",
+  "integrations": [
+    "Google Business Profile",
+    "Facebook",
+    "ChatGPT and Claude via MCP"
+  ],
+  "alternatives": [
+    "Local Falcon",
+    "BrightLocal",
+    "Grid My Business"
+  ],
+  "useCases": [
+    {
+      "slug": "local-reputation",
+      "fitScore": 84,
+      "bestFor": "One owner managing reviews, posts and the Google listing in short weekly sessions.",
+      "limitations": "Covers Google reviews rather than every review site; scans are less detailed than specialists'.",
+      "implementationNote": "Fix the audit's red items first, then do the weekly tasks for two months and compare the map."
+    },
+    {
+      "slug": "ai-search-visibility",
+      "fitScore": 66,
+      "bestFor": "Improving the profile, reviews and listings that local answers draw on.",
+      "limitations": "Helps with the causes of AI mentions more than measuring them across assistants.",
+      "implementationNote": "Complete directory listings where rivals appear, then ask assistants for your trade in your town."
+    }
+  ],
+  "evidence": "A HackerNoon comparison of ten local search tools rates Localo best for guided Google profile work, at 21 out of 30, though behind others on map tracking and value.",
+  "sources": [
+    "https://localo.com/pricing",
+    "https://localo.com/",
+    "https://hackernoon.com/10-of-the-best-local-seo-tools-for-multi-location-agencies-in-2026"
+  ],
+  "checkedAt": "2026-12-19"
+}

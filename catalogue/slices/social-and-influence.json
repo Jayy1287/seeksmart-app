@@ -1,0 +1,201 @@
+{
+  "slice": "social-and-influence",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most where it can see what a person cannot: millions of public posts, the real make-up of a creator's audience, and the results of every past post. For writing a caption, a general assistant is already enough; the value of a scheduling tool is the queue, the permissions and the reports. No tool here sees private messages or groups, and scores for mood or follower quality are estimates that need a human check.",
+  "useCases": [
+    {
+      "slug": "social-media-content",
+      "outcome": "Posts go out regularly on every channel that matters, and the owner knows which ones brought replies, visits or sales.",
+      "painPoints": [
+        "Posting stops whenever the business gets busy",
+        "The same picture is uploaded by hand to five apps",
+        "Nobody can say which posts were worth the effort"
+      ],
+      "requiredInputs": [
+        "Logins with admin rights to each business account",
+        "Photographs, videos or notes from recent work",
+        "A short list of topics and who approves posts"
+      ],
+      "successMetrics": [
+        "Posts published each week against plan",
+        "Replies, clicks or enquiries per post",
+        "Hours spent on social media each week"
+      ],
+      "implementationSteps": [
+        "Pick the two channels where customers already are",
+        "Connect them and load two weeks of posts",
+        "Check the results each Friday and repeat what worked",
+        "Add reply handling or another channel once the habit holds"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I never remember to post on our Facebook page",
+        "I want to do a month of Instagram posts in one afternoon",
+        "How do I put the same thing on Facebook and Instagram without doing it twice",
+        "I run the café and have no time for social media",
+        "What should I post this week for my shop",
+        "Our charity has one volunteer doing all our social media",
+        "I look after pages for six clients and keep losing track",
+        "Is there a way to see which of my posts actually bring people in"
+      ]
+    },
+    {
+      "slug": "social-listening",
+      "outcome": "The right person hears about praise, complaints and rumours within hours, and can show how opinion is changing over time.",
+      "painPoints": [
+        "Complaints spread before anyone in the business sees them",
+        "Searching each app by hand misses posts that do not tag you",
+        "Managers ask what people think and get anecdotes"
+      ],
+      "requiredInputs": [
+        "Brand, product and competitor names, with common misspellings",
+        "Words to exclude, such as unrelated businesses with the same name",
+        "A named person to act on each type of alert"
+      ],
+      "successMetrics": [
+        "Time from first post to first response",
+        "Share of collected mentions that are truly about you",
+        "Share of conversation compared with rivals"
+      ],
+      "implementationSteps": [
+        "List names, misspellings and look-alikes to leave out",
+        "Run a trial and label 200 mentions by hand",
+        "Set one alert for volume and one for negative mentions",
+        "Review the search words every month"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "asks": [
+        "How do I find out what people are saying about my business online",
+        "Someone is slagging us off on Reddit and we only just found out",
+        "Tell me when our name is in the news or on a forum",
+        "Do people like our new flavour or not",
+        "I want to know what folk say about the other shop down the road",
+        "People post photos of our drinks but never tag us",
+        "Customers complain in Arabic slang and our reports get it wrong",
+        "Can something warn me before a bad post blows up"
+      ]
+    },
+    {
+      "slug": "influencer-discovery",
+      "outcome": "Money goes to creators whose followers are real, live in the right place and care about the product.",
+      "painPoints": [
+        "Follower counts can be bought and look impressive",
+        "Scrolling for creators by hand takes days",
+        "No one can tell whether a past campaign sold anything"
+      ],
+      "requiredInputs": [
+        "The countries and age groups you sell to",
+        "Budget for fees or free products",
+        "Examples of creators or customers you already like"
+      ],
+      "successMetrics": [
+        "Share of shortlisted creators who pass audience checks",
+        "Cost for each sale or visit from creator posts",
+        "Creators rebooked after the first campaign"
+      ],
+      "implementationSteps": [
+        "Describe the follower you want, not the creator",
+        "Shortlist twenty and check audience country and quality",
+        "Agree terms and advert labelling in writing",
+        "Pay a small first group and compare sales before growing"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "3-6 weeks",
+      "asks": [
+        "I want someone on TikTok to show my candles but do not know who",
+        "How can I tell if an influencer has fake followers",
+        "Find local food bloggers who would come to my restaurant",
+        "She has 50,000 followers, is it worth paying her",
+        "How much should I pay someone for an Instagram post",
+        "We sent free stuff to influencers and got nothing back",
+        "I need mums with small accounts who really talk to their followers",
+        "Which influencers do our competitors use"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "hear-complaints-before-they-spread",
+      "name": "Hear complaints before they spread",
+      "description": "Watch public posts, reviews, forums and news for your name and send the worrying ones to a person who can answer.",
+      "painPoint": "Most people who complain online never tag the business, so staff learn about a problem when it is already widely shared.",
+      "expectedBenefit": "Faster answers, fewer surprises and a dated record of what customers raised and when.",
+      "startingPoint": "Run a trial of one monitoring service for a fortnight on your own name and one rival, with one person checking alerts daily.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Hours from first post to reply",
+        "Complaints found that were not sent to you directly",
+        "False alerts each week"
+      ],
+      "businessFunction": "marketing",
+      "industries": [
+        "retail-and-hospitality",
+        "travel-and-tourism",
+        "ecommerce"
+      ],
+      "useCases": [
+        "social-listening",
+        "local-reputation"
+      ]
+    },
+    {
+      "slug": "check-creators-before-paying",
+      "name": "Check creators before paying them",
+      "description": "Look at where a creator's followers live, how they grew and how genuine the comments are before agreeing a fee.",
+      "painPoint": "Brands pay for follower numbers that include bought accounts or people in countries they do not serve.",
+      "expectedBenefit": "Less money spent on audiences that cannot buy, and a written reason for each choice.",
+      "startingPoint": "Run the last ten creators you paid through an audience check and compare the findings with the sales each one brought.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Share of followers in your selling area",
+        "Cost for each sale from creator posts",
+        "Creators turned down after checks"
+      ],
+      "businessFunction": "marketing",
+      "industries": [
+        "ecommerce",
+        "retail-and-hospitality",
+        "consulting-and-agencies"
+      ],
+      "useCases": [
+        "influencer-discovery"
+      ]
+    },
+    {
+      "slug": "turn-one-recording-into-weekly-posts",
+      "name": "Turn one recording into weekly posts",
+      "description": "Record one talk, interview or demonstration, cut it into short captioned clips and queue them for the coming weeks.",
+      "painPoint": "Small teams have plenty to say but no time to film and edit something new several times a week.",
+      "expectedBenefit": "A steady flow of posts from one hour of recording, in the owner's own voice.",
+      "startingPoint": "Take a recording you already have, make five clips, and schedule two a week on your busiest channel.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Clips published from each recording",
+        "Editing hours per clip",
+        "Views and enquiries compared with usual posts"
+      ],
+      "businessFunction": "marketing",
+      "industries": [
+        "media-and-creators",
+        "education-and-training",
+        "professional-services"
+      ],
+      "useCases": [
+        "clip-repurposing",
+        "social-media-content"
+      ]
+    }
+  ],
+  "gaps": "Web search ran out part-way through, so scouting beyond the first round relied on opening known sites directly; discovery of lesser-known tools is therefore incomplete, above all in Latin America, Africa, Japan and Korea. Qoruz, Locobuzz and Konnect Insights (India) were opened but not compared in depth or decided. No independent test of fake-follower scores or Arabic sentiment accuracy was found, and no affordable image-based listening tool for small firms. G2 and Capterra refused access. Awario, Lucidya and Kolr rest on vendor sources."
+}

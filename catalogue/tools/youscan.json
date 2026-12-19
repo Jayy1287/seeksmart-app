@@ -1,0 +1,74 @@
+{
+  "slug": "youscan",
+  "name": "YouScan",
+  "vendor": "YouScan",
+  "websiteUrl": "https://youscan.io",
+  "slice": "social-and-influence",
+  "categorySlug": "marketing",
+  "shortDescription": "Finds brands in the pictures people post, as well as in the text, and shows who shared them and in what setting.",
+  "longDescription": "YouScan collects public posts, reviews, forum threads and news about a brand and reads the images in them. It can pick out a logo, the objects around it, the place and the activity, so a drinks maker can see photographs of its bottle even when nobody typed the name. Text is sorted by tone for each feature mentioned. An assistant called Insights Copilot answers questions about the collected posts, and audience reports estimate interests and occupations. Alerts go to Slack, Teams or WhatsApp. Food, drink and household brands and their agencies use it to see how products appear in daily life.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "Its image models scan collected social pictures for logos, objects and scenes every day. An assistant can describe one photograph you upload but cannot find the thousands you do not know about.",
+    "assistantInstead": "If you have a folder of customer photographs already, upload a batch to ChatGPT or Claude and ask what they have in common."
+  },
+  "bestFor": "Consumer brands and agencies whose products are photographed far more often than they are named.",
+  "notFor": "Business-to-business firms and small companies with few public mentions or little visual content.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "agriculture-and-food",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 499,
+  "pricingNote": "Starter is $499 a month billed yearly, for three topics and 15,000 mentions a month. Image analysis is only in the Unlimited plans, which need a quote. Checked 19 December 2026.",
+  "integrations": [
+    "Slack",
+    "Microsoft Teams",
+    "WhatsApp",
+    "Assistants via YouScan MCP"
+  ],
+  "alternatives": [
+    "Brandwatch",
+    "Lumen by Talkwalker",
+    "Brand24"
+  ],
+  "useCases": [
+    {
+      "slug": "social-listening",
+      "fitScore": 88,
+      "bestFor": "Finding unlabelled product photographs and the moments they show.",
+      "limitations": "The image tools are missing from the published entry plan, and its yearly billing is a commitment.",
+      "implementationNote": "In the demo, ask for a live search on your own logo and count how many results are wrong."
+    },
+    {
+      "slug": "consumer-market-research",
+      "fitScore": 76,
+      "bestFor": "Learning where, when and with what a product is used.",
+      "limitations": "Covers public posters only and the estimated demographics are inferred, not stated.",
+      "implementationNote": "Choose one product and one month, then read a sample of images by eye before trusting the charts."
+    }
+  ],
+  "evidence": "Its site shows a 4.7 rating on G2 from more than 300 reviews and case studies from White Castle and Ogilvy UK; Gartner faults rival Sprout Social for lacking native visual listening.",
+  "sources": [
+    "https://youscan.io/",
+    "https://youscan.io/pricing/",
+    "https://www.cxtoday.com/community-social-engagement/gartner-magic-quadrant-for-social-media-management-and-listening-2026-the-rundown/"
+  ],
+  "checkedAt": "2026-12-19"
+}

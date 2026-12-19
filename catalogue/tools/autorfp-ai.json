@@ -1,0 +1,66 @@
+{
+  "slug": "autorfp-ai",
+  "name": "AutoRFP.ai",
+  "vendor": "AutoRFP.ai",
+  "websiteUrl": "https://autorfp.ai",
+  "slice": "sales-execution",
+  "categorySlug": "sales",
+  "shortDescription": "Drafts cited answers to tenders and security questionnaires, priced by projects with unlimited users.",
+  "longDescription": "AutoRFP.ai suits sales-led companies without a proposal department. Load past responses and approved documents, then import a request as a file or pull questions from a buyer's web portal. It drafts each answer from your own material, shows the source, and passes anything it cannot support to a person. Colleagues can be assigned questions, and staff can look up approved answers in Slack or Teams. It can also search for public tenders and help decide whether to bid. Everyone in the company gets access, because plans are sized by the number of projects a year.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It works through hundreds of questions inside portals and spreadsheets, ties each reply to an approved source and tracks review by several people. Assistants lose track on long forms and cannot route gaps to colleagues.",
+    "assistantInstead": "If you get one questionnaire a quarter, upload it with your past answers to Claude or ChatGPT and ask for cited drafts."
+  },
+  "bestFor": "Software and finance firms handling roughly 10 to 50 tenders or security forms a year without bid staff.",
+  "notFor": "Very small firms, or construction and public works bids built around drawings, pricing and method statements.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "saas-teams",
+    "technology-and-cybersecurity",
+    "finance-and-accounting"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 833,
+  "pricingNote": "Scale is $833 a month for up to 24 projects a year, paid yearly at $9,996; Accelerate is $1,299 for 50 projects. Users are unlimited and there is a 30-day money-back guarantee. Checked 19 December 2026.",
+  "integrations": [
+    "Slack",
+    "Microsoft Teams",
+    "Claude",
+    "ChatGPT",
+    "Microsoft Copilot"
+  ],
+  "alternatives": [
+    "Responsive",
+    "Loopio",
+    "Conveyor"
+  ],
+  "useCases": [
+    {
+      "slug": "proposal-and-rfp-response",
+      "fitScore": 90,
+      "bestFor": "Getting through long question lists quickly without a dedicated proposal writer.",
+      "limitations": "Every plan is paid a year ahead, and drafts are only as sound as the documents you approve.",
+      "implementationNote": "Use the money-back period on a past tender and compare its draft with what you actually sent."
+    }
+  ],
+  "evidence": "Vendor sources only: named customers report results, including Passport Technology raising its win rate to 37% while handling over twice the requests.",
+  "sources": [
+    "https://autorfp.ai/pricing",
+    "https://autorfp.ai/customer-stories",
+    "https://autorfp.ai/"
+  ],
+  "checkedAt": "2026-12-19"
+}

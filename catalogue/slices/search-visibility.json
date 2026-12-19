@@ -1,0 +1,162 @@
+{
+  "slice": "search-visibility",
+  "checkedAt": "2026-12-19",
+  "summary": "Specialised tools help most with measurement: what people search for, where you and your rivals appear, and how often AI assistants name you. An ordinary assistant can draft the pages. AI answers change from run to run, so trends over many questions mean something and a single ranking position does not; no tool here can promise a place in the answers.",
+  "useCases": [
+    {
+      "slug": "seo-content",
+      "outcome": "Pages answer questions that buyers really search for, and old pages that have slipped are repaired first.",
+      "painPoints": [
+        "Articles are written on guesses and nobody finds them",
+        "Rivals appear first for the searches that bring paying customers",
+        "Older pages lose visitors and no one notices"
+      ],
+      "requiredInputs": [
+        "Your website and access to Google Search Console",
+        "A list of what you sell and where",
+        "Someone who knows the subject to check every draft"
+      ],
+      "successMetrics": [
+        "Visits from search to chosen pages",
+        "Enquiries or sales from those pages",
+        "Share of target searches on the first page"
+      ],
+      "implementationSteps": [
+        "Read Google Search Console to find pages that nearly rank",
+        "Pick ten searches your buyers use and see who ranks",
+        "Rewrite or write one page at a time, adding facts only you have",
+        "Check results after eight weeks before doing more"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "2-6 months",
+      "asks": [
+        "Nobody finds my website on Google",
+        "My competitor always comes up before me",
+        "I write blog posts and no one reads them",
+        "What should I write about to get more customers",
+        "My website visitors have dropped and I do not know why",
+        "How do I get to the first page without paying for adverts",
+        "I paid someone for my website but it brings in no calls"
+      ]
+    },
+    {
+      "slug": "ai-search-visibility",
+      "outcome": "You know how often AI assistants name your business, what they get wrong, and which sources to work on.",
+      "painPoints": [
+        "Customers ask ChatGPT for a recommendation and a rival is named",
+        "Assistants repeat old prices or wrong facts about the business",
+        "Visits from Google are falling and the reason is unclear"
+      ],
+      "requiredInputs": [
+        "Twenty to fifty questions buyers really ask",
+        "Names of your main rivals",
+        "Correct facts about prices, services and places"
+      ],
+      "successMetrics": [
+        "Share of answers that name you, averaged over a month",
+        "Wrong claims found and corrected",
+        "Visits and enquiries arriving from AI assistants"
+      ],
+      "implementationSteps": [
+        "Ask several assistants the same buyer questions a few times and count mentions",
+        "Correct your own site, listings and profiles first",
+        "Track a fixed set of questions for two months",
+        "Work on the outside pages that answers cite most"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-3 months",
+      "asks": [
+        "ChatGPT recommends other shops but never mine",
+        "How do I get AI to mention my business",
+        "The AI is telling people the wrong price for my service",
+        "Customers say they found my rival by asking their phone",
+        "Is it true people do not use Google any more",
+        "What does ChatGPT say about my clinic",
+        "I want to come up when someone asks AI for a plumber near me"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "find-out-what-ai-says-about-you",
+      "name": "Find out what AI says about your business",
+      "description": "Track a fixed set of buyer questions across the main AI assistants, correct wrong facts and work on the sources they quote.",
+      "painPoint": "Buyers ask assistants for advice and the business is missing or described wrongly.",
+      "expectedBenefit": "Fewer wrong claims and a clear view of whether AI answers bring enquiries.",
+      "startingPoint": "Write 16 to 20 questions a buyer would ask without naming you, and run a low-cost tracker for two months.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-3 months",
+      "successMetrics": [
+        "Share of answers naming you over a month",
+        "Wrong claims corrected",
+        "Enquiries that mention an AI assistant"
+      ],
+      "businessFunction": "marketing",
+      "industries": [
+        "saas-teams",
+        "ecommerce",
+        "professional-services",
+        "consulting-and-agencies"
+      ],
+      "useCases": [
+        "ai-search-visibility"
+      ]
+    },
+    {
+      "slug": "repair-pages-that-lost-visitors",
+      "name": "Repair web pages that have lost visitors",
+      "description": "Find older pages that slipped in search, compare them with what ranks now and update them before writing anything new.",
+      "painPoint": "Money goes into new articles while pages that once brought customers fade.",
+      "expectedBenefit": "More search visits from pages you already own, usually with less writing.",
+      "startingPoint": "Export the last 16 months from Google Search Console and list the ten pages with the largest fall.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "2-4 months",
+      "successMetrics": [
+        "Search visits to repaired pages",
+        "Enquiries from those pages"
+      ],
+      "businessFunction": "marketing",
+      "industries": [
+        "ecommerce",
+        "media-and-creators",
+        "professional-services",
+        "saas-teams"
+      ],
+      "useCases": [
+        "seo-content"
+      ]
+    },
+    {
+      "slug": "show-up-on-the-local-map",
+      "name": "Show up on the map across your whole town",
+      "description": "Check where a local business appears on Google Maps street by street, then improve the profile, reviews and listings.",
+      "painPoint": "The business shows up next door but vanishes a few streets away.",
+      "expectedBenefit": "More calls and visits from nearby people, with proof of which changes helped.",
+      "startingPoint": "Scan your main service from several points in town, then fix the profile faults found.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "4-8 weeks",
+      "successMetrics": [
+        "Map points where you are in the top three",
+        "Calls and direction requests from Google",
+        "New reviews each month"
+      ],
+      "businessFunction": "marketing",
+      "industries": [
+        "local-services",
+        "retail-and-hospitality",
+        "dental-and-veterinary",
+        "fitness-and-wellbeing"
+      ],
+      "useCases": [
+        "local-reputation",
+        "ai-search-visibility"
+      ]
+    }
+  ],
+  "gaps": "No independent test of accuracy across AI visibility trackers was found; most comparisons are written by sellers. Coverage of Baidu, Naver and Yahoo Japan is thin, and no tool built for African, Arabic or Indian-language search was confirmed. Cheap trackers sample too few questions. G2, Capterra and Search Engine Land refused automated access, and searching ended early at the session limit, so Adobe LLM Optimizer, LLM Pulse, BrightLocal and Grid My Business were not fully assessed."
+}

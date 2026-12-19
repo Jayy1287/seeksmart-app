@@ -1,0 +1,64 @@
+{
+  "slug": "float-cash-flow",
+  "name": "Float",
+  "vendor": "The Float Yard Ltd",
+  "websiteUrl": "https://floatapp.com",
+  "shortDescription": "Builds a rolling 13-week and monthly cash forecast from live Xero or QuickBooks Online data.",
+  "longDescription": "Float connects to Xero or QuickBooks Online and turns open invoices, bills, budgets and bank balances into a forecast that refreshes daily. You place each invoice or bill on the date you really expect money to move, then switch between weekly, 13-week and monthly views. Scenarios let you test a hire, a lost client or a late payment without touching the main forecast, and Float suggests recurring costs it has spotted in past transactions. Group accounts can be added together with currency conversion. Owners, part-time finance directors and bookkeepers use it, and a connector lets Claude or ChatGPT answer questions about the forecast. Dates and assumptions still need a person who knows the customers.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It pulls invoices, bills and balances from the accounting ledger every 24 hours and rebuilds the weekly forecast around them. An assistant starts from a stale export each time and keeps no running forecast.",
+    "assistantInstead": "If you have under 30 invoices and bills a month, export them and ask an assistant to lay out a 13-week cash sheet."
+  },
+  "bestFor": "Small and growing firms on Xero or QuickBooks Online that need to see weekly cash gaps before they arrive.",
+  "notFor": "Firms on Sage, NetSuite or a desktop ledger, or anyone needing a full profit and balance sheet forecast.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 130,
+  "pricingNote": "Small Business plan for firms under £2m revenue is $130 a month ($105 billed annually); Growth is $265 and multi-entity Scale $389. 14-day trial. Checked 19 December 2026.",
+  "integrations": [
+    "Xero",
+    "QuickBooks Online",
+    "Claude",
+    "ChatGPT"
+  ],
+  "alternatives": [
+    "Fathom",
+    "Agicap",
+    "Xero"
+  ],
+  "useCases": [
+    {
+      "slug": "cash-flow-forecasting",
+      "fitScore": 89,
+      "bestFor": "Weekly cash planning for a small firm whose books are kept up to date in Xero or QuickBooks.",
+      "limitations": "Only two accounting systems, and prices rise with company revenue. The forecast is only as good as the bookkeeping behind it.",
+      "implementationNote": "Clear old unpaid invoices first, then compare the first four forecast weeks with the bank before relying on it."
+    }
+  ],
+  "evidence": "Rated 4.8 out of 5 from 346 verified users on the Xero App Store, with reviewers describing it as their day-to-day cash tool.",
+  "sources": [
+    "https://floatapp.com/",
+    "https://floatapp.com/pricing",
+    "https://floatapp.com/pricing-for-small-businesses",
+    "https://apps.xero.com/us/app/float-cashflow-forecasting/reviews"
+  ],
+  "checkedAt": "2026-12-19",
+  "slice": "financial-planning",
+  "categorySlug": "finance",
+  "industries": []
+}

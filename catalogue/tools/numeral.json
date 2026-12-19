@@ -1,0 +1,69 @@
+{
+  "slug": "numeral",
+  "name": "Numeral",
+  "vendor": "Numeral",
+  "websiteUrl": "https://www.numeral.com/",
+  "slice": "tax-and-audit",
+  "categorySlug": "finance",
+  "shortDescription": "Watches where a business owes US sales tax, registers it there and files each return, with flat prices per filing.",
+  "longDescription": "Numeral looks after sales tax for online shops, software companies and distributors. It connects to the shop, billing or accounting system and tracks sales by state, warning you as you near a threshold that makes you liable. It then registers the business, calculates tax, files and pays each return, and handles the post that tax offices send. AI sorts products into tax categories, and staff experts deal with awkward cases. Exemption certificates can be checked and tracked too. A larger plan covers VAT and GST in more than 90 countries. The business stays liable for its tax, so a finance lead should review past exposure before registering.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously",
+      "proprietary-data"
+    ],
+    "why": "It monitors live sales against each state's thresholds, keeps local rates current, and files and pays on schedule. An assistant can describe a nexus rule but cannot watch your sales or submit returns.",
+    "assistantInstead": "If you sell in one state and file a simple return once a quarter, its free portal and an assistant's guidance are enough."
+  },
+  "bestFor": "US-selling online shops and software firms that have crossed thresholds in several states.",
+  "notFor": "Income tax, businesses selling only locally, or very large groups needing deep ERP tax setups.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "ecommerce",
+    "saas-teams",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "US sales tax on standard plans; VAT and GST in 90+ countries need the custom plan."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Monitoring is free. $75 per filing and $150 per state registration; global coverage and the tax API are quoted. Checked 19 December 2026.",
+  "integrations": [
+    "Shopify",
+    "Stripe",
+    "Amazon",
+    "QuickBooks",
+    "NetSuite"
+  ],
+  "alternatives": [
+    "Avalara",
+    "Anrok",
+    "Kintsugi",
+    "TaxJar"
+  ],
+  "useCases": [
+    {
+      "slug": "tax-compliance",
+      "fitScore": 88,
+      "bestFor": "Handing over US sales tax registration and filing.",
+      "limitations": "Per-filing fees add up once you file monthly in many states.",
+      "implementationNote": "Run the free nexus check first and take any past liability to an adviser."
+    }
+  ],
+  "evidence": "Trade press reported a $100 million round led by Insight Partners in September 2026; the vendor says 4,000 businesses use it and it pays penalties if it files late.",
+  "sources": [
+    "https://www.numeral.com/",
+    "https://www.numeral.com/pricing",
+    "https://www.cpapracticeadvisor.com/2026/09/24/numeral-announces-100-million-series-c-funding-round/190497/"
+  ],
+  "checkedAt": "2026-12-19"
+}

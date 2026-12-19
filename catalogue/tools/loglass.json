@@ -1,0 +1,64 @@
+{
+  "slug": "loglass",
+  "name": "Loglass",
+  "vendor": "Loglass Inc.",
+  "websiteUrl": "https://www.loglass.jp/",
+  "shortDescription": "Japanese budget-versus-actual system that gathers spreadsheets and ledgers and explains variances in Japanese.",
+  "longDescription": "Loglass is a Japanese management accounting service for corporate planning teams. It takes in budget, forecast and actual files in the formats departments already use, joins them with accounting and sales data, and compares plan with result by business, product, customer or project. It copes with changing organisation charts, which matter in Japanese groups. The analysis feature finds where figures moved, reads the comments recorded in the report, drafts a what happened, why and what next summary, and builds charts for the meeting. Separate products cover headcount, cost, IT spending and capital plans. Planning staff must confirm the cause of each variance before the management meeting.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It keeps plan, forecast and actual lines plus department comments under one changing organisation structure, so the analysis can drill to detail. LINE Yahoo Communications says general tools needed too much preparation and checking.",
+    "assistantInstead": "If you compare one small budget with actuals a month, an assistant can read the spreadsheet and draft the Japanese summary."
+  },
+  "bestFor": "Japanese companies whose planning team spends days a month merging department spreadsheets.",
+  "notFor": "Companies outside Japan, or anyone needing an English-language system.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Sold and supported in Japan; the site, seminars and customer examples are in Japanese."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price on the pages read; enquiries go through sales. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "DIGGLE",
+    "Anaplan",
+    "Jedox"
+  ],
+  "useCases": [
+    {
+      "slug": "fp-a-reporting",
+      "fitScore": 88,
+      "bestFor": "Monthly budget and actual reviews in Japanese groups with many units.",
+      "limitations": "Japan only, and prices need an enquiry.",
+      "implementationNote": "Load the last three months of department files unchanged, and compare totals with the existing report."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 77,
+      "bestFor": "Planning and management meetings in Japanese companies.",
+      "limitations": "Covers management accounting, not statutory accounts or tax.",
+      "implementationNote": "Agree one set of allocation rules with business units before loading data."
+    }
+  ],
+  "evidence": "Vendor sources only: customer case pages report Ajinomoto cutting monthly aggregation from a week to two days and Murata budgeting 1,000 projects in 15 minutes; the vendor cites Fuji Chimera research for its top market share.",
+  "sources": [
+    "https://www.loglass.jp/",
+    "https://loglass.jp/solution/ai-analysis",
+    "https://loglass.jp/case-study",
+    "https://loglass.jp/news/press-20261210"
+  ],
+  "checkedAt": "2026-12-19",
+  "slice": "financial-planning",
+  "categorySlug": "finance",
+  "industries": []
+}

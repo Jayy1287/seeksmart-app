@@ -1,0 +1,69 @@
+{
+  "slug": "autogenai",
+  "name": "AutogenAI",
+  "vendor": "AutogenAI",
+  "websiteUrl": "https://autogenai.com",
+  "slice": "sales-execution",
+  "categorySlug": "sales",
+  "shortDescription": "Bid writing platform for long, scored tenders, grants and public sector proposals.",
+  "longDescription": "AutogenAI is made for writers of persuasive, marked bids rather than short questionnaire answers. It pulls the requirements out of tender documents, helps the team decide whether to bid, proposes an outline that follows the rules, and drafts sections from the company's own past bids, case studies and research. Writers then reshape the text, check it against the requirements and manage the work to submission. Versions exist for grant writers and for United States federal contractors. Outsourcing groups, builders, care providers and bid consultancies use it.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "regulated"
+    ],
+    "why": "It searches a private store of past bids and checks each draft against the tender's own requirements for a whole team. The federal edition runs in an environment the vendor lists as FedRAMP Class D (High), which an ordinary assistant plan does not offer.",
+    "assistantInstead": "For one short grant or tender, give Claude or ChatGPT the marking criteria and your evidence, and draft section by section."
+  },
+  "bestFor": "Organisations that live on public contracts and submit long, scored written bids every month.",
+  "notFor": "Sales teams mostly answering security forms, or small charities writing an occasional application.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "construction-and-engineering",
+    "professional-services",
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; no prices are published. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Altura",
+    "GovDash",
+    "Responsive"
+  ],
+  "useCases": [
+    {
+      "slug": "proposal-and-rfp-response",
+      "fitScore": 87,
+      "bestFor": "Long narrative answers that evaluators score against set criteria.",
+      "limitations": "No public price, and staff must still check every fact, promise and figure.",
+      "implementationNote": "Rewrite one losing bid with it and ask an experienced evaluator to mark both versions."
+    },
+    {
+      "slug": "grants-and-fundraising",
+      "fitScore": 73,
+      "bestFor": "Universities and large charities producing many substantial applications.",
+      "limitations": "Hard to justify for small charities, and funders may have rules on AI use.",
+      "implementationNote": "Read the funder's policy on AI before drafting and keep a record of human edits."
+    }
+  ],
+  "evidence": "Vendor sources only: Serco, the outsourcing group, is a named customer with a published case study claiming 85% greater efficiency in its bid operations.",
+  "sources": [
+    "https://autogenai.com/",
+    "https://autogenai.com/customers/",
+    "https://autogenai.com/federal/"
+  ],
+  "checkedAt": "2026-12-19"
+}

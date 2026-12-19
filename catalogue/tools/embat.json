@@ -1,0 +1,74 @@
+{
+  "slug": "embat",
+  "name": "Embat",
+  "vendor": "Embat Technologies",
+  "websiteUrl": "https://www.embat.io",
+  "shortDescription": "Treasury system for European groups that links banks to the ERP for cash, reconciliation and payments.",
+  "longDescription": "Embat, based in Madrid with offices in London and Munich, links a group's banks, card processors and ERP. It shows consolidated cash by entity and currency, sorts movements with rules, compares forecasts with actuals and raises alerts when they part. Its matching engine pairs bank and card-processor lines with ledger items and sends journal entries back to the ERP every few minutes. Payment batches go through set approval rules, and debt and customer credit exposure can be tracked in further modules. An agent called TellMe answers questions and carries out steps across these processes. Finance teams at mid-sized and large companies use it. Payment approval and accounting rules must stay with authorised staff.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It reads bank data by API, host-to-host, EBICS and SWIFT, matches it and posts entries back to the ERP within minutes. An assistant can suggest matches from a file but cannot post or pay under approval rules.",
+    "assistantInstead": "If you reconcile one bank account a month, upload the statement and the ledger export and let an assistant flag the gaps."
+  },
+  "bestFor": "Spanish, UK and other European groups that want cash, reconciliation and payments in one system.",
+  "notFor": "Small firms on simple bookkeeping software, or companies that only want a forecast.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "regions": {
+    "availability": [
+      "europe",
+      "uk-ireland"
+    ],
+    "note": "Offices are in Madrid, London and Munich and the customer examples seen are European, though it reports links to over 15,000 institutions worldwide."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No fixed price list; the quote depends on modules, scope and setup work. Checked 19 December 2026.",
+  "integrations": [
+    "SAP",
+    "Microsoft Dynamics 365 Business Central",
+    "Sage",
+    "Oracle NetSuite",
+    "Stripe",
+    "Adyen",
+    "PayPal"
+  ],
+  "alternatives": [
+    "Agicap",
+    "Kyriba",
+    "Nomentia"
+  ],
+  "useCases": [
+    {
+      "slug": "cash-flow-forecasting",
+      "fitScore": 83,
+      "bestFor": "Group cash positions and forecast alerts tied to ERP invoices.",
+      "limitations": "Forecasting is one part of a wider treasury purchase, and setup involves both banks and ERP.",
+      "implementationNote": "Confirm the connection type for each bank before signing, then go live with cash visibility ahead of payments."
+    },
+    {
+      "slug": "bookkeeping",
+      "fitScore": 70,
+      "bestFor": "High-volume bank and payment-processor reconciliation.",
+      "limitations": "Covers cash entries only, not the whole ledger.",
+      "implementationNote": "Run matching in review mode for one full month-end before allowing automatic posting."
+    }
+  ],
+  "evidence": "Global Finance magazine named it best open-banking treasury solution in its 2026 treasury awards; Tech.eu has reported its $16 million round and 2025 purchase of Necto.",
+  "sources": [
+    "https://www.embat.io/en",
+    "https://www.embat.io/pricing",
+    "https://gfmag.com/award/award-winners/treasury-and-cash-management-2026-systems-services/",
+    "https://tech.eu/tag/embat/"
+  ],
+  "checkedAt": "2026-12-19",
+  "slice": "financial-planning",
+  "categorySlug": "finance",
+  "industries": []
+}

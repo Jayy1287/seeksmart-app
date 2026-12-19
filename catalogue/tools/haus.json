@@ -1,0 +1,67 @@
+{
+  "slug": "haus",
+  "name": "Haus",
+  "vendor": "Haus Analytics",
+  "websiteUrl": "https://www.haus.io",
+  "slice": "advertising",
+  "categorySlug": "marketing",
+  "shortDescription": "Runs regional on-off experiments to show which advertising truly causes extra sales, and which sales would have come anyway.",
+  "longDescription": "Haus helps companies test advertising the way a trial tests a medicine. Some regions see the adverts and similar regions do not, and the difference in sales shows what the spending really added. The software chooses matching regions, works out how long to run the test and reads the result, including sales through Amazon and shops. Findings then feed a model that suggests how to divide the budget, refreshed weekly. It can test Meta, Google, YouTube, TikTok and connected television, and on higher plans podcasts, billboards and direct mail. Growth and finance teams use it to settle budget arguments.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It designs and reads controlled regional tests on your real sales, which is evidence of cause. An assistant can explain the method but has only the figures that ad networks claim for themselves.",
+    "assistantInstead": "If you can pause one channel for a few weeks and watch sales, plan that simple test with an assistant first."
+  },
+  "bestFor": "Consumer brands spending heavily on several channels and unsure which of them actually produce new sales.",
+  "notFor": "Small or very local businesses, which lack enough regions and sales for a test to show a clear result.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The Basics plan runs tests in the United States only; international testing depends on the plan."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Four plans from Basics for Shopify to Enterprise, with no prices shown; a consultation is needed. Checked 19 December 2026.",
+  "integrations": [
+    "Shopify",
+    "Amazon",
+    "Meta Ads",
+    "Google Ads",
+    "TikTok Ads"
+  ],
+  "alternatives": [
+    "Google Meridian",
+    "Recast",
+    "Measured"
+  ],
+  "useCases": [
+    {
+      "slug": "ad-spend-optimisation",
+      "fitScore": 87,
+      "bestFor": "Deciding how much each channel deserves, using controlled tests rather than network reports.",
+      "limitations": "It advises on budget and does not set bids, and each test takes weeks and may mean holding back adverts.",
+      "implementationNote": "Test your largest channel first, agree beforehand what result would change the budget, then act on it."
+    }
+  ],
+  "evidence": "Vendor sources only: it published findings from 640 experiments on Meta adverts, and names Grubhub, FanDuel, Intuit and Dyson as customers.",
+  "sources": [
+    "https://www.haus.io/",
+    "https://www.haus.io/pricing",
+    "https://www.haus.io/blog/the-meta-report-lessons-from-640-haus-incrementality-experiments"
+  ],
+  "checkedAt": "2026-12-19"
+}

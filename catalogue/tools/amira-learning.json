@@ -6,7 +6,7 @@
   "slice": "teaching",
   "categorySlug": "education",
   "shortDescription": "Listens to young children read aloud, scores their reading, flags dyslexia risk and tutors them in English or Spanish.",
-  "longDescription": "A child wears a headset and reads aloud to Amira, which follows each word, notes errors and steps in with a short prompt when the child gets stuck. The same session gives the teacher measures of fluency, phonics, vocabulary and comprehension, a dyslexia risk screen and suggested reading groups. Districts see results by pupil, class and school. A Spanish suite runs alongside the English one. It is sold to school districts, mostly for the first years of primary. The risk screen is a prompt for a specialist to look further, not a diagnosis.",
+  "longDescription": "A child reads aloud to Amira on a school device, which follows each word, notes errors and steps in with a short prompt when the child gets stuck. The same session gives the teacher measures of fluency, phonics, vocabulary and comprehension, a dyslexia risk screen and suggested reading groups. Districts see results by pupil, class and school. A Spanish suite runs alongside the English one. It is sold to school districts, mostly for the first years of primary. The risk screen is a prompt for a specialist to look further, not a diagnosis.",
   "edge": {
     "types": [
       "specialised-model",

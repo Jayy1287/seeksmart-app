@@ -1,0 +1,68 @@
+{
+  "slug": "conveo",
+  "name": "Conveo",
+  "vendor": "Conveo",
+  "websiteUrl": "https://conveo.ai",
+  "slice": "customer-insight",
+  "categorySlug": "research",
+  "shortDescription": "Holds video interviews with shoppers about products, packs and adverts, and studies their words, faces and actions.",
+  "longDescription": "Conveo is used mainly by consumer goods companies with their own insight teams. Its AI holds video interviews with real people at home, in a shop or while sharing a screen, and asks about what it sees as well as what it hears. Studies cover habits, packaging, adverts, pricing and the path to purchase. Each report links back to the moment in the interview behind a finding. Past studies build up into a searchable store, so a team can ask what is already known before paying for new work. Conveo researchers help with design. The founders are Belgian, and staff include former agency researchers.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "proprietary-data"
+    ],
+    "why": "It interviews people on video in many markets, follows up on what they show on camera and analyses expression and tone. An assistant has no participants and cannot watch a shopper use your product.",
+    "assistantInstead": "To turn a single recorded interview into notes, a transcript and an assistant are enough."
+  },
+  "bestFor": "Food, drink and household brands testing packs, adverts or ideas with shoppers in several countries.",
+  "notFor": "Small shops, quick website checks, and topics where analysing faces would make participants uncomfortable.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "agriculture-and-food",
+    "retail-and-hospitality",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are shown; the pricing address leads to a demo booking. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Listen Labs",
+    "Outset",
+    "Strella"
+  ],
+  "useCases": [
+    {
+      "slug": "consumer-market-research",
+      "fitScore": 87,
+      "bestFor": "Understanding why shoppers react to packs, adverts and concepts, with video to show colleagues.",
+      "limitations": "Sold to large firms; conjoint analysis was still marked as coming soon when checked.",
+      "implementationNote": "Test two existing packs with known sales first and see whether the interviews explain the gap."
+    },
+    {
+      "slug": "user-research",
+      "fitScore": 78,
+      "bestFor": "Watching people use a website or prototype while the interviewer asks about their actions.",
+      "limitations": "Design teams may find it heavier and dearer than a simple usability test.",
+      "implementationNote": "Tell participants clearly that an AI is interviewing them and how video and facial data will be kept."
+    }
+  ],
+  "evidence": "Named staff at Canva, JDE Peet's, Danone and Instacart give statements on its site; Y Combinator's directory lists the company as active with a $50 million round in September 2026.",
+  "sources": [
+    "https://conveo.ai/",
+    "https://conveo.ai/book-a-demo",
+    "https://www.ycombinator.com/companies/conveo"
+  ],
+  "checkedAt": "2026-12-19"
+}

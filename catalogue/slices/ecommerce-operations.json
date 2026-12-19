@@ -1,0 +1,198 @@
+{
+  "slice": "ecommerce-operations",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most where a shop has too many products, rivals or orders for a person to watch: working out reorders, tracking prices and spotting linked or repeated abuse. It needs clean sales history and correct supplier details, and it cannot foresee a brand-new product or a sudden craze. Shops with a few dozen products or a few returns a week can manage with a spreadsheet and an ordinary assistant.",
+  "useCases": [
+    {
+      "slug": "demand-forecasting",
+      "outcome": "The right amount of each product is ordered in time, with less money tied up in goods that do not sell.",
+      "painPoints": [
+        "Best sellers run out while slow items fill the shelves",
+        "Reordering depends on one person's memory or a fragile spreadsheet",
+        "Long supplier delays mean mistakes take months to put right"
+      ],
+      "requiredInputs": [
+        "At least a year of sales by product, with stockout periods marked",
+        "Current stock and open orders at every location",
+        "Supplier delivery times, minimum orders and pack sizes"
+      ],
+      "successMetrics": [
+        "Days that top products are out of stock",
+        "Weeks of stock held, by product group",
+        "Forecast compared with actual sales each month"
+      ],
+      "implementationSteps": [
+        "Correct stock counts and supplier delivery times",
+        "Run forecasts beside your present method for one buying cycle",
+        "Accept suggestions for steady sellers first, with a spending limit",
+        "Review large misses monthly and note promotions or one-off events"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-12 weeks",
+      "asks": [
+        "I keep running out of the things that sell and I am stuck with the things that do not",
+        "I never know how much to order for Christmas",
+        "All my money is sitting in boxes in the stock room",
+        "My supplier takes three months so I have to guess what people will want",
+        "We throw away so much bread and fruit at the end of the day",
+        "I do my ordering on a spreadsheet and it takes all of Sunday",
+        "Only one person here knows when to reorder and she is leaving",
+        "One warehouse is full and the other has nothing left"
+      ]
+    },
+    {
+      "slug": "dynamic-pricing",
+      "outcome": "Prices stay competitive and profitable because changes follow clear limits and current market facts.",
+      "painPoints": [
+        "Checking rival websites by hand takes hours and is soon out of date",
+        "Discounts are guesses that give away profit",
+        "Marketplace sellers undercut each other until nobody earns anything"
+      ],
+      "requiredInputs": [
+        "True cost of each product, including fees and delivery",
+        "A list of real competitors and matching products",
+        "Lowest price, largest change and brand rules agreed by the owner"
+      ],
+      "successMetrics": [
+        "Gross profit per product group compared with a control group",
+        "Share of wrong product matches found in spot checks",
+        "Hours spent checking and changing prices"
+      ],
+      "implementationSteps": [
+        "Work out a minimum price for every product",
+        "Track competitors for two weeks without changing anything",
+        "Automate one category within tight limits",
+        "Compare profit, not only sales, before adding more"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-12 weeks",
+      "asks": [
+        "Another shop is always a pound cheaper than me and I find out too late",
+        "I spend every morning looking at other people's websites to check prices",
+        "I do not know if I can put my prices up without losing customers",
+        "Someone on Amazon keeps undercutting me by a penny",
+        "My costs went up and I have thousands of prices to change",
+        "How much should I knock off to clear the winter coats",
+        "I think I am selling some things too cheap but I do not know which",
+        "Shops are selling my brand for less than we agreed"
+      ]
+    },
+    {
+      "slug": "returns-and-order-fraud",
+      "outcome": "Honest customers get quick approvals and refunds, while stolen cards and repeated false claims are stopped.",
+      "painPoints": [
+        "Goods are shipped, then the bank takes the payment back",
+        "A few people claim parcels never arrived or send back worn items",
+        "Strict checks turn away good customers and slow every refund"
+      ],
+      "requiredInputs": [
+        "Past orders, refunds and chargebacks with the final outcome",
+        "Delivery proof and return inspection records",
+        "A written returns policy and a person who hears appeals"
+      ],
+      "successMetrics": [
+        "Chargebacks and false claims as a share of sales",
+        "Good orders wrongly declined",
+        "Time from return request to refund or exchange"
+      ],
+      "implementationSteps": [
+        "Split losses into stolen cards, disputes and returns abuse",
+        "Pick a tool for the largest of the three",
+        "Run it without blocking anyone for a month and check its flags",
+        "Switch on automatic decisions, with a clear way for customers to appeal"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-8 weeks",
+      "asks": [
+        "Someone paid with a stolen card and I lost the goods and the money",
+        "People wear the dress to a party and then send it back",
+        "A customer says the parcel never came but the driver has a photo",
+        "The bank took the money back and I do not know how to argue",
+        "I got an empty box back and had already refunded them",
+        "A big order came in from a stranger and I am scared to send it",
+        "Half of what I sell comes back and it is killing my profit",
+        "The same person keeps making new accounts to use the discount code"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "reorder-before-best-sellers-run-out",
+      "name": "Reorder before best sellers run out",
+      "description": "Use sales history, current stock and supplier delivery times to produce a weekly list of what to buy, how much and by when. A buyer approves it before any order goes out.",
+      "painPoint": "Popular items sell out while cash is stuck in slow ones, and ordering relies on guesswork.",
+      "expectedBenefit": "Fewer days out of stock and less money tied up, with buying done in hours, not days.",
+      "startingPoint": "Choose your fifty best sellers, correct their supplier delivery times, and compare suggested orders with your own for one cycle.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-12 weeks",
+      "successMetrics": [
+        "Days out of stock for the top fifty products",
+        "Weeks of stock held",
+        "Hours spent preparing orders"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "ecommerce",
+        "retail-and-hospitality",
+        "manufacturing-and-logistics"
+      ],
+      "useCases": [
+        "demand-forecasting"
+      ]
+    },
+    {
+      "slug": "stop-checking-rival-prices-by-hand",
+      "name": "Stop checking rival prices by hand",
+      "description": "Collect competitor prices and stock automatically, show where you are too dear or too cheap, and change your own prices only within limits you set.",
+      "painPoint": "Staff spend hours on rival websites, yet price changes are still missed or made without knowing the profit left.",
+      "expectedBenefit": "Quicker, better-informed price changes and fewer sales made below a sensible profit.",
+      "startingPoint": "List your true costs and lowest prices for one category, then watch three real competitors for two weeks.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Gross profit in the test category",
+        "Hours spent checking prices",
+        "Products priced below the agreed minimum"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "ecommerce",
+        "retail-and-hospitality"
+      ],
+      "useCases": [
+        "dynamic-pricing"
+      ]
+    },
+    {
+      "slug": "cut-losses-from-false-claims-and-stolen-cards",
+      "name": "Cut losses from false claims and stolen cards",
+      "description": "Score orders and refund requests as they arrive, pass trusted customers straight through and send doubtful cases to a person with the evidence attached.",
+      "painPoint": "Chargebacks and refund abuse eat profit, while blanket checks annoy the honest majority.",
+      "expectedBenefit": "Lower losses and less manual review without slowing refunds for good customers.",
+      "startingPoint": "Sort the last six months of losses by cause, then test a tool on past cases for the biggest one.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-8 weeks",
+      "successMetrics": [
+        "Chargebacks and abuse as a share of sales",
+        "Good customers wrongly refused",
+        "Orders needing manual review"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "ecommerce",
+        "retail-and-hospitality",
+        "travel-and-tourism"
+      ],
+      "useCases": [
+        "returns-and-order-fraud"
+      ]
+    }
+  ],
+  "gaps": "The shared web search limit ran out part-way, so scouting was thin for pricing and fraud tools in Asia, Latin America, Africa and Australia, and for in-store returns fraud. No strong low-cost forecasting tool for non-Shopify shops was confirmed. G2, Capterra and Software Advice refused access, so Omnia Retail and Ravelin rest on vendor sources. Riskified's site could not be read."
+}

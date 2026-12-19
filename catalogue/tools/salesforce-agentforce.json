@@ -1,0 +1,81 @@
+{
+  "slug": "salesforce-agentforce",
+  "name": "Agentforce",
+  "vendor": "Salesforce",
+  "websiteUrl": "https://www.salesforce.com/agentforce/",
+  "slice": "sales-execution",
+  "categorySlug": "sales",
+  "shortDescription": "AI agents that qualify leads, book meetings, update records and handle service cases inside Salesforce.",
+  "longDescription": "Agentforce lets a company run AI agents on the customer data and permissions it already has in Salesforce. A sales agent can reply to new enquiries, answer questions from approved material, judge interest and pass the conversation to a salesperson with its history. Other agents prepare account work, summarise cases or change records. Administrators set the topics, actions and limits, and every action is metered. It is bought by mid-sized and large firms with Salesforce administrators, including banks and other regulated businesses.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It acts on live Salesforce records under the company's existing permissions and can work thousands of enquiries without a person present. An assistant outside the CRM has neither that access nor those controls.",
+    "assistantInstead": "To prepare for one meeting, export the account notes and ask ChatGPT or Claude for a summary and likely questions."
+  },
+  "bestFor": "Organisations with clean Salesforce data, an administrator and more enquiries than staff can answer.",
+  "notFor": "Small firms without Salesforce, or any team whose records are patchy; agents fail where the data is thin.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "insurance-operations",
+    "technology-and-cybersecurity",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Pay per use: $500 per 100,000 Flex Credits, with a standard action costing 20 credits, or about $0.10. Agentforce for Sales starts at $150 a user a month on top of Sales Cloud; Max editions start at $550. A limited free allowance exists. Checked 19 December 2026.",
+  "integrations": [
+    "Slack",
+    "WhatsApp"
+  ],
+  "alternatives": [
+    "HubSpot Agent Hub",
+    "Microsoft Dynamics 365 Sales"
+  ],
+  "useCases": [
+    {
+      "slug": "sales-and-service-agents",
+      "fitScore": 89,
+      "bestFor": "Answering and qualifying large numbers of enquiries inside an existing Salesforce set-up.",
+      "limitations": "Costs are hard to predict, and Salesforce's own agent at first could not answer 30% of lead questions.",
+      "implementationNote": "Clean the lead fields first, then give the agent one enquiry source and compare it with staff results."
+    },
+    {
+      "slug": "crm-update-automation",
+      "fitScore": 74,
+      "bestFor": "Having agents and activity capture fill records for a large sales force.",
+      "limitations": "Needs administrator work and paid add-ons; lighter tools fill fields more cheaply.",
+      "implementationNote": "List the fields managers really use and automate those before anything else."
+    },
+    {
+      "slug": "ai-customer-service-agents",
+      "fitScore": 80,
+      "bestFor": "Service teams whose cases and customer history already sit in Salesforce.",
+      "limitations": "Salesforce also sells Fin, acquired in September 2026, so ask which of the two it will back for your case.",
+      "implementationNote": "Start with order status or a similar look-up where the right answer is easy to check."
+    }
+  ],
+  "evidence": "Salesforce told investors its own sales agent worked 220,000 leads in one quarter for $42m of pipeline, as reported by CX Today; Agibank uses it to qualify WhatsApp enquiries.",
+  "sources": [
+    "https://www.salesforce.com/agentforce/pricing/",
+    "https://www.salesforce.com/sales/pricing/",
+    "https://www.salesforce.com/news/stories/first-year-agentforce-customer-zero/",
+    "https://www.cxtoday.com/crm/salesforce-ai-sales-human-sellers/",
+    "https://www.salesforce.com/customer-stories/agibank/agentic-lead-qualification/",
+    "https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/"
+  ],
+  "checkedAt": "2026-12-19"
+}

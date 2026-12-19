@@ -1,0 +1,71 @@
+{
+  "slug": "enterpret",
+  "name": "Enterpret",
+  "vendor": "Enterpret",
+  "websiteUrl": "https://www.enterpret.com",
+  "slice": "customer-insight",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Sorts support tickets, sales calls, reviews and surveys into product problems and warns teams when one is growing.",
+  "longDescription": "Enterpret serves software product teams. It connects to help desks, call recorders, app stores, surveys and social channels, then sorts each message into a set of topics built around the company's own product. People ask questions in plain words and get answers that point back to the original comments. On the larger plan it spots a sudden rise in a problem and links feedback to accounts and revenue. Agents can write a weekly summary, look up tickets or pass an issue to Jira. A small team can begin with a card payment, which is unusual in this field.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It stays connected to more than 60 feedback sources and keeps one set of product topics up to date, so a rising bug is noticed early. An assistant sees only what someone thought to paste in.",
+    "assistantInstead": "If all your feedback fits in one spreadsheet a month, an assistant with file upload will find the main themes."
+  },
+  "bestFor": "Software and app companies whose customers speak through tickets, calls and reviews in several separate tools.",
+  "notFor": "Shops or clinics with mainly Google reviews, and researchers who need to recruit people to interview.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 250,
+  "pricingNote": "Growth is $250 a month per workspace with 10,000 feedback units. Issue alerts and the adaptive topic set need Enterprise, priced by contract. 30-day free trial. Checked 19 December 2026.",
+  "integrations": [
+    "Zendesk",
+    "Gong",
+    "Jira",
+    "Slack",
+    "Salesforce",
+    "Snowflake",
+    "Amplitude",
+    "Mixpanel"
+  ],
+  "alternatives": [
+    "Chattermill",
+    "Unwrap",
+    "Thematic"
+  ],
+  "useCases": [
+    {
+      "slug": "customer-feedback-analysis",
+      "fitScore": 91,
+      "bestFor": "Product teams deciding which bug or request matters most this month.",
+      "limitations": "The low plan leaves out spike alerts and the adaptive topic set, which are the strongest parts.",
+      "implementationNote": "Use the trial on real tickets and calls, and ask for the five problems your support team already knows."
+    }
+  ],
+  "evidence": "Vendor sources only: named customer stories cover Notion, Canva, Figma, Descript and ElevenLabs, with product staff describing how they use it.",
+  "sources": [
+    "https://www.enterpret.com/pricing",
+    "https://www.enterpret.com/customers",
+    "https://www.enterpret.com/platform/integrations"
+  ],
+  "checkedAt": "2026-12-19"
+}

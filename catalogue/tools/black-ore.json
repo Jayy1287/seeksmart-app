@@ -1,0 +1,71 @@
+{
+  "slug": "black-ore",
+  "name": "Black Ore Tax Autopilot",
+  "vendor": "Black Ore",
+  "websiteUrl": "https://www.blackore.ai/",
+  "slice": "tax-and-audit",
+  "categorySlug": "finance",
+  "shortDescription": "Prepares complex US individual returns from client documents and puts them into the firm's tax software for review.",
+  "longDescription": "Tax Autopilot is for US accounting firms that prepare individual returns, especially for wealthy clients with many partnership K-1s. A preparer drops in the client's documents in any format. The system sorts them, extracts the figures, works through less common calculations, builds the binder and tie-out workpapers, and sends the return into the firm's tax software. Every figure links to its source, and doubtful items are flagged. It can also compare a finished return against the papers to catch errors. A version for small firms, launched in October 2026, is priced per return. A CPA or other authorised preparer reviews and signs.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It reads large K-1 packages, builds a linked binder and delivers the return into professional tax software such as Lacerte. An assistant can pull numbers from a form, but someone would still have to key and tie out every one.",
+    "assistantInstead": "For reading one simple W-2 or explaining a K-1 box, an assistant is enough."
+  },
+  "bestFor": "US CPA firms and family offices with many complex individual returns and not enough preparers.",
+  "notFor": "People filing their own return, or firms whose work is mostly business returns or outside the US.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "US federal and state individual returns."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Small and mid-sized firms pay $60 per binder plus page charges; enterprise firms get a quote. Checked 19 December 2026.",
+  "integrations": [
+    "Intuit Lacerte",
+    "Intuit ProConnect Tax"
+  ],
+  "alternatives": [
+    "Basis",
+    "Accrual",
+    "SurePrep"
+  ],
+  "useCases": [
+    {
+      "slug": "tax-compliance",
+      "fitScore": 87,
+      "bestFor": "Preparing 1040 returns full of K-1s during busy season.",
+      "limitations": "Individual returns only, and cost rises with the number of pages.",
+      "implementationNote": "Test ten finished returns, including your worst K-1 client, and count corrections."
+    },
+    {
+      "slug": "document-extraction",
+      "fitScore": 70,
+      "bestFor": "Pulling data from long K-1 and brokerage packages.",
+      "limitations": "Tied to tax binders, not a general document reader.",
+      "implementationNote": "Agree with clients on one upload route so packages arrive complete."
+    }
+  ],
+  "evidence": "Partners and technology heads at Maxwell Locke & Ritter, Honkamp and Withum are quoted by name; trade press covered the small-firm launch with Intuit in October 2026.",
+  "sources": [
+    "https://www.blackore.ai/",
+    "https://blackore.ai/pricing",
+    "https://www.cpapracticeadvisor.com/2026/10/27/black-ore-unveils-robust-tax-automation-for-small-firms/192560/"
+  ],
+  "checkedAt": "2026-12-19"
+}

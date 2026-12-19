@@ -1,0 +1,66 @@
+{
+  "slug": "sanas",
+  "name": "Sanas",
+  "vendor": "Sanas",
+  "websiteUrl": "https://www.sanas.ai",
+  "slice": "phone-voice-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Changes a call-centre agent's accent and removes background noise live, keeping the speaker's own voice.",
+  "longDescription": "Sanas runs on an agent's computer during calls and alters accented English so that listeners in the US or UK find it easier to follow, with no noticeable delay according to the company. It also removes background noise and, in separate products, translates speech between languages and flags possible fraud. Outsourcing firms in India and the Philippines are the main users, and it works on top of the existing phone system. The idea is contested: critics say it hides who is speaking, while the company says it reduces accent-based abuse. Employers should offer agents a real choice and decide what callers are told.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "Its speech models reshape a live voice within a phone call, which needs trained audio software on the agent's machine and not a chat window.",
+    "assistantInstead": "If written replies are the problem, not speech, a general assistant can polish an agent's English at no extra cost."
+  },
+  "bestFor": "Large outsourcers whose agents speak good English but are often asked to repeat themselves on voice calls.",
+  "notFor": "Small teams, local-language centres, or employers unwilling to consult staff about changing how they sound.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "consulting-and-agencies",
+    "global-teams",
+    "travel-and-tourism",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Output accents are US and UK English."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public prices; sold after a demo, so a quote is needed. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Krisp"
+  ],
+  "useCases": [
+    {
+      "slug": "call-centre-quality",
+      "fitScore": 73,
+      "bestFor": "Cutting repeated sentences and misheard details on cross-border calls.",
+      "limitations": "It improves how speech is heard but does not score calls or coach, and the ethics need care.",
+      "implementationNote": "Trial it with volunteers, measure repeats and handling time, and ask agents privately how it feels."
+    },
+    {
+      "slug": "live-interpretation",
+      "fitScore": 64,
+      "bestFor": "Centres already using Sanas that occasionally need live speech translation.",
+      "limitations": "Translation is a separate, newer product and is not a substitute for a qualified interpreter.",
+      "implementationNote": "Test with bilingual staff on low-risk calls and route legal or medical calls to a human interpreter."
+    }
+  ],
+  "evidence": "CX Today reported Teleperformance deploying it across India in 2025 and 12 of the top 20 outsourcers as partners; the performance figures are the vendor's.",
+  "sources": [
+    "https://www.sanas.ai",
+    "https://www.sanas.ai/accent-translation",
+    "https://cxtoday.com/teleperformance-uses-ai-to-soften-indian-call-center-agents-accents-and-so-does-its-competition"
+  ],
+  "checkedAt": "2026-12-19"
+}

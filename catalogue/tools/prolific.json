@@ -1,0 +1,78 @@
+{
+  "slug": "prolific",
+  "name": "Prolific",
+  "vendor": "Prolific",
+  "websiteUrl": "https://www.prolific.com",
+  "slice": "customer-insight",
+  "categorySlug": "research",
+  "shortDescription": "Finds checked, paid people who match your criteria to answer a survey or join a study, often within hours.",
+  "longDescription": "Prolific supplies the people for a study, not the questionnaire. You link a survey, interview or test built in another tool, choose filters such as age, country, job or habits, and set what each person is paid. More than 300,000 active participants have passed identity checks, and automated monitoring looks for careless or false answers. Balanced samples are available, with samples that mirror the population offered for the UK and US. Researchers review each submission before approving payment. Universities, product teams and public policy groups use it, as do AI companies that need human judgement on model output.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "real-world-input"
+    ],
+    "why": "It provides verified people who answer for pay and checks them for careless or false responses. An assistant can write the questions or imitate a respondent, but it cannot supply real answers.",
+    "assistantInstead": "Use an assistant to draft and simplify your questions, then bring them here when you need real respondents."
+  },
+  "bestFor": "Researchers and product teams who already have a survey or test and need trustworthy people to take it.",
+  "notFor": "Beginners wanting survey design, analysis and advice in one place, or studies of very small local groups.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "science-and-academia",
+    "technology-and-cybersecurity",
+    "consulting-and-agencies",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Population-matching samples are offered for the UK and US only; other countries rely on filters and quotas."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No subscription. You set the reward, at least $8 an hour with $12 advised, plus a fee usually 42.8% for companies or 33.3% for academics and charities. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "CloudResearch",
+    "User Interviews",
+    "Respondent"
+  ],
+  "useCases": [
+    {
+      "slug": "user-research",
+      "fitScore": 86,
+      "bestFor": "Recruiting screened strangers quickly for tests, interviews and surveys.",
+      "limitations": "You need separate software for the study itself and the skill to design it well.",
+      "implementationNote": "Pay for ten responses first, read every answer, then open the remaining places."
+    },
+    {
+      "slug": "consumer-market-research",
+      "fitScore": 77,
+      "bestFor": "Low-cost surveys with careful respondents when you can do the analysis yourself.",
+      "limitations": "People who join research panels are not typical shoppers in every country.",
+      "implementationNote": "Use quotas for age and region, and state the limits of the sample in your report."
+    },
+    {
+      "slug": "data-labelling",
+      "fitScore": 74,
+      "bestFor": "Getting human ratings or preferences on AI output from screened people.",
+      "limitations": "Large projects need the managed service or your own labelling tool and quality checks.",
+      "implementationNote": "Write a clear scoring guide and include known answers to spot careless work."
+    }
+  ],
+  "evidence": "A 2023 PLOS ONE comparison of five sources found Prolific and CloudResearch gave better quality answers than MTurk or Qualtrics, at $1.90 per good respondent for Prolific.",
+  "sources": [
+    "https://www.prolific.com/pricing",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0279720",
+    "https://www.prolific.com/calculator"
+  ],
+  "checkedAt": "2026-12-19"
+}

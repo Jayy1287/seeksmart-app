@@ -1,0 +1,73 @@
+{
+  "slug": "fathom",
+  "name": "Fathom",
+  "vendor": "Fathom (The Access Group)",
+  "websiteUrl": "https://www.fathomhq.com",
+  "shortDescription": "Turns small-company ledgers into monthly reports, linked forecasts and draft commentary with visible formulas.",
+  "longDescription": "Fathom connects to QuickBooks, Xero or MYOB, or takes figures from Google Sheets, and produces monthly management reports with KPIs, budget comparisons and charts. Its forecast links profit, balance sheet and cash, and groups can be consolidated across currencies with eliminations. Commentary Writer drafts the words beside the numbers using the report's own components plus notes you give it on the business, and shows the formula when it has worked out a figure itself. Accounting firms run it across client lists; small groups and franchises use it for board packs. The adviser or finance lead must read and correct commentary before it is sent. This is the finance reporting product, not the meeting recorder of the same name.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It keeps synced ledgers, consolidation rules and a linked three-statement forecast for every company, then drafts commentary from those computed figures and schedules the report. An assistant has to be handed each export.",
+    "assistantInstead": "If you write one short monthly note for one company, paste in the profit and loss with last month beside it and ask an assistant."
+  },
+  "bestFor": "Accountants, part-time finance directors and small groups who send monthly reports to owners or boards.",
+  "notFor": "Anyone who needs day-by-day or weekly cash planning; Fathom says it does not do this.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 59,
+  "pricingNote": "Fathom Pro is priced by connected companies: $59 a month for one and $450 for 25, from the pricing page's own calculator figures. Portfolio monitoring for firms starts at $67 for 100 companies. Checked 19 December 2026.",
+  "integrations": [
+    "QuickBooks",
+    "Xero",
+    "MYOB",
+    "Google Sheets",
+    "Claude",
+    "ChatGPT",
+    "Microsoft 365 Copilot"
+  ],
+  "alternatives": [
+    "Syft Analytics",
+    "Joiin",
+    "Float"
+  ],
+  "useCases": [
+    {
+      "slug": "fp-a-reporting",
+      "fitScore": 87,
+      "bestFor": "Monthly owner and board reports for small companies and client portfolios.",
+      "limitations": "A verified reviewer notes no remaining-budget column and no drill-down from balances to Xero transactions.",
+      "implementationNote": "Fill in the business context once, build one template, then reuse it and review every draft paragraph."
+    },
+    {
+      "slug": "cash-flow-forecasting",
+      "fitScore": 72,
+      "bestFor": "Monthly cash outlook tied to profit and balance sheet.",
+      "limitations": "No weekly or daily direct cash forecast.",
+      "implementationNote": "Set customer and supplier payment days from actual history before sharing the forecast with a lender."
+    }
+  ],
+  "evidence": "Averages 5.0 out of 5 from 631 verified users on the Xero App Store, including a critical review that sets out its reporting limits.",
+  "sources": [
+    "https://www.fathomhq.com/",
+    "https://www.fathomhq.com/pricing",
+    "https://support.fathomhq.com/en/articles/13654481-use-the-commentary-writer",
+    "https://apps.xero.com/us/app/fathom/reviews"
+  ],
+  "checkedAt": "2026-12-19",
+  "slice": "financial-planning",
+  "categorySlug": "finance",
+  "industries": []
+}

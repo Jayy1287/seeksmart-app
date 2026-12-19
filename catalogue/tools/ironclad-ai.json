@@ -1,0 +1,58 @@
+{
+  "slug": "ironclad-ai",
+  "name": "Ironclad AI",
+  "vendor": "Ironclad",
+  "websiteUrl": "https://ironcladapp.com",
+  "slice": "legal-contracts-research",
+  "categorySlug": "legal",
+  "shortDescription": "Enterprise contract management with agents that review, route, search and report across thousands of agreements.",
+  "longDescription": "Ironclad is a contract management system for large organisations. Requests come in through a form, follow set approval steps, are negotiated and signed, and then sit in a store that can be searched by meaning. Its AI layer adds an agent that answers questions about the whole portfolio, reviews incoming drafts against company positions and picks out terms from older agreements during import. Permissions carry through to the AI, so staff see only what they are allowed to see. Legal operations, procurement and sales operations teams use it. Company lawyers must set the rules and sign off any non-standard terms.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It works on live approvals, signatures and renewals across a whole contract portfolio with existing user permissions enforced, which a chat assistant has no access to or record of.",
+    "assistantInstead": "For reading one agreement or comparing two versions, a paid ChatGPT or Claude plan is faster and much cheaper."
+  },
+  "bestFor": "Large companies handling thousands of contracts across legal, sales and procurement.",
+  "notFor": "Small firms, sole lawyers, or teams without someone to own setup and workflow design.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only, based on products, users and workflows. No figures shown on 2026-12-19.",
+  "integrations": [
+    "Salesforce"
+  ],
+  "alternatives": [
+    "Juro",
+    "Spellbook",
+    "LegalOn"
+  ],
+  "useCases": [
+    {
+      "slug": "contract-review",
+      "fitScore": 80,
+      "bestFor": "Controlling high volumes of mixed contracts from request through to renewal.",
+      "limitations": "Setup is a project with a named owner, and it is heavy if you only need redlining.",
+      "implementationNote": "Pick one contract type with clear rules, agree the approval path on paper, then build that workflow first."
+    }
+  ],
+  "evidence": "Vendor sources only: it reports over 2,000 customers and, in February 2026, more than $200 million in annual recurring revenue; Hormel describes turnaround falling from 12 weeks to 3.",
+  "sources": [
+    "https://ironcladapp.com/product/ironclad-ai",
+    "https://ironcladapp.com/pricing"
+  ],
+  "checkedAt": "2026-12-19"
+}

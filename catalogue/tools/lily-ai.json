@@ -1,0 +1,71 @@
+{
+  "slug": "lily-ai",
+  "name": "Lily AI",
+  "vendor": "Lily AI",
+  "websiteUrl": "https://www.lily.ai",
+  "slice": "ecommerce-growth",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Adds the words shoppers really use to fashion, beauty and home product data, then tests the effect on shopping adverts.",
+  "longDescription": "Lily AI improves the product data a retailer already sends to Google, Meta and its own site search. It scores each item, finds missing details such as fit, occasion or style, and adds attributes, titles and descriptions based on how people search. The retailer approves changes before they reach a live feed. It then runs a split test at equal spend, so the team can see whether richer data brought more sales. Performance marketing and e-commerce teams at fashion, beauty and home brands use it alongside their current feed tool. It does not replace a product database, and staff must check claims about fit or material.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It connects each item to real search demand and measures the change with a controlled test on live adverts. An assistant can suggest better wording but cannot run the test or show which words earned sales.",
+    "assistantInstead": "For under a few hundred items, give an assistant the photos and your search terms report and ask for better titles."
+  },
+  "bestFor": "Fashion, beauty and home retailers spending heavily on Google Shopping or Meta with thousands of items.",
+  "notFor": "Small shops, industrial parts sellers, or anyone needing a published price.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quoted by catalogue size, number of uses and markets; no public rate. A free feed audit is offered. Checked 19 December 2026.",
+  "integrations": [
+    "Google Merchant Center"
+  ],
+  "alternatives": [
+    "Feedonomics",
+    "Hypotenuse AI",
+    "Velou"
+  ],
+  "useCases": [
+    {
+      "slug": "product-catalogue-content",
+      "fitScore": 84,
+      "bestFor": "Richer attributes and titles for fashion, beauty and home ranges.",
+      "limitations": "Quote-only, and gains depend on existing advert spend and how poor the data is now.",
+      "implementationNote": "Ask for the feed audit, then test one category for four weeks with bids and budget unchanged."
+    },
+    {
+      "slug": "ad-spend-optimisation",
+      "fitScore": 72,
+      "bestFor": "Improving shopping advert results through better product data.",
+      "limitations": "It improves the data behind adverts and does not choose strategy or budgets.",
+      "implementationNote": "Agree the control group and success measure before any enriched data goes live."
+    }
+  ],
+  "evidence": "Vendor sources only: it reports a 5.7 per cent Google Shopping revenue gain for a home retailer in a 28-day split test, and Bombas is a named customer.",
+  "sources": [
+    "https://www.lily.ai/",
+    "https://www.lily.ai/pricing",
+    "https://www.lily.ai/case-studies",
+    "https://www.lily.ai/how-it-works"
+  ],
+  "checkedAt": "2026-12-19"
+}

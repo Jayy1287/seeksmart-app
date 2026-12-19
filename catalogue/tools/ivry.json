@@ -1,0 +1,79 @@
+{
+  "slug": "ivry",
+  "name": "IVRy",
+  "vendor": "IVRy",
+  "websiteUrl": "https://ivry.jp",
+  "slice": "phone-voice-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Japanese AI phone desk that takes bookings and enquiries for shops, clinics, hotels and town halls, with a free tier.",
+  "longDescription": "IVRy gives a Japanese business or public office a phone number, or sits behind its current one, and answers by natural conversation or a simple keypad menu. It notes what the caller wants, answers common questions, blocks sales calls and passes on those that need a person. Staff receive a transcript and summary by email, LINE, Slack or Chatwork. Higher plans take restaurant bookings directly into Restaurant Board or TableCheck and offer English, Chinese and Korean. Published users include JCB's merchant desks, Kuwana City Hall, the okonomiyaki chain Chibo and the operator of Suzuka Circuit. Setup screens and support are in Japanese.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems"
+    ],
+    "why": "It answers Japanese phone lines in spoken Japanese at any hour and files bookings in local reservation systems.",
+    "assistantInstead": "If you only need a polite Japanese recorded greeting or keigo phrases for staff, a general assistant can write them."
+  },
+  "bestFor": "Japanese restaurants, clinics, hotels and councils that want to try automated answering without a large contract.",
+  "notFor": "Businesses outside Japan, or offices where nobody reads Japanese, since the product and numbers are built for that market.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "healthcare-operations",
+    "public-sector",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Japan only in practice: Japanese numbers, interface and support."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 25,
+  "pricingNote": "Free up to 30 calls; Starter from ¥3,980 a month (about $25), Standard ¥6,480, Advance ¥10,480, before tax, number fees and usage. Checked 2026-12-19.",
+  "integrations": [
+    "LINE",
+    "Slack",
+    "Chatwork",
+    "Microsoft Teams",
+    "LINE WORKS",
+    "Restaurant Board",
+    "TableCheck"
+  ],
+  "alternatives": [
+    "PKSHA VoiceAgent",
+    "fonio"
+  ],
+  "useCases": [
+    {
+      "slug": "phone-answering",
+      "fitScore": 88,
+      "bestFor": "Taking routine Japanese calls for a single shop up to a national merchant desk.",
+      "limitations": "Number and usage fees come on top of the plan, so busy lines cost much more than the headline.",
+      "implementationNote": "Use the 30 free calls to test names, dates and older callers before changing your main number."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 76,
+      "bestFor": "Japanese branches and town offices short of reception staff.",
+      "limitations": "It handles the phone only; records and follow-up stay in your other systems.",
+      "implementationNote": "List the ten commonest reasons people ring and decide which must always reach staff."
+    }
+  ],
+  "evidence": "Its case library names JCB, which reports 43% of merchant calls automated; Japanese press confirmed ¥4.5 billion in bank lending in May 2026.",
+  "sources": [
+    "https://ivry.jp",
+    "https://ivry.jp/pricing/",
+    "https://ivry.jp/case-list/",
+    "https://sogyotecho.jp/news/20260605ivry/"
+  ],
+  "checkedAt": "2026-12-19"
+}

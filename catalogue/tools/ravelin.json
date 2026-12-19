@@ -1,0 +1,71 @@
+{
+  "slug": "ravelin",
+  "name": "Ravelin",
+  "vendor": "Ravelin",
+  "websiteUrl": "https://www.ravelin.com",
+  "slice": "ecommerce-operations",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Scores payments, refund claims and voucher use for large online merchants, with models built on their own data.",
+  "longDescription": "Ravelin, a UK firm, builds fraud models for each merchant from its own customers, orders and refunds, and adds patterns seen across other clients. It scores payments and refund requests as they happen, and draws the links between accounts that share cards, devices or addresses, which exposes organised groups. The merchant's fraud team sets the rules and sees the reasons behind each score. It also runs the extra bank check known as 3D Secure, which matters under European payment rules. Fashion, travel, delivery and marketplace firms use it.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It trains on your own orders and refunds, links related accounts and scores each request in real time. An assistant cannot see connections between thousands of shoppers or act during checkout.",
+    "assistantInstead": "To write a refund policy or staff guidance on suspicious claims, an assistant is enough."
+  },
+  "bestFor": "Large European and UK merchants with an in-house fraud team and rising refund claims.",
+  "notFor": "Small shops, or firms that want someone else to make every decision and cover the losses.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Named customers are mostly in the UK and Europe; it also handles European 3D Secure checks."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; the site offers only a sales call and no prices. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Signifyd",
+    "Riskified",
+    "Forter",
+    "Wyllo"
+  ],
+  "useCases": [
+    {
+      "slug": "returns-and-order-fraud",
+      "fitScore": 85,
+      "bestFor": "Finding refund abusers and linked accounts at high volume.",
+      "limitations": "You keep the decisions and the losses. Worldpay announced it was buying the firm in February 2025, so ask about future plans.",
+      "implementationNote": "Send past orders and refunds with known outcomes, then run scores alongside your present rules before blocking anyone."
+    },
+    {
+      "slug": "fraud-detection",
+      "fitScore": 74,
+      "bestFor": "Payment and account fraud at online merchants.",
+      "limitations": "Built for merchants, not for banks or insurers.",
+      "implementationNote": "Agree which cases go to manual review and who checks wrongly blocked customers."
+    }
+  ],
+  "evidence": "Vendor sources only: River Island is reported to have cut more than 300 rules to under 40, ended manual review and kept fraud rates low.",
+  "sources": [
+    "https://www.ravelin.com/",
+    "https://www.ravelin.com/solutions/refund-abuse-prevention",
+    "https://www.ravelin.com/case-studies/river-island-transforms-fraud-strategy-with-automated-decisioning",
+    "https://www.ravelin.com/press"
+  ],
+  "checkedAt": "2026-12-19"
+}

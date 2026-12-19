@@ -1,0 +1,66 @@
+{
+  "slug": "adspert",
+  "name": "Adspert",
+  "vendor": "Adspert",
+  "websiteUrl": "https://www.adspert.net",
+  "slice": "advertising",
+  "categorySlug": "marketing",
+  "shortDescription": "Sets bids and finds keywords for Amazon, eBay and Walmart adverts so sellers reach a chosen profit or cost target.",
+  "longDescription": "Adspert is a German service for people who sell through marketplaces. The seller chooses a goal, such as a maximum share of sales spent on adverts, and the system predicts what each keyword or product is worth and adjusts bids to suit. It adds search terms that sell, removes those that do not, and shows how a tighter or looser goal would affect sales. Higher plans also cover Google and Microsoft adverts and give agencies their own settings. Sellers use it to run several country marketplaces without changing bids by hand.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It predicts the value of each keyword and product and changes marketplace bids automatically. Doing that by hand, or by pasting reports into an assistant, cannot keep up with prices that move daily.",
+    "assistantInstead": "For fewer than about fifty keywords in one country, ask an assistant to review your weekly Amazon report."
+  },
+  "bestFor": "Marketplace sellers in Europe or the US with a range of products and steady monthly advertising on Amazon or eBay.",
+  "notFor": "New sellers with little sales history, and brands that advertise mainly on social networks, which it does not cover.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Essential is €99 a month plus commission on ad sales, starting at 1.7% and falling with volume; Scale is €499 and Pro €999, both plus commission. 30 days free. Checked 19 December 2026.",
+  "integrations": [
+    "Amazon Ads",
+    "eBay Advertising",
+    "Walmart Connect",
+    "Google Ads",
+    "Microsoft Advertising"
+  ],
+  "alternatives": [
+    "Perpetua",
+    "Pacvue",
+    "Quartile"
+  ],
+  "useCases": [
+    {
+      "slug": "ad-spend-optimisation",
+      "fitScore": 84,
+      "bestFor": "Hands-off bidding for Amazon and eBay sellers in several countries.",
+      "limitations": "Commission is charged on advertising sales, so the bill grows with turnover, and Google adverts need a higher plan.",
+      "implementationNote": "Set the goal from your real margin per product, and leave it alone for the first few weeks of learning."
+    }
+  ],
+  "evidence": "Vendor sources only: TOMS EMEA reports 65% better return on ad spend across six Amazon markets; subtel and ARCTIC are also named cases.",
+  "sources": [
+    "https://www.adspert.net/",
+    "https://www.adspert.net/pricing/",
+    "https://www.adspert.net/case-studies/"
+  ],
+  "checkedAt": "2026-12-19"
+}

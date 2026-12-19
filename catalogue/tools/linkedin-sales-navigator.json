@@ -1,0 +1,84 @@
+{
+  "slug": "linkedin-sales-navigator",
+  "name": "LinkedIn Sales Navigator",
+  "vendor": "LinkedIn",
+  "websiteUrl": "https://business.linkedin.com/sales-solutions/sales-navigator",
+  "slice": "sales-prospecting",
+  "categorySlug": "sales",
+  "shortDescription": "Searches LinkedIn’s own member profiles in depth, flags job changes and lets you message people you do not know.",
+  "longDescription": "Sales Navigator is LinkedIn’s paid search and alert service for sales people. It offers more than 50 filters, such as seniority, years in post, recent job change and company growth, and saves the results as lists. Alerts show when a saved person moves job or posts something. Each seat includes 50 InMail messages a month to people outside your network, and higher plans show shared colleagues who could introduce you. AI features write account and contact briefs and draft messages, with access depending on plan. It does not give out email addresses or send automatic sequences.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It searches profiles that members keep up to date themselves and that LinkedIn does not open to outside assistants. It also watches saved people and tells you when something changes.",
+    "assistantInstead": "To prepare for one meeting, read the person’s public profile and ask ChatGPT or Claude to help plan your questions."
+  },
+  "bestFor": "Consultants and sales people selling higher-value services to named people in office-based businesses.",
+  "notFor": "Sellers to tradespeople, shops or consumers, who are often absent from LinkedIn, or anyone needing bulk email lists.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "professional-services",
+    "saas-teams",
+    "consulting-and-agencies",
+    "human-resources-and-staffing"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 119.99,
+  "pricingNote": "Core from $119.99 a month or $1,079.88 a year; Advanced from $159.99 a month. Advanced Plus, with full CRM sync, is by quote. Prices before tax. Checked 19 December 2026.",
+  "integrations": [
+    "Salesforce",
+    "HubSpot",
+    "Microsoft Dynamics",
+    "Oracle",
+    "Microsoft Teams"
+  ],
+  "alternatives": [
+    "Apollo.io",
+    "Cognism",
+    "Lusha"
+  ],
+  "useCases": [
+    {
+      "slug": "lead-enrichment",
+      "fitScore": 84,
+      "bestFor": "Finding the right named person and knowing when they change job.",
+      "limitations": "No email addresses or phone numbers, and full CRM sync needs the top plan.",
+      "implementationNote": "Build one saved search per customer type, then look up contact details in another tool only for the best matches."
+    },
+    {
+      "slug": "sales-outreach",
+      "fitScore": 76,
+      "bestFor": "Reaching senior people through shared contacts or a direct message.",
+      "limitations": "Only 50 InMails a month, sent by hand.",
+      "implementationNote": "Ask for an introduction first and keep InMail for people with a recent, relevant change."
+    },
+    {
+      "slug": "sales-email-personalization",
+      "fitScore": 70,
+      "bestFor": "Short messages built on a person’s role and recent posts.",
+      "limitations": "AI drafting may need a higher plan, and similar drafts are easy to spot.",
+      "implementationNote": "Mention one specific post or job change and cut everything the reader already knows about themselves."
+    }
+  ],
+  "evidence": "A Forrester study reported 312% return over three years, though LinkedIn commissioned it and the subjects used the top plan.",
+  "sources": [
+    "https://business.linkedin.com/sales-solutions/compare-plans",
+    "https://woodpecker.co/blog/linkedin-sales-navigator-pricing/",
+    "https://dev.to/dspv/is-linkedin-sales-navigator-worth-it-in-2026-4aal"
+  ],
+  "checkedAt": "2026-12-19"
+}

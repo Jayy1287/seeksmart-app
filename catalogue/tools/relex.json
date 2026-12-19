@@ -1,0 +1,71 @@
+{
+  "slug": "relex",
+  "name": "RELEX",
+  "vendor": "RELEX Solutions",
+  "websiteUrl": "https://www.relexsolutions.com",
+  "slice": "ecommerce-operations",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Plans demand, store orders, fresh food and markdowns for large retailers and wholesalers with many sites.",
+  "longDescription": "RELEX forecasts sales for every product in every store and warehouse, then creates the orders to match. It takes in promotions, seasons, price changes and shelf life, which matters most for bread, produce and meat that must be sold within days. Other modules plan ranges, shelf layouts, staffing and prices. Planners set targets and rules, and look mainly at the exceptions the system flags. The Finnish company sells to supermarkets, convenience and specialist chains, wholesalers and food makers. Adoption is a full project, often run by stages across warehouses and then shops.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It produces and sends orders for millions of product and store combinations each day, allowing for promotions and shelf life. An assistant cannot run or maintain calculations on that scale.",
+    "assistantInstead": "To understand a seasonal pattern or plan one promotion, an assistant with a sales export will do."
+  },
+  "bestFor": "Grocery, convenience and specialist chains with many branches, warehouses and short-life stock.",
+  "notFor": "Single shops and small online sellers, or firms without clean sales data and a project team.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "manufacturing-and-logistics",
+    "agriculture-and-food",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; no prices are published on the vendor's site. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Netstock",
+    "Blue Yonder",
+    "Slimstock"
+  ],
+  "useCases": [
+    {
+      "slug": "demand-forecasting",
+      "fitScore": 91,
+      "bestFor": "Daily store and warehouse ordering at large chains, above all for fresh food.",
+      "limitations": "A long and costly project; results depend on the service targets and rules your planners set.",
+      "implementationNote": "Begin with one warehouse and a fresh category, and compare availability and waste with similar untouched stores."
+    },
+    {
+      "slug": "dynamic-pricing",
+      "fitScore": 70,
+      "bestFor": "Planning promotions and marking down goods close to expiry.",
+      "limitations": "Price tools make most sense for firms that also use its forecasting.",
+      "implementationNote": "Trial fresh markdowns in a few stores before moving to wider price changes."
+    }
+  ],
+  "evidence": "Supply Chain Dive reports Dollar General adopting it across 21,000 stores and 34 distribution centres in August 2026, with Lowe's and Guitar Center also users.",
+  "sources": [
+    "https://www.relexsolutions.com/",
+    "https://www.relexsolutions.com/resources/case-supplyhouse/",
+    "https://www.supplychaindive.com/news/dollar-general-deploys-ai-across-distribution-centers-stores/828966/",
+    "https://www.lokad.com/review-of-relexsolutions-com/"
+  ],
+  "checkedAt": "2026-12-19"
+}

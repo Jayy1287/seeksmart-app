@@ -1,0 +1,63 @@
+{
+  "slug": "awario",
+  "name": "Awario",
+  "vendor": "Awario",
+  "websiteUrl": "https://awario.com",
+  "slice": "social-and-influence",
+  "categorySlug": "marketing",
+  "shortDescription": "Tracks mentions of your business on social networks, news sites, blogs and forums from $49 a month.",
+  "longDescription": "Awario is the low-cost choice for watching what is said about a business. You describe a name, product or competitor, and it looks through social networks, news, blogs, forums and reviews, using its own web crawler as well as the networks' official feeds. Mentions arrive in a list that can be sorted by reach and by positive or negative tone, with daily or weekly email summaries. A sales view picks out people asking for recommendations or grumbling about a rival, so staff can reply. Small agencies, charities, consultants and software firms use it where larger listening services would cost more than the whole marketing budget.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "proprietary-data"
+    ],
+    "why": "It keeps crawling for your chosen names every day and stores what it finds with reach and tone. An assistant can search once but keeps no running record and sends no alert.",
+    "assistantInstead": "If free Google Alerts already catches everything said about you, there is no need to pay; ask ChatGPT or Claude to summarise the results."
+  },
+  "bestFor": "Small firms, charities and consultants who want regular monitoring of a few names without an annual contract.",
+  "notFor": "Brands needing image recognition, deep audience research or dependable coverage of private groups.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "consulting-and-agencies",
+    "nonprofits",
+    "saas-teams"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 49,
+  "pricingNote": "Starter is $49 a month, or $29 billed yearly, for 3 topics and 30,000 new mentions a month. Pro is $149, or $89. A seven-day trial needs no card. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Brand24",
+    "Mention",
+    "Google Alerts"
+  ],
+  "useCases": [
+    {
+      "slug": "social-listening",
+      "fitScore": 80,
+      "bestFor": "Affordable monitoring of a few names and rivals.",
+      "limitations": "Less analysis than dearer services, one user on Starter, and no independent check of coverage was found.",
+      "implementationNote": "Run the trial beside Google Alerts for a week and count useful mentions that only Awario found."
+    }
+  ],
+  "evidence": "Vendor sources only: it reports over 6,000 customers and publishes named case studies from GivingTuesday, RingBoost and The Independent Group; its blog was still being updated in October 2026.",
+  "sources": [
+    "https://awario.com/",
+    "https://awario.com/pricing/",
+    "https://awario.com/case-studies/",
+    "https://awario.com/about/",
+    "https://awario.com/blog/"
+  ],
+  "checkedAt": "2026-12-19"
+}

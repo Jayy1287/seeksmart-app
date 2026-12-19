@@ -1,0 +1,78 @@
+{
+  "slug": "thematic",
+  "name": "Thematic",
+  "vendor": "Thematic",
+  "websiteUrl": "https://getthematic.com",
+  "slice": "customer-insight",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Finds themes in survey answers, reviews and tickets, lets analysts correct them, and shows which affect your scores.",
+  "longDescription": "Thematic is aimed at research and customer experience teams that must defend their findings. It reads open survey answers, reviews and support tickets, proposes themes and lets an analyst merge, rename or correct them. Each chart can be traced back to the comments behind it. The tool estimates which themes affect a score and whether a change made a difference. It accepts spreadsheets as well as live connections, and works on top of survey systems such as Qualtrics and Medallia. Banks, utilities, telecoms and travel firms are among the users. Findings are normally reviewed by an analyst before they are reported.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model"
+    ],
+    "why": "It applies one editable set of themes to every survey wave and traces each number to the comments. An assistant can suggest themes, but its counts are hard to check and repeat over several years.",
+    "assistantInstead": "For a one-off set of open answers, use an assistant to draft themes and count a sample yourself."
+  },
+  "bestFor": "Insight teams running regular surveys who need themes they can inspect, correct and defend to senior managers.",
+  "notFor": "Small companies on a tight budget, or product teams that mainly want instant alerts about software bugs.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "energy-and-utilities",
+    "healthcare-operations",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 2083,
+  "pricingNote": "Foundation is $25,000 a year for up to 25,000 comments and three datasets, about $2,083 a month; only yearly pricing is shown. Enterprise is quoted. Checked 19 December 2026.",
+  "integrations": [
+    "Qualtrics",
+    "Medallia",
+    "Salesforce",
+    "Trustpilot",
+    "Typeform",
+    "Freshdesk",
+    "Snowflake",
+    "Tableau"
+  ],
+  "alternatives": [
+    "Chattermill",
+    "Enterpret",
+    "Unwrap"
+  ],
+  "useCases": [
+    {
+      "slug": "customer-feedback-analysis",
+      "fitScore": 87,
+      "bestFor": "Analysing repeated satisfaction surveys with themes an analyst can edit.",
+      "limitations": "The yearly fee is hard to justify below several thousand comments, and volume is capped on the first plan.",
+      "implementationNote": "Load two past survey waves and compare its themes with the ones your team coded by hand."
+    },
+    {
+      "slug": "qualitative-analysis",
+      "fitScore": 72,
+      "bestFor": "Coding very large sets of short written answers consistently.",
+      "limitations": "Not designed for long interviews, field notes or academic coding methods.",
+      "implementationNote": "Agree the theme list with a second analyst before comparing one year with the next."
+    }
+  ],
+  "evidence": "Named case studies cover Atlassian, DoorDash, Vodafone and Watercare; the vendor also offers a Forrester Total Economic Impact report, whose return figure we did not check.",
+  "sources": [
+    "https://getthematic.com/product/plan-and-pricing",
+    "https://getthematic.com/case-studies",
+    "https://getthematic.com/product/integrations"
+  ],
+  "checkedAt": "2026-12-19"
+}

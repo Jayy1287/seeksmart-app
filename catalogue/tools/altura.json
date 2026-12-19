@@ -1,0 +1,62 @@
+{
+  "slug": "altura",
+  "name": "Altura",
+  "vendor": "Altura",
+  "websiteUrl": "https://altura.io/en",
+  "slice": "sales-execution",
+  "categorySlug": "sales",
+  "shortDescription": "Bid management platform that breaks large European tenders into requirements, risks and tasks.",
+  "longDescription": "Altura helps a bid team get through tenders that run to hundreds of pages. It reads every document, lists the requirements, risks and points to clarify, and sets them out in a shared table called the Bid Book. When the buyer publishes an answer or a revised file, the change flows into that table. Writers draft from past wins, and a final check looks for missing certificates or unmet rules. Contracts include guided setup over several weeks. Builders, engineers and service firms bidding in the Netherlands and elsewhere in Europe use it.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It holds every requirement, owner and later amendment for a live tender in one shared record and checks completeness before submission. An assistant reads the files once and does not follow changes or who is responsible.",
+    "assistantInstead": "To decide whether to bid, upload the tender to Claude or ChatGPT and ask for mandatory requirements with page numbers."
+  },
+  "bestFor": "European contractors and service firms with bid managers running several complex public tenders at once.",
+  "notFor": "Firms that mainly need to find small contracts, or that want to sign up online without a sales call.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "construction-and-engineering",
+    "professional-services",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "europe",
+      "uk-ireland"
+    ],
+    "note": "Built around European public tendering and sold mainly to European bid teams."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. Starter includes 3 seats, Professional 5 and Advanced 10, with onboarding lasting from 4 to 12 weeks. Checked 19 December 2026.",
+  "integrations": [
+    "SharePoint"
+  ],
+  "alternatives": [
+    "Tendium",
+    "AutogenAI"
+  ],
+  "useCases": [
+    {
+      "slug": "proposal-and-rfp-response",
+      "fitScore": 86,
+      "bestFor": "Controlling requirements and changes across a long, multi-department tender.",
+      "limitations": "Set-up takes weeks, prices are private and it assumes you have a bid manager.",
+      "implementationNote": "Run a finished tender through it and count which requirements it missed or invented."
+    }
+  ],
+  "evidence": "Vendor sources only: Dutch contractor GMB says its win rate rose from 40% to about 60% after adopting it, and BAM Netherlands is also quoted.",
+  "sources": [
+    "https://altura.io/en",
+    "https://altura.io/en/pricing",
+    "https://altura.io/en/customers"
+  ],
+  "checkedAt": "2026-12-19"
+}

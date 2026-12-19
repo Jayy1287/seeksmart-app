@@ -1,0 +1,71 @@
+{
+  "slug": "blue-j",
+  "name": "Blue J",
+  "vendor": "Blue J Legal",
+  "websiteUrl": "https://www.bluej.com/",
+  "slice": "tax-and-audit",
+  "categorySlug": "finance",
+  "shortDescription": "Tax research service that answers technical questions from licensed tax sources, with citations you can open and check.",
+  "longDescription": "Blue J answers tax questions asked in plain English for the US, Canada and the UK, drawing on legislation, cases and licensed commentary, including Tax Notes and the cross-border library of IBFD. Each answer lists its sources, and you can ask follow-up questions of a single source or upload a client document for context. It drafts memos and client emails from the research and exports them to Word or PDF. Newer workflows aim to produce longer deliverables. Accountants, tax lawyers and in-house tax teams use it to reach a supported position faster. A qualified tax adviser must read the cited authority and own the conclusion.",
+  "edge": {
+    "types": [
+      "proprietary-data"
+    ],
+    "why": "Its answers are built on a curated tax library updated daily, including licensed Tax Notes and IBFD material that sits behind paywalls. A general assistant searching the open web cannot read those sources.",
+    "assistantInstead": "For a simple question answered on a public tax authority page, such as a filing deadline or standard rate, ask an assistant and open the official page."
+  },
+  "bestFor": "Tax advisers and accountants who answer technical questions weekly and must show the authority behind each answer.",
+  "notFor": "People wanting a return prepared or filed, or advisers working mainly outside US, Canadian and UK tax.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "legal-services",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "north-america",
+      "uk-ireland"
+    ],
+    "note": "Built for US, Canadian and UK tax, with cross-border content on other countries through IBFD."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 125,
+  "pricingNote": "Individual plan about $125 a month, billed yearly at $1,498. Team plans are quoted. Seven-day trial without a card. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "CoCounsel Tax",
+    "Bloomberg Tax Research",
+    "TaxGPT"
+  ],
+  "useCases": [
+    {
+      "slug": "tax-compliance",
+      "fitScore": 82,
+      "bestFor": "Settling a technical position before a return or an advice letter goes out.",
+      "limitations": "Researches and drafts; it does not prepare or file the return.",
+      "implementationNote": "Run ten questions you have already answered by hand during the trial and compare the cited authority."
+    },
+    {
+      "slug": "legal-research",
+      "fitScore": 76,
+      "bestFor": "Tax questions where cases and rulings matter.",
+      "limitations": "Tax only, so a law firm still needs a general legal library.",
+      "implementationNote": "Give it to the tax team first and keep the existing library for other areas."
+    }
+  ],
+  "evidence": "Deloitte Canada signed a multi-year enterprise agreement in November 2026 covering a tax and legal team of more than 1,500, reported by CPA Practice Advisor.",
+  "sources": [
+    "https://www.bluej.com/",
+    "https://www.bluej.com/pricing",
+    "https://www.cpapracticeadvisor.com/2026/11/20/blue-j-and-deloitte-canada-expand-collaboration/194422/",
+    "https://www.ibfd.org/news/blue-j-and-ibfd-unveil-ai-platform-instant-cross-border-tax-research"
+  ],
+  "checkedAt": "2026-12-19"
+}

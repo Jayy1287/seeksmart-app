@@ -1,0 +1,62 @@
+{
+  "slug": "presti",
+  "name": "Presti",
+  "vendor": "Presti",
+  "websiteUrl": "https://www.presti.ai",
+  "slice": "ecommerce-growth",
+  "categorySlug": "image-generation",
+  "shortDescription": "Places furniture and home goods in realistic rooms and makes colour variants, close-ups and dimension images in bulk.",
+  "longDescription": "Presti makes catalogue pictures for furniture and home brands, whose products are costly to move and photograph. A team uploads packshots and a written brief or spreadsheet, and the system produces room scenes, fabric and colour variants, close-ups, spins, short videos and images marked with dimensions. Work runs in batches, then colleagues compare versions and approve or repeat each one. The brand's rules on style are saved for later jobs. Retailers, marketplaces and manufacturers use it. Scale, leg shape, stitching and fabric colour need checking against the real piece before any image goes live.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "Its image process is tuned for furniture, including scale, shadows, fabric swaps and dimension overlays, and runs across a whole range with team sign-off. General image tools often change proportions.",
+    "assistantInstead": "To see one sofa in one room for a mood board, an assistant with image generation is enough."
+  },
+  "bestFor": "Furniture, lighting and home retailers with hundreds of products shown only on white backgrounds.",
+  "notFor": "Clothing sellers, or makers with a few pieces who can photograph them at home.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality",
+    "architecture-and-design"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 99,
+  "pricingNote": "Free start with 60 credits. Pro is listed from $99 a month for one user and 500 credits; Business rises with volume and Enterprise is quoted. Images cost from 1 credit. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Photoroom",
+    "Nfinite",
+    "Cylindo"
+  ],
+  "useCases": [
+    {
+      "slug": "product-photography",
+      "fitScore": 85,
+      "bestFor": "Room scenes and fabric variants for furniture and homeware.",
+      "limitations": "Narrow focus on home goods, and it costs more than general photo apps.",
+      "implementationNote": "Start with one collection you have already photographed and check scale and fabric colour against those pictures."
+    }
+  ],
+  "evidence": "TechCrunch reported its model was retrained for furniture and named Maisons du Monde as a strategic partner; the vendor now claims over 400 customers.",
+  "sources": [
+    "https://www.presti.ai/",
+    "https://www.presti.ai/pricing",
+    "https://techcrunch.com/2024/07/15/presti-uses-generative-ai-to-improve-product-photography-in-the-furniture-industry/"
+  ],
+  "checkedAt": "2026-12-19"
+}

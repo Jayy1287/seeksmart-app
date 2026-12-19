@@ -1,0 +1,86 @@
+{
+  "slug": "sprout-social",
+  "name": "Sprout Social",
+  "vendor": "Sprout Social",
+  "websiteUrl": "https://sproutsocial.com",
+  "slice": "social-and-influence",
+  "categorySlug": "marketing",
+  "shortDescription": "Runs posting, customer replies, reporting and paid-for listening for brands whose social accounts are handled by a team.",
+  "longDescription": "Sprout Social gives a team one place to plan posts, answer messages and reviews, and report on results across the main networks. Messages arrive in a shared inbox where they can be tagged, assigned and tracked. Its Trellis assistant answers questions about the account's own data, and higher plans flag sudden spikes in messages and judge their tone. Listening across public conversations is an extra module. A separate influencer product searches more than 10 million profiles, runs creator campaigns and handles payment. Marketing and customer care teams in mid-sized and large organisations are the usual buyers.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It holds live connections to brand accounts, a shared message queue with a record of who replied, and a searchable stock of public posts. An assistant cannot see, assign or answer those messages by itself.",
+    "assistantInstead": "If one person answers a few comments a day, reply in the apps and use ChatGPT or Claude to help word the difficult ones."
+  },
+  "bestFor": "Brands where several people share posting and customer replies and managers need dependable reports.",
+  "notFor": "Solo owners and tight budgets: each user is charged for, and listening and influencer tools cost extra.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "ecommerce",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 99,
+  "pricingNote": "Essentials is $99 per user a month, or $79 billed yearly. Standard is $199, Professional $299 and Advanced $399 per user. Listening and influencer modules need a quote. Checked 19 December 2026.",
+  "integrations": [
+    "Facebook",
+    "Instagram",
+    "X",
+    "LinkedIn",
+    "Threads",
+    "Pinterest",
+    "TikTok",
+    "Salesforce"
+  ],
+  "alternatives": [
+    "Hootsuite",
+    "Brandwatch",
+    "Agorapulse"
+  ],
+  "useCases": [
+    {
+      "slug": "social-media-content",
+      "fitScore": 85,
+      "bestFor": "Teams that need shared calendars, approvals and reply tracking.",
+      "limitations": "Per-user pricing rises quickly, and several useful functions sit only in the $299 and $399 plans.",
+      "implementationNote": "List who truly needs a login before the trial, and route messages to named people from the first day."
+    },
+    {
+      "slug": "social-listening",
+      "fitScore": 78,
+      "bestFor": "Adding wider conversation tracking beside an existing social inbox.",
+      "limitations": "Listening is a separately quoted add-on and less deep than a dedicated research service.",
+      "implementationNote": "Ask for a trial of listening using your own brand terms, and check that the spike alerts catch a past incident."
+    },
+    {
+      "slug": "influencer-discovery",
+      "fitScore": 72,
+      "bestFor": "Finding and paying creators under the same supplier as social posting.",
+      "limitations": "Sold as its own product by quotation, with a smaller stated profile count than specialist databases.",
+      "implementationNote": "Test the brand fit score against ten creators you already know before signing an annual contract."
+    }
+  ],
+  "evidence": "A listed company that reported $125.1 million revenue for the third quarter of 2026, with 3,925 customers each spending $30,000 or more a year.",
+  "sources": [
+    "https://sproutsocial.com/",
+    "https://sproutsocial.com/pricing/",
+    "https://finviz.com/news/414737/sprout-social-announces-third-quarter-2026-financial-results",
+    "https://zapier.com/blog/best-social-media-management-tools/"
+  ],
+  "checkedAt": "2026-12-19"
+}

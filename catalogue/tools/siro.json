@@ -1,0 +1,70 @@
+{
+  "slug": "siro",
+  "name": "Siro",
+  "vendor": "Siro",
+  "websiteUrl": "https://www.siro.ai",
+  "slice": "sales-execution",
+  "categorySlug": "sales",
+  "shortDescription": "Phone app that records face-to-face sales visits, scores them and coaches field sellers.",
+  "longDescription": "Siro is for people who sell in a customer's home, a showroom or on a site visit. The seller starts the app on a phone; it records even without signal and uploads later. Siro then summarises the visit, scores it against the company's own sales steps, drafts follow-up texts and fills in the CRM. Managers see scores by seller, team and location, and sellers can rehearse with role play or get coaching before the next appointment. Home improvement firms, car dealers, home builders and senior living operators use it.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems"
+    ],
+    "why": "It captures in-person conversations that no meeting recorder hears, on every visit and even offline, and scores all of them against one set of steps. An assistant has no microphone in the field and no view across sellers.",
+    "assistantInstead": "If one person sells, record a visit with permission on your phone and ask ChatGPT or Claude to critique the transcript."
+  },
+  "bestFor": "Home improvement, dealership and similar teams where managers cannot ride along on every visit.",
+  "notFor": "Office teams who sell by video call, or firms unwilling to ask customers for consent to record.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "local-services",
+    "construction-and-engineering",
+    "automotive-and-mobility",
+    "real-estate"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. One annual agreement priced per seller, per rooftop or per unit, with no set-up fee or AI usage charges. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Rilla",
+    "Gong"
+  ],
+  "useCases": [
+    {
+      "slug": "sales-call-coaching",
+      "fitScore": 91,
+      "bestFor": "Coaching sellers on visits in homes, showrooms and forecourts.",
+      "limitations": "Consent laws differ by place, sellers may resist being recorded, and no price is published.",
+      "implementationNote": "Take legal advice on consent wording, start with willing sellers and share good recordings first."
+    },
+    {
+      "slug": "crm-update-automation",
+      "fitScore": 76,
+      "bestFor": "Completing customer records after a visit without typing in the van.",
+      "limitations": "Only worthwhile if the visits are recorded for coaching as well.",
+      "implementationNote": "Map visit outcome, objections and next step to existing CRM fields before launch."
+    }
+  ],
+  "evidence": "TechCrunch reported a $50m investment round led by SignalFire in May 2025; named users include Taylor Morrison, and Southwest Exteriors credits it with an 8.5% lift in close rates.",
+  "sources": [
+    "https://www.siro.ai/pricing",
+    "https://www.siro.ai/customers",
+    "https://www.siro.ai/integrations",
+    "https://techcrunch.com/2025/05/21/siro-lands-50m-from-signalfire-to-expand-its-ai-powered-coaching-solution-for-on-ground-sales-reps"
+  ],
+  "checkedAt": "2026-12-19"
+}

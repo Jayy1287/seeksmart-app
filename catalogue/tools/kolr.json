@@ -1,0 +1,70 @@
+{
+  "slug": "kolr",
+  "name": "Kolr",
+  "vendor": "iKala",
+  "websiteUrl": "https://www.kolr.ai/en/",
+  "slice": "social-and-influence",
+  "categorySlug": "marketing",
+  "shortDescription": "Finds and compares creators across Asia and beyond, with follower profiles, likely fees and rivals' campaigns.",
+  "longDescription": "Kolr comes from iKala and is strongest in Taiwan and neighbouring Asian markets. It collects daily figures for creators with more than 1,000 followers on Facebook, Instagram, YouTube, TikTok and X. Marketers search by words used in posts, then filter by the age, sex and country of the followers. Each profile shows past performance and an estimated fee range, which helps when negotiating. Reports show which creators a competitor has used, and lists can be exported for a client proposal. Agencies, consumer brands and online shops use it, and iKala also offers a service team that will run the campaign.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It gathers creator and follower figures daily from five networks and estimates fees from them, including local Asian creators that English-language lists miss. An assistant has no access to that history.",
+    "assistantInstead": "If you only want ideas for what a Taiwanese or Japanese creator campaign might look like, ask ChatGPT or Claude before paying for data."
+  },
+  "bestFor": "Agencies and consumer brands planning creator campaigns in Taiwan and other Asian markets, often in several countries.",
+  "notFor": "A shop needing one or two creators; paid access is sold by the quarter and starts at about $1,500.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "consulting-and-agencies",
+    "retail-and-hospitality",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 500,
+  "pricingNote": "Free tier shows four search results. Premium is $1,499 a quarter, about $500 a month, with no monthly billing; $4,799 if paid yearly. Advanced is $2,999 a quarter. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Modash",
+    "HypeAuditor",
+    "Qoruz"
+  ],
+  "useCases": [
+    {
+      "slug": "influencer-discovery",
+      "fitScore": 82,
+      "bestFor": "Shortlisting creators by follower country and likely fee in Asian markets.",
+      "limitations": "Its pages disagree on size, giving both 3 million and 300 million creators, and full profile views are capped monthly.",
+      "implementationNote": "Use the short trial to search for creators you know locally, checking that the figures match their own screenshots."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 68,
+      "bestFor": "Entering Taiwan or a nearby market with local creators.",
+      "limitations": "Covers creator marketing only, and popular local networks outside the five listed are missing.",
+      "implementationNote": "Ask the sales team to show coverage for your exact country before paying for a quarter."
+    }
+  ],
+  "evidence": "Vendor sources only: customers quoted on its site include LINE Taiwan, IRIS OHYAMA Taiwan and the agency Cheil; maker iKala was still publishing company news in November 2026.",
+  "sources": [
+    "https://www.kolr.ai/en/",
+    "https://www.kolr.ai/en/pricing/",
+    "https://www.kolr.ai/en/influencer-discover/",
+    "https://ikala.ai/"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "traackr",
+  "name": "Traackr",
+  "vendor": "Traackr",
+  "websiteUrl": "https://www.traackr.com",
+  "slice": "social-and-influence",
+  "categorySlug": "marketing",
+  "shortDescription": "Gives large brands one measure of creator work across countries, with rival benchmarks and checks on past posts.",
+  "longDescription": "Traackr is for companies that already work with many creators and need order across brands and countries. It searches creators on the main networks, reviews audience quality and brand safety before anyone is signed, and forecasts likely results. Its benchmark shows a brand's share of creator attention against competitors in more than 70 markets. Campaign records, fees and results are kept in one place, so local teams stop using their own spreadsheets and definitions. An assistant called Abigail suggests creators and next steps from that history. Beauty, fashion, food and travel groups and their agencies are its main customers.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It draws on 15 years of creator data, tracks rivals' creator activity by market and stores your own programme records. An assistant has neither the competitor figures nor the shared history.",
+    "assistantInstead": "To write a creator policy, brief or contract outline, ChatGPT or Claude is enough; have a lawyer check the contract."
+  },
+  "bestFor": "Multi-country consumer brands that need the same scoring, approval and reporting for creators everywhere.",
+  "notFor": "Small brands and first campaigns: contracts are yearly, prices are by quotation and it takes time to learn.",
+  "audience": [
+    "enterprise",
+    "mid-market"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "agriculture-and-food",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are published. Contracts are yearly or longer and reviewers say the fee depends mainly on the number of users. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "CreatorIQ",
+    "HypeAuditor",
+    "Modash"
+  ],
+  "useCases": [
+    {
+      "slug": "influencer-discovery",
+      "fitScore": 84,
+      "bestFor": "Vetting and comparing creators consistently across markets and brands.",
+      "limitations": "Steep to learn, sold only through a sales call, and excessive for a programme with few creators.",
+      "implementationNote": "Agree one definition of a good result across countries before loading any creators, then start with two markets."
+    }
+  ],
+  "evidence": "Danone describes using it across 18 markets in a September 2026 case study, and Influencer Marketing Hub rates it 4.8 out of 5 while warning of a steep learning curve.",
+  "sources": [
+    "https://www.traackr.com/",
+    "https://www.traackr.com/influencer-discovery-platform",
+    "https://www.traackr.com/influencer-marketing-case-studies/danone-global",
+    "https://influencermarketinghub.com/traackr/"
+  ],
+  "checkedAt": "2026-12-19"
+}

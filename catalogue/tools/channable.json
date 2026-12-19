@@ -1,0 +1,76 @@
+{
+  "slug": "channable",
+  "name": "Channable",
+  "vendor": "Channable",
+  "websiteUrl": "https://www.channable.com",
+  "slice": "ecommerce-growth",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Sends one product list to Google, Amazon, eBay, Meta and other channels, fixing titles and categories by rule and AI.",
+  "longDescription": "Channable sits between an online shop and the places it advertises or sells. It imports the product list, lets staff write if-then rules, and uses AI to match categories, fill in attributes and draft titles or descriptions. Each channel then gets a version in the format it expects, refreshed on a schedule so price and stock stay current. Marketplace plans send orders back to the shop, and other plans cover advert images and search campaigns. Online marketers and agencies, especially in Europe, use it daily. Errors are flagged before export. Rules should be tested on a small group of products, because one bad rule changes every listing.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It keeps live listings on many sales channels in step with shop stock and prices, several times a day, and checks each export for errors. An assistant can rewrite a file but cannot run the feed.",
+    "assistantInstead": "For one upload to one channel, give an assistant your spreadsheet and the channel's rules and ask it to tidy the columns."
+  },
+  "bestFor": "European shops and agencies selling several hundred to many thousands of items across several channels.",
+  "notFor": "Shops with one sales channel, or large brands needing a master database for all product information.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 89,
+  "pricingNote": "Core Plus on the Shopify App Store is about $89 a month for 5,000 items and 3 channels, converted from a rupee price. OMR lists a 500-item plan at 39 euros, last edited May 2026. Marketplaces cost more. Checked 19 December 2026.",
+  "integrations": [
+    "Shopify",
+    "Amazon",
+    "eBay",
+    "Google Ads",
+    "Google Shopping",
+    "Meta",
+    "Pinterest",
+    "TikTok Shop"
+  ],
+  "alternatives": [
+    "Feedonomics",
+    "DataFeedWatch",
+    "Productsup"
+  ],
+  "useCases": [
+    {
+      "slug": "product-catalogue-content",
+      "fitScore": 87,
+      "bestFor": "Adapting and syncing one catalogue for many sales channels.",
+      "limitations": "It passes on poor source data unless someone writes rules, and non-technical owners report a hard setup.",
+      "implementationNote": "Connect Google first with fifty products, clear every error, then add the next channel."
+    },
+    {
+      "slug": "ad-spend-optimisation",
+      "fitScore": 66,
+      "bestFor": "Building shopping and search campaigns from stock data.",
+      "limitations": "Campaign tools are a separate plan, and strategy still needs a person.",
+      "implementationNote": "Exclude out-of-stock and low-margin items by rule before spending more."
+    }
+  ],
+  "evidence": "OMR Reviews shows 4.5 from 237 reviews, though its Shopify app has a weaker 3.8 from 37; the vendor site blocked our reader, so details come from those two listings.",
+  "sources": [
+    "https://omr.com/en/reviews/product/channable",
+    "https://apps.shopify.com/channable"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "7learnings",
+  "name": "7Learnings",
+  "vendor": "7Learnings",
+  "websiteUrl": "https://7learnings.com",
+  "slice": "ecommerce-operations",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Predicts how each price change would affect sales and profit, then sets prices to meet a retailer's targets.",
+  "longDescription": "7Learnings, from Berlin, learns from a retailer's own sales, stock, product and marketing data how demand moves when prices change. The team sets a goal, such as a profit margin, with limits such as the largest discount allowed. The system then works out a price for each product and channel and can plan end-of-season markdowns so stock clears in time. Competitor prices are an optional input, not the main driver. Related modules suggest advertising budgets and reorder quantities. Fashion, home and sports retailers use it, mostly in Germany and the rest of Europe.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It trains demand models on your sales and refreshes them daily to estimate the result of each possible price before you publish it. An assistant can describe price elasticity but not run this for thousands of items.",
+    "assistantInstead": "For one price rise on a few products, give an assistant your sales history and ask it to set out a simple before-and-after test."
+  },
+  "bestFor": "Fashion, home and sports retailers with large ranges, seasonal stock and their own sales history.",
+  "notFor": "Small shops, or sellers whose prices must simply match a rival on identical goods.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Based in Berlin with a New York office; most named customers are European."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; no prices are published. The vendor says set-up takes three to four months. Checked 19 December 2026.",
+  "integrations": [
+    "BigQuery",
+    "Snowflake",
+    "ChannelEngine",
+    "Google Analytics",
+    "Amazon"
+  ],
+  "alternatives": [
+    "Competera",
+    "Omnia Retail",
+    "RELEX"
+  ],
+  "useCases": [
+    {
+      "slug": "dynamic-pricing",
+      "fitScore": 88,
+      "bestFor": "Retailers who want prices based on expected demand and not only on rivals.",
+      "limitations": "Takes months to set up, needs good sales data, and the profit claims come from the vendor.",
+      "implementationNote": "Ask for a split test in a few categories, with a control group your own team picks."
+    },
+    {
+      "slug": "demand-forecasting",
+      "fitScore": 66,
+      "bestFor": "Reorder suggestions linked to planned prices and promotions.",
+      "limitations": "Ordering is an extra module; it does not replace a stock planning system.",
+      "implementationNote": "Add it only after the pricing part has proved its forecasts on your range."
+    }
+  ],
+  "evidence": "Google Cloud's case study describes an average 10 per cent profit gain checked by split tests; the vendor names Westwing, Tom Tailor and Mister Spex as customers.",
+  "sources": [
+    "https://7learnings.com/",
+    "https://7learnings.com/price-optimization/",
+    "https://7learnings.com/faq/",
+    "https://7learnings.com/case-studies/",
+    "https://cloud.google.com/customers/7learnings"
+  ],
+  "checkedAt": "2026-12-19"
+}

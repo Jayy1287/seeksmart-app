@@ -1,0 +1,83 @@
+{
+  "slug": "avoma",
+  "name": "Avoma",
+  "vendor": "Avoma",
+  "websiteUrl": "https://www.avoma.com",
+  "slice": "sales-execution",
+  "categorySlug": "sales",
+  "shortDescription": "Meeting recorder for sales teams with optional call scoring, deal warnings and automatic CRM notes.",
+  "longDescription": "Avoma joins online meetings and connects to phone diallers, then writes structured notes and pushes them into the CRM. Teams that want more can add call scoring against their own sales playbook, coaching suggestions, deal risk alerts, win and loss analysis and forecasting, one seat at a time. Only people who record need a paid seat; colleagues can watch and comment free. It suits small and mid-sized sales and customer success teams that want call review without a large annual contract or a separate platform fee.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It records every booked meeting by itself, scores each one against the same playbook and files the notes on the right CRM record. With an assistant somebody must record, upload, prompt and paste each time.",
+    "assistantInstead": "If you hold two or three sales calls a week, use your video tool's transcript and ask ChatGPT or Claude for notes and feedback."
+  },
+  "bestFor": "Sales teams of about 5 to 100 that want published prices and can add coaching only for the people who need it.",
+  "notFor": "Field sellers who meet customers in person, or large firms wanting a full forecasting and outreach suite.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "saas-teams",
+    "consulting-and-agencies",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 29,
+  "pricingNote": "Startup is $29 a recorder seat month to month ($19 on annual billing) and Organization $39 ($29). Call scoring and deal alerts are separate add-ons at $35 a seat each ($29 annual). Viewers are free; 14-day trial. Checked 19 December 2026.",
+  "integrations": [
+    "Zoom",
+    "Google Meet",
+    "Microsoft Teams",
+    "Salesforce",
+    "HubSpot",
+    "Pipedrive",
+    "Copper",
+    "Zendesk Sell"
+  ],
+  "alternatives": [
+    "Gong",
+    "Modjo",
+    "Jiminny"
+  ],
+  "useCases": [
+    {
+      "slug": "sales-call-coaching",
+      "fitScore": 86,
+      "bestFor": "Scoring every call against a playbook at a price a small team can see in advance.",
+      "limitations": "Scoring and deal alerts each cost extra, so the full set is over $90 a seat month to month.",
+      "implementationNote": "Use the trial to score ten past calls and check that the marks match your manager's view."
+    },
+    {
+      "slug": "crm-update-automation",
+      "fitScore": 79,
+      "bestFor": "Filing meeting notes and follow-ups on the correct customer record.",
+      "limitations": "It covers meetings and connected calls, not the rest of the sales inbox.",
+      "implementationNote": "Build a note template whose headings match the fields in your CRM."
+    },
+    {
+      "slug": "meeting-summaries",
+      "fitScore": 74,
+      "bestFor": "Structured, searchable notes that the whole customer team can open.",
+      "limitations": "More than a person needs if they only want private notes.",
+      "implementationNote": "Set different note templates for first calls, demonstrations and renewals."
+    }
+  ],
+  "evidence": "Vendor sources only: pricing, integrations and features are published in full; review sites could not be read and its claimed 40% win rate gain is unverified.",
+  "sources": [
+    "https://www.avoma.com/pricing",
+    "https://www.avoma.com/"
+  ],
+  "checkedAt": "2026-12-19"
+}

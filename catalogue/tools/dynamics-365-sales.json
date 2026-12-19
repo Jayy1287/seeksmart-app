@@ -1,0 +1,75 @@
+{
+  "slug": "dynamics-365-sales",
+  "name": "Microsoft Dynamics 365 Sales",
+  "vendor": "Microsoft",
+  "websiteUrl": "https://www.microsoft.com/en-us/dynamics-365/products/sales",
+  "slice": "sales-execution",
+  "categorySlug": "sales",
+  "shortDescription": "Microsoft's sales CRM, with agents that research, contact and qualify leads for companies using Microsoft 365.",
+  "longDescription": "Dynamics 365 Sales holds accounts, leads and opportunities for companies that work in Outlook, Teams and Excel. Its qualification agent can research each incoming lead and draft a first email, or go further and write to the lead, follow up and hand over only those that meet the seller's rules. Copilot summarises calls, lists pipeline changes and answers questions about performance. The Premium edition adds agents that keep records current. Administrators control access by role and can extend it with Microsoft's own automation tools. Mid-sized and large organisations are the main buyers.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "The agents work inside the company's own sales records with Microsoft's role permissions, contacting and sorting leads by set hand-over rules. A chat assistant cannot run that process unattended or record it.",
+    "assistantInstead": "To research a handful of leads, ask ChatGPT, Claude or Microsoft's own Copilot for a short company profile with sources."
+  },
+  "bestFor": "Larger organisations already standardised on Microsoft 365 with an administrator or partner to configure it.",
+  "notFor": "Small businesses; reviewers find it complex and dearer than other CRMs.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "finance-and-accounting",
+    "professional-services",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 65,
+  "pricingNote": "Professional is $65 a user a month, Enterprise $105 and Premium $150, all paid yearly. Agent use may carry further charges, so ask for an estimate. Checked 19 December 2026.",
+  "integrations": [
+    "Outlook",
+    "Word",
+    "Excel",
+    "Microsoft Copilot"
+  ],
+  "alternatives": [
+    "Agentforce",
+    "HubSpot Agent Hub"
+  ],
+  "useCases": [
+    {
+      "slug": "sales-and-service-agents",
+      "fitScore": 84,
+      "bestFor": "Qualifying incoming leads for companies whose staff live in Outlook and Teams.",
+      "limitations": "Agent names and features change quickly; one sales agent was withdrawn in October 2026.",
+      "implementationNote": "Run the agent in research-only mode first, and allow it to email leads only after reviewing its drafts."
+    },
+    {
+      "slug": "crm-update-automation",
+      "fitScore": 73,
+      "bestFor": "Keeping opportunity records current in an existing Dynamics system.",
+      "limitations": "The agents that update records are limited to the Premium edition.",
+      "implementationNote": "Price Premium for the few users who own large deals rather than the whole company."
+    }
+  ],
+  "evidence": "TechRadar's 2026 review rates it a top choice for Microsoft 365 companies while warning of complexity; Microsoft's technical documents set out how the lead agent works.",
+  "sources": [
+    "https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing",
+    "https://www.microsoft.com/en-us/dynamics-365/products/sales",
+    "https://learn.microsoft.com/en-us/dynamics365/sales/sales-qualification-agent",
+    "https://learn.microsoft.com/en-us/dynamics365/sales/sales-close-agent",
+    "https://www.techradar.com/reviews/microsoft-dynamics-365-crm"
+  ],
+  "checkedAt": "2026-12-19"
+}

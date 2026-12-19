@@ -1,0 +1,67 @@
+{
+  "slug": "modash",
+  "name": "Modash",
+  "vendor": "Modash",
+  "websiteUrl": "https://www.modash.io",
+  "slice": "social-and-influence",
+  "categorySlug": "marketing",
+  "shortDescription": "Searches 380 million Instagram, TikTok and YouTube creators by audience, then tracks their posts and sales.",
+  "longDescription": "Modash lists every public Instagram, TikTok and YouTube profile with more than 1,000 followers, so brands can find small creators who never joined an agency or marketplace. Users filter by subject, place, audience age and country, engagement and signs of fake followers, then open a profile to check the detail. Contact addresses, email and notes sit beside each creator. Once people are working with the brand, Modash records their posts without asking them to log in and links sales through Shopify. Higher plans pay creators and run affiliate schemes. Online shops with their own marketing staff are the main users.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It keeps audience breakdowns and contact details for hundreds of millions of creators and watches their posts daily. An assistant can name famous accounts but cannot see audience country or follower quality.",
+    "assistantInstead": "If you need only three or four local creators, search the apps yourself and ask ChatGPT or Claude to draft the approach message."
+  },
+  "bestFor": "Online brands working with dozens of small and medium creators who want to search, contact and measure in one place.",
+  "notFor": "Brands focused on LinkedIn, X or Twitch, and shops planning a single creator post this year.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "ecommerce",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 299,
+  "pricingNote": "Essentials is $299 a month, or $199 billed yearly, with 300 opened profiles a month. Performance is $599, or $499 yearly. Trial of 14 days without a card. Checked 19 December 2026.",
+  "integrations": [
+    "Shopify",
+    "Gmail",
+    "Outlook",
+    "Claude and ChatGPT via MCP"
+  ],
+  "alternatives": [
+    "HypeAuditor",
+    "Upfluence",
+    "Later",
+    "Traackr"
+  ],
+  "useCases": [
+    {
+      "slug": "influencer-discovery",
+      "fitScore": 92,
+      "bestFor": "Finding lesser-known creators whose followers live where you sell.",
+      "limitations": "Covers three networks, limits how many profiles you can open each month, and charges fees on larger payouts.",
+      "implementationNote": "Use the trial to find twenty creators like your three best customers, and reject any with most followers outside your market."
+    }
+  ],
+  "evidence": "Influencer Marketing Hub's September 2026 review rates it 4.8 out of 5, praising the size of its database; the payment setup is described as still clunky.",
+  "sources": [
+    "https://www.modash.io/",
+    "https://www.modash.io/pricing",
+    "https://influencermarketinghub.com/modash/"
+  ],
+  "checkedAt": "2026-12-19"
+}

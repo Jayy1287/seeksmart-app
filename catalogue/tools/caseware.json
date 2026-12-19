@@ -1,0 +1,71 @@
+{
+  "slug": "caseware",
+  "name": "Caseware",
+  "vendor": "Caseware International",
+  "websiteUrl": "https://www.caseware.com/",
+  "slice": "tax-and-audit",
+  "categorySlug": "finance",
+  "shortDescription": "Long-established audit and financial reporting software, now with Verity agents working inside the engagement file.",
+  "longDescription": "Caseware provides audit, review, compilation and financial statement software used in many countries, with content adapted to local standards. Verity, its AI layer, works inside the engagement. It summarises the file, compares trial balances, suggests risks from current and prior-year data, matches documents to figures in Excel and drafts disclosure checklist answers with the evidence attached. Each suggestion is a draft that a practitioner must accept, edit or reject. The separate IDEA product analyses full data sets. Accounting firms, internal auditors and public auditors use it. The engagement partner remains responsible for the opinion.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "Verity reads the live engagement, including balances, prior-year risks and controls, and writes drafts into a standards-based audit file under review controls. An assistant starts blank and cannot produce a compliant workpaper set.",
+    "assistantInstead": "For a plain explanation of an auditing standard or a first draft of a letter, an assistant will do."
+  },
+  "bestFor": "Accounting firms of most sizes that need local audit and reporting templates as well as AI help.",
+  "notFor": "Firms wanting a fresh, AI-first system without legacy products, or a company simply needing its tax filed.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "professional-services",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; request a demo and quote. Verity needs its own licence on top of the audit software. Checked 19 December 2026.",
+  "integrations": [
+    "Microsoft Excel"
+  ],
+  "alternatives": [
+    "Fieldguide",
+    "DataSnipper",
+    "Inflo"
+  ],
+  "useCases": [
+    {
+      "slug": "audit-automation",
+      "fitScore": 86,
+      "bestFor": "Planning, testing and completing audits in a file built on local standards.",
+      "limitations": "The range has many overlapping products, and the AI is an added licence.",
+      "implementationNote": "Confirm which country templates support Verity before you commit."
+    },
+    {
+      "slug": "executive-reporting",
+      "fitScore": 61,
+      "bestFor": "Producing year-end financial statements with disclosure checks.",
+      "limitations": "Statutory statements only, not management dashboards.",
+      "implementationNote": "Map the trial balance once and roll it forward each year."
+    }
+  ],
+  "evidence": "A partner at US firm GRF CPAs describes using the risk agent in October 2026 trade coverage; the vendor reports 475,000 users in 130 countries and quotes partners at Withum and EisnerAmper.",
+  "sources": [
+    "https://www.caseware.com/",
+    "https://www.caseware.com/products",
+    "https://www.cpapracticeadvisor.com/2026/10/07/caseware-rolls-out-verity-powered-risk-suggestion-agent-for-audit-teams/191248/"
+  ],
+  "checkedAt": "2026-12-19"
+}

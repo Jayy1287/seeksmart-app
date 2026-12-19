@@ -1,0 +1,78 @@
+{
+  "slug": "opusclip",
+  "name": "OpusClip",
+  "vendor": "Opus Clip",
+  "websiteUrl": "https://www.opus.pro",
+  "slice": "video-editing",
+  "categorySlug": "video",
+  "shortDescription": "Cuts a long recording into captioned vertical clips, keeps the speaker in frame and posts them to social accounts.",
+  "longDescription": "OpusClip takes a webinar, podcast, sermon, match or interview and proposes short clips from it. You paste a link or upload a file; it looks for self-contained moments, crops them for upright phone screens while following whoever is moving, adds captions and ranks the results by how likely each is to do well. You can trim them by editing the transcript or pass them to Premiere Pro or DaVinci Resolve. Finished clips can be scheduled to social channels. Podcasters, coaches, churches and marketing teams use it to get a week of posts from one recording, and broadcasters use its API for large volumes.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output",
+      "acts-in-systems"
+    ],
+    "why": "Its models find moments across picture and speech, track moving subjects while reframing and export finished video. An assistant can suggest quotes from a transcript but will not hand back a library of edited clips.",
+    "assistantInstead": "If you need one clip a month, give ChatGPT or Claude the transcript, ask for the best minute and cut it in a free editor."
+  },
+  "bestFor": "People who already record long talks, shows or lessons and want regular short posts without hiring an editor.",
+  "notFor": "Films needing careful storytelling or precise editing; reviewers find the built-in editor unreliable.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "education-and-training",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 15,
+  "pricingNote": "Free plan gives watermarked clips that expire after three days. Starter is $15 a month and Pro $29; Business is by quotation. Checked 19 December 2026.",
+  "integrations": [
+    "Adobe Premiere Pro",
+    "DaVinci Resolve",
+    "YouTube",
+    "Zoom",
+    "Twitch"
+  ],
+  "alternatives": [
+    "Vizard",
+    "Riverside",
+    "Descript"
+  ],
+  "useCases": [
+    {
+      "slug": "clip-repurposing",
+      "fitScore": 90,
+      "bestFor": "Turning webinars and podcasts into several upright clips.",
+      "limitations": "Its popularity score is a guess, and some picks start or stop mid-thought, so every clip needs watching.",
+      "implementationNote": "Feed in one past recording, approve the best five clips by eye, and save caption colours as your template."
+    },
+    {
+      "slug": "social-media-content",
+      "fitScore": 74,
+      "bestFor": "Filling a posting calendar from recordings you already have.",
+      "limitations": "Handles video only, and scheduling is not offered on the free plan.",
+      "implementationNote": "Schedule two clips a week and compare views with your usual posts after a month."
+    }
+  ],
+  "evidence": "Zapier's month-long test, updated December 2026, picks it for finding clips in long video while criticising its editor; the radio group Audacy uses it across 225 stations, the vendor says.",
+  "sources": [
+    "https://www.opus.pro/",
+    "https://www.opus.pro/pricing",
+    "https://www.opus.pro/business",
+    "https://zapier.com/blog/best-ai-video-generator/"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "listen-labs",
+  "name": "Listen Labs",
+  "vendor": "Salesforce",
+  "websiteUrl": "https://listenlabs.ai",
+  "slice": "customer-insight",
+  "categorySlug": "research",
+  "shortDescription": "An AI interviewer recruits people, talks with hundreds of them by voice or video and reports what they said.",
+  "longDescription": "Listen Labs replaces weeks of arranging interviews with an AI that talks to many people at once. You describe the question, review the interview guide it drafts, and choose people from its network or send a link to your customers. Participants answer by video, voice or text, in over 120 languages, and the interviewer asks follow-up questions. The result is a report, slides and video clips, with each claim linked to an interview. Studies can be repeated on a schedule to show change. Salesforce completed its purchase of the company in November 2026; the founders say the same team will continue the product.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It finds suitable participants, holds live spoken interviews with hundreds at once and links each finding to a recording. An assistant can write the interview questions but has nobody to interview.",
+    "assistantInstead": "If you can speak to five customers yourself, do that, then ask an assistant to help sort your notes."
+  },
+  "bestFor": "Product, brand and research teams needing dozens or hundreds of interviews in several languages within days.",
+  "notFor": "Small firms wanting a listed price, and sensitive topics where people should speak to a trained human.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "ecommerce",
+    "retail-and-hospitality",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price is shown; the site leads to a demo booking. Ask how Salesforce ownership affects contracts and renewals. Checked 19 December 2026.",
+  "integrations": [
+    "Zapier"
+  ],
+  "alternatives": [
+    "Outset",
+    "Conveo",
+    "Strella"
+  ],
+  "useCases": [
+    {
+      "slug": "user-research",
+      "fitScore": 90,
+      "bestFor": "Interviewing large numbers of users across languages when a decision is days away.",
+      "limitations": "An AI interviewer can miss unspoken cues, and the new owner may change price or packaging.",
+      "implementationNote": "Listen to ten full interviews yourself before relying on the summary or slides."
+    },
+    {
+      "slug": "consumer-market-research",
+      "fitScore": 82,
+      "bestFor": "Learning why people prefer a concept, alongside ranking and price questions.",
+      "limitations": "Simulated customers are also offered; keep those results separate from answers by real people.",
+      "implementationNote": "Run one study beside your usual agency or survey and compare the findings before switching."
+    }
+  ],
+  "evidence": "Salesforce announced and completed its purchase in 2026; a Microsoft research manager describes over 150 multilingual interviews at a third of the usual cost.",
+  "sources": [
+    "https://listenlabs.ai/",
+    "https://listenlabs.ai/case-studies/microsoft",
+    "https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-listen-labs/",
+    "https://listenlabs.ai/blog/listen-labs-is-joining-salesforce",
+    "https://listenlabs.ai/whatsnew"
+  ],
+  "checkedAt": "2026-12-19"
+}

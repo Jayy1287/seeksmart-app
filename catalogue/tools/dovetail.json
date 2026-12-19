@@ -1,0 +1,84 @@
+{
+  "slug": "dovetail",
+  "name": "Dovetail",
+  "vendor": "Dovetail",
+  "websiteUrl": "https://dovetail.com",
+  "slice": "customer-insight",
+  "categorySlug": "research",
+  "shortDescription": "Stores interviews, calls and feedback in one searchable place, with each conclusion linked to the original words.",
+  "longDescription": "Dovetail is the shared memory of a research team. Interview recordings, sales calls, documents and surveys go in; transcripts, highlighted quotes and themes come out. Live channels can also sort incoming tickets, reviews and survey comments and show problems that are starting to grow. Colleagues ask a question and receive an answer with links to the source, so past studies are not repeated or lost. Ideas can be sent to Jira or Linear, and the data can be used from Claude, ChatGPT or Copilot. Researchers still need to check themes, especially before important decisions. It does not find participants.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It keeps years of recordings, quotes and live feedback together with access controls and links to evidence for a whole company. An assistant handles a few uploaded files and does not maintain that shared record.",
+    "assistantInstead": "For one project with five to ten transcripts, upload them to an assistant and check its quotes against the recordings."
+  },
+  "bestFor": "Companies with regular interviews and customer calls whose findings are scattered in folders and slide decks.",
+  "notFor": "Teams with no research habit yet, or those who mainly need help finding people to interview.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "banking-and-payments",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Silver and Gold are quoted by sales, and Gold has a 30-day trial. Bronze, for five users, was marked coming soon with no price shown. Checked 19 December 2026.",
+  "integrations": [
+    "Jira",
+    "Linear",
+    "Slack",
+    "Salesforce",
+    "HubSpot",
+    "Claude",
+    "ChatGPT",
+    "Microsoft Copilot"
+  ],
+  "alternatives": [
+    "Great Question",
+    "Condens",
+    "Enterpret"
+  ],
+  "useCases": [
+    {
+      "slug": "qualitative-analysis",
+      "fitScore": 88,
+      "bestFor": "Tagging interviews and keeping findings tied to exact quotes and clips.",
+      "limitations": "AI themes can flatten disagreement between people, so a researcher must review them.",
+      "implementationNote": "Agree a short shared tag list and move in three recent studies before loading old archives."
+    },
+    {
+      "slug": "user-research",
+      "fitScore": 81,
+      "bestFor": "Analysing and reusing studies across design, product and support teams.",
+      "limitations": "Participants must be found elsewhere, and small teams currently lack a clear price.",
+      "implementationNote": "Make one person responsible for consent records, naming and deleting old recordings."
+    },
+    {
+      "slug": "customer-feedback-analysis",
+      "fitScore": 76,
+      "bestFor": "Joining steady support feedback with deeper interview findings.",
+      "limitations": "Teams focused only on tickets and reviews will find specialist feedback tools more direct.",
+      "implementationNote": "Start one channel from the help desk and compare its top themes with the support lead's own list."
+    }
+  ],
+  "evidence": "Vendor sources only: named users at Itaú Unibanco, Atlassian, Breville and CNH describe how they use it to analyse and find past research.",
+  "sources": [
+    "https://dovetail.com/pricing/",
+    "https://dovetail.com/customers/",
+    "https://docs.dovetail.com/integrations/home"
+  ],
+  "checkedAt": "2026-12-19"
+}

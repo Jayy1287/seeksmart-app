@@ -1,0 +1,76 @@
+{
+  "slug": "shirofune",
+  "name": "Shirofune",
+  "vendor": "Shirofune, Inc.",
+  "websiteUrl": "https://shirofune.com",
+  "slice": "advertising",
+  "categorySlug": "marketing",
+  "shortDescription": "Runs bids, budgets and reports for Google, Yahoo! Japan, LINE, Meta and other ads from one Japanese-language screen.",
+  "longDescription": "Shirofune automates the daily work of running online adverts in Japan. It sets bids, spreads the budget across campaigns and networks, suggests improvements that can be applied with a click, and produces reports for clients or managers. It covers the networks Japanese advertisers rely on, including Yahoo! Japan and LINE, beside Google, Meta, X, TikTok, Amazon and Microsoft. The maker says its method works with small amounts of data, where the networks' own automation struggles. Users range from owners running adverts for the first time to large agencies.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It changes bids and budgets every day inside live accounts, including Yahoo! Japan and LINE, and weighs them against each other. An assistant has no connection to those networks.",
+    "assistantInstead": "For wording an advert in Japanese or understanding one monthly report, a general assistant is enough."
+  },
+  "bestFor": "Japanese companies bringing advertising in house, and agencies wanting each person to manage more accounts.",
+  "notFor": "Advertisers outside Japan who do not use Yahoo! Japan or LINE, and very small budgets where the minimum fee bites.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "consulting-and-agencies",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "The main product, support and prices are Japanese; the company also links to a separate English site for overseas users, not reviewed here."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Self plan is 5% of monthly ad spend before tax, with a minimum of 25,000 yen a month; optional guided support is 100,000 yen a month. Two months free. Checked 19 December 2026.",
+  "integrations": [
+    "Google Ads",
+    "Yahoo! Japan Ads",
+    "LINE Ads",
+    "Meta Ads",
+    "TikTok Ads",
+    "Amazon Ads",
+    "Microsoft Ads",
+    "X Ads"
+  ],
+  "alternatives": [
+    "Optmyzr",
+    "Adspert"
+  ],
+  "useCases": [
+    {
+      "slug": "ad-spend-optimisation",
+      "fitScore": 86,
+      "bestFor": "Daily bid and budget changes across Japanese and global networks by a small team.",
+      "limitations": "Reviews are mixed on automatic keyword and budget choices, so results still need watching.",
+      "implementationNote": "Use the two free months on one product line, keeping another under manual control as a comparison."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 72,
+      "bestFor": "Running Japanese advertising and its reporting without a specialist agency.",
+      "limitations": "It handles advertising only, not wider business administration in Japan.",
+      "implementationNote": "Connect Yahoo! Japan and Google first, then replace the monthly manual report before adding other networks."
+    }
+  ],
+  "evidence": "Vendor sources only: it reports over 13,000 uses in Japan and cites Dentsu Digital cutting a two-day task to two minutes; the main Japanese review site was offline when checked.",
+  "sources": [
+    "https://shirofune.com/",
+    "https://shirofune.com/price/"
+  ],
+  "checkedAt": "2026-12-19"
+}

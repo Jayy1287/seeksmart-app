@@ -1,0 +1,83 @@
+{
+  "slug": "basis",
+  "name": "Basis",
+  "vendor": "Basis",
+  "websiteUrl": "https://www.getbasis.ai/",
+  "slice": "tax-and-audit",
+  "categorySlug": "finance",
+  "shortDescription": "AI agents for accounting firms that prepare tax returns, month-end closes and audit workpapers ready for review.",
+  "longDescription": "Basis gives accounting firms agents that work through long jobs in the background and hand back finished work for review. In tax, they prepare US individual, partnership, corporate and trust returns, with each number linked to the document it came from. In client accounting they prepare month-end entries, and in audit they run procedures and build supported workpapers. The agents start as documents arrive and keep context about each client. Basis staff, some of them former CPAs, set it up to the firm's methods; the vendor quotes about three months to go live in tax. A CPA must review and sign every return.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It works for hours across a firm's ledgers and document stores, then returns a linked, reviewable return or workpaper. An assistant handles one conversation at a time and does not hold client state across a busy season.",
+    "assistantInstead": "For a single odd K-1 footnote or a tax question, ask an assistant and check the answer; you do not need this platform."
+  },
+  "bestFor": "US accounting firms with enough tax, close and audit work to justify a managed rollout.",
+  "notFor": "Sole preparers, businesses doing their own return, or firms outside the US tax system.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "The tax agents cover US federal return types; built for US accounting firms."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; quote after a demo. Checked 19 December 2026.",
+  "integrations": [
+    "Oracle NetSuite",
+    "QuickBooks Online",
+    "Xero",
+    "Sage Intacct",
+    "Microsoft Dynamics 365 Business Central",
+    "Google Drive",
+    "Microsoft SharePoint"
+  ],
+  "alternatives": [
+    "Black Ore",
+    "Accrual",
+    "Fieldguide"
+  ],
+  "useCases": [
+    {
+      "slug": "tax-compliance",
+      "fitScore": 84,
+      "bestFor": "Preparing business and individual returns in volume across a firm.",
+      "limitations": "Several months to go live, and complex returns still need a careful human review.",
+      "implementationNote": "Run last year's finished returns through it and compare line by line."
+    },
+    {
+      "slug": "bookkeeping",
+      "fitScore": 76,
+      "bestFor": "Month-end closes for a firm's outsourced accounting clients.",
+      "limitations": "Entries need approval, and it is sold to firms more than to small businesses.",
+      "implementationNote": "Start with five clients on the same ledger software."
+    },
+    {
+      "slug": "audit-automation",
+      "fitScore": 77,
+      "bestFor": "First-pass procedures and supported workpapers.",
+      "limitations": "Newer here than dedicated audit platforms.",
+      "implementationNote": "Check how its workpapers fit your existing audit file."
+    }
+  ],
+  "evidence": "Trade press reported its $100 million round in February 2026 and a claim of use at about 30% of the top 25 US firms; Boulay and Schneider Downs partners are quoted by the vendor.",
+  "sources": [
+    "https://www.getbasis.ai/",
+    "https://www.getbasis.ai/accounting-firms",
+    "https://www.getbasis.ai/integrations",
+    "https://www.cpapracticeadvisor.com/2026/02/24/basis-raises-100-million-to-deploy-ai-agents-for-accounting-firms/178759/"
+  ],
+  "checkedAt": "2026-12-19"
+}

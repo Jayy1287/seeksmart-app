@@ -1,0 +1,78 @@
+{
+  "slug": "nooks",
+  "name": "Nooks",
+  "vendor": "Nooks",
+  "websiteUrl": "https://www.nooks.ai",
+  "slice": "sales-prospecting",
+  "categorySlug": "sales",
+  "shortDescription": "Dials several prospects at once, skips voicemail and connects the rep only when a real person answers.",
+  "longDescription": "Nooks is a calling system for teams that make cold calls all day. It rings several numbers at the same time, recognises voicemail and dead lines, and passes the rep through when a person picks up. Notes and scripts appear during the call. Reps can dial together in a shared online room where managers listen in or whisper advice, and new starters can rehearse with an AI buyer. Research, buying signals and email sequences sit alongside the dialler. Mid-sized and large sales teams in software are the main users, usually connected to Salesforce or HubSpot.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems",
+      "specialised-model"
+    ],
+    "why": "It runs several live phone lines at once and detects a human voice in real time before bridging the rep. An assistant can prepare the script but cannot make the calls or filter out voicemail.",
+    "assistantInstead": "If you make fewer than thirty calls a week, dial by hand and use ChatGPT or Claude for the call plan."
+  },
+  "bestFor": "Teams of five or more who cold call daily, mostly in the United States, and want coaching built in.",
+  "notFor": "Small firms with occasional calls, or teams whose local law restricts automatic dialling and recording.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only. A June 2026 review reports about $100 to $417 per user a month with a five-seat minimum and no free plan. Checked 19 December 2026.",
+  "integrations": [
+    "HubSpot",
+    "Salesforce"
+  ],
+  "alternatives": [
+    "Orum",
+    "Close",
+    "Apollo.io"
+  ],
+  "useCases": [
+    {
+      "slug": "sales-outreach",
+      "fitScore": 88,
+      "bestFor": "High-volume cold calling by a dedicated team.",
+      "limitations": "Expensive per seat, US-centred, and people may hear a short delay on answering.",
+      "implementationNote": "Trial it with your own list, record the connection rate before and after, and confirm calling rules for each state or country."
+    },
+    {
+      "slug": "sales-call-coaching",
+      "fitScore": 78,
+      "bestFor": "Live listening, scorecards and rehearsal calls for new reps.",
+      "limitations": "Coaching is tied to calls made in Nooks, so field meetings are missed.",
+      "implementationNote": "Agree one scorecard with managers and review three calls per rep each week."
+    },
+    {
+      "slug": "sales-email-personalization",
+      "fitScore": 62,
+      "bestFor": "Drafting emails from account research after a call.",
+      "limitations": "A secondary feature beside the dialler, and costly if email is all you need.",
+      "implementationNote": "Let it draft the follow-up from the call notes and have the rep edit before sending."
+    }
+  ],
+  "evidence": "MakerStack rated it 7.9 out of 10 in June 2026, ahead of Orum, and HubSpot’s inside sales vice president credits it with a 24% rise in pipeline.",
+  "sources": [
+    "https://www.nooks.ai/",
+    "https://www.nooks.ai/pricing",
+    "https://makerstack.co/reviews/nooks-review/"
+  ],
+  "checkedAt": "2026-12-19"
+}

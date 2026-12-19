@@ -1,0 +1,66 @@
+{
+  "slug": "doofinder",
+  "name": "Doofinder",
+  "vendor": "Doofinder",
+  "websiteUrl": "https://www.doofinder.com",
+  "slice": "ecommerce-growth",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Ready-made search box, suggestions and shopping assistant that a small online shop can add without a developer.",
+  "longDescription": "Doofinder adds better search to shops on platforms such as Shopify, WooCommerce, Magento and BigCommerce. The owner connects the product feed and places a search layer over the existing site. It handles typing errors, synonyms and questions in ordinary language, and higher plans add personal ranking and finding similar items from a picture. Separate products cover recommendations, category ordering and a chat assistant. Owners and marketing staff watch which searches bring sales and which find nothing, then add banners or fix product names. It is Spanish-built and widely used by small and medium European shops.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It answers typed, spoken-style and picture searches from the shop's current stock, on the shop's own pages. An assistant cannot sit inside your shop and learn what visitors look for.",
+    "assistantInstead": "For a catalogue under about 100 items, use your platform's built-in search and ask an assistant to improve names and tags."
+  },
+  "bestFor": "Small and medium shops whose visitors misspell, use other words or search in several languages.",
+  "notFor": "Large retailers needing deep control over ranking, or shops with only a few dozen products.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 49,
+  "pricingNote": "Basic $49 a month for up to 10,000 requests, Pro $149 for 150,000 and Advanced $349 for 400,000, with 10 per cent off yearly billing. Free trial. Checked 19 December 2026.",
+  "integrations": [
+    "Shopify",
+    "WooCommerce",
+    "Magento",
+    "BigCommerce"
+  ],
+  "alternatives": [
+    "Algolia",
+    "Luigi's Box",
+    "Searchanise"
+  ],
+  "useCases": [
+    {
+      "slug": "store-search-and-personalisation",
+      "fitScore": 85,
+      "bestFor": "Quick search improvement for small and medium shops.",
+      "limitations": "One-to-one personal results and picture search need the $349 plan, and requests are capped.",
+      "implementationNote": "Use the trial to compare sales from searchers before and after, and fix the twenty most common searches that find nothing."
+    }
+  ],
+  "evidence": "Vendor sources only: it claims over 10,000 stores and names customers such as the toy retailer Eurekakids, whose assistant handles 40 per cent of pre-purchase questions.",
+  "sources": [
+    "https://www.doofinder.com/en/",
+    "https://www.doofinder.com/en/price",
+    "https://apps.shopify.com/doofinder"
+  ],
+  "checkedAt": "2026-12-19"
+}

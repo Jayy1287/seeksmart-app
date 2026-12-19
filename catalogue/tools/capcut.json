@@ -1,0 +1,81 @@
+{
+  "slug": "capcut",
+  "name": "CapCut",
+  "vendor": "ByteDance",
+  "websiteUrl": "https://www.capcut.com",
+  "slice": "video-editing",
+  "categorySlug": "video",
+  "shortDescription": "Edits short videos on a phone or computer, with automatic captions, cut-outs, music and ready-made styles.",
+  "longDescription": "CapCut is the editor many people use for TikTok, Reels and Shorts. Footage goes on a simple timeline on a phone, tablet, computer or in the browser. Automatic tools write captions, translate them, remove backgrounds, pick highlights and fit cuts to music. Templates copy the pace of popular videos, and newer features generate clips or pictures from a description. EditPilot, its assistant, arranges clips on the timeline from a spoken or typed idea. The result exports as a normal video file. Shop owners, students, creators and market traders use it because they can film, edit and post from the same phone.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "specialised-model"
+    ],
+    "why": "It is a full editor that works on the footage in your phone and exports finished video with timed captions and music. An assistant can plan the shots but leaves you to make the film elsewhere.",
+    "assistantInstead": "For a script, shot list or ideas for the first three seconds, ask ChatGPT or Claude, then film and edit here."
+  },
+  "bestFor": "People making short upright videos by hand on a phone, with little money and no editing training.",
+  "notFor": "Anyone in India, where it is blocked, and organisations that bar ByteDance software on their devices.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "media-and-creators",
+    "ecommerce",
+    "local-services"
+  ],
+  "regions": {
+    "availability": [
+      "north-america",
+      "latin-america",
+      "uk-ireland",
+      "europe",
+      "middle-east-north-africa",
+      "sub-saharan-africa",
+      "southeast-asia",
+      "east-asia",
+      "australia-nz"
+    ],
+    "note": "Blocked in India since the 2020 and later bans on Chinese apps. It was briefly banned in the United States in January 2025 but is in the US App Store now."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 9.99,
+  "pricingNote": "Free with limits. The US App Store lists Standard at $9.99 and Pro at $19.99 a month; prices vary by country and device. Checked 19 December 2026.",
+  "integrations": [
+    "TikTok",
+    "YouTube",
+    "Instagram",
+    "Facebook"
+  ],
+  "alternatives": [
+    "Kapwing",
+    "Clipchamp",
+    "DaVinci Resolve"
+  ],
+  "useCases": [
+    {
+      "slug": "video-editing",
+      "fitScore": 87,
+      "bestFor": "Quick hands-on editing of short social videos on a phone.",
+      "limitations": "Useful features move between free and paid plans, and long or complex projects outgrow it.",
+      "implementationNote": "Choose one caption style and one length, make five videos with them, then decide whether the paid tools are worth it."
+    },
+    {
+      "slug": "social-media-content",
+      "fitScore": 75,
+      "bestFor": "Making the videos that go on your posting calendar.",
+      "limitations": "It creates the video but does not plan, approve or report on a set of business accounts.",
+      "implementationNote": "Save finished files without a watermark and schedule them through Buffer or Metricool."
+    }
+  ],
+  "evidence": "The US App Store shows 4.6 from 1.1 million ratings and first place in Photo & Video when checked; Wikipedia records both the Indian ban and the January 2025 US ban.",
+  "sources": [
+    "https://www.capcut.com/",
+    "https://apps.apple.com/us/app/capcut-video-photo-editor/id1500855883",
+    "https://en.wikipedia.org/wiki/CapCut"
+  ],
+  "checkedAt": "2026-12-19"
+}

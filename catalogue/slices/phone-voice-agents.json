@@ -1,0 +1,137 @@
+{
+  "slice": "phone-voice-agents",
+  "checkedAt": "2026-12-19",
+  "summary": "AI is now good at the plain calls: opening hours, bookings, order status, taking a message at night, and sending the rest to the right person. It is also good at checking every recorded call instead of a handful. It is weak with distressed callers, poor lines, strong regional speech and people with speech difficulties, so every line needs a quick route to a human and honest wording that the caller is speaking to a machine.",
+  "useCases": [
+    {
+      "slug": "phone-answering",
+      "outcome": "Every call is picked up, simple requests are finished on the spot, and the rest reach the right person with a note.",
+      "painPoints": [
+        "Callers who reach voicemail ring a competitor",
+        "Staff stop serving people in front of them to answer the same questions",
+        "Nobody knows how many calls were missed or what they were about"
+      ],
+      "requiredInputs": [
+        "Opening hours, services, prices and the ten commonest questions",
+        "Access to the diary or booking system",
+        "Rules for which calls must always go to a person"
+      ],
+      "successMetrics": [
+        "Share of calls answered",
+        "Bookings or enquiries captured outside opening hours",
+        "Share of callers who ask for a person or ring back"
+      ],
+      "implementationSteps": [
+        "Count a week of missed calls and note why people rang",
+        "Forward only unanswered or evening calls to the AI first",
+        "Test with staff, older callers and different accents",
+        "Read transcripts weekly and correct wrong answers"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I am up a ladder all day and keep missing calls from new customers",
+        "The phone rings non-stop at lunch and we cannot serve people",
+        "People ring at night to book and just get the answerphone",
+        "My receptionist is off sick and nobody is picking up the phone",
+        "I pay an answering service a fortune just to take messages",
+        "Callers keep asking the same thing, like where to park and when we shut",
+        "Half the calls we get are people trying to sell us something",
+        "Customers wait on hold for ages and then give up"
+      ]
+    },
+    {
+      "slug": "call-centre-quality",
+      "outcome": "All conversations are checked against the same standard, and each agent gets fair, specific coaching.",
+      "painPoints": [
+        "Supervisors can listen to only a few calls per person each month",
+        "Agents feel scores depend on who happened to be listening",
+        "Missed legal wording is found after a complaint, not during the call"
+      ],
+      "requiredInputs": [
+        "Call recordings or a link to the phone system",
+        "A clear scorecard with examples of good and bad calls",
+        "Staff consultation and lawful recording notices"
+      ],
+      "successMetrics": [
+        "Agreement between software and human scores",
+        "Share of calls with all required statements",
+        "Repeat calls and complaints per hundred contacts"
+      ],
+      "implementationSteps": [
+        "Reduce the scorecard to questions two people would answer the same way",
+        "Score 100 to 200 calls by hand and by software, then compare",
+        "Use results for coaching first, not pay or discipline",
+        "Give agents a way to challenge a score"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-8 weeks",
+      "asks": [
+        "I only get to listen to three calls a month for each of my team",
+        "New starters freeze when a customer asks something difficult",
+        "We got in trouble because someone forgot to read out the terms",
+        "My staff say the marks they get for calls are unfair",
+        "Why do the same customers keep ringing back about the same thing",
+        "Customers say they cannot understand our staff on the phone",
+        "I want to know what my best salesperson says that the others do not"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "catch-calls-after-hours",
+      "name": "Catch calls you miss after hours",
+      "description": "Send evening, weekend and overflow calls to an AI that answers questions, books or takes a proper message, while staff keep the daytime line.",
+      "painPoint": "People who ring when you are closed or busy seldom leave a message and often try the next business.",
+      "expectedBenefit": "More bookings and enquiries kept, with a written note of each call waiting in the morning.",
+      "startingPoint": "Turn on forwarding for unanswered calls only, with five common questions and one booking type.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1 week",
+      "successMetrics": [
+        "Out-of-hours calls answered",
+        "New bookings from those calls",
+        "Wrong answers found in transcripts"
+      ],
+      "businessFunction": "customer-support",
+      "industries": [
+        "local-services",
+        "retail-and-hospitality",
+        "legal-services",
+        "dental-and-veterinary"
+      ],
+      "useCases": [
+        "phone-answering",
+        "appointment-businesses"
+      ]
+    },
+    {
+      "slug": "check-every-customer-call",
+      "name": "Check every customer call, not a sample",
+      "description": "Score all recorded calls against a short, agreed checklist, send risky ones to a reviewer and turn the patterns into coaching.",
+      "painPoint": "A few calls per agent each month cannot show who needs help or whether required wording is being missed.",
+      "expectedBenefit": "Earlier warning of compliance gaps and coaching based on many calls instead of one bad day.",
+      "startingPoint": "Choose five yes-or-no questions and compare software with human scores on 200 past calls.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-8 weeks",
+      "successMetrics": [
+        "Human and software agreement",
+        "Required statements completed",
+        "Repeat contact rate"
+      ],
+      "businessFunction": "customer-support",
+      "industries": [
+        "insurance-operations",
+        "banking-and-payments",
+        "energy-and-utilities"
+      ],
+      "useCases": [
+        "call-centre-quality"
+      ]
+    }
+  ],
+  "gaps": "Independent measurements are scarce: most success figures come from vendors. Moneypenny (UK, AI from £49 a month with people on standby) is a credible option left out for space and because its price needs a quote. No phone agent for GP surgeries was listed: press reports describe NHS warnings and a practice withdrawing one after a stroke patient was not understood. Latin America, Korea and Spain were not searched in depth because the search allowance ran out, and Cognigy, Replicant, Level AI and Krisp were seen only in comparisons, not reviewed."
+}

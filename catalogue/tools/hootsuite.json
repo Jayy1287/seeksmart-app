@@ -1,0 +1,76 @@
+{
+  "slug": "hootsuite",
+  "name": "Hootsuite",
+  "vendor": "Hootsuite",
+  "websiteUrl": "https://www.hootsuite.com",
+  "slice": "social-and-influence",
+  "categorySlug": "marketing",
+  "shortDescription": "Combines a posting calendar, shared inbox and, from its second tier, web-wide brand monitoring under one login.",
+  "longDescription": "Hootsuite covers posting, replies, reporting and listening for organisations with several social accounts. Staff plan and publish from a calendar, share an inbox for messages, and see results in ready-made or custom reports. Listening comes from Lumen, the new name for Talkwalker, which Hootsuite owns. From the Standard plan users can search the past week of public conversation, judge its tone and spot images; the Enterprise plan adds 13 months of history, alerts and wider sources. Further modules handle employee posting and record-keeping for regulated firms. Hotels, health providers, insurers and public bodies are typical users.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It publishes and replies through approved network connections and searches a large store of public posts that an assistant cannot query. Permissions and approvals keep a record of who posted what.",
+    "assistantInstead": "A single person posting to two accounts can draft in ChatGPT or Claude and use the free schedulers built into the networks."
+  },
+  "bestFor": "Organisations that want scheduling, replies and some listening from one supplier, with controls over who can publish.",
+  "notFor": "Small shops with one or two accounts; the entry plan costs far more than Buffer or Metricool and has no listening.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "travel-and-tourism",
+    "healthcare-operations",
+    "public-sector",
+    "finance-and-accounting"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 99,
+  "pricingNote": "Essentials is $99 a month for one user, or $69 billed yearly. Standard, the first plan with listening, is $149 per user, or $99 yearly. Enterprise is by quotation. Local prices differ. Checked 19 December 2026.",
+  "integrations": [
+    "Canva",
+    "Adobe Express",
+    "Claude, ChatGPT, Copilot and Gemini via MCP"
+  ],
+  "alternatives": [
+    "Sprout Social",
+    "Metricool",
+    "Brandwatch"
+  ],
+  "useCases": [
+    {
+      "slug": "social-media-content",
+      "fitScore": 82,
+      "bestFor": "Planning and approving posts across many accounts and departments.",
+      "limitations": "Costs are charged per user and approvals only arrive on the Advanced plan at $499 a month.",
+      "implementationNote": "Map accounts, owners and approvers before setup, then move one department across before the rest."
+    },
+    {
+      "slug": "social-listening",
+      "fitScore": 80,
+      "bestFor": "Checking what is being said this week without buying a separate research service.",
+      "limitations": "Alerts, scheduled reports and more than 30 days of history are kept for Enterprise customers.",
+      "implementationNote": "Run the quick search on your name and two rivals during the trial to see whether the lower tier finds enough."
+    }
+  ],
+  "evidence": "Placed as a Visionary in Gartner's 2026 review of social media management and listening, which also cautioned that Hootsuite and Lumen are not yet fully joined up.",
+  "sources": [
+    "https://www.hootsuite.com/",
+    "https://www.hootsuite.com/plans",
+    "https://www.talkwalker.com/",
+    "https://www.cxtoday.com/community-social-engagement/gartner-magic-quadrant-for-social-media-management-and-listening-2026-the-rundown/"
+  ],
+  "checkedAt": "2026-12-19"
+}

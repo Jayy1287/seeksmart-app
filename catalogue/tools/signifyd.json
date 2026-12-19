@@ -1,0 +1,71 @@
+{
+  "slug": "signifyd",
+  "name": "Signifyd",
+  "vendor": "Signifyd",
+  "websiteUrl": "https://www.signifyd.com",
+  "slice": "ecommerce-operations",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Approves or declines online orders in real time and repays the shop if an approved order proves fraudulent.",
+  "longDescription": "Signifyd checks each order as it is placed, using device, behaviour and purchase data from its network of shops, and says yes or no. If it approves an order that later turns out to be fraud, it covers the chargeback under the contract. That lets a shop ship large or unusual orders without holding them for manual review. Other parts watch for stolen accounts, contest disputes and score return and refund requests, so trusted customers are refunded at once and repeat abusers are stopped. Mid-sized and large retailers use it, including sellers of costly goods such as electronics.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It recognises buyers from activity across its network of shops, decides during checkout and takes on the cost of fraud it approves. An assistant can do none of those.",
+    "assistantInstead": "For a handful of odd orders a month, use your payment provider's checks and ask an assistant what warning signs to look for."
+  },
+  "bestFor": "Retailers with high-value orders or many manual reviews who want the fraud loss taken off their hands.",
+  "notFor": "Low-volume shops with cheap goods, where a fee on every approved order would cost more than the fraud.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Named customers are mainly in the US and UK; check approval rates for your own markets."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "A percentage of each approved order, set by quote; declined orders carry no charge. The Shopify app has a 14-day trial. Checked 19 December 2026.",
+  "integrations": [
+    "Shopify",
+    "BigCommerce",
+    "Adobe Commerce",
+    "Salesforce Commerce Cloud",
+    "NetSuite",
+    "VTEX",
+    "Miva"
+  ],
+  "alternatives": [
+    "Riskified",
+    "Forter",
+    "Wyllo",
+    "Ravelin"
+  ],
+  "useCases": [
+    {
+      "slug": "returns-and-order-fraud",
+      "fitScore": 88,
+      "bestFor": "Passing the cost of stolen-card fraud to a third party.",
+      "limitations": "Fees are by quote and some good orders will still be declined; return checks are a separate module.",
+      "implementationNote": "Ask for a trial on past orders, then compare its decisions with your known fraud and wrongly refused customers."
+    }
+  ],
+  "evidence": "The Shopify App Store shows 4.4 from 92 reviews: 79 per cent five-star but 16 per cent one-star, with a 2026 reviewer disputing a billing rise.",
+  "sources": [
+    "https://www.signifyd.com/",
+    "https://www.signifyd.com/pricing/",
+    "https://www.signifyd.com/customers/",
+    "https://apps.shopify.com/signifyd"
+  ],
+  "checkedAt": "2026-12-19"
+}

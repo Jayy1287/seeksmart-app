@@ -1,0 +1,74 @@
+{
+  "slug": "attio",
+  "name": "Attio",
+  "vendor": "Attio",
+  "websiteUrl": "https://attio.com",
+  "slice": "sales-execution",
+  "categorySlug": "sales",
+  "shortDescription": "CRM that builds itself from your email and calendar, records sales calls and fills in customer records.",
+  "longDescription": "Attio is a customer database for sales teams. Connect a mailbox and calendar and it creates the people, companies and meeting history itself, then adds public company details. On the Pro plan it records and analyses calls. Staff can type a question such as what was agreed last time, or ask it to create a deal, and workflows or agents can research and update records in the background. The data model is open, so a team can track partnerships, investments or projects as well as ordinary deals. Start-ups, software firms and investors are its main users.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It stays connected to the team's mail, calendar and calls and keeps one shared, permissioned record up to date as work happens. An assistant holds no lasting customer database and forgets to log the next call.",
+    "assistantInstead": "With fewer than about 30 live contacts, keep a spreadsheet and paste your call notes into ChatGPT or Claude to tidy them."
+  },
+  "bestFor": "Young companies choosing their first proper CRM, or leaving a heavy one, who want records kept without data entry.",
+  "notFor": "Large firms needing phone support, a deep list of integrations or long-established sales reports.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "saas-teams",
+    "technology-and-cybersecurity",
+    "private-equity-and-investing",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 50,
+  "pricingNote": "Free for up to 3 seats. Plus is $50 a month for the workspace with one seat, then $44 a seat; Pro, which adds call recording, is $125 plus $99 a seat. Annual billing is about 20% less and AI use draws on credits. Checked 19 December 2026.",
+  "integrations": [
+    "Slack",
+    "ChatGPT",
+    "Claude"
+  ],
+  "alternatives": [
+    "HubSpot",
+    "Salesforce",
+    "folk"
+  ],
+  "useCases": [
+    {
+      "slug": "crm-update-automation",
+      "fitScore": 88,
+      "bestFor": "Building contact and meeting records from mail and calendar with no typing.",
+      "limitations": "Call recording needs the Pro plan, and busy workflows can use up the monthly credits.",
+      "implementationNote": "Connect one mailbox first, check what it created for a week, then invite the rest of the team."
+    },
+    {
+      "slug": "sales-and-service-agents",
+      "fitScore": 74,
+      "bestFor": "Asking for a briefing or having an agent research and route new leads.",
+      "limitations": "It serves selling more than service, and there is no telephone support for larger firms.",
+      "implementationNote": "Build one workflow, such as new lead research, and watch its credit use for two weeks."
+    }
+  ],
+  "evidence": "TechRadar's hands-on review praised its flexible records and clear pricing but warned of a learning curve and few deep integrations.",
+  "sources": [
+    "https://attio.com/pricing",
+    "https://attio.com/customers",
+    "https://www.techradar.com/pro/software-services/attio-crm-review"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,171 @@
+{
+  "slice": "ecommerce-growth",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most where the same small job repeats across hundreds of products: matching photos, missing details, channel formats and the order in which items appear. It does little for a shop with a dozen products, where a phone, an assistant and good writing are enough. Generated pictures and descriptions must match the real item, or the savings return as refunds and complaints.",
+  "useCases": [
+    {
+      "slug": "product-photography",
+      "outcome": "Every product has clear, matching pictures that show the real item, ready soon after stock arrives.",
+      "painPoints": [
+        "Photos taken on different days look like different shops",
+        "Hiring a studio and models costs more than the stock can bear",
+        "New items wait for weeks because pictures are not ready"
+      ],
+      "requiredInputs": [
+        "Sharp, well-lit photos of each real product",
+        "Size and background rules for each shop or marketplace",
+        "Someone who can compare the result with the item"
+      ],
+      "successMetrics": [
+        "Days from stock arriving to listing live",
+        "Cost per finished product picture",
+        "Returns marked as not as described"
+      ],
+      "implementationSteps": [
+        "Photograph ten varied products in daylight against a plain wall",
+        "Create one look and apply it to all ten",
+        "Check colour, shape, logos and size against each item",
+        "Process the rest, then watch sales and returns"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "My product photos look amateur next to the big shops",
+        "I take pictures on my kitchen table and the background is a mess",
+        "I sell dresses but cannot afford a model",
+        "It takes me all weekend to edit photos for new stock",
+        "How do I show my sofa in a nice living room without renting one",
+        "Amazon keeps rejecting my pictures because the background is not white",
+        "Every supplier sends photos in a different style and my shop looks untidy"
+      ]
+    },
+    {
+      "slug": "store-search-and-personalisation",
+      "outcome": "Shoppers find suitable items quickly, even when they misspell or use different words, and see suggestions that make sense.",
+      "painPoints": [
+        "People search for something in stock and are told nothing was found",
+        "Best sellers and sold-out items crowd out what the visitor wants",
+        "Suggestions show things the customer has already bought"
+      ],
+      "requiredInputs": [
+        "An up-to-date product list with stock and prices",
+        "Records of searches, clicks and purchases, with proper consent",
+        "A list of products or brands that must be shown or hidden"
+      ],
+      "successMetrics": [
+        "Searches that return nothing",
+        "Share of people who search and then buy",
+        "Sales per visitor in a split test"
+      ],
+      "implementationSteps": [
+        "List the fifty most common searches and try each one yourself",
+        "Fix names, tags and synonyms for the failures",
+        "Add the new search for part of your visitors",
+        "Keep it only if sales per visitor improve"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "Customers say they cannot find things on my website even though we sell them",
+        "If you spell it wrong my shop shows nothing",
+        "People visit my site, look around and leave without buying",
+        "I want it to suggest matching items like a good shop assistant would",
+        "We have thousands of products and the good ones are buried on page nine",
+        "Our customers call the same thing five different names",
+        "Everyone sees the same home page whether they buy baby clothes or boots"
+      ]
+    },
+    {
+      "slug": "product-catalogue-content",
+      "outcome": "Each product has complete, correct details in the form every sales channel needs, without retyping.",
+      "painPoints": [
+        "Suppliers send messy spreadsheets with half the details missing",
+        "The same item must be rewritten for every marketplace",
+        "Prices or stock on one channel are out of date"
+      ],
+      "requiredInputs": [
+        "Product lists from suppliers or the current shop",
+        "Photos, labels or data sheets that prove each detail",
+        "The rules of each marketplace and someone to approve changes"
+      ],
+      "successMetrics": [
+        "Products with all required details filled in",
+        "Listings rejected or with errors",
+        "Hours from supplier file to live listing"
+      ],
+      "implementationSteps": [
+        "Choose one product family and list the details buyers need",
+        "Fill gaps from supplier documents and mark anything uncertain",
+        "Have someone who knows the products approve a sample",
+        "Publish to one channel, clear the errors, then add others"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-8 weeks",
+      "asks": [
+        "I have two thousand products and most have no proper description",
+        "I type the same thing into eBay, Amazon and my own website",
+        "My supplier sent a spreadsheet that makes no sense",
+        "Google keeps rejecting my products and I do not know why",
+        "Customers keep asking what size or material it is because the page does not say",
+        "I sold something on one site that was already gone on another",
+        "We want to sell in Germany but everything is written in English",
+        "Nobody finds my stuff on Amazon"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "get-new-stock-online-sooner",
+      "name": "Get new stock online within days",
+      "description": "Join up the two slow steps between a delivery arriving and a product going on sale: the pictures and the written details. One template handles photos in batches, and a second step fills in the details for a person to approve.",
+      "painPoint": "Stock sits in boxes for weeks because photos and descriptions are done one at a time.",
+      "expectedBenefit": "Products start selling earlier in the season and the shop looks consistent.",
+      "startingPoint": "Time the last twenty products from delivery to live listing, then try batch photo editing on the next delivery.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-3 weeks",
+      "successMetrics": [
+        "Days from delivery to live listing",
+        "Staff minutes per product",
+        "Returns marked as not as described"
+      ],
+      "businessFunction": "marketing",
+      "industries": [
+        "ecommerce",
+        "retail-and-hospitality"
+      ],
+      "useCases": [
+        "product-photography",
+        "product-catalogue-content"
+      ]
+    },
+    {
+      "slug": "rescue-searches-that-find-nothing",
+      "name": "Rescue searches that find nothing",
+      "description": "Visitors who use the search box already know what they want. Reading failed searches each week and fixing names, synonyms and missing details turns some of them into buyers.",
+      "painPoint": "Shoppers type a common word, see an empty page and leave, although the item is in stock.",
+      "expectedBenefit": "More sales from visitors the shop already has, with no extra advertising.",
+      "startingPoint": "Export last month's searches with no results and correct the twenty most common by hand before buying any tool.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-4 weeks",
+      "successMetrics": [
+        "Share of searches with no result",
+        "Purchases after a search"
+      ],
+      "businessFunction": "marketing",
+      "industries": [
+        "ecommerce",
+        "retail-and-hospitality"
+      ],
+      "useCases": [
+        "store-search-and-personalisation",
+        "product-catalogue-content"
+      ]
+    }
+  ],
+  "gaps": "The web search allowance ran out partway, so catalogue tools were checked from vendor, app store and review pages only, and scouting in Asia, Latin America, the Middle East and Africa was not done. Bloomreach, Coveo, Inriver, Plytix, FASHN, size-advice tools and Asian fashion image services still need review. We found no independent test of image accuracy for generated clothing or furniture pictures, and few gains not published by the vendor."
+}

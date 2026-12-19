@@ -1,0 +1,70 @@
+{
+  "slug": "octane-ai",
+  "name": "Octane AI",
+  "vendor": "Octane AI",
+  "websiteUrl": "https://www.octaneai.com",
+  "slice": "ecommerce-growth",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Builds product-finder quizzes for Shopify shops that recommend items and collect what each shopper wants.",
+  "longDescription": "Octane AI adds a short quiz to a Shopify shop, such as a skincare routine finder. The owner describes the quiz or uploads a document, and the tool builds the questions, design and results page. It checks the answer combinations for dead ends. Shoppers receive product suggestions from the live catalogue and can leave an email address, and their answers pass to Klaviyo for later messages. Reports show which answers lead to sales. Beauty, supplement, food and pet brands use it when customers often ask which product suits them.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It runs inside the shop, reads the live product catalogue and passes each shopper’s answers to the email system. An assistant can write quiz questions but cannot serve them, recommend stock or record results.",
+    "assistantInstead": "If you sell a handful of products, ask ChatGPT or Claude to write a simple buying guide page instead."
+  },
+  "bestFor": "Shopify brands with many similar products where shoppers need help choosing.",
+  "notFor": "Shops on other platforms, business-to-business sellers, or stores with very few products.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 50,
+  "pricingNote": "Basic is $50 a month with 400 credits and two quizzes; Plus is $200 with 2,200 credits. One quiz start uses one credit, so busy shops pay more. 14-day trial. Checked 19 December 2026.",
+  "integrations": [
+    "Shopify",
+    "Klaviyo"
+  ],
+  "alternatives": [
+    "RevenueHunt",
+    "Rebuy",
+    "Klaviyo"
+  ],
+  "useCases": [
+    {
+      "slug": "store-search-and-personalisation",
+      "fitScore": 80,
+      "bestFor": "Guiding undecided shoppers to the right product.",
+      "limitations": "Cost rises with every quiz start, and it helps only where choice is confusing.",
+      "implementationNote": "Write the questions your shop staff really ask, keep to six or fewer, and compare sales against visitors who skip it."
+    },
+    {
+      "slug": "email-marketing",
+      "fitScore": 66,
+      "bestFor": "Collecting email addresses with stated preferences attached.",
+      "limitations": "You still need Klaviyo or similar to send anything.",
+      "implementationNote": "Map each answer to a customer field first, then write one welcome email per main answer."
+    }
+  ],
+  "evidence": "Vendor sources only: published case studies report Neuro reaching 83% quiz completion and 14% quiz-to-purchase, and over 5,000 Shopify brands are claimed.",
+  "sources": [
+    "https://www.octaneai.com/",
+    "https://www.octaneai.com/pricing",
+    "https://www.octaneai.com/case-studies"
+  ],
+  "checkedAt": "2026-12-19"
+}

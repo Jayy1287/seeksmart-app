@@ -1,0 +1,69 @@
+{
+  "slug": "sistrix",
+  "name": "SISTRIX",
+  "vendor": "SISTRIX",
+  "websiteUrl": "https://www.sistrix.com",
+  "slice": "search-visibility",
+  "categorySlug": "marketing",
+  "shortDescription": "Scores any website's Google visibility with European history since 2008, and tracks mentions in AI answers.",
+  "longDescription": "SISTRIX, from Bonn, works out a weekly visibility score for websites in Google and keeps the history, with known Google updates marked on the chart. That lets a team see whether a fall in traffic is their own fault or hit the whole sector. The same package covers keyword research, rival analysis and site checks. Its AI section tracks chosen questions in up to seven assistants, shows which sources they cite, and suggests questions people ask. One allowance is shared between keywords and AI questions. Agencies and in-house teams in German-speaking countries use it most.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It holds a weekly record of site visibility in European markets since 2008, so past rises and falls can be traced. An assistant cannot reconstruct how a domain ranked three years ago.",
+    "assistantInstead": "To understand one sudden drop in your own traffic, export your free Google Search Console data and ask Claude to look for the date and pages."
+  },
+  "bestFor": "Agencies and in-house teams working in German, Austrian, Swiss and other European markets.",
+  "notFor": "Firms selling mainly outside Europe, or a beginner with one small site and a tight budget.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 159,
+  "pricingNote": "Start package €149 a month plus VAT, about $159 at the 19 December exchange rate; Plus €299; Professional €499. An independent directory lists Google-only from €119 and AI-only from €59. 14-day trial, cancel monthly. Checked 19 December 2026.",
+  "integrations": [
+    "MCP server",
+    "API"
+  ],
+  "alternatives": [
+    "Semrush",
+    "Ahrefs",
+    "SE Ranking"
+  ],
+  "useCases": [
+    {
+      "slug": "seo-content",
+      "fitScore": 80,
+      "bestFor": "Finding topics and judging rivals in European markets with long history.",
+      "limitations": "Extra users push the price up, and independent reviewers score its pricing lowest.",
+      "implementationNote": "Compare your score with three direct rivals over two years before choosing which pages to rebuild."
+    },
+    {
+      "slug": "ai-search-visibility",
+      "fitScore": 82,
+      "bestFor": "Tracking roughly 100 questions a day across three assistants beside Google data.",
+      "limitations": "Checks by Copilot and Grok use up the allowance two to three times faster.",
+      "implementationNote": "Split the allowance deliberately: most firms need far fewer keywords than they think."
+    }
+  ],
+  "evidence": "EXPERTE.com's April 2026 review scores it 9.0 out of 10 and calls it the standard in German-speaking countries, with pricing its weakest mark; the site may earn commission.",
+  "sources": [
+    "https://www.sistrix.com/pricing/",
+    "https://www.sistrix.com/ai/",
+    "https://www.experte.com/seo/sistrix",
+    "https://europeanpurpose.com/tool/sistrix"
+  ],
+  "checkedAt": "2026-12-19"
+}

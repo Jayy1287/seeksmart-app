@@ -1,0 +1,63 @@
+{
+  "slug": "attest",
+  "name": "Attest",
+  "vendor": "Attest",
+  "websiteUrl": "https://www.askattest.com",
+  "slice": "customer-insight",
+  "categorySlug": "research",
+  "shortDescription": "Runs consumer surveys in 59 countries, with checked answers and a named research adviser included in the plan.",
+  "longDescription": "Attest is a survey service for brand, marketing and product teams without a large research department. You write or adapt a questionnaire, choose the kind of consumer you want and send it through hundreds of partner panels. Automated checks and people remove poor responses before results appear. Teams use it to track how well known a brand is, compare pack or product ideas, size an audience and find evidence for a retailer pitch. Every plan includes a research adviser who helps with questions and reading results. Customers shown include Nando's, Wild, Premier Foods and Suntory. Any number of colleagues can use the account.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "real-world-input"
+    ],
+    "why": "It reaches more than 150 million consumers through vetted panels and filters out careless answers before you see them. An assistant can guess what people think, but it cannot ask them this week.",
+    "assistantInstead": "For background on a market, ask an assistant to summarise published surveys before paying to run your own."
+  },
+  "bestFor": "Consumer brands running several surveys a year in one or more countries and wanting human help with design.",
+  "notFor": "One small survey, very tight budgets, or teams needing advanced price modelling without extra specialist help.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "agriculture-and-food",
+    "media-and-creators",
+    "banking-and-payments"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Surveys reach consumers in 59 countries; case studies are mostly from the UK, Europe and the US."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Yearly plans hold 50,000 to more than 400,000 credits; one answer to one question uses a credit. Prices are not shown and unused credits expire. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Appinio",
+    "Zappi",
+    "Conjointly",
+    "Toluna"
+  ],
+  "useCases": [
+    {
+      "slug": "consumer-market-research",
+      "fitScore": 88,
+      "bestFor": "Regular brand, concept and audience surveys with adviser support.",
+      "limitations": "Credits are bought yearly and do not roll over, so occasional users may waste money.",
+      "implementationNote": "List every survey planned for the year and count questions times people before choosing a plan."
+    }
+  ],
+  "evidence": "Vendor sources only: named case studies include Nando's, Premier Foods and Reddit; it is ISO 27001 certified and has signed the Global Data Quality Excellence Pledge.",
+  "sources": [
+    "https://www.askattest.com/pricing",
+    "https://www.askattest.com/data-quality",
+    "https://www.askattest.com/customers"
+  ],
+  "checkedAt": "2026-12-19"
+}

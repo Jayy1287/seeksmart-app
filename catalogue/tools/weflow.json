@@ -1,0 +1,75 @@
+{
+  "slug": "weflow",
+  "name": "Weflow",
+  "vendor": "Weflow",
+  "websiteUrl": "https://www.weflow.ai",
+  "slice": "sales-execution",
+  "categorySlug": "sales",
+  "shortDescription": "Logs emails, meetings and calls in Salesforce and fills in deal fields, sold in separately priced parts.",
+  "longDescription": "Weflow keeps Salesforce up to date without salespeople typing. It copies emails, meetings and new contacts from Outlook or Google to the right Salesforce record and stores them there permanently. A note taker records calls on Zoom, Teams or Meet, or in person, then fills deal fields and drafts the follow-up. Other parts warn about stalled deals, score calls against a playbook and produce a forecast. Buyers can take only the part they need, such as email capture, and add more later. Sales operations managers at mid-sized companies are the usual owners.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It writes activity into Salesforce's own records all day, matching each email and meeting to the correct deal for every salesperson. An assistant cannot watch a team's mailboxes or keep the CRM history complete.",
+    "assistantInstead": "To tidy one neglected account, paste the email thread into ChatGPT or Claude and ask for a dated history to copy in."
+  },
+  "bestFor": "Salesforce teams of about 10 to 200 sellers with patchy records, who want open prices and no large suite.",
+  "notFor": "Any company that does not use Salesforce; the product is built around it.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "saas-teams",
+    "technology-and-cybersecurity",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 20,
+  "pricingNote": "Priced per user and per part. Email and meeting capture lists at about $20 a user a month, the call recorder at $39 ($30 on annual billing) and the combined Foundation bundle at $49. Annual terms cost less. Checked 19 December 2026.",
+  "integrations": [
+    "Salesforce",
+    "Outlook",
+    "Google Workspace",
+    "Zoom",
+    "Microsoft Teams",
+    "Google Meet"
+  ],
+  "alternatives": [
+    "Gong",
+    "Modjo",
+    "Agentforce"
+  ],
+  "useCases": [
+    {
+      "slug": "crm-update-automation",
+      "fitScore": 91,
+      "bestFor": "Complete, lasting email and meeting history in Salesforce at a known price.",
+      "limitations": "Works only with Salesforce and needs an administrator to set the matching rules.",
+      "implementationNote": "Switch on email capture for one team and compare logged activity before and after a month."
+    },
+    {
+      "slug": "sales-call-coaching",
+      "fitScore": 77,
+      "bestFor": "Adding call scoring and stalled-deal warnings to Salesforce for less than a large suite.",
+      "limitations": "Less established than Gong for coaching, with fewer comparisons across very large teams.",
+      "implementationNote": "Score calls on three questions at first and review the results together each week."
+    }
+  ],
+  "evidence": "Vendor sources only: published stories name HolidayCheck, Blacklane and KORE Wireless, and say Argus Media uses it to keep Salesforce current for 200 salespeople.",
+  "sources": [
+    "https://www.weflow.ai/pricing",
+    "https://www.weflow.ai/",
+    "https://www.weflow.ai/customers"
+  ],
+  "checkedAt": "2026-12-19"
+}

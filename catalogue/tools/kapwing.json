@@ -1,0 +1,79 @@
+{
+  "slug": "kapwing",
+  "name": "Kapwing",
+  "vendor": "Kapwing",
+  "websiteUrl": "https://www.kapwing.com",
+  "slice": "video-editing",
+  "categorySlug": "video",
+  "shortDescription": "Lets a team edit the same video in a web browser, with subtitles, dubbing and resizing for each network.",
+  "longDescription": "Kapwing is a video editor that needs no installation. Several people can open one project in the browser, trim on a timeline or by deleting words in the transcript, and leave comments for each other. It writes subtitles, translates them, dubs speech, cleans sound and turns long footage into shorter pieces. Guides show which part of the frame the buttons on TikTok or Instagram will cover. A prompt can also produce a first draft with layers that remain editable. Marketing, teaching and internal communications teams use it when several non-editors need to make and correct videos together.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "specialised-model"
+    ],
+    "why": "It gives a team a shared, editable timeline with timed subtitles and dubbed audio, then exports finished video. An assistant can write or translate the script but cannot hold the footage for colleagues to edit.",
+    "assistantInstead": "If you only need a translated script or subtitle text corrected, ChatGPT or Claude can do that from a transcript file."
+  },
+  "bestFor": "Small teams, schools and communications staff who must share edits and work on ordinary laptops.",
+  "notFor": "Professional editors finishing long films, and phone-first creators who are happier in CapCut.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "education-and-training",
+    "media-and-creators",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 16,
+  "pricingNote": "Free with a watermark and a four-minute export limit. Pro is shown at $16 and Business at $50 a month; the page did not say if these are yearly-billing rates, so confirm. Checked 19 December 2026.",
+  "integrations": [
+    "Claude and ChatGPT via MCP"
+  ],
+  "alternatives": [
+    "VEED",
+    "CapCut",
+    "Clipchamp",
+    "Descript"
+  ],
+  "useCases": [
+    {
+      "slug": "video-editing",
+      "fitScore": 83,
+      "bestFor": "Shared editing in a browser without installing software.",
+      "limitations": "Dubbing and generated media use monthly credits, and free exports carry a watermark.",
+      "implementationNote": "Set up the brand kit first, then give one person the job of approving the final export."
+    },
+    {
+      "slug": "clip-repurposing",
+      "fitScore": 73,
+      "bestFor": "Resizing and subtitling one video for several networks.",
+      "limitations": "Choosing the best moments takes more manual work than with a dedicated clipping service.",
+      "implementationNote": "Start from a finished long video, make the upright version first, and check the safe-zone guides."
+    },
+    {
+      "slug": "video-localization",
+      "fitScore": 70,
+      "bestFor": "Adding translated subtitles or a dubbed track to short videos.",
+      "limitations": "Dubbing minutes are capped at 50 a month on Pro, and translations need a native speaker's check.",
+      "implementationNote": "Correct the original transcript before translating, because every mistake there is copied into each language."
+    }
+  ],
+  "evidence": "Zapier's comparison, updated October 2026 after looking at more than 90 editors, picks it as the best full-featured browser editor and says it feels like a desktop app.",
+  "sources": [
+    "https://www.kapwing.com/",
+    "https://www.kapwing.com/pricing",
+    "https://zapier.com/blog/best-video-editing-software/"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "responsive",
+  "name": "Responsive",
+  "vendor": "Responsive (formerly RFPIO)",
+  "websiteUrl": "https://www.responsive.io",
+  "slice": "sales-execution",
+  "categorySlug": "sales",
+  "shortDescription": "Keeps a company's approved answers in one library and uses them to draft tender and questionnaire replies.",
+  "longDescription": "Responsive is a working system for teams that answer formal requests for proposal, due diligence forms and security questionnaires every week. It stores approved answers with owners and review dates, splits an incoming document into questions, drafts replies from the library and assigns gaps to the right expert. Project views track deadlines and sign-off, and finished answers return to the library. Higher editions add request intake, electronic signature and tighter access controls. Proposal departments in technology, finance and healthcare companies are typical users.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It keeps thousands of approved answers current with named owners, review cycles, permissions and an approval trail across departments. An assistant can draft text but cannot tell you who approved a claim or when it expires.",
+    "assistantInstead": "For a few tenders a year, give ChatGPT or Claude your last three responses and the new questions, then check each answer by hand."
+  },
+  "bestFor": "Larger companies with a proposal team and a weekly flow of long questionnaires involving many experts.",
+  "notFor": "Small firms bidding occasionally; the yearly cost and library upkeep will not pay back.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "finance-and-accounting",
+    "healthcare-operations",
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Emerging edition starts from $10,000, sold as an annual platform subscription plus user licences; larger editions need a quote. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Loopio",
+    "AutoRFP.ai",
+    "AutogenAI"
+  ],
+  "useCases": [
+    {
+      "slug": "proposal-and-rfp-response",
+      "fitScore": 89,
+      "bestFor": "High volumes of questionnaires answered by many departments from one approved library.",
+      "limitations": "Answers decay unless somebody owns the library, and the first-year cost is high for small teams.",
+      "implementationNote": "Load only answers used in the past year, give each an owner, then test on one live request."
+    },
+    {
+      "slug": "compliance-evidence-collection",
+      "fitScore": 64,
+      "bestFor": "Reusing approved security and due diligence answers for customers.",
+      "limitations": "It stores what you say about controls; it does not test or collect the evidence itself.",
+      "implementationNote": "Have the security lead approve and date every answer before it can be reused."
+    }
+  ],
+  "evidence": "Vendor sources only: Microsoft's global proposals director reports 21,100 hours and $4.2m in response costs saved, and IFS, Haworth and Tenable are named users.",
+  "sources": [
+    "https://www.responsive.io/pricing",
+    "https://www.responsive.io/"
+  ],
+  "checkedAt": "2026-12-19"
+}

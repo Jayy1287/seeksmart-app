@@ -1,0 +1,62 @@
+{
+  "slug": "algolia",
+  "name": "Algolia",
+  "vendor": "Algolia",
+  "websiteUrl": "https://www.algolia.com",
+  "slice": "ecommerce-growth",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Hosted search and recommendation service that developers build into a shop, app or marketplace and pay for by use.",
+  "longDescription": "Algolia holds a fast searchable copy of a catalogue and answers queries through an API. Developers send it product records, place its search components in a website or app, and decide which signals affect ranking. Paid tiers add meaning-based search, automatic synonyms, re-ranking from clicks, personalisation and recommendations. Merchandisers get a dashboard for rules, collections and reports on failed searches. Online shops, marketplaces, publishers and software firms use it. The result is a search box and product lists under the company's own design. Costs depend on searches and records, so usage should be forecast before launch.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It serves ranked results to live shoppers within a typing pause and learns from their clicks, from data centres in 17 regions. An assistant can write search code but does not host or tune such a service.",
+    "assistantInstead": "If your catalogue has a few hundred items, ask an assistant to improve titles and tags and keep your platform's own search."
+  },
+  "bestFor": "Shops, apps and marketplaces with developers who want control over how search looks and ranks.",
+  "notFor": "Owners without technical help, or sites with heavy search traffic and no budget for usage fees.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Grow and Grow Plus include 10,000 searches and 100,000 records a month free, then $0.50 or $1.75 per extra 1,000 searches and $0.40 per extra 1,000 records. The full AI search tier is quoted. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Constructor",
+    "Doofinder",
+    "Typesense"
+  ],
+  "useCases": [
+    {
+      "slug": "store-search-and-personalisation",
+      "fitScore": 87,
+      "bestFor": "Custom search in a shop, app or marketplace with its own developers.",
+      "limitations": "AI ranking costs more per search, and setup takes real engineering time.",
+      "implementationNote": "Index the catalogue, send click and purchase events from day one, and turn on AI ranking once enough data has arrived."
+    }
+  ],
+  "evidence": "Vendor sources only: Decathlon Singapore's published case study reports searches with no result falling from 5 to 1.8 per cent and 50 per cent higher conversion with personalisation.",
+  "sources": [
+    "https://www.algolia.com/",
+    "https://www.algolia.com/pricing",
+    "https://www.algolia.com/customers/decathlon-singapore"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "netstock",
+  "name": "Netstock",
+  "vendor": "Netstock",
+  "websiteUrl": "https://www.netstock.com",
+  "slice": "ecommerce-operations",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Adds demand forecasts and suggested supplier orders on top of the stock system a distributor already runs.",
+  "longDescription": "Netstock connects to the accounting or stock system a wholesaler, distributor or light manufacturer already uses. It sorts items by value and risk, forecasts demand, tracks how reliably suppliers deliver, and proposes order quantities. Planners see which items are about to run out and which are tying up cash. Its Opportunity Engine picks out the few items that need attention and explains the suggestion in plain words, which staff can accept or ignore. Operations managers use it in place of reorder spreadsheets, and it covers retail as well as wholesale.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It reads the live stock system, scores every item and supplier, and learns from whether suggestions were taken up, using over ten years of data from similar firms. An assistant sees one export at a time.",
+    "assistantInstead": "For a yearly stock clear-out or a single tricky supplier, give an assistant your stock and sales export and talk it through."
+  },
+  "bestFor": "Wholesalers and distributors with thousands of items, several warehouses and an established stock or accounting system.",
+  "notFor": "Small online shops without a stock system, and fashion sellers whose range changes completely each season.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "retail-and-hospitality",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Case studies come from North America, the UK, Ireland, the Netherlands, South Africa, Australia and New Zealand."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; the vendor's pricing page only offers a request form. Checked 19 December 2026.",
+  "integrations": [
+    "NetSuite",
+    "Sage",
+    "Acumatica",
+    "Microsoft Dynamics",
+    "SAP Business One",
+    "Unleashed",
+    "MYOB",
+    "Cin7 Core"
+  ],
+  "alternatives": [
+    "Inventory Planner",
+    "RELEX",
+    "Slimstock"
+  ],
+  "useCases": [
+    {
+      "slug": "demand-forecasting",
+      "fitScore": 88,
+      "bestFor": "Distributors who want better ordering without replacing their stock system.",
+      "limitations": "No public price, and written summaries are not always right, so a buyer must check large orders.",
+      "implementationNote": "Start with one warehouse or supplier group and track stockouts and excess stock for ninety days."
+    }
+  ],
+  "evidence": "TechCrunch interviewed customer Bargreen Ellingson, a restaurant supplier with 25 warehouses, which said it helps avoid mistakes but is not 100 per cent accurate.",
+  "sources": [
+    "https://www.netstock.com/",
+    "https://www.netstock.com/pricing/",
+    "https://www.netstock.com/case-studies/",
+    "https://techcrunch.com/2025/08/28/how-a-16-year-old-company-is-easing-small-businesses-into-ai/"
+  ],
+  "checkedAt": "2026-12-19"
+}

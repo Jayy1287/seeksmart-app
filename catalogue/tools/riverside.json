@@ -1,0 +1,85 @@
+{
+  "slug": "riverside",
+  "name": "Riverside",
+  "vendor": "Riverside",
+  "websiteUrl": "https://riverside.com",
+  "slice": "video-editing",
+  "categorySlug": "video",
+  "shortDescription": "Records remote guests on their own devices in separate high-quality tracks, then edits and clips the conversation.",
+  "longDescription": "Riverside records interviews, podcasts and webinars when the people are in different places. Each person's camera and microphone are captured on their own device and uploaded, so a poor connection does not spoil the recording. Everyone arrives on a separate track, in up to 4K video. Editing is done by deleting words in the transcript, and automatic tools remove pauses, clean the sound and pull out short clips with captions. Recordings can be streamed live or published to YouTube, Spotify and Apple. Podcasters, marketers and training teams use it in place of a studio or a recorded video call.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "professional-output",
+      "specialised-model"
+    ],
+    "why": "It captures each speaker's camera and microphone locally as separate uncompressed tracks, which no chat assistant can do. The clean source then makes its editing and clipping tools work well.",
+    "assistantInstead": "If you only need the words from a call, record it in your meeting app and give the transcript to ChatGPT or Claude."
+  },
+  "bestFor": "Podcasts, interviews and customer stories recorded with guests in other places who are not technical.",
+  "notFor": "People who already have finished footage and simply want it edited, or anyone who needs a lasting free plan.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "education-and-training",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 29,
+  "pricingNote": "Pro is $29 a month, or $24 billed yearly, with 15 hours of separate tracks. Grow is $39 and Webinar $99. A 14-day trial is offered; free-plan terms were not shown. Checked 19 December 2026.",
+  "integrations": [
+    "YouTube",
+    "Spotify",
+    "Apple Podcasts",
+    "LinkedIn",
+    "Instagram",
+    "HubSpot"
+  ],
+  "alternatives": [
+    "Descript",
+    "OpusClip",
+    "Zoom"
+  ],
+  "useCases": [
+    {
+      "slug": "video-editing",
+      "fitScore": 82,
+      "bestFor": "Editing recorded conversations by editing their transcript.",
+      "limitations": "Made for people talking to camera; it is a poor fit for drama, sport or heavy effects.",
+      "implementationNote": "Ask guests to use headphones and a wired connection where possible, and keep the page open until uploading ends."
+    },
+    {
+      "slug": "clip-repurposing",
+      "fitScore": 80,
+      "bestFor": "Making short clips straight from an interview you just recorded.",
+      "limitations": "Fewer controls for choosing clips than a dedicated clipping service.",
+      "implementationNote": "Mark strong moments while recording so the clips start from your choices rather than the software's."
+    },
+    {
+      "slug": "audio-cleanup",
+      "fitScore": 71,
+      "bestFor": "Reducing noise and levelling voices on remote recordings.",
+      "limitations": "Meant for speech made in the service, not for restoring damaged or old audio.",
+      "implementationNote": "Compare the cleaned track with the original on headphones, as heavy settings can make voices sound unnatural."
+    }
+  ],
+  "evidence": "Its business page shows a 4.8 rating on G2 from 1,757 reviews, and the creator Ali Abdaal is quoted as a user; no separate test could be opened this session.",
+  "sources": [
+    "https://riverside.com/",
+    "https://riverside.com/pricing",
+    "https://riverside.com/business"
+  ],
+  "checkedAt": "2026-12-19"
+}

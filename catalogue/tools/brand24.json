@@ -1,0 +1,65 @@
+{
+  "slug": "brand24",
+  "name": "Brand24",
+  "vendor": "Brand24",
+  "websiteUrl": "https://brand24.com",
+  "slice": "social-and-influence",
+  "categorySlug": "marketing",
+  "shortDescription": "Watches social posts, news, reviews, podcasts and forums for your name and warns you when the volume or mood shifts.",
+  "longDescription": "Brand24 is a Polish monitoring service for companies that get talked about often enough to lose track. You enter names or phrases, and it gathers public mentions from social networks, news, blogs, forums, reviews and podcasts. Each one is marked positive, negative or neutral, with an estimate of how many people saw it. Alerts flag a sudden surge, and reports compare your share of conversation with rivals. Higher plans explain what caused a spike and answer questions about the collected mentions. Communications teams, agencies and researchers use it without needing an analyst to write complicated searches. It does not publish posts.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It checks a stated 25 million sources round the clock, stores every mention and measures change over time. An assistant searches only when asked and cannot tell you that complaints doubled overnight.",
+    "assistantInstead": "If you are mentioned a few times a month, free Google Alerts plus an occasional search with ChatGPT or Claude will cover it."
+  },
+  "bestFor": "Marketing and press teams wanting steady brand monitoring that a non-specialist can set up in an afternoon.",
+  "notFor": "Very small firms with few mentions, and anyone expecting post scheduling or image recognition.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "consulting-and-agencies",
+    "ecommerce",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 249,
+  "pricingNote": "Individual is $249 a month, or $199 billed yearly, for 3 keywords and 2,000 mentions. Team is $349 and Pro, with real-time updates, $499. Trial of 14 days. Checked 19 December 2026.",
+  "integrations": [
+    "Assistants via Brand24 MCP"
+  ],
+  "alternatives": [
+    "Awario",
+    "YouScan",
+    "Brandwatch",
+    "Mention"
+  ],
+  "useCases": [
+    {
+      "slug": "social-listening",
+      "fitScore": 87,
+      "bestFor": "Being told quickly when talk about a brand changes.",
+      "limitations": "The cheapest plan updates only every 12 hours, and the explanatory features start at $499 a month.",
+      "implementationNote": "Exclude look-alike names in the first week, then set one alert for volume and one for negative mentions."
+    }
+  ],
+  "evidence": "Influencer Marketing Hub's 2026 review scores it 4.2 out of 5 and advises it for firms with at least 1,500 mentions a month; Samsung and Uber are named as customers by the vendor.",
+  "sources": [
+    "https://brand24.com/",
+    "https://brand24.com/prices/",
+    "https://influencermarketinghub.com/brand24/"
+  ],
+  "checkedAt": "2026-12-19"
+}

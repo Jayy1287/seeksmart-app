@@ -1,0 +1,197 @@
+{
+  "slice": "advertising",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most where it can see live results: spotting which ads are fading, adjusting bids every day, and timing messages to each customer. It is weaker at producing the original idea, and the figures that ad networks report about themselves often overstate what advertising added. Small advertisers usually gain more from clear offers and the networks' own free automation than from another subscription.",
+  "useCases": [
+    {
+      "slug": "ad-creative-production",
+      "outcome": "The team makes enough different ads, knows which ideas work, and spends money only behind the stronger ones.",
+      "painPoints": [
+        "Every size, language and product needs its own version, made by hand",
+        "Nobody can say why one advert sold and another did not",
+        "Large sums go behind a film that no customer has seen"
+      ],
+      "requiredInputs": [
+        "Past ads with their spend and results",
+        "Brand rules, logos, product photos and a product feed",
+        "Access to the advertising accounts, or a finished draft for viewer testing"
+      ],
+      "successMetrics": [
+        "Cost per sale from new ads compared with the previous batch",
+        "Number of truly different ideas tested each month",
+        "Days from brief to live advert"
+      ],
+      "implementationSteps": [
+        "Tag the last three months of ads by idea, format and opening",
+        "Choose whether the gap is making, judging or testing ads, and pick one tool for it",
+        "Test a few clearly different ideas with an equal budget",
+        "Write down what was learned and use it in the next brief"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "3-6 weeks",
+      "asks": [
+        "My Facebook ads used to work and now nobody clicks",
+        "I need the same advert in twelve sizes and four languages",
+        "How do I know if our TV ad is any good before we pay for it?",
+        "We keep making videos and have no idea which ones bring customers",
+        "Our designer spends all day resizing pictures",
+        "Which of these two adverts will people like more?",
+        "Every country office makes ads that look nothing like our brand"
+      ]
+    },
+    {
+      "slug": "ad-spend-optimisation",
+      "outcome": "Money moves towards adverts that bring extra sales, and waste is caught within days.",
+      "painPoints": [
+        "Google and Meta both claim credit for the same sale",
+        "Budgets run out early or are spent on useless searches",
+        "Changing bids for many products by hand takes all week"
+      ],
+      "requiredInputs": [
+        "Access to the advertising accounts with sales tracking that works",
+        "Profit margin by product or service",
+        "Weekly sales by region for any experiment or model"
+      ],
+      "successMetrics": [
+        "Extra sales or profit per pound spent, measured by a test",
+        "Share of spend on searches that never lead to a sale",
+        "Hours a week spent on routine account changes"
+      ],
+      "implementationSteps": [
+        "Fix sales tracking and write down the cost per sale you can afford",
+        "Let the tool suggest changes for two weeks before it makes any",
+        "Set daily spending limits and alerts",
+        "Run one on-off regional test on the largest channel before moving big sums"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "4-8 weeks",
+      "asks": [
+        "I spend 2,000 a month on Google and don't know if it does anything",
+        "Where should I put my advertising money?",
+        "My Amazon ads are eating all my profit",
+        "Someone needs to watch our ads at the weekend so we don't overspend",
+        "Would those customers have bought from us anyway?",
+        "I pay an agency but can't tell what they actually do",
+        "Facebook says 50 sales and the till says 20",
+        "We're paying for clicks from people looking for something else"
+      ]
+    },
+    {
+      "slug": "email-marketing",
+      "outcome": "Customers hear from the business at useful moments, in a channel they agreed to, and come back more often.",
+      "painPoints": [
+        "Everyone on the list gets the same message at the same time",
+        "Follow-ups depend on somebody remembering",
+        "Emails land in spam or people unsubscribe"
+      ],
+      "requiredInputs": [
+        "A contact list with proof that people agreed to be contacted",
+        "A web domain you control for sending",
+        "Orders, bookings or app activity linked to each person"
+      ],
+      "successMetrics": [
+        "Repeat purchases or bookings against a group not messaged",
+        "Unsubscribe and spam complaint rates",
+        "Share of sales from automatic follow-ups"
+      ],
+      "implementationSteps": [
+        "Clean the list and remove anyone without consent",
+        "Verify the sending domain and send to the most active contacts first",
+        "Set up one welcome and one reminder message",
+        "Compare with a group left out, then add channels or learning agents"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-3 weeks",
+      "asks": [
+        "I want to send an offer to all my old customers at once",
+        "People fill their basket and then leave",
+        "How do I remind clients it's time to book again?",
+        "My newsletters go straight to spam",
+        "Our charity needs to thank donors without writing to each one",
+        "Customers buy once and I never see them again",
+        "Is there a way to text people when their favourite is back in?",
+        "I send the same email to everyone and hardly anyone opens it"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "find-out-which-ads-bring-new-sales",
+      "name": "Find out which adverts bring new sales",
+      "description": "Switch one large channel off in some regions and leave it running in similar ones, then compare sales before changing the budget.",
+      "painPoint": "Advertising networks mark their own homework, so the same sale is counted several times.",
+      "expectedBenefit": "A budget decision based on sales the advert caused, with spend taken from channels that add little.",
+      "startingPoint": "List monthly spend by channel and choose the largest one whose effect you doubt.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "6-10 weeks",
+      "successMetrics": [
+        "Extra sales per pound spent in the test",
+        "Budget moved as a result of the test"
+      ],
+      "businessFunction": "marketing",
+      "industries": [
+        "ecommerce",
+        "retail-and-hospitality",
+        "travel-and-tourism"
+      ],
+      "useCases": [
+        "ad-spend-optimisation",
+        "predictive-modelling"
+      ]
+    },
+    {
+      "slug": "bring-past-customers-back",
+      "name": "Bring past customers back automatically",
+      "description": "Send a short, timely message when someone is due to return, has left a basket or has gone quiet, and stop when they act.",
+      "painPoint": "Money goes on finding strangers while people who already bought are forgotten.",
+      "expectedBenefit": "More repeat orders and bookings from a list the business already owns.",
+      "startingPoint": "Export customers who agreed to be contacted and mark the date of their last purchase.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-3 weeks",
+      "successMetrics": [
+        "Repeat purchase rate against a group not messaged",
+        "Unsubscribe rate"
+      ],
+      "businessFunction": "marketing",
+      "industries": [
+        "retail-and-hospitality",
+        "ecommerce",
+        "local-services",
+        "nonprofits"
+      ],
+      "useCases": [
+        "email-marketing"
+      ]
+    },
+    {
+      "slug": "learn-from-every-ad",
+      "name": "Learn from every advert you run",
+      "description": "Keep one shared view of each advert, its idea and its results, so the next batch starts from evidence.",
+      "painPoint": "Designers and media buyers work from different reports, so old mistakes are repeated.",
+      "expectedBenefit": "Fewer weak ads and faster replacement of ads that people have tired of.",
+      "startingPoint": "Sort last quarter's twenty highest-spending ads by opening, format and offer.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "3-6 weeks",
+      "successMetrics": [
+        "Cost per sale of new ads",
+        "Share of spend on ads past their best"
+      ],
+      "businessFunction": "creative-production",
+      "industries": [
+        "ecommerce",
+        "consulting-and-agencies",
+        "games-and-entertainment"
+      ],
+      "useCases": [
+        "ad-creative-production"
+      ]
+    }
+  ],
+  "gaps": "No affordable ad testing service with real viewers and public prices was found for small firms. Independent proof is thin across the field: most performance figures come from vendors. The search allowance ran out before the email use case was scouted, so email picks came from known vendors' pages, and products for Latin America, Africa and the Arabic-speaking market, China's ad networks, and email tools for creators were not properly searched."
+}

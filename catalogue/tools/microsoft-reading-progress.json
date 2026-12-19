@@ -6,7 +6,7 @@
   "slice": "teaching",
   "categorySlug": "education",
   "shortDescription": "Pupils record themselves reading in Teams and the software estimates errors and words per minute for the teacher.",
-  "longDescription": "A teacher sets a passage as a Teams assignment, from their own Word or PDF file or a sample library. Each pupil records themselves reading, by video or audio only. Auto-detect estimates mispronounced, skipped and repeated words, and the teacher corrects the marking with shortcuts before returning it. Results build up in Insights so a teacher can follow accuracy and speed over time. Different groups can get different passages, and Reading Coach adds practice on the words a pupil missed. It suits schools that cannot spare an adult to hear every child read each week.",
+  "longDescription": "A teacher sets a passage as a Teams assignment, from their own Word or PDF file or a sample library. Each pupil records themselves reading, by video or audio only. Auto-detect estimates the reading errors, and the teacher corrects the marking with shortcuts before returning it. Results build up in Insights so a teacher can follow accuracy and speed over time. Different groups can get different passages, and Reading Coach adds practice on the words a pupil missed. It suits schools that cannot spare an adult to hear every child read each week.",
   "edge": {
     "types": [
       "specialised-model",
@@ -52,7 +52,7 @@
       "fitScore": 82,
       "bestFor": "Weekly reading checks for a class or a support group",
       "limitations": "Automatic marks can misjudge accents, dialects and speech differences",
-      "implementationNote": "Mark the first two recordings by hand next to auto-detect, then adjust its sensitivity"
+      "implementationNote": "Mark the first two recordings by hand next to auto-detect, and switch to manual marking where it misjudges a pupil"
     }
   ],
   "evidence": "Vendor sources only: a matched study of 1,404 pupils in Fresno, published by Microsoft, found users averaged 454 against 448 on i-Ready reading; it shows a link, not a cause.",

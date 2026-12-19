@@ -1,0 +1,64 @@
+{
+  "slug": "aura-repricer",
+  "name": "Aura",
+  "vendor": "Vendrive, Inc.",
+  "websiteUrl": "https://goaura.com",
+  "slice": "ecommerce-operations",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Changes Amazon and Walmart prices around the clock to win the featured offer without always going cheapest.",
+  "longDescription": "Aura is for sellers who share a product page with other sellers on Amazon or Walmart. You set the lowest price you will accept, choose a strategy, and it moves your price as rivals move theirs. Its Maven engine learns which prices lose the featured offer, known as the Buy Box, and tries short price rises to see whether others follow, so prices are not only driven down. A faster mode covers a small set of listings. Resellers and wholesalers use it when they have hundreds of listings and cannot watch each one.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It reacts to rivals within minutes, day and night, and changes live marketplace prices within your limits while learning how competitors respond. An assistant cannot watch or update listings like that.",
+    "assistantInstead": "If you are the only seller on your listings, ask an assistant to help you plan prices; Amazon's own free rules may also be enough."
+  },
+  "bestFor": "Amazon and Walmart resellers with hundreds of shared listings and thin margins.",
+  "notFor": "Own-brand sellers with no rivals on their page, or shops that sell only on their own website.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Works only on Amazon and Walmart marketplaces; prices are in US dollars."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 47,
+  "pricingNote": "Starter is $47 a month, or $37 billed yearly, for up to $15,000 in monthly sales and 250 listings on the AI engine. 14-day trial. Checked 19 December 2026.",
+  "integrations": [
+    "Amazon",
+    "Walmart"
+  ],
+  "alternatives": [
+    "Seller Snap",
+    "BQool",
+    "Repricer.com",
+    "Amazon Automate Pricing"
+  ],
+  "useCases": [
+    {
+      "slug": "dynamic-pricing",
+      "fitScore": 86,
+      "bestFor": "Resellers competing for the Buy Box on a modest budget.",
+      "limitations": "Plans step up with your sales, the AI engine covers a limited number of listings, and it does nothing outside marketplaces.",
+      "implementationNote": "Work out a true minimum price with all fees before connecting, then begin with one group of listings."
+    }
+  ],
+  "evidence": "SellerSonar's comparison of nine repricers in November 2026 names it a best choice for most sellers; SellerSonar sells alerts, not repricing.",
+  "sources": [
+    "https://goaura.com/",
+    "https://goaura.com/pricing",
+    "https://sellersonar.com/blog/compare/best-amazon-repricers/"
+  ],
+  "checkedAt": "2026-12-19"
+}

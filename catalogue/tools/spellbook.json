@@ -1,0 +1,64 @@
+{
+  "slug": "spellbook",
+  "name": "Spellbook",
+  "vendor": "Spellbook",
+  "websiteUrl": "https://spellbook.com",
+  "slice": "legal-contracts-research",
+  "categorySlug": "legal",
+  "shortDescription": "Contract drafting and review inside Word, with playbooks and market data on which clause terms are usual.",
+  "longDescription": "Spellbook is an add-in for Microsoft Word that reads a contract, marks up the clauses that depart from your rules and proposes replacement wording as tracked changes. It can compare a term with data drawn from a large pool of real agreements, which helps when the other side says a clause is market standard. A second product, Associate, works across a set of documents at once, for example to fill a table with dates and governing law. In-house teams can add an intake and filing product as a separate item. It is used by transactional lawyers in small and large firms and by company legal teams. A qualified lawyer must read every suggested change before the document goes out.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It compares clause terms with data from millions of real contracts and places targeted tracked changes in the live Word file while applying your saved playbook.",
+    "assistantInstead": "For a one-off simple agreement where you only need the clauses explained, ChatGPT or Claude with the file uploaded is enough."
+  },
+  "bestFor": "Transactional lawyers and small legal teams who live in Word and negotiate the same kinds of agreement every week.",
+  "notFor": "Litigators, people without a lawyer, or firms that need case law research.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Custom quote only; no public rate on the pricing page on 2026-12-19. A seven-day trial is offered, and some sales-led trials may convert to a paid plan unless cancelled.",
+  "integrations": [
+    "Microsoft Word",
+    "Google Docs"
+  ],
+  "alternatives": [
+    "LegalOn",
+    "Juro",
+    "Ironclad AI"
+  ],
+  "useCases": [
+    {
+      "slug": "contract-review",
+      "fitScore": 88,
+      "bestFor": "Marking up supplier, sales and deal documents in Word against your own positions.",
+      "limitations": "No published price, and market comparisons are strongest for common commercial agreements.",
+      "implementationNote": "Write down your ten firmest positions as a playbook, then test it on five contracts you have already negotiated."
+    }
+  ],
+  "evidence": "Named users on the vendor's pages include Dropbox and Herzog Fox & Neeman, and a competitor's September 2026 review confirms the Word and benchmark features.",
+  "sources": [
+    "https://spellbook.com/",
+    "https://spellbook.com/pricing",
+    "https://gc.ai/blog/spellbook-legal-ai-review"
+  ],
+  "checkedAt": "2026-12-19"
+}

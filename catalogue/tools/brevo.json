@@ -1,0 +1,71 @@
+{
+  "slug": "brevo",
+  "name": "Brevo",
+  "vendor": "Brevo",
+  "websiteUrl": "https://www.brevo.com",
+  "slice": "advertising",
+  "categorySlug": "marketing",
+  "shortDescription": "Sends newsletters, automatic follow-ups, texts and WhatsApp messages for small organisations, priced by emails sent.",
+  "longDescription": "Brevo, once called Sendinblue, is a mailing service hosted in the European Union, with a contact list, email designer, sign-up forms and a simple sales record. You can send a newsletter or set messages to go out by themselves, such as a welcome, a birthday note or a reminder after someone visits a page. It handles unsubscribes and sender checks, and shows who opened and clicked. On the Standard plan it predicts when each person is likely to open an email and sends at that time. Text, WhatsApp and chat can be added. Charities, shops, clubs and service firms use it.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It holds contacts and consent, delivers to thousands of inboxes with authentication and unsubscribe handling, and times each send from past behaviour. An assistant can write the email but cannot do that.",
+    "assistantInstead": "For a note to a few dozen people, draft it with ChatGPT or Claude and send it from your ordinary email."
+  },
+  "bestFor": "Small organisations with a long contact list that write only now and then, since stored contacts cost little.",
+  "notFor": "Creators selling paid newsletters, or anyone needing strong landing pages, which an independent reviewer found frustrating.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "nonprofits",
+    "local-services",
+    "retail-and-hospitality",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 9,
+  "pricingNote": "Free for up to 300 emails a day. Starter from $9 a month for 5,000 emails; Standard from $18 adds automation and predicted send times; Professional from $499. Texts cost extra. Checked 19 December 2026.",
+  "integrations": [
+    "Shopify",
+    "WooCommerce",
+    "WordPress",
+    "ChatGPT",
+    "Claude"
+  ],
+  "alternatives": [
+    "Mailchimp",
+    "MailerLite",
+    "Klaviyo",
+    "Omnisend"
+  ],
+  "useCases": [
+    {
+      "slug": "email-marketing",
+      "fitScore": 85,
+      "bestFor": "Newsletters and simple automatic follow-ups on a modest budget.",
+      "limitations": "Learning from each recipient is limited to send time and product suggestions, and the free plan caps daily sends.",
+      "implementationNote": "Verify your own domain first, import only people who agreed to hear from you, then set up one welcome series."
+    }
+  ],
+  "evidence": "EmailTooltester's hands-on review praises its practical AI features and delivery tools, while noting weak landing pages and some problems with emails sent by API.",
+  "sources": [
+    "https://www.brevo.com/",
+    "https://www.brevo.com/pricing/",
+    "https://www.emailtooltester.com/en/reviews/brevo/",
+    "https://www.brevo.com/integrations/"
+  ],
+  "checkedAt": "2026-12-19"
+}

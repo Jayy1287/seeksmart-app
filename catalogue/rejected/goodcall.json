@@ -2,7 +2,7 @@
   "slug": "goodcall",
   "name": "Goodcall",
   "websiteUrl": "https://www.goodcall.com",
-  "slice": "support-agents",
-  "reason": "One of many similar AI receptionists for local firms. Charging by unique caller, from $79 a month for 100, is a real difference, but we found no independent test favouring it over cheaper Rosie or over Smith.ai, which adds human backup. Listing it would add a clone.",
+  "slice": "phone-voice-agents",
+  "reason": "Working US phone agent with predictable pricing from $79 a month per 100 callers, but it does the same small-business answering job as Rosie and Quo, which cost less to start and had independent reviews.",
   "checkedAt": "2026-12-19"
 }

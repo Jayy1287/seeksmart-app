@@ -1,0 +1,72 @@
+{
+  "slug": "gong",
+  "name": "Gong",
+  "vendor": "Gong",
+  "websiteUrl": "https://www.gong.io",
+  "slice": "sales-execution",
+  "categorySlug": "sales",
+  "shortDescription": "Records sales calls and emails across a team, flags deals at risk, and supports coaching and forecasts.",
+  "longDescription": "Gong captures a sales team's calls, video meetings and emails and links them to each deal. It shows managers which deals have gone quiet or lack a decision maker, compares what strong sellers do with the rest of the team, and gives leaders a forecast based on activity rather than opinion. Agents handle jobs such as deal review, coaching notes and record updates, and other modules cover outreach and training. Medium and large sales organisations use it, usually with someone in sales operations looking after the set-up and the scorecards.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It captures every call and email for the whole team without anyone uploading files, then compares patterns across thousands of deals. An assistant can read one transcript but cannot see the other deals or notice silence.",
+    "assistantInstead": "For occasional feedback, give ChatGPT or Claude a single call transcript with your own checklist and ask what was missed."
+  },
+  "bestFor": "Sales teams of roughly 30 or more where managers need evidence on deals, coaching and forecasts in one place.",
+  "notFor": "Small teams or short sales cycles; annual contracts, platform fees and set-up work outweigh the gain.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "technology-and-cybersecurity",
+    "finance-and-accounting",
+    "human-resources-and-staffing"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed: a licence per user plus a platform fee that rises with team size. Vendr's purchase data, as quoted by rival tl;dv, puts the median contract at $55,359 a year; some AI features also use credits. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Avoma",
+    "Modjo",
+    "Clari"
+  ],
+  "useCases": [
+    {
+      "slug": "sales-call-coaching",
+      "fitScore": 94,
+      "bestFor": "Coaching and deal review across a large team with long, complex sales.",
+      "limitations": "Expensive, and managers must set aside time each week or the insights go unread.",
+      "implementationNote": "Choose one behaviour to improve per quarter and one weekly deal review built on the risk warnings."
+    },
+    {
+      "slug": "crm-update-automation",
+      "fitScore": 72,
+      "bestFor": "Linking calls and emails to deals automatically for a large team.",
+      "limitations": "Buying it only to fill in fields is poor value next to lighter products.",
+      "implementationNote": "Agree with sales operations which fields Gong may write to and which staff keep control of."
+    }
+  ],
+  "evidence": "Gong reports being placed highest for execution among 13 vendors in Gartner's 2026 revenue action orchestration review; named users include Canva, Anthropic and Nasdaq.",
+  "sources": [
+    "https://www.gong.io/pricing",
+    "https://www.gong.io/customers/case-studies",
+    "https://www.gong.io/platform/revenue-forecasting-software",
+    "https://www.gong.io/press/gong-named-a-leader-in-2026-gartner-magic-quadrant-for-revenue-action-orchestration-for-second-consecutive-year",
+    "https://tldv.io/blog/gong-pricing/"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,8 @@
+{
+  "slug": "dyscreen",
+  "name": "Dyscreen (Dystech)",
+  "websiteUrl": "https://dystech.com.au/",
+  "slice": "teaching",
+  "reason": "Scores dyslexia likelihood from a recording of a child reading words. No independent validation of the screener was found, only vendor claims, which is not enough for a health-related screen given to families.",
+  "checkedAt": "2026-12-19"
+}

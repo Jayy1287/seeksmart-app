@@ -1,0 +1,59 @@
+{
+  "slug": "nicejob",
+  "name": "NiceJob",
+  "vendor": "NiceJob",
+  "websiteUrl": "https://get.nicejob.com",
+  "slice": "local-and-field-services",
+  "categorySlug": "marketing",
+  "shortDescription": "Asks home service customers for a review after each job, then shares the good ones on your website and social pages.",
+  "longDescription": "NiceJob is for trades and local service firms that do good work but rarely remember to ask for a review. It sends the request after a job, displays reviews on the firm's website and posts customer comments to social media. A leaderboard shows which staff members bring in the most five-star reviews. The dearer Pro plan adds reminders to book again, referral invitations, drafted review replies, satisfaction surveys and tracking of local competitors. Owners mostly set it up once and then check new reviews. It also sells managed websites as a separate service.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It contacts each customer after the job, posts the results and keeps doing so without the owner remembering. An assistant can word the request but will not send it to every customer.",
+    "assistantInstead": "If you finish only a few jobs a month, ask an assistant for a polite review request and text it yourself."
+  },
+  "bestFor": "Cleaners, roofers, landscapers and similar firms wanting a steady flow of reviews at a known monthly price.",
+  "notFor": "Chains needing deep analysis of complaints, and firms whose job software already sends review requests well.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "local-services",
+    "construction-and-engineering"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 75,
+  "pricingNote": "$75 a month on the pricing page with no contract, after a 14-day free trial. Pro costs more; websites carry separate set-up fees. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Podium",
+    "Birdeye",
+    "Jobber"
+  ],
+  "useCases": [
+    {
+      "slug": "local-reputation",
+      "fitScore": 85,
+      "bestFor": "Small service firms that want review requests sent after every job for a flat fee.",
+      "limitations": "It depends on job details reaching it, and cannot fix the service problems behind poor reviews.",
+      "implementationNote": "Send requests to every customer, not only happy ones, and watch replies daily for the first month."
+    }
+  ],
+  "evidence": "Vendor sources only: the site shows 4.9 from more than 4,000 reviews on Google and 4.8 on G2, and says it has enabled over two million reviews.",
+  "sources": [
+    "https://get.nicejob.com/",
+    "https://get.nicejob.com/pricing"
+  ],
+  "checkedAt": "2026-12-19"
+}

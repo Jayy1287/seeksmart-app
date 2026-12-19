@@ -1,0 +1,60 @@
+{
+  "slug": "genio-notes",
+  "name": "Genio Notes",
+  "vendor": "Genio",
+  "websiteUrl": "https://genio.co/",
+  "slice": "teaching",
+  "categorySlug": "education",
+  "shortDescription": "Records a lecture while a student types short notes, then ties each note to the matching moment in the recording.",
+  "longDescription": "A student presses record in class and types a few words or presses Enter when something matters. Each note is tied to that point in the audio, so unclear parts can be replayed later. Genio adds live captions, a transcript, an outline and practice quizzes, and works offline. Universities often provide it through disability services to students with dyslexia, ADHD, anxiety or memory difficulties. Recordings are for the student's own study and usually need a signed agreement. It supports a student's own note taking and does not replace it, and it only works if they remember to start it. It was called Glean before.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "It captures the lecture as it happens and links each note to the exact second of speech, under terms that university disability offices have already reviewed.",
+    "assistantInstead": "If your lecturer already posts recordings or slides, a general assistant can summarise them and make practice questions."
+  },
+  "bestFor": "College and university students who lose the thread in lectures because of dyslexia, ADHD, anxiety or fatigue.",
+  "notFor": "Young children, lecturers who forbid recording, or students who will not remember to press record.",
+  "audience": [
+    "individual",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Often free to the student through a university or a government disability scheme."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 15,
+  "pricingNote": "Individual plans start from £12 a month, about $15 at the December 2026 rate, with a 30-day trial. Institutions ask for a quote. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "OneNote",
+    "Otter.ai",
+    "Notability"
+  ],
+  "useCases": [
+    {
+      "slug": "learning-support-needs",
+      "fitScore": 84,
+      "bestFor": "Note-taking support for disabled students after school age",
+      "limitations": "Depends on permission to record and on the student starting the recording",
+      "implementationNote": "Ask disability services first, since many universities give it out without charge"
+    }
+  ],
+  "evidence": "The University of Wisconsin system chose it through a 2021 tender as its shared note-taking accommodation, and its disability office publishes how it is used and where it fell short.",
+  "sources": [
+    "https://genio.co/",
+    "https://genio.co/pricing/individuals",
+    "https://uwm.edu/accessibility-resource-center/accommodations/academic/genio-notetaking-app/"
+  ],
+  "checkedAt": "2026-12-19"
+}

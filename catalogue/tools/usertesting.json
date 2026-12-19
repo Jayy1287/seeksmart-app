@@ -1,0 +1,76 @@
+{
+  "slug": "usertesting",
+  "name": "UserTesting",
+  "vendor": "UserTesting",
+  "websiteUrl": "https://www.usertesting.com",
+  "slice": "customer-insight",
+  "categorySlug": "research",
+  "shortDescription": "Lets large companies watch customers use a website, app or advert and hear why they struggle or leave.",
+  "longDescription": "UserTesting gives large organisations a steady supply of recorded customer sessions. A team describes the audience and tasks, and suitable people from over 60 countries record their screens and speak their thoughts. Live interviews, surveys, card sorting and tests with a company's own customers are also available. AI drafts tests, marks key moments and summarises patterns, and an AI moderator can now ask questions. Findings can be shared as short video reels, which helps persuade managers who would not read a report. Banks, telecoms, retailers and software firms use it across several teams.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "proprietary-data"
+    ],
+    "why": "It recruits people in many countries and records them using your real product while they explain their thoughts. An assistant can list possible faults but never shows a customer failing at a task.",
+    "assistantInstead": "If you need a first check of one page, ask an assistant for likely problems, then watch two friends use it."
+  },
+  "bestFor": "Large firms with several design, product and marketing teams running customer tests every month.",
+  "notFor": "Start-ups and charities needing a few tests a year, or anyone who wants to see the price before a sales call.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "ecommerce",
+    "technology-and-cybersecurity",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Advanced, Ultimate and Ultimate+ editions are all priced on request, either by number of tests or unlimited within an agreed scope. Checked 19 December 2026.",
+  "integrations": [
+    "Slack",
+    "Microsoft Teams",
+    "Jira",
+    "Figma",
+    "FigJam",
+    "Miro"
+  ],
+  "alternatives": [
+    "Lyssna",
+    "Maze",
+    "Userlytics"
+  ],
+  "useCases": [
+    {
+      "slug": "user-research",
+      "fitScore": 87,
+      "bestFor": "Ongoing recorded testing across several teams, countries and products.",
+      "limitations": "No public price, and practised panel members may behave differently from first-time customers.",
+      "implementationNote": "Train a small group to write neutral tasks, and mix panel members with your own customers."
+    },
+    {
+      "slug": "qualitative-analysis",
+      "fitScore": 66,
+      "bestFor": "Finding patterns across many recorded test sessions and making video summaries.",
+      "limitations": "Works best on sessions recorded in the product rather than outside interview archives.",
+      "implementationNote": "Have a researcher watch the clips behind each AI summary before it reaches managers."
+    }
+  ],
+  "evidence": "Vendor sources only: named stories cover Wells Fargo, AT&T, Grubhub, BT Group and The Co-operative Bank, which trained 20 colleagues to run their own studies.",
+  "sources": [
+    "https://www.usertesting.com/platform",
+    "https://www.usertesting.com/plans",
+    "https://www.usertesting.com/resources/customers"
+  ],
+  "checkedAt": "2026-12-19"
+}

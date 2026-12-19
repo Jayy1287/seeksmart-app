@@ -1,0 +1,70 @@
+{
+  "slug": "buffer",
+  "name": "Buffer",
+  "vendor": "Buffer",
+  "websiteUrl": "https://buffer.com",
+  "slice": "social-and-influence",
+  "categorySlug": "marketing",
+  "shortDescription": "Queues posts for up to a dozen social networks from one calendar and publishes them on time, with a free three-channel plan.",
+  "longDescription": "Buffer holds a queue of posts for each social account and publishes them at the times you set. One draft can be adapted for Instagram, Facebook, LinkedIn, TikTok, Threads, Bluesky, X, Pinterest, YouTube Shorts, Google Business Profile, Mastodon and Substack. A built-in assistant suggests or rewrites captions, and comments from several channels arrive in one inbox. Results show which posts worked. It also connects to Claude and ChatGPT, so someone who already drafts there can read past results and send finished posts straight to the queue. Owners, solo creators and small teams use it, paying for each connected channel.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It holds approved connections to twelve social networks, keeps a calendar and publishes when nobody is at the desk. An assistant can write the caption but has no queue or posting rights of its own.",
+    "assistantInstead": "If you post once or twice a week to a single account, draft it in ChatGPT or Claude and use that network's own scheduler."
+  },
+  "bestFor": "Sole traders, creators and small teams who want steady posting on a few channels at a low, predictable price.",
+  "notFor": "Teams that need competitor tracking, social listening, direct-message handling or advertising reports in the same place.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "media-and-creators",
+    "local-services",
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 6,
+  "pricingNote": "Free for three channels with 10 queued posts each. Essentials is $6 per channel a month billed monthly, or $5 billed yearly; Team is $12 or $10. Checked 19 December 2026.",
+  "integrations": [
+    "Instagram",
+    "Facebook",
+    "LinkedIn",
+    "TikTok",
+    "Threads",
+    "Google Business Profile",
+    "Claude and ChatGPT via MCP"
+  ],
+  "alternatives": [
+    "Metricool",
+    "Later",
+    "Publer"
+  ],
+  "useCases": [
+    {
+      "slug": "social-media-content",
+      "fitScore": 86,
+      "bestFor": "Keeping a handful of accounts active from one weekly planning session.",
+      "limitations": "No competitor tracking or private-message inbox, and the bill grows with every channel added.",
+      "implementationNote": "Start on the free plan with two channels, load two weeks of posts, then pay only for the channels that earn replies."
+    }
+  ],
+  "evidence": "Zapier's hands-on comparison, updated May 2026, recommends it for simple scheduling and its decent free tier; Buffer reports 448,122 users on its home page.",
+  "sources": [
+    "https://buffer.com/",
+    "https://buffer.com/pricing",
+    "https://buffer.com/resources/buffer-vs-metricool/",
+    "https://zapier.com/blog/best-social-media-management-tools/"
+  ],
+  "checkedAt": "2026-12-19"
+}

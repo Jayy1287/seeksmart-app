@@ -1,0 +1,78 @@
+{
+  "slug": "keeper",
+  "name": "Keeper",
+  "vendor": "Keeper Tax",
+  "websiteUrl": "https://www.keepertax.com/",
+  "slice": "tax-and-audit",
+  "categorySlug": "finance",
+  "shortDescription": "US app that sorts a freelancer's bank spending into write-offs all year, then prepares a tax return a professional signs.",
+  "longDescription": "Keeper is for people in the US who work for themselves. You link bank and card accounts, and it sorts each charge, flags likely business deductions and asks when it is unsure. It reads receipts, applies the mileage rate to logged trips and keeps a running estimate of tax owed. At filing time you upload your forms, it builds the federal and state return from your books, and a certified accountant or enrolled agent on its staff reviews and signs it before it is filed. Higher plans add quarterly payments, calls with a tax professional, and S-Corp or partnership returns. Check the deductions yourself, as you stay responsible for what you claim.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously",
+      "regulated"
+    ],
+    "why": "It watches your accounts all year, then files through its authorised IRS e-file service with a licensed preparer's signature. An assistant can sort a statement you paste in but cannot monitor spending or file.",
+    "assistantInstead": "To ask whether a particular cost is deductible, an assistant will give a starting answer to check on irs.gov."
+  },
+  "bestFor": "US freelancers, contractors and gig workers with one or more 1099 incomes and messy card statements.",
+  "notFor": "Anyone outside the US, people with only a salary, or businesses needing full accrual accounts.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "local-services",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "United States only; federal and all 50 states."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 20,
+  "pricingNote": "Bookkeeping only is $20 a month. Plans with tax filing are yearly: $199, $399, or $1,199 for S-Corps and partnerships. 14-day trial. Checked 19 December 2026.",
+  "integrations": [
+    "QuickBooks"
+  ],
+  "alternatives": [
+    "TurboTax",
+    "FlyFin",
+    "QuickBooks Solopreneur"
+  ],
+  "useCases": [
+    {
+      "slug": "tax-compliance",
+      "fitScore": 85,
+      "bestFor": "A US self-employed return where missed write-offs are the main worry.",
+      "limitations": "Tax filing needs a yearly plan, and K-1s or rentals need the $399 one.",
+      "implementationNote": "Link accounts early in the year so it has months of spending to sort."
+    },
+    {
+      "slug": "bookkeeping",
+      "fitScore": 72,
+      "bestFor": "Simple income and expense records for one person.",
+      "limitations": "Not a full set of books for a business with stock or staff.",
+      "implementationNote": "Review flagged items weekly while you still remember them."
+    },
+    {
+      "slug": "personal-finance",
+      "fitScore": 60,
+      "bestFor": "Knowing how much of each payment to set aside for tax.",
+      "limitations": "Covers tax and business spending, not household budgeting.",
+      "implementationNote": "Use the running estimate to move money to a savings pot."
+    }
+  ],
+  "evidence": "Holds 4.8 out of 5 from about 13,000 ratings on the US App Store; the vendor says every return is signed by a CPA or enrolled agent.",
+  "sources": [
+    "https://www.keepertax.com/",
+    "https://www.keepertax.com/pricing",
+    "https://apps.apple.com/us/app/keeper-tax-filing-expenses/id1471090941"
+  ],
+  "checkedAt": "2026-12-19"
+}

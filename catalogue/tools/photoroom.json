@@ -1,0 +1,71 @@
+{
+  "slug": "photoroom",
+  "name": "Photoroom",
+  "vendor": "Photoroom",
+  "websiteUrl": "https://www.photoroom.com",
+  "slice": "ecommerce-growth",
+  "categorySlug": "image-generation",
+  "shortDescription": "Phone and web app that cuts out products, builds clean backgrounds and edits thousands of listing photos in one batch.",
+  "longDescription": "Photoroom turns ordinary phone pictures into listing photos. It removes the background, adds a plain or staged scene, shadows and correct sizing, and can apply the same look to a whole batch. Newer tools put clothing on generated models and make short product videos. Sole traders use the phone app; catalogue teams use the web version with shared templates; marketplaces connect the API so every seller upload is cleaned automatically. The output is a set of matching image files ready for a shop or marketplace. Someone should still compare each generated scene with the real item before it is published.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "Its cut-out and shadow models apply one fixed look to thousands of photos at a time, by batch or API, without redrawing the product. Assistants edit a picture or two per request and often alter small details.",
+    "assistantInstead": "For a handful of products, ask ChatGPT or Gemini to clean up the background and check that the item itself has not changed."
+  },
+  "bestFor": "Resellers, small shops and catalogue teams who photograph many items and need every picture to match.",
+  "notFor": "Fashion brands wanting campaign-quality model shots, or anyone needing precise retouching by hand.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 12.99,
+  "pricingNote": "Pro is $12.99 a month, or $89.99 a year, as reported by independent price guides because the vendor page hid the figures from us. Free trial on Pro and Max. The API is separate, at $0.02 an image for cut-outs and $0.10 for full edits. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Claid",
+    "Pebblely",
+    "Pixelcut"
+  ],
+  "useCases": [
+    {
+      "slug": "product-photography",
+      "fitScore": 91,
+      "bestFor": "Fast, matching packshots for large or constantly changing stock.",
+      "limitations": "Generated scenes and models can misstate size, colour or texture, and monthly export limits apply.",
+      "implementationNote": "Shoot ten items in window light, save one template, run them as a batch and compare each result with the real item."
+    },
+    {
+      "slug": "photo-editing",
+      "fitScore": 76,
+      "bestFor": "Removing backgrounds and unwanted objects in bulk.",
+      "limitations": "It is built around product pictures, so fine manual retouching still needs a photo editor.",
+      "implementationNote": "Set up the background and margins your marketplace asks for before processing the full folder."
+    }
+  ],
+  "evidence": "Wolt uses it for pictures from more than 140,000 merchants in 27 countries, and the iPhone app shows 4.8 out of 5 from about 233,000 ratings.",
+  "sources": [
+    "https://www.photoroom.com/pricing",
+    "https://www.photoroom.com/api/pricing",
+    "https://www.photoroom.com/customer-stories/wolt",
+    "https://apps.apple.com/us/app/photoroom-ai-photo-editor/id1455009060",
+    "https://dupple.com/learn/best-ai-product-photography-tools"
+  ],
+  "checkedAt": "2026-12-19"
+}

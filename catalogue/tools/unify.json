@@ -1,0 +1,80 @@
+{
+  "slug": "unify",
+  "name": "Unify",
+  "vendor": "Unify",
+  "websiteUrl": "https://www.unifygtm.com",
+  "slice": "sales-prospecting",
+  "categorySlug": "sales",
+  "shortDescription": "A sales agent you ask in plain words to find buyers, research them and prepare a personal message sequence.",
+  "longDescription": "Unify puts prospecting into a chat window. A rep types a request, such as finding catering firms in one city and their owners, and it searches records on 1.1 billion people and 65 million companies plus more than 40 other sources. It then looks up emails and phone numbers, researches each account and writes a sequence of emails, calls and social tasks for review. Signals such as new hires, funding or a social post can prompt the message. The larger plan runs these steps unattended and shows which signals led to sales. Young software companies and individual sales people are its main users.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It joins licensed contact data and buying signals to a mailbox and dialler, so a request ends in a checked list and messages ready to send. An assistant can write the note but lacks the contacts and the sending.",
+    "assistantInstead": "If you already know whom to write to, paste their recent post into ChatGPT or Claude and ask for a three-line email."
+  },
+  "bestFor": "Individual reps and young sales teams who want research and personal messages without setting up several tools.",
+  "notFor": "High-volume senders on a small budget, as mailbox rotation and unattended campaigns need the quoted Business plan.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "saas-teams",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 20,
+  "pricingNote": "Free plan with limited credits. Base is $20 and Pro $60 per seat a month, billed monthly; Business is by annual quote. An email lookup averages 1 credit and a phone lookup 4. Checked 19 December 2026.",
+  "integrations": [
+    "Salesforce",
+    "HubSpot",
+    "Slack"
+  ],
+  "alternatives": [
+    "Clay",
+    "Apollo.io",
+    "Amplemarket"
+  ],
+  "useCases": [
+    {
+      "slug": "sales-email-personalization",
+      "fitScore": 86,
+      "bestFor": "Messages written from account research and recent events.",
+      "limitations": "Drafts can overuse the same signal, and no independent test of reply rates was found.",
+      "implementationNote": "Give it three of your best past emails as examples and approve every message for the first month."
+    },
+    {
+      "slug": "sales-outreach",
+      "fitScore": 78,
+      "bestFor": "One rep running lists, emails and call tasks from one screen.",
+      "limitations": "One mailbox per seat and no CRM link on the Base plan.",
+      "implementationNote": "Begin with one customer type and twenty accounts, then move to Pro when the CRM link matters."
+    },
+    {
+      "slug": "lead-enrichment",
+      "fitScore": 79,
+      "bestFor": "Building a list by describing it in plain words.",
+      "limitations": "Searches return 100 records at a time and credits limit larger lists.",
+      "implementationNote": "Ask for a small list, check ten entries by hand, then refine the wording before spending more credits."
+    }
+  ],
+  "evidence": "Vendor sources only: named case studies include Perplexity adding $1.7 million of pipeline in three months and Justworks reporting 6.8 times return in five.",
+  "sources": [
+    "https://www.unifygtm.com/",
+    "https://www.unifygtm.com/pricing",
+    "https://www.unifygtm.com/customers"
+  ],
+  "checkedAt": "2026-12-19"
+}

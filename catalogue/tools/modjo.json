@@ -1,0 +1,72 @@
+{
+  "slug": "modjo",
+  "name": "Modjo",
+  "vendor": "Modjo",
+  "websiteUrl": "https://www.modjo.ai/en",
+  "slice": "sales-execution",
+  "categorySlug": "sales",
+  "shortDescription": "French call recording and coaching platform that fills in Salesforce or HubSpot after each sales conversation.",
+  "longDescription": "Modjo records phone and video sales calls, transcribes them in many languages and works on what follows. It fills chosen CRM fields, drafts the follow-up email, scores the call against the team's method and points out deals that have stalled or customers who may leave. Managers can listen without a paid licence. Data is hosted in the Paris region, and set-up comes with guided onboarding and an account manager. French and other European sales and account teams of mid-sized companies are its main buyers.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It captures calls from the phone system and video meetings, then writes to named CRM fields for every salesperson, with data held in France. An assistant neither hears the calls nor updates the record.",
+    "assistantInstead": "For a few calls in French or German, paste the transcripts into Claude or ChatGPT and ask for a summary in your CRM's headings."
+  },
+  "bestFor": "European sales teams on Salesforce or HubSpot who need French support and data hosted in the EU.",
+  "notFor": "Teams on Pipedrive, Dynamics or Zoho, where automatic field filling is missing, or anyone wanting to try before buying.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "professional-services",
+    "human-resources-and-staffing"
+  ],
+  "regions": {
+    "availability": [
+      "europe",
+      "uk-ireland"
+    ],
+    "note": "Sold and supported mainly in France and wider Europe, with data hosted in Paris; transcription covers many more languages."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. Reviewer Salesdorado puts it at about 100 euros per recording licence a month, with listening licences free and no free trial. Checked 19 December 2026.",
+  "integrations": [
+    "Salesforce",
+    "HubSpot"
+  ],
+  "alternatives": [
+    "Gong",
+    "Jiminny",
+    "Avoma"
+  ],
+  "useCases": [
+    {
+      "slug": "crm-update-automation",
+      "fitScore": 87,
+      "bestFor": "Filling chosen Salesforce or HubSpot fields from calls held in European languages.",
+      "limitations": "Field filling works only with those two CRMs, and there is no public price.",
+      "implementationNote": "Write a plain rule for each field, test on twenty calls, then correct the wording before rollout."
+    },
+    {
+      "slug": "sales-call-coaching",
+      "fitScore": 85,
+      "bestFor": "Comparing how the best sellers run calls and helping others copy them.",
+      "limitations": "Recording staff and customers needs notice under European privacy and employment rules.",
+      "implementationNote": "Inform staff representatives early, then start coaching with volunteers."
+    }
+  ],
+  "evidence": "Salesdorado's independent test scored it 4.3 out of 5 and called its CRM filling the most complete on the French market, while criticising hidden prices.",
+  "sources": [
+    "https://www.modjo.ai/en",
+    "https://www.modjo.ai/en/pricing",
+    "https://salesdorado.com/ia/avis-modjo/"
+  ],
+  "checkedAt": "2026-12-19"
+}

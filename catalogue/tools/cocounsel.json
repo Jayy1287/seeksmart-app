@@ -1,0 +1,74 @@
+{
+  "slug": "cocounsel",
+  "name": "CoCounsel",
+  "vendor": "Thomson Reuters",
+  "websiteUrl": "https://legal.thomsonreuters.com/en/products/cocounsel-legal",
+  "slice": "legal-contracts-research",
+  "categorySlug": "legal",
+  "shortDescription": "Research, drafting and document review that draws its answers from Westlaw and Practical Law.",
+  "longDescription": "CoCounsel Legal is Thomson Reuters' assistant for lawyers. From one request it plans the research, searches Westlaw and Practical Law, and returns a memo or draft with links to the authorities used. It can also put up to 100 questions to as many as 10,000 documents and show the answers in a table, each traced to its source. Litigators use it for briefs and case research; in-house lawyers use it for contract analysis and practical guidance. A qualified lawyer must open the cited cases, check that they are still good law and take responsibility for the final work.",
+  "edge": {
+    "types": [
+      "proprietary-data"
+    ],
+    "why": "It searches Westlaw's licensed, editor-maintained case law and Practical Law's guidance, neither of which a general assistant can open, and links each point back to the source.",
+    "assistantInstead": "For a plain explanation of a legal concept, or for tidying your own draft, ChatGPT or Claude is enough."
+  },
+  "bestFor": "US lawyers who already depend on Westlaw and want research, drafting and large document reviews in one place.",
+  "notFor": "Members of the public, or small practices that cannot justify a four-figure monthly subscription.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Strongest for US law. Practical Law guidance covers over 100 jurisdictions, but confirm which content your plan includes."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 1694.9,
+  "pricingNote": "In-house CoCounsel Legal starts at $1,694.90 a month; Westlaw Advantage with Deep Research alone starts at $735.25. Law firm prices depend on size and content. Checked 2026-12-19.",
+  "integrations": [
+    "iManage",
+    "NetDocuments",
+    "Microsoft SharePoint",
+    "HighQ",
+    "DeepJudge",
+    "Smokeball"
+  ],
+  "alternatives": [
+    "Lexis+ with Protégé",
+    "Vincent by Clio",
+    "Midpage"
+  ],
+  "useCases": [
+    {
+      "slug": "legal-research",
+      "fitScore": 91,
+      "bestFor": "Researching US law in depth where each point must be tied to a checkable authority.",
+      "limitations": "Expensive, and content outside your subscription is not searched.",
+      "implementationNote": "Use the free trial to rerun three past research memos and look for missed or misread cases."
+    },
+    {
+      "slug": "contract-review",
+      "fitScore": 76,
+      "bestFor": "Asking the same questions of large sets of agreements and checking drafts against Practical Law.",
+      "limitations": "It does not run approvals, signatures or renewals.",
+      "implementationNote": "Try the table review on a past due diligence set where you know the answers."
+    }
+  ],
+  "evidence": "In the independent Vals report of February 2025 it scored 89.6% on document questions against 70.1% for lawyers, and 77.2% on summaries against 50.3%.",
+  "sources": [
+    "https://legal.thomsonreuters.com/en/products/cocounsel-legal",
+    "https://legal.thomsonreuters.com/en/c/compare-cocounsel-plans-for-your-legal-team",
+    "https://www.vals.ai/industry-reports/vlair-2-27-25"
+  ],
+  "checkedAt": "2026-12-19"
+}

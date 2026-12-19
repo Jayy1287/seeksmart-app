@@ -1,0 +1,70 @@
+{
+  "slug": "pigment",
+  "name": "Pigment",
+  "vendor": "Pigment",
+  "websiteUrl": "https://www.pigment.com",
+  "shortDescription": "Shared planning model for finance, sales and HR, with agents that analyse results and build model parts.",
+  "longDescription": "Pigment holds a company's budget, forecast, headcount and revenue plans in one connected model, so a changed assumption flows through to profit and cash. Departments enter their own figures under permissions, and finance compares scenarios and actuals in shared boards. The Analyst Agent investigates movements in the numbers, the Modeler Agent drafts new model structures, and Frames lets staff describe a custom view that reads from and writes to the live plan. A connector also opens planning data to Claude. Users are mainly larger technology, consumer and industrial companies with a planning team. Model owners need to test agent-built logic before it drives a budget.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "Hundreds of people can enter and change one live, permissioned plan whose formulas stay linked across finance, HR and sales. An assistant can draft a model file but cannot run a shared planning round on it.",
+    "assistantInstead": "If one person builds the budget for one company, a spreadsheet with help from an assistant is quicker and far cheaper."
+  },
+  "bestFor": "Larger companies that re-forecast often and need sales, HR and finance planning in one model.",
+  "notFor": "Small finance teams who want to stay in Excel, or anyone needing a tool running within days.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price is published; a free trial and demo are offered on the site. Checked 19 December 2026.",
+  "integrations": [
+    "Salesforce",
+    "Snowflake",
+    "Personio",
+    "Claude"
+  ],
+  "alternatives": [
+    "Anaplan",
+    "Jedox",
+    "Workday Adaptive Planning"
+  ],
+  "useCases": [
+    {
+      "slug": "fp-a-reporting",
+      "fitScore": 87,
+      "bestFor": "Frequent re-forecasting with many contributors and scenarios.",
+      "limitations": "Takes months to set up and needs a trained model owner. Hacon took four months.",
+      "implementationNote": "Move one plan, such as headcount, through a full cycle before connecting revenue and cost plans."
+    },
+    {
+      "slug": "executive-reporting",
+      "fitScore": 74,
+      "bestFor": "Live views of plan against actuals for leadership.",
+      "limitations": "Only worthwhile once the planning model itself lives here.",
+      "implementationNote": "Agree definitions of five board measures before building any view."
+    }
+  ],
+  "evidence": "Hacon, a Siemens company, chose it after a ten-month comparison and describes ten detailed forecasts a year; BARC lists Pigment among the 20 tools rated by users in its Planning Survey 26.",
+  "sources": [
+    "https://www.pigment.com/",
+    "https://www.pigment.com/ai",
+    "https://www.pigment.com/customer-stories/siemens",
+    "https://barc.com/about-the-planning-survey/"
+  ],
+  "checkedAt": "2026-12-19",
+  "slice": "financial-planning",
+  "categorySlug": "finance",
+  "industries": []
+}

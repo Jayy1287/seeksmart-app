@@ -14,17 +14,42 @@ it is settled.
 - engineering-and-cad: Autodesk Fusion price (plans change 28 January 2027); Zoo price
 - personal-money-and-admin: Copilot Money and Jobright prices; Pine AI prices conflict
 - music: Epidemic Sound, LANDR, Ozone and Synthesizer V prices; Suno ruling in Munich not final
+- manufacturing: Cognex, Augury and Instrumental sites blocked; Augury evidence is a vendor-paid study
+- teaching: No More Marking fee; MakeMusic caveat has no source
+- advertising: Optmyzr rating came from a search summary
+- ecommerce-growth: Photoroom price; Channable read through OMR and Shopify; Botika price is the yearly rate
+- sales-prospecting: Econodata price
+
+## Vendor evidence only (look for an independent source)
+- search-visibility: OtterlyAI, Advanced Web Ranking
+- phone-voice-agents: Balto, evaluagent
+- sales-prospecting: Clay, folk, Leadfeeder, Store Leads, Unify, Octane AI
+- sales-execution: seven tools, including all six tender tools
+- advertising: six tools
+- ecommerce-growth: Algolia, Claid, Doofinder, Lily AI
+- ecommerce-operations: Omnia, Ravelin
+
+## Researched partly without web search
+The session limit of 200 searches ran out, so later picks came from vendors the
+researcher already knew. Scout again, above all outside Europe and North America:
+sales-execution, advertising (email), ecommerce-growth, ecommerce-operations,
+social-and-influence.
+
+## Ownership changes
+- Fin: a researcher reports Salesforce completed its purchase on 10 September 2026; `intercom-fin` still names Intercom
+- Cresta: reported as being bought by Salesforce
 
 ## Recheck on a date
 - Rogervoice: conditional FCC certification ends 13 January 2027
 
 ## Candidates
 - First reserves: Nabla, HeartFlow, Track3D, Lorikeet
-- Site blocked, vet by hand: Buildxact, Hand Talk, INDmoney, Envision
+- Site blocked, vet by hand: Riskified (rejected partly for this), Buildxact, Hand Talk, INDmoney, Envision
 - Suggested for another slice: Keeper and Basis (tax-and-audit), Botpress (ai-infrastructure)
-- Not vetted: Parloa, PolyAI, Cognigy, Channel Talk, Zoho Desk, Lunit, Harrison.ai
+- Not vetted: 11x, Orum, Lusha, FullEnrich, Adobe LLM Optimizer, BrightLocal, Replicant, Level AI, Krisp, Bloomreach, Coveo, Inriver, Plytix, FASHN, Cognigy, Channel Talk, Zoho Desk, Lunit, Harrison.ai
 
 ## Gaps found
 - Bangladesh, Nepal and Sri Lanka; Latin American and Arabic music and healthcare
 - Sign languages outside Europe and North America; immigration, bereavement and small claims
 - Cheap invoice chasing for very small firms
+- Lesson planning; a simple proposal tool for very small firms; forecasting for small shops outside Shopify

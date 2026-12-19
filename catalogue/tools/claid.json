@@ -1,0 +1,69 @@
+{
+  "slug": "claid",
+  "name": "Claid",
+  "vendor": "Let's Enhance",
+  "websiteUrl": "https://claid.ai",
+  "slice": "ecommerce-growth",
+  "categorySlug": "image-generation",
+  "shortDescription": "Image API that repairs and standardises photos uploaded by sellers, restaurants or suppliers as they arrive.",
+  "longDescription": "Claid sits behind a marketplace or catalogue and corrects pictures that other people send in. Developers connect its API so each upload is sharpened, enlarged, relit, cropped and given a standard background before it goes live. A web version offers similar tools by hand, plus generated scenes, clothing on models and short videos. Delivery apps, print-on-demand firms, car marketplaces and large shops are typical users. What comes out is an image at the size and style the platform requires. The rules need testing first, since strong enhancement can make food or a used item look better than it is.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It corrects low-quality uploads automatically inside a platform and can enlarge images for print, up to 559 megapixels on business plans. An assistant has no place in that upload queue.",
+    "assistantInstead": "If you have a few blurry photos, try an assistant or your phone editor first, then retake the picture if it still looks poor."
+  },
+  "bestFor": "Marketplaces, delivery apps and print services receiving thousands of uneven photos from other people.",
+  "notFor": "A small shop without a developer that mainly wants easy phone editing.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "A free trial gives 50 credits and 50 API credits. Essentials and Pro are paid monthly and Business is quoted; the prices were not readable on the page, though the vendor blog says plans start at $9 a month. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Photoroom",
+    "Cloudinary",
+    "Presti"
+  ],
+  "useCases": [
+    {
+      "slug": "product-photography",
+      "fitScore": 84,
+      "bestFor": "Cleaning up pictures supplied by many different sellers.",
+      "limitations": "The main benefit needs a developer, and too much enhancement can mislead buyers.",
+      "implementationNote": "Collect 200 typical bad uploads, agree rules for each type and have a person approve the results before going live."
+    },
+    {
+      "slug": "photo-editing",
+      "fitScore": 70,
+      "bestFor": "Enlarging and sharpening small images for print or zoom.",
+      "limitations": "It does not replace layered manual retouching.",
+      "implementationNote": "Compare enlarged files at print size, especially text and faces."
+    }
+  ],
+  "evidence": "Vendor sources only: the delivery app Rappi reports 42 per cent less editing time and restaurant onboarding cut from 9 days to 1.2 after connecting the API.",
+  "sources": [
+    "https://claid.ai/pricing",
+    "https://claid.ai/customers/case-study/rappi-food-delivery",
+    "https://claid.ai/blog/article/ai-product-photo-tools/"
+  ],
+  "checkedAt": "2026-12-19"
+}

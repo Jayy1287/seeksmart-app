@@ -1,0 +1,61 @@
+{
+  "slug": "botika",
+  "name": "Botika",
+  "vendor": "Botika",
+  "websiteUrl": "https://botika.com",
+  "slice": "ecommerce-growth",
+  "categorySlug": "image-generation",
+  "shortDescription": "Puts clothes from flat, hanger or mannequin photos on to generated models for product pages and campaigns.",
+  "longDescription": "Botika is made for clothing sellers who have photos of garments but no budget for repeated model shoots. You upload a flat lay, hanger or ghost mannequin picture, choose from more than 150 generated models, then set the pose, background and framing. It returns matching front, detail and lifestyle images, and can make short videos. A whole collection can be processed together with the same model so the shop looks consistent. E-commerce and studio teams at fashion brands are the main users. Staff need to check prints, logos, length and fit, because the picture shows a plausible garment and not how it really hangs.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It is built only for garments, with a fixed library of models who look the same across a whole collection and controls that keep prints and logos in place. General image tools drift from one picture to the next.",
+    "assistantInstead": "For one or two social posts, an assistant with image generation can dress a model well enough if you check the garment closely."
+  },
+  "bestFor": "Clothing brands and online boutiques launching dozens of styles at a time from flat or mannequin shots.",
+  "notFor": "Sellers of anything other than fashion, or brands whose customers expect real people in the pictures.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 20,
+  "pricingNote": "Personal is $20 a month, Pro $48 and Max $80, all billed yearly; month-to-month rates are higher but were not readable. A 24-hour trial includes 1,000 credits. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Photoroom",
+    "Claid",
+    "FASHN"
+  ],
+  "useCases": [
+    {
+      "slug": "product-photography",
+      "fitScore": 88,
+      "bestFor": "On-model pictures for a full clothing range without a shoot.",
+      "limitations": "Fashion only, and fit or drape in the image is a guess rather than evidence of how it wears.",
+      "implementationNote": "Test five garments you already shot on real models, including a print and a knit, and compare them side by side."
+    }
+  ],
+  "evidence": "FashionUnited reported in September 2025 that it served over 3,000 fashion brands and had raised $18 million; we found no independent test of image quality.",
+  "sources": [
+    "https://botika.com/",
+    "https://botika.com/pricing",
+    "https://fashionunited.com/news/business/how-botika-is-transforming-brand-content-creation-with-ai-powered-fashion-photography/2025090568093"
+  ],
+  "checkedAt": "2026-12-19"
+}

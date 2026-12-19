@@ -1,0 +1,75 @@
+{
+  "slug": "local-falcon",
+  "name": "Local Falcon",
+  "vendor": "Local Falcon",
+  "websiteUrl": "https://www.localfalcon.com",
+  "slice": "search-visibility",
+  "categorySlug": "marketing",
+  "shortDescription": "Maps exactly where a business ranks on Google Maps and in AI answers from dozens of points across an area.",
+  "longDescription": "Local Falcon runs the same search from a grid of points across a town and colours each one by where the business appears. The result shows the streets where customers can find you and where a rival takes over. Similar scans cover ChatGPT, Gemini and Google's AI answers for each location. Scans can be scheduled, compared over time and sent as reports, and an alert service watches the Google profile for edits. An agent can act on the findings in connected tools. Search consultants, agencies and multi-branch firms use it to prove whether local work is paying off.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It repeats a search from many map points and stores every result by location and date. An assistant answers from one place and cannot show how your ranking changes three streets away.",
+    "assistantInstead": "If customers already find you and you only need better wording on your Google profile, ask ChatGPT or Claude to write it."
+  },
+  "bestFor": "Agencies and multi-branch firms that need precise local ranking evidence, branch by branch.",
+  "notFor": "Owners who want step-by-step guidance or a full listings service; this mainly measures.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "consulting-and-agencies",
+    "local-services",
+    "retail-and-hospitality",
+    "dental-and-veterinary"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 24.99,
+  "pricingNote": "Starter $24.99 a month for 7,500 credits, Basic $49.99, Pro $99.99, Premium $199.99; each map point checked uses credits and unused ones expire. Free credits on sign-up. Checked 19 December 2026.",
+  "integrations": [
+    "Looker Studio",
+    "Zapier",
+    "n8n",
+    "MCP server"
+  ],
+  "alternatives": [
+    "Localo",
+    "BrightLocal",
+    "Grid My Business"
+  ],
+  "useCases": [
+    {
+      "slug": "ai-search-visibility",
+      "fitScore": 80,
+      "bestFor": "Checking AI recommendations branch by branch rather than for the brand as a whole.",
+      "limitations": "Suited to local businesses only; large grids use credits quickly.",
+      "implementationNote": "Scan one branch and three searches monthly, then widen once you know the credit cost."
+    },
+    {
+      "slug": "local-reputation",
+      "fitScore": 70,
+      "bestFor": "Finding the streets where a rival's listing beats yours.",
+      "limitations": "Shows position more than it repairs listings or gathers reviews.",
+      "implementationNote": "Run a scan before and after any change to the profile so you can see what helped."
+    }
+  ],
+  "evidence": "HackerNoon's 2026 comparison of ten local search tools names it best dedicated map-rank visualiser, while noting that it covers tracking and analysis rather than the whole job.",
+  "sources": [
+    "https://www.localfalcon.com/pricing",
+    "https://www.localfalcon.com/features",
+    "https://hackernoon.com/10-of-the-best-local-seo-tools-for-multi-location-agencies-in-2026"
+  ],
+  "checkedAt": "2026-12-19"
+}

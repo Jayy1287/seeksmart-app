@@ -1,0 +1,65 @@
+{
+  "slug": "datarails",
+  "name": "Datarails",
+  "vendor": "Datarails",
+  "websiteUrl": "https://www.datarails.com",
+  "shortDescription": "Pulls ledger, payroll and sales data into one finance database while the team keeps working in Excel.",
+  "longDescription": "Datarails gathers figures from accounting, HR and sales systems, maps different charts of accounts to one structure, and feeds the finance team's own Excel models from it. It handles currency translation, intercompany eliminations, budget submissions, approvals and version control, so the monthly pack is refreshed rather than rebuilt. Its agents answer questions on the consolidated numbers, explain differences against budget and produce slides, PDFs or Excel files. Cash management, month-end close and a 13-week cash forecast are sold as further solutions. Typical users are finance teams of two to fifteen people in mid-sized companies. A controller should check commentary and mappings before anything reaches the board.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It keeps a governed copy of ledger, HR and sales data with eliminations, currency rules and permissions, and refreshes existing Excel reports from it. An assistant sees only the files you paste and cannot hold an approved version.",
+    "assistantInstead": "If you run one company on one ledger, export the trial balance and budget and let an assistant draft the variance notes."
+  },
+  "bestFor": "Mid-sized finance teams with several entities or systems who want to keep their Excel models.",
+  "notFor": "Single-entity small firms, and groups that want planning done by hundreds of staff outside finance.",
+  "audience": [
+    "mid-market"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only. Professional covers 2 users and 1 integration, Premium 5 and 2, Expert 15 and 3. Checked 19 December 2026.",
+  "integrations": [
+    "Microsoft Excel"
+  ],
+  "alternatives": [
+    "Cube",
+    "Vena",
+    "Abacum"
+  ],
+  "useCases": [
+    {
+      "slug": "fp-a-reporting",
+      "fitScore": 88,
+      "bestFor": "Monthly packs and budget variance reports built on existing spreadsheets.",
+      "limitations": "User and integration limits are tight on the lower plans, and the price needs a sales call.",
+      "implementationNote": "Rebuild one existing monthly report first and reconcile it to the ledger before adding agents."
+    },
+    {
+      "slug": "cash-flow-forecasting",
+      "fitScore": 73,
+      "bestFor": "A 13-week forecast for a group already using Datarails for reporting.",
+      "limitations": "Sold as an additional solution, not the reason to buy it.",
+      "implementationNote": "Load receivables ageing, payment runs and payroll dates, then review misses weekly."
+    }
+  ],
+  "evidence": "CFO Dive reported a $70 million Series C in January 2026, over 400 staff, and more than half of 2025 growth from newer products such as close and cash management.",
+  "sources": [
+    "https://www.datarails.com/",
+    "https://www.datarails.com/pricing/",
+    "https://www.cfodive.com/news/finance-tech-firm-datarails-raises-70m-rolls-ai-agents/810174/"
+  ],
+  "checkedAt": "2026-12-19",
+  "slice": "financial-planning",
+  "categorySlug": "finance",
+  "industries": []
+}

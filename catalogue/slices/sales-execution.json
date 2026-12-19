@@ -1,0 +1,235 @@
+{
+  "slice": "sales-execution",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most with the work around a sale: logging calls and emails, spotting deals that have gone quiet, coaching from real conversations and drafting answers to long tenders from approved material. It does not replace judgement about price, trust or whether to bid, and it performs badly where customer records or past answers are poor. Most results quoted by vendors are their own, so test on past deals before paying for a year.",
+  "useCases": [
+    {
+      "slug": "crm-update-automation",
+      "outcome": "Customer records show what was said, agreed and promised, without anyone typing it in after hours.",
+      "painPoints": [
+        "Notes stay in inboxes, notebooks and people's heads",
+        "Managers plan from records that are weeks old",
+        "A customer's history is lost when a salesperson leaves"
+      ],
+      "requiredInputs": [
+        "A mailbox and calendar for each salesperson",
+        "A CRM, or a decision to start one",
+        "A short list of fields that really matter"
+      ],
+      "successMetrics": [
+        "Share of deals with a next step and date",
+        "Share of meetings logged within a day",
+        "Hours a week spent on data entry"
+      ],
+      "implementationSteps": [
+        "Cut the required fields to five or fewer",
+        "Connect mail and calendar for two or three people",
+        "Check the entries weekly and correct the matching rules",
+        "Extend to the team once errors are rare"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I never get round to writing up my customer calls",
+        "Our customer list is a mess and half of it is out of date",
+        "Someone left and nobody knows what they promised clients",
+        "I spend Friday afternoons typing notes into the system",
+        "I keep forgetting who I was supposed to ring back",
+        "All our customer history is buried in people's emails",
+        "Is there something that fills in the customer database for me?"
+      ]
+    },
+    {
+      "slug": "sales-and-service-agents",
+      "outcome": "New enquiries get a prompt, accurate first reply and reach the right person with the history attached.",
+      "painPoints": [
+        "Enquiries wait until somebody is free",
+        "Staff answer the same early questions again and again",
+        "Sales and support cannot see each other's conversations"
+      ],
+      "requiredInputs": [
+        "Clean contact and lead records",
+        "Approved answers and clear rules on what must go to a person",
+        "Someone responsible for checking the agent's work"
+      ],
+      "successMetrics": [
+        "Time to first reply",
+        "Share of handed-over enquiries that staff accept as genuine",
+        "Cost per qualified enquiry"
+      ],
+      "implementationSteps": [
+        "Choose one enquiry source and write the hand-over rules",
+        "Run the agent as a drafter with human approval",
+        "Compare its results with staff for a month",
+        "Allow it to reply alone only on safe topics"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-8 weeks",
+      "asks": [
+        "People fill in our form and we take days to reply",
+        "We get lots of enquiries but most go nowhere",
+        "I want something to answer new customers while I'm on a job",
+        "My staff waste time on people who were never going to buy",
+        "Customers have to repeat themselves every time they contact us",
+        "Can a computer work out which enquiries are worth ringing first?",
+        "We can't afford another salesperson but we can't keep up"
+      ]
+    },
+    {
+      "slug": "sales-call-coaching",
+      "outcome": "Managers coach from real conversations and see which deals need help while there is still time.",
+      "painPoints": [
+        "Managers can sit in on only a few calls",
+        "Deals are called certain, then vanish at the end of the month",
+        "New starters copy whoever happens to sit next to them"
+      ],
+      "requiredInputs": [
+        "Recorded calls or visits, with proper consent",
+        "A simple description of a good conversation",
+        "Manager time set aside every week"
+      ],
+      "successMetrics": [
+        "Win rate",
+        "Time for a new starter to reach target",
+        "Share of deals that slip past their expected date"
+      ],
+      "implementationSteps": [
+        "Check recording and consent rules, and tell staff how recordings will be used",
+        "Agree three things every good call includes",
+        "Review two calls per person each week",
+        "Track one behaviour for a quarter before adding more"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "4-8 weeks",
+      "asks": [
+        "My sales people say it's going well but nothing closes",
+        "I can't go out on every visit with my team",
+        "How do I find out what my best seller does differently?",
+        "New staff take months to get any good at selling",
+        "I was sure that customer would buy and then they went silent",
+        "I want to listen back to calls and see where we lose people",
+        "We keep missing our monthly target and I don't know why"
+      ]
+    },
+    {
+      "slug": "proposal-and-rfp-response",
+      "outcome": "Complete, accurate bids go in on time, built from answers the business has already checked.",
+      "painPoints": [
+        "The same questions are rewritten from scratch each time",
+        "Experts are chased for answers near the deadline",
+        "Bids fail because a requirement or certificate was missed"
+      ],
+      "requiredInputs": [
+        "Past bids and their scores",
+        "Approved company facts, policies and case studies",
+        "Named people who can sign off answers"
+      ],
+      "successMetrics": [
+        "Hours spent per bid",
+        "Share of bids won",
+        "Bids rejected for missing or wrong information"
+      ],
+      "implementationSteps": [
+        "Gather your ten best past responses and remove anything outdated",
+        "Test a tool on a tender you have already submitted",
+        "Have an expert check every claim, price and promise",
+        "Save approved answers with an owner and review date"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "The council wants a 60-page form filled in and I don't know where to start",
+        "A big customer sent us a spreadsheet with 300 security questions",
+        "We keep answering the same questions on every tender",
+        "I only hear about public contracts after they've closed",
+        "We lost a bid because we forgot one document",
+        "Writing proposals eats up all my evenings",
+        "How do small firms win government work?"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "keep-deal-records-current",
+      "name": "Keep deal records current without typing",
+      "description": "Connect mailboxes, calendars and calls to the CRM so contacts, meetings and next steps are filed as work happens.",
+      "painPoint": "Records are out of date because updating them is the job everybody puts off.",
+      "expectedBenefit": "Less evening administration and a list of open deals that a manager can believe.",
+      "startingPoint": "Pick three salespeople and automate email and meeting logging only.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Share of open deals with a dated next step",
+        "Meetings logged within one day"
+      ],
+      "businessFunction": "sales",
+      "industries": [
+        "saas-teams",
+        "consulting-and-agencies",
+        "professional-services",
+        "technology-and-cybersecurity"
+      ],
+      "useCases": [
+        "crm-update-automation",
+        "meeting-summaries"
+      ]
+    },
+    {
+      "slug": "coach-field-sellers-from-recordings",
+      "name": "Coach field sellers without riding along",
+      "description": "Record customer visits with consent, score them against your own sales steps and discuss one improvement a week.",
+      "painPoint": "Managers cannot attend most home, showroom or site visits, so weak habits go unseen.",
+      "expectedBenefit": "More regular coaching and quicker progress for new sellers, without extra travel.",
+      "startingPoint": "Ask two willing sellers to record ten visits after checking consent rules.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "4-8 weeks",
+      "successMetrics": [
+        "Close rate per seller",
+        "Coaching sessions held each week"
+      ],
+      "businessFunction": "sales",
+      "industries": [
+        "local-services",
+        "construction-and-engineering",
+        "automotive-and-mobility",
+        "real-estate"
+      ],
+      "useCases": [
+        "sales-call-coaching"
+      ]
+    },
+    {
+      "slug": "answer-more-tenders",
+      "name": "Answer more tenders with the same team",
+      "description": "Build a library of approved answers, find suitable notices early and draft each response from checked material.",
+      "painPoint": "Every bid starts from a blank page and good opportunities are skipped for lack of time.",
+      "expectedBenefit": "More suitable bids submitted, with fewer missed requirements.",
+      "startingPoint": "Re-run one finished tender through a tool and compare its draft with what you sent.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 weeks",
+      "successMetrics": [
+        "Hours per bid",
+        "Share of bids won",
+        "Bids rejected on compliance"
+      ],
+      "businessFunction": "sales",
+      "industries": [
+        "technology-and-cybersecurity",
+        "construction-and-engineering",
+        "professional-services",
+        "human-resources-and-staffing"
+      ],
+      "useCases": [
+        "proposal-and-rfp-response"
+      ]
+    }
+  ],
+  "gaps": "The session's web search limit ran out partway, so later scouting relied on vendor sites opened directly. Local tools for India, East Asia, Latin America, Africa and Arabic-speaking markets were not properly covered: LeadSquared's site refused access. PandaDoc and Pipedrive could not be read either, so there is no simple proposal tool here for very small firms. G2 and Capterra refused access, which leaves most tender tools on vendor evidence. Day AI, Qwilr, Conveyor, Clari and Salesloft were noted or opened but not fully assessed."
+}

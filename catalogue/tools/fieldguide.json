@@ -1,0 +1,68 @@
+{
+  "slug": "fieldguide",
+  "name": "Fieldguide",
+  "vendor": "Fieldguide",
+  "websiteUrl": "https://www.fieldguide.com/",
+  "slice": "tax-and-audit",
+  "categorySlug": "finance",
+  "shortDescription": "Engagement platform for audit and advisory firms where AI agents run first-pass testing and people approve each step.",
+  "longDescription": "Fieldguide is where an audit or advisory firm runs an engagement: client requests, evidence, workpapers, review and reporting in one place. Its agents work inside that record. They assemble the plan, test samples against evidence, check files for gaps and draft financial statements that tie to the trial balance. In controls testing, the auditor approves the plan, sees every sample and check, and missing support shows as an open request instead of a pass. Clients use one portal to upload documents. Firms use it for financial audits, SOX, IT risk and security work. Licensed practitioners review and sign everything.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "The agents act inside the engagement file, with the firm's methodology, client requests, approvals and a record tying each result to its evidence. An assistant has none of that state, so its work would have to be rebuilt as workpapers.",
+    "assistantInstead": "For drafting a request list or explaining a control test, an assistant is enough; you then paste the result into your own file."
+  },
+  "bestFor": "Audit and advisory firms ready to move whole engagements, with client portal and workpapers, onto one system.",
+  "notFor": "Firms that only want a helper in Excel, or a sole practitioner with a few small audits a year.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "consulting-and-agencies",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; sold through a demo and quote. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "DataSnipper",
+    "Caseware",
+    "CCH Axcess"
+  ],
+  "useCases": [
+    {
+      "slug": "audit-automation",
+      "fitScore": 88,
+      "bestFor": "Running the full audit, from requests to testing and review, in one file.",
+      "limitations": "Moving methodology and clients across is a project, and agents for SOX cover four control types so far.",
+      "implementationNote": "Move one service line first, ideally recurring controls work, before financial audits."
+    },
+    {
+      "slug": "compliance-evidence-collection",
+      "fitScore": 80,
+      "bestFor": "Collecting and testing client evidence for SOX and IT risk engagements.",
+      "limitations": "Built for firms that assess others more than for a company preparing itself.",
+      "implementationNote": "Set the client portal request list early and reuse it each year."
+    }
+  ],
+  "evidence": "Trade press reports KPMG and Grant Thornton Advisors as partners and a $75 million funding round in February 2026; the firm says half of the top 100 US accounting firms use it.",
+  "sources": [
+    "https://www.fieldguide.com/",
+    "https://www.cpapracticeadvisor.com/2026/12/08/fieldguide-launches-field-auditor-for-sox-brings-ai-agents-to-tax/195446/",
+    "https://www.cpapracticeadvisor.com/2026/02/02/fieldguide-raises-75m-series-c-round-to-boost-audit-and-advisory-firms-agentic-ai-capabilities/177323/"
+  ],
+  "checkedAt": "2026-12-19"
+}

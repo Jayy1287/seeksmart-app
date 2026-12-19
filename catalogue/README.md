@@ -26,8 +26,9 @@ it stopped, because every decided tool already has its file.
 > curl. Spawn no other agents. Final reply under 120 words: counts, hardest calls,
 > gaps.
 
-Run about six to eight researchers at a time. One slice costs roughly 300,000
-tokens and 5 to 10 minutes.
+Run seven researchers at a time. Claude Code allows 200 web searches per turn, shared by
+all of them, so add "Use at most 26 web searches" to each prompt and start the next
+batch in a new turn. One slice costs roughly 300,000 tokens and 10 to 30 minutes.
 
 ## Plan
 1. [x] Standard, taxonomy, checker

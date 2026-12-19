@@ -1,0 +1,65 @@
+{
+  "slug": "trovata",
+  "name": "Trovata",
+  "vendor": "Trovata, Inc.",
+  "websiteUrl": "https://trovata.io",
+  "shortDescription": "Collects balances and transactions from corporate banks by direct link and forecasts cash from that history.",
+  "longDescription": "Trovata takes over the bank connections of a corporate treasury team and stores every balance and transaction in one consistent format. Staff tag transactions with rules, build direct-method cash flow reports, set the daily cash position and run forecasts whose models learn from past bank data. Chat answers questions on what moved and why, while scheduled agents send daily cash reports with the differences explained. Payments, reconciliation and a data feed for other systems are included, and a larger treasury edition adds debt, hedging and in-house banking. Corporate treasury teams of one to ten people are the usual users. Treasury should test forecasts against actuals before borrowing or investing on them.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It maintains managed bank links, keeps up to a million tagged transactions in the base plan, and runs forecast models on that history each day. An assistant has no bank feed and no stored history.",
+    "assistantInstead": "If you bank with one provider and only need last month explained, export the transactions and ask an assistant to group them."
+  },
+  "bestFor": "Corporate treasury teams with many accounts who want cash visibility without a large treasury project.",
+  "notFor": "Small firms, given the entry price, and groups whose banks are mainly local ones outside its coverage.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Check coverage for each of your banks; the named customers seen are mostly US companies."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 2000,
+  "pricingNote": "Base package is $24,000 a year, shown here as $2,000 a month, for 1 bank, 100 accounts and 10 users. The full treasury edition is by quote. Checked 19 December 2026.",
+  "integrations": [
+    "NetSuite",
+    "FloQast",
+    "SAP S/4HANA",
+    "BlackLine"
+  ],
+  "alternatives": [
+    "Kyriba",
+    "Agicap",
+    "Nilus"
+  ],
+  "useCases": [
+    {
+      "slug": "cash-flow-forecasting",
+      "fitScore": 87,
+      "bestFor": "Treasury forecasting from tagged multi-bank history.",
+      "limitations": "The base package covers one bank; more banks and invoice links cost extra.",
+      "implementationNote": "Get tagging of the top 20 cash flows right first, because reports and forecasts both depend on it."
+    }
+  ],
+  "evidence": "Treasury staff at Lemonade, Eversana and Cloud Software Group are named in its case studies; an outside December 2026 buyer guide lists it as the one compared tool with a published price.",
+  "sources": [
+    "https://trovata.io/",
+    "https://trovata.io/pricing/",
+    "https://trovata.io/trovata-ai/",
+    "https://trovata.io/cash-forecasting/",
+    "https://dupple.com/learn/best-treasury-management-software"
+  ],
+  "checkedAt": "2026-12-19",
+  "slice": "financial-planning",
+  "categorySlug": "finance",
+  "industries": []
+}

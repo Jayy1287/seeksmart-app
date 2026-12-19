@@ -1,0 +1,62 @@
+{
+  "slug": "vena",
+  "name": "Vena",
+  "vendor": "Vena Solutions",
+  "websiteUrl": "https://www.venasolutions.com",
+  "shortDescription": "Puts a controlled database, approvals and agents behind Excel for budgeting, reporting and month-end close.",
+  "longDescription": "Vena keeps Excel as the screen and moves the data behind it into a central database with workflow, permissions and a record of who submitted what. Finance sends budget templates to departments, gathers replies, runs what-if scenarios and produces reports in Excel, PowerPoint or Power BI. Its agents work on the structured model and answer questions in Microsoft Teams and Excel. Account reconciliation and close tasks can run on the same system. Mid-sized organisations that already live in Microsoft 365, including charities and public bodies, are the natural users. Finance should review agent answers and any commentary before circulation.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It collects budgets from dozens of managers into one database with approvals and change history while they work in Excel. Copilot or a chat assistant edits a single workbook and cannot govern that process.",
+    "assistantInstead": "If the budget is one workbook kept by one or two people, use an assistant in Excel and skip the platform."
+  },
+  "bestFor": "Microsoft 365 organisations with many budget holders and an Excel process that works but is hard to control.",
+  "notFor": "Google Sheets teams, and small firms without a formal budget round.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Professional and Complete plans, both by quote; non-profits may get a discount. Agents are in both. Checked 19 December 2026.",
+  "integrations": [
+    "Microsoft Excel",
+    "Microsoft Teams",
+    "Microsoft PowerPoint",
+    "Power BI"
+  ],
+  "alternatives": [
+    "Datarails",
+    "Cube",
+    "Prophix"
+  ],
+  "useCases": [
+    {
+      "slug": "fp-a-reporting",
+      "fitScore": 85,
+      "bestFor": "Collecting and approving budgets from many departments in Excel templates.",
+      "limitations": "Depends on Excel skill, and dashboards cost more through the Complete plan.",
+      "implementationNote": "Tidy account and department lists first, then pilot one template with three budget holders."
+    }
+  ],
+  "evidence": "Nucleus Research placed Vena among the leaders in its February 2026 performance management matrix, and a G2 editor picked it for Excel-based teams from user reviews.",
+  "sources": [
+    "https://www.venasolutions.com/",
+    "https://www.venasolutions.com/resources/pricing",
+    "https://nucleusresearch.com/news/nucleus-research-releases-2026-cpm-technology-value-matrix/",
+    "https://learn.g2.com/best-fpa-software"
+  ],
+  "checkedAt": "2026-12-19",
+  "slice": "financial-planning",
+  "categorySlug": "finance",
+  "industries": []
+}

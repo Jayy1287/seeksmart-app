@@ -1,0 +1,8 @@
+{
+  "slug": "vizard",
+  "name": "Vizard",
+  "websiteUrl": "https://vizard.ai",
+  "slice": "video-editing",
+  "reason": "Cuts long videos into captioned vertical clips much as OpusClip does, with social scheduling on top. OpusClip has the stronger proof, including a pick in Zapier's December 2026 test and broadcast use at Audacy, so listing both would add a near duplicate.",
+  "checkedAt": "2026-12-19"
+}

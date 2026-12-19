@@ -1,0 +1,78 @@
+{
+  "slug": "evaluagent",
+  "name": "evaluagent",
+  "vendor": "evaluagent",
+  "websiteUrl": "https://www.evaluagent.com",
+  "slice": "phone-voice-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Scores every contact-centre conversation against your own checklist and turns the gaps into tracked coaching.",
+  "longDescription": "evaluagent pulls calls, chats and emails from the contact centre system, transcribes them and scores each one against the quality form a manager has built. Human reviewers can check and correct the scores, hold calibration sessions and let agents dispute a result. Low marks become coaching tasks that are assigned and followed up. A higher plan adds reasons for contact, sentiment and signs that a customer may be vulnerable. The same checks can be run on chatbots and voice bots to find invented answers or poor handovers. UK utilities, insurers and outsourcers are among its customers.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It collects and scores all conversations automatically, with calibration, agent appeals and an audit trail that a one-off transcript review lacks.",
+    "assistantInstead": "For checking ten transcripts against a scorecard once a month, a general assistant is quick and cheaper."
+  },
+  "bestFor": "Quality teams in centres of roughly 30 to several hundred agents that need a published price and human review.",
+  "notFor": "Managers who want prompts on screen during the call, or tiny teams where a supervisor hears most calls anyway.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "energy-and-utilities",
+    "insurance-operations",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "UK-rooted supplier with EU and US hosting."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 35,
+  "pricingNote": "AutoQM from $35 per user a month; $65 with conversation analysis; per-conversation pricing on request. Sold by quote, no self-service sign-up. Checked 2026-12-19.",
+  "integrations": [
+    "Genesys Cloud",
+    "NICE CXone",
+    "Five9",
+    "Talkdesk",
+    "Amazon Connect",
+    "Salesforce",
+    "Zendesk",
+    "RingCentral"
+  ],
+  "alternatives": [
+    "CallMiner",
+    "Observe.AI",
+    "Scorebuddy",
+    "Callbi"
+  ],
+  "useCases": [
+    {
+      "slug": "call-centre-quality",
+      "fitScore": 88,
+      "bestFor": "Replacing spreadsheet scoring with full coverage, appeals and coaching.",
+      "limitations": "It works after the conversation ends, so it cannot help an agent during a difficult call.",
+      "implementationNote": "Have the software and two reviewers score the same 100 calls, then reword questions where they differ."
+    },
+    {
+      "slug": "customer-feedback-analysis",
+      "fitScore": 70,
+      "bestFor": "Finding the reasons people call and what frustrates them without sending a survey.",
+      "limitations": "These reports need the $65 plan, and predicted satisfaction scores are estimates.",
+      "implementationNote": "Compare predicted scores with real survey answers for a month before reporting them."
+    }
+  ],
+  "evidence": "Vendor sources only: energy supplier E, with 75 to 125 seats, reports calls checked per reviewer rising from eight or nine to 17 a day.",
+  "sources": [
+    "https://www.evaluagent.com",
+    "https://www.evaluagent.com/pricing/",
+    "https://www.evaluagent.com/case-studies/e-gas-and-electricity/"
+  ],
+  "checkedAt": "2026-12-19"
+}

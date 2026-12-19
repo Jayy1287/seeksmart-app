@@ -1,0 +1,71 @@
+{
+  "slug": "tastewise",
+  "name": "Tastewise",
+  "vendor": "Tastewise",
+  "websiteUrl": "https://tastewise.io",
+  "slice": "customer-insight",
+  "categorySlug": "research",
+  "shortDescription": "Tracks menus, home cooking, shop sales and social posts to show food companies which dishes and flavours are rising.",
+  "longDescription": "Tastewise is built only for food and drink. It joins restaurant menus, recipes, consumer panels, product launches and social posts, with shop sales from NIQ as a separate connection. A development chef can see whether a flavour is growing at home but absent from menus. A sales team can prepare evidence for a particular retailer or restaurant chain. Agents watch chosen categories and send an alert when demand changes, while panels made by AI give an early reaction to a concept. Customers shown include Kraft Heinz, Donatos and Newly Weds Foods. Outputs are charts, briefs and sales decks.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It tracks dishes across menus, recipes, panels and posts over time and recognises the same food under different names. An assistant can quote trend articles but has no comparable counts to check.",
+    "assistantInstead": "For a one-off menu idea, ask an assistant for recent food trend reports and check what nearby competitors serve."
+  },
+  "bestFor": "Food manufacturers, ingredient suppliers and restaurant chains planning launches or pitching to buyers.",
+  "notFor": "Independent cafes, non-food brands, and teams that only want to test one finished recipe with local diners.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "agriculture-and-food",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Coverage is sold by market, so confirm the depth of data for your country before buying."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Custom quote based on modules and countries covered. Checked 19 December 2026.",
+  "integrations": [
+    "NIQ",
+    "Salesforce"
+  ],
+  "alternatives": [
+    "Datassential",
+    "Mintel",
+    "Black Swan Data"
+  ],
+  "useCases": [
+    {
+      "slug": "consumer-market-research",
+      "fitScore": 84,
+      "bestFor": "Spotting rising flavours, dishes and eating needs before planning a food launch.",
+      "limitations": "Food and drink only, and online interest can fade before a product reaches the shelf.",
+      "implementationNote": "Check three past trends you already understand to see when its data would have warned you."
+    },
+    {
+      "slug": "market-intelligence",
+      "fitScore": 78,
+      "bestFor": "Building category evidence for meetings with retailers and restaurant chains.",
+      "limitations": "Retail sales figures rely on the NIQ link, which may need its own agreement.",
+      "implementationNote": "Prepare one real buyer meeting with it and ask the buyer which charts were new to them."
+    }
+  ],
+  "evidence": "Vendor sources only: case studies name Country Maid, Donatos and Newly Weds Foods, the last using it for more than 350 client projects a year.",
+  "sources": [
+    "https://tastewise.io/",
+    "https://tastewise.io/pricing",
+    "https://tastewise.io/customer-stories"
+  ],
+  "checkedAt": "2026-12-19"
+}

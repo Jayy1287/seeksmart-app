@@ -1,0 +1,77 @@
+{
+  "slug": "shovels",
+  "name": "Shovels",
+  "vendor": "Shovels",
+  "websiteUrl": "https://www.shovels.ai",
+  "slice": "sales-prospecting",
+  "categorySlug": "sales",
+  "shortDescription": "Turns United States building permits into searchable leads, showing who is building, where and with which contractor.",
+  "longDescription": "Shovels gathers building permits, zoning decisions, contractor licences and property records from more than 4,150 local authorities in the United States. AI sorts each permit by type, such as solar, roofing or a new home, and links it to the contractor and address. Users search on a map or in plain English, then export the results or pull them into a spreadsheet or their own system. Building material suppliers, equipment firms, home service companies and property investors use it to find active contractors and early signs of a project, instead of checking council websites one by one.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It holds over 217 million permits collected directly from local offices, some of them offline, and adds about 7 million a month. An assistant cannot search thousands of separate council systems.",
+    "assistantInstead": "If you work in one town, its permit website is probably free; ask ChatGPT or Claude to help you sort the download."
+  },
+  "bestFor": "Suppliers and service firms selling to builders, roofers, solar installers or owners of buildings being altered.",
+  "notFor": "Anyone outside the United States, or a sole trader working in one small area.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "construction-and-engineering",
+    "real-estate",
+    "local-services",
+    "energy-and-utilities",
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Covers United States jurisdictions only."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 599,
+  "pricingNote": "Free plan with 500 credits a month and one year of records, without downloads. Basic is $599 a month for one seat and Pro $999 for two. Checked 19 December 2026.",
+  "integrations": [
+    "Google Sheets",
+    "Snowflake",
+    "Databricks",
+    "BigQuery",
+    "ArcGIS"
+  ],
+  "alternatives": [
+    "ConstructConnect",
+    "Dodge",
+    "BuildZoom"
+  ],
+  "useCases": [
+    {
+      "slug": "lead-enrichment",
+      "fitScore": 83,
+      "bestFor": "Finding contractors and sites by the permits they have just pulled.",
+      "limitations": "United States only, coverage varies by town, and paid plans are dear for a single trade firm.",
+      "implementationNote": "Check the coverage dashboard for your counties and test the free plan before paying for downloads."
+    },
+    {
+      "slug": "market-intelligence",
+      "fitScore": 74,
+      "bestFor": "Watching where building work is rising or slowing.",
+      "limitations": "Some towns publish late, so recent months can look quieter than they are.",
+      "implementationNote": "Compare the same towns year on year and allow for reporting delay."
+    }
+  ],
+  "evidence": "Analyst firm Sacra describes Esri, Precisely and Regrid distributing its permit data inside their own mapping and property products.",
+  "sources": [
+    "https://www.shovels.ai/",
+    "https://www.shovels.ai/pricing",
+    "https://sacra.com/chat/h/65c96257-b69b-4d72-b50b-ffc5613f0a3a/"
+  ],
+  "checkedAt": "2026-12-19"
+}

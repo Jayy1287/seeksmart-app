@@ -1,0 +1,75 @@
+{
+  "slug": "helium-10",
+  "name": "Helium 10",
+  "vendor": "Helium 10",
+  "websiteUrl": "https://www.helium10.com",
+  "slice": "ecommerce-growth",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Shows Amazon sellers what shoppers search for and what rivals rank on, then builds listings around those words.",
+  "longDescription": "Helium 10 is a toolkit for people who sell on Amazon, with further tools for Walmart and TikTok Shop. A seller enters a product idea or a rival's listing and sees estimated demand, search phrases and ranking positions. The listing builder turns chosen phrases into a title, bullet points and description, and can send changes to the store. Other tools track rankings, alert the seller when a listing changes, and cover stock, profit and adverts. Sole traders use the basic plan, while brands and agencies use larger ones. Sales and search figures are estimates, so they should guide a decision and not settle it.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It holds its own daily-updated estimates of marketplace searches, rankings and rival listings, and watches your listings for changes. An assistant cannot see Amazon search volume.",
+    "assistantInstead": "If you already know your search terms, an assistant can write a clear Amazon title and bullet points for nothing extra."
+  },
+  "bestFor": "Amazon sellers choosing new products or trying to rank higher with existing ones.",
+  "notFor": "Shops selling only through their own website, or hobby sellers with a few items.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 129,
+  "pricingNote": "Platinum is $129 a month and Diamond $359, or $99 and $279 a month on yearly billing; Enterprise starts at $1,499. The browser extension can be tried free. Checked 19 December 2026.",
+  "integrations": [
+    "Amazon",
+    "Walmart",
+    "TikTok Shop"
+  ],
+  "alternatives": [
+    "Jungle Scout",
+    "SellerSprite",
+    "DataHawk"
+  ],
+  "useCases": [
+    {
+      "slug": "product-catalogue-content",
+      "fitScore": 82,
+      "bestFor": "Writing Amazon listings from real search terms.",
+      "limitations": "Useful for a few marketplaces only, and stuffing in keywords makes listings read badly.",
+      "implementationNote": "Rewrite one slow-selling listing, note its rank for ten phrases and compare after four weeks."
+    },
+    {
+      "slug": "market-intelligence",
+      "fitScore": 76,
+      "bestFor": "Checking demand and rivals before ordering stock.",
+      "limitations": "Sales and search numbers are estimates and can be wrong for small niches.",
+      "implementationNote": "Check any promising product against supplier cost, fees and reviews before placing an order."
+    }
+  ],
+  "evidence": "The Chrome Web Store shows about 1 million users and 4.1 out of 5 from 770 ratings, with an update on 18 December 2026.",
+  "sources": [
+    "https://www.helium10.com/",
+    "https://www.helium10.com/pricing/",
+    "https://www.helium10.com/tools/listing-optimization/listing-builder/",
+    "https://chromewebstore.google.com/detail/helium-10/njmehopjdpcckochcggncklnlmikcbnb"
+  ],
+  "checkedAt": "2026-12-19"
+}

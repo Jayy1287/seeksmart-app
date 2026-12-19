@@ -1,0 +1,72 @@
+{
+  "slug": "agicap",
+  "name": "Agicap",
+  "vendor": "Agicap",
+  "websiteUrl": "https://agicap.com/en/",
+  "shortDescription": "Joins bank accounts, ledgers and invoices across group companies into one daily cash position and forecast.",
+  "longDescription": "Agicap connects a company's banks and finance systems, sorts transactions into categories, and shows actual and forecast cash for each entity and for the group. Forecasts can be viewed by day, by 13 weeks, or by longer periods, and receivables and payables feed straight into them. Optional modules chase late customers, route purchase approvals, pay suppliers and post bank reconciliation entries to the ledger. It also suggests transfers between group accounts, and a connector lets Claude query the figures. Finance directors and treasurers at mid-sized, often European or private-equity-owned groups use it. A named person must still approve payments and judge late-paying customers in the forecast.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It holds live bank connections through open banking, SWIFT and EBICS beside ledger links, so group cash updates itself and payments can be released under approval rules. An assistant cannot log in to your banks.",
+    "assistantInstead": "If you have one or two bank accounts, download the statements and have an assistant sort the lines and project the next quarter."
+  },
+  "bestFor": "Mid-sized groups with several banks and entities that outgrew a shared cash spreadsheet.",
+  "notFor": "Very small firms wanting a monthly plan they can cancel, or treasuries with complex hedging programmes.",
+  "audience": [
+    "mid-market"
+  ],
+  "regions": {
+    "availability": [
+      "europe",
+      "uk-ireland",
+      "north-america"
+    ],
+    "note": "The vendor describes its customers as being across Europe and the US; bank links use local schemes such as BACS and EBICS."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Annual subscription by quote, based on banks, data flows and modules; a buyer guide notes a 12-month minimum. Checked 19 December 2026.",
+  "integrations": [
+    "SAP",
+    "Oracle",
+    "Microsoft Dynamics",
+    "Sage",
+    "Claude"
+  ],
+  "alternatives": [
+    "Embat",
+    "Trovata",
+    "Float"
+  ],
+  "useCases": [
+    {
+      "slug": "cash-flow-forecasting",
+      "fitScore": 88,
+      "bestFor": "Daily and 13-week group cash planning across several banks.",
+      "limitations": "Annual contract and no public price. Category rules need regular care or the forecast drifts.",
+      "implementationNote": "Connect the main operating accounts first, agree cash categories, then add other entities once actuals reconcile."
+    },
+    {
+      "slug": "accounts-receivable",
+      "fitScore": 70,
+      "bestFor": "Reminder schedules whose results feed the cash forecast.",
+      "limitations": "An added module, with less depth than dedicated collections tools.",
+      "implementationNote": "Start with polite pre-due reminders for low-value accounts and keep key customers manual."
+    }
+  ],
+  "evidence": "Tech.eu reported a €45 million Series C in November 2024, and the finance chief of Enterpryze is quoted on using its consolidated view for board decisions.",
+  "sources": [
+    "https://agicap.com/en/",
+    "https://agicap.com/en/pricing/",
+    "https://tech.eu/tag/agicap/",
+    "https://resources.rework.com/tools/erp-finance/best-treasury-management-software-2026"
+  ],
+  "checkedAt": "2026-12-19",
+  "slice": "financial-planning",
+  "categorySlug": "finance",
+  "industries": []
+}

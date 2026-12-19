@@ -1,0 +1,74 @@
+{
+  "slug": "leadfeeder",
+  "name": "Leadfeeder",
+  "vendor": "Dealfront Group",
+  "websiteUrl": "https://www.leadfeeder.com",
+  "slice": "sales-prospecting",
+  "categorySlug": "sales",
+  "shortDescription": "Shows which companies have visited your website and what they read, so sales can contact them while interested.",
+  "longDescription": "Leadfeeder adds a small tracker to a business website and matches visits to the companies behind them. Sales staff see a daily list of firms, the pages they opened and how well each fits the ideal customer. Higher plans supply verified emails and phone numbers for people at those firms, and send the company into a CRM or an advertising audience. It names the company, never the individual visitor. The business is European and the plans allow unlimited users. Industrial, software and service firms that sell to other businesses use it to spot interest that never fills in a form.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It matches live visitor traffic to a maintained database of company networks, all day, and filters out internet providers. An assistant cannot see who is on your website.",
+    "assistantInstead": "If your site has only a few visitors a day, a clear contact form and ChatGPT or Claude for the reply will serve you better."
+  },
+  "bestFor": "Firms selling to other businesses, especially in Europe, with steady website traffic and someone to follow up.",
+  "notFor": "Shops and services for consumers, or sites whose buyers mostly browse from home connections.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "saas-teams",
+    "professional-services",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 121,
+  "pricingNote": "Free Lite plan. Discover is €113 a month, or €79 on annual billing, for up to 50 companies identified, converted to dollars here. Activate, with contact details, starts at €527 month to month. Checked 19 December 2026.",
+  "integrations": [
+    "Salesforce",
+    "Google Ads",
+    "LinkedIn Ads"
+  ],
+  "alternatives": [
+    "Lead Forensics",
+    "Cognism",
+    "RB2B"
+  ],
+  "useCases": [
+    {
+      "slug": "lead-enrichment",
+      "fitScore": 81,
+      "bestFor": "Knowing which firms are already interested before making contact.",
+      "limitations": "Home and shared connections are missed or mismatched, and contact details cost far more.",
+      "implementationNote": "Run the free plan for a month, hide customers and competitors, and see how many firms are worth a call."
+    },
+    {
+      "slug": "sales-outreach",
+      "fitScore": 64,
+      "bestFor": "Giving reps a warm reason to get in touch.",
+      "limitations": "It supplies the prompt to call, not the calling or emailing.",
+      "implementationNote": "Send a daily alert for firms viewing the price page, and never mention in the message that you saw their visit."
+    }
+  ],
+  "evidence": "Vendor sources only: the company reports over 15,000 customers and 870 G2 reviews, and publishes full price tables by number of companies identified.",
+  "sources": [
+    "https://www.leadfeeder.com/",
+    "https://www.dealfront.com/pricing/"
+  ],
+  "checkedAt": "2026-12-19"
+}

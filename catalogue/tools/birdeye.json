@@ -1,0 +1,72 @@
+{
+  "slug": "birdeye",
+  "name": "Birdeye",
+  "vendor": "Birdeye",
+  "websiteUrl": "https://birdeye.com",
+  "slice": "local-and-field-services",
+  "categorySlug": "marketing",
+  "shortDescription": "Collects reviews and surveys for businesses with many branches, scores each location and says what to fix first.",
+  "longDescription": "Birdeye is for organisations with many branches, such as clinic groups, dealers, restaurants and property managers. It gathers reviews, survey answers and listings data for every site, then turns them into a score per location and a ranked list of problems. A manager can turn a problem into a ticket with an owner and deadline, then see whether the score moved. Separate AI agents ask for and answer reviews, post to social accounts, and take front-desk calls and bookings. Products are bought per location, so head office normally chooses the modules and local managers work from the tasks.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously",
+      "proprietary-data"
+    ],
+    "why": "It keeps pulling reviews, surveys and listings for every branch, compares each site with its industry and tracks fixes as tickets. An assistant would need someone to collect and reload that data each week.",
+    "assistantInstead": "With one shop and a few dozen reviews, paste them into an assistant and ask what people complain about."
+  },
+  "bestFor": "Head offices with several branches that need to see which sites disappoint customers and whether local fixes worked.",
+  "notFor": "Single-site traders watching costs, and software companies wanting detailed product feedback from tickets and sales calls.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "automotive-and-mobility",
+    "retail-and-hospitality",
+    "dental-and-veterinary",
+    "real-estate",
+    "local-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "The vendor asks for details before showing a price per location. SocialPilot, a competitor, puts a single location at about $299 a month. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Podium",
+    "NiceJob",
+    "Chattermill"
+  ],
+  "useCases": [
+    {
+      "slug": "local-reputation",
+      "fitScore": 86,
+      "bestFor": "Running review requests, replies and listings across many branches from one account.",
+      "limitations": "Price rises with each location and is not shown publicly, so small groups may overpay for unused modules.",
+      "implementationNote": "Pilot in five branches with different ratings, and agree who approves replies to complaints."
+    },
+    {
+      "slug": "customer-feedback-analysis",
+      "fitScore": 76,
+      "bestFor": "Comparing complaint themes by branch from reviews and surveys.",
+      "limitations": "Built around places rather than products; it is weaker for long support tickets or feature requests.",
+      "implementationNote": "Connect reviews and one short survey first, then give each area manager no more than three fixes a month."
+    }
+  ],
+  "evidence": "SocialPilot, which sells a rival product, calls it highly rated on G2 and suited to multi-location brands; the vendor names Hudson's Furniture as a customer.",
+  "sources": [
+    "https://birdeye.com/pricing/",
+    "https://birdeye.com/insights-ai/",
+    "https://www.socialpilot.co/reviews/blogs/birdeye-pricing"
+  ],
+  "checkedAt": "2026-12-19"
+}

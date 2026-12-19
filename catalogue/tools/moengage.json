@@ -1,0 +1,68 @@
+{
+  "slug": "moengage",
+  "name": "MoEngage",
+  "vendor": "MoEngage",
+  "websiteUrl": "https://www.moengage.com",
+  "slice": "advertising",
+  "categorySlug": "marketing",
+  "shortDescription": "Sends app, email, text, WhatsApp and web messages based on live behaviour, with strong use among Indian and Asian brands.",
+  "longDescription": "MoEngage collects what customers do in an app, on a website and in company records, then groups them and sends messages by whichever channel suits. Teams can build journeys for new users, abandoned baskets or loan applications left half finished, and see where people drop out. Its agents help write and check campaigns, and others choose the message or offer for each customer. In June 2026 it bought Aampe, which gives every customer a separate learning agent. Retailers, lenders, food delivery services and media companies use it, often after leaving Salesforce or Adobe.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It joins live app events with more than sixteen message channels and lets models choose per customer at volume. An assistant has no access to those events and cannot send the messages.",
+    "assistantInstead": "For campaign ideas, message wording or translating a notification, a general assistant does the job without new software."
+  },
+  "bestFor": "App-led consumer brands, especially in India, South-East Asia and the Gulf, that rely on push and WhatsApp.",
+  "notFor": "Business-to-business firms and small senders, for whom a simple mailer costs far less and needs no app data.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "banking-and-payments",
+    "media-and-creators",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Growth and Enterprise plans are priced by monthly tracked users; no figure is published, so a quote is needed. Checked 19 December 2026.",
+  "integrations": [
+    "Snowflake",
+    "Databricks",
+    "Shopify",
+    "WhatsApp"
+  ],
+  "alternatives": [
+    "Braze",
+    "CleverTap",
+    "Hightouch"
+  ],
+  "useCases": [
+    {
+      "slug": "email-marketing",
+      "fitScore": 86,
+      "bestFor": "Behaviour-based messages across app, WhatsApp and email for consumer apps.",
+      "limitations": "The newly bought Aampe agents are still being joined to the main product, and pricing rises with tracked users.",
+      "implementationNote": "Start with one drop-off point, such as an unfinished sign-up, and ask for a live view of the Aampe features before signing."
+    }
+  ],
+  "evidence": "TechCrunch reported in June 2026 that it serves over 1,350 brands in 75 countries and had raised $280m; OLX and Pizza Hut are published cases.",
+  "sources": [
+    "https://www.moengage.com/",
+    "https://www.moengage.com/plans-and-pricing/",
+    "https://techcrunch.com/2026/06/23/indias-moengage-bets-marketings-future-on-millions-of-ai-agents/"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "makemusic-classroom",
+  "name": "MakeMusic Classroom",
+  "vendor": "MakeMusic",
+  "websiteUrl": "https://www.makemusic.com/classroom/",
+  "slice": "teaching",
+  "categorySlug": "education",
+  "shortDescription": "Listens to music pupils practise and marks each note right or wrong, with a library of over 20,000 pieces to assign.",
+  "longDescription": "A music teacher assigns a piece, exercise or sight-reading task, and pupils play or sing along to an accompaniment at home. The software listens for pitch, rhythm and timing and colours notes green or red as they go. Recordings, scores and practice time go to a gradebook that can pass marks to Google Classroom. The library holds more than 20,000 titles, and teachers can write their own exercises. It was known as SmartMusic and then MakeMusic Cloud. Tone, phrasing and musical expression still need the teacher's ear.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "proprietary-data"
+    ],
+    "why": "It hears an instrument being played, checks every note against the printed part and holds a licensed music library with accompaniments. A chat assistant can do none of these.",
+    "assistantInstead": "A general assistant can plan a rehearsal, explain theory or write a programme note, so use it for the words around the music."
+  },
+  "bestFor": "School band, orchestra and choir teachers who want to know what pupils practised between rehearsals.",
+  "notFor": "Judging expression or tone, improvisation, or setting final grades without a teacher listening.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Content is strongest for US school bands, orchestras and choirs, including state lists."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 3.33,
+  "pricingNote": "Free plan with limited access. Classroom Pro is $39.99 per teacher or $13.99 per student a year, so the teacher price is $3.33 a month; billed yearly. Introductory rates apply for 12 months. Checked 19 December 2026.",
+  "integrations": [
+    "Google Classroom",
+    "Canvas",
+    "Schoology"
+  ],
+  "alternatives": [
+    "MusicFirst Classroom"
+  ],
+  "useCases": [
+    {
+      "slug": "lesson-planning",
+      "fitScore": 76,
+      "bestFor": "Setting music practice and sight-reading work",
+      "limitations": "Music only, and the library leans towards US ensembles",
+      "implementationNote": "Assign one short exercise a week before moving on to full pieces"
+    },
+    {
+      "slug": "marking-and-feedback",
+      "fitScore": 72,
+      "bestFor": "Checking pitch and rhythm in home practice",
+      "limitations": "Checks notes and timing, not tone or expression, and scoring may differ from a human judge",
+      "implementationNote": "Treat the score as a practice guide and listen to a sample of recordings yourself"
+    }
+  ],
+  "evidence": "A university study of 46 school band pupils found significantly better results on technical pieces when the earlier SmartMusic version was added to lessons, but not on lyrical ones.",
+  "sources": [
+    "https://www.makemusic.com/classroom/",
+    "https://makemusic.com/makemusic-cloud-subscriptions",
+    "https://aquila.usm.edu/dissertations/1136",
+    "https://www.makemusic.com/about/"
+  ],
+  "checkedAt": "2026-12-19"
+}

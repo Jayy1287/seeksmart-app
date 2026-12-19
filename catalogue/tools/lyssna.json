@@ -1,0 +1,75 @@
+{
+  "slug": "lyssna",
+  "name": "Lyssna",
+  "vendor": "Lyssna",
+  "websiteUrl": "https://www.lyssna.com",
+  "slice": "customer-insight",
+  "categorySlug": "research",
+  "shortDescription": "Shows designs, prototypes or websites to chosen people and records what they click, say and misunderstand.",
+  "longDescription": "Lyssna lets a team check a design with real people before building it. You can ask which of two pages people prefer, what they remember after five seconds, where they would click first, or whether they can finish a task in a Figma prototype or live website. Participants can come from its panel of more than 10 million people or from your own customer list. Results arrive as click maps, answers and recordings, with AI summaries and follow-up questions on paid plans. Longer interviews can be booked and recorded too. Designers, marketers, charities and small product teams use it without needing a research department.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "proprietary-data"
+    ],
+    "why": "It puts a design in front of real people who match your description and records their clicks, voices and screens. An assistant can criticise a design but cannot show where an actual customer gets stuck.",
+    "assistantInstead": "For obvious faults in a page, share a screenshot with an assistant before paying for participants."
+  },
+  "bestFor": "Small teams wanting quick answers on designs, wording or navigation at a price they can see online.",
+  "notFor": "Teams testing native mobile apps, or brands needing a nationally balanced market survey with statistical support.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "architecture-and-design",
+    "ecommerce",
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 199,
+  "pricingNote": "Free plan allows 15 responses from your own participants. Growth is $199 month to month, or $166 billed yearly. Panel participants cost extra on every plan. Checked 19 December 2026.",
+  "integrations": [
+    "Figma",
+    "Claude",
+    "ChatGPT"
+  ],
+  "alternatives": [
+    "Maze",
+    "UserTesting",
+    "Great Question"
+  ],
+  "useCases": [
+    {
+      "slug": "user-research",
+      "fitScore": 89,
+      "bestFor": "Quick tests of designs, wording and navigation with a small budget.",
+      "limitations": "Native app testing is not supported, and the paid plan limits longer studies to five a month.",
+      "implementationNote": "Run a five-person pilot first, fix unclear questions, then pay for the remaining participants."
+    },
+    {
+      "slug": "interface-design",
+      "fitScore": 70,
+      "bestFor": "Choosing between design options using real first clicks and preferences.",
+      "limitations": "It tests designs made elsewhere and does not create or repair them.",
+      "implementationNote": "Test the one screen where customers leave most often before testing a full redesign."
+    }
+  ],
+  "evidence": "Vendor sources only: named stories include charity: water, Hexagon and Nuna, where a product lead says onboarding time fell by 80% after same-day tests.",
+  "sources": [
+    "https://www.lyssna.com/pricing/",
+    "https://www.lyssna.com/",
+    "https://www.lyssna.com/customers/"
+  ],
+  "checkedAt": "2026-12-19"
+}

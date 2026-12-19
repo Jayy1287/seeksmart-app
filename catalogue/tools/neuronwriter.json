@@ -1,0 +1,70 @@
+{
+  "slug": "neuronwriter",
+  "name": "NEURONwriter",
+  "vendor": "NEURONwriter",
+  "websiteUrl": "https://neuronwriter.com",
+  "slice": "search-visibility",
+  "categorySlug": "marketing",
+  "shortDescription": "Low-cost editor that scores an article against top search results and checks a few questions in AI assistants.",
+  "longDescription": "NEURONwriter looks at the pages ranking for a search and lists the terms, questions and subjects they cover. A writer drafts in its editor, or improves an existing page, while a live score shows what is missing. Drafts can be started with GPT, Claude or Gemini, and finished pages sent to WordPress or Shopify on higher plans. A small monitor checks how often AI assistants name the brand. It costs far less than the best-known editors and is used by freelancers, small shops and small agencies, including for smaller European languages.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It collects the current top results for each search and turns them into a checked term list and score, then publishes to the site. An assistant would need each page found, pasted in and compared by hand.",
+    "assistantInstead": "For an occasional article, give Claude the three top-ranking pages and ask what yours leaves out."
+  },
+  "bestFor": "Freelancers, small shops and bloggers who write regularly and cannot justify larger subscriptions.",
+  "notFor": "Teams needing serious AI visibility tracking, rival link data or site-wide technical checks.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 23,
+  "pricingNote": "Bronze $23 a month for 25 documents and 5 AI questions; Silver $45; Gold $69, which adds WordPress, Shopify and Search Console links; up to Diamond $117. Free trial. Checked 19 December 2026.",
+  "integrations": [
+    "Google Search Console",
+    "WordPress",
+    "Shopify",
+    "Google Docs",
+    "MCP server"
+  ],
+  "alternatives": [
+    "Surfer",
+    "Clearscope",
+    "Frase"
+  ],
+  "useCases": [
+    {
+      "slug": "seo-content",
+      "fitScore": 82,
+      "bestFor": "Cheap, repeatable briefs and checks for 10 to 25 articles a month.",
+      "limitations": "The score is only weakly linked to rankings, and site connections need the Gold plan.",
+      "implementationNote": "Use it first on old articles sitting on page two of Google, not on new ones."
+    },
+    {
+      "slug": "ai-search-visibility",
+      "fitScore": 60,
+      "bestFor": "A rough check of a few buyer questions at no extra cost.",
+      "limitations": "Five to twenty questions is too few to judge a brand's standing.",
+      "implementationNote": "Keep the five questions constant for several months and look only for large changes."
+    }
+  ],
+  "evidence": "In a small Ahrefs study of 20 searches its scores were among the two with the strongest link to rankings, ahead of Surfer, Clearscope and Frase, though still weak.",
+  "sources": [
+    "https://neuronwriter.com/pricing/",
+    "https://neuronwriter.com/",
+    "https://ahrefs.com/blog/seo-content-score-study/"
+  ],
+  "checkedAt": "2026-12-19"
+}

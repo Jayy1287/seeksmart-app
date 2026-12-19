@@ -1,0 +1,65 @@
+{
+  "slug": "optmyzr",
+  "name": "Optmyzr",
+  "vendor": "Optmyzr",
+  "websiteUrl": "https://www.optmyzr.com",
+  "slice": "advertising",
+  "categorySlug": "marketing",
+  "shortDescription": "Finds wasted spend in Google, Microsoft, Amazon and Meta ad accounts and applies fixes by rules you set and approve.",
+  "longDescription": "Optmyzr connects to pay-per-click accounts and looks for problems such as searches that cost money without sales, budgets running out early or sudden drops in results. It explains what changed and offers fixes, which the manager can approve one by one or turn into standing rules. Other tools watch monthly budgets, send alerts to Slack, build shopping campaigns from product data and prepare client reports. An assistant named Sidekick answers questions about the accounts. Most users are agencies and in-house specialists who look after many accounts and want to keep the final say.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It reads live accounts every day, checks them against your rules and makes bulk changes to bids, budgets and keywords with your approval. A chat assistant sees only the export you paste in.",
+    "assistantInstead": "For one small account, download the search terms report each month and ask an assistant which terms to block."
+  },
+  "bestFor": "Agencies and specialists running several Google or Microsoft accounts who want faster checks without giving up control.",
+  "notFor": "Owners with no advertising knowledge, since it assumes you understand bids, match types and campaign structure.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "consulting-and-agencies",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 209,
+  "pricingNote": "From $209 a month, rising with monthly ad spend; a 14-day free trial and an annual discount are offered. Checked 19 December 2026.",
+  "integrations": [
+    "Google Ads",
+    "Microsoft Ads",
+    "Amazon Ads",
+    "Meta Ads",
+    "Slack"
+  ],
+  "alternatives": [
+    "Adspert",
+    "Shirofune",
+    "Skai"
+  ],
+  "useCases": [
+    {
+      "slug": "ad-spend-optimisation",
+      "fitScore": 88,
+      "bestFor": "Regular checks, budget control and rule-based changes across many search accounts.",
+      "limitations": "Rules are only as sound as the person writing them, and social advertising is a newer, thinner part.",
+      "implementationNote": "Run every rule in approval mode for two weeks, then automate only the ones you never had to reject."
+    }
+  ],
+  "evidence": "A search summary of its Capterra page showed 184 user reviews, 96% positive; the vendor's site carries named agency users, one reporting five years of use.",
+  "sources": [
+    "https://www.optmyzr.com/",
+    "https://www.optmyzr.com/pricing/"
+  ],
+  "checkedAt": "2026-12-19"
+}

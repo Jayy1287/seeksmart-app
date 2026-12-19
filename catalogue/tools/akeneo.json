@@ -1,0 +1,74 @@
+{
+  "slug": "akeneo",
+  "name": "Akeneo",
+  "vendor": "Akeneo",
+  "websiteUrl": "https://www.akeneo.com",
+  "slice": "ecommerce-growth",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Central product database where teams collect, complete, translate and approve product information before it is published.",
+  "longDescription": "Akeneo holds one agreed record for every product, including sizes, materials, images, translations and legal details. Suppliers send data in, and AI sorts items into categories, pulls attributes from documents, drafts descriptions and flags gaps. Staff review and approve changes, with rules on who may edit what. Finished records go to the web shop, printed catalogues, marketplaces and retailers. Manufacturers, distributors and retailers with large ranges or several languages use it. It is French in origin and also has a free open-source edition for teams able to host it. Setting up the data structure is real project work, so it should begin with one product family.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "It stores the approved record for every product, with roles, completeness checks and links to shops and retailers, so AI suggestions are reviewed before release. A chat has no lasting record or approval trail.",
+    "assistantInstead": "If you have a few hundred products in one language, a spreadsheet plus an assistant to fill gaps will do."
+  },
+  "bestFor": "Manufacturers, distributors and retailers with thousands of items, several languages or many suppliers.",
+  "notFor": "Small shops wanting quick listing copy without a data project.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "A free open-source Community Edition exists for self-hosting. The entry cloud package is shown as starting at $0 a year with a free trial; the larger packages need a quote. Checked 19 December 2026.",
+  "integrations": [
+    "Shopify",
+    "Adobe Commerce",
+    "Salesforce Commerce Cloud",
+    "Cloudinary",
+    "commercetools"
+  ],
+  "alternatives": [
+    "Salsify",
+    "Inriver",
+    "Plytix"
+  ],
+  "useCases": [
+    {
+      "slug": "product-catalogue-content",
+      "fitScore": 90,
+      "bestFor": "Keeping a large, multilingual product range complete and approved.",
+      "limitations": "Needs a data owner and months of setup, and AI-filled attributes must be checked by someone who knows the product.",
+      "implementationNote": "Model one product family, load it from one supplier and publish it to one channel before importing the rest."
+    },
+    {
+      "slug": "translation-and-localization",
+      "fitScore": 68,
+      "bestFor": "Translating product descriptions alongside the source record.",
+      "limitations": "Covers product information only, and specialist terms need a native reader.",
+      "implementationNote": "Approve a word list for each language, then review the first fifty items in each category."
+    }
+  ],
+  "evidence": "The vendor reports being named a Leader in Gartner's first Magic Quadrant for product information management in 2026, and cites a customer classifying 12,000 products in three months.",
+  "sources": [
+    "https://www.akeneo.com/",
+    "https://www.akeneo.com/compare-packages/",
+    "https://www.akeneo.com/integrations/"
+  ],
+  "checkedAt": "2026-12-19"
+}

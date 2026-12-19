@@ -1,0 +1,56 @@
+{
+  "slug": "kyriba",
+  "name": "Kyriba",
+  "vendor": "Kyriba",
+  "websiteUrl": "https://www.kyriba.com",
+  "shortDescription": "Treasury platform for large multinationals covering cash, forecasting, payments, currency risk and debt.",
+  "longDescription": "Kyriba is the system a large treasury department runs on. It gathers balances from a group's banks, combines them with ERP data and business assumptions into a rolling cash forecast, and adds modules for payments, currency and interest rate risk, debt, investments and working capital. Its planning worksheet puts confirmed transactions beside the longer-term budget so treasury and planning teams work from one forecast. It suits groups with many banks, entities and currencies, and comes with a proper implementation project, not a quick sign-up. Treasurers must validate bank mappings, forecast assumptions and any hedge or payment before it is released.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It combines bank connectivity across a multinational with forecasting, payments, hedging and debt records under treasury controls. An assistant has no bank links, payment authority or record of exposures.",
+    "assistantInstead": "If you only need to understand a hedge, a covenant or a forecast method, ask an assistant; no treasury system is needed."
+  },
+  "bestFor": "Multinationals with a dedicated treasury team, many banks and a currency or debt programme.",
+  "notFor": "Firms with a few bank accounts, which would pay for risk and payment modules they never use.",
+  "audience": [
+    "enterprise"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "By quote only, according to two outside buyer guides dated December 2026. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Ripple Treasury",
+    "ION Treasury",
+    "Trovata"
+  ],
+  "useCases": [
+    {
+      "slug": "cash-flow-forecasting",
+      "fitScore": 86,
+      "bestFor": "Group liquidity planning where forecasts drive funding and hedging.",
+      "limitations": "A large project with a price to match, and more than a lean team needs.",
+      "implementationNote": "Ask for the connector list for your own banks, and go live with cash visibility before risk modules."
+    }
+  ],
+  "evidence": "Global Finance magazine named it best cash forecasting solution in its 2026 treasury awards. Kyriba's own site refused automated reading, so this entry rests on outside sources.",
+  "sources": [
+    "https://gfmag.com/award/award-winners/treasury-and-cash-management-2026-systems-services/",
+    "https://resources.rework.com/tools/erp-finance/best-treasury-management-software-2026",
+    "https://dupple.com/learn/best-treasury-management-software"
+  ],
+  "checkedAt": "2026-12-19",
+  "slice": "financial-planning",
+  "categorySlug": "finance",
+  "industries": []
+}

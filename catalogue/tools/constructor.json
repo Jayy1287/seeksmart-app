@@ -1,0 +1,68 @@
+{
+  "slug": "constructor",
+  "name": "Constructor",
+  "vendor": "Constructor",
+  "websiteUrl": "https://constructor.com",
+  "slice": "ecommerce-growth",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Search, category ranking and recommendations for large online retailers, tuned by how shoppers behave on the site.",
+  "longDescription": "Constructor replaces the search box, category ordering and product suggestions on a large retail site. It learns from clicks, basket additions and purchases, then ranks items for each visitor by likely value to the shop as well as by matching words. Merchandisers can pin, boost or hide products, run tests and ask an agent why an item appears where it does. It also offers a shopping agent, quizzes, sponsored listings and filling in missing product attributes. Retail e-commerce, merchandising and engineering teams use it together. Results are normally judged by a split test against the existing search before a full launch.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It re-ranks results for every visitor from live behaviour across search, category pages and recommendations, and proves the gain by split test. An assistant cannot see or serve that traffic.",
+    "assistantInstead": "To understand why searches fail, export your top queries with no results and ask an assistant to group them and suggest synonyms."
+  },
+  "bestFor": "Retailers with very large catalogues and enough daily searches for split tests to mean something.",
+  "notFor": "Small shops, or anyone who wants a public price and a same-day installation.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; our check of the vendor site found no pricing page, so a quote is needed. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Algolia",
+    "Bloomreach",
+    "Coveo"
+  ],
+  "useCases": [
+    {
+      "slug": "store-search-and-personalisation",
+      "fitScore": 92,
+      "bestFor": "Ranking search and category pages by revenue at large retailers.",
+      "limitations": "Quote-only, and it needs heavy traffic plus clean click and purchase tracking.",
+      "implementationNote": "Run it against your current search on a fixed share of visitors and agree the revenue measure beforehand."
+    },
+    {
+      "slug": "product-catalogue-content",
+      "fitScore": 66,
+      "bestFor": "Filling in missing attributes so filters and search work.",
+      "limitations": "Enrichment serves its own search and does not replace a product information system.",
+      "implementationNote": "Review a sample of generated attributes by category before they feed the site filters."
+    }
+  ],
+  "evidence": "Forrester placed it as a Leader among nine vendors in its Q3 2025 commerce search evaluation, and it publishes tested gains such as a 10 per cent lift in basket additions.",
+  "sources": [
+    "https://constructor.com/",
+    "https://constructor.com/customers",
+    "https://info.constructor.com/forrester-wave-2025-commerce-search"
+  ],
+  "checkedAt": "2026-12-19"
+}

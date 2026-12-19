@@ -1,0 +1,71 @@
+{
+  "slug": "metricool",
+  "name": "Metricool",
+  "vendor": "Metricool",
+  "websiteUrl": "https://metricool.com",
+  "slice": "social-and-influence",
+  "categorySlug": "marketing",
+  "shortDescription": "Plans posts and reports on social accounts, adverts and competitors together, priced by brand instead of by user.",
+  "longDescription": "Metricool is a Spanish service that puts a posting calendar, results, competitor figures and advertising reports in one screen. Connect a brand's accounts and it schedules posts, suggests times, collects messages and comments, and compares the brand with rival profiles. It also reads Meta, Google and TikTok advertising accounts, so unpaid and paid results sit in the same report. Reports export as PDF or slides and can be produced automatically for clients. An assistant drafts captions, and a connector lets Claude or ChatGPT query the data. Freelancers, agencies and small marketing teams use it in seven languages.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It stores the history of your accounts, your adverts and up to 100 competitor profiles, and it publishes to the networks for you. An assistant sees none of those figures unless it is connected to a service like this.",
+    "assistantInstead": "For caption ideas or a one-off content plan, ask ChatGPT or Claude and paste in last month's figures by hand."
+  },
+  "bestFor": "Freelancers and small agencies looking after several brands who must show clients clear monthly results.",
+  "notFor": "Large companies needing complex approval chains, or anyone wanting to monitor mentions across news and forums.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "consulting-and-agencies",
+    "media-and-creators",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 25,
+  "pricingNote": "Free for one brand and 20 posts a month, without LinkedIn or X. Starter is $25 a month for five brands, $20 if paid yearly; X costs $10 more per account. Checked 19 December 2026.",
+  "integrations": [
+    "Instagram",
+    "TikTok",
+    "LinkedIn",
+    "Google Ads",
+    "Canva",
+    "Google Drive",
+    "Looker Studio",
+    "Claude and ChatGPT via MCP"
+  ],
+  "alternatives": [
+    "Buffer",
+    "Agorapulse",
+    "Hootsuite"
+  ],
+  "useCases": [
+    {
+      "slug": "social-media-content",
+      "fitScore": 88,
+      "bestFor": "Scheduling and client reporting for several brands on a modest budget.",
+      "limitations": "LinkedIn needs a paid plan, X is an extra charge, and automated replies are a separate add-on.",
+      "implementationNote": "Connect one brand for a month on the free plan, choose ten competitor profiles, then build one report template to reuse for every client."
+    }
+  ],
+  "evidence": "Zapier's tested comparison, updated May 2026, singles it out for strong analytics, a legitimate free plan and affordable paid plans.",
+  "sources": [
+    "https://metricool.com/",
+    "https://metricool.com/pricing/",
+    "https://zapier.com/blog/best-social-media-management-tools/"
+  ],
+  "checkedAt": "2026-12-19"
+}

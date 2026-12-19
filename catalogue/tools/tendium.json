@@ -1,0 +1,75 @@
+{
+  "slug": "tendium",
+  "name": "Tendium",
+  "vendor": "Tendium",
+  "websiteUrl": "https://tendium.com",
+  "slice": "sales-execution",
+  "categorySlug": "sales",
+  "shortDescription": "Watches public tenders across Europe, summarises them in your language and helps write the bid.",
+  "longDescription": "Tendium is for suppliers who want public sector work but miss notices or cannot read them all. It gathers tenders from thousands of national and local portals, matches them to saved filters and gives a short summary, even when the notice is in another language. On higher plans a checklist pulls out the requirements, an assistant answers questions about the documents, and a writing space reuses past bid answers and completes forms in Word, Excel or PDF. An add-on shows earlier awards, expiring contracts and rival suppliers. Staffing, healthcare and technology suppliers in the Nordics and wider Europe use it.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It collects notices every day from some 28,000 procurement sources, including small local portals, and matches them to you. An assistant's web search will miss most of these and will not tell you when a new one appears.",
+    "assistantInstead": "If you already have a tender in hand, upload it to ChatGPT or Claude for a summary and a list of mandatory documents."
+  },
+  "bestFor": "European suppliers that want to find more public contracts, including small local ones, at a modest entry price.",
+  "notFor": "Sellers to private companies only, or anyone bidding mainly outside Europe.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "human-resources-and-staffing",
+    "technology-and-cybersecurity",
+    "healthcare-operations",
+    "construction-and-engineering"
+  ],
+  "regions": {
+    "availability": [
+      "europe",
+      "uk-ireland"
+    ],
+    "note": "Covers European public procurement only, with local versions for the Nordics, UK, Germany, Italy and Poland."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 146,
+  "pricingNote": "Light, for finding and summarising tenders, starts from £110 a month (about $146 at an approximate rate). Core, which adds bid writing, is priced by bids a year and needs a quote, as does Scale. Users are unlimited. Checked 19 December 2026.",
+  "integrations": [
+    "SharePoint",
+    "Word",
+    "Excel"
+  ],
+  "alternatives": [
+    "Altura",
+    "AutogenAI"
+  ],
+  "useCases": [
+    {
+      "slug": "proposal-and-rfp-response",
+      "fitScore": 84,
+      "bestFor": "Finding suitable public tenders and reusing earlier answers to bid for them.",
+      "limitations": "The entry plan only finds and summarises; bid writing needs a quoted plan.",
+      "implementationNote": "Start with one narrow filter for a month and count how many notices you had not seen elsewhere."
+    },
+    {
+      "slug": "market-intelligence",
+      "fitScore": 71,
+      "bestFor": "Seeing who won past public contracts and which are due to end.",
+      "limitations": "This data is a paid add-on and covers public buyers only.",
+      "implementationNote": "List ten target buyers and look up their expiring contracts before paying for a full year."
+    }
+  ],
+  "evidence": "Vendor sources only: Adecco Sweden says it halved the time spent identifying suitable tenders, and Innofactor and Dedicare give named accounts.",
+  "sources": [
+    "https://tendium.com/uk/pricing",
+    "https://tendium.com/platform/coverage",
+    "https://tendium.com/platform/bid-studio",
+    "https://tendium.com/customers/cases/adecco"
+  ],
+  "checkedAt": "2026-12-19"
+}

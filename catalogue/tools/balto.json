@@ -1,0 +1,73 @@
+{
+  "slug": "balto",
+  "name": "Balto",
+  "vendor": "Balto",
+  "websiteUrl": "https://www.balto.ai",
+  "slice": "phone-voice-agents",
+  "categorySlug": "customer-support",
+  "shortDescription": "Shows call-centre agents what to say, ask and disclose while they are on the phone, then scores every call.",
+  "longDescription": "Balto listens to a call in progress and shows the agent a live checklist, suggested answers and reminders of wording that must be read out. Managers write the prompts, see which items are missed and get all calls scored automatically, with summaries written for the agent's notes. It connects to phone systems such as Five9 and NICE CXone. It is aimed at scripted, regulated or sales-led work: health cover, insurance, lending, debt collection and home improvement. A voice agent called Togo can take simpler calls. Compliance staff must approve the scripts and check disputed scores.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It reacts to the words spoken during the call and ticks off required statements while there is still time to say them.",
+    "assistantInstead": "To write a call script or objection answers for training, a general assistant is enough; it cannot listen in and prompt."
+  },
+  "bestFor": "US sales, insurance, lending and collections teams where missing one required sentence causes a lost sale or a breach.",
+  "notFor": "Support desks with varied technical calls, or agents who find prompts distracting and already perform well.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "insurance-operations",
+    "banking-and-payments",
+    "healthcare-operations",
+    "construction-and-engineering"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Customers and compliance content shown on the site are mainly from the United States."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public prices; a meeting and quote are needed. Checked 2026-12-19.",
+  "integrations": [
+    "Five9",
+    "NICE CXone",
+    "Zoom Contact Center"
+  ],
+  "alternatives": [
+    "Cresta",
+    "Observe.AI",
+    "Level AI"
+  ],
+  "useCases": [
+    {
+      "slug": "call-centre-quality",
+      "fitScore": 84,
+      "bestFor": "Keeping scripted calls compliant while they are happening.",
+      "limitations": "The prompts follow your own playbook, so someone must write and maintain it.",
+      "implementationNote": "Begin with five required statements and one sales question; add more only when agents ask for them."
+    },
+    {
+      "slug": "sales-call-coaching",
+      "fitScore": 76,
+      "bestFor": "Helping new phone sellers handle objections in their first weeks.",
+      "limitations": "Better for short, repeatable calls than for long business-to-business meetings.",
+      "implementationNote": "Build the playbook from recordings of your three strongest sellers."
+    }
+  ],
+  "evidence": "Vendor sources only: its site has named case studies from InteLogix and One Mnet Health and quotes agents' reviews; no independent test was found.",
+  "sources": [
+    "https://www.balto.ai",
+    "https://www.balto.ai/customers/",
+    "https://www.balto.ai/integrations/"
+  ],
+  "checkedAt": "2026-12-19"
+}

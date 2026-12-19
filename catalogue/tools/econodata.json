@@ -1,0 +1,69 @@
+{
+  "slug": "econodata",
+  "name": "Econodata",
+  "vendor": "Econodata",
+  "websiteUrl": "https://www.econodata.com.br",
+  "slice": "sales-prospecting",
+  "categorySlug": "sales",
+  "shortDescription": "Finds Brazilian companies by activity, size and place, with owners, decision makers, phone and WhatsApp details.",
+  "longDescription": "Econodata is a Portuguese-language database of companies registered in Brazil. Sales staff filter by line of business, location, tax regime, revenue band and number of employees, then see phone numbers, websites, partners and decision makers for each firm, including whether a number has WhatsApp. Lists pass to Brazilian sales systems such as Exact Sales and PipeRun, and a data connection lets other software or an AI agent query the records. Industrial suppliers, software firms and service companies in Brazil use it to plan cold calling by region and sector.",
+  "edge": {
+    "types": [
+      "proprietary-data"
+    ],
+    "why": "It joins Brazil’s company registry to contact details, size estimates and decision makers across the whole country. An assistant can look up one registration number but cannot filter and export thousands.",
+    "assistantInstead": "To check one company’s registration or owners, use the free public registry page and ask ChatGPT or Claude to explain it."
+  },
+  "bestFor": "Brazilian sales teams selling to other businesses by phone or WhatsApp, including outside the big cities.",
+  "notFor": "Sellers outside Brazil, or anyone who needs an English interface or a tool that sends the messages too.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "saas-teams",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america"
+    ],
+    "note": "Brazilian companies only, with the product in Portuguese."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices found; ask for a quote. Second-hand figures of roughly R$590 to R$890 a month come from a competitor and were not confirmed. Checked 19 December 2026.",
+  "integrations": [
+    "Exact Sales",
+    "PipeRun"
+  ],
+  "alternatives": [
+    "Speedio",
+    "Leads2b",
+    "Casa dos Dados"
+  ],
+  "useCases": [
+    {
+      "slug": "lead-enrichment",
+      "fitScore": 84,
+      "bestFor": "Listing Brazilian firms by sector, size and city with decision makers.",
+      "limitations": "Brazil only, and registry phone numbers sometimes belong to the accountant.",
+      "implementationNote": "Ask for a sample in your sector, ring thirty numbers and count how many reach the right firm."
+    },
+    {
+      "slug": "latin-america-business",
+      "fitScore": 76,
+      "bestFor": "Planning sales territories inside Brazil.",
+      "limitations": "It does not cover neighbouring countries.",
+      "implementationNote": "Map current customers by activity code first, then search for similar firms in the next state."
+    }
+  ],
+  "evidence": "The B2B Stack review site lists 989 user reviews, including sales trainers who use it for cold calling; the vendor’s own site could not be fully read.",
+  "sources": [
+    "https://www.b2bstack.com.br/product/econodata",
+    "https://www.econodata.com.br/"
+  ],
+  "checkedAt": "2026-12-19"
+}

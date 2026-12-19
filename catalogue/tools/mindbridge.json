@@ -1,0 +1,67 @@
+{
+  "slug": "mindbridge",
+  "name": "MindBridge",
+  "vendor": "MindBridge Analytics",
+  "websiteUrl": "https://www.mindbridge.ai/",
+  "slice": "tax-and-audit",
+  "categorySlug": "finance",
+  "shortDescription": "Scores every ledger transaction for risk so auditors can choose what to test instead of relying on a random sample.",
+  "longDescription": "MindBridge takes a client's general ledger and subledgers and gives every transaction a risk score, using a mix of rules, statistics and machine learning. Dashboards show which accounts, assertions and periods look unusual, how money moves between accounts, and why a given entry was flagged. Auditors use that to plan the engagement, pick risk-based samples and investigate duplicates or odd journals. Finance teams use a separate version to watch for errors through the year. A connector lets approved users question the results through an AI assistant. It points to risk; an auditor has to investigate each item and decide whether the evidence is enough.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It runs trained anomaly models over the whole ledger and records why each entry was scored, so a file can be reviewed later. An assistant can test a spreadsheet extract but has no validated, repeatable scoring across millions of lines.",
+    "assistantInstead": "For a small ledger that fits in one spreadsheet, an assistant can run duplicate, round-number and weekend-posting checks for you."
+  },
+  "bestFor": "Audit firms and large internal audit teams that want to analyse whole ledgers and target their testing.",
+  "notFor": "Very small practices with a few simple audits, or anyone needing a full workpaper system.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; quote needed. The vendor's site refused automated reading, and G2 says no price has been supplied. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "DataSnipper",
+    "Caseware IDEA",
+    "Inflo"
+  ],
+  "useCases": [
+    {
+      "slug": "audit-automation",
+      "fitScore": 91,
+      "bestFor": "Testing complete ledgers and choosing samples by risk.",
+      "limitations": "Getting clean client data in takes effort, and it does not replace workpapers or document checks.",
+      "implementationNote": "Start with journal entry testing on a past engagement and compare flags with what the team found."
+    },
+    {
+      "slug": "fraud-detection",
+      "fitScore": 68,
+      "bestFor": "Spotting unusual journals, duplicates and postings for follow-up.",
+      "limitations": "It flags oddities, which are often innocent; it does not prove fraud.",
+      "implementationNote": "Agree who investigates a flag and how the answer is recorded."
+    }
+  ],
+  "evidence": "Trade press reports KPMG deploys it in its audit platform across more than 60 countries and BDO UK is rolling it out after a trial. The vendor's own site could not be read.",
+  "sources": [
+    "https://www.cpapracticeadvisor.com/2026/06/09/mindbridge-expands-audit-and-assurance-platform/184843/",
+    "https://www.cpapracticeadvisor.com/2026/09/30/mindbridge-launches-new-ai-capabilities-for-finance-and-audit/190850/",
+    "https://itbrief.co.uk/story/mindbridge-urges-clearer-pcaob-guidance-on-ai-audits"
+  ],
+  "checkedAt": "2026-12-19"
+}

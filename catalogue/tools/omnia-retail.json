@@ -1,0 +1,69 @@
+{
+  "slug": "omnia-retail",
+  "name": "Omnia Retail",
+  "vendor": "Omnia Retail",
+  "websiteUrl": "https://www.omniaretail.com",
+  "slice": "ecommerce-operations",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Tracks prices on European comparison sites and marketplaces, then reprices your range by rules you can read.",
+  "longDescription": "Omnia, based in Amsterdam, collects prices from comparison sites, marketplaces and rival shops, with named sources such as idealo, Kaufland, bol. and Tweakers. Your pricing team draws its rules as a tree: for example, match this rival unless margin falls below a set level. The software works out and publishes new prices on a schedule, and shows why each price was chosen. An agent answers questions such as why a product went up. It also records the lowest price of the past 30 days, which EU discount rules require. Retailers and brands selling across several countries use it.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It gathers its own market prices, applies your rules to the whole range on a timetable, and keeps a record of why each price changed. An assistant has neither the price feed nor the link to your shop.",
+    "assistantInstead": "To think through a pricing policy or explain EU discount wording in plain terms, an assistant is enough; have a lawyer check the legal points."
+  },
+  "bestFor": "European retailers and brands with large ranges of comparable goods, such as electronics or beauty.",
+  "notFor": "Very small shops, sellers of unique goods, and teams wanting software that predicts demand at each price.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Strongest on Dutch and German price sources, though it says it can collect from any domain."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 427,
+  "pricingNote": "Single-shop plan from €399 a month, about $427 at the 18 December 2026 rate. Multi-shop enterprise plans need a quote. Checked 19 December 2026.",
+  "integrations": [
+    "Shopify",
+    "Shopware",
+    "Plentymarkets",
+    "JTL"
+  ],
+  "alternatives": [
+    "Prisync",
+    "Competera",
+    "PriceShape",
+    "Minderest"
+  ],
+  "useCases": [
+    {
+      "slug": "dynamic-pricing",
+      "fitScore": 87,
+      "bestFor": "Pricing teams that need clear rules across several European markets.",
+      "limitations": "Someone must design and maintain the rules, and it costs far more than simple price trackers.",
+      "implementationNote": "Model your present pricing rules first without publishing, and compare the suggested prices for two weeks."
+    }
+  ],
+  "evidence": "Vendor sources only: Philips is said to run it in 14 countries, and the buying group ElectronicPartner reported 50 per cent more online revenue in a seven-week trial.",
+  "sources": [
+    "https://www.omniaretail.com/",
+    "https://www.omniaretail.com/pricing",
+    "https://www.omniaretail.com/philips-case-study",
+    "https://www.omniaretail.com/success-stories/ep"
+  ],
+  "checkedAt": "2026-12-19"
+}

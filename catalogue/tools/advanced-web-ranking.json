@@ -1,0 +1,71 @@
+{
+  "slug": "advanced-web-ranking",
+  "name": "Advanced Web Ranking",
+  "vendor": "Advanced Web Ranking",
+  "websiteUrl": "https://www.advancedwebranking.com",
+  "slice": "search-visibility",
+  "categorySlug": "marketing",
+  "shortDescription": "Tracks rankings on Google, Baidu, Naver, Yahoo Japan and many others, with AI answer tracking in the same plan.",
+  "longDescription": "Advanced Web Ranking records where websites appear across more than 4,000 country and city versions of search engines. Its Asian coverage includes Baidu, Sogou and Haosou in China, Naver in Korea and Yahoo in Japan, on phones and computers. It saves a picture of each results page, estimates traffic, and compares market share with rivals. An AI section records mentions and cited pages for chosen questions in ChatGPT, Gemini, Perplexity and Google. Agencies use it for scheduled client reports, since every plan allows unlimited projects and users.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It collects local results from search engines that assistants and most Western tools barely cover, on a schedule, and stores each page as it looked. An assistant cannot see a Naver or Baidu results page in Seoul or Shanghai.",
+    "assistantInstead": "To translate a page or learn how Naver differs from Google, ask ChatGPT or Claude; no tracker is needed."
+  },
+  "bestFor": "Agencies and exporters reporting on search positions across several countries, including China, Korea and Japan.",
+  "notFor": "Beginners wanting writing help, or firms selling in one town; its strength is measurement at scale.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 139,
+  "pricingNote": "Pro $139 a month for 7,000 keywords updated weekly; Agency $279; Enterprise $699. Annual billing saves 10%. 7-day trial and 30-day money-back guarantee. Checked 19 December 2026.",
+  "integrations": [
+    "Google Search Console",
+    "Google Analytics",
+    "Data Studio",
+    "BigQuery",
+    "MCP server",
+    "API"
+  ],
+  "alternatives": [
+    "SE Ranking",
+    "Dragon Metrics",
+    "Semrush"
+  ],
+  "useCases": [
+    {
+      "slug": "ai-search-visibility",
+      "fitScore": 76,
+      "bestFor": "Agencies that want AI mentions and ordinary rankings in one client report.",
+      "limitations": "The AI section is newer than the rank tracker, and the engines named do not include Baidu's or Naver's AI answers.",
+      "implementationNote": "Test a few questions per client during the trial and confirm what each check uses from your allowance."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 68,
+      "bestFor": "Measuring whether a site can be found on Baidu, Naver and Yahoo Japan.",
+      "limitations": "Measures only; local content, hosting and licences in China need separate specialist help.",
+      "implementationNote": "Set up one market first with native-language keywords chosen by a local speaker."
+    }
+  ],
+  "evidence": "Vendor sources only: it documents Asian search engine coverage by country and quotes a multi-country customer, Asiabet.org; no independent test was found in this review.",
+  "sources": [
+    "https://www.advancedwebranking.com/pricing",
+    "https://www.advancedwebranking.com/baidu-naver-asia-rank-tracker"
+  ],
+  "checkedAt": "2026-12-19"
+}

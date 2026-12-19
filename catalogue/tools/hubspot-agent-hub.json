@@ -1,0 +1,81 @@
+{
+  "slug": "hubspot-agent-hub",
+  "name": "HubSpot Agent Hub",
+  "vendor": "HubSpot",
+  "websiteUrl": "https://www.hubspot.com/products/artificial-intelligence",
+  "slice": "sales-execution",
+  "categorySlug": "sales",
+  "shortDescription": "AI agents inside the HubSpot CRM that research leads, draft follow-ups and propose record updates after calls.",
+  "longDescription": "Agent Hub is where HubSpot customers run and build AI agents on top of their sales, marketing and service records. The prospecting agent watches accounts for buying signals and drafts outreach. Deal progression reads each call transcript next to the deal history, then proposes CRM changes, a follow-up email and next steps for the salesperson to approve. The customer agent answers routine service questions. Sales Hub adds quotes, call review and forecasting. It suits small and mid-sized firms that want marketing, sales and support sharing one customer record.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "The agents work from the full customer history already held in HubSpot and write approved changes back to the same record. An assistant sees only what you paste and cannot watch accounts while you are away.",
+    "assistantInstead": "If you only want a better follow-up email, paste your call notes into ChatGPT or Claude and ask for a draft."
+  },
+  "bestFor": "Small and mid-sized firms already on HubSpot, or ready to move sales, marketing and service into it.",
+  "notFor": "Firms committed to another CRM, or those put off by required onboarding fees on the higher plans.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "saas-teams",
+    "consulting-and-agencies",
+    "professional-services",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 20,
+  "pricingNote": "Free CRM for 2 users. Sales Hub Starter lists at $20 a seat a month, often discounted for new customers; Professional lists at $100 plus $1,500 onboarding. Agents use credits at $0.01 each; the prospecting agent costs $1 a lead. Checked 19 December 2026.",
+  "integrations": [
+    "Gmail",
+    "Outlook"
+  ],
+  "alternatives": [
+    "Attio",
+    "Agentforce",
+    "Pipedrive"
+  ],
+  "useCases": [
+    {
+      "slug": "sales-and-service-agents",
+      "fitScore": 86,
+      "bestFor": "Sales and support agents working from one shared customer record.",
+      "limitations": "The best sales features need Professional seats, and agent use is charged in credits on top.",
+      "implementationNote": "Turn on one agent, keep human approval on, and set a monthly credit limit."
+    },
+    {
+      "slug": "crm-update-automation",
+      "fitScore": 82,
+      "bestFor": "Approving suggested deal changes and follow-ups after each recorded call.",
+      "limitations": "It works only on calls HubSpot can capture, and each suggestion needs a person to accept it.",
+      "implementationNote": "Decide the five fields that matter, then have staff accept or correct suggestions on those only."
+    },
+    {
+      "slug": "sales-call-coaching",
+      "fitScore": 68,
+      "bestFor": "Reviewing calls and scoring them against a sales method without another vendor.",
+      "limitations": "Coaching depth is lighter than products built only for call review.",
+      "implementationNote": "Pick three calls a week per person and discuss one habit, not a whole scorecard."
+    }
+  ],
+  "evidence": "HubSpot reports 311,000 customers; its claims for agent results, such as twice the usual response rate, come from its own data and we found no independent test.",
+  "sources": [
+    "https://www.hubspot.com/products/artificial-intelligence",
+    "https://www.hubspot.com/products/artificial-intelligence/credits",
+    "https://www.hubspot.com/products/sales",
+    "https://www.hubspot.com/company-news/spring-2026-spotlight",
+    "https://markaicode.com/pricing/hubspot-crm-pricing/"
+  ],
+  "checkedAt": "2026-12-19"
+}
