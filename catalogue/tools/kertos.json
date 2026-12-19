@@ -1,0 +1,70 @@
+{
+  "slug": "kertos",
+  "name": "Kertos",
+  "vendor": "Kertos",
+  "websiteUrl": "https://www.kertos.io/en",
+  "slice": "compliance-and-risk",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "European compliance platform for ISO 27001, NIS2, GDPR and TISAX that can come with an appointed data protection or security officer.",
+  "longDescription": "Kertos combines compliance software with people. The platform holds the security management system, the GDPR processing records, risk assessments and evidence, and agents collect proof, check suppliers and draft policies from connected systems. Higher plans add certified experts who answer questions, act as the external data protection officer or take the external security officer role. Frameworks include ISO 27001, NIS2, GDPR, TISAX, C5, ISO 42001 and the EU AI Act. Small and growing European firms use it to pass a first certification and keep data protection in order at the same time. An accredited body still carries out certification, and management stays legally responsible for decisions made on its behalf.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It keeps a live register of processing, risks and evidence tied to more than 300 connections, and can supply a named officer who takes on the formal role. An assistant can neither hold that post nor monitor your systems.",
+    "assistantInstead": "To find out whether NIS2 or the AI Act is likely to apply to you, start with an assistant and official guidance before buying anything."
+  },
+  "bestFor": "European start-ups and mid-sized firms that need ISO 27001 and GDPR together and have no compliance officer of their own.",
+  "notFor": "US companies whose main need is SOC 2 or CMMC, and large groups with an established in-house compliance department.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "saas-teams",
+    "technology-and-cybersecurity",
+    "healthcare-operations",
+    "automotive-and-mobility"
+  ],
+  "regions": {
+    "availability": [
+      "europe"
+    ],
+    "note": "Built around EU frameworks, with the site and service offered in German, English and French."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Three plans, Essential, Pro and Premium, all by quote; the external officer roles come with the upper two. Certification body fees are separate. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Vanta",
+    "Scrut",
+    "DataGuard"
+  ],
+  "useCases": [
+    {
+      "slug": "compliance-automation",
+      "fitScore": 86,
+      "bestFor": "ISO 27001, NIS2 or TISAX alongside GDPR for a European firm without a specialist.",
+      "limitations": "Prices need a quote and the service is aimed at European rules above all.",
+      "implementationNote": "Decide first whether you need an external officer, because that determines the plan."
+    },
+    {
+      "slug": "compliance-evidence-collection",
+      "fitScore": 81,
+      "bestFor": "Reusing one set of evidence across ISO 27001, GDPR and NIS2.",
+      "limitations": "Its public case studies are mostly software companies, so check fit for factories or older systems.",
+      "implementationNote": "Ask for a walk-through with an auditor's request list from a firm like yours."
+    }
+  ],
+  "evidence": "Named customers such as Nilo, Kickscale and deeploi describe ISO 27001 passes in published case studies, and trade press covered its EUR 14 million funding round in September 2025.",
+  "sources": [
+    "https://www.kertos.io/en",
+    "https://www.kertos.io/en/plans",
+    "https://www.kertos.io/en/success-stories",
+    "https://fintech.global/2025/09/18/compliance-tech-firm-kertos-raises-e14m-series-a/"
+  ],
+  "checkedAt": "2026-12-19"
+}

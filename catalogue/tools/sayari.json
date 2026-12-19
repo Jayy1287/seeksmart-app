@@ -1,0 +1,76 @@
+{
+  "slug": "sayari",
+  "name": "Sayari",
+  "vendor": "Sayari",
+  "websiteUrl": "https://sayari.com/",
+  "slice": "compliance-and-risk",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Shows who really owns a supplier and whether it links to sanctions or forced labour, using official records from 250 jurisdictions.",
+  "longDescription": "Sayari collects company registers, trade records and sanctions lists from around the world and joins them into one map of companies, owners and shipments. Enter a supplier or customer list and it finds hidden owners, links to sanctioned parties and signs that goods may come from regions tied to forced labour. Each finding points to the original record. Separate products cover investigation, bulk screening and ongoing supplier reviews, and the data can feed other systems. Customs agencies, banks, exporters and large importers use it. A match is a lead and not proof, so a trained analyst or lawyer should verify identity and ownership before a payment is stopped or a supplier refused.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It holds more than 12 billion primary records with owners and trade links already matched, many of them not searchable on the open web. An assistant would have to guess at ownership from whatever pages it can find.",
+    "assistantInstead": "To check whether a single well-known company appears on a public sanctions list, use the official list itself, with an assistant to explain it."
+  },
+  "bestFor": "Banks, exporters, importers and public agencies that must trace ownership, sanctions or forced labour links across borders.",
+  "notFor": "Small firms buying from familiar local suppliers, or teams that mainly need cyber security checks.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "banking-and-payments",
+    "manufacturing-and-logistics",
+    "legal-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; quote after a demo, with supply chain mapping as a paid extra. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Kharon",
+    "Altana",
+    "Moody's"
+  ],
+  "useCases": [
+    {
+      "slug": "third-party-risk",
+      "fitScore": 87,
+      "bestFor": "Finding hidden owners, sanctions ties and forced labour exposure in a supplier list.",
+      "limitations": "Records vary by country, and results need a trained person to interpret them.",
+      "implementationNote": "Bring a real supplier list to the demo and check the findings on firms you know well."
+    },
+    {
+      "slug": "supply-chain-visibility",
+      "fitScore": 75,
+      "bestFor": "Following shipments and companies several steps back towards the source.",
+      "limitations": "Trade data is thin for countries that do not publish it, and mapping costs extra.",
+      "implementationNote": "Trace one high-risk material first, such as cotton, solar parts or electronics."
+    },
+    {
+      "slug": "identity-and-aml",
+      "fitScore": 72,
+      "bestFor": "Investigating complicated company ownership behind a business customer.",
+      "limitations": "It is an investigation aid, not a full onboarding or transaction monitoring system.",
+      "implementationNote": "Use it for cases your standard screening marks as unclear instead of every customer."
+    }
+  ],
+  "evidence": "US federal contract records show Customs and Border Protection awarded Sayari a licence contract worth up to $10.8 million in September 2025.",
+  "sources": [
+    "https://sayari.com/",
+    "https://sayari.com/platform/",
+    "https://www.highergov.com/contract/70B06C25C00000130/"
+  ],
+  "checkedAt": "2026-12-19"
+}

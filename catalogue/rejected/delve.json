@@ -1,0 +1,8 @@
+{
+  "slug": "delve",
+  "name": "Delve",
+  "websiteUrl": "https://delve.co/",
+  "slice": "compliance-and-risk",
+  "reason": "TechCrunch reported in March and April 2026 that an anonymous former customer accused Delve of misleading clients with auto-generated audit reports, and that Y Combinator parted ways with it. Delve denies this. Until it is settled, a certificate obtained this way may not be trusted by buyers.",
+  "checkedAt": "2026-12-19"
+}

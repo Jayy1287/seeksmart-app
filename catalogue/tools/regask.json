@@ -1,0 +1,72 @@
+{
+  "slug": "regask",
+  "name": "RegASK",
+  "vendor": "RegASK",
+  "websiteUrl": "https://regask.com/",
+  "slice": "compliance-and-risk",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Watches food, cosmetics, medicine and device rules in over 160 markets and shows which products and labels are affected.",
+  "longDescription": "RegASK follows health, food and product regulators across more than 160 markets and filters their updates by a company's own products, ingredients, claims and countries. When a limit on a sweetener changes, for example, it can identify the affected products, assign tasks and flag labels being worked on. Staff can ask questions and get cited answers, or pay for a review from a network of local regulatory experts. Outcomes are recorded for audits and can pass into Veeva and Esko systems. Regulatory affairs, quality and labelling teams in food, cosmetics, medicines and medical devices use it. A qualified regulatory specialist must confirm any change to a formula, label or filing.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It links monitored regulator sources in many languages to a company's own products and labels, then starts the work that follows. An assistant does not know your ingredient list by market or notice a rule change overnight.",
+    "assistantInstead": "If you sell one product in one country, read the regulator's guidance and use an assistant to explain the hard parts."
+  },
+  "bestFor": "Food, cosmetics, medicine and device makers selling in many countries, including Asian markets.",
+  "notFor": "Banks and software firms, or a small producer selling only at home.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "pharmaceutical-and-life-sciences",
+    "agriculture-and-food",
+    "fitness-and-wellbeing"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; demo and quote needed. Expert reviews may be charged separately, so ask. Checked 19 December 2026.",
+  "integrations": [
+    "Veeva Vault",
+    "Esko"
+  ],
+  "alternatives": [
+    "Enhesa",
+    "Bloomberg Regology"
+  ],
+  "useCases": [
+    {
+      "slug": "regulatory-monitoring",
+      "fitScore": 88,
+      "bestFor": "Product, ingredient and label rules across many consumer and health markets.",
+      "limitations": "Covers life sciences and consumer goods only, and no price is published.",
+      "implementationNote": "Load one product family and its selling countries first, then compare alerts with your team's log."
+    },
+    {
+      "slug": "compliance-automation",
+      "fitScore": 70,
+      "bestFor": "Turning a rule change into assigned label and dossier tasks.",
+      "limitations": "The ingredient limits database was still an early access programme in October 2026.",
+      "implementationNote": "Agree who may approve a task before switching on automatic workflows."
+    }
+  ],
+  "evidence": "The Malaysian news agency Bernama reported its expanded agents in October 2026, with human review kept for regulatory decisions; most published case studies do not name the customer.",
+  "sources": [
+    "https://regask.com/",
+    "https://regask.com/ai-info-page/",
+    "https://regask.com/case-studies/",
+    "https://www.bernama.com/tv/news.php?id=2623950"
+  ],
+  "checkedAt": "2026-12-19"
+}

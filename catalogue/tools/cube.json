@@ -1,0 +1,67 @@
+{
+  "slug": "cube",
+  "name": "CUBE",
+  "vendor": "CUBE",
+  "websiteUrl": "https://cube.global/",
+  "slice": "compliance-and-risk",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Monitors financial regulators worldwide and links each rule change to a bank's own obligations, policies and controls.",
+  "longDescription": "CUBE collects what financial regulators publish across about 750 jurisdictions, turns it into structured data and shows a firm which changes touch its business. Rules are broken into obligations and linked to internal policies, risks and controls, so a change can be followed to the document that needs editing. Newer agents rank updates by relevance, answer questions against the firm's own set of rules and group enforcement actions by theme. It offers programming connections so results can appear in an existing risk system. The users are compliance, legal and operational risk teams at banks, insurers and large payment firms. Compliance staff still judge whether a rule applies and sign off the response.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It maintains a licensed, structured record of 10,000 issuing bodies, checked by about 250 in-house specialists and tied to the firm's own controls. An assistant searching the web will miss notices and cannot prove that nothing was missed.",
+    "assistantInstead": "To understand one new rule you already know about, give the official text to an assistant and ask for a plain summary."
+  },
+  "bestFor": "Banks, insurers and large payment firms answering to many financial regulators in several countries.",
+  "notFor": "Small firms with a single regulator, and businesses outside financial services with mainly product or safety rules.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "insurance-operations",
+    "finance-and-accounting"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; sold by demo and quote, with agents also offered through the Microsoft marketplace. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Bloomberg Regology",
+    "Corlytics",
+    "Vixio"
+  ],
+  "useCases": [
+    {
+      "slug": "regulatory-monitoring",
+      "fitScore": 92,
+      "bestFor": "Following financial rules across dozens of countries with a link to internal controls.",
+      "limitations": "Built for large firms, and the claimed time savings come from the vendor's own trials.",
+      "implementationNote": "Start with one region and your existing list of obligations, and compare a past quarter of changes."
+    },
+    {
+      "slug": "compliance-automation",
+      "fitScore": 70,
+      "bestFor": "Keeping policies and controls in step with the rules that created them.",
+      "limitations": "It does not test security settings or collect technical evidence for certificates.",
+      "implementationNote": "Connect it to the risk system you already use so staff do not need another inbox."
+    }
+  ],
+  "evidence": "Barclays, BNP Paribas, Citi, JPMorganChase and Lloyds support the industry risk group CUBE leads, according to its founder on Microsoft's blog; trade press covered new agents in September 2026.",
+  "sources": [
+    "https://cube.global/",
+    "https://fintech.global/2026/09/02/cube-turns-regulatory-overload-into-an-ai-advantage/",
+    "https://www.microsoft.com/en-gb/microsoft-cloud/blog/cross-industry/2025/09/30/ai-powered-regulatory-intelligence/"
+  ],
+  "checkedAt": "2026-12-19"
+}

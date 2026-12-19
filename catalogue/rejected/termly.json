@@ -1,0 +1,8 @@
+{
+  "slug": "termly",
+  "name": "Termly",
+  "websiteUrl": "https://termly.io/",
+  "slice": "compliance-and-risk",
+  "reason": "Generates website policies and a cookie consent banner from questionnaires and templates. An assistant can draft similar policy text, and the consent banner is conventional software without a specialised AI capability. None of the mapped use cases is its core job.",
+  "checkedAt": "2026-12-19"
+}

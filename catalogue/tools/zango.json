@@ -1,0 +1,71 @@
+{
+  "slug": "zango",
+  "name": "Zango",
+  "vendor": "Zango AI",
+  "websiteUrl": "https://www.zango.ai/",
+  "slice": "compliance-and-risk",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "AI agents for UK and European financial firms that turn new rules into obligations and test policies against them.",
+  "longDescription": "Zango follows financial regulators, reads each publication in full and tells a firm which parts affect it. It then turns the text into a register of obligations, compares them with existing policies and controls, and marks the gaps. Other modules review financial promotions, assess the regulatory risk of a new product and prepare evidence that controls work. Legal specialists train and check the agents, and approvals follow a two-person workflow with a history. Compliance teams at fintechs and banks use it as an alternative to hiring consultants for each review. The company is young, with few named customers. The firm's own compliance officer must approve every obligation, policy edit and promotion.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It keeps a live register linking each rule to the policy, control and owner it affects, and repeats the comparison as rules change. An assistant can compare two documents once but keeps no register or approval trail.",
+    "assistantInstead": "For a first gap check of one policy against one rulebook chapter, an assistant can help if a specialist reviews the answer."
+  },
+  "bestFor": "Fintechs, banks and payment firms in the UK or EU that need obligations, policies and promotions handled in one place.",
+  "notFor": "Firms outside financial services, or a very small firm whose yearly compliance budget is below five figures.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "finance-and-accounting",
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "uk-ireland",
+      "europe"
+    ],
+    "note": "Named customers and most content are in the UK and EU; US and Indian operations exist but are newer."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price on its site. The co-founder told Inc42 that typical contracts run from $70,000 to $180,000 a year, set by modules, jurisdictions and usage. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "CUBE",
+    "Cardamon",
+    "Corlytics"
+  ],
+  "useCases": [
+    {
+      "slug": "regulatory-monitoring",
+      "fitScore": 81,
+      "bestFor": "Turning UK and EU financial rules into a working list of obligations.",
+      "limitations": "Far narrower country coverage and a shorter record than the largest providers.",
+      "implementationNote": "Run it on one recent rule change your team has already analysed and compare the two results."
+    },
+    {
+      "slug": "compliance-automation",
+      "fitScore": 79,
+      "bestFor": "Testing policies, controls and promotions against financial rules.",
+      "limitations": "It does not cover security certificates such as SOC 2 or ISO 27001.",
+      "implementationNote": "Put the policy with the most overdue review through it before loading the whole library."
+    }
+  ],
+  "evidence": "Inc42 reported in its company profile that Novobanco, Monzo and Juni are clients, and the International Compliance Association chose Zango to develop its AI training.",
+  "sources": [
+    "https://www.zango.ai/",
+    "https://inc42.com/startups/can-zango-crack-india-compliance-conundrum-with-ai/",
+    "https://www.int-comp.org/insight/ica-launches-ai-training-zango-close-ai-gap-compliance-teams/",
+    "https://fintech.global/2025/07/02/zango-ai-secures-4-8m-to-boost-regtech-compliance-tools/"
+  ],
+  "checkedAt": "2026-12-19"
+}

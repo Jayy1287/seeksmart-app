@@ -1,0 +1,69 @@
+{
+  "slug": "prewave",
+  "name": "Prewave",
+  "vendor": "Prewave",
+  "websiteUrl": "https://www.prewave.com/",
+  "slice": "compliance-and-risk",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Scans news and public signals in hundreds of languages for trouble at suppliers, from strikes and fires to labour abuse.",
+  "longDescription": "Prewave watches a company's suppliers, and the firms behind them, for events such as strikes, insolvency, floods, accidents and labour or environmental abuse. It reads local-language sources, joins separate reports into one event and shows which sites, parts and revenue could be affected. Procurement teams then assign actions, request corrections from the supplier or look for another source. It also keeps records for due diligence laws such as Germany's supply chain act and the EU rules on deforestation and forced labour. Large manufacturers are the main users, especially in automotive. A buyer or compliance lead needs to confirm an alert with the supplier before acting, since early reports can be wrong.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It monitors thousands of named suppliers in over 400 languages day and night and links each event to your parts and purchase data. An assistant can search for one supplier but will not notice a strike notice in a local paper unprompted.",
+    "assistantInstead": "For background on one or two possible suppliers, an assistant with web search is a reasonable first look."
+  },
+  "bestFor": "Manufacturers and large buyers with hundreds or thousands of suppliers, above all those covered by European due diligence law.",
+  "notFor": "Small firms with a short supplier list, or teams whose only concern is the cyber security of software vendors.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "automotive-and-mobility",
+    "retail-and-hospitality",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price published; demo and quote needed. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Interos",
+    "Everstream Analytics",
+    "Osapiens"
+  ],
+  "useCases": [
+    {
+      "slug": "third-party-risk",
+      "fitScore": 91,
+      "bestFor": "Early warning of disruption and abuse across a large physical supply base.",
+      "limitations": "Needs clean supplier and parts data, and it costs more effort than a small buyer can justify.",
+      "implementationNote": "Load your most critical suppliers first and tune alert thresholds before adding the rest."
+    },
+    {
+      "slug": "supply-chain-visibility",
+      "fitScore": 80,
+      "bestFor": "Seeing likely suppliers behind your direct suppliers.",
+      "limitations": "Deeper tiers are partly estimated by statistics, not confirmed by the suppliers.",
+      "implementationNote": "Ask key suppliers to confirm the mapped links for your highest-risk parts."
+    }
+  ],
+  "evidence": "The European Commission gave it an Apply AI Startup Award in November 2026; Dealroom's report names Lufthansa, Ferrari and Toyota among more than 250 users, and Renault has a published case study.",
+  "sources": [
+    "https://www.prewave.com/",
+    "https://www.prewave.com/resources/case-studies",
+    "https://dealroom.co/news/174585-vienna-s-prewave-wins-eu-s-first-apply-ai-award-with-100m-raised/"
+  ],
+  "checkedAt": "2026-12-19"
+}

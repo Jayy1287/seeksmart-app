@@ -1,0 +1,85 @@
+{
+  "slug": "teamlease-regtech",
+  "name": "TeamLease RegTech",
+  "vendor": "TeamLease RegTech",
+  "websiteUrl": "https://teamleaseregtech.com/",
+  "slice": "compliance-and-risk",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Lists the central, state and local rules an Indian business must follow, tracks due dates and checks filings for mistakes.",
+  "longDescription": "TeamLease RegTech works out which Indian laws apply to a company, site, licence or contractor and turns them into a calendar of filings with owners and reminders. Staff upload proof, a second person checks it and managers see what is late. Software checks point out missing fields, outdated forms, a return filed for the wrong month or a licence close to expiry. Other products prepare labour registers, provident fund payments and board records from salary and attendance files. A free phone app sends daily legal updates. It suits manufacturers, retailers, lenders and smaller employers across several states. A company secretary, accountant or labour law adviser should still approve filings and interpret new rules.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It watches over 3,700 Indian government sites, many poorly indexed, and ties each change to a company's own locations, due dates and proof. An assistant has no view of those deadlines and often mixes up state rules.",
+    "assistantInstead": "To understand what a term such as ESI or professional tax means, or to draft a reply to a notice for your adviser to check, use an assistant."
+  },
+  "bestFor": "Indian employers with several sites, contractors or licences, from small firms up to large groups.",
+  "notFor": "Businesses without operations in India, or those seeking SOC 2 or ISO 27001 certification.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "retail-and-hospitality",
+    "finance-and-accounting",
+    "human-resources-and-staffing"
+  ],
+  "regions": {
+    "availability": [
+      "south-asia"
+    ],
+    "note": "Covers Indian central, state and local law only."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 10.8,
+  "pricingNote": "List prices start at INR 1,000 a month (about $10.80) for one entity, one site and up to 100 employees, rising to INR 10,000. The legal updates app is free. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Komrisk",
+    "ClearTax"
+  ],
+  "useCases": [
+    {
+      "slug": "regulatory-monitoring",
+      "fitScore": 86,
+      "bestFor": "Daily tracking of Indian central, state and local rule changes by location.",
+      "limitations": "India only, and predictive features are newer than the tracking itself.",
+      "implementationNote": "Try the free updates app for your state and industry before paying for the tracker."
+    },
+    {
+      "slug": "compliance-automation",
+      "fitScore": 84,
+      "bestFor": "Running a calendar of licences, returns and renewals over many sites.",
+      "limitations": "Set-up depends on listing every site, licence and contractor correctly.",
+      "implementationNote": "Start with labour and factory licences at one site, where missed dates hurt most."
+    },
+    {
+      "slug": "india-business-operations",
+      "fitScore": 83,
+      "bestFor": "Preparing labour registers, returns and payment files from payroll data.",
+      "limitations": "Formats still change often as states bring in the new Labour Codes.",
+      "implementationNote": "Compare one month's generated registers with those from your current consultant."
+    },
+    {
+      "slug": "third-party-risk",
+      "fitScore": 68,
+      "bestFor": "Collecting labour law proof from contractors working at your sites.",
+      "limitations": "Checks contractor paperwork, not cyber security or financial health.",
+      "implementationNote": "Make the upload of current licences a condition of paying the contractor."
+    }
+  ],
+  "evidence": "Analytics India Magazine reported in June 2026 that the platform serves about 3,200 entities and followed around 13,000 rule changes in a year; those figures come from the company.",
+  "sources": [
+    "https://analyticsindiamag.com/ai-features/indias-compliance-maze-how-teamlease-regtech-is-using-ai-to-tame-a-13000-change-beast",
+    "https://teamleaseregtech.com/ai-index/",
+    "https://teamleaseregtech.com/llms-full.md",
+    "https://teamleaseregtech.com/product-services/regupdate/"
+  ],
+  "checkedAt": "2026-12-19"
+}

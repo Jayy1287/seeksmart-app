@@ -1,0 +1,70 @@
+{
+  "slug": "bloomberg-regology",
+  "name": "Bloomberg Regology",
+  "vendor": "Bloomberg Industry Group",
+  "websiteUrl": "https://www.regology.com/",
+  "slice": "compliance-and-risk",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Tracks bills, laws and agency updates across US states and more than 135 countries and ties them to a company's policies and controls.",
+  "longDescription": "Bloomberg Regology builds each customer a library of the laws that apply to it, then watches for bills, amendments and agency notices that would change them. Agents compare versions, summarise what is different and suggest which obligations, policies, risks and controls are affected. A research assistant answers questions with citations to the law itself. It is not limited to banks: topics include privacy, employment, tax, money transmission, energy and gaming. Compliance and legal teams in larger companies use it to replace spreadsheets of rules, and it can feed established risk systems. Bloomberg Industry Group bought the company in 2026. A lawyer or compliance officer should confirm applicability before anything changes.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It keeps a maintained library of primary legal text and warns when a tracked provision moves, with an audit trail of who assessed it. An assistant answers when asked but does not watch fifty states for you or record the decision.",
+    "assistantInstead": "For a one-time comparison of two state laws you can link to, an assistant plus a lawyer's check is enough."
+  },
+  "bestFor": "Companies regulated on several topics across many US states and some foreign markets, such as fintech, energy or healthcare.",
+  "notFor": "Small firms in one country, or campaigners who mainly need to follow bills and lawmakers.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "energy-and-utilities",
+    "healthcare-operations",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Price by quote, based on jurisdictions, topics and teams. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "CUBE",
+    "AscentAI",
+    "Plural"
+  ],
+  "useCases": [
+    {
+      "slug": "regulatory-monitoring",
+      "fitScore": 89,
+      "bestFor": "Multi-state and multi-topic rule tracking outside as well as inside finance.",
+      "limitations": "Recently acquired, so packaging and pricing may shift as it joins Bloomberg's other products.",
+      "implementationNote": "Give it your current spreadsheet of laws as a starting library and check what it adds."
+    },
+    {
+      "slug": "legal-research",
+      "fitScore": 70,
+      "bestFor": "Comparing what different jurisdictions require on one compliance topic.",
+      "limitations": "It is aimed at compliance duties, not case law or litigation.",
+      "implementationNote": "Use the citations to open the original text before relying on a summary."
+    }
+  ],
+  "evidence": "The law firm Pillsbury confirmed in June 2026 that it advised on the sale to Bloomberg Industry Group and described coverage of more than 135 countries; trade press lists it among ten tools to know.",
+  "sources": [
+    "https://www.regology.com/",
+    "https://www.regology.com/pricing",
+    "https://www.pillsburylaw.com/en/news-and-insights/pillsbury-regology-acquisition-bloomberg-industry-group.html",
+    "https://fintech.global/2026/06/10/10-regtech-solutions-helping-firms-keep-pace-with-regulatory-change/"
+  ],
+  "checkedAt": "2026-12-19"
+}

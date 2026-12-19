@@ -1,0 +1,70 @@
+{
+  "slug": "haast",
+  "name": "Haast",
+  "vendor": "Haast",
+  "websiteUrl": "https://haast.com/",
+  "slice": "compliance-and-risk",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Checks adverts, web pages, emails and brochures against financial and consumer rules before they are published.",
+  "longDescription": "Haast reads marketing material the way a compliance reviewer would. It looks for claims that cannot be proved, missing disclosures, figures that do not agree and images or wording that could mislead, then shows the rule behind each finding and suggests a fix. Rule sets cover regulators such as the FCA in the UK, ASIC in Australia and FINRA in the US, and a company can add its own checklists and risk tolerance. Marketing, legal and compliance staff comment and approve in one place, which leaves a record of the review. It can also scan material that is already live. Banks, insurers, funds and telecoms firms use it. A compliance officer or lawyer must still approve regulated promotions.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It applies the same maintained rule sets to every asset, including live pages, and stores who approved what and why. An assistant can comment on one advert but may apply rules unevenly and leaves no approval record.",
+    "assistantInstead": "If you run a small shop and want a second opinion on one advert, ask an assistant to list claims you might struggle to prove."
+  },
+  "bestFor": "Marketing and compliance teams in insurance, banking, investment or telecoms that approve a large volume of promotions.",
+  "notFor": "Small unregulated businesses, or anyone looking for help with security certificates or supplier checks.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "insurance-operations",
+    "finance-and-accounting"
+  ],
+  "regions": {
+    "availability": [
+      "australia-nz",
+      "uk-ireland",
+      "north-america",
+      "europe"
+    ],
+    "note": "Published rule sets centre on Australian, UK, US and EU fund rules; ask about other countries."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; sold by demo, with private offers through AWS Marketplace. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Zango",
+    "Norm Compliance"
+  ],
+  "useCases": [
+    {
+      "slug": "compliance-automation",
+      "fitScore": 80,
+      "bestFor": "Screening every promotion against regulator rules before and after it goes live.",
+      "limitations": "Covers marketing content only, not the rest of a compliance programme.",
+      "implementationNote": "Load twenty past promotions with known outcomes and compare its findings with your reviewers' notes."
+    },
+    {
+      "slug": "governed-brand-content",
+      "fitScore": 82,
+      "bestFor": "Keeping claims and disclosures consistent across agencies, channels and products.",
+      "limitations": "It judges regulatory risk more than tone or creative quality.",
+      "implementationNote": "Turn your existing sign-off checklist into rules before adding new ones."
+    }
+  ],
+  "evidence": "The Australian government's AI directory names Telstra, Zurich Australia and New Zealand, Future Super and Aviva as organisations it works with.",
+  "sources": [
+    "https://haast.com/",
+    "https://aidirectory.industry.gov.au/organisation/haast",
+    "https://aws.amazon.com/marketplace/pp/prodview-n7a6fg4u3q64w"
+  ],
+  "checkedAt": "2026-12-19"
+}

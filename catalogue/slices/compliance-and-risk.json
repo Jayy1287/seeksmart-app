@@ -1,0 +1,237 @@
+{
+  "slice": "compliance-and-risk",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most with the watching and gathering: pulling proof from live systems, reading supplier documents, spotting trouble at suppliers and noticing when a rule changes somewhere in the world. The strongest tools win through data or system access that an assistant lacks. It does not decide whether a rule applies, sign an audit report or carry legal responsibility, and a certificate is only worth as much as the independent auditor behind it.",
+  "useCases": [
+    {
+      "slug": "compliance-automation",
+      "outcome": "Required controls and deadlines are checked all year, so an audit or inspection confirms what you already know instead of starting a panic.",
+      "painPoints": [
+        "A big customer will not sign until you show a certificate you do not have",
+        "Licences, filings and reviews are tracked in a spreadsheet only one person understands",
+        "Work done for one standard is repeated from scratch for the next"
+      ],
+      "requiredInputs": [
+        "The exact standards, laws or contract terms you must meet",
+        "Administrator access to cloud, staff account and HR systems, or a list of sites and licences",
+        "A named owner inside the company and an independent auditor or adviser"
+      ],
+      "successMetrics": [
+        "Share of controls passing each week",
+        "Missed deadlines per quarter",
+        "Days from start to certificate"
+      ],
+      "implementationSteps": [
+        "Confirm in writing which standard the customer or law requires",
+        "Get quotes for the tool and the auditor separately",
+        "Connect systems and fix the failing checks",
+        "Hold a short monthly review so nothing drifts after the audit"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-12 weeks",
+      "asks": [
+        "A customer wants a SOC 2 report and I have no idea where to start",
+        "We lost a deal because we are not ISO certified",
+        "I keep forgetting which licence is due for renewal",
+        "The inspector is coming and our paperwork is all over the place",
+        "Is there something cheaper than paying a consultant for months?",
+        "We sell to the army and they now want some cyber certificate",
+        "Our adverts get held up for weeks waiting for the legal team",
+        "Every state has different forms and I cannot keep up"
+      ]
+    },
+    {
+      "slug": "compliance-evidence-collection",
+      "outcome": "Proof of what was done, when and by whom is gathered as work happens and can be handed to an auditor in minutes.",
+      "painPoints": [
+        "Staff spend weeks taking screenshots before every audit",
+        "Auditors reject proof because it is out of date or has no date",
+        "The same document is requested by several auditors in different ways"
+      ],
+      "requiredInputs": [
+        "The auditor's request list",
+        "Read access to the systems that hold the proof",
+        "Agreement on how long records are kept and who can see them"
+      ],
+      "successMetrics": [
+        "Hours spent preparing for each audit",
+        "Items the auditor sends back",
+        "Share of evidence collected without manual work"
+      ],
+      "implementationSteps": [
+        "Ask the auditor what form of proof they accept",
+        "Connect the systems that cover the most requests first",
+        "Give each manual item an owner and a date",
+        "Do a trial hand-over a month before the audit"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "3-8 weeks",
+      "asks": [
+        "The auditor sent us a list of 200 things to send over",
+        "I spend every spring taking screenshots for the audit",
+        "How do I prove that everyone did their training?",
+        "They said our evidence was too old and we have to do it again",
+        "I need to show who had access to what last year",
+        "We answer the same audit questions three times for different people",
+        "Nobody can find the signed copy of that policy"
+      ]
+    },
+    {
+      "slug": "third-party-risk",
+      "outcome": "You know which suppliers could hurt you and hear about trouble early enough to act, without checking each one by hand.",
+      "painPoints": [
+        "Suppliers are checked once when signed up and never again",
+        "A strike, hack or scandal at a supplier reaches you through the news or an angry customer",
+        "Long questionnaires come back late, vague or not at all"
+      ],
+      "requiredInputs": [
+        "A current supplier list with what each one provides",
+        "Which suppliers hold your data, stop your work or fall under import and labour rules",
+        "Someone with authority to pause or replace a supplier"
+      ],
+      "successMetrics": [
+        "Share of important suppliers reviewed in the last year",
+        "Time from an incident to your first action",
+        "Supplier problems found by you before customers noticed"
+      ],
+      "implementationSteps": [
+        "Sort suppliers by the harm a failure would cause",
+        "Choose the tool by main worry: cyber security, supply disruption, or ownership and labour conditions",
+        "Monitor the top group first and agree what each alert triggers",
+        "Check alerts with the supplier before taking action"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "4-8 weeks",
+      "asks": [
+        "One of our suppliers got hacked and our data was in there",
+        "How do I check that a factory abroad is not using forced labour?",
+        "I want to know if a supplier is about to go bust",
+        "Our parts stopped coming and nobody warned us",
+        "Who actually owns this company we are about to pay?",
+        "The bank wants proof that we check our suppliers",
+        "We have 300 suppliers and one person to look after them",
+        "Customs held our shipment and asked where the cotton came from"
+      ]
+    },
+    {
+      "slug": "regulatory-monitoring",
+      "outcome": "New and changed rules that affect you are spotted early, explained and passed to the person who must act, with a record of the decision.",
+      "painPoints": [
+        "You learn about a new rule from a competitor, a customer or a fine",
+        "Someone reads dozens of government newsletters and most do not matter",
+        "Nobody can say which policies or labels a rule change affects"
+      ],
+      "requiredInputs": [
+        "The countries, states and activities that matter to you",
+        "A list of current policies, products, sites or licences",
+        "A lawyer, compliance officer or regulatory specialist to decide what applies"
+      ],
+      "successMetrics": [
+        "Relevant changes caught before they take effect",
+        "Share of alerts that turned out to matter",
+        "Days from a change to an agreed response"
+      ],
+      "implementationSteps": [
+        "Write down the topics and places you truly need to follow",
+        "Match the tool to the type of rule: financial, product, site safety, bills or Indian filings",
+        "Compare its alerts with the last three months you handled by hand",
+        "Assign each kind of change to a named person"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "How do I find out when the law changes for my kind of business?",
+        "We got fined for a rule we had never heard of",
+        "I sell skin cream in ten countries and every label rule is different",
+        "Our charity needs to know when a bill we care about moves",
+        "I read government emails all day and most of it is useless to us",
+        "The rules for our factory keep changing and head office asks me what is new",
+        "Which of our policies do we have to rewrite because of this new law?",
+        "Is this ingredient still allowed in Europe?"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "win-customers-who-ask-for-security-proof",
+      "name": "Win customers who ask for security proof",
+      "description": "Get a small software or service firm through its first recognised security certificate by connecting its systems to a compliance tool and using an independent auditor.",
+      "painPoint": "A promising customer sends a long security form or asks for a certificate, and the sale stalls.",
+      "expectedBenefit": "Sales move again, and the same proof answers the next customer's questions.",
+      "startingPoint": "Ask the two or three largest prospects exactly which report they accept, then get one tool quote and one auditor quote.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "6-16 weeks",
+      "successMetrics": [
+        "Deals no longer blocked by security reviews",
+        "Controls passing without manual work"
+      ],
+      "businessFunction": "legal-and-compliance",
+      "industries": [
+        "saas-teams",
+        "technology-and-cybersecurity",
+        "healthcare-operations"
+      ],
+      "useCases": [
+        "compliance-automation",
+        "compliance-evidence-collection"
+      ]
+    },
+    {
+      "slug": "hear-about-supplier-trouble-first",
+      "name": "Hear about supplier trouble first",
+      "description": "Keep a constant watch on the suppliers that could stop your work, leak your data or break import rules, instead of checking them once a year.",
+      "painPoint": "Supplier problems surface only when parts stop arriving, data leaks or customs holds a shipment.",
+      "expectedBenefit": "More time to find another source, warn customers or fix the issue with the supplier.",
+      "startingPoint": "List the twenty suppliers whose failure would hurt most and note why each one matters.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "4-8 weeks",
+      "successMetrics": [
+        "Time between an incident and your first action",
+        "Important suppliers under continuous watch"
+      ],
+      "businessFunction": "legal-and-compliance",
+      "industries": [
+        "manufacturing-and-logistics",
+        "retail-and-hospitality",
+        "banking-and-payments"
+      ],
+      "useCases": [
+        "third-party-risk",
+        "supply-chain-visibility"
+      ]
+    },
+    {
+      "slug": "stop-being-surprised-by-new-rules",
+      "name": "Stop being surprised by new rules",
+      "description": "Follow the laws that touch your products, sites or licences automatically and send each relevant change to the person who must respond.",
+      "painPoint": "Rule changes are found late, by chance or through a penalty.",
+      "expectedBenefit": "Fewer rushed label, policy and filing changes, and a clear record of what was decided.",
+      "startingPoint": "Pick one topic and one place, and compare a trial with the changes you handled last quarter.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "successMetrics": [
+        "Changes caught before their start date",
+        "Late filings or penalties per year"
+      ],
+      "businessFunction": "legal-and-compliance",
+      "industries": [
+        "agriculture-and-food",
+        "pharmaceutical-and-life-sciences",
+        "banking-and-payments",
+        "manufacturing-and-logistics"
+      ],
+      "useCases": [
+        "regulatory-monitoring",
+        "compliance-automation"
+      ]
+    }
+  ],
+  "gaps": "Light searching found no strong pick for local rule tracking in Africa, the Middle East, Japan or Korea; Latin America was not searched. Small firms outside the US and India have few low-cost rule-tracking options with a public price. Most vendors hide prices, and independent measurements of accuracy or missed alerts are almost absent. Drata's site blocked our reader, so that entry rests on trade press and an independent guide. Panorays, Bitsight, Interos, Corlytics and Vixio look credible but overlap with listed tools."
+}

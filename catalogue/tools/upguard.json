@@ -1,0 +1,71 @@
+{
+  "slug": "upguard",
+  "name": "UpGuard",
+  "vendor": "UpGuard",
+  "websiteUrl": "https://www.upguard.com/",
+  "slice": "compliance-and-risk",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Rates the cyber security of your suppliers from daily outside scans and helps run questionnaires and reviews, with a published price.",
+  "longDescription": "UpGuard scans the internet-facing systems of the suppliers you list and gives each a security rating that changes as problems appear. It reads the documents a supplier provides, works out which controls are met and where gaps remain, and drafts the assessment. Ready-made questionnaires cover common standards, and the supplier answers and fixes issues in the same place. Alerts arrive between formal reviews. Schools, councils, retailers and financial firms use it when a small team must keep watch over many software and service providers. A rating from outside shows only part of the picture, so a security lead should read the evidence before approving or dropping a supplier.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It collects its own daily scan data on suppliers' systems and alerts you when a rating falls between reviews. An assistant can read a security report you upload but cannot scan a supplier or watch it over time.",
+    "assistantInstead": "If you only need to read one supplier's SOC 2 report and list questions to ask, an assistant can do that."
+  },
+  "bestFor": "Security teams of one to ten people who need to monitor dozens or hundreds of technology suppliers at a known price.",
+  "notFor": "Firms whose supplier worries are delivery, finances or labour conditions, or those with only a few low-risk vendors.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "education-and-training",
+    "public-sector",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 1750,
+  "pricingNote": "Vendor Risk Standard is $1,750 a month, billed annually; larger plans are by quote. A 14-day trial exists, and the separate Trust Exchange has a free plan. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Panorays",
+    "Bitsight",
+    "Drata"
+  ],
+  "useCases": [
+    {
+      "slug": "third-party-risk",
+      "fitScore": 88,
+      "bestFor": "Continuous cyber checks on suppliers by a small team with a fixed budget.",
+      "limitations": "Analysts at GigaOm say its risk analysis and environmental and social coverage could go deeper.",
+      "implementationNote": "Use the trial to load your ten most sensitive suppliers and see which findings you did not know."
+    },
+    {
+      "slug": "compliance-evidence-collection",
+      "fitScore": 62,
+      "bestFor": "Showing auditors that suppliers are reviewed and monitored.",
+      "limitations": "Covers the supplier part of an audit only, not your own internal controls.",
+      "implementationNote": "Export the assessment history in the format your auditor asks for before the audit starts."
+    }
+  ],
+  "evidence": "GigaOm's February 2026 radar of 20 or so products praises its clear pricing and fit for small firms, and Riverside County, Chemist Warehouse and Morningstar have published case studies.",
+  "sources": [
+    "https://www.upguard.com/pricing",
+    "https://www.upguard.com/product/vendor-risk",
+    "https://www.upguard.com/customers",
+    "https://portal.gigaom.com/reprint/gigaom-radar-for-third-party-risk-management-v1-bitsight-technologies"
+  ],
+  "checkedAt": "2026-12-19"
+}

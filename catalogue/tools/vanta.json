@@ -1,0 +1,78 @@
+{
+  "slug": "vanta",
+  "name": "Vanta",
+  "vendor": "Vanta",
+  "websiteUrl": "https://www.vanta.com/",
+  "slice": "compliance-and-risk",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Connects to a company's cloud, identity and HR systems, tests security controls and gathers proof for SOC 2, ISO 27001 and similar audits.",
+  "longDescription": "Vanta links to the systems a company already runs, such as cloud hosting, staff accounts and laptops, and keeps testing whether its security controls are in place. Results and records are filed against the framework being audited, so the same evidence can serve SOC 2, ISO 27001, HIPAA or GDPR. Failing checks become tasks with an owner. Extra modules cover supplier reviews, customer security questionnaires, a public trust page and oversight of AI use. Security, IT and founder teams use it to reach a first certificate and then stay ready between audits. An independent auditor still issues the report, and your own team must judge the risks and approve each policy.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It reads live settings from more than 400 connected tools, retests them without being asked and keeps a dated record an auditor can inspect. An assistant can explain a control but cannot show that it was working in March.",
+    "assistantInstead": "If you only need to understand what SOC 2 asks for, or want a first draft of one policy, ChatGPT or Claude will do."
+  },
+  "bestFor": "Software and technology companies whose customers ask for SOC 2 or ISO 27001, and that expect to add more frameworks later.",
+  "notFor": "Very small firms with no customer demanding a certificate, or companies whose systems are mostly offline or on their own servers.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "technology-and-cybersecurity",
+    "healthcare-operations",
+    "banking-and-payments"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Four plans from Essentials to Enterprise with no prices shown; AI supplier reviews are an add-on. One independent guide estimates $15,000 to $50,000 a year, with the audit fee separate. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Drata",
+    "Secureframe",
+    "Scrut"
+  ],
+  "useCases": [
+    {
+      "slug": "compliance-automation",
+      "fitScore": 92,
+      "bestFor": "Keeping several security frameworks tested all year from one set of connected systems.",
+      "limitations": "Quote-only pricing, and many useful modules such as supplier monitoring cost extra.",
+      "implementationNote": "Connect cloud, identity and HR systems first, then fix failing tests before booking the auditor."
+    },
+    {
+      "slug": "compliance-evidence-collection",
+      "fitScore": 91,
+      "bestFor": "Replacing screenshots with records pulled straight from cloud and staff systems.",
+      "limitations": "Physical, contractual and unusual controls still need someone to upload proof by hand.",
+      "implementationNote": "Agree with your auditor early which automated tests they will accept as evidence."
+    },
+    {
+      "slug": "third-party-risk",
+      "fitScore": 78,
+      "bestFor": "Security reviews of software suppliers inside the same system as your own controls.",
+      "limitations": "AI reviews and continuous supplier alerts are add-ons, and it looks at security more than supply disruption.",
+      "implementationNote": "Import the supplier list from your finance system and review only those that hold customer data."
+    }
+  ],
+  "evidence": "Vanta publishes named case studies from Snowflake, GitHub, Samsara and Duolingo and says over 20,000 companies use it; an independent 2026 buyer guide calls it the established leader of its category.",
+  "sources": [
+    "https://www.vanta.com/",
+    "https://www.vanta.com/pricing",
+    "https://www.vanta.com/customers",
+    "https://guptadeepak.com/tools/top-10-compliance-automation-platforms-2026/"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "secureframe",
+  "name": "Secureframe",
+  "vendor": "Secureframe",
+  "websiteUrl": "https://secureframe.com/",
+  "slice": "compliance-and-risk",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Automates security compliance evidence and adds a dedicated route for US defence contractors who must meet CMMC.",
+  "longDescription": "Secureframe collects evidence from connected systems, watches controls and manages staff training, policies, risks and suppliers for frameworks such as SOC 2, ISO 27001, HIPAA and PCI DSS. Its AI proposes fixes for failed cloud settings, drafts policies and answers security questionnaires from past material. A separate defence plan helps contractors prepare the documents CMMC requires: the system security plan, the action plan for gaps and the score submitted to the US government, with an optional managed space for controlled information. Small security teams and defence suppliers use it. An independent assessor or auditor still makes the final decision, and a qualified person should check every generated document.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It ties control results from connected systems to the exact documents CMMC and SOC 2 assessors ask for, and keeps them current. An assistant can draft a security plan but cannot confirm that the plan matches your live systems.",
+    "assistantInstead": "To learn what CMMC levels mean or to tidy the wording of a policy you already have, an assistant is enough."
+  },
+  "bestFor": "Small and medium defence suppliers in the US that need CMMC, and firms that want a published entry price before talking to sales.",
+  "notFor": "Groups needing a full enterprise risk system, or European firms whose main concern is NIS2 or TISAX.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams",
+    "manufacturing-and-logistics",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The defence plan is built around US Department of Defense rules; the other plans are not country specific."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 625,
+  "pricingNote": "Fundamentals starts at $7,500 a year with one framework, shown here as $625 a month; Complete and Defense are by quote. Audit fees are separate. Checked 19 December 2026.",
+  "integrations": [
+    "Okta",
+    "Zapier"
+  ],
+  "alternatives": [
+    "Vanta",
+    "Drata",
+    "Comp AI"
+  ],
+  "useCases": [
+    {
+      "slug": "compliance-automation",
+      "fitScore": 87,
+      "bestFor": "CMMC preparation, or a first SOC 2 with a known starting price.",
+      "limitations": "The entry plan covers a single framework and one custom test; more costs extra.",
+      "implementationNote": "Confirm which CMMC level your contract demands before choosing between the standard and defence plans."
+    },
+    {
+      "slug": "compliance-evidence-collection",
+      "fitScore": 86,
+      "bestFor": "Gathering control evidence and keeping the security plan in step with it.",
+      "limitations": "Evidence from shop floors and paper records has to be added manually.",
+      "implementationNote": "List where controlled information is kept first, since that sets how much evidence you need."
+    },
+    {
+      "slug": "third-party-risk",
+      "fitScore": 70,
+      "bestFor": "Reading supplier documents and answering your review questions from them.",
+      "limitations": "Automatic supplier discovery and custom scoring are features of higher plans.",
+      "implementationNote": "Start with the annual review cycle for suppliers that touch customer data."
+    }
+  ],
+  "evidence": "Its pricing page documents the plan limits and CMMC features in detail, and an independent 2026 comparison ranks it among the main platforms for mid-sized companies.",
+  "sources": [
+    "https://secureframe.com/",
+    "https://secureframe.com/pricing",
+    "https://guptadeepak.com/tools/top-10-compliance-automation-platforms-2026/"
+  ],
+  "checkedAt": "2026-12-19"
+}

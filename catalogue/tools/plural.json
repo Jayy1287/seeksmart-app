@@ -1,0 +1,72 @@
+{
+  "slug": "plural",
+  "name": "Plural",
+  "vendor": "SAI360",
+  "websiteUrl": "https://pluralpolicy.com/",
+  "slice": "compliance-and-risk",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Tracks bills and regulations in Congress, every US state and over 40 countries, with AI summaries that link back to the text.",
+  "longDescription": "Plural follows legislation from introduction to vote. A user describes a topic in plain words, saves the search and gets an alert when a bill moves, a hearing is set or something new matches. Paid team plans add summaries of each bill or regulation, comparisons between versions, staff contacts, shared notes and scheduled reports. It grew out of the Open States project, and a free public search for bills and legislators remains. Advocacy groups, associations, law firms, universities and government affairs teams use it. SAI360, a risk and compliance software company, has owned it since December 2025. Summaries point to the source, and a lawyer or policy specialist should read the text before advising anyone.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It collects bill status, versions, votes and hearings from every US legislature as they change and sends alerts. An assistant may describe a bill well but will often be behind on its status and cannot watch it for you.",
+    "assistantInstead": "To understand one bill you already have, paste the text into an assistant and ask what would change and for whom."
+  },
+  "bestFor": "US charities, trade associations, law firms and small policy teams that follow bills in several states.",
+  "notFor": "Companies outside the US with no interest in US law, or banks that need detailed supervisory rulebooks.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "nonprofits",
+    "legal-services",
+    "public-sector",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "US coverage is the core. Other countries, over 40, are only in the Enterprise plan."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 59,
+  "pricingNote": "Essential is $59 a month or $609 a year for one person, without AI summaries. Professional, with AI, starts at $5,000 a year. Basic public bill search is free. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "FiscalNote",
+    "Quorum",
+    "Bloomberg Regology"
+  ],
+  "useCases": [
+    {
+      "slug": "regulatory-monitoring",
+      "fitScore": 84,
+      "bestFor": "Following bills and state regulations at a price a small organisation can meet.",
+      "limitations": "The cheapest plan leaves out AI summaries, and it does not map rules to internal controls.",
+      "implementationNote": "Begin with three saved searches and refine them for a fortnight before adding colleagues."
+    },
+    {
+      "slug": "legal-research",
+      "fitScore": 64,
+      "bestFor": "Finding how different states are legislating on the same subject.",
+      "limitations": "It covers bills and regulations, not court decisions.",
+      "implementationNote": "Open the linked source text for any provision you plan to quote."
+    }
+  ],
+  "evidence": "Trade press confirmed SAI360 bought it in December 2025; it runs the long-standing Open States public data project and says over 500 teams use it.",
+  "sources": [
+    "https://pluralpolicy.com/",
+    "https://pluralpolicy.com/pricing/",
+    "https://pluralpolicy.com/open/",
+    "https://pulse2.com/sai360-has-acquired-plural-policy/"
+  ],
+  "checkedAt": "2026-12-19"
+}

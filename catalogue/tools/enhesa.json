@@ -1,0 +1,67 @@
+{
+  "slug": "enhesa",
+  "name": "Enhesa",
+  "vendor": "Enhesa",
+  "websiteUrl": "https://www.enhesa.com/",
+  "slice": "compliance-and-risk",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Tells factories and product makers which safety, environmental and chemical rules apply at each site or market, and what is changing.",
+  "longDescription": "Enhesa publishes expert-written summaries of environmental, health, safety, chemical and product law for hundreds of jurisdictions. A company chooses its sites, activities and products, and the service lists what applies, what each site is missing and which changes are expected one to three years ahead. AI agents search and filter this content for a customer's situation, with the source kept behind each answer. Other modules screen substances against regulatory lists and give access to the Chemical Watch news service. Safety, environment and product compliance staff at manufacturers use it, often through other safety software. Site managers and qualified advisers should confirm that a requirement applies.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "The content is written and kept current by its own legal and toxicology staff, down to site level, including forecasts not yet in law. An assistant may miss local permit rules or quote a version that has been replaced.",
+    "assistantInstead": "For a general explanation of a rule such as REACH, or a toolbox talk on it, an assistant with the official text is fine."
+  },
+  "bestFor": "Manufacturers and product companies with sites or sales in several countries and real chemical, safety or environmental duties.",
+  "notFor": "Office-based businesses, single small workshops, or banks looking for financial regulation.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "energy-and-utilities",
+    "pharmaceutical-and-life-sciences",
+    "automotive-and-mobility"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; a call and quote are needed, and modules are bought separately. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "RegASK",
+    "Wolters Kluwer Enablon"
+  ],
+  "useCases": [
+    {
+      "slug": "regulatory-monitoring",
+      "fitScore": 88,
+      "bestFor": "Site-level safety, environmental and chemical rules in many countries.",
+      "limitations": "It tells you what the law requires but does not carry out the work on site.",
+      "implementationNote": "Begin with the register for two contrasting sites and compare it with your current legal list."
+    },
+    {
+      "slug": "compliance-automation",
+      "fitScore": 66,
+      "bestFor": "Finding legal requirements a site has not yet covered.",
+      "limitations": "Tasks, incidents and permits usually need separate safety software alongside it.",
+      "implementationNote": "Check whether your present safety system already connects to its content."
+    }
+  ],
+  "evidence": "Analyst firm Verdantix reports that 14 of the 21 safety software platforms it assessed in 2025 have partnerships with Enhesa for regulatory content.",
+  "sources": [
+    "https://www.enhesa.com/",
+    "https://www.verdantix.com/insights/blog/compliance-is-king--how-compliance-management-differentiates-ehs-software-firms-in-the-european-market"
+  ],
+  "checkedAt": "2026-12-19"
+}

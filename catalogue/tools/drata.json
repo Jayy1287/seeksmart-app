@@ -1,0 +1,75 @@
+{
+  "slug": "drata",
+  "name": "Drata",
+  "vendor": "Drata",
+  "websiteUrl": "https://drata.com/",
+  "slice": "compliance-and-risk",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Security compliance platform with a separately sold tool that assesses every software supplier against your own standards.",
+  "longDescription": "Drata gathers evidence from cloud, identity, code and HR systems for audits such as SOC 2 and ISO 27001. In autumn 2026 it also began selling its supplier risk product by itself. There, a company writes its requirements in ordinary language; the system reviews supplier documents and questionnaire answers against them and returns a risk score with the evidence cited. Every supplier gets a basic risk rating, and charges apply only when one needs a full security review. Compliance and security teams use it to look at the whole supplier list instead of a small critical group. Reviewers should read the cited evidence before accepting a supplier, and an independent auditor still signs any certificate.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It applies one written standard to the whole supplier list, re-reviews when information changes and keeps the cited evidence for auditors. An assistant can read one supplier report but has no register, schedule or record of past decisions.",
+    "assistantInstead": "For a one-off check of a single supplier's SOC 2 report, upload it to an assistant and ask about exceptions and scope."
+  },
+  "bestFor": "Software-heavy companies with a long supplier list and too few people to review more than the critical few.",
+  "notFor": "Manufacturers worried about factories, floods or forced labour, and small firms with only a handful of suppliers.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "technology-and-cybersecurity",
+    "banking-and-payments"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Price by quote. The supplier product is charged per full security review, while basic ratings are free within it. An independent guide estimates $15,000 to $50,000 a year for the main platform. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Vanta",
+    "UpGuard",
+    "Panorays"
+  ],
+  "useCases": [
+    {
+      "slug": "compliance-automation",
+      "fitScore": 88,
+      "bestFor": "A growing software company preparing for SOC 2 and then ISO 27001.",
+      "limitations": "An independent reviewer warns that renewal prices can rise more than expected.",
+      "implementationNote": "Ask for renewal terms in writing, and confirm your main systems are on the integration list."
+    },
+    {
+      "slug": "compliance-evidence-collection",
+      "fitScore": 87,
+      "bestFor": "Continuous evidence from cloud, identity, code and HR systems.",
+      "limitations": "Less convincing where most systems are on your own premises.",
+      "implementationNote": "Run it beside your manual evidence list for one month to see what is still missing."
+    },
+    {
+      "slug": "third-party-risk",
+      "fitScore": 85,
+      "bestFor": "Consistent security reviews across hundreds of software suppliers.",
+      "limitations": "Covers information security, not supply disruption or labour conditions, and the standalone version is only months old.",
+      "implementationNote": "Write your pass and fail rules first; the quality of results depends on them."
+    }
+  ],
+  "evidence": "IT Brief reported the standalone supplier product in October 2026 and quoted Brex's head of GRC on reduced manual work; an independent guide ranks Drata first. Drata's own site blocked our reader.",
+  "sources": [
+    "https://itbrief.co.uk/story/drata-launches-standalone-third-party-risk-tool-for-vendors",
+    "https://guptadeepak.com/tools/top-10-compliance-automation-platforms-2026/"
+  ],
+  "checkedAt": "2026-12-19"
+}
