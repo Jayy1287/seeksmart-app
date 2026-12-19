@@ -7,7 +7,9 @@ const paths = [
   "/industries",
   "/opportunities",
   "/audit",
-  "/tools/chatgpt",
+  "/tools/clay",
+  "/discover",
+  "/discover?q=chase+unpaid+invoices",
   "/use-cases/customer-support",
   "/methodology",
   "/sitemap.xml",
@@ -39,7 +41,7 @@ const mcpResponse = await fetch(new URL("/api/mcp", baseUrl), {
     id: 1,
     jsonrpc: "2.0",
     method: "tools/call",
-    params: { arguments: { tool: "chatgpt" }, name: "seeksmart_get_tool" }
+    params: { arguments: { tool: "clay" }, name: "seeksmart_get_tool" }
   }),
   headers: {
     Accept: "application/json, text/event-stream",

@@ -98,8 +98,8 @@ export default async function Home() {
                       <ArrowRight aria-hidden="true" size={18} />
                     </Link>
                   </Magnetic>
-                  <Link className="btn btn-ghost btn-lg" href="/methodology">
-                    How it scores
+                  <Link className="btn btn-ghost btn-lg" href="/discover">
+                    Describe a problem
                   </Link>
                 </div>
                 <p className="mt-5 flex items-center gap-2 text-sm text-ink/50">

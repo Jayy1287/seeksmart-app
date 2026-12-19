@@ -7,6 +7,7 @@ const groups: Array<{ heading: string; links: Array<{ href: Route; label: string
   {
     heading: "Explore",
     links: [
+      { href: "/discover", label: "Discover" },
       { href: "/tools", label: "Tools" },
       { href: "/use-cases", label: "Use cases" },
       { href: "/industries", label: "Industries" },

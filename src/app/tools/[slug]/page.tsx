@@ -1,14 +1,23 @@
-import type { Metadata } from "next";
+import type { Metadata, Route } from "next";
 import type { ReactNode } from "react";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { ArrowRight, ArrowUpRight, Check, ExternalLink, GitCompareArrows, X } from "lucide-react";
 import { TrackedExternalLink } from "@/features/analytics/tracked-link";
 import { ToolLikeButton } from "@/features/tools/tool-like-button";
+import {
+  AUDIENCES,
+  EDGES,
+  REGIONS,
+  type AudienceSlug,
+  type EdgeSlug,
+  type RegionSlug
+} from "@/shared/catalogue";
 import { ToolLogo } from "@/features/tools/tool-logo";
 import { ToolList, formatPricing } from "@/features/tools/tool-row";
 import { ToolScreenshot } from "@/features/tools/tool-screenshot";
 import {
+  getArchivedToolDestination,
   getPublishedToolBySlug,
   listPublishedTools
 } from "@/server/tools/queries";
@@ -50,6 +59,15 @@ type ToolDetailPageProps = {
   }>;
 };
 
+async function leaveMissingTool(slug: string): Promise<never> {
+  const destination = await getArchivedToolDestination(slug);
+
+  if (destination) {
+    redirect(destination as Route);
+  }
+  notFound();
+}
+
 export async function generateMetadata({
   params
 }: ToolDetailPageProps): Promise<Metadata> {
@@ -60,7 +78,7 @@ export async function generateMetadata({
     // Resolve the 404 here, before the loading boundary starts streaming;
     // otherwise the response is already a 200 by the time the page body
     // calls notFound(), and the CDN caches a soft 404 for a day.
-    notFound();
+    return leaveMissingTool(slug);
   }
 
   return {
@@ -87,7 +105,7 @@ export default async function ToolDetailPage({ params }: ToolDetailPageProps) {
   const tool = await getPublishedToolBySlug(slug);
 
   if (!tool) {
-    notFound();
+    return leaveMissingTool(slug);
   }
 
   const alternatives = tool.alternatives;
@@ -101,7 +119,6 @@ export default async function ToolDetailPage({ params }: ToolDetailPageProps) {
             assessed.length
         )
       : null;
-  const dialValue = averageFit ?? tool.popularityScore;
   const opportunities = uniqueOpportunities(tool);
   const pricingLine =
     tool.startingPrice !== null
@@ -206,19 +223,19 @@ export default async function ToolDetailPage({ params }: ToolDetailPageProps) {
               <div className="relative z-[1] flex items-center gap-6">
                 <div className="relative">
                   <ScoreDial
-                    label={averageFit !== null ? "Average fit" : "Popularity"}
+                    label={averageFit !== null ? "Average fit" : "Fit not assessed"}
                     showValue={false}
                     size={148}
                     stroke={9}
                     tone="light"
-                    value={dialValue}
+                    value={averageFit ?? 0}
                   />
                   <div aria-hidden="true" className="absolute inset-0 flex flex-col items-center justify-center">
                     <span className="stat-number text-[3.4rem] text-white">
-                      <AnimatedNumber value={dialValue} />
+                      {averageFit !== null ? <AnimatedNumber value={averageFit} /> : "?"}
                     </span>
                     <span className="mt-1 font-mono text-[0.62rem] uppercase tracking-[0.16em] text-white/45">
-                      {averageFit !== null ? "Avg fit" : "Popularity"}
+                      {averageFit !== null ? "Avg fit" : "Not assessed"}
                     </span>
                   </div>
                 </div>
@@ -240,9 +257,6 @@ export default async function ToolDetailPage({ params }: ToolDetailPageProps) {
               <dl className="relative z-[1] mt-8 grid text-sm">
                 <GlanceRow label="Category" value={tool.category.name} />
                 <GlanceRow label="Pricing" value={pricingLine} />
-                {averageFit !== null ? (
-                  <GlanceRow label="Popularity" value={`${tool.popularityScore}/100`} />
-                ) : null}
                 <GlanceRow label="Setup" value={estimateSetupEffort(tool)} />
                 <GlanceRow
                   label="Listing"
@@ -286,6 +300,28 @@ export default async function ToolDetailPage({ params }: ToolDetailPageProps) {
               ) : (
                 <FactRow label="Pricing">{pricingLine}</FactRow>
               )}
+              {tool.regions.length > 0 ? (
+                <FactRow label="Offered in">
+                  {tool.regions.map((region) => REGIONS[region as RegionSlug] ?? region).join("; ")}
+                  {tool.regionNote ? <span className="mt-1 block text-ink/55">{tool.regionNote}</span> : null}
+                </FactRow>
+              ) : null}
+              {tool.audience.length > 0 ? (
+                <FactRow label="Suits">
+                  {tool.audience.map((item) => AUDIENCES[item as AudienceSlug] ?? item).join(", ")}
+                </FactRow>
+              ) : null}
+              {tool.industries.length > 0 ? (
+                <FactRow label="Built for">
+                  <span className="flex flex-wrap gap-1.5">
+                    {tool.industries.map((industry) => (
+                      <Link className="tag" href={`/industries/${industry.slug}`} key={industry.slug}>
+                        {industry.name}
+                      </Link>
+                    ))}
+                  </span>
+                </FactRow>
+              ) : null}
               {tool.integrations.length > 0 ? (
                 <FactRow label="Works with">
                   <span className="flex flex-wrap gap-1.5">
@@ -317,6 +353,49 @@ export default async function ToolDetailPage({ params }: ToolDetailPageProps) {
           </Reveal>
         </div>
       </section>
+
+      {/* ---------- Edge over a general assistant ---------- */}
+      {tool.edgeWhy ? (
+        <section className="app-container pb-20 md:pb-28">
+          <SectionHeading
+            eyebrow="Why this"
+            lines={[["Why not just"], [{ text: "ask ChatGPT?", className: "ghost-word" }]]}
+          />
+          <div className="mt-10 grid gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:gap-20">
+            <Reveal>
+              <p className="max-w-[40rem] text-[1.15rem] leading-[1.7] text-ink/80 md:text-[1.3rem]">{tool.edgeWhy}</p>
+              <ul className="mt-6 flex flex-wrap gap-2">
+                {tool.edgeTypes.map((type) => (
+                  <li className="tag" key={type}>
+                    {EDGES[type as EdgeSlug] ?? type}
+                  </li>
+                ))}
+              </ul>
+            </Reveal>
+            <Reveal delay={0.1}>
+              <dl className="row-list">
+                {tool.assistantInstead ? (
+                  <FactRow label="Skip it if">{tool.assistantInstead}</FactRow>
+                ) : null}
+                {tool.evidence ? <FactRow label="Evidence">{tool.evidence}</FactRow> : null}
+                {tool.sources.length > 0 ? (
+                  <FactRow label="Sources">
+                    <ul className="grid gap-1">
+                      {tool.sources.map((source) => (
+                        <li className="truncate" key={source}>
+                          <a className="hover:text-accent" href={source} rel="noreferrer nofollow" target="_blank">
+                            {source.replace(/^https:\/\/(www\.)?/, "").replace(/\/$/, "")}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </FactRow>
+                ) : null}
+              </dl>
+            </Reveal>
+          </div>
+        </section>
+      ) : null}
 
       {/* ---------- Fit matrix ---------- */}
       {useCases.length > 0 ? (
