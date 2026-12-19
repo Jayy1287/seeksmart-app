@@ -1,0 +1,69 @@
+{
+  "slug": "crowdin",
+  "name": "Crowdin",
+  "vendor": "Crowdin",
+  "websiteUrl": "https://crowdin.com",
+  "slice": "localisation",
+  "categorySlug": "localization",
+  "shortDescription": "Keeps the text of apps, games and websites translated in step with every software release.",
+  "longDescription": "Crowdin connects to the place where a product's text is stored, usually a code repository, and collects new or changed phrases. AI or a machine translation engine drafts them using your glossary, screenshots and earlier translations. Colleagues, hired translators or volunteers then correct the draft, seeing each phrase on the screen where it will appear. Checks catch broken placeholders and text too long for its button, and the finished languages return to the developers as a change ready to merge. Mobile apps can receive new wording without a store update. Software companies and games studios use it, and open-source projects can apply for a free licence. On the free plan, your translations are added to Crowdin's shared memory, so confidential products need a paid plan. It suits product text better than long marketing copy.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It tracks each phrase in a live code base, shows translators its context, runs length and placeholder checks and opens the change for developers. An assistant cannot keep hundreds of phrases and languages in step with releases.",
+    "assistantInstead": "For a small app with one extra language, ask an assistant or coding agent to translate the language file and check it yourself."
+  },
+  "bestFor": "Software, app and games teams, and open-source projects with volunteer translators.",
+  "notFor": "Offices that mainly translate letters and documents, or firms wanting a supplier to manage everything.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "games-and-entertainment",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 75,
+  "pricingNote": "Free for 40,000 hosted words with one private project. Pro from $75 a month billed yearly ($900); Team from $450. Hosted words count each language. AI and engine use may cost extra. Checked 2026-12-20.",
+  "integrations": [
+    "GitHub",
+    "GitLab",
+    "Bitbucket"
+  ],
+  "alternatives": [
+    "Smartling",
+    "Weglot",
+    "Lokalise"
+  ],
+  "useCases": [
+    {
+      "slug": "translation-and-localization",
+      "fitScore": 88,
+      "bestFor": "Translating the text inside apps, games and software with every release.",
+      "limitations": "Built around files and repositories, so non-technical teams need help setting it up.",
+      "implementationNote": "Connect one repository, upload screenshots and a glossary, and release a single language before adding more."
+    }
+  ],
+  "evidence": "The official Minecraft translation project runs publicly on Crowdin and can be opened by anyone, and Crowdin's site names GitHub, JetBrains, Valve and Wise as customers. Forrester's 2025 review did not cover it.",
+  "sources": [
+    "https://crowdin.com/pricing",
+    "https://crowdin.com/",
+    "https://crowdin.com/product/for-open-source",
+    "https://crowdin.com/project/minecraft",
+    "https://en.wikipedia.org/wiki/Crowdin"
+  ],
+  "checkedAt": "2026-12-20"
+}

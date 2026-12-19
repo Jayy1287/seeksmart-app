@@ -1,0 +1,74 @@
+{
+  "slug": "perso-dubbing",
+  "name": "Perso Dubbing",
+  "vendor": "ESTsoft",
+  "websiteUrl": "https://perso.ai",
+  "slice": "localisation",
+  "categorySlug": "localization",
+  "shortDescription": "Dubs short videos into other languages with voice cloning and optional lip sync at a low cost per minute.",
+  "longDescription": "Perso Dubbing, from the Korean software company ESTsoft, turns a finished video into versions in other languages. You upload a file or link, choose languages, and it copies each speaker's voice, keeps the background sound and returns a video. The script can be edited, and lip movements can be matched for extra credits. There is also a subtitle editor and a plug-in for Adobe Premiere Pro. Its attraction is the price: the Pro plan covers hundreds of minutes with the cheaper model, which suits a teacher or channel with a back catalogue. Limits on clip length matter, from three minutes on Starter to thirty on Pro. Some voices come from a partnership with ElevenLabs. Quality differs between its models, so compare them on your own footage and have a native speaker check the script.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It returns a finished video with cloned voices, kept background sound and matched lips. An assistant can translate the words but cannot produce the audio or alter the picture.",
+    "assistantInstead": "If subtitles are acceptable, ask an assistant to translate your caption file instead."
+  },
+  "bestFor": "Course makers, YouTube channels and small firms with many talking videos and a modest budget.",
+  "notFor": "Films and drama needing directed performances, or single videos longer than thirty minutes without an enterprise plan.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "media-and-creators",
+    "education-and-training",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 6.99,
+  "pricingNote": "Free plan allows one generation. Starter is $6.99 a month for up to 37 minutes, Creator $29 for up to 166 and Pro $99 for up to 900 with the cheapest model. Lip sync uses extra credits. Checked 2026-12-20.",
+  "integrations": [
+    "Adobe Premiere Pro",
+    "YouTube",
+    "TikTok",
+    "Google Drive"
+  ],
+  "alternatives": [
+    "ElevenLabs",
+    "HeyGen",
+    "Dubformer"
+  ],
+  "useCases": [
+    {
+      "slug": "video-localization",
+      "fitScore": 82,
+      "bestFor": "Translating a back catalogue of lessons or channel videos, with lip matching where faces are close.",
+      "limitations": "Clip length is capped by plan, and the cheapest minutes use a simpler voice model.",
+      "implementationNote": "Dub one clip with each model, let two native viewers pick, then work out the cost including lip sync."
+    },
+    {
+      "slug": "voice-dubbing",
+      "fitScore": 78,
+      "bestFor": "Large amounts of plain narration or talking-head speech at a low price.",
+      "limitations": "Performance cannot be shaped as finely as in a studio tool, and quality varies by language.",
+      "implementationNote": "Start with your calmest single-speaker video before trying group conversations."
+    }
+  ],
+  "evidence": "Vendor sources only: pricing and features come from ESTsoft, and partner ElevenLabs says the service localised over 50,000 minutes a month in June 2025. Independent quality tests were not found.",
+  "sources": [
+    "https://perso.ai/pricing",
+    "https://perso.ai/ai-dubbing",
+    "https://elevenlabs.io/blog/persoai"
+  ],
+  "checkedAt": "2026-12-20"
+}

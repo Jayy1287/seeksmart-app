@@ -1,0 +1,235 @@
+{
+  "slice": "localisation",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most with volume: keeping websites, apps and files translated, dubbing plain video, and giving an audience live captions where no interpreter would have been hired. General assistants now translate short text as well as the specialists, so the value lies in approved wording, systems, sound and live audio. Courts, medical consent, contracts, humour and drama still need a person who knows both languages.",
+  "useCases": [
+    {
+      "slug": "translation-and-localization",
+      "outcome": "Websites, product text and documents stay correct and consistent in every language you sell or work in.",
+      "painPoints": [
+        "The same product or term is translated three different ways",
+        "New pages and releases go out in one language and the rest lag behind",
+        "Nobody on the team can judge whether a translation is right"
+      ],
+      "requiredInputs": [
+        "The source text or access to the website, code or files",
+        "A list of terms and names with approved translations",
+        "A fluent reviewer for each language, even for a few hours"
+      ],
+      "successMetrics": [
+        "Days between publishing the original and each translation",
+        "Corrections per thousand words made by the reviewer",
+        "Enquiries or sales from each language"
+      ],
+      "implementationSteps": [
+        "Sort text by risk: what can go out after a light check and what needs a translator",
+        "Agree 50 key terms and any words that stay untranslated",
+        "Pilot one language on one website, product or document type",
+        "Record corrections so they are reused, then add the next language"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-4 weeks",
+      "asks": [
+        "Half our customers speak Spanish and our website is only in English",
+        "I need to send this contract to a supplier in Germany and I don't speak German",
+        "How do I get my online shop into French without paying a fortune?",
+        "Our safety instructions need to be in Polish and Romanian for the factory",
+        "We made an app and people in Brazil keep asking for Portuguese",
+        "Every time we translate the brochure they call our product something different",
+        "Can I put my comic out in English at the same time as in Japanese?",
+        "Is it safe to paste confidential papers into a translation website?"
+      ]
+    },
+    {
+      "slug": "video-localization",
+      "outcome": "One video works in several countries, with subtitles, voice and lip movement that viewers accept.",
+      "painPoints": [
+        "Filming again for each country is too slow and expensive",
+        "Viewers abroad leave after a few seconds",
+        "Translated subtitles are late, mistimed or full of wrong names"
+      ],
+      "requiredInputs": [
+        "The finished video and, if possible, separate speech and music",
+        "A corrected transcript with names and terms",
+        "Permission from everyone whose voice or face is changed"
+      ],
+      "successMetrics": [
+        "Watch time in each language compared with the original",
+        "Cost per finished minute, including checking",
+        "Errors found by a native viewer per video"
+      ],
+      "implementationSteps": [
+        "Pick the videos that already do well and the two languages with most demand",
+        "Test subtitles and a dub of the same clip with native viewers",
+        "Correct the script before making the final version",
+        "Label computer-made voices where the platform or law requires it"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "Can my training video speak Spanish?",
+        "I have 200 cooking videos and want people in India to watch them",
+        "We film in Dutch but our customers are all over Europe",
+        "How do I put subtitles in five languages on our church livestream?",
+        "My YouTube videos get views from Brazil but nobody stays",
+        "Our boss recorded a message and the factory in Vietnam can't follow it",
+        "Make it look like I'm really speaking French in the video"
+      ]
+    },
+    {
+      "slug": "voice-dubbing",
+      "outcome": "Programmes, courses and live commentary are voiced in other languages without losing the speaker's character.",
+      "painPoints": [
+        "Studio dubbing costs too much for smaller shows and markets",
+        "Automatic voices sound flat or foreign to local listeners",
+        "Live programmes cannot wait for a recorded dub"
+      ],
+      "requiredInputs": [
+        "Clean audio with speakers who do not talk over each other too much",
+        "Written consent for copying each voice, and rights to any music",
+        "A native listener who can approve performance as well as words"
+      ],
+      "successMetrics": [
+        "Share of lines that pass a native listener the first time",
+        "Finished minutes per working day",
+        "Viewers who stay with the dubbed track"
+      ],
+      "implementationSteps": [
+        "Choose by programme: plain narration, acted drama or live",
+        "Dub the hardest few minutes in two tools and compare them blind",
+        "Fix pronunciation of names before the full run",
+        "Have a native speaker listen to the whole result before release"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "asks": [
+        "We have an old documentary and want to sell it in Italy",
+        "I want my podcast in German but still in my own voice",
+        "Is there a cheaper way than hiring voice actors for ten languages?",
+        "Can our football commentary go out in Arabic while the match is on?",
+        "The robot voice on our course sounds awful, people complain",
+        "My mum can't read subtitles fast enough, she wants to listen",
+        "Can a computer dub a drama so it doesn't sound dead?"
+      ]
+    },
+    {
+      "slug": "live-interpretation",
+      "outcome": "People who speak different languages can follow a meeting, service or conversation as it happens.",
+      "painPoints": [
+        "Interpreters must be booked days ahead and cost more than small meetings can bear",
+        "Residents, patients or delegates sit through talks they cannot follow",
+        "Passing a phone back and forth makes conversation stiff"
+      ],
+      "requiredInputs": [
+        "Clear sound, ideally straight from the microphone or sound desk",
+        "Names, abbreviations and special terms loaded beforehand",
+        "A plan for when a qualified human interpreter is required"
+      ],
+      "successMetrics": [
+        "Number of people using each language per session",
+        "Share of listeners who say they could follow",
+        "Serious mistranslations noticed per hour"
+      ],
+      "implementationSteps": [
+        "List your meetings and mark those where a mistake could harm someone; keep human interpreters there",
+        "Test with two native speakers and your real microphone",
+        "Show the audience how to join before the start and have a helper ready",
+        "Collect mistakes afterwards and add them to the word list"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-14 days",
+      "asks": [
+        "Half the people at our council meeting don't speak English",
+        "I need to talk to a patient who only speaks Somali and there's no interpreter",
+        "Our church has Korean and Spanish families in the same service",
+        "My in-laws speak no English and I want a proper chat with them",
+        "We are running a conference and can't afford booths and headsets",
+        "My new workers don't understand the morning safety talk",
+        "What can I put in my ear to understand people in Japan?",
+        "Parents' evening is hard when the mum only speaks Ukrainian"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "open-public-meetings-to-every-language",
+      "name": "Open meetings to people who speak other languages",
+      "description": "Offer live translated captions and audio on people's own phones at council meetings, services, school evenings and conferences, with human interpreters kept for sensitive sessions.",
+      "painPoint": "Interpreters are booked only on request, so many residents, members or parents stay away or sit without understanding.",
+      "expectedBenefit": "More people can follow and take part, and languages can be added without booking two interpreters for each one.",
+      "startingPoint": "Choose one regular meeting with good microphones, load local names and test it with two native speakers.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Listeners per language at each meeting",
+        "Cost per meeting compared with interpreters",
+        "Serious errors reported by native speakers"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "public-sector",
+        "nonprofits",
+        "education-and-training"
+      ],
+      "useCases": [
+        "live-interpretation"
+      ]
+    },
+    {
+      "slug": "sell-in-a-second-language",
+      "name": "Sell in a second language without rebuilding the site",
+      "description": "Translate an existing shop or website with a tool that keeps new pages in step, check the pages that earn money, and add dubbed or subtitled versions of the best product videos.",
+      "painPoint": "Visitors from abroad arrive, cannot read the page and leave, while a separate site for each country is too much work.",
+      "expectedBenefit": "Foreign visitors can find, read and buy in their own language, with checking time spent on the pages that matter.",
+      "startingPoint": "Look at where current visitors come from, pick one language and have a native speaker review the ten busiest pages.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-3 weeks",
+      "successMetrics": [
+        "Orders or enquiries in the new language",
+        "Search visits to translated pages"
+      ],
+      "businessFunction": "marketing",
+      "industries": [
+        "ecommerce",
+        "retail-and-hospitality",
+        "travel-and-tourism"
+      ],
+      "useCases": [
+        "translation-and-localization",
+        "video-localization"
+      ]
+    },
+    {
+      "slug": "reuse-video-library-abroad",
+      "name": "Reuse your video library in new countries",
+      "description": "Take videos that already perform well, dub or subtitle them in one or two languages, and have native viewers approve each before release.",
+      "painPoint": "Courses, programmes and explainers took months to make but reach viewers in one language only.",
+      "expectedBenefit": "Existing work earns or teaches in more places for a fraction of the cost of filming again.",
+      "startingPoint": "Dub one five-minute video in two tools and ask five native viewers which they would keep watching.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "successMetrics": [
+        "Watch time per language",
+        "Finished cost per minute including review"
+      ],
+      "businessFunction": "creative-production",
+      "industries": [
+        "media-and-creators",
+        "education-and-training",
+        "global-teams"
+      ],
+      "useCases": [
+        "video-localization",
+        "voice-dubbing"
+      ]
+    }
+  ],
+  "gaps": "Independent accuracy tests are scarce: almost all figures for live translation and dubbing come from vendors, and the one open blind dubbing test found dates from 2025. I did not find a well-evidenced, openly priced Arabic translation product (Tarjama is mainly a services group), nor a strong live or dubbing choice for African or Latin American indigenous languages. Dubverse in India was looked at only briefly. No general tool was found that can replace court or medical consent interpreters."
+}

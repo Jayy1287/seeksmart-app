@@ -1,0 +1,73 @@
+{
+  "slug": "flitto-vogl-stage",
+  "name": "Flitto Vogl Stage",
+  "vendor": "Flitto",
+  "websiteUrl": "https://www.vogl.ai/stage",
+  "slice": "localisation",
+  "categorySlug": "localization",
+  "shortDescription": "Live AI interpretation for conferences, with strength in Korean, Japanese and specialist medical terms.",
+  "longDescription": "Vogl Stage, earlier called Flitto Live Translation, shows translated speech on a conference screen and on attendees' phones after they scan a code. Flitto is a listed Korean language-data company that also collects speech and text from a large user community, and it prepares each event by loading the programme, speakers and a glossary of the field. That preparation is why Korean medical societies use it: names of drugs and procedures are where general tools fail. It has also run at technology events in Japan, Taiwan, the Gulf and the United States. The company helps set up each event, so it is ordered rather than switched on. Delegates should treat the captions as an aid, and clinical points should be checked against the slides or paper.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input",
+      "proprietary-data"
+    ],
+    "why": "It combines live stage audio, Flitto's own collected language data and a glossary trained for each event, then serves a whole hall. An assistant cannot be prepared and delivered to hundreds of delegates this way.",
+    "assistantInstead": "To understand slides or an abstract in another language, upload them to an assistant."
+  },
+  "bestFor": "Medical, scientific and technology conferences in Korea, Japan and nearby countries with specialist vocabulary.",
+  "notFor": "Small recurring meetings, or organisers who want to buy online with a published price.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "science-and-academia",
+    "healthcare-operations",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia",
+      "southeast-asia",
+      "middle-east-north-africa",
+      "north-america"
+    ],
+    "note": "Strongest record is in Korea and Japan; the vendor also lists events in Taiwan, China, the Gulf and the United States."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; events are quoted by the company. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Wordly",
+    "Interprefy",
+    "KUDO"
+  ],
+  "useCases": [
+    {
+      "slug": "live-interpretation",
+      "fitScore": 85,
+      "bestFor": "Conferences in Korean or Japanese with dense medical or technical terms.",
+      "limitations": "Quoted event by event, and quality rests on the glossary and material supplied beforehand.",
+      "implementationNote": "Send slides, speaker names and abbreviations at least two weeks ahead and rehearse with one fast speaker."
+    },
+    {
+      "slug": "east-asian-language-ai",
+      "fitScore": 76,
+      "bestFor": "Making Korean and Japanese talks followable for foreign delegates, and the reverse.",
+      "limitations": "It handles live events, not documents or everyday office translation.",
+      "implementationNote": "Ask for a trial on a recording of last year's session in your own field."
+    }
+  ],
+  "evidence": "The Korean business daily Edaily reported in July 2026 that about 100 medical conferences had used it in total, some 40 in that half-year, with repeat bookings by several societies; the counts came from Flitto.",
+  "sources": [
+    "https://www.vogl.ai/stage",
+    "https://en.edaily.co.kr/news/eda202607065236",
+    "https://www.flitto.com/",
+    "https://prtimes.jp/main/html/rd/p/000000064.000028944.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

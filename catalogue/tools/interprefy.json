@@ -1,0 +1,68 @@
+{
+  "slug": "interprefy",
+  "name": "Interprefy",
+  "vendor": "Interprefy",
+  "websiteUrl": "https://www.interprefy.com",
+  "slice": "localisation",
+  "categorySlug": "localization",
+  "shortDescription": "Runs multilingual events with professional interpreters, AI speech translation or both on one platform.",
+  "longDescription": "Interprefy supplies the language side of conferences, webinars and company meetings. Organisers choose, session by session, between remote human interpreters and AI translated speech or captions, and the audience listens on the web, in an app or inside the meeting tool. The AI service covers more than 80 languages, accepts a list of names and specialist terms, and can join Teams, Zoom, Meet or Webex as a participant. Project managers and live technical support can be included. That mix suits events where the keynote can be handled by AI while a board session or press conference needs a person. Corporate event teams, institutions and sports bodies use it; UEFA is quoted as a client. Prices depend on hours, languages and audience, so it takes more planning than buying a package of hours online.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "real-world-input"
+    ],
+    "why": "It carries live audio from a stage or meeting to many listeners and lets the organiser place human interpreters where errors matter and AI elsewhere. An assistant offers neither interpreters nor event support.",
+    "assistantInstead": "For a small informal chat across two languages, an assistant's voice mode will do."
+  },
+  "bestFor": "Conference and corporate event teams with high-stakes sessions that need interpreters beside cheaper AI coverage.",
+  "notFor": "Weekly meetings of small groups on a tight budget, or anyone who wants a price without speaking to sales.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "global-teams",
+    "travel-and-tourism",
+    "public-sector",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "By quote, set by hours, number of languages and audience, and whether people or AI interpret. Hour blocks last 12 months and unused hours do not roll over. Checked 2026-12-20.",
+  "integrations": [
+    "Microsoft Teams",
+    "Zoom",
+    "Google Meet",
+    "Webex"
+  ],
+  "alternatives": [
+    "Wordly",
+    "KUDO",
+    "Flitto Vogl Stage"
+  ],
+  "useCases": [
+    {
+      "slug": "live-interpretation",
+      "fitScore": 88,
+      "bestFor": "Large or formal events that mix human interpreters and AI across sessions and need support staff.",
+      "limitations": "No public prices, and unused hours in a plan are lost after a year.",
+      "implementationNote": "Sort sessions by the harm a mistranslation could do, then give people the risky ones and AI the rest."
+    }
+  ],
+  "evidence": "Trade magazine MultiLingual lists its 2026 releases, including the Cvent marketplace launch. Named clients UEFA and Axians are quoted on the vendor's site; no independent accuracy test was found.",
+  "sources": [
+    "https://www.interprefy.com/solutions/ai-speech-translation",
+    "https://www.interprefy.com/pricing",
+    "https://multilingual.com/tag/interprefy/",
+    "https://platform.softwareone.com/product/ai-speech-translation/PCP-5673-2026"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "deepl",
+  "name": "DeepL",
+  "vendor": "DeepL SE",
+  "websiteUrl": "https://www.deepl.com",
+  "slice": "localisation",
+  "categorySlug": "localization",
+  "shortDescription": "Translates text, whole files and live speech, holding to a company glossary across apps, meetings and the web.",
+  "longDescription": "DeepL is a translation service with its own language models. You paste text, drop in a file, translate a web page in the browser, or use it inside Microsoft Word and Google Workspace. A shared glossary and style rules make every colleague translate product names and set phrases the same way. A separate product, DeepL Voice, puts translated subtitles or speech into Teams, Zoom and Google Meet, and offers a phone app for face-to-face talks. Law firms, manufacturers, public bodies and export teams use it for daily correspondence and documents. Paid text is not used for training. File allowances are tight: three a month for one person and twenty on the Team plan. A qualified translator should still review contracts, medical text and anything you will publish.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model"
+    ],
+    "why": "One glossary, style list and translation memory apply for every colleague inside Word, the browser, meetings and the API, with admin control and live voice translation. A chat window cannot enforce wording across a whole company.",
+    "assistantInstead": "For an occasional email or web page an assistant is as good or better: a 2025 benchmark of 55 languages ranked large language models above DeepL on automatic scores."
+  },
+  "bestFor": "Firms whose staff translate emails, files and calls every day and need the same terms used every time without sending text to a consumer chatbot.",
+  "notFor": "Occasional translation, literary or marketing copy that needs rewriting, or people with many files each month on a small plan.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services",
+    "manufacturing-and-logistics",
+    "public-sector",
+    "global-teams"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 8.02,
+  "pricingNote": "Individual is EUR 7.49 a month on annual billing (about $8.02 at the 18 December ECB rate); Team EUR 24.99 and Business EUR 49.99 per user. Prices seen were for Germany. DeepL Voice beyond the included 30 minutes is sold separately. Checked 2026-12-20.",
+  "integrations": [
+    "Microsoft Word",
+    "Google Workspace",
+    "Microsoft 365",
+    "Microsoft Teams",
+    "Zoom",
+    "Google Meet"
+  ],
+  "alternatives": [
+    "Lara Translate",
+    "Smartling",
+    "Crowdin"
+  ],
+  "useCases": [
+    {
+      "slug": "translation-and-localization",
+      "fitScore": 88,
+      "bestFor": "Everyday business letters, files and web pages where set terms must stay the same across a team.",
+      "limitations": "Monthly file limits are low on cheaper plans, and it does not manage a website or app release.",
+      "implementationNote": "Load your 50 most important terms into the glossary before inviting staff, then compare ten past translations."
+    },
+    {
+      "slug": "live-interpretation",
+      "fitScore": 82,
+      "bestFor": "Company calls on Teams, Zoom or Meet, and one-to-one talks at a counter or on a factory floor.",
+      "limitations": "Covers about 40 spoken languages, fewer than the text product, and is not meant for large public events.",
+      "implementationNote": "Add names and acronyms as spoken terms, then trial it in an internal call before using it with a client."
+    }
+  ],
+  "evidence": "The WMT24++ paper (2025) tested it against rivals in 55 languages and found large language models scored higher on automatic measures, so its case rests on team controls and integrations. Brioche Pasquier is a named Voice customer.",
+  "sources": [
+    "https://www.deepl.com/en/pro",
+    "https://www.deepl.com/en/products/voice",
+    "https://arxiv.org/abs/2502.12404",
+    "https://en.wikipedia.org/wiki/DeepL_Translator"
+  ],
+  "checkedAt": "2026-12-20"
+}

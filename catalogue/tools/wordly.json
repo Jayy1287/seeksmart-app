@@ -1,0 +1,70 @@
+{
+  "slug": "wordly",
+  "name": "Wordly",
+  "vendor": "Wordly",
+  "websiteUrl": "https://www.wordly.ai",
+  "slice": "localisation",
+  "categorySlug": "localization",
+  "shortDescription": "Gives an audience live translated captions and audio on their own phones during meetings, services and conferences.",
+  "longDescription": "Wordly translates a speaker as they talk. Attendees scan a code or open a link, pick a language, then read captions or listen through their own phone and headphones, so there are no booths or receivers to hire. It works for rooms, webinars and mixed events, and a custom glossary handles local names. Afterwards you get transcripts, and larger packages add translated transcripts and summaries. American city councils, associations, churches and companies use it for meetings that could not justify interpreters. In an independent trial by the San Francisco Public Press, it followed a budget debate well overall but made literal and out-of-context errors that it often corrected seconds later. Keep human interpreters for hearings, medical matters and other talks where a mistake could cause harm.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems"
+    ],
+    "why": "It takes a live sound feed and delivers dozens of languages at once to many phones, with a custom glossary and transcripts. An assistant app can help two people talk but cannot serve a hall.",
+    "assistantInstead": "For a short conversation between two people, the voice mode of an assistant or a free phone translator is enough."
+  },
+  "bestFor": "Councils, associations, churches and conference organisers with mixed-language audiences and regular sessions.",
+  "notFor": "Court hearings, medical consultations and negotiations, or a single small meeting where a ten-hour package is too much.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "nonprofits",
+    "education-and-training",
+    "global-teams"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "From about $1,000 for a 10-hour package usable for 12 months, billed by minutes used; larger packages by quote, with extra discounts for charities and schools. Checked 2026-12-20.",
+  "integrations": [
+    "Zoom",
+    "Microsoft Teams",
+    "Google Meet",
+    "Webex",
+    "Cvent"
+  ],
+  "alternatives": [
+    "Interprefy",
+    "KUDO",
+    "DeepL"
+  ],
+  "useCases": [
+    {
+      "slug": "live-interpretation",
+      "fitScore": 90,
+      "bestFor": "Public meetings and conferences where many people need different languages at the same time.",
+      "limitations": "Early captions can be wrong before they correct themselves, and idioms or poor microphones cause errors.",
+      "implementationNote": "Feed it directly from the sound desk, load names and agenda terms, and test with two native speakers before the event."
+    }
+  ],
+  "evidence": "San Francisco Public Press tested it independently and found it workable but imperfect; it reports San Jose cut interpreting costs from a budgeted $400,000 to $82,000 a year. Mountain View began a pilot in 2026.",
+  "sources": [
+    "https://www.wordly.ai/pricing",
+    "https://www.sfpublicpress.org/as-bay-area-cities-adopt-real-time-ai-translation-for-public-meetings-sf-abstains/",
+    "https://www.govtech.com/civic/cities-bring-live-automated-translation-to-public-meetings",
+    "https://localnewsmatters.org/2026/09/04/mountain-view-tests-ai-tool-to-translate-public-meetings-in-more-than-60-languages/"
+  ],
+  "checkedAt": "2026-12-20"
+}

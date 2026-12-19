@@ -1,0 +1,62 @@
+{
+  "slug": "care-to-translate",
+  "name": "Care to Translate",
+  "vendor": "Care to Translate",
+  "websiteUrl": "https://www.caretotranslate.com",
+  "slice": "localisation",
+  "categorySlug": "healthcare",
+  "shortDescription": "Plays checked medical phrases in a patient's language, with live AI translation for freer talk.",
+  "longDescription": "Care to Translate is a Swedish app for staff who must speak with a patient when no interpreter is there. Its main part is a library of medical questions and instructions, translated and checked by people, in 52 languages. A nurse taps a phrase, it is shown and spoken, and the patient answers with a button or gesture. Lists for radiology, ambulance crews, maternity and vaccination save searching, and languages can be downloaded for use without a signal. A second mode translates free speech with AI in more than 130 languages. The maker states plainly that this mode is not checked in advance. Hospitals, clinics and municipal care services use it for routine moments such as moving a patient or asking about pain. Consent, diagnosis and bad news still call for a qualified interpreter, under the rules of your hospital.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It holds a library of medical phrases translated and checked by people in 52 languages, usable offline and by tapping. An assistant creates a new, unchecked translation each time and cannot show which wording was verified.",
+    "assistantInstead": "To draft a simple letter for later review by a translator, an assistant is enough."
+  },
+  "bestFor": "Nurses, ambulance crews, radiology and care staff handling routine, repeated exchanges across languages.",
+  "notFor": "Consent, diagnosis or mental health talks, which need a qualified interpreter, and any work outside health care.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "public-sector",
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 21.99,
+  "pricingNote": "Premium is $21.99 a month for one user. Team light is $89 for up to 5 users, $129 for 10 and $249 for 25; Team is $799 for 100 users. Annual billing saves 25%. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Timekettle W4 Pro",
+    "Wordly"
+  ],
+  "useCases": [
+    {
+      "slug": "live-interpretation",
+      "fitScore": 83,
+      "bestFor": "Short, repeated bedside exchanges when waiting for an interpreter would delay routine care.",
+      "limitations": "Only the phrase library is checked; free speech is AI output, and it does not replace an interpreter.",
+      "implementationNote": "Agree with clinical safety staff which situations are allowed, then build one phrase list for each ward."
+    }
+  ],
+  "evidence": "Vendor sources only: an intensive care nurse at the Norwegian trust Helse Møre og Romsdal is quoted on waits falling from 36 minutes to 26 seconds. A PubMed search found no published evaluation of it.",
+  "sources": [
+    "https://www.caretotranslate.com/",
+    "https://www.caretotranslate.com/pricing",
+    "https://www.caretotranslate.com/learn/faq"
+  ],
+  "checkedAt": "2026-12-20"
+}

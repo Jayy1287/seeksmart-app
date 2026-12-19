@@ -1,0 +1,68 @@
+{
+  "slug": "lara-translate",
+  "name": "Lara Translate",
+  "vendor": "Translated",
+  "websiteUrl": "https://laratranslate.com",
+  "slice": "localisation",
+  "categorySlug": "localization",
+  "shortDescription": "Translates text, files and images while asking about ambiguity and explaining its wording choices.",
+  "longDescription": "Lara is a translation service from Translated, an Italian language company that also works with professional translators. You give it text, a document, an image or a recording, choose whether the result should be faithful, fluid or creative, and add background about the reader. It points out phrases with two meanings, offers alternatives and explains its choices, which helps a person who cannot judge the target language alone. It keeps the layout of more than 70 file types and works inside translator programs such as Trados and memoQ. One Team subscription covers any number of colleagues who share a character allowance, so it costs less than tools priced per person. The allowance can go quickly, as every document counts as at least 20,000 characters. A human reviewer can be ordered for legal, medical or financial text.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It is a translation-only model with shared memories and glossaries, keeps the layout of professional file types and runs inside translator software. An assistant has no shared memory of your approved wording across colleagues.",
+    "assistantInstead": "For a few paragraphs, an assistant told who the reader is will give a similar result and can also explain its choices."
+  },
+  "bestFor": "Freelance translators and small firms that share one allowance and want to see why a phrase was chosen.",
+  "notFor": "Heavy document work on the free or Pro plan, or keeping a website or app in step with each release.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services",
+    "professional-services",
+    "consulting-and-agencies",
+    "global-teams"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 9.99,
+  "pricingNote": "Free for 60,000 characters a month. Pro is $9.99 and Team $29.99 for unlimited users with 1.5 million shared characters, both priced on yearly billing. Each document counts as at least 20,000 characters. Checked 2026-12-20.",
+  "integrations": [
+    "Trados",
+    "memoQ",
+    "Matecat"
+  ],
+  "alternatives": [
+    "DeepL",
+    "Smartling",
+    "Mirai Translate"
+  ],
+  "useCases": [
+    {
+      "slug": "translation-and-localization",
+      "fitScore": 85,
+      "bestFor": "Careful translation of business documents where the sender wants doubts pointed out.",
+      "limitations": "Its quality claims come from tests run by its maker, and file minimums use up the allowance.",
+      "implementationNote": "Translate a document you already have in both languages and compare the passages it marks as ambiguous."
+    }
+  ],
+  "evidence": "Vendor sources only: Translated says professional translators rated Lara above rival engines in blind reviews it organised itself with people from its own network. I found no outside confirmation of the ranking.",
+  "sources": [
+    "https://app.laratranslate.com/pricing",
+    "https://laratranslate.com/translate",
+    "https://laratranslate.com/lara-evaluation"
+  ],
+  "checkedAt": "2026-12-20"
+}

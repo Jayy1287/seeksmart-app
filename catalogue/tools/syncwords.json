@@ -1,0 +1,86 @@
+{
+  "slug": "syncwords",
+  "name": "SyncWords",
+  "vendor": "SyncWords",
+  "websiteUrl": "https://www.syncwords.com",
+  "slice": "localisation",
+  "categorySlug": "localization",
+  "shortDescription": "Adds translated subtitles, captions and dubbed audio to live streams, broadcasts and event screens.",
+  "longDescription": "SyncWords takes a live video stream and sends it back with captions, translated subtitles or a dubbed voice in other languages. It supports the formats broadcasters and streaming services already use, so the main equipment stays as it is. People at an event can scan a code to read or listen on their phones, and recorded files can be processed in batches. Television news, sports channels, universities, public bodies and churches use it. Euronews, for instance, puts a daily programme out in twelve subtitle languages soon after it ends. The price is charged per hour for each language and each output, which makes a small test cheap but many languages add up. Its dubbing is meant for news, sport and talks, not films or drama, and a fluent person should watch the output of important broadcasts.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "It sits in a live video chain and returns broadcast-standard subtitle tracks and dubbed audio without stopping the stream. An assistant can translate a subtitle file afterwards but cannot process a live signal.",
+    "assistantInstead": "For a recording you can publish tomorrow, have an assistant translate the caption file and check it."
+  },
+  "bestFor": "News and sports channels, streamed events, councils, universities and churches that already produce live video.",
+  "notFor": "Film and drama dubbing, or small meetings where a phone-based service is easier to run.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "public-sector",
+    "education-and-training",
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "$30 an hour pay as you go, or $27 an hour on 60 hours a year ($1,620), falling to $9 at 9,000 hours. Every language and every output counts as its own hour. Checked 2026-12-20.",
+  "integrations": [
+    "AWS Elemental",
+    "Brightcove",
+    "Vimeo",
+    "YouTube",
+    "LinkedIn Live",
+    "Dacast"
+  ],
+  "alternatives": [
+    "CAMB.AI",
+    "Wordly",
+    "3Play Media"
+  ],
+  "useCases": [
+    {
+      "slug": "video-localization",
+      "fitScore": 87,
+      "bestFor": "Live programmes and streams that need subtitles in several languages at once.",
+      "limitations": "Cost multiplies with each language and output, and setup assumes some streaming knowledge.",
+      "implementationNote": "Work out hours times languages times outputs first, then test on a private stream with your name list."
+    },
+    {
+      "slug": "live-interpretation",
+      "fitScore": 79,
+      "bestFor": "Streamed events, services and public meetings where viewers read or listen on a phone.",
+      "limitations": "Designed around a video stream, so a plain room meeting is simpler with an audience tool.",
+      "implementationNote": "Give the audience one link and code, and have a helper check each language at the start."
+    },
+    {
+      "slug": "voice-dubbing",
+      "fitScore": 76,
+      "bestFor": "Live news, sport and talks voiced in another language within the same stream.",
+      "limitations": "The vendor says it is not suitable for films or scripted series.",
+      "implementationNote": "Compare the dubbed track with subtitles alone; viewers may prefer the cheaper option."
+    }
+  ],
+  "evidence": "Vendor sources only: its published case studies name Euronews, Newsmax, the LA Kings, the CDC and Public Safety Canada and describe the workflow of each in detail. No independent accuracy test was found.",
+  "sources": [
+    "https://www.syncwords.com/pricing/",
+    "https://www.syncwords.com/case-studies/",
+    "https://www.syncwords.com/case-studies/euronews/",
+    "https://www.syncwords.com/products/dubbing/"
+  ],
+  "checkedAt": "2026-12-20"
+}

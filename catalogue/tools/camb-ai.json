@@ -1,0 +1,74 @@
+{
+  "slug": "camb-ai",
+  "name": "CAMB.AI",
+  "vendor": "CAMB.AI",
+  "websiteUrl": "https://www.camb.ai",
+  "slice": "localisation",
+  "categorySlug": "localization",
+  "shortDescription": "Dubs live sport, radio and events into other languages as they are broadcast, in the commentators' own voices.",
+  "longDescription": "CAMB.AI is built for programmes that go out live. It takes in a broadcast feed, recognises the speech, translates it and returns the same feed with commentary or subtitles in other languages, keeping each speaker's voice. Names, venues and sponsors can be fixed in a terminology list. Operators watch a dashboard with stream health and transcripts, and can pause dubbing without stopping the programme. Developers can add it to their own apps. Ligue 1+, NASCAR radio and Eurovision Sport have used it. The same company offers ordinary dubbing of finished videos, and translation of documents and images, on self-serve plans. Dubbing minutes on those plans are few for the price, so the live service, sold by contract, is the main reason to choose it. Keep a producer who speaks each language on duty.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously",
+      "professional-output"
+    ],
+    "why": "It receives live broadcast feeds and returns synchronised multilingual commentary with cloned voices and fixed names. An assistant has no way to sit inside a broadcast chain or do this in real time.",
+    "assistantInstead": "If you only need a translated summary or script of a past match, an assistant can write it."
+  },
+  "bestFor": "Sports leagues, radio networks and streaming channels that want live output in several languages without more commentary teams.",
+  "notFor": "People dubbing a few finished videos, who get far more minutes for the money elsewhere, or meetings with two-way talk.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 5,
+  "pricingNote": "Paid plans start at $5 a month but include about one minute of dubbing; Premier at $75 has 16 minutes and Expert at $900 has 136, or 24 live minutes. Serious live use is by contract. Checked 2026-12-20.",
+  "integrations": [
+    "YouTube Live",
+    "NVIDIA Holoscan for Media",
+    "Amazon Bedrock",
+    "Google Vertex AI"
+  ],
+  "alternatives": [
+    "Dubformer",
+    "ElevenLabs",
+    "SyncWords"
+  ],
+  "useCases": [
+    {
+      "slug": "voice-dubbing",
+      "fitScore": 86,
+      "bestFor": "Live commentary and other programmes that must be voiced in several languages while on air.",
+      "limitations": "Self-serve plans hold very few dubbing minutes, and live errors reach viewers before anyone can fix them.",
+      "implementationNote": "Run it on a recorded match with your own name list, then on one low-profile live game with a bilingual monitor."
+    },
+    {
+      "slug": "video-localization",
+      "fitScore": 74,
+      "bestFor": "Adding dubbed audio and subtitles to sports highlights and interviews alongside the live service.",
+      "limitations": "Less line-by-line creative control than a dubbing studio product, and a high cost per minute.",
+      "implementationNote": "Reuse the same terminology list for live and recorded work so that player names match."
+    }
+  ],
+  "evidence": "SVG Europe reports a multi-year deal with the French football league after several months of tests, and TV Tech confirms use on Ligue 1+, NASCAR and Eurovision Sport. No independent accuracy figures were found.",
+  "sources": [
+    "https://www.camb.ai/pricing",
+    "https://www.camb.ai/",
+    "https://www.svgeurope.org/blog/headlines/speaking-my-language-bringing-ai-to-the-fore-with-real-time-audio-translation-for-french-football/",
+    "https://www.tvtechnology.com/platform/broadcast/camb-ai-unveils-multilingual-broadcasting-agent-powered-by-nvidia-at-ibc2026"
+  ],
+  "checkedAt": "2026-12-20"
+}

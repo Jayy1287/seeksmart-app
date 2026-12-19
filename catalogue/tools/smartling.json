@@ -1,0 +1,62 @@
+{
+  "slug": "smartling",
+  "name": "Smartling",
+  "vendor": "Smartling",
+  "websiteUrl": "https://www.smartling.com",
+  "slice": "localisation",
+  "categorySlug": "localization",
+  "shortDescription": "Moves a large company's content through AI and human translation and back into its own systems.",
+  "longDescription": "Smartling is a translation management system for companies that publish constantly in many languages. Connectors pull new text from websites, code and marketing tools, rules decide which model translates it, quality checks score the result, and only the jobs that need a linguist go to one. Finished text returns to the source system, and approved wording is kept in a translation memory for next time. The company can also supply the translators, or you bring your own agency. Localisation managers use the reports to see cost, speed and quality by language. It takes real setup: Forrester's 2025 review of this market noted that many customers feel tied to their system by the integration work. Smaller teams can use the Core plan for documents, with paid human translation.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It watches many content systems, routes each text by risk, records who approved it and puts the translation back. An assistant translates what you paste and keeps no workflow, memory or audit trail.",
+    "assistantInstead": "If you translate a few documents a month, an assistant plus a freelance reviewer is simpler and far cheaper."
+  },
+  "bestFor": "Companies with content in many systems and languages, a localisation owner and legal or brand review to satisfy.",
+  "notFor": "Small firms, single websites, or teams without someone to own the setup and the reviewers.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "saas-teams",
+    "ecommerce",
+    "travel-and-tourism",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Core is free to start, for documents sent to paid human translation. The Enterprise plan with AI translation, connectors and custom workflows is by quote. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Crowdin",
+    "Weglot",
+    "DeepL"
+  ],
+  "useCases": [
+    {
+      "slug": "translation-and-localization",
+      "fitScore": 89,
+      "bestFor": "Continuous translation of web, product, help and marketing content across many languages.",
+      "limitations": "Needs weeks of setup and a named owner, and connectors make it hard to leave later.",
+      "implementationNote": "Connect one content system first, set which texts need a linguist, and measure edits per thousand words."
+    }
+  ],
+  "evidence": "Forrester included it among the 12 vendors in its first review of translation management systems (2025), using customer interviews. Smartling says it was also named a Leader in the Q3 2026 localisation services review.",
+  "sources": [
+    "https://www.smartling.com/plans",
+    "https://www.smartling.com/",
+    "https://www.forrester.com/blogs/announcing-the-first-forrester-wave-translation-management-systems-q3-2025/"
+  ],
+  "checkedAt": "2026-12-20"
+}

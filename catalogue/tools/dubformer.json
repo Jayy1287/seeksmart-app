@@ -1,0 +1,68 @@
+{
+  "slug": "dubformer",
+  "name": "Dubformer",
+  "vendor": "Dubformer",
+  "websiteUrl": "https://www.dubformer.ai",
+  "slice": "localisation",
+  "categorySlug": "localization",
+  "shortDescription": "A dubbing studio where editors direct the emotion and take of every translated line before broadcast.",
+  "longDescription": "Dubformer is aimed at teams that dub programmes rather than single clips. You import the finished video, and it finds the speakers and prepares a timed script. The team then chooses a voice for each person, corrects the translation, sets the emotion of each phrase, listens to several takes and picks the best. Source files can be professional formats such as ProRes with eight audio channels, and every segment keeps a record of who approved it. Localisation companies, streaming channels and factual broadcasters use it for documentaries, drama and social video. The Italian streaming service Serially and the dubbing firm D&C Localization are customers. It needs people who understand dubbing and the target language: the quality comes from directing, so it is a poor fit for someone wanting a single click.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "Editors control voice, emotion and takes line by line on timed broadcast files, and approvals are traceable. An assistant can translate the script but cannot act it, fit it to picture or return a mixed track.",
+    "assistantInstead": "If subtitles are enough, an assistant can translate a subtitle file for a fluent speaker to correct."
+  },
+  "bestFor": "Dubbing companies, streaming channels and producers with hours of documentary or drama to release in several languages.",
+  "notFor": "Solo creators after a quick automatic dub, or live programmes.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "A pilot project is advertised at $400, delivered in two weeks. Ongoing prices are by quote. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "ElevenLabs",
+    "CAMB.AI",
+    "Perso Dubbing"
+  ],
+  "useCases": [
+    {
+      "slug": "voice-dubbing",
+      "fitScore": 91,
+      "bestFor": "Series, documentaries and films where an editor must approve how each line is performed.",
+      "limitations": "Needs trained staff and a native listener, and there is no public price for continuing work.",
+      "implementationNote": "Use the pilot on your hardest ten minutes: crowd scenes, shouting and overlapping talk."
+    },
+    {
+      "slug": "video-localization",
+      "fitScore": 80,
+      "bestFor": "Catalogues of factual or drama video going to new countries in batches.",
+      "limitations": "It concentrates on voice; check how on-screen text and subtitles will be handled.",
+      "implementationNote": "Agree a reviewer per language and a naming list before sending the first batch."
+    }
+  ],
+  "evidence": "Toloka's blind VOX-DUB test (September 2025, 30,240 judgements) included Dubformer, Deepdub, ElevenLabs and Minimax. Figures Dubformer published from it show it first for pronunciation and sound but behind Minimax on emotion.",
+  "sources": [
+    "https://www.dubformer.ai/",
+    "https://www.dubformer.ai/studio",
+    "https://www.dubformer.ai/customers",
+    "https://toloka.ai/blog/ai-dubbing-benchmark/"
+  ],
+  "checkedAt": "2026-12-20"
+}

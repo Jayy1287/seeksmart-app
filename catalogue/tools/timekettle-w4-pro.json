@@ -1,0 +1,64 @@
+{
+  "slug": "timekettle-w4-pro",
+  "name": "Timekettle W4 Pro",
+  "vendor": "Timekettle",
+  "websiteUrl": "https://www.timekettle.co/products/w4-pro-ai-interpreter-earbuds",
+  "slice": "localisation",
+  "categorySlug": "localization",
+  "shortDescription": "Earbuds shared by two people so each hears the other translated during conversations and calls.",
+  "longDescription": "The W4 Pro is a pair of translating earbuds with a phone app. Each person wears one, speaks normally and hears the other in their own language a moment later, without passing a phone back and forth. Other settings let one person listen to a talk, translate a phone or video call, or play speech aloud for a group. It handles 54 languages online, and a smaller set of language pairs can be downloaded for places without a signal. Business travellers, mixed-language families and people working abroad use it. SoundGuys, which tested several models, found it quick and natural in one-to-one conversation and chose it as the best overall. Background noise and fast speech still cause mistakes, so repeat important points in simple words and use a qualified interpreter for medical, legal or contract talks.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "Two microphones, one in each person's ear, separate the speakers so both can talk naturally, and some languages work offline. A phone assistant makes people take turns around one device.",
+    "assistantInstead": "For ordering food or asking directions, the voice mode of an assistant or your phone's free translator is enough."
+  },
+  "bestFor": "People who regularly hold long face-to-face or phone conversations with someone who speaks another language.",
+  "notFor": "Occasional tourists, large audiences, or medical and legal appointments.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "travel-and-tourism",
+    "global-teams"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "One-off purchase, list price $449, on sale at $359.20 in the US shop when checked. Checked 2026-12-20.",
+  "integrations": [
+    "iOS",
+    "Android"
+  ],
+  "alternatives": [
+    "Care to Translate",
+    "DeepL",
+    "Wordly"
+  ],
+  "useCases": [
+    {
+      "slug": "live-interpretation",
+      "fitScore": 84,
+      "bestFor": "Long two-person conversations where passing a phone back and forth would spoil the flow.",
+      "limitations": "Expensive for rare use, needs a phone, and noise or fast speech lowers accuracy.",
+      "implementationNote": "Practise at home first, agree a hand signal for repeat, and download offline languages before travelling."
+    }
+  ],
+  "evidence": "SoundGuys chose it as the best translation earbuds overall after testing, praising speed and its shared one-to-one mode, while noting cheaper everyday options from Apple and Google.",
+  "sources": [
+    "https://www.timekettle.co/products/w4-pro-ai-interpreter-earbuds",
+    "https://www.soundguys.com/best-translation-earbuds-2-152438/",
+    "https://www.timekettle.co/"
+  ],
+  "checkedAt": "2026-12-20"
+}

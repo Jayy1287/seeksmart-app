@@ -1,0 +1,68 @@
+{
+  "slug": "weglot",
+  "name": "Weglot",
+  "vendor": "Weglot",
+  "websiteUrl": "https://www.weglot.com",
+  "slice": "localisation",
+  "categorySlug": "localization",
+  "shortDescription": "Detects the text on your website, translates it and serves each language at its own address for search engines.",
+  "longDescription": "Weglot turns an existing website into a multilingual one without rebuilding it. Once connected, it finds the text on each page, including shop products, emails and metadata, translates it, and shows visitors a language switcher. New or changed pages are picked up automatically. You correct wording in a visual editor, set glossary rules, exclude parts of the site, or pay for a professional translator. It creates separate web addresses and language tags so that search engines can index each version. Online shops, hotels, councils and small marketing teams use it when nobody wants to maintain several copies of a site. Translations are hosted by Weglot, so leaving the service means losing the translated pages unless you export them. Plans cap the total translated words and languages.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It sits in front of a live site, notices new content, translates it and publishes indexed pages in each language. An assistant can translate the text but cannot keep every page, address and language tag in step.",
+    "assistantInstead": "For a five-page site that seldom changes, ask an assistant for the translations and paste them into your own pages."
+  },
+  "bestFor": "Shops, hotels and public bodies that need an existing site in two to five languages quickly, with no developer to maintain copies.",
+  "notFor": "Very large catalogues, where word limits push the cost up sharply, and mobile apps or software text held in code.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "travel-and-tourism",
+    "public-sector",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 17,
+  "pricingNote": "Free for 2,000 words in one language. Starter is $17 a month for 10,000 words, Business $32 for 50,000 and three languages, Pro $87 for 200,000; word limits are totals, not monthly. Checked 2026-12-20.",
+  "integrations": [
+    "WordPress",
+    "WooCommerce",
+    "Shopify"
+  ],
+  "alternatives": [
+    "Smartling",
+    "Crowdin",
+    "DeepL"
+  ],
+  "useCases": [
+    {
+      "slug": "translation-and-localization",
+      "fitScore": 86,
+      "bestFor": "Putting a live website or online shop into other languages and keeping it up to date.",
+      "limitations": "Fees rise in steps with translated words; one December 2026 Shopify review reports a sudden jump in plan.",
+      "implementationNote": "Count your unique words first, exclude old posts and legal pages, and have a native speaker check the ten busiest pages."
+    }
+  ],
+  "evidence": "Shopify App Store shows 4.5 out of 5 from 818 merchant reviews, with praise for search traffic and setup and complaints about automatic plan upgrades.",
+  "sources": [
+    "https://www.weglot.com/pricing",
+    "https://www.weglot.com/",
+    "https://apps.shopify.com/weglot",
+    "https://wordpress.org/plugins/weglot/"
+  ],
+  "checkedAt": "2026-12-20"
+}

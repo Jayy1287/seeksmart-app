@@ -1,0 +1,66 @@
+{
+  "slug": "mantra-engine",
+  "name": "Mantra Engine",
+  "vendor": "Mantra",
+  "websiteUrl": "https://mantra.co.jp/en/",
+  "slice": "localisation",
+  "categorySlug": "localization",
+  "shortDescription": "Reads manga pages, translates the speech bubbles and sets the new lettering for an editor to correct.",
+  "longDescription": "Mantra Engine is a browser workspace for translating manga and vertical-scroll comics. Image recognition finds the text on each page and works out the reading order. A language model then translates it with the characters and earlier story in mind, so that a gruff hero does not change his way of speaking between chapters. The tool removes the original lettering and places the new text, and translators and letterers correct it on the same page. Japanese publishers, translation firms and distributors use it, mainly to release chapters abroad on the same day as in Japan. Work has been done in Japanese, English, Chinese, Korean, Vietnamese and Portuguese. Mantra also offers the translation as a managed service. Jokes, sound effects and slang still need a skilled translator, and you must hold the rights to the work.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It combines page recognition, reading order, character-aware translation, image clean-up and typesetting in one editor. An assistant can translate a page you upload but cannot return hundreds of finished, editable pages.",
+    "assistantInstead": "To understand a page for yourself, upload a picture to an assistant and ask what each bubble says."
+  },
+  "bestFor": "Manga and webtoon publishers, distributors and translation firms releasing chapters in several languages.",
+  "notFor": "Readers translating for themselves, fan groups without rights, or ordinary books and documents.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Company and support are in Japan; the tool runs in a browser."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; contact the company. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "CAMB.AI"
+  ],
+  "useCases": [
+    {
+      "slug": "translation-and-localization",
+      "fitScore": 83,
+      "bestFor": "Turning manga chapters into finished foreign-language pages quickly.",
+      "limitations": "Only for comics, priced on request, and humour or sound effects need a human translator.",
+      "implementationNote": "Try one finished chapter you have already published in English and compare corrections page by page."
+    },
+    {
+      "slug": "east-asian-language-ai",
+      "fitScore": 72,
+      "bestFor": "Japanese and Korean comics going out to other languages, and the reverse.",
+      "limitations": "It is a publishing tool, not a general Japanese translation service.",
+      "implementationNote": "Give it a character sheet with names and ways of speaking before the first chapter."
+    }
+  ],
+  "evidence": "Bridge reported in June 2024 about 100,000 pages a month and investment from Shueisha, Shogakukan, Kadokawa and Square Enix. Shonen Jump+'s editor said Mantra does part of the translation for Manga Plus.",
+  "sources": [
+    "https://mantra.co.jp/en/",
+    "https://thebridge.jp/2024/06/mantra-jpy780m-round-funding",
+    "https://gamebiz.jp/news/388264"
+  ],
+  "checkedAt": "2026-12-20"
+}
