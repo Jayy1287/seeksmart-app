@@ -1,0 +1,62 @@
+{
+  "slug": "pearl-second-opinion",
+  "name": "Pearl Second Opinion",
+  "vendor": "Pearl",
+  "websiteUrl": "https://hellopearl.com/products/second-opinion",
+  "slice": "dental-and-veterinary",
+  "categorySlug": "healthcare",
+  "shortDescription": "Marks suspected decay, bone loss, calculus and root infections on dental X-rays while the patient is in the chair.",
+  "longDescription": "Second Opinion reads dental X-rays as they are taken and draws coloured marks over suspected early and advanced decay, calculus, bone levels, existing restorations and dark areas at the root tip. Pearl says each image takes 30 seconds or less. Dentists use the marks as a second check and turn the screen round to explain a problem to the patient, with a comparison view to show change over time. A separate module, Second Opinion 3D, works on cone beam scans. A dentist must confirm every finding against the mouth and the history, because independent tests of this kind of software show it misses real decay.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "regulated",
+      "acts-in-systems"
+    ],
+    "why": "Its detection models are trained on dental X-rays and FDA-cleared for named findings, including decay in children from age four, and the marks appear on the practice's own images during the visit.",
+    "assistantInstead": "If you only want a treatment plan or X-ray report put into plain words for a patient, ChatGPT or Claude is enough."
+  },
+  "bestFor": "General dental practices and groups that want one tool for both flat X-rays and cone beam scans.",
+  "notFor": "Patients wanting to check their own X-rays, or practices that expect software to replace the dentist's examination.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "dental-and-veterinary"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Permitted findings, age ranges and modules differ by country, so confirm the local clearance."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price on the vendor site; a demo and quote are needed. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Overjet",
+    "Videa",
+    "Diagnocat"
+  ],
+  "useCases": [
+    {
+      "slug": "dental-imaging",
+      "fitScore": 90,
+      "bestFor": "A live second check for decay, calculus and bone loss on routine X-rays",
+      "limitations": "Can miss decay between teeth; the 94 per cent accuracy figure is quoted by the vendor",
+      "implementationNote": "Run it silently for a month on past X-rays and compare with your own charting before showing patients"
+    }
+  ],
+  "evidence": "A peer-reviewed review of FDA records to July 2025 counted seven cleared Pearl modules, the second widest set among 13 dental AI companies.",
+  "sources": [
+    "https://hellopearl.com/products/second-opinion",
+    "https://hellopearl.com/",
+    "https://hellopearl.com/news/pearl-secures-fda-clearance-for-pediatric-ai-in-dental-radiography",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12775797/"
+  ],
+  "checkedAt": "2026-12-20"
+}

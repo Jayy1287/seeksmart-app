@@ -1,0 +1,64 @@
+{
+  "slug": "eko-vet-plus",
+  "name": "Eko Vet+ with CANINEBEAT AI",
+  "vendor": "Eko Health and Boehringer Ingelheim",
+  "websiteUrl": "https://www.ekohealth.com/pages/veterinary-stethoscopes",
+  "slice": "dental-and-veterinary",
+  "categorySlug": "healthcare",
+  "shortDescription": "A digital stethoscope and phone app that detects and grades heart murmurs in dogs during a normal check-up.",
+  "longDescription": "The vet clips a digital attachment to an ordinary stethoscope, or buys one ready made, and listens to the dog as usual. A phone app takes a five-second recording, and the software says whether it hears a murmur linked to heart disease and how loud it is. It also makes a sound picture and a report for the owner, so the murmur can be followed over time. General practice vets use it to decide which dogs need a heart scan. It needs an internet connection. A result of no murmur does not rule out heart disease, so the vet's examination and an ultrasound scan still decide the diagnosis.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "It records the heart through a physical sensor and grades the sound with a model trained on more than 4,000 labelled recordings from dogs, which a general assistant cannot hear or judge.",
+    "assistantInstead": "If the murmur is already graded and you want to explain the next steps to an owner, an assistant is enough."
+  },
+  "bestFor": "General practice vets who see many older small dogs and want a consistent record of murmur grade.",
+  "notFor": "Cats, horses or other species, rhythm problems, or clinics with a cardiologist on site.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "dental-and-veterinary"
+  ],
+  "regions": {
+    "availability": [
+      "north-america",
+      "uk-ireland",
+      "europe"
+    ],
+    "note": "Launched in the US and UK in April 2026, with Germany next and other markets to follow. The app is in English only."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 15,
+  "pricingNote": "Membership is $180 a year, shown here as $15 a month, after 14 free days. The stethoscope attachment is a separate purchase. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Cardiologist referral",
+    "NT-proBNP blood test"
+  ],
+  "useCases": [
+    {
+      "slug": "veterinary-care",
+      "fitScore": 79,
+      "bestFor": "Catching and grading heart murmurs in dogs in general practice",
+      "limitations": "Dogs only; an independent test of a different Eko stethoscope found 56% specificity in dogs and poor results in cats",
+      "implementationNote": "Use it on every dog over seven for a month and agree which grades lead to a heart scan"
+    }
+  ],
+  "evidence": "No independent study of this exact product found. A 2024 peer-reviewed test of a similar dog murmur algorithm found 87.9% sensitivity and 81.7% specificity; the makers claim over 95% for both.",
+  "sources": [
+    "https://www.ekohealth.com/pages/veterinary-stethoscopes",
+    "https://www.ekohealth.com/products/veterinary-core-digital-attachment",
+    "https://support.ekohealth.com/hc/en-us/articles/49680334347931-Eko-Vet-CANINEBEAT-FAQs",
+    "https://www.dvm360.com/view/ai-tool-for-early-detection-of-heart-murmurs-in-dogs-now-available",
+    "https://europepmc.org/article/MED/39431513",
+    "https://europepmc.org/article/MED/42556405"
+  ],
+  "checkedAt": "2026-12-20"
+}

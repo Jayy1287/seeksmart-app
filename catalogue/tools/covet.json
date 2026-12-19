@@ -1,0 +1,73 @@
+{
+  "slug": "covet",
+  "name": "CoVet",
+  "vendor": "CoVet (IDEXX Laboratories)",
+  "websiteUrl": "https://co.vet/",
+  "slice": "dental-and-veterinary",
+  "categorySlug": "healthcare",
+  "shortDescription": "Turns vet visits, farm calls and phone calls into records, referral letters and follow-up tasks, even offline.",
+  "longDescription": "CoVet records a consultation, farm call or phone call and drafts the clinical note, referral letter, owner summary and task list. It has layouts for general, emergency, specialist, equine, exotic and production animal work, and keeps recording in places without a signal. Nurses and reception staff supporting a paying vet can use it free. With ezyVet it pulls in appointments and sends finished records back; other practice systems have lighter connections. Large groups use it to keep records consistent across sites. IDEXX bought the company in September 2026. The vet remains responsible for checking each note, especially drugs, doses and billing items.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It captures the visit as it happens, including offline on farms, uses species-specific record layouts and exchanges appointments and finished notes with the clinic's practice system.",
+    "assistantInstead": "If you already have rough notes and only need a polite referral letter, a general assistant can write it."
+  },
+  "bestFor": "Mixed, equine, farm and emergency vets, and groups that want one record style across many clinics.",
+  "notFor": "Solo vets wanting a free plan for themselves, or clinics worried about relying on an IDEXX-owned supplier.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "dental-and-veterinary"
+  ],
+  "regions": {
+    "availability": [
+      "north-america",
+      "europe",
+      "uk-ireland",
+      "australia-nz"
+    ],
+    "note": "The vendor describes daily use in North America, Europe and Australia, with prices in 12 currencies including sterling, euro and rand."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 45.83,
+  "pricingNote": "Essentials is $45.83 a month for 100 documents, billed as $550 a year; Unlimited is $99 a month, billed as $1,188 a year. Month-to-month rates are higher. Support staff are free and there is a two-week trial. Checked 20 December 2026.",
+  "integrations": [
+    "ezyVet",
+    "Cornerstone",
+    "AVImark",
+    "ImproMed",
+    "Merlin"
+  ],
+  "alternatives": [
+    "Scribenote",
+    "VetRec",
+    "ScribbleVet"
+  ],
+  "useCases": [
+    {
+      "slug": "veterinary-care",
+      "fitScore": 86,
+      "bestFor": "Farm, equine and multi-site teams that need records finished away from a desk",
+      "limitations": "Accuracy figures come from the vendor, and only some practice systems have a full two-way link",
+      "implementationNote": "Pilot with one farm vet and one clinic vet, and check every drug and dose for the first month"
+    }
+  ],
+  "evidence": "Vets for Pets, a UK network of more than 450 practices, is introducing it, and dvm360 reported that IDEXX bought the company in September 2026.",
+  "sources": [
+    "https://co.vet/",
+    "https://co.vet/pricing/",
+    "https://co.vet/integrations/",
+    "https://co.vet/production-animal/",
+    "https://www.dvm360.com/view/recent-acquisitions-idexx-buys-covet-the-farmer-s-dog-acquires-woof",
+    "https://co.vet/post/covet-and-vets-for-pets-partner-to-scale-ai-across-one-of-the-uk-s-largest-veterinary-networks/"
+  ],
+  "checkedAt": "2026-12-20"
+}

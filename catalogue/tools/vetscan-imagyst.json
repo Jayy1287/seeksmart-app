@@ -1,0 +1,63 @@
+{
+  "slug": "vetscan-imagyst",
+  "name": "Vetscan Imagyst",
+  "vendor": "Zoetis",
+  "websiteUrl": "https://www.zoetisdiagnostics.com/us/point-of-care/vetscan-imagyst/",
+  "slice": "dental-and-veterinary",
+  "categorySlug": "healthcare",
+  "shortDescription": "A desktop slide scanner that finds parasites, bacteria and abnormal cells in animal samples inside the clinic.",
+  "longDescription": "Staff prepare a slide and place it in a small scanner, and the software looks for parasite eggs in faeces, crystals and cells in urine, yeast and bacteria from ears and skin, blood cell changes, and cells from lumps and lymph nodes. The report includes the pictures, which helps when talking to the owner. Difficult slides can be sent as digital images to Zoetis pathologists. Most tests are validated for dogs and cats, with a separate worm egg count for horses, while the human pathology service covers other animals too. The vet interprets the result with the examination and orders laboratory tests where it matters.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It physically scans the sample at high magnification and counts or identifies what is on the slide, then can pass the same image to a pathologist; an assistant has no way to see the slide.",
+    "assistantInstead": "If you already have a laboratory result and want it explained or turned into owner advice, an assistant is enough."
+  },
+  "bestFor": "Small animal and equine clinics that run many faecal, ear, urine and lump samples and want answers during the visit.",
+  "notFor": "Very low sample volumes, tracking exact Giardia numbers over time, or clinics unwilling to prepare slides.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "dental-and-veterinary"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Zoetis runs local diagnostics sites for over 20 countries across the Americas, Europe, Asia-Pacific and South Africa; the test menu may differ."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; the scanner and its tests are quoted by Zoetis. Checked 20 December 2026.",
+  "integrations": [
+    "Vetscan Hub"
+  ],
+  "alternatives": [
+    "IDEXX inVue Dx",
+    "IDEXX SediVue Dx",
+    "Reference laboratory"
+  ],
+  "useCases": [
+    {
+      "slug": "veterinary-care",
+      "fitScore": 89,
+      "bestFor": "Reading faecal, urine, skin, blood and lump samples in the clinic",
+      "limitations": "Slides still need careful preparation, and Giardia counts varied widely between repeat runs",
+      "implementationNote": "Run 20 to 30 samples side by side with your usual laboratory before relying on it"
+    }
+  ],
+  "evidence": "A 2024 peer-reviewed study of 164 dogs found 88.4% sensitivity and 98.1% specificity for Giardia, though repeat counts varied widely.",
+  "sources": [
+    "https://www.zoetisdiagnostics.com/us/point-of-care/vetscan-imagyst/",
+    "https://europepmc.org/article/MED/39267440",
+    "https://europepmc.org/article/MED/39533358"
+  ],
+  "checkedAt": "2026-12-20"
+}

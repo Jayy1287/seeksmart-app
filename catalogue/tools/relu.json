@@ -1,0 +1,71 @@
+{
+  "slug": "relu",
+  "name": "Relu",
+  "vendor": "Relu",
+  "websiteUrl": "https://www.relu.ai/",
+  "slice": "dental-and-veterinary",
+  "categorySlug": "healthcare",
+  "shortDescription": "Splits 3D jaw scans into separate teeth, bone and nerve files and designs models, splints and trays for labs.",
+  "longDescription": "Relu takes cone beam, mouth and face scans, lines them up and returns each tooth, the jaws, nerve canals, sinuses and airway as separate 3D files ready for planning software. Its Creator product is aimed at clinicians and researchers. Its Automate product is for dental laboratories: it collects cases from scanner portals and email, then designs study models, night guards, retainers and custom trays to the laboratory's own settings, and can send them to printers. Staff can review and edit each design in the browser. A clinician or technician must check the outlines, especially near nerves, before surgery or manufacture.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output",
+      "acts-in-systems"
+    ],
+    "why": "It converts raw 3D scans into separate, measured anatomy files and finished appliance designs, with cleared segmentation software and direct links to scanner portals and printers.",
+    "assistantInstead": "If you want an overview of digital implant planning or help choosing scan settings to ask about, an assistant is enough."
+  },
+  "bestFor": "Laboratories, implant clinics and researchers who need clean 3D files without doing the outlining by hand.",
+  "notFor": "Practices wanting a written report on decay or disease, or those with no 3D scans.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "dental-and-veterinary"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Based in Belgium. The vendor states FDA clearance and EU certification for Creator; some planning features are demonstrations only."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Pay by credit, one credit costing 1 euro in small amounts: 3 for a mouth scan, 15 for a cone beam scan, 25 for a combined set, per the Creator manual. Laboratory pricing may differ. Checked 20 December 2026.",
+  "integrations": [
+    "3Shape",
+    "Medit",
+    "iTero",
+    "DS Core",
+    "Dexis",
+    "Formlabs",
+    "SprintRay"
+  ],
+  "alternatives": [
+    "Diagnocat",
+    "3Shape Automate",
+    "Blue Sky Plan"
+  ],
+  "useCases": [
+    {
+      "slug": "dental-imaging",
+      "fitScore": 85,
+      "bestFor": "Separating teeth, jaw and nerves from cone beam scans for planning",
+      "limitations": "It prepares anatomy and designs but gives no diagnosis",
+      "implementationNote": "Test it on ten past scans, including some with metal fillings, and compare nerve outlines by eye"
+    }
+  ],
+  "evidence": "In a 2026 Journal of Dentistry comparison of five platforms on 120 scans, it tied for best at tracing the jaw nerve canal, about 0.5 mm from experts.",
+  "sources": [
+    "https://www.relu.ai/",
+    "https://www.relu.ai/cbct-segmentation",
+    "https://user-manual.creator.relu.ai/user-manual/",
+    "https://www.relu.ai/faq",
+    "https://europepmc.org/article/MED/41513083"
+  ],
+  "checkedAt": "2026-12-20"
+}

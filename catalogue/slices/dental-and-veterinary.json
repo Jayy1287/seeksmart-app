@@ -1,0 +1,157 @@
+{
+  "slice": "dental-and-veterinary",
+  "checkedAt": "2026-12-20",
+  "summary": "AI is most useful here for marking up dental X-rays, separating 3D jaw scans, designing routine crowns, reading animal samples inside the clinic and writing veterinary records. It is weakest as a stand-alone judge: independent tests show dental tools miss real decay and animal X-ray services miss serious problems such as gut blockage. A dentist or vet still has to examine the patient and decide.",
+  "useCases": [
+    {
+      "slug": "dental-imaging",
+      "outcome": "Dentists and laboratories get marked-up X-rays, 3D anatomy or a draft design in minutes, and spend their time checking and deciding instead of measuring and drawing.",
+      "painPoints": [
+        "Early decay and bone loss are easy to miss on a busy day, and dentists differ on the same image",
+        "Outlining nerves, teeth and bone on a 3D scan by hand takes a long time",
+        "Patients find grey X-rays hard to read and put off treatment they need"
+      ],
+      "requiredInputs": [
+        "Good quality digital X-rays, cone beam scans or mouth scans",
+        "Access to the imaging or practice software, and who may connect to it",
+        "A dentist or technician named to approve every result"
+      ],
+      "successMetrics": [
+        "Share of software marks the dentist agrees with",
+        "Minutes spent per scan report or crown design",
+        "Problems found later that were missed on the first X-ray"
+      ],
+      "implementationSteps": [
+        "Pick one job, such as decay checks, implant planning or crown design, and confirm the tool is cleared for it in your country",
+        "Run it on 50 past cases and compare with what was actually found",
+        "Agree how staff record a disagreement with the software and what patients are told",
+        "Go live with one dentist, then review a sample each month"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "Is there something that can double-check my X-rays so I don't miss a cavity?",
+        "My patients don't believe me when I say they need a filling, how can I show them?",
+        "I spend ages drawing round the nerve before every implant",
+        "Our lab can't find enough people to design crowns",
+        "I want my brace patients to stop coming in just for a two-minute look",
+        "My hygienist has no one to write down gum measurements while she works",
+        "Each dentist in our group says something different about the same X-ray",
+        "I need a written report on a 3D jaw scan without waiting a week for a specialist"
+      ]
+    },
+    {
+      "slug": "veterinary-care",
+      "outcome": "Records are finished before the next patient, and many sample, heart and X-ray checks get a first answer while the owner is still in the building.",
+      "painPoints": [
+        "Vets write records after hours because visits run back to back",
+        "Samples sent away take days, so treatment starts on a guess",
+        "Few clinics have a radiologist or heart specialist to ask"
+      ],
+      "requiredInputs": [
+        "Consent from staff and owners for recording",
+        "Clean samples, X-ray files or heart recordings, depending on the job",
+        "Access to the practice system and a vet who signs off results"
+      ],
+      "successMetrics": [
+        "Records completed on the same day",
+        "Agreement with the outside laboratory or specialist on a test set",
+        "Serious problems missed or wrongly flagged"
+      ],
+      "implementationSteps": [
+        "Start with record writing, which is cheap and easy to check, using one or two willing vets",
+        "Check every drug name, dose and weight for the first month",
+        "For diagnostic tools, run samples or images side by side with your usual laboratory or specialist",
+        "Write down which cases must always go to a human expert"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-3 weeks",
+      "asks": [
+        "I'm still writing up patient notes at ten o'clock at night",
+        "Is there something that can look at a dog's X-ray when the specialist has gone home?",
+        "We send every ear swab and lump sample away and wait days for an answer",
+        "I can never tell if that heart murmur is getting worse",
+        "Who can count worm eggs for us so the nurses don't have to sit at the microscope?",
+        "I do farm visits all day and scribble notes on my hand",
+        "Owners ring up asking what I told them in the room",
+        "Our practice can't afford a radiologist but I need a second pair of eyes"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "finish-vet-records-before-going-home",
+      "name": "Finish vet records before going home",
+      "description": "Record the visit with permission, let a veterinary note tool draft the record and owner summary, and have the vet correct it before the next patient.",
+      "painPoint": "Vets lose evenings to unfinished notes, and details are forgotten by the time they are written.",
+      "expectedBenefit": "Same-day records, clearer owner instructions and less unpaid evening work. Savings reported so far come mainly from suppliers, so measure your own.",
+      "startingPoint": "Try a free plan with one vet for two weeks and count corrections per note.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Share of records finished the same day",
+        "Corrections needed per note",
+        "Hours worked after closing"
+      ],
+      "businessFunction": "clinical-care",
+      "industries": [
+        "dental-and-veterinary"
+      ],
+      "useCases": [
+        "veterinary-care",
+        "clinical-documentation"
+      ]
+    },
+    {
+      "slug": "add-a-second-check-to-dental-x-rays",
+      "name": "Add a second check to dental X-rays",
+      "description": "Have cleared software mark suspected decay and bone loss on every routine X-ray, after the dentist has formed a first opinion.",
+      "painPoint": "Tired eyes miss small problems, and dentists in the same practice read images differently.",
+      "expectedBenefit": "More consistent findings and easier conversations with patients, provided the dentist stays free to overrule the software.",
+      "startingPoint": "Run 50 past X-rays through a trial and compare the marks with the treatment that followed.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "3-6 weeks",
+      "successMetrics": [
+        "Agreement rate between dentist and software",
+        "Missed decay found at later visits",
+        "Treatment started on a mark later judged wrong"
+      ],
+      "businessFunction": "clinical-care",
+      "industries": [
+        "dental-and-veterinary",
+        "healthcare-operations"
+      ],
+      "useCases": [
+        "dental-imaging"
+      ]
+    },
+    {
+      "slug": "get-animal-sample-results-during-the-visit",
+      "name": "Get animal sample results during the visit",
+      "description": "Use a clinic analyser that photographs and identifies cells, bacteria and parasites, with unclear samples passed to a pathologist.",
+      "painPoint": "Waiting days for a laboratory means treating on a guess and chasing owners by phone.",
+      "expectedBenefit": "Treatment can start at the first visit for common ear, skin, gut and urine problems.",
+      "startingPoint": "Count how many ear, faecal, urine and lump samples you handled last month, then ask for a side-by-side trial.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-8 weeks",
+      "successMetrics": [
+        "Samples answered before the owner leaves",
+        "Agreement with the outside laboratory",
+        "Cost per sample"
+      ],
+      "businessFunction": "clinical-care",
+      "industries": [
+        "dental-and-veterinary"
+      ],
+      "useCases": [
+        "veterinary-care"
+      ]
+    }
+  ],
+  "gaps": "We found no animal X-ray service with strong independent results; a 2026 JAVMA pilot of six judged none ready for clinical use, so only one is listed, with a warning. No pet-owner photo app had independent proof. Veterinary note tools have almost no peer-reviewed accuracy studies. Our searches for dental or veterinary products from India, Latin America, Africa and China found research or company claims but nothing we could confirm as available and proven, and the Korean X-ray service X Caliber could not be verified as current."
+}

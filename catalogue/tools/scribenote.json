@@ -1,0 +1,62 @@
+{
+  "slug": "scribenote",
+  "name": "Scribenote",
+  "vendor": "Scribenote",
+  "websiteUrl": "https://scribenote.com/",
+  "slice": "dental-and-veterinary",
+  "categorySlug": "healthcare",
+  "shortDescription": "Listens to a vet visit and writes the medical record, dental chart and owner call notes, with a free plan.",
+  "longDescription": "Scribenote records the conversation in the exam room, or a dictated summary afterwards, and drafts the standard veterinary record. It has layouts for dental charts, abdominal ultrasound, visits with several pets and groups of animals, plus summaries to send to owners. Paid users can build their own templates and call clients through the service so the call is recorded in the notes. It can move finished notes into the practice system. Vets, nurses and locums use it to stop writing records after hours. The vet must read every note, above all drug names, doses, weights and which side of the body was treated.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It records the consultation, separates animals in the same visit, fills veterinary chart layouts and sends the record to practice software, work you would otherwise piece together by hand.",
+    "assistantInstead": "If you dictate a short summary only a few times a week, a general assistant with voice input can format it."
+  },
+  "bestFor": "Individual vets, locums and small clinics that want to start at no cost.",
+  "notFor": "Teams wanting automatic entry of charges, or clinics whose owners or staff object to being recorded.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "dental-and-veterinary"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Prices are in US dollars. Check local rules on recording consent."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 79,
+  "pricingNote": "Free plan with unlimited notes on standard models; Pro is $79 a month per vet. Enterprise by quote. Checked 20 December 2026.",
+  "integrations": [
+    "Veterinary practice management systems"
+  ],
+  "alternatives": [
+    "CoVet",
+    "VetRec",
+    "ScribbleVet"
+  ],
+  "useCases": [
+    {
+      "slug": "veterinary-care",
+      "fitScore": 87,
+      "bestFor": "Finishing exam notes during the day at little or no cost",
+      "limitations": "The free plan uses lower-quality transcription and has no custom templates",
+      "implementationNote": "Test ten noisy, real visits and count the corrections before choosing a plan"
+    }
+  ],
+  "evidence": "Vendor sources only: it reports more than 10,000 veterinary professionals using it and names practising vets in its testimonials.",
+  "sources": [
+    "https://scribenote.com/",
+    "https://scribenote.com/pricing"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -28,6 +28,7 @@ it is settled.
 - real-estate: SRE AI Satei Cloud and Matterport
 - architecture-and-interiors: Autodesk Forma from outside sources; Planner 5D and Coohom converted from Indian rates
 - Fitbod (from a review, site blocked), Asken (approximate exchange rate)
+- Diagnocat (third-party guide), Overjet (undated partner offer)
 - video-editing: Premiere and Jumper prices are from a March 2026 guide; Vrew's phone-app closure from search results
 - legal-contracts-research: Beck-Noxtua price is from a comparison site; the Jus IA study was run by its maker
 - tax-and-audit: Optro's Forrester marks come from its own page; Avalara's starting price only applies to some sellers
@@ -65,6 +66,7 @@ it is settled.
 - energy-and-climate: Overstory, Climatiq; Amber SmartShift's weak savings come from search snippets
 - life-sciences: Schrödinger, Benchling
 - fitness-and-nutrition: MacroFactor, Ochy, SwingVision
+- dental-and-veterinary: Scribenote
 - recruiting: LinkedIn Hiring Assistant
 - customer-insight: Appbot, Chattermill, Conjointly, Dovetail, Enterpret, Lyssna, Tastewise
 
@@ -90,8 +92,8 @@ social-and-influence.
 
 ## Candidates
 - First reserves: Fitia (Peru), Keep (China): no independent checks found, Rowan, OptimoRoute, Casafari, Abnormal AI, SuperAnnotate, CAST Imaging, TestGorilla, Moka AI (for the Asia areas), Entropik Decode, Nabla, HeartFlow, Track3D, Lorikeet
-- Site blocked, vet by hand: Insilico Pharma.AI (rejected from search extracts), D5 Render, Foyr, AiDash, ignitia, Shippeo, Hyro, Infinitus, Google Flow (Veo), NodeZero and McAfee (accepted from independent coverage), Tableau, Julius AI, Superblocks, Rossum, Happy Scribe, Leena AI, EvenUp, Jus AI (accepted from outside reviews), Drata (accepted from trade press), Vincent by Clio, Medallia (pricing page only), Riskified (rejected partly for this), Buildxact, Hand Talk, INDmoney, Envision
-- Suggested for another slice: Athletica and Sportsbox AI (fitness-and-nutrition) rest on press coverage, no test; Healthify kept for Indian food despite a poor 2026 accuracy result, Kosmos (academic-research), Tennsa (region-africa), Scaleway and Nebius (region-europe, price pages blocked), ElevenLabs (voice-and-audio), Dify, UMU (region-east-asia), Synthesia (video-generation), Keeper and Basis (tax-and-audit), Botpress (ai-infrastructure)
+- Site blocked, vet by hand: WebCeph, Insilico Pharma.AI (rejected from search extracts), D5 Render, Foyr, AiDash, ignitia, Shippeo, Hyro, Infinitus, Google Flow (Veo), NodeZero and McAfee (accepted from independent coverage), Tableau, Julius AI, Superblocks, Rossum, Happy Scribe, Leena AI, EvenUp, Jus AI (accepted from outside reviews), Drata (accepted from trade press), Vincent by Clio, Medallia (pricing page only), Riskified (rejected partly for this), Buildxact, Hand Talk, INDmoney, Envision
+- Suggested for another slice: No independent accuracy study for IDEXX inVue Dx, CoVet or Eko Vet+; several dental and veterinary journal sources read as abstracts only; SignalPET kept with a warning after a critical 2026 JAVMA pilot, Athletica and Sportsbox AI (fitness-and-nutrition) rest on press coverage, no test; Healthify kept for Indian food despite a poor 2026 accuracy result, Kosmos (academic-research), Tennsa (region-africa), Scaleway and Nebius (region-europe, price pages blocked), ElevenLabs (voice-and-audio), Dify, UMU (region-east-asia), Synthesia (video-generation), Keeper and Basis (tax-and-audit), Botpress (ai-infrastructure)
 - Not vetted: Chai Discovery, Medidata AI, Higharc, Cedreo, Hypar, Xeneta, Windward, Optibus, Adobe GenStudio, Dubverse, AudioStack, Narakeet, Veo (match camera), Clipchamp, Final Cut Pro, Mindbreeze, Stack Internal, Lark, ServiceNow, ManageEngine, Darwinbox, Buk, Flip, 7shifts (restaurants), Corsearch, CompuMark, MikeLegal, Rocket Lawyer, Klak, OpenCFO, Treasy, LeverPro, Abacum, Runway, Byron, Magnetic, 11x, Orum, Lusha, FullEnrich, Adobe LLM Optimizer, BrightLocal, Replicant, Level AI, Krisp, Bloomreach, Coveo, Inriver, Plytix, FASHN, Cognigy, Channel Talk, Zoho Desk, Lunit, Harrison.ai
 
 ## Gaps found
@@ -112,3 +114,4 @@ social-and-influence.
 - An energy tool with checkable savings for one small shop
 - Matching patients to trials outside the US
 - Live squat or home-workout camera app; fitness tools for Latin America, China, Africa and the Middle East
+- Dental and veterinary tools from India, Latin America, Africa and China

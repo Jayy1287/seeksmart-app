@@ -1,0 +1,63 @@
+{
+  "slug": "3shape-automate",
+  "name": "3Shape Automate",
+  "vendor": "3Shape",
+  "websiteUrl": "https://www.3shape.com/en-us/services/automate",
+  "slice": "dental-and-veterinary",
+  "categorySlug": "healthcare",
+  "shortDescription": "Designs crowns, bridges, night guards and models from a dental scan, with payment only for designs you accept.",
+  "longDescription": "A dental laboratory uploads a scan order from 3Shape Dental System, exocad or certain scanners, sets its design preferences and chooses a 90-second, ten-minute or ten-hour turnaround. The service returns a design for a crown, inlay, coping, bridge, night guard or model. The technician reviews it, can edit it in Dental System, and pays only if they accept it. The output is an STL file that can go to any milling machine or printer. Laboratories use it for routine cases so technicians have more time for difficult front teeth. A technician and the dentist must check fit, contacts and bite before anything is made or placed.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It creates a three-dimensional, manufacturable crown or night guard from the patient's scan and hands back the file a milling machine needs, around the clock and per item.",
+    "assistantInstead": "If you want to compare crown materials or write case notes to a dentist, an assistant is enough."
+  },
+  "bestFor": "Small and mid-size dental laboratories with many routine back-tooth crowns and few design staff.",
+  "notFor": "Complex smile cases, unusual bites, or patients and clinics without scanning and milling arrangements.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "dental-and-veterinary"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Countries and design types are restricted; the ordering page checks your location."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Pay per accepted design: crowns from $1.99 in ten hours or $2.99 in 90 seconds, bridges from $2.69, night guards from $9.99. Checked 20 December 2026.",
+  "integrations": [
+    "3Shape Dental System",
+    "exocad"
+  ],
+  "alternatives": [
+    "Dentbird",
+    "exocad AI Design",
+    "Relu"
+  ],
+  "useCases": [
+    {
+      "slug": "dental-imaging",
+      "fitScore": 80,
+      "bestFor": "Routine crown, bridge and night guard design in a dental laboratory",
+      "limitations": "It designs restorations and does not look for disease; published tests still favour conventional design for precision",
+      "implementationNote": "Send 30 past back-tooth crowns through it and log how many needed changes"
+    }
+  ],
+  "evidence": "Two 2026 peer-reviewed lab studies tested it: AI design was much quicker than a technician, but conventional design was more precise.",
+  "sources": [
+    "https://www.3shape.com/en-us/services/automate",
+    "https://europepmc.org/article/MED/42879526",
+    "https://europepmc.org/article/MED/42601314"
+  ],
+  "checkedAt": "2026-12-20"
+}

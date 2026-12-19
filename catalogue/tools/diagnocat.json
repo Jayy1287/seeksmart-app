@@ -1,0 +1,68 @@
+{
+  "slug": "diagnocat",
+  "name": "Diagnocat",
+  "vendor": "Diagnocat",
+  "websiteUrl": "https://diagnocat.com/en",
+  "slice": "dental-and-veterinary",
+  "categorySlug": "healthcare",
+  "shortDescription": "Turns a cone beam scan or dental X-ray into a tooth-by-tooth report, a 3D model and an implant or brace plan.",
+  "longDescription": "A clinic sends cone beam scans, panoramic images or small X-rays to Diagnocat and gets back a tooth-by-tooth report with suspected problems marked, usually within minutes. From a 3D scan it also produces separated models of teeth, jaw and nerve canal as STL files, implant and orthodontic reports, airway volume and an editable surgical guide. Finished reports can fill in dental and gum charts in the practice software, and a transcriber writes notes from the conversation. Dentists, surgeons, orthodontists and dental laboratories use it. A dentist or radiologist must confirm each finding before treatment.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output",
+      "regulated"
+    ],
+    "why": "It separates teeth, bone and nerves in a full 3D cone beam scan and exports models and surgical guides a clinic can use, which a general assistant cannot do with a scan file.",
+    "assistantInstead": "If you want a general explanation of what a cone beam scan shows or why an implant needs one, an assistant is enough."
+  },
+  "bestFor": "Clinics that take many cone beam scans and plan implants, root canals or braces from them.",
+  "notFor": "Practices that only take routine small X-rays, or anyone wanting to pay for a single report.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "dental-and-veterinary"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The vendor says it works in over 50 countries. A 2026 buyer guide says the 2D-only plan lacks US diagnostic clearance, so check locally."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "The vendor's main site gives no figures. A third-party guide, checked November 2026, lists plans from 499 euros a year for 2D reports and 990 euros a year with cone beam. No pay-per-report option. Checked 20 December 2026.",
+  "integrations": [
+    "Practice management systems",
+    "X-ray systems via Diagnocat Imaging"
+  ],
+  "alternatives": [
+    "Pearl Second Opinion",
+    "Relu Creator",
+    "Overjet"
+  ],
+  "useCases": [
+    {
+      "slug": "dental-imaging",
+      "fitScore": 89,
+      "bestFor": "Full reports, 3D models and implant planning from cone beam scans",
+      "limitations": "In one independent test about a third of its decay alerts on bitewing X-rays were wrong",
+      "implementationNote": "Start with past implant cases and compare its nerve and bone outlines with your own plan"
+    }
+  ],
+  "evidence": "An independent 2026 test at a Cyprus university clinic on 1,540 tooth surfaces found 94.3% specificity but 73.1% sensitivity for decay.",
+  "sources": [
+    "https://diagnocat.com/en",
+    "https://diagnocat.com/en/faq",
+    "https://diagnocat.com/en/products/super-imposition",
+    "https://diagnocat.com/en/products/integration",
+    "https://diagnocat.com/en/about-us",
+    "https://link.springer.com/article/10.1007/s00784-026-06882-z",
+    "https://aidentaltools.pages.dev/clinical-ai/dental-ai-xray-pricing-guide-2026/"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "overjet",
+  "name": "Overjet",
+  "vendor": "Overjet",
+  "websiteUrl": "https://www.overjet.com/solutions/vision-ai",
+  "slice": "dental-and-veterinary",
+  "categorySlug": "healthcare",
+  "shortDescription": "Outlines decay and calculus and measures bone loss on dental X-rays, then helps with charting and insurance checks.",
+  "longDescription": "Overjet reads dental X-rays, outlines suspected decay, calculus and root tip infections, and measures bone levels so gum disease can be tracked in numbers. A daily patient list compares these findings with the practice system to show care that was found but never booked. Optional products capture and sharpen images from any sensor, draft notes and charting from the spoken exam, and check insurance benefits before a visit. Practices, dental groups, dental schools and US insurers use it. The dentist must confirm findings and approve any treatment plan, and should be wary of judging the tool by extra treatment sold.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "regulated",
+      "acts-in-systems"
+    ],
+    "why": "It measures bone levels and outlines lesions with separately FDA-cleared models, some for children from age three, and links those findings to patients in the practice's own system.",
+    "assistantInstead": "If you need a letter explaining gum disease or wording for an insurance appeal, an assistant can draft it from your notes."
+  },
+  "bestFor": "US practices and dental groups that want X-ray findings, gum measurements and insurance checks from one supplier.",
+  "notFor": "Clinics outside North America, practices wanting a published price, or those that mainly need cone beam planning.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "dental-and-veterinary"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "The clearances and insurance features described are for the US market; ask about supply in other countries."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only. A partner offer from the Glidewell laboratory describes $599 a month plus a $1,500 set-up fee as typical, or $499 a month for its customers; that page is undated. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Pearl Second Opinion",
+    "Videa",
+    "Denti.AI"
+  ],
+  "useCases": [
+    {
+      "slug": "dental-imaging",
+      "fitScore": 88,
+      "bestFor": "Measuring bone loss and tracking untreated findings across a practice or group",
+      "limitations": "Mainly a US product, quote only, and built to raise treatment volume as well as accuracy",
+      "implementationNote": "Agree in advance how the dentist records disagreement with a mark, then audit a sample every month"
+    }
+  ],
+  "evidence": "A peer-reviewed review of FDA records to July 2025 found Overjet had nine cleared modules, the most of the 13 dental AI companies counted.",
+  "sources": [
+    "https://www.overjet.com/solutions/vision-ai",
+    "https://www.overjet.com/",
+    "https://promos.glidewelldental.com/overjet-offer",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12775797/"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "dentalmonitoring",
+  "name": "DentalMonitoring",
+  "vendor": "Dental Monitoring SAS",
+  "websiteUrl": "https://dentalmonitoring.com/",
+  "slice": "dental-and-veterinary",
+  "categorySlug": "healthcare",
+  "shortDescription": "Lets brace and aligner patients scan their teeth at home with a phone, then flags problems to the orthodontist.",
+  "longDescription": "Patients clip their phone into a holder called a ScanBox and photograph their teeth at home as often as the orthodontist asks. The software sorts the pictures, estimates tooth movement and looks for more than 130 things, such as an aligner that no longer fits, a loose bracket or a tie that has come off. The practice sets rules in advance, so the patient can be told to move to the next aligner, wait, or book a visit. Orthodontic practices use it to space out routine appointments and catch trouble sooner. The orthodontist sets the rules and remains responsible for reviewing alerts and treatment.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "regulated",
+      "runs-continuously"
+    ],
+    "why": "It guides standardised mouth photos through a phone holder, measures tooth movement between visits and triggers the orthodontist's own instructions, under an FDA De Novo authorisation and EU certification.",
+    "assistantInstead": "If you are a patient with a general question about braces or aligner care, an assistant or your practice's leaflet is enough."
+  },
+  "bestFor": "Orthodontic practices with many aligner or brace patients who want fewer routine check visits.",
+  "notFor": "General dentists looking for decay on X-rays, or patients without an orthodontist enrolled in the service.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "dental-and-veterinary"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The site is offered in versions for Europe, North America, Australia and Japan; confirm local supply elsewhere."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; the vendor describes plans with a minimum of patients and a demo is needed. Checked 20 December 2026.",
+  "integrations": [
+    "Dolphin Management",
+    "Spark Approver",
+    "Orthalis",
+    "OrthoBridge"
+  ],
+  "alternatives": [
+    "In-person review appointments"
+  ],
+  "useCases": [
+    {
+      "slug": "dental-imaging",
+      "fitScore": 84,
+      "bestFor": "Watching tooth movement and broken appliances between orthodontic visits",
+      "limitations": "Photos only, so it sees nothing under the gum or inside the bone, and patients must keep scanning",
+      "implementationNote": "Begin with one group of aligner patients and count emergency visits and missed scans for three months"
+    }
+  ],
+  "evidence": "A systematic review of 11 studies found 1.7 to 3.5 fewer office visits per patient, but no shorter treatment, and called most of the studies low quality.",
+  "sources": [
+    "https://dentalmonitoring.com/",
+    "https://dentalmonitoring.com/dental-monitoring/",
+    "https://dentalmonitoring.com/integration/",
+    "https://europepmc.org/article/MED/37278017",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12775797/"
+  ],
+  "checkedAt": "2026-12-20"
+}

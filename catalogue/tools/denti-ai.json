@@ -1,0 +1,69 @@
+{
+  "slug": "denti-ai",
+  "name": "Denti.AI",
+  "vendor": "Denti.AI Technology",
+  "websiteUrl": "https://www.denti.ai/",
+  "slice": "dental-and-veterinary",
+  "categorySlug": "healthcare",
+  "shortDescription": "Writes dental notes, takes gum measurements by voice and charts X-ray findings for one flat price per location.",
+  "longDescription": "Denti.AI listens during a dental visit and drafts the clinical note, and lets a hygienist call out gum pocket depths so they go into the chart without an assistant. It also reads full-mouth and panoramic X-rays and, once the dentist confirms what it found, moves existing work, conditions and treatment codes into supported practice systems. It can produce referral letters and patient summaries too. Small practices in the United States and Canada use it as one subscription with no limit on users. The dentist or hygienist must check notes, measurements and X-ray findings before they are saved.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "regulated"
+    ],
+    "why": "It records spoken gum measurements straight into the dental chart and turns confirmed X-ray findings into chart entries, using detection and charting modules cleared by the FDA and licensed by Health Canada.",
+    "assistantInstead": "If you only want rough notes tidied into a standard format, an assistant can do that, provided no patient details are shared unsafely."
+  },
+  "bestFor": "Single-location North American practices whose hygienists chart alone and who want a published price.",
+  "notFor": "Practices needing cone beam analysis, or whose practice software is not on the supported list.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "dental-and-veterinary"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Serves dental professionals in the United States and Canada."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 399,
+  "pricingNote": "OneStop Clinical is $399 a month per location, or $3,990 a year; the Clinical + plan is $599 a month. Unlimited users and no set-up fee. Checked 20 December 2026.",
+  "integrations": [
+    "Supported dental practice management systems"
+  ],
+  "alternatives": [
+    "Overjet",
+    "Pearl Second Opinion",
+    "Videa"
+  ],
+  "useCases": [
+    {
+      "slug": "dental-imaging",
+      "fitScore": 80,
+      "bestFor": "Charting X-ray findings and gum measurements without a second person",
+      "limitations": "X-ray analysis and auto-charting work only with supported practice systems",
+      "implementationNote": "Confirm your practice system is supported for each feature, then trial voice charting with one hygienist"
+    },
+    {
+      "slug": "clinical-documentation",
+      "fitScore": 78,
+      "bestFor": "Dental visit notes and spoken gum charting",
+      "limitations": "Built only for dental visits, and drafts need checking before they are saved",
+      "implementationNote": "Set up your own note templates before the first week"
+    }
+  ],
+  "evidence": "A peer-reviewed review of FDA records lists both its Detect and Auto-Chart modules among 29 cleared dental AI products.",
+  "sources": [
+    "https://www.denti.ai/",
+    "https://www.denti.ai/pricing",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12775797/"
+  ],
+  "checkedAt": "2026-12-20"
+}

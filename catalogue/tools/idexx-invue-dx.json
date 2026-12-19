@@ -1,0 +1,63 @@
+{
+  "slug": "idexx-invue-dx",
+  "name": "IDEXX inVue Dx",
+  "vendor": "IDEXX Laboratories",
+  "websiteUrl": "https://www.idexx.com/en/veterinary/analyzers/invue-dx-analyzer/",
+  "slice": "dental-and-veterinary",
+  "categorySlug": "healthcare",
+  "shortDescription": "A clinic machine that checks ear swabs, blood cells and lump samples without anyone making a slide.",
+  "longDescription": "Staff load an ear swab, blood or needle sample from a skin lump into a cartridge and the analyser images thousands of cells in liquid, with no slide to stain. It reports bacteria, yeast, mites and white cells for both ears in one run, and describes red and white blood cell changes. Lump samples are checked for diagnostic quality, and a pathologist can review them if wanted. Ear results average eight minutes or less, with about a minute of staff time. Orders, results, images and charges pass to the practice system. The vet must interpret results and send unclear or worrying lumps to a pathologist.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It is a physical analyser that images the animal's own cells and identifies them with a model trained by pathologists, then files the result and the charge in the practice system.",
+    "assistantInstead": "If you already have a cytology report and want to understand the wording, an assistant is enough."
+  },
+  "bestFor": "Busy dog and cat clinics already using IDEXX analysers that see many itchy ears and skin lumps.",
+  "notFor": "Small or low-volume clinics, farm and exotic animals, or practices that want published prices and no supplier tie-in.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "dental-and-veterinary"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "IDEXX sells in many countries, but the analyser and its test menu may not be available in every one."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price for the analyser or each run; IDEXX quotes through a sales representative. Checked 20 December 2026.",
+  "integrations": [
+    "IDEXX VetLab Station",
+    "VetConnect PLUS",
+    "Practice management systems"
+  ],
+  "alternatives": [
+    "Vetscan Imagyst",
+    "Reference laboratory cytology"
+  ],
+  "useCases": [
+    {
+      "slug": "veterinary-care",
+      "fitScore": 86,
+      "bestFor": "Same-visit ear, blood cell and lump checks with almost no preparation",
+      "limitations": "We found no independent peer-reviewed accuracy study, and it ties the clinic to IDEXX supplies",
+      "implementationNote": "Ask for a side-by-side trial against your laboratory on your own ear and lump samples"
+    }
+  ],
+  "evidence": "IDEXX told investors it placed nearly 6,400 of these analysers in 2025; we found no independent accuracy study.",
+  "sources": [
+    "https://www.idexx.com/en/veterinary/analyzers/invue-dx-analyzer/",
+    "https://www.fool.com/earnings/call-transcripts/2026/02/02/idexx-idxx-q4-2025-earnings-call-transcript/"
+  ],
+  "checkedAt": "2026-12-20"
+}

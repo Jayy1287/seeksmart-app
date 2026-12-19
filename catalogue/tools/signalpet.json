@@ -1,0 +1,66 @@
+{
+  "slug": "signalpet",
+  "name": "SignalPET",
+  "vendor": "SignalPET",
+  "websiteUrl": "https://www.signalpet.com/",
+  "slice": "dental-and-veterinary",
+  "categorySlug": "healthcare",
+  "shortDescription": "Reads dog and cat X-rays in minutes and passes uncertain cases to a veterinary radiologist.",
+  "longDescription": "A clinic sends its X-rays to SignalPET and chooses a quick screening list or a fuller written report that also weighs the animal's age, history and symptoms. The fuller report usually returns in about half an hour; if the software is not confident, a veterinary radiologist takes over at no added cost. Clinics can also order a fully human reading, and store images in the supplier's viewer. General, emergency and group practices use it when no specialist is on site. The vet must treat it as one opinion: an independent 2026 study of six such services, SignalPET among them, found that all missed important problems in dog abdomens.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It applies models trained on animal X-rays to the original image files from the clinic's machine and has radiologists on hand to take over, so the vet has more than a chatbot's guess.",
+    "assistantInstead": "If you want help drafting an owner letter or recalling what can cause a finding you have already identified, an assistant is enough."
+  },
+  "bestFor": "Dog and cat clinics without a radiologist that want a fast extra opinion with a route to a human.",
+  "notFor": "Ruling out a blocked gut or other emergency on its own, pet owners, and exotic or farm animals.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "dental-and-veterinary"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Vendor pages are in English with US dollar prices; check report turnaround in your time zone."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Full reports start at about $30 per study. A 14-day trial needs no card. Checked 20 December 2026.",
+  "integrations": [
+    "Veterinary PACS",
+    "Practice management systems"
+  ],
+  "alternatives": [
+    "Vetology",
+    "Antech RapidRead",
+    "Radimal",
+    "X Caliber"
+  ],
+  "useCases": [
+    {
+      "slug": "veterinary-care",
+      "fitScore": 76,
+      "bestFor": "A fast extra opinion on chest, bone and abdominal X-rays in dogs and cats",
+      "limitations": "Independent testing found frequent missed findings across six services, including gut obstruction",
+      "implementationNote": "Keep your own reading first, and set written rules for which cases always go to a human radiologist"
+    }
+  ],
+  "evidence": "A 2025 peer-reviewed study of 50 cases found it matched the best of 11 radiologists on accuracy but was less sensitive; a 2026 JAVMA pilot of six services was far more critical.",
+  "sources": [
+    "https://www.signalpet.com/",
+    "https://www.signalpet.com/complete-report/",
+    "https://www.signalpet.com/integrations/",
+    "https://europepmc.org/article/MED/40061904",
+    "https://europepmc.org/article/MED/41861469"
+  ],
+  "checkedAt": "2026-12-20"
+}
