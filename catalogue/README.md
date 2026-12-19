@@ -36,11 +36,10 @@ batch in a new turn. One slice costs roughly 300,000 tokens and 10 to 30 minutes
 3. [ ] Cross-slice review: duplicates, score calibration, thin use cases, dead links;
        settle [REVIEW.md](REVIEW.md)
 4. [x] Schema, migration and loader (`npm run db:seed:catalogue`). It archives rejected
-       tools and the general assistants. Still to do: redirects for renamed tools, and
-       the 80-row limit on the admin tools list
+       tools and the general assistants; old links to them lead to their category
 5. [x] MCP discovery from a plain-language problem, by industry and region
        (`seeksmart_discover`). Run `npm run eval:search` again once research is finished
-6. [ ] Audit and site: industry, region and "why not just ChatGPT?"
+6. [x] Audit and site: industry, region and "why not just ChatGPT?" (`/discover`)
 7. [ ] Logos, full checks, then production (needs the owner's approval)
 
 ## Decisions
@@ -49,3 +48,5 @@ batch in a new turn. One slice costs roughly 300,000 tokens and 10 to 30 minutes
 - Quality beats the number: a slice may finish below its target.
 - `prisma/data/tools-v2.json` and `base-tool-fits.json` stay the live source until
   step 4 replaces them.
+- For a local build set `DATABASE_URL`, `DIRECT_URL` and `BUILD_DATABASE_URL`; `next build`
+  prefers the last one, so a production value there would prerender live data.
