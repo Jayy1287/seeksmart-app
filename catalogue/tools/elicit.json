@@ -1,0 +1,71 @@
+{
+  "slug": "elicit",
+  "name": "Elicit",
+  "vendor": "Elicit Research",
+  "websiteUrl": "https://elicit.com/",
+  "slice": "academic-research",
+  "categorySlug": "research",
+  "shortDescription": "Finds research papers on a question, screens them and pulls the facts you name into a table with quotes.",
+  "longDescription": "Elicit is for people who must read a lot of studies and compare them. You ask a question, it searches its own index of papers and clinical trials, and it returns a ranked list. You then choose columns, such as sample size, dose or outcome, and it fills a row for each paper with the passage it relied on. The Pro plan has a step-by-step systematic review workflow that screens up to 5,000 papers against your criteria. Results go out as a spreadsheet, a reference file or a written report. Postgraduates, review teams, policy staff and drug companies use it. Published tests show good but uneven extraction, so a second person should check the table against the papers.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It searches an index of more than 138 million papers and applies the same screening and extraction questions to thousands of them, keeping a source passage for each cell. An assistant handles a few dozen files before it loses track.",
+    "assistantInstead": "If you already have ten papers and want them compared once, upload them to an assistant and ask for a table."
+  },
+  "bestFor": "Postgraduates and small review teams who need a structured table from dozens or hundreds of studies.",
+  "notFor": "Handing over a formal review with no human check, or fields whose evidence sits in books and archives.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "science-and-academia",
+    "pharmaceutical-and-life-sciences"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 11,
+  "pricingNote": "Free Basic plan. Plus is $11 and Pro $39 a user a month on the academic price list, both billed yearly; Pro for industry is $49 billed yearly. Monthly billing costs more. Checked 2026-12-20.",
+  "integrations": [
+    "Zotero"
+  ],
+  "alternatives": [
+    "Consensus",
+    "Laser AI",
+    "ASReview"
+  ],
+  "useCases": [
+    {
+      "slug": "research-synthesis",
+      "fitScore": 90,
+      "bestFor": "Finding, screening and tabulating studies for a literature or systematic review.",
+      "limitations": "Extraction varies by question and by account, and it cannot replace a human extractor.",
+      "implementationNote": "Test your column questions on eight papers you have already coded, then run the rest."
+    },
+    {
+      "slug": "web-research",
+      "fitScore": 70,
+      "bestFor": "Questions that research papers or clinical trials can answer.",
+      "limitations": "It does not cover news, company information or most books.",
+      "implementationNote": "Start with a narrow question that names the population and the outcome."
+    }
+  ],
+  "evidence": "A 2026 feasibility study over seven reviews found most tuned prompts passed 87% accuracy, with lower scores on new papers, and concluded Elicit can complement but not replace human extractors.",
+  "sources": [
+    "https://elicit.com/pricing",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1017/rsm.2026.10080&format=json&resultType=core",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC12462964&format=json&resultType=core"
+  ],
+  "checkedAt": "2026-12-20"
+}

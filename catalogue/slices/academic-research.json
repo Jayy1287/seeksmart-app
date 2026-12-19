@@ -1,0 +1,196 @@
+{
+  "slice": "academic-research",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most with volume: finding and sorting papers, labelling field photos and sound, and proposing codes for interviews. Tests on real projects keep showing the same limit: these tools save hours but miss studies, mislabel rare species and flatten meaning. They do not replace the researcher's judgement, a documented search or a check against the source.",
+  "useCases": [
+    {
+      "slug": "research-synthesis",
+      "outcome": "A clear, checkable account of what the studies say, with every claim linked to its source.",
+      "painPoints": [
+        "Thousands of search results must be read to find a few dozen useful papers",
+        "Key facts are copied by hand from PDFs into a spreadsheet, with mistakes",
+        "Assistants can cite papers that do not exist or do not say what is claimed"
+      ],
+      "requiredInputs": [
+        "A precise question and rules for what counts",
+        "Access to the full text of important papers",
+        "A second person to check a sample of decisions"
+      ],
+      "successMetrics": [
+        "Share of known key papers the search finds",
+        "Hours spent screening and extracting per review",
+        "Errors found when extracted facts are checked against the papers"
+      ],
+      "implementationSteps": [
+        "Write the question and list ten papers that must turn up",
+        "Run the tool and check that those ten are found",
+        "Screen and extract a small batch, with a person checking each item",
+        "Record the tool, version, date and stopping rule in your methods"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-3 weeks",
+      "asks": [
+        "I have 3,000 papers to go through for my dissertation and no idea where to start",
+        "Is there proof that this supplement actually works?",
+        "Has anyone already done the study I am planning?",
+        "My supervisor says I have missed important papers",
+        "I need to know if this study was later proved wrong",
+        "ChatGPT gave me references that do not exist",
+        "How do I get the numbers out of 80 papers into one table?",
+        "I need Chinese studies on this but I cannot read Chinese"
+      ]
+    },
+    {
+      "slug": "scientific-data-analysis",
+      "outcome": "Photos, recordings, spectra or tables turned into measured results that another person can repeat.",
+      "painPoints": [
+        "Months of field photos or recordings sit on a drive because nobody has time to go through them",
+        "Two people label the same image or signal differently",
+        "Instrument data is full of signals nobody can name"
+      ],
+      "requiredInputs": [
+        "Raw files with dates, places and settings kept",
+        "A small set labelled by an expert to test against",
+        "Someone who understands the method and its statistics"
+      ],
+      "successMetrics": [
+        "Agreement with the expert-labelled set",
+        "Hours of hand labelling saved",
+        "Share of suggested results that survive checking"
+      ],
+      "implementationSteps": [
+        "Label a small sample by hand",
+        "Run the tool on the same sample and count misses and false alarms",
+        "Choose settings and decide which results always need a person",
+        "Process the rest and save the version and settings with the results"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "I have 40,000 trail camera photos and most of them are empty",
+        "Which birds are on our reserve? We left recorders out for a month",
+        "There is something in this water sample and we cannot tell what it is",
+        "I have a big spreadsheet from my experiment and do not know what to look for",
+        "Is there a quicker way to measure hundreds of pictures for my thesis?",
+        "Can a computer look through our old data for anything we missed?",
+        "I am not a programmer but I need to analyse my lab results"
+      ]
+    },
+    {
+      "slug": "qualitative-analysis",
+      "outcome": "Themes from interviews and open answers that are faithful to what people said and can be traced to the quotes.",
+      "painPoints": [
+        "Reading and coding interviews takes weeks, and deadlines squeeze the careful work",
+        "Codes drift as the project goes on or when several people share it",
+        "Examiners and funders ask how a conclusion was reached, and the trail is thin"
+      ],
+      "requiredInputs": [
+        "Accurate, anonymised transcripts",
+        "Consent and ethics approval that covers the use of AI tools",
+        "A first set of codes or questions written by the researcher"
+      ],
+      "successMetrics": [
+        "Agreement between AI and human codes on a shared sample",
+        "Hours per interview from transcript to coded file",
+        "Share of themes backed by quotes from several people"
+      ],
+      "implementationSteps": [
+        "Check that consent and ethics rules allow the tool",
+        "Code three transcripts by hand",
+        "Let the tool suggest codes and accept, change or reject each one",
+        "Look for voices and contradictions that the tool passed over"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "asks": [
+        "I have 30 interviews typed up and no idea how to make sense of them",
+        "How do I find the common threads in what people told me?",
+        "I am drowning in sticky notes and highlighter pens",
+        "We asked an open question in our survey and got 900 written answers",
+        "Two of us are reading the same interviews and seeing different things",
+        "How do I show my examiner where my themes came from?",
+        "Our charity ran focus groups and needs a report for the funder",
+        "I have hours of recordings from community meetings to go through"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "screen-thousands-of-papers-faster",
+      "name": "Screen thousands of papers in days",
+      "description": "Let a ranking tool put likely papers first while people still make each decision, using a stopping rule agreed in advance.",
+      "painPoint": "Review teams spend weeks reading abstracts, most of which are irrelevant.",
+      "expectedBenefit": "Far fewer abstracts read by hand, with a record of every decision for the methods section.",
+      "startingPoint": "Replay a finished review through the free ASReview simulation and see how many included studies it finds.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Share of known relevant papers found",
+        "Screening hours per review"
+      ],
+      "businessFunction": "teaching-and-research",
+      "industries": [
+        "science-and-academia",
+        "healthcare-operations",
+        "public-sector"
+      ],
+      "useCases": [
+        "research-synthesis"
+      ]
+    },
+    {
+      "slug": "sort-wildlife-photos-and-recordings",
+      "name": "Sort a season of wildlife photos and recordings",
+      "description": "Use free species recognition on camera-trap photos and sound recorders, with an expert checking rare or surprising records.",
+      "painPoint": "Small conservation teams collect more photos and sound than they can ever look through.",
+      "expectedBenefit": "Survey results while they can still change how the land is managed.",
+      "startingPoint": "One week of photos or recordings already labelled by a local expert.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-3 weeks",
+      "successMetrics": [
+        "Agreement with expert labels by species",
+        "Days from collection to species list"
+      ],
+      "businessFunction": "teaching-and-research",
+      "industries": [
+        "science-and-academia",
+        "nonprofits",
+        "agriculture-and-food"
+      ],
+      "useCases": [
+        "scientific-data-analysis",
+        "identify-nature-and-objects"
+      ]
+    },
+    {
+      "slug": "make-interview-findings-traceable",
+      "name": "Make interview findings traceable",
+      "description": "Code interviews in a research tool where AI suggestions are approved one by one and every theme links to quotes.",
+      "painPoint": "Charities and researchers present themes without being able to show how they got there.",
+      "expectedBenefit": "Faster coding and a trail that funders, examiners and ethics boards can follow.",
+      "startingPoint": "Three anonymised transcripts coded by hand, then by the tool with your definitions.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Share of AI codes accepted",
+        "Hours per interview coded"
+      ],
+      "businessFunction": "teaching-and-research",
+      "industries": [
+        "science-and-academia",
+        "nonprofits",
+        "public-sector"
+      ],
+      "useCases": [
+        "qualitative-analysis"
+      ]
+    }
+  ],
+  "gaps": "No research tool built in Africa, South Asia or Latin America with independent proof was found; CNKI AI is the only pick from outside Europe and North America, and its users rate the app poorly. Cochrane results for Laser AI and Nested Knowledge were not found. Nested Knowledge's site could not be read, so it was not judged. Consensus and Kosmos prices come from outside sources, and no independent test of NVivo AI Cloud exists yet. The MAXQDA comparison was read only through the vendor's summary. DeepLabCut (animal movement) and CryoSPARC (protein imaging) look sound and free to academics but need specialist skills, so they were left out at the target."
+}

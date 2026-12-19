@@ -1,0 +1,74 @@
+{
+  "slug": "maxqda",
+  "name": "MAXQDA",
+  "vendor": "VERBI Software",
+  "websiteUrl": "https://www.maxqda.com/",
+  "slice": "academic-research",
+  "categorySlug": "research",
+  "shortDescription": "Workspace for coding interviews, documents, audio and video, with AI suggestions you accept or reject.",
+  "longDescription": "MAXQDA is a desktop program for making sense of interviews, field notes, open survey answers, documents, audio and video. You mark passages with codes, then compare groups, count patterns and draw maps of how ideas connect. The AI Assist add-on suggests codes for a theme you define, writes summaries and drafts a report with links back to the source passage, and you approve or reject each suggestion. Coded data can be combined with numbers for mixed methods studies. Academics, evaluators, charities and health researchers use it, and the menus come in many languages. It takes time to learn. The researcher remains answerable for every interpretation, and transcripts need consent and anonymising first.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "It keeps every code tied to its place in a transcript or recording, shows who applied it, and cross-tabulates codes with participant details over hundreds of files. An assistant gives a summary with no project file to recheck.",
+    "assistantInstead": "For a quick list of themes from five short interviews, anonymise them and ask an assistant."
+  },
+  "bestFor": "Academics and evaluators who must defend how they moved from raw interviews to findings.",
+  "notFor": "One-off small projects, people who want instant answers, or teams that work only in a browser.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "science-and-academia",
+    "nonprofits",
+    "public-sector",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "A rival's August 2026 comparison puts a student year at $114. AI Assist has a limited free version; Premium starts at 132 euros a year on top, per the vendor. Academic and business prices vary by seat. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "NVivo",
+    "ATLAS.ti",
+    "Dedoose",
+    "QualCoder"
+  ],
+  "useCases": [
+    {
+      "slug": "qualitative-analysis",
+      "fitScore": 91,
+      "bestFor": "Rigorous coding and comparison of interviews, documents and recordings in one project.",
+      "limitations": "Steep learning curve, and fuller AI use is a paid extra.",
+      "implementationNote": "Code three transcripts by hand first, then define codes for the AI to apply."
+    },
+    {
+      "slug": "customer-feedback-analysis",
+      "fitScore": 66,
+      "bestFor": "Deep study of open survey answers where method matters.",
+      "limitations": "No live feed from support or review channels.",
+      "implementationNote": "Import the survey export with respondent details so groups can be compared."
+    }
+  ],
+  "evidence": "A 2026 study in Qualitative Inquiry, as reported by the vendor, found its AI matched three of six human themes exactly, against one each for ChatGPT-4o and two rivals; none matched human depth.",
+  "sources": [
+    "https://www.maxqda.com/products/ai-assist",
+    "https://www.maxqda.com/blogpost/maxqda-ai-assist-for-thematic-analysis",
+    "https://help.maxqda.com/en/support/solutions/articles/80001128264",
+    "https://www.surrey.ac.uk/computer-assisted-qualitative-data-analysis/qual-ai/ai-tools-qda",
+    "https://www.quirkos.com/blog/post/comparing-costs-of-qualitative-analysis-software-in-2026/"
+  ],
+  "checkedAt": "2026-12-20"
+}

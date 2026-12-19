@@ -1,0 +1,66 @@
+{
+  "slug": "nvivo",
+  "name": "NVivo",
+  "vendor": "Lumivero",
+  "websiteUrl": "https://lumivero.com/products/nvivo-ai-cloud/",
+  "slice": "academic-research",
+  "categorySlug": "research",
+  "shortDescription": "Research project software that codes transcripts with AI, asks approval for each change and keeps a log.",
+  "longDescription": "NVivo is long-established software for qualitative research, now sold with a browser version called NVivo AI Cloud that opened in autumn 2026. You bring in interviews, reports and literature, and it proposes topics with the passages behind them. Once you confirm a topic it codes the rest, and a chat answers questions with citations you can click. Every change made by the AI waits for your approval and is recorded, so you can export a history for an examiner or ethics board. The subscription includes the desktop program, which handles recordings and detailed queries. Many universities hold licences, so ask before paying. The AI part is new and lacks outside testing, so check its coding against your own.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "Each code, memo or case suggested by AI needs approval and goes into an exportable record showing the prompt and source. An assistant chat cannot give an examiner that history, or share one coded project among a team.",
+    "assistantInstead": "For a first look at themes in a handful of anonymised transcripts, an assistant is quicker and cheaper."
+  },
+  "bestFor": "University teams whose institution already licenses NVivo or who must show an audit trail.",
+  "notFor": "People on a small budget, short projects, or buyers who want independent proof of the AI first.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "science-and-academia",
+    "public-sector",
+    "nonprofits",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 43,
+  "pricingNote": "Billed yearly, divided by 12: academic Desktop $520 a year ($43), AI Cloud with Desktop $770 ($64), student AI Cloud about $199. The shop shows local currency. Some universities sell it for less. Checked 2026-12-20.",
+  "integrations": [
+    "Citavi"
+  ],
+  "alternatives": [
+    "MAXQDA",
+    "ATLAS.ti",
+    "Dedoose"
+  ],
+  "useCases": [
+    {
+      "slug": "qualitative-analysis",
+      "fitScore": 84,
+      "bestFor": "Team coding projects where every AI step must be approved and recorded.",
+      "limitations": "Costly, and the cloud AI launched only in autumn 2026 with little outside testing.",
+      "implementationNote": "Ask your library about a licence, then compare AI codes with two hand-coded transcripts."
+    }
+  ],
+  "evidence": "University of Surrey specialists in analysis software list and review it, and universities such as Colorado license it for staff. No independent test of the new AI Cloud was found.",
+  "sources": [
+    "https://lumivero.com/products/nvivo-ai-cloud/",
+    "https://shop.lumivero.com/nvivo",
+    "https://oit.colorado.edu/software-hardware/software-catalog/nvivo",
+    "https://www.surrey.ac.uk/computer-assisted-qualitative-data-analysis/qual-ai/ai-tools-qda"
+  ],
+  "checkedAt": "2026-12-20"
+}

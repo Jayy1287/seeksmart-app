@@ -1,0 +1,65 @@
+{
+  "slug": "laser-ai",
+  "name": "Laser AI",
+  "vendor": "Evidence Prime",
+  "websiteUrl": "https://www.laser.ai/",
+  "slice": "academic-research",
+  "categorySlug": "research",
+  "shortDescription": "Runs a formal systematic review from screening to data extraction, with a history of every decision.",
+  "longDescription": "Laser AI is a shared workspace for teams that produce systematic reviews for guidelines, regulators or drug submissions. It removes duplicate references, ranks abstracts so likely matches come first, and suggests values from the text and tables of each PDF, which a reviewer accepts or corrects. Forms and word lists can be reused between projects, and a log records who changed what. That trail matters when a health agency asks how a number was reached. It is made by the Polish company behind the GRADEpro guideline tool. Public health bodies, medical device firms and research institutes are its intended users. Suggested data must be confirmed by trained reviewers before it enters an analysis.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It carries a review through linked steps with fixed forms, team roles and a record of every edit, and ties each suggested value to its place in the PDF. An assistant leaves no such trail for a regulator or guideline panel.",
+    "assistantInstead": "For a student literature review or a quick scan of twenty papers, an assistant or Elicit costs far less."
+  },
+  "bestFor": "Guideline groups, health agencies and evidence consultancies running several formal reviews a year.",
+  "notFor": "Individual students, informal literature reviews, or teams without anyone trained in review methods.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "science-and-academia",
+    "pharmaceutical-and-life-sciences",
+    "public-sector",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "$3,000 per project of up to 18 months with unlimited users, or $3,000 a user a year for unlimited projects. Enterprise by quote. Checked 2026-12-20.",
+  "integrations": [
+    "GRADEpro"
+  ],
+  "alternatives": [
+    "Nested Knowledge",
+    "DistillerSR",
+    "Covidence"
+  ],
+  "useCases": [
+    {
+      "slug": "research-synthesis",
+      "fitScore": 87,
+      "bestFor": "Formal reviews where each decision and data point must be traceable.",
+      "limitations": "Costs too much for casual use, and published independent accuracy results are still awaited.",
+      "implementationNote": "Pilot it on an update of a finished review so you can compare the extracted data."
+    }
+  ],
+  "evidence": "In March 2026 Cochrane chose it, with Nested Knowledge, from 48 submissions for a study of AI in its reviews. Cochrane states that the choice is not an endorsement.",
+  "sources": [
+    "https://www.laser.ai/",
+    "https://www.laser.ai/pricing",
+    "https://www.cochrane.org/about-us/news/cochrane-announces-selected-ai-tools-innovative-platform-study"
+  ],
+  "checkedAt": "2026-12-20"
+}

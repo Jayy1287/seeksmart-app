@@ -1,0 +1,68 @@
+{
+  "slug": "cnki-ai",
+  "name": "CNKI AI",
+  "vendor": "China National Knowledge Infrastructure",
+  "websiteUrl": "https://chn.oversea.cnki.net/nindex/second/membership/index.html",
+  "slice": "academic-research",
+  "categorySlug": "research",
+  "shortDescription": "Searches and summarises Chinese journals and theses, answering in your language with links to the source.",
+  "longDescription": "CNKI AI sits on top of CNKI, a very large store of Chinese journals, theses and conference papers. You can ask a question in your own language and get an answer drawn from that collection, with a link back to the passage used. It can summarise one article, compare several, and draft a short review of a topic. That opens up Chinese research to people who cannot read it, and saves time for those who can. Students, sinologists, market researchers and scientists in East Asia use it, often through a university library. Answers are for reference only, so have a Chinese reader check any passage you quote, and make sure your account can open the full text.",
+  "edge": {
+    "types": [
+      "proprietary-data"
+    ],
+    "why": "It draws answers from CNKI's own licensed store of Chinese journals, theses and proceedings, most of which an assistant cannot open, and points to the source passage.",
+    "assistantInstead": "For translating a Chinese paper you already have, or for topics covered well in English, an assistant is enough."
+  },
+  "bestFor": "Researchers who need Chinese-language studies, whether or not they read Chinese.",
+  "notFor": "English-only topics, sensitive unpublished drafts, or formal reviews needing a documented search.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "science-and-academia",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Sold in mainland China and, through a separate membership, abroad. The content is mainly Chinese."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 5,
+  "pricingNote": "The Chinese App Store lists the basic AI plan at 38 yuan a month, roughly $5, and plans with documents from 78 to 199 yuan. Overseas members buy separately. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Consensus",
+    "Scite",
+    "Elicit"
+  ],
+  "useCases": [
+    {
+      "slug": "research-synthesis",
+      "fitScore": 80,
+      "bestFor": "Bringing Chinese studies into a literature review.",
+      "limitations": "Strong only for the CNKI collection, and few outside tests of its answers exist.",
+      "implementationNote": "Ask your library about access, then check five answers against the linked passages."
+    },
+    {
+      "slug": "east-asian-language-ai",
+      "fitScore": 82,
+      "bestFor": "Reading and questioning Chinese academic writing across a language barrier.",
+      "limitations": "Aimed at academic texts, not everyday business translation.",
+      "implementationNote": "Ask in English first, then repeat in Chinese and compare the sources returned."
+    }
+  ],
+  "evidence": "The library of China Europe International Business School offered it on trial in 2025, describing traceable answers but warning that output is for reference only. App users rate it 2.3 out of 5.",
+  "sources": [
+    "https://chn.oversea.cnki.net/nindex/second/membership/index.html",
+    "https://ceibs.libguides.com/blogs/news/newresources/home/cnki-ai-now-available-for-trial",
+    "https://apps.apple.com/cn/app/id1071743184"
+  ],
+  "checkedAt": "2026-12-20"
+}

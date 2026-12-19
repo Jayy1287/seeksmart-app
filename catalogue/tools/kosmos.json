@@ -1,0 +1,68 @@
+{
+  "slug": "kosmos",
+  "name": "Kosmos",
+  "vendor": "Edison Scientific",
+  "websiteUrl": "https://edisonscientific.com/",
+  "slice": "academic-research",
+  "categorySlug": "life-sciences",
+  "shortDescription": "Works through a dataset and the literature for hours, then returns a report with code and citations to check.",
+  "longDescription": "Kosmos takes a research aim and one or more datasets, then runs on its own for many hours. It alternates between writing analysis code, reading papers and deciding what to test next, and finishes with a report in which each claim links to the code or passage behind it. Labs use it to look for patterns they had not thought to test, or to see whether a finding can be reproduced. Edison is a commercial spin-out of the non-profit FutureHouse and also sells a version to drug companies. About one in five claims did not hold up in the developer's own assessment, and broad interpretation was weakest. A scientist who knows the data must check every conclusion before it is used.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "A single run reads about 1,500 papers and executes some 42,000 lines of analysis code while keeping one line of enquiry, with each claim traceable. An assistant session stops long before that.",
+    "assistantInstead": "For a planned test on one tidy spreadsheet, an assistant that runs code is quicker, cheaper and easier to check."
+  },
+  "bestFor": "Biology, chemistry and materials labs with a rich dataset and an expert who can audit the findings.",
+  "notFor": "Beginners, small surveys, clinical decisions, or anyone unable to check statistics and code themselves.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "science-and-academia",
+    "pharmaceutical-and-life-sciences"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "The vendor says it keeps a free tier; an independent June 2026 profile reports $200 a run for heavier users. The live price list needs an account, so confirm first. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Elicit",
+    "Claude"
+  ],
+  "useCases": [
+    {
+      "slug": "scientific-data-analysis",
+      "fitScore": 76,
+      "bestFor": "Open-ended exploration of omics, materials or other rich datasets, with code to audit.",
+      "limitations": "Roughly a fifth of claims were judged wrong, and plausible ideas can fail a proper null test.",
+      "implementationNote": "First run it on a dataset whose answer you know and have not published."
+    },
+    {
+      "slug": "research-synthesis",
+      "fitScore": 64,
+      "bestFor": "Placing a data finding in the context of a large set of papers.",
+      "limitations": "It is not a systematic review and its synthesis statements were the least reliable.",
+      "implementationNote": "Open the cited passage for each claim you intend to repeat."
+    }
+  ],
+  "evidence": "An outside preprint tested three Kosmos hypotheses in radiation biology: one was well supported, one uncertain and one false. The authors call for rigorous auditing of its output.",
+  "sources": [
+    "https://edisonscientific.com/",
+    "https://edisonscientific.com/news/announcing-kosmos",
+    "https://arxiv.org/abs/2511.13825",
+    "https://rywalker.com/research/kosmos"
+  ],
+  "checkedAt": "2026-12-20"
+}

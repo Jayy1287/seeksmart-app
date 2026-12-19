@@ -1,0 +1,74 @@
+{
+  "slug": "birdnet-analyzer",
+  "name": "BirdNET-Analyzer",
+  "vendor": "Cornell Lab of Ornithology and Chemnitz University of Technology",
+  "websiteUrl": "https://birdnet.cornell.edu/",
+  "slice": "academic-research",
+  "categorySlug": "research",
+  "shortDescription": "Finds which birds are calling in months of field recordings and gives a time and confidence for each. Free.",
+  "longDescription": "BirdNET-Analyzer listens to sound recordings from woods, farms or wetlands and lists the species it hears, with a time and a confidence score for each call. It works through whole folders, so a survey can use cheap recorders left out for weeks in place of a few early morning visits. You narrow the list by place and time of year, cut out clips to check by ear, and can train it on local sounds it does not know. Results open in common sound-analysis software. Ecologists, reserves, consultants and students use it. The same project offers a phone app for casual use. It makes mistakes, above all with rare species, so an expert must confirm records before they are reported.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "Its model was trained to recognise more than 11,000 species by sound and can process thousands of hours in batches. General assistants cannot reliably name a bird from a field recording, let alone months of them.",
+    "assistantInstead": "For help planning a survey, choosing recorders or analysing the finished species table, use an assistant."
+  },
+  "bestFor": "Ecologists, reserves and students with far more sound recordings than anyone can listen to.",
+  "notFor": "Legal or planning evidence with no expert check, or counting exactly how many birds are present.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "science-and-academia",
+    "nonprofits",
+    "agriculture-and-food",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free download with open source code. You supply the recorders and a computer; check the model licence before commercial use. Checked 2026-12-20.",
+  "integrations": [
+    "Raven Pro",
+    "Audacity"
+  ],
+  "alternatives": [
+    "Wildlife Insights",
+    "Kaleidoscope Pro"
+  ],
+  "useCases": [
+    {
+      "slug": "scientific-data-analysis",
+      "fitScore": 88,
+      "bestFor": "Turning long field recordings into a dated list of likely bird species.",
+      "limitations": "False detections are common if you do not filter by place and season.",
+      "implementationNote": "Set location and week filters, then listen to a sample of clips for each species."
+    },
+    {
+      "slug": "identify-nature-and-objects",
+      "fitScore": 78,
+      "bestFor": "Putting a name to bird calls you have recorded.",
+      "limitations": "The desktop tool suits batches; the free phone app is easier for one bird.",
+      "implementationNote": "Try the browser demo with one clip before installing anything."
+    }
+  ],
+  "evidence": "A 2026 preprint checked 995 detections from 8,940 hours in the Brazilian Amazon and found it beat traditional surveys for threatened birds, with mixed reliability by species.",
+  "sources": [
+    "https://birdnet.cornell.edu/",
+    "https://birdnet.cornell.edu/analyzer/",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ABSTRACT%3A%22BirdNET%22%20AND%20FIRST_PDATE%3A%5B2026-01-01%20TO%202026-12-31%5D&format=json&resultType=core&pageSize=4",
+    "https://api.github.com/repos/birdnet-team/BirdNET-Analyzer/releases/latest"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "undermind",
+  "name": "Undermind",
+  "vendor": "Undermind",
+  "websiteUrl": "https://www.undermind.ai/",
+  "slice": "academic-research",
+  "categorySlug": "research",
+  "shortDescription": "Runs a long, careful search for hard-to-find papers on a narrow question and reports what it found.",
+  "longDescription": "Undermind is for the question that ordinary search handles badly: a narrow technical point described in different words by different fields. You explain what you need, it asks for clarification, then it searches in rounds, follows citations and judges each paper against your description. You get a ranked list with a match score, a written report and an option to be told about new papers. Open papers are fetched for you and you can upload others. Industrial scientists, doctoral students and grant writers use it to check whether something has been done before. It gives a thorough list but not the documented search a formal review needs, and papers behind paywalls may be judged on the abstract.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It reads and scores thousands of candidate papers against one detailed request in repeated rounds. In its own test it found 73% of relevant papers in ten minutes, against 29% to 39% for assistants searching the web.",
+    "assistantInstead": "For a well-known topic where any recent review will do, an assistant with web search gets you there."
+  },
+  "bestFor": "Scientists and doctoral students asking a precise question that keyword searches keep missing.",
+  "notFor": "Quick everyday questions, non-academic sources, or a search that must be repeatable line by line.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "science-and-academia",
+    "pharmaceutical-and-life-sciences"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 16,
+  "pricingNote": "Free plan with standard limits. Pro is $16 a month and Team $15 a person on the academic list, billed yearly; industry rates are shown separately. Checked 2026-12-20.",
+  "integrations": [
+    "Claude",
+    "ChatGPT"
+  ],
+  "alternatives": [
+    "Elicit",
+    "Consensus",
+    "Scite"
+  ],
+  "useCases": [
+    {
+      "slug": "research-synthesis",
+      "fitScore": 86,
+      "bestFor": "Finding nearly everything relevant to a narrow technical question.",
+      "limitations": "Not a documented, repeatable search strategy for a formal systematic review.",
+      "implementationNote": "Write the request as you would brief a colleague, including what does not count."
+    },
+    {
+      "slug": "web-research",
+      "fitScore": 66,
+      "bestFor": "Checking whether a scientific or engineering idea has been tried already.",
+      "limitations": "Covers the research literature, not products, news or most patents.",
+      "implementationNote": "Run it before writing a proposal and save the list with the date."
+    }
+  ],
+  "evidence": "A Singapore Management University librarian compared it with Google Scholar and other tools in 2025, and a 2026 peer-reviewed case study used it in a realist review. Speed and recall figures are its own.",
+  "sources": [
+    "https://www.undermind.ai/",
+    "https://library.smu.edu.sg/topics-insights/google-scholar-vs-ai-academic-search-expanding-literature-review-toolkit",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186/s12874-026-02814-3&format=json&resultType=core&pageSize=4"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "wildlife-insights",
+  "name": "Wildlife Insights",
+  "vendor": "Wildlife Insights",
+  "websiteUrl": "https://www.wildlifeinsights.org/",
+  "slice": "academic-research",
+  "categorySlug": "research",
+  "shortDescription": "Sorts wildlife camera photos, removes the empty ones and suggests the species in each picture.",
+  "longDescription": "Wildlife Insights is an online service for people who leave motion-triggered cameras in forests, farms or reserves. You upload the photos, and a model sets aside pictures with no animal and suggests a species for the rest. When it is unsure it gives a broader group, such as deer, or leaves the photo for you. You confirm or correct the labels, then make maps and charts or export the records for statistics. Sensitive locations need care before data is shared. Park staff, conservation charities, universities, Indigenous groups and volunteers use it on several continents. Accuracy varies widely between species, and the site publishes a table by species, so check yours before relying on the labels.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data",
+      "real-world-input"
+    ],
+    "why": "Its model learned from over 35 million labelled camera photos covering 1,295 species and sorts thousands of images in minutes, storing each with place and time. An assistant cannot process a season of photos or keep the survey record.",
+    "assistantInstead": "To identify one clear garden photo, or to get help with survey statistics, an assistant is enough."
+  },
+  "bestFor": "Conservation groups, park staff and students with thousands of camera-trap photos to label.",
+  "notFor": "Insects, plants or live poaching alerts, and projects that cannot store images online.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "science-and-academia",
+    "nonprofits",
+    "public-sector",
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free for individuals, citizen scientists, academics, Indigenous groups and agencies in developing economies. Other government bodies and companies pay a subscription quoted by size. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "BirdNET-Analyzer",
+    "eMammal",
+    "camtrapR"
+  ],
+  "useCases": [
+    {
+      "slug": "scientific-data-analysis",
+      "fitScore": 87,
+      "bestFor": "Turning camera-trap photos into checked species records with place and time.",
+      "limitations": "Weak for species with few training photos, so human review is still needed.",
+      "implementationNote": "Look up your expected species in the accuracy table, then review a sample of the empty photos."
+    },
+    {
+      "slug": "identify-nature-and-objects",
+      "fitScore": 72,
+      "bestFor": "Naming mammals and larger birds caught on fixed cameras.",
+      "limitations": "Built for camera projects, not for a quick snap on a walk.",
+      "implementationNote": "Create one small project with a week of photos before uploading a season."
+    }
+  ],
+  "evidence": "Snapshot Europe, published in Ecology in 2026, managed over 90,000 camera-days from 2021 and 2022 in it, with a participant confirming or editing each AI label.",
+  "sources": [
+    "https://www.wildlifeinsights.org/",
+    "https://www.wildlifeinsights.org/pricing",
+    "https://www.wildlifeinsights.org/about-wildlife-insights-ai",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ABSTRACT%3A%22Wildlife%20Insights%22%20AND%20%28ABSTRACT%3A%22camera%20trap%22%29%20AND%20FIRST_PDATE%3A%5B2024-01-01%20TO%202026-12-31%5D&format=json&resultType=core&pageSize=4"
+  ],
+  "checkedAt": "2026-12-20"
+}

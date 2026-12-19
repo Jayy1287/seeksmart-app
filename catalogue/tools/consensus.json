@@ -1,0 +1,73 @@
+{
+  "slug": "consensus",
+  "name": "Consensus",
+  "vendor": "Consensus NLP",
+  "websiteUrl": "https://consensus.app/",
+  "slice": "academic-research",
+  "categorySlug": "research",
+  "shortDescription": "Answers a plain question from published studies only, with a link to each paper behind the answer.",
+  "longDescription": "Consensus is a search engine for published research. You type an everyday question, such as whether a supplement helps memory, and it answers from journal papers instead of web pages, citing each one. Longer searches read across many studies and return a short literature review. Universities can connect it to their library so a reader can open the licensed full text. Students, teachers, clinicians and curious members of the public use it for a first look at the evidence. It gives a starting point, not a complete search, so read the main papers before relying on a claim. Health questions still need a clinician, and a formal review needs a documented search in several databases.",
+  "edge": {
+    "types": [
+      "proprietary-data"
+    ],
+    "why": "It searches an index of more than 400 million scholarly works and answers only from those, with library links to licensed full text. An assistant on the open web mixes papers with blogs and can miss paywalled studies.",
+    "assistantInstead": "For background on a well-known topic, or help understanding a paper you already have, an assistant is enough."
+  },
+  "bestFor": "Students, teachers and clinicians who want a quick, cited view of what studies say on a question.",
+  "notFor": "Complete searches for a systematic review, or questions that research papers do not address.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "science-and-academia",
+    "education-and-training",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 20,
+  "pricingNote": "Free plan with limited use. A pricing tracker lists Pro at $20 and Deep at $65 month to month; the vendor confirms the tiers and 40% off for students but its page did not show figures to us. Checked 2026-12-20.",
+  "integrations": [
+    "LibKey",
+    "Claude"
+  ],
+  "alternatives": [
+    "Elicit",
+    "Scite",
+    "Undermind"
+  ],
+  "useCases": [
+    {
+      "slug": "research-synthesis",
+      "fitScore": 83,
+      "bestFor": "A fast, cited first answer to a yes or no question about the evidence.",
+      "limitations": "Less control over screening and extraction than a review tool.",
+      "implementationNote": "Phrase one clear question, then open the five most relevant papers before writing."
+    },
+    {
+      "slug": "fact-checking-and-verification",
+      "fitScore": 74,
+      "bestFor": "Checking whether a health or science claim has published support.",
+      "limitations": "It shows what studies report, not whether each study was well done.",
+      "implementationNote": "Check study type, size and date before repeating a claim."
+    }
+  ],
+  "evidence": "A 2026 preprint compared eight research assistants on 12 clinical questions and found no significant difference in coverage; Consensus was among them, and none caught every key concept.",
+  "sources": [
+    "https://consensus.app/.well-known/pricing.md",
+    "https://consensus.app/home/universities-student/",
+    "https://costbench.com/software/ai-research-tools/consensus/",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ABSTRACT%3A%22Undermind%22%20AND%20ABSTRACT%3A%22literature%22&format=json&resultType=core&pageSize=4"
+  ],
+  "checkedAt": "2026-12-20"
+}

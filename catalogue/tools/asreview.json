@@ -1,0 +1,63 @@
+{
+  "slug": "asreview",
+  "name": "ASReview",
+  "vendor": "Utrecht University",
+  "websiteUrl": "https://asreview.nl/",
+  "slice": "academic-research",
+  "categorySlug": "research",
+  "shortDescription": "Puts the most relevant abstracts first as you screen, so a review team can stop reading sooner. Free.",
+  "longDescription": "ASReview helps with the dullest stage of a literature review: reading thousands of titles and abstracts to find the few that matter. You load the records from your database search and mark some as relevant or not. The software learns from each choice and moves likely matches to the top, so most useful papers appear early. You keep every decision and can export the full record. It runs on your own computer or a university server, which suits confidential or medical topics, and several people can screen together. Students, guideline bodies and university libraries use it. Stopping early can miss studies, so set a cautious stopping rule and write it in your methods section.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "It retrains a ranking model after each of your decisions, across thousands of records, and keeps a complete log on your own machine. An assistant gives one-off verdicts that shift between runs and cannot be audited the same way.",
+    "assistantInstead": "If your search returned fewer than about 200 abstracts, read them yourself or ask an assistant for a first sort."
+  },
+  "bestFor": "Students and review teams with thousands of abstracts to screen and no budget for software.",
+  "notFor": "Reviews that must find every last study but lack time for backup checks, or people wanting data extraction.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "science-and-academia",
+    "healthcare-operations",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free and open source. You supply the computer or server; larger teams may need IT help to host it. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Laser AI",
+    "Elicit",
+    "Rayyan"
+  ],
+  "useCases": [
+    {
+      "slug": "research-synthesis",
+      "fitScore": 84,
+      "bestFor": "Cutting the reading in title and abstract screening while a person makes every decision.",
+      "limitations": "Covers screening only, and early stopping can miss relevant studies.",
+      "implementationNote": "Simulate it on a past review first, then agree a stopping rule with a second screener."
+    }
+  ],
+  "evidence": "In a 2026 Maastricht comparison it cut 19 hours of screening to about 5 but found only 16 to 21 of 30 final studies, so it saves time but needs a cautious stopping rule.",
+  "sources": [
+    "https://asreview.nl/",
+    "https://asreview.nl/install/",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.2196/84989&format=json&resultType=core",
+    "https://api.github.com/repos/asreview/asreview/releases/latest"
+  ],
+  "checkedAt": "2026-12-20"
+}

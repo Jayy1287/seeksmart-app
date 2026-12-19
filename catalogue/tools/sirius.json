@@ -1,0 +1,70 @@
+{
+  "slug": "sirius",
+  "name": "SIRIUS",
+  "vendor": "Bright Giant and University of Jena",
+  "websiteUrl": "https://bright-giant.com/",
+  "slice": "academic-research",
+  "categorySlug": "life-sciences",
+  "shortDescription": "Suggests what an unknown chemical is from mass spectrometry data, even if no library holds a match.",
+  "longDescription": "SIRIUS helps chemists name unknown small molecules found in blood, water, food or plants. A mass spectrometer breaks each compound into fragments, and the software works back from that pattern to a likely formula, then to candidate structures or at least a chemical class. It handles thousands of signals from a run and needs no reference spectrum for a match, which matters when a pollutant or natural product is new. Work can be done by menu or by script. University, environmental, food and drug laboratories use it. The output is a ranked suggestion, not proof. A trained analyst must judge it and confirm important findings with a pure standard before anyone acts on them.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "It computes fragmentation trees and predicts a molecular fingerprint from raw spectra, then searches structure databases for thousands of signals at once. A general assistant has no dependable way to turn a spectrum into a ranked structure.",
+    "assistantInstead": "For explaining a method, writing a processing script or reading up on a known compound, ask an assistant."
+  },
+  "bestFor": "Metabolomics, environmental and food labs with high-resolution mass spectrometry and many unknown signals.",
+  "notFor": "Labs without high-resolution instruments, routine testing for known targets, or proof of identity alone.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "science-and-academia",
+    "pharmaceutical-and-life-sciences",
+    "agriculture-and-food",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Structure search is free for academic and non-commercial users with an institutional email address. Companies need a quote from Bright Giant. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "MS-FINDER",
+    "MetFrag",
+    "Mass Frontier"
+  ],
+  "useCases": [
+    {
+      "slug": "scientific-data-analysis",
+      "fitScore": 86,
+      "bestFor": "Proposing identities for unknown compounds in untargeted mass spectrometry.",
+      "limitations": "Suggestions can be implausible and need expert review and a reference standard.",
+      "implementationNote": "Run samples containing known compounds first to see how often the right answer ranks near the top."
+    },
+    {
+      "slug": "lab-automation-and-analysis",
+      "fitScore": 74,
+      "bestFor": "Batch annotation of large metabolomics runs through a script or menu.",
+      "limitations": "It handles data after the instrument run, not sample preparation or lab records.",
+      "implementationNote": "Record the software version and settings with each result set."
+    }
+  ],
+  "evidence": "A 2026 study compared it with three rival programs on real patient data: each helped, combining them beat library matching, and none was reliable enough alone.",
+  "sources": [
+    "https://bright-giant.com/",
+    "https://bright-giant.com/sirius-features/",
+    "https://boecker-lab.github.io/docs.sirius.github.io/account-and-license",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ABSTRACT%3A%22CSI%3AFingerID%22%20AND%20FIRST_PDATE%3A%5B2025-06-01%20TO%202026-12-31%5D&format=json&resultType=core&pageSize=4"
+  ],
+  "checkedAt": "2026-12-20"
+}
