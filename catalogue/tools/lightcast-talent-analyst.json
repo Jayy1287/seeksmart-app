@@ -1,0 +1,68 @@
+{
+  "slug": "lightcast-talent-analyst",
+  "name": "Lightcast Talent Analyst",
+  "vendor": "Lightcast",
+  "websiteUrl": "https://lightcast.io/solutions/software/talent-analyst",
+  "slice": "recruiting",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Shows how many people have a skill in a place, what they earn and which employers are competing for them.",
+  "longDescription": "Talent Analyst answers questions about the job market before you advertise. Choose a job, skill and place and it shows the number of people, likely pay, rival employers hiring for the same work and which skills are becoming more common. It combines job adverts, government statistics and anonymous career profiles. A question box lets you ask in ordinary language and answers only from Lightcast data. Recruiters use it to show a manager that a wish list is unrealistic; planners use it to choose where to open an office or which staff to retrain. Figures are estimates, thinner in some countries, so check them against local pay data before making offers.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It cleans and classifies billions of job adverts, statistics and career profiles into one consistent dataset by place and skill. An assistant with web search finds scattered salary pages and cannot count supply.",
+    "assistantInstead": "For a rough salary range for a common job, ask ChatGPT or Claude to compare current adverts and official pay statistics."
+  },
+  "bestFor": "Talent and workforce planning teams choosing locations, pay levels or which skills to build.",
+  "notFor": "Small firms that hire locally, or anyone needing names and contact details of candidates.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "human-resources-and-staffing",
+    "public-sector",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The vendor reports data from 165 countries in 17 languages; depth varies by country."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; a demonstration and quote are needed. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Horsefly",
+    "Draup",
+    "TalentNeuron"
+  ],
+  "useCases": [
+    {
+      "slug": "talent-intelligence",
+      "fitScore": 86,
+      "bestFor": "Evidence on outside supply, pay and competition for a skill by location.",
+      "limitations": "Describes the market, not your own staff, so it needs pairing with internal data.",
+      "implementationNote": "Bring one live dispute, such as pay for a hard-to-fill job, to the demonstration."
+    },
+    {
+      "slug": "market-intelligence",
+      "fitScore": 70,
+      "bestFor": "Watching which skills rival employers are advertising for.",
+      "limitations": "Covers jobs and skills only, not products, prices or customers.",
+      "implementationNote": "Track three competitors and look for changes in the kinds of jobs they post."
+    }
+  ],
+  "evidence": "US Federal Reserve economists used Lightcast job-posting data in a March 2026 note on AI and hiring, which shows independent researchers rely on the underlying dataset.",
+  "sources": [
+    "https://lightcast.io/solutions/software/talent-analyst",
+    "https://lightcast.io/our-data",
+    "https://www.federalreserve.gov/econres/notes/feds-notes/ai-adoption-and-firms-job-posting-behavior-20260327.html"
+  ],
+  "checkedAt": "2026-12-19"
+}

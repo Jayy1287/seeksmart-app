@@ -1,0 +1,83 @@
+{
+  "slug": "metaview",
+  "name": "Metaview",
+  "vendor": "Metaview Labs",
+  "websiteUrl": "https://www.metaview.ai/",
+  "slice": "recruiting",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Joins job interviews, writes notes to your scorecard and files them in your hiring system; it can also find and screen people.",
+  "longDescription": "Metaview began as a notetaker built only for hiring conversations and that is still the clearest reason to buy it. It joins the video call, records what was said and fills in your own scorecard, so the interviewer can listen instead of typing. Notes go to the applicant system, and leaders can ask questions across many interviews, such as which topics are being skipped. Separate agents now search for candidates, review applications, hold first screening calls and write outreach. Recruiters set the questions and criteria. Tell candidates they are being recorded, get consent where the law requires it, and have interviewers correct the notes before anyone relies on them.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It attends the calls, recognises interview structure, writes to your scorecard in the hiring system and compares hundreds of interviews. An assistant needs you to record, paste and file each one.",
+    "assistantInstead": "If you already have a transcript from one interview, paste it into ChatGPT or Claude with your scorecard and ask for a summary."
+  },
+  "bestFor": "Recruiting teams and agencies running many video interviews with several interviewers.",
+  "notFor": "Employers who interview mostly face to face on site, or candidates and regions where recording is not accepted.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 60,
+  "pricingNote": "Notes: free for 25 calls a month, then $60 a user a month. Sourcing is separate at an introductory $60 a user for 12 months, then $100. Full platform by quote. Checked 19 December 2026.",
+  "integrations": [
+    "Greenhouse",
+    "Ashby",
+    "Workday",
+    "SmartRecruiters",
+    "Bullhorn",
+    "iCIMS",
+    "Workable",
+    "Manatal"
+  ],
+  "alternatives": [
+    "Ashby",
+    "BrightHire",
+    "LinkedIn Hiring Assistant"
+  ],
+  "useCases": [
+    {
+      "slug": "recruiting-support",
+      "fitScore": 92,
+      "bestFor": "Interview notes and scorecards that are finished soon after the call.",
+      "limitations": "Depends on recording consent and on interviewers checking the notes.",
+      "implementationNote": "Use the free calls with two willing interviewers and compare the notes with what they remember."
+    },
+    {
+      "slug": "recruiting-automation",
+      "fitScore": 78,
+      "bestFor": "Adding sourcing and first screening calls for teams already using the notes.",
+      "limitations": "The sourcing and screening agents are newer, and each product is priced separately.",
+      "implementationNote": "Prove the notes first, then trial one agent on a single role."
+    },
+    {
+      "slug": "meeting-summaries",
+      "fitScore": 65,
+      "bestFor": "Summaries of hiring calls, debriefs and briefing meetings.",
+      "limitations": "Designed for recruiting, so a general notetaker suits other meetings better.",
+      "implementationNote": "Limit it to hiring calendars so private meetings are not recorded."
+    }
+  ],
+  "evidence": "SiliconANGLE reported in September 2026 a $60 million round and the company's count of 7,000 customers; Brex's talent leader describes using it for every interviewer in a vendor case study.",
+  "sources": [
+    "https://www.metaview.ai/pricing?product=notes",
+    "https://www.metaview.ai/integrations",
+    "https://www.metaview.ai/resources/case-study/how-brex-saves-1000-hours",
+    "https://siliconangle.com/2026/09/30/metaview-wants-to-eliminate-recruiting-grunt-work-and-speed-up-hiring-after-raising-60m-in-funding/"
+  ],
+  "checkedAt": "2026-12-19"
+}

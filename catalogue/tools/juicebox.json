@@ -1,0 +1,67 @@
+{
+  "slug": "juicebox",
+  "name": "Juicebox",
+  "vendor": "Juicebox App Inc.",
+  "websiteUrl": "https://juicebox.ai/",
+  "slice": "recruiting",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Describe the person you need in a sentence and it finds matching people across 800 million public profiles.",
+  "longDescription": "Juicebox searches for people who have not applied. You describe the person in ordinary words and it looks across more than 800 million public profiles built from over 30 sources, including code, academic and blogging sites as well as career histories. Results explain why each person fits. You can look up email addresses and phone numbers, send a timed series of messages and export lists. Agents keep searching for a role, learn from your yes and no answers and draft outreach for approval. Contact details can be out of date, so verify them. Follow local privacy rules before writing to people, especially in Europe.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It holds an indexed pool of 800 million profiles with contact lookup, and its agents search for weeks. An assistant with web search finds a few public pages, not a ranked, contactable list.",
+    "assistantInstead": "If you need three names in a tiny field, ask ChatGPT or Claude with web search and check the results yourself."
+  },
+  "bestFor": "Solo recruiters, founders and agencies looking for specialists, especially in software and research.",
+  "notFor": "Hourly hiring, or jobs where you already receive plenty of suitable applications.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "human-resources-and-staffing"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Coverage depends on how much people publish online, so it is thinner for manual jobs and some countries."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 119,
+  "pricingNote": "Free plan with limited search; Starter $119 and Growth $199 per seat a month billed monthly, or $99 and $179 billed yearly. Business is by quote. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "LinkedIn Hiring Assistant",
+    "Metaview",
+    "SeekOut"
+  ],
+  "useCases": [
+    {
+      "slug": "recruiting-automation",
+      "fitScore": 85,
+      "bestFor": "Finding hard-to-reach specialists without a LinkedIn Recruiter contract.",
+      "limitations": "Linking an applicant system needs the Business plan, and contact details are not always right.",
+      "implementationNote": "Use the free plan on a role you know well and count how many results you would really call."
+    },
+    {
+      "slug": "talent-intelligence",
+      "fitScore": 62,
+      "bestFor": "A quick sense of how many suitable people exist and where they work.",
+      "limitations": "Looks only at the outside market, not your own staff.",
+      "implementationNote": "Use the Growth plan insights to test whether a job description is realistic before advertising."
+    }
+  ],
+  "evidence": "SiliconANGLE reported in May 2026 that it has more than 5,000 customers, $116 million in funding and monthly third-party bias audits, the last being the company's own statement.",
+  "sources": [
+    "https://juicebox.ai/pricing",
+    "https://siliconangle.com/2026/05/20/exclusive-juicebox-autonomous-recruiting-agents-help-source-candidates-proactively/"
+  ],
+  "checkedAt": "2026-12-19"
+}

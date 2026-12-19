@@ -1,0 +1,66 @@
+{
+  "slug": "paradox",
+  "name": "Paradox",
+  "vendor": "Workday",
+  "websiteUrl": "https://www.paradox.ai/",
+  "slice": "recruiting",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "A text-message assistant that takes applications, screens people and books interviews for shop, kitchen and care jobs.",
+  "longDescription": "Paradox runs a hiring assistant, usually called Olivia, that talks to job seekers by text or web chat. People ask about the job, answer a few screening questions and pick an interview slot within the same conversation, at any hour. Store or site managers simply see interviews appear in their calendar. It can also send offers, reminders and starter paperwork, and there is a full applicant system built around the chat. It belongs to Workday, is sold through either name, and also connects to SAP SuccessFactors and Indeed. Employers set the screening questions and should have a person check them for unfair exclusions.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It holds thousands of text conversations at once, writes results into the employer's hiring system and books real slots in managers' calendars. An assistant has no phone number, calendar access or applicant record to do that.",
+    "assistantInstead": "To draft a job advert or a handful of screening texts for one site, a general assistant is enough."
+  },
+  "bestFor": "Restaurant, retail, food service, hospital and logistics groups that hire hundreds of hourly staff a year.",
+  "notFor": "Small firms, or specialist roles where each candidate needs a proper conversation with a recruiter.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "healthcare-operations",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; quotes come from Paradox or Workday. Checked 19 December 2026.",
+  "integrations": [
+    "Workday",
+    "SAP SuccessFactors",
+    "Indeed"
+  ],
+  "alternatives": [
+    "Fountain",
+    "Sapia.ai",
+    "HireVue"
+  ],
+  "useCases": [
+    {
+      "slug": "recruiting-automation",
+      "fitScore": 91,
+      "bestFor": "High-volume hourly hiring where applicants drop out if nobody replies quickly.",
+      "limitations": "Sales process and setup suit large employers, and it adds little where hiring is slow and specialised.",
+      "implementationNote": "Start with one region and the interview booking step, then measure how many applicants turn up."
+    }
+  ],
+  "evidence": "Compass Group reports 160,000 US hires a year with 20 recruiters and application time cut from nine minutes to under three; a TechTarget analyst names it as a proven product bought by Workday.",
+  "sources": [
+    "https://www.paradox.ai/",
+    "https://www.workday.com/en-us/customer-stories/a-h/compass-high-volume-hiring-with-conversational-ai.html",
+    "https://www.techtarget.com/news/Top-AI-recruiting-tools-and-software-of-2026/848419/"
+  ],
+  "checkedAt": "2026-12-19"
+}

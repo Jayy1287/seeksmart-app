@@ -1,0 +1,69 @@
+{
+  "slug": "sapia-ai",
+  "name": "Sapia.ai",
+  "vendor": "Sapia.ai",
+  "websiteUrl": "https://sapia.ai/",
+  "slice": "recruiting",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Gives every applicant a written chat interview with the same questions, then scores the answers and sends feedback.",
+  "longDescription": "Sapia.ai replaces the first CV sift with a structured interview done by text chat. Each applicant answers the same open questions in their own time on a phone, with no video and no CV needed. The system scores the answers against the traits and skills agreed for the job, explains the score and sends each person feedback. Strong applicants can book the next interview themselves. Recruiters see the results inside their existing applicant system. It is used for shops, contact centres, care homes, airlines and graduate schemes. A trained person should own the pass mark, review borderline cases and offer another route to disabled applicants.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "proprietary-data"
+    ],
+    "why": "It scores answers with models developed since 2018 and more than 11 million candidates assessed, and the result lands in the applicant system. An assistant marking answers would lack that comparison group and any audit trail.",
+    "assistantInstead": "For writing five fair interview questions and a marking guide for one post, ChatGPT or Claude is enough."
+  },
+  "bestFor": "Employers with thousands of applicants for entry-level, service, care or graduate jobs.",
+  "notFor": "Small employers, senior hires, or jobs where a practical or technical test matters more than written answers.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "healthcare-operations",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Australian company with customers in Australia, New Zealand and the UK; written interviews depend on language ability."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; a quote is needed. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "HireVue",
+    "Paradox",
+    "HeyMilo"
+  ],
+  "useCases": [
+    {
+      "slug": "recruiting-automation",
+      "fitScore": 86,
+      "bestFor": "Interviewing every applicant fairly when there are too many to phone.",
+      "limitations": "Text answers can be written with AI help, and scoring must be explained to applicants.",
+      "implementationNote": "Run it beside your current sift for one intake and compare who each method would have chosen."
+    },
+    {
+      "slug": "recruiting-support",
+      "fitScore": 74,
+      "bestFor": "Comparable written evidence and scores for each candidate.",
+      "limitations": "Covers the first stage only, so later interviews still need their own notes.",
+      "implementationNote": "Share the scored answers with managers before they meet the candidate."
+    }
+  ],
+  "evidence": "Monash University field research done with Sapia.ai found more women completed applications when told AI would assess them, and that showing evaluators AI scores closed a gender gap in ratings.",
+  "sources": [
+    "https://sapia.ai/",
+    "https://www.forbes.com.au/news/leadership/ai-to-help-close-gender-gap/",
+    "https://www.smartcompany.com.au/people-human-resources/sapia-ai-chat-job-interviews-preferred-women-minorities/"
+  ],
+  "checkedAt": "2026-12-19"
+}

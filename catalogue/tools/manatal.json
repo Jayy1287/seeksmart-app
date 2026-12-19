@@ -1,0 +1,75 @@
+{
+  "slug": "manatal",
+  "name": "Manatal",
+  "vendor": "Manatal",
+  "websiteUrl": "https://www.manatal.com/",
+  "slice": "recruiting",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Low-cost applicant and client tracker from Thailand that ranks candidates against each job, popular with small agencies.",
+  "longDescription": "Manatal is an applicant system for recruitment agencies and small companies, sold per user at a low price. You import CVs or pull people from LinkedIn and job boards, and it fills out profiles from public social pages. For each job it ranks everyone in your database, shows how they match and lets you change the weights. Agencies get a client pipeline alongside candidates. Summaries, interview question sheets and a chat helper are included, and an optional add-on holds video interviews at any hour. The company is based in Bangkok with a Singapore office. Check its rankings by hand, because reviewers report weaker results for CVs that are not in English.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It keeps a growing candidate database, re-ranks everyone in it for each new job and posts to live job boards. An assistant compares only the CVs you upload that day and remembers no pipeline.",
+    "assistantInstead": "To compare ten CVs for a single job, upload them to ChatGPT or Claude and ask for a table against your criteria."
+  },
+  "bestFor": "Small agencies and firms, especially in Asia, that want a proper hiring system for under $40 a user.",
+  "notFor": "Hiring in languages with few English CVs, or firms needing deep offer and joining workflows.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "human-resources-and-staffing"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Works worldwide; a 2026 reviewer notes that matching is best on English CVs."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 19,
+  "pricingNote": "Professional $19 a user a month billed monthly, or $15 on yearly billing, limited to 15 jobs. Enterprise $39 and Enterprise Plus $59 monthly. Free trial; AI interviews are an add-on. Checked 19 December 2026.",
+  "integrations": [
+    "LinkedIn",
+    "Indeed",
+    "Monster",
+    "ZipRecruiter",
+    "Zapier",
+    "Microsoft Teams"
+  ],
+  "alternatives": [
+    "Workable",
+    "Breezy HR",
+    "Recruit CRM"
+  ],
+  "useCases": [
+    {
+      "slug": "recruiting-automation",
+      "fitScore": 83,
+      "bestFor": "A low-cost system for agencies and small firms with a growing candidate pool.",
+      "limitations": "Weaker matching on CVs in other languages, and the entry plan stops at 15 jobs.",
+      "implementationNote": "Import last year's candidates first and test the ranking on a job you already filled."
+    },
+    {
+      "slug": "southeast-asia-business",
+      "fitScore": 72,
+      "bestFor": "Agencies in the region wanting a low-cost system with support for PDPA privacy rules.",
+      "limitations": "Covers hiring only, and few local-language features were found.",
+      "implementationNote": "Ask which local job boards connect in your country before paying yearly."
+    }
+  ],
+  "evidence": "SelectSoftware Reviews' January 2026 expert review praises its price and matching, names Unilever and Coca-Cola as customers and lists clear weaknesses with CVs not written in English.",
+  "sources": [
+    "https://www.manatal.com/pricing",
+    "https://www.manatal.com/",
+    "https://www.selectsoftwarereviews.com/reviews/manatal"
+  ],
+  "checkedAt": "2026-12-19"
+}

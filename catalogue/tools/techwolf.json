@@ -1,0 +1,60 @@
+{
+  "slug": "techwolf",
+  "name": "TechWolf",
+  "vendor": "SAP",
+  "websiteUrl": "https://www.techwolf.ai/",
+  "slice": "recruiting",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Works out what skills a large workforce has from everyday work data, so planners can see gaps and who could move.",
+  "longDescription": "TechWolf connects to the HR, learning and work systems a large employer already runs and infers which skills each person and job has, instead of asking staff to fill in forms. The result is one skills list for the whole organisation, kept up to date and passed back into Workday, SAP or Oracle. Planners can see shortages, which tasks AI may change and which staff are close to a needed role, and compare with the outside job market. The Belgian company was bought by SAP in November 2026 and still serves customers on other HR systems. Staff should be told what data is read and be able to correct their profile.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It runs its own skills models continuously over internal HR and work systems plus job market data, and writes results back to HR records. An assistant only sees the files you paste and forgets them afterwards.",
+    "assistantInstead": "For a one-off skills matrix for a team of 20, ask ChatGPT or Claude to draft it and check it with the team."
+  },
+  "bestFor": "Employers with thousands of staff and messy job titles that plan to retrain or move people between roles.",
+  "notFor": "Small firms, or companies wanting a tool that finds or interviews outside candidates.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; a quote is needed. Checked 19 December 2026.",
+  "integrations": [
+    "Workday",
+    "SAP SuccessFactors",
+    "Oracle HCM"
+  ],
+  "alternatives": [
+    "Eightfold AI",
+    "Beamery",
+    "Gloat"
+  ],
+  "useCases": [
+    {
+      "slug": "talent-intelligence",
+      "fitScore": 90,
+      "bestFor": "Building a live picture of staff skills without surveys.",
+      "limitations": "It supplies the data layer; people still use the HR system for jobs and moves, and plans under SAP are still settling.",
+      "implementationNote": "Pick one business question, such as a shortage in one department, before connecting every system."
+    }
+  ],
+  "evidence": "HSBC's workforce strategy head describes mapping over 250,000 staff to one skills list in five months, in a story on the vendor's site; SAP completed its purchase of the company in November 2026.",
+  "sources": [
+    "https://www.techwolf.ai/customer-stories/hsbc",
+    "https://news.sap.com/2026/11/sap-completes-acquisition-of-techwolf/"
+  ],
+  "checkedAt": "2026-12-19"
+}

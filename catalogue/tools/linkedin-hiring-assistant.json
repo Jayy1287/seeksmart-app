@@ -1,0 +1,59 @@
+{
+  "slug": "linkedin-hiring-assistant",
+  "name": "LinkedIn Hiring Assistant",
+  "vendor": "LinkedIn (Microsoft)",
+  "websiteUrl": "https://business.linkedin.com/hire/hiring-assistant",
+  "slice": "recruiting",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "An agent inside LinkedIn Recruiter that searches members, checks applicants, writes messages and books first calls.",
+  "longDescription": "Hiring Assistant is an add-on for companies and agencies that already use LinkedIn Recruiter. The recruiter describes the role, the agent asks questions back, then runs dozens of searches across LinkedIn and returns people worth contacting. It reviews applicants from LinkedIn and, with some connected systems, from the employer's own applicant records. It drafts messages, asks interested people first questions by voice or text, and arranges interviews. It remembers what the recruiter accepts and refuses, and works with Microsoft Teams so managers can comment. The recruiter chooses who to contact and should spot-check people it leaves out.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It works on live member data from LinkedIn, which has over 1.3 billion members, and can message them inside the network. Assistants cannot search that data in full or write to members.",
+    "assistantInstead": "To turn a job description into search terms or a first message, ChatGPT or Claude is enough, even alongside a basic LinkedIn account."
+  },
+  "bestFor": "In-house recruiters and agencies filling office, technical and professional roles every week.",
+  "notFor": "Hourly and trade jobs where few people keep a LinkedIn profile, or firms without a Recruiter contract.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Works in English, French, German, Dutch, Spanish, Portuguese and Italian."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price. It is sold as an add-on to a LinkedIn Recruiter contract, so ask for a quote. Checked 19 December 2026.",
+  "integrations": [
+    "Microsoft Teams"
+  ],
+  "alternatives": [
+    "Juicebox",
+    "Metaview",
+    "SeekOut"
+  ],
+  "useCases": [
+    {
+      "slug": "recruiting-automation",
+      "fitScore": 88,
+      "bestFor": "Finding and contacting professionals who are not applying for jobs.",
+      "limitations": "Tied to LinkedIn contracts and weaker for workers who do not use the network.",
+      "implementationNote": "Give it a role you filled recently and see whether it finds the people you actually interviewed."
+    }
+  ],
+  "evidence": "Vendor sources only: LinkedIn's July 2026 data says recruiters view 83% fewer profiles per match; one named agency founder credits it with 12 placements worth nearly $300,000.",
+  "sources": [
+    "https://business.linkedin.com/hire/hiring-assistant",
+    "https://news.linkedin.com/2025/hiring-assistant-globally-available"
+  ],
+  "checkedAt": "2026-12-19"
+}

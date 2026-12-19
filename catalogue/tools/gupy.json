@@ -1,0 +1,69 @@
+{
+  "slug": "gupy",
+  "name": "Gupy",
+  "vendor": "Gupy",
+  "websiteUrl": "https://www.gupy.io/",
+  "slice": "recruiting",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Brazilian hiring platform that ranks CVs, interviews applicants on WhatsApp and handles joining paperwork.",
+  "longDescription": "Gupy is a hiring system used by large employers in Brazil. Vacancies go to its own job portal, LinkedIn and other boards. Its agents sort CVs against criteria and weights the recruiter sets, explain the order and suggest people from past applications or Gupy's wider talent bank. For shop, factory and service jobs the whole process can run on WhatsApp: applying, first questions with a score, tests, booking and the offer letter. Other modules cover joining documents, training, staff surveys and reviews. Everything is in Portuguese. Recruiters make the final choice and should check low-ranked CVs so good applicants are not missed.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It combines a national talent bank and job portal with WhatsApp conversations and the employer's live vacancies. An assistant has no such applicants and cannot message or admit them.",
+    "assistantInstead": "To write a job advert or a short interview script in Portuguese, ChatGPT or Claude is enough."
+  },
+  "bestFor": "Brazilian companies that hire in volume and want one Portuguese system from advert to first day.",
+  "notFor": "Employers hiring mainly outside Brazil, or firms filling only a few posts a year.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america"
+    ],
+    "note": "Built for Brazil, in Portuguese."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; the site offers a demonstration and quote. Checked 19 December 2026.",
+  "integrations": [
+    "WhatsApp",
+    "LinkedIn"
+  ],
+  "alternatives": [
+    "Sólides",
+    "Workable"
+  ],
+  "useCases": [
+    {
+      "slug": "recruiting-automation",
+      "fitScore": 87,
+      "bestFor": "High-volume hiring in Brazil, including shop and factory jobs over WhatsApp.",
+      "limitations": "Portuguese and Brazil first, with no public price.",
+      "implementationNote": "Set the ranking criteria with the manager and read a sample of low-ranked CVs each week."
+    },
+    {
+      "slug": "latin-america-business",
+      "fitScore": 80,
+      "bestFor": "Hiring and joining paperwork for Brazilian staff.",
+      "limitations": "Covers people processes only, not wider business administration.",
+      "implementationNote": "Check that it connects to your payroll before moving joining documents across."
+    }
+  ],
+  "evidence": "InfoMoney covered its WhatsApp hiring agents and founder's account of human final decisions; Gupy itself reports over 2,500 customers and 5 million hires through the recruiting product.",
+  "sources": [
+    "https://www.gupy.io/software-de-recrutamento-e-selecao",
+    "https://www.infomoney.com.br/business/gupy-aposta-em-ferramentas-de-ia-para-automatizar-processo-seletivo-via-whatsapp/"
+  ],
+  "checkedAt": "2026-12-19"
+}

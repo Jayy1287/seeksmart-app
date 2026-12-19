@@ -1,0 +1,71 @@
+{
+  "slug": "ashby",
+  "name": "Ashby",
+  "vendor": "Ashby",
+  "websiteUrl": "https://www.ashbyhq.com/",
+  "slice": "recruiting",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "One hiring system for growing companies, covering applicants, sourcing, interview scheduling and detailed reports.",
+  "longDescription": "Ashby holds the whole hiring process for companies that take recruiting seriously: applicants, outreach, interview panels, offers and reporting. Its scheduling reads interviewers' calendars, shares the load, tracks who is trained and swaps someone in when an interviewer declines. Reports show where candidates drop out and how long each stage takes. AI features find past applicants for a new role, review applications, take interview notes and, as a paid extra, hold first interviews that the team then reviews. It also helps spot fake applicants. Someone needs time to set up reports and rules, and people should make the final call on rejections.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "Scheduling, stage changes and reports run on live calendars and the full record of every candidate. An assistant can suggest times or a chart from an export, but cannot run panels or keep the history.",
+    "assistantInstead": "For a handful of interviews, a shared calendar and an assistant writing the questions will do."
+  },
+  "bestFor": "Technology and other fast-growing companies with their own recruiters and regular panel interviews.",
+  "notFor": "Recruitment agencies, shift-based hiring, or owners who hire a few people a year.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Lower prices are offered for emerging markets on request."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 400,
+  "pricingNote": "Foundations plan from $400 a month for the smallest companies, up to 100 staff; larger plans by quote. Note-taking, AI interviews and advanced scheduling cost extra. Checked 19 December 2026.",
+  "integrations": [
+    "LinkedIn"
+  ],
+  "alternatives": [
+    "Greenhouse",
+    "Workable",
+    "Lever"
+  ],
+  "useCases": [
+    {
+      "slug": "recruiting-automation",
+      "fitScore": 86,
+      "bestFor": "Complex interview scheduling and outreach in one place for in-house teams.",
+      "limitations": "Useful AI and scheduling features are paid extras, and setup rewards someone with recruiting operations skills.",
+      "implementationNote": "Move one department first and rebuild only the reports people already use."
+    },
+    {
+      "slug": "recruiting-support",
+      "fitScore": 80,
+      "bestFor": "Scorecards, interview notes and hiring reports tied to the same candidate record.",
+      "limitations": "The notetaker is an add-on and matters most if you already use Ashby.",
+      "implementationNote": "Agree one scorecard per job family before switching on AI summaries."
+    }
+  ],
+  "evidence": "SelectSoftware Reviews' December 2026 buyer guide, which earns referral fees, picks it for fast-growing teams that want deep hiring analytics; Harvey, Confluent and Kong are named customers.",
+  "sources": [
+    "https://www.ashbyhq.com/pricing",
+    "https://www.ashbyhq.com/customers",
+    "https://www.selectsoftwarereviews.com/buyer-guide/applicant-tracking-systems"
+  ],
+  "checkedAt": "2026-12-19"
+}

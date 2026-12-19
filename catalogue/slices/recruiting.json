@@ -1,0 +1,198 @@
+{
+  "slice": "recruiting",
+  "checkedAt": "2026-12-19",
+  "summary": "AI clearly helps with the slow middle of hiring: replying at once, booking interviews, holding first conversations, taking notes and searching for people who have not applied. A trial with 70,000 applicants found AI-led first interviews led to more offers and better 30-day retention when humans still decided. It is weaker at judging unusual careers, and automated scores carry legal and fairness risk, so a person should own every rejection.",
+  "useCases": [
+    {
+      "slug": "recruiting-automation",
+      "outcome": "Every applicant gets a quick reply and suitable people reach an interview without days of phone calls and diary juggling.",
+      "painPoints": [
+        "Good applicants take another job before anyone rings them back",
+        "Hundreds of applications arrive and most are never properly read",
+        "Booking one interview takes a string of messages"
+      ],
+      "requiredInputs": [
+        "A clear job description with must-have points",
+        "Access to calendars, the careers page and the applicant list",
+        "Agreed wording telling applicants when AI is used"
+      ],
+      "successMetrics": [
+        "Days from application to interview",
+        "Share of booked interviews attended",
+        "Share of new starters still working after 30 or 90 days"
+      ],
+      "implementationSteps": [
+        "Pick one job you hire for often and write down its true must-haves",
+        "Automate replies and booking first, leaving decisions with people",
+        "Read a sample of rejected applicants every week for unfair patterns",
+        "Compare speed and retention with the previous three months before widening"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "I put an advert up and got 300 replies, I can't ring them all",
+        "People apply for the kitchen job and by the time I call they've found something else",
+        "Half the people I invite to interview never turn up",
+        "I spend my whole week trying to find a time that suits everyone",
+        "Nobody good is applying, how do I find people who aren't looking?",
+        "We need forty warehouse staff before Christmas",
+        "Can something ask applicants the basic questions before I talk to them?",
+        "I run a small recruitment agency and lose track of who I've spoken to"
+      ]
+    },
+    {
+      "slug": "recruiting-support",
+      "outcome": "Interviewers listen properly and every candidate is judged on the same written evidence.",
+      "painPoints": [
+        "Interviewers type instead of listening and forget details by the evening",
+        "Managers give a gut feeling with nothing written down",
+        "Feedback arrives days late and the decision stalls"
+      ],
+      "requiredInputs": [
+        "A scorecard with the points that matter for the job",
+        "Consent from candidates to record or transcribe",
+        "Interviews held by video or phone, or a way to record them"
+      ],
+      "successMetrics": [
+        "Hours from interview to finished feedback",
+        "Share of interviews with a complete scorecard",
+        "Corrections interviewers make to the notes"
+      ],
+      "implementationSteps": [
+        "Write one short scorecard with the hiring manager",
+        "Tell candidates about the recording and offer to switch it off",
+        "Have interviewers check and correct the notes the same day",
+        "Hold the decision meeting using the scorecards, not memory"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I can't write notes and listen to the person at the same time",
+        "After six interviews they all blur into one",
+        "My managers just say they liked someone and can't tell me why",
+        "I'm still waiting for feedback from last week's interviews",
+        "How do I make sure we ask everyone the same questions?",
+        "Someone complained we were unfair and I've got nothing written down",
+        "Is there something that writes up the interview for me?"
+      ]
+    },
+    {
+      "slug": "talent-intelligence",
+      "outcome": "Leaders can see which skills they have, which are short and whether to train, move or hire.",
+      "painPoints": [
+        "Nobody knows what skills staff have beyond their job title",
+        "Jobs are advertised outside while suitable staff go unnoticed",
+        "Pay and location decisions rest on guesswork"
+      ],
+      "requiredInputs": [
+        "Staff records and job descriptions in usable form",
+        "A specific business question, such as a shortage in one team",
+        "Agreement with staff or their representatives on what data is used"
+      ],
+      "successMetrics": [
+        "Share of vacancies filled from inside",
+        "Time taken to answer a skills or location question",
+        "Share of staff who confirm or correct their skills profile"
+      ],
+      "implementationSteps": [
+        "Start from one shortage that costs money, not from a full skills project",
+        "Clean the job titles and records for that group",
+        "Let staff see and correct what the system says about them",
+        "Use the findings for one move, training or location decision and review it"
+      ],
+      "effortLevel": "HIGH",
+      "riskLevel": "HIGH",
+      "timeToValue": "3-6 months",
+      "asks": [
+        "We keep hiring from outside when someone here could probably do it",
+        "I've no idea what my people can actually do",
+        "Half our engineers retire in five years, who replaces them?",
+        "Are we paying enough to get nurses in this town?",
+        "Where should we open the new office so we can find staff?",
+        "Which of our staff could be retrained instead of let go?",
+        "The boss wants a list of everyone's skills and I don't know where to begin",
+        "Good people leave because they can't see what job comes next"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "answer-job-applicants-in-minutes",
+      "name": "Answer every job applicant within minutes",
+      "description": "Let an assistant reply by text or phone, ask the agreed first questions and book an interview while the applicant is still interested.",
+      "painPoint": "Hourly workers apply to several places at once and take the first job that answers.",
+      "expectedBenefit": "Shorter time to interview and fewer lost applicants, with recruiters freed for conversations that need them.",
+      "startingPoint": "Choose one job you fill every month and automate only the reply and the booking.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "3-6 weeks",
+      "successMetrics": [
+        "Minutes from application to first reply",
+        "Share of applicants who reach an interview",
+        "Share of starters still there after 30 days"
+      ],
+      "businessFunction": "human-resources",
+      "industries": [
+        "retail-and-hospitality",
+        "manufacturing-and-logistics",
+        "healthcare-operations",
+        "human-resources-and-staffing"
+      ],
+      "useCases": [
+        "recruiting-automation"
+      ]
+    },
+    {
+      "slug": "finish-interview-feedback-same-day",
+      "name": "Finish interview feedback the same day",
+      "description": "Record interviews with consent, turn them into a completed scorecard and have the interviewer check it before going home.",
+      "painPoint": "Feedback comes late or never, so decisions drift and good candidates accept other offers.",
+      "expectedBenefit": "Faster decisions and a fair written record if anyone questions them.",
+      "startingPoint": "Try a free notetaking plan with two interviewers and one shared scorecard.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Hours from interview to finished scorecard",
+        "Share of interviews with complete notes"
+      ],
+      "businessFunction": "human-resources",
+      "industries": [
+        "technology-and-cybersecurity",
+        "professional-services",
+        "human-resources-and-staffing"
+      ],
+      "useCases": [
+        "recruiting-support"
+      ]
+    },
+    {
+      "slug": "fill-jobs-from-your-own-staff",
+      "name": "Fill more jobs from your own staff",
+      "description": "Build a picture of staff skills from existing records and show internal matches before a vacancy goes outside.",
+      "painPoint": "Large employers pay to hire skills they already have because nobody can see them.",
+      "expectedBenefit": "Lower hiring costs and more staff who stay because they can see a next step.",
+      "startingPoint": "Take one shortage department and look for near matches elsewhere in the organisation.",
+      "effortLevel": "HIGH",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "3-6 months",
+      "successMetrics": [
+        "Share of vacancies filled internally",
+        "Staff leaving within a year of being passed over"
+      ],
+      "businessFunction": "human-resources",
+      "industries": [
+        "banking-and-payments",
+        "healthcare-operations",
+        "pharmaceutical-and-life-sciences",
+        "public-sector"
+      ],
+      "useCases": [
+        "talent-intelligence"
+      ]
+    }
+  ],
+  "gaps": "Nothing Africa-based or Arabic-first had checkable 2026 customers. Moka AI (China and Southeast Asia) looks strong and is left for the East Asia or Southeast Asia slice; TestGorilla is the best skills-testing candidate if a place opens. No affordable skills-planning tool for firms under 1,000 staff was found, and almost no vendor has independent proof of hiring quality."
+}

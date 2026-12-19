@@ -1,0 +1,69 @@
+{
+  "slug": "workable",
+  "name": "Workable",
+  "vendor": "Workable Technology",
+  "websiteUrl": "https://www.workable.com/",
+  "slice": "recruiting",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Hiring software for small firms that posts jobs, finds and screens candidates, and messages them for you.",
+  "longDescription": "Workable keeps every vacancy and applicant in one place, from the job advert to the signed offer. You write or approve a job brief, it posts to more than 200 job boards, and its agent can search a database of over 400 million profiles, write to people who fit and check each applicant against up to 14 criteria. It shows the reasons for each score and can message applicants to fill in missing facts. Managers see a shortlist, notes and interview times, and can overrule any decision. Staff records, time off and onboarding can be added. A person should review anyone it rules out, as rejecting applicants automatically may carry legal duties.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It searches its own pool of 400 million profiles, posts to live job boards and keeps replies, scores and stages for every applicant in one record. An assistant cannot receive applications or contact candidates for you.",
+    "assistantInstead": "If you hire once or twice a year, use ChatGPT or Claude to write the advert and interview questions, and track people in a spreadsheet."
+  },
+  "bestFor": "Companies of about 10 to 500 people that hire most months and have one or two people looking after it.",
+  "notFor": "One-off hires, very small budgets, or large groups with complex approval rules across countries.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 299,
+  "pricingNote": "Standard plan $299 a month for 1 to 20 employees, rising with headcount; Premier $599 a month paid yearly. Texting, video interviews and tests cost extra, and agents use credits. Free trial. Checked 19 December 2026.",
+  "integrations": [
+    "LinkedIn",
+    "Indeed"
+  ],
+  "alternatives": [
+    "Breezy HR",
+    "JazzHR",
+    "Ashby",
+    "Manatal"
+  ],
+  "useCases": [
+    {
+      "slug": "recruiting-automation",
+      "fitScore": 84,
+      "bestFor": "Posting, sourcing, screening and follow-up in one place for a small hiring team.",
+      "limitations": "Price steps up with headcount, and agent work draws on credits that can run out.",
+      "implementationNote": "Run one vacancy with automatic rejection switched off and compare its shortlist with your own."
+    },
+    {
+      "slug": "recruiting-support",
+      "fitScore": 72,
+      "bestFor": "Shared scorecards and notes so managers judge applicants on the same points.",
+      "limitations": "Video interviews and tests are paid extras.",
+      "implementationNote": "Agree the criteria with the manager before the advert goes live."
+    }
+  ],
+  "evidence": "SelectSoftware Reviews' December 2026 buyer guide, which earns referral fees, names it the best all-rounder for small and mid-size teams that need fast setup.",
+  "sources": [
+    "https://www.workable.com/",
+    "https://www.workable.com/pricing",
+    "https://www.selectsoftwarereviews.com/buyer-guide/applicant-tracking-systems"
+  ],
+  "checkedAt": "2026-12-19"
+}

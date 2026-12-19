@@ -1,0 +1,65 @@
+{
+  "slug": "eightfold-ai",
+  "name": "Eightfold AI",
+  "vendor": "Eightfold AI",
+  "websiteUrl": "https://eightfold.ai/",
+  "slice": "recruiting",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Matches people to jobs, projects and training across a large company, and compares applicants by skills.",
+  "longDescription": "Eightfold reads the records a large employer already holds on staff and applicants and works out what each person can probably do, including skills they have not listed. Recruiters get ranked applicants and past candidates worth contacting again. Employees see internal jobs, projects, mentors and courses that fit. Planners see which skills are missing or ageing. Agents can also interview applicants and summarise the answers. It sits on top of existing HR and applicant systems. A US class action filed in January 2026 argues that its match scores are undisclosed consumer reports, which it disputes, so take legal advice on notices and human review before using scores.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "Its matching draws on about a billion career profiles and 1.6 million skills, joined to the employer's own live staff and applicant records. An assistant can read a few CVs but cannot rank a workforce of 50,000.",
+    "assistantInstead": "For comparing a small pile of CVs or sketching a skills list for one team, ChatGPT or Claude will do."
+  },
+  "bestFor": "Employers with several thousand staff that want hiring, internal moves and skills planning to share one picture.",
+  "notFor": "Companies under about 1,000 people, or any employer not ready to explain and audit automated scoring.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Available in 155 countries and 24 languages according to TechTarget; laws on automated hiring decisions differ by place."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; a quote is needed. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "TechWolf",
+    "Beamery",
+    "Gloat"
+  ],
+  "useCases": [
+    {
+      "slug": "talent-intelligence",
+      "fitScore": 89,
+      "bestFor": "Seeing skills across a large workforce and filling jobs from inside.",
+      "limitations": "Needs clean HR data and months of setup, and the open US lawsuit adds legal work.",
+      "implementationNote": "Begin with internal moves in one division before letting scores influence outside hiring."
+    },
+    {
+      "slug": "recruiting-automation",
+      "fitScore": 77,
+      "bestFor": "Ranking large applicant pools and finding past applicants again.",
+      "limitations": "Heavy for companies that only want a tidier applicant list.",
+      "implementationNote": "Keep a person deciding on every rejection and tell applicants how scores are used."
+    }
+  ],
+  "evidence": "TechTarget's April 2026 expert review lists it among nine leading products; it also publishes bias audit results, while law firm Epstein Becker Green describes the open class action over its scores.",
+  "sources": [
+    "https://eightfold.ai/",
+    "https://eightfold.ai/products/",
+    "https://www.techtarget.com/news/Top-AI-recruiting-tools-and-software-of-2026/848419/",
+    "https://www.ebglaw.com/workforce-bulletin/ai-hiring-tools-and-consumer-reports-understanding-the-eightfold-litigation"
+  ],
+  "checkedAt": "2026-12-19"
+}

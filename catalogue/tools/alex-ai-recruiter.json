@@ -1,0 +1,69 @@
+{
+  "slug": "alex-ai-recruiter",
+  "name": "Alex",
+  "vendor": "Alex AI",
+  "websiteUrl": "https://www.alex.com/",
+  "slice": "recruiting",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "An AI recruiter that phones or video-calls applicants straight away, asks first-round questions and scores them.",
+  "longDescription": "Alex holds the first conversation with each applicant by phone, video, text or WhatsApp, at whatever hour suits them. It asks set questions, follows up on answers, scores against the job criteria and passes a recording and summary to the recruiter. Good candidates can be booked straight into a calendar. It can also check a government ID against a live selfie, flag signs of coaching or fraud, and ring past applicants about new jobs. It works through the employer's existing applicant system. Candidates should be told they are speaking to AI and offered a person, and recruiters should review the scores before rejecting anyone.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It makes the calls, runs thousands of live interviews in parallel, checks identity and files the results in the applicant system. An assistant can only help you write the questions.",
+    "assistantInstead": "To prepare questions for calls you will make yourself, ChatGPT or Claude is enough."
+  },
+  "bestFor": "Staffing agencies and large employers with far more applicants than recruiters can phone.",
+  "notFor": "Employers with a few applicants per job, or senior roles where the first call is a sales conversation.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "human-resources-and-staffing",
+    "retail-and-hospitality",
+    "healthcare-operations",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Supports 30 languages; consent, recording and automated decision rules vary by place."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; access starts with a demonstration and quote. Checked 19 December 2026.",
+  "integrations": [
+    "Ashby",
+    "ADP Workforce Now",
+    "Avature"
+  ],
+  "alternatives": [
+    "HeyMilo",
+    "Sapia.ai",
+    "HireVue",
+    "ConverzAI"
+  ],
+  "useCases": [
+    {
+      "slug": "recruiting-automation",
+      "fitScore": 85,
+      "bestFor": "Phoning every applicant within minutes in high-volume hiring.",
+      "limitations": "No public price, few named customers, and some applicants will not want to speak to a machine.",
+      "implementationNote": "Trial it on one repeat role and let applicants choose a human, then compare who stays after 30 days."
+    }
+  ],
+  "evidence": "TechCrunch reported thousands of interviews a day in September 2025. Separately, a University of Chicago trial with 70,000 applicants found AI-led voice interviews, not tied to this brand, raised offers by 12%.",
+  "sources": [
+    "https://www.alex.com/",
+    "https://www.alex.com/integrations",
+    "https://techcrunch.com/2025/09/29/ai-recruiter-alex-raises-17m-to-automate-initial-job-interviews/",
+    "https://www.chicagobooth.edu/review/does-ai-beat-humans-recruiting"
+  ],
+  "checkedAt": "2026-12-19"
+}
