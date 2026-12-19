@@ -1,0 +1,77 @@
+{
+  "slug": "gptzero",
+  "name": "GPTZero",
+  "vendor": "Superhuman",
+  "websiteUrl": "https://gptzero.me/",
+  "slice": "writing-and-publishing",
+  "categorySlug": "writing",
+  "shortDescription": "AI text detector with a writing replay, plagiarism check and a check for invented citations, used in schools and newsrooms.",
+  "longDescription": "GPTZero estimates how likely it is that a text came from an AI model, marks the sentences behind the score and labels mixed or paraphrased writing. Around that sit a plagiarism check, a check for invented citations and a replay showing how a Google Doc was typed, which is often fairer evidence than a score. Teachers, students, recruiters and editors use it in the browser, through Google Docs and Word add-ins, or by API. Superhuman, the company behind Grammarly, agreed to buy it in June 2026 and it still runs under its own name. In an independent test it flagged no human passages but missed about 11% of AI text imitating an author. Scores need a human conversation before any decision about a person.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It combines a trained detector with a replay of how a document was typed, so a writer can show their own working. An assistant cannot see the writing history and only guesses at who wrote a text.",
+    "assistantInstead": "To check whether a few references exist, an assistant with web search can look each one up for you."
+  },
+  "bestFor": "Teachers, editors and writers who want evidence of how a document was written as well as an AI score.",
+  "notFor": "High-stakes decisions based on a score alone, or print-only work that has no typing history to replay.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training",
+    "media-and-creators",
+    "human-resources-and-staffing"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free scans of up to 10,000 characters and paid individual and team plans. The plan amounts did not load on the pricing page on 2026-12-20, so check them there.",
+  "integrations": [
+    "Google Docs",
+    "Google Classroom",
+    "Gmail",
+    "Microsoft Word",
+    "API"
+  ],
+  "alternatives": [
+    "Pangram",
+    "Originality.ai",
+    "Turnitin iThenticate"
+  ],
+  "useCases": [
+    {
+      "slug": "originality-checking",
+      "fitScore": 86,
+      "bestFor": "Classrooms and editorial teams that want a score, a citation check and a replay of the typing in one place.",
+      "limitations": "Scores can be wrong and the replay depends on work being written in a supported editor.",
+      "implementationNote": "Ask writers to draft in Google Docs with replay agreed in advance, so evidence exists before any dispute."
+    },
+    {
+      "slug": "marking-and-feedback",
+      "fitScore": 62,
+      "bestFor": "Spotting work to discuss with a student before marking it.",
+      "limitations": "It does not mark against your criteria, and a flag must not be treated as proof.",
+      "implementationNote": "Agree a school policy on flags first, including how a student can show drafts."
+    }
+  ],
+  "evidence": "Epoch AI (July 2026) recorded 0 false alarms in 495 human passages, 2 misses in 297 plain AI passages and 32 misses in 297 that imitated an author.",
+  "sources": [
+    "https://gptzero.me/",
+    "https://gptzero.me/pricing",
+    "https://epoch.ai/data-insights/ai-detectors-false-negatives",
+    "https://blog.superhuman.com/superhuman-to-acquire-gptzero/"
+  ],
+  "checkedAt": "2026-12-20"
+}

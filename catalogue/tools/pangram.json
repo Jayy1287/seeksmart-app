@@ -1,0 +1,69 @@
+{
+  "slug": "pangram",
+  "name": "Pangram",
+  "vendor": "Pangram Labs",
+  "websiteUrl": "https://www.pangram.com/",
+  "slice": "writing-and-publishing",
+  "categorySlug": "writing",
+  "shortDescription": "Estimates whether text, images or video were made by AI, with passage-level results and a similarity check on each scan.",
+  "longDescription": "Pangram gives a verdict on whether a document was written by a person, by AI or by a mix of both, and marks the passages behind it. You paste text, upload files or scans, or check from Gmail, Google Docs and the browser; publishers and platforms can send work in bulk through an API. A similarity check can be added to a scan, and images and video can be tested too. It covers 24 languages. Editors, agents, teachers and moderators use it to decide which submissions need a closer look. In an independent July 2026 test it flagged none of 495 human passages, but missed about one in ten AI passages that copied a real author. A result is a reason to talk to the writer, never proof, and a person must make the decision.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "Its detector is trained only to separate human from AI writing and can screen thousands of submissions by API. General assistants guess when asked whether a text is AI-made, and give no measured error rate.",
+    "assistantInstead": "If you simply want to know whether a piece is well written or accurate, an assistant or a good editor tells you more than a detector."
+  },
+  "bestFor": "Publishers, editors and competition organisers who need a first screen for undisclosed AI writing with few false alarms.",
+  "notFor": "Anyone who wants automatic punishment or proof; it can miss AI text that imitates an author, and it cannot show intent.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "education-and-training",
+    "science-and-academia"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 20,
+  "pricingNote": "20 free credits a day. Individual $20 a month (up to 300,000 words a month, 7-day trial), Professional $65. API text $0.05 per 100 words. Plus tax. Checked 2026-12-20.",
+  "integrations": [
+    "Google Docs",
+    "Gmail",
+    "MCP",
+    "API"
+  ],
+  "alternatives": [
+    "GPTZero",
+    "Originality.ai",
+    "Turnitin iThenticate"
+  ],
+  "useCases": [
+    {
+      "slug": "originality-checking",
+      "fitScore": 91,
+      "bestFor": "Screening manuscripts, articles or entries for AI writing before an editor spends time on them.",
+      "limitations": "Missed 10% of passages written to imitate a specific author in an independent test; short or edited text is harder.",
+      "implementationNote": "Test it on 50 pieces whose origin you know, then write down what happens after a flag before you use it on anyone."
+    }
+  ],
+  "evidence": "Epoch AI (July 2026) recorded 0 false alarms in 495 human passages and 0 misses in 297 plainly prompted AI passages, but 30 misses in 297 that imitated an author.",
+  "sources": [
+    "https://www.pangram.com/",
+    "https://www.pangram.com/pricing",
+    "https://epoch.ai/data-insights/ai-detectors-false-negatives",
+    "https://news.ufl.edu/2026/05/traynor-ai-detector-study/"
+  ],
+  "checkedAt": "2026-12-20"
+}

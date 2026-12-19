@@ -1,0 +1,68 @@
+{
+  "slug": "copykiller",
+  "name": "CopyKiller",
+  "vendor": "Muhayu",
+  "websiteUrl": "https://www.copykiller.com/",
+  "slice": "writing-and-publishing",
+  "categorySlug": "education",
+  "shortDescription": "Korean plagiarism and AI-writing checker used by universities, schools, public bodies and job applicants.",
+  "longDescription": "CopyKiller compares a Korean document with a store of ten billion items and returns copied passages, missing credits and reuse of the same work within about a minute. A built-in check called GPT Killer estimates, paragraph by paragraph, how likely it is that AI wrote the text. It reads Hangul word processor files, which many foreign tools handle poorly. Students check work before handing it in, lecturers run whole classes through their learning system, and employers check application essays. Korea's 2026 university guidance says an AI detector may only support a decision and must not settle a case by itself, so staff should talk to the student and look at drafts first.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It holds a very large Korean collection of papers, coursework and web text built over more than a decade, and reads Hangul files. An assistant cannot search that collection or compare one student's work with another's.",
+    "assistantInstead": "To learn how to cite a source properly in Korean, an assistant explains it well."
+  },
+  "bestFor": "Korean universities, schools, public bodies and employers that check Korean documents.",
+  "notFor": "Work in other languages, or anyone who wants a detector score to count as proof.",
+  "audience": [
+    "individual",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training",
+    "science-and-academia",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Built for Korean text; the maker also sells versions for Japan and China."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price was found; the product site did not respond on 2026-12-20. Institutions need a quote, and many Korean students have access through their university.",
+  "integrations": [],
+  "alternatives": [
+    "Turnitin iThenticate",
+    "GPTZero"
+  ],
+  "useCases": [
+    {
+      "slug": "originality-checking",
+      "fitScore": 87,
+      "bestFor": "Checking Korean coursework, theses and applications for copied text.",
+      "limitations": "No accuracy figure is published for its AI check, and false alarms happen.",
+      "implementationNote": "Agree with staff that a high AI score starts a conversation and never ends one."
+    },
+    {
+      "slug": "east-asian-language-ai",
+      "fitScore": 66,
+      "bestFor": "Comparing Korean documents, including Hangul files, with Korean sources.",
+      "limitations": "It judges originality only and does not improve the writing.",
+      "implementationNote": "Try it on a set of older theses to learn what a normal score looks like in your subject."
+    }
+  ],
+  "evidence": "Korean trade press reported in January 2026 that 3,485 institutions and 10 million people use it, figures that come from the company.",
+  "sources": [
+    "https://www.muhayu.com/",
+    "https://wowtale.net/2026/01/22/253647/",
+    "https://www.ddaily.co.kr/page/view/2025011510132426884"
+  ],
+  "checkedAt": "2026-12-20"
+}

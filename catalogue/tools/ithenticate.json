@@ -1,0 +1,66 @@
+{
+  "slug": "ithenticate",
+  "name": "Turnitin iThenticate",
+  "vendor": "Turnitin",
+  "websiteUrl": "https://www.turnitin.com/products/ithenticate/",
+  "slice": "writing-and-publishing",
+  "categorySlug": "research",
+  "shortDescription": "Compares manuscripts, theses and grant bids with published research, including paywalled papers, to find copied text.",
+  "longDescription": "iThenticate compares a document with web pages, theses, student papers and subscription articles from publishers, then shows each matching passage beside its source with a similarity percentage. Publishers run it inside manuscript systems such as ScholarOne and Editorial Manager; universities and grant makers use it on theses and bids; a single author can buy one check before submitting. Members of Crossref, the publishers' association, get reduced rates and read access to the matched articles through its Similarity Check service. An AI writing indicator is a paid extra for organisations and is not sold with single credits. The percentage is not a verdict: an editor must read the matches, because quotations, methods and reference lists also count.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "Publishers give it access to the full text of subscription articles, over 200 million items through Crossref, which are closed to search engines and assistants. It also runs inside the systems journals use for submissions.",
+    "assistantInstead": "To rephrase a clumsy paragraph or format your references, an assistant is cheaper and quicker."
+  },
+  "bestFor": "Journals, universities, funders and researchers who need to compare a manuscript with paywalled literature.",
+  "notFor": "Bloggers and web editors, for whom a cheaper web-only check is enough, or anyone seeking a verdict on AI use.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "science-and-academia",
+    "media-and-creators",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Single check $125 (up to 25,000 words), three manuscripts $300, before tax, with five resubmissions and no AI detection. Organisations by quote; Crossref members get reduced rates. Checked 2026-12-20.",
+  "integrations": [
+    "ScholarOne",
+    "Editorial Manager"
+  ],
+  "alternatives": [
+    "Copyleaks",
+    "Compilatio",
+    "StrikePlagiarism"
+  ],
+  "useCases": [
+    {
+      "slug": "originality-checking",
+      "fitScore": 92,
+      "bestFor": "Screening journal submissions, theses and grant bids against paywalled research.",
+      "limitations": "Expensive for one document, and a high score can come from methods text or references.",
+      "implementationNote": "Set exclusions for quotations and references first, and agree who reads the matches above your threshold."
+    }
+  ],
+  "evidence": "Crossref, the non-profit that runs DOI registration, bases its Similarity Check service for member publishers on iThenticate, with more than 200 million full-text scholarly items to compare.",
+  "sources": [
+    "https://www.turnitin.com/products/ithenticate/",
+    "https://www.ithenticate.com/",
+    "https://www.crossref.org/documentation/similarity-check/"
+  ],
+  "checkedAt": "2026-12-20"
+}

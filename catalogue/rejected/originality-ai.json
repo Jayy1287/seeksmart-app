@@ -1,0 +1,8 @@
+{
+  "slug": "originality-ai",
+  "name": "Originality.ai",
+  "websiteUrl": "https://originality.ai/",
+  "slice": "writing-and-publishing",
+  "reason": "Detects AI text and copied passages for web publishers, but in Epoch's test it wrongly flagged 3.8% of human writing, which is too many when a writer's pay is at stake. Pangram and GPTZero are listed for this job.",
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "superhuman-mail",
+  "name": "Superhuman Mail",
+  "vendor": "Superhuman",
+  "websiteUrl": "https://superhuman.com/products/mail",
+  "slice": "personal-productivity",
+  "categorySlug": "productivity",
+  "shortDescription": "Fast email app for Gmail and Outlook that sorts messages, drafts replies and reminds you to follow up.",
+  "longDescription": "Superhuman Mail replaces the Gmail or Outlook screen with one built for speed. It splits important people and tools into separate lists, archives noise, drafts replies in your tone, summarises threads and tells you when someone has not answered. Nearly every action has a keyboard shortcut, and teams can comment on a message together or see who is already replying. A separate assistant offers some of the sorting and drafting inside ordinary Gmail and Outlook. Salespeople, founders and recruiters with heavy inboxes are the main users. Zapier's tester found that its automatic filter sometimes hid messages that mattered, so check the archived items for the first weeks and read drafts before sending.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It works on the live inbox all day, sorting, drafting and chasing unanswered mail without being asked. An assistant connected to your mailbox mostly waits for you to ask.",
+    "assistantInstead": "If you get fewer than about 40 emails a day, your normal mail app plus an assistant is plenty."
+  },
+  "bestFor": "People who spend hours a day in Gmail or Outlook and are willing to learn shortcuts to go faster.",
+  "notFor": "Light email users, anyone on another mail provider, or those unwilling to let a third party read their mail.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "professional-services",
+    "human-resources-and-staffing"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 30,
+  "pricingNote": "Mail alone was $30 a month (Starter) or $40 (Business), or $25 and $33 if paid yearly, in an April 2026 comparison; the vendor page showed only rupee prices on 2026-12-20.",
+  "integrations": [
+    "Gmail",
+    "Microsoft Outlook",
+    "HubSpot",
+    "Salesforce",
+    "Pipedrive"
+  ],
+  "alternatives": [
+    "Shortwave",
+    "Spark",
+    "Fyxer"
+  ],
+  "useCases": [
+    {
+      "slug": "email-management",
+      "fitScore": 84,
+      "bestFor": "Clearing a very busy Gmail or Outlook inbox quickly and never missing a follow-up.",
+      "limitations": "Expensive, with a learning curve, and automatic archiving can hide a message you needed.",
+      "implementationNote": "Take the guided setup, then review auto-archived mail every day for two weeks."
+    }
+  ],
+  "evidence": "Zapier tested it against Shortwave in January 2026, praising speed and support for Gmail and Outlook but noting dense settings and missed messages.",
+  "sources": [
+    "https://superhuman.com/products/mail",
+    "https://zapier.com/blog/shortwave-vs-superhuman/",
+    "https://www.morgen.so/blog-posts/superhuman-pricing"
+  ],
+  "checkedAt": "2026-12-20"
+}

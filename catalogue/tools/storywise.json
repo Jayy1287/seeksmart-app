@@ -1,0 +1,56 @@
+{
+  "slug": "storywise",
+  "name": "Storywise",
+  "vendor": "Storywise",
+  "websiteUrl": "https://www.storywisepublishers.com/",
+  "slice": "writing-and-publishing",
+  "categorySlug": "media-and-journalism",
+  "shortDescription": "Sorts and assesses book submissions for publishers and literary agents, then tracks each one to a decision.",
+  "longDescription": "Storywise helps publishers and literary agents cope with the pile of manuscripts sent to them. It connects to the submissions inbox, gathers each manuscript into one list and writes a report card covering the story, comparable titles and how well the book fits what the house likes to publish. It also shows how likely it is that the text was written by AI, and moves each submission through stages so that authors get an answer. The company says it has processed more than 20,000 manuscripts and does not train models on them. The reports help an editor decide what to read first. They should not reject a book alone, because unusual work is the kind that scoring handles worst and AI-writing estimates can be wrong.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It pulls every submission from the inbox, reads whole manuscripts against the house's own taste and records each decision. With an assistant you would upload books one at a time and track replies in a spreadsheet.",
+    "assistantInstead": "If you receive a handful of submissions a month, ask Claude or ChatGPT for a synopsis, with the author's permission."
+  },
+  "bestFor": "Small and mid-sized publishers and literary agencies with a backlog of unread submissions.",
+  "notFor": "Authors seeking feedback on their own book, or presses that promise authors no AI will read their work.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are published; the site offers a demo. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Trilogy Manuscript AI"
+  ],
+  "useCases": [
+    {
+      "slug": "book-and-script-writing",
+      "fitScore": 76,
+      "bestFor": "Deciding which submitted manuscripts an editor should read first.",
+      "limitations": "Serves publishers and agents only, and no independent test of its judgements was found.",
+      "implementationNote": "Run it on 50 past submissions with known outcomes and see which good books it would have ranked low."
+    }
+  ],
+  "evidence": "Publishers Weekly named it in January 2026 among the rivals to a new manuscript assessment tool; the vendor publishes case studies with Bloodhound Books and Collective Ink.",
+  "sources": [
+    "https://www.storywisepublishers.com/",
+    "https://www.publishersweekly.com/pw/by-topic/industrynews/publisher-news/article/99343-trilogy-launches-ai-powered-manuscript-assessment-tool-for-publishers.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

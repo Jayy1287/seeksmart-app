@@ -1,0 +1,68 @@
+{
+  "slug": "prowritingaid",
+  "name": "ProWritingAid",
+  "vendor": "ProWritingAid",
+  "websiteUrl": "https://prowritingaid.com/",
+  "slice": "writing-and-publishing",
+  "categorySlug": "writing",
+  "shortDescription": "Editing tool for novelists that measures repetition, pacing and style, and critiques chapters or whole books.",
+  "longDescription": "ProWritingAid is an editor built around long writing, above all fiction. More than 25 reports count and mark things a tired eye misses: repeated words, sentences of the same length, slow passages, clichés, and too much or too little sensory detail. You can compare your style with known authors, keep your own rules and ignore errors in dialogue. Newer tools critique single chapters, and paid credits buy an analysis of plot, characters or the whole manuscript. A lifetime licence is offered beside monthly and yearly plans. Authors use it before paying a human editor. One long-time user warns that accepting every suggestion makes writing worse, so treat the reports as questions and keep your own voice.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It counts and marks every repetition, pace and readability problem across a book the same way each time. An assistant samples a long text, miscounts and tends to rewrite where it should point.",
+    "assistantInstead": "For an opinion on one chapter or help with a plot problem, an assistant does as well for nothing extra."
+  },
+  "bestFor": "Novelists and memoir writers revising a full draft before sending it to an editor, agent or printer.",
+  "notFor": "Quick business emails, or writers who find long lists of suggestions discouraging.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "media-and-creators",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 18,
+  "pricingNote": "Free for 500 words at a time. Premium showed as ₹1,650 a month in India, roughly $18; prices vary by country. Yearly and lifetime plans cost less over time. Manuscript analysis uses paid credits. Checked 2026-12-20.",
+  "integrations": [
+    "Google Docs"
+  ],
+  "alternatives": [
+    "Grammarly",
+    "Sudowrite",
+    "AutoCrit"
+  ],
+  "useCases": [
+    {
+      "slug": "book-and-script-writing",
+      "fitScore": 83,
+      "bestFor": "Line editing a finished draft for repetition, pace and overused words.",
+      "limitations": "Too many suggestions at once, and whole-book analysis costs extra.",
+      "implementationNote": "Run two reports per chapter, such as repeats and sentence length, and ignore the rest at first."
+    },
+    {
+      "slug": "writing-assistant",
+      "fitScore": 74,
+      "bestFor": "Longer articles and reports where style matters as well as grammar.",
+      "limitations": "Slower and busier than simpler checkers for short messages.",
+      "implementationNote": "Set the document type first so that its advice suits what you are writing."
+    }
+  ],
+  "evidence": "A Kindlepreneur reviewer who has used it for about ten years finds it catches more than Grammarly on long pieces; the review earns affiliate commission.",
+  "sources": [
+    "https://prowritingaid.com/pricing",
+    "https://prowritingaid.com/",
+    "https://kindlepreneur.com/prowritingaid-review/"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "anyword",
+  "name": "Anyword",
+  "vendor": "Anyword",
+  "websiteUrl": "https://www.anyword.com/",
+  "slice": "writing-and-publishing",
+  "categorySlug": "marketing",
+  "shortDescription": "Scores ads, emails and web copy for likely response before launch, using results from past A/B tests.",
+  "longDescription": "Anyword writes marketing copy and puts a predicted performance score on each version for a chosen audience and channel. You can connect your own past results so that predictions reflect your readers, set a brand voice, and rewrite the weakest lines. It works as a web editor, a Chrome extension, an API, or an add-on that lets ChatGPT, Claude or Copilot ask for a score. Teams use it to choose which headlines, adverts and subject lines deserve a real test. The company says its model picks the better of two versions 82% of the time, against 52% for a general model; nobody independent has confirmed that. Keep testing with real readers, and have someone check claims before anything runs.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It ranks versions with a model built on A/B test results and your own campaign data. An assistant has no record of what readers clicked, so its choice between two headlines is close to a guess.",
+    "assistantInstead": "If you send a few posts or emails a month, an assistant writes the copy and a simple split test tells you what works."
+  },
+  "bestFor": "Marketing teams that publish many ads, emails or landing pages and cannot test every version.",
+  "notFor": "Businesses with little traffic, or writers who want help with long articles, books or careful argument.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "consulting-and-agencies",
+    "saas-teams"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 49,
+  "pricingNote": "Starter $49 a month (one seat, 50 predictions), Data-Driven $99 (three seats); $39 and $79 if billed yearly. Business and Enterprise by quote. 7-day trial. Checked 2026-12-20.",
+  "integrations": [
+    "Chrome",
+    "ChatGPT",
+    "Claude",
+    "Microsoft Copilot",
+    "Google Gemini"
+  ],
+  "alternatives": [
+    "Persado",
+    "Jasper",
+    "Copy.ai"
+  ],
+  "useCases": [
+    {
+      "slug": "copywriting",
+      "fitScore": 84,
+      "bestFor": "Choosing the strongest few versions of an advert or subject line before paying to test them.",
+      "limitations": "The accuracy claim is the company's own, and cheap plans limit predictions each month.",
+      "implementationNote": "Score ten past campaigns whose results you know, and only pay if the ranking matches."
+    },
+    {
+      "slug": "ad-creative-production",
+      "fitScore": 68,
+      "bestFor": "Writing and ranking advert text for several channels.",
+      "limitations": "It handles words only, so pictures and video come from elsewhere.",
+      "implementationNote": "Connect past advert results first so that scores reflect your own audience."
+    }
+  ],
+  "evidence": "Vendor sources only: Anyword reports 82% accuracy in picking the better of two versions, against 52% for a general model, without publishing a test others can repeat.",
+  "sources": [
+    "https://www.anyword.com/",
+    "https://www.anyword.com/pricing"
+  ],
+  "checkedAt": "2026-12-20"
+}

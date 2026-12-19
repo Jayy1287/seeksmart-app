@@ -1,0 +1,56 @@
+{
+  "slug": "spark-mail",
+  "name": "Spark Mail",
+  "vendor": "Readdle",
+  "websiteUrl": "https://sparkmailapp.com/",
+  "slice": "personal-productivity",
+  "categorySlug": "productivity",
+  "shortDescription": "Lower-cost email app that brings several accounts together and drafts, sorts and summarises with AI.",
+  "longDescription": "Spark is an email app for phones and computers that puts several accounts into one inbox. The free version covers everyday mail. Paid plans add AI that writes replies, summarises long threads and takes meeting notes, and the top plan drafts replies without being asked, shows when a message was read and links to HubSpot. AI is switched off until you turn it on, and each plan has a monthly allowance, so heavy use of meeting notes can run out before the month ends. The middle plan costs a third of what Superhuman Mail does. Read every draft before sending, and check how your mail is stored before connecting a work account.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It works inside all your mail accounts at once and can prepare replies before you open a message. An assistant needs each account connected and waits for you to ask.",
+    "assistantInstead": "For rewriting one awkward email, paste it into ChatGPT or Claude; no new mail app is needed."
+  },
+  "bestFor": "People with several email accounts who want help with drafting and sorting at a modest price.",
+  "notFor": "Teams that need deep search of years of mail, or firms that forbid outside mail apps.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 10,
+  "pricingNote": "Free plan. Plus $10 a month ($99 a year); Pro $20 a month. Seven-day trial of paid plans; AI use is capped each month. Checked 2026-12-20.",
+  "integrations": [
+    "HubSpot"
+  ],
+  "alternatives": [
+    "Superhuman Mail",
+    "Shortwave"
+  ],
+  "useCases": [
+    {
+      "slug": "email-management",
+      "fitScore": 74,
+      "bestFor": "Handling several inboxes in one place on a small budget.",
+      "limitations": "Automatic drafts need the dearer plan, and the monthly AI allowance can run out.",
+      "implementationNote": "Start on the free plan for a week, then try Pro during the seven-day trial to judge the automatic drafts."
+    }
+  ],
+  "evidence": "Zapier's guide to AI email assistants mentions it only briefly, as a more affordable alternative to Superhuman; no full independent test was read.",
+  "sources": [
+    "https://sparkmailapp.com/pricing",
+    "https://zapier.com/blog/best-ai-email-assistant/"
+  ],
+  "checkedAt": "2026-12-20"
+}

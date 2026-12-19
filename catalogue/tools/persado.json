@@ -1,0 +1,73 @@
+{
+  "slug": "persado",
+  "name": "Persado",
+  "vendor": "Persado",
+  "websiteUrl": "https://www.persado.com/",
+  "slice": "writing-and-publishing",
+  "categorySlug": "marketing",
+  "shortDescription": "Predicts how customers will respond to marketing messages for banks, retailers, travel and telecoms firms, then rewrites them.",
+  "longDescription": "Persado breaks a message into its parts, such as emotion, order, tone and call to action, predicts how many people will act on it and offers stronger versions ranked by expected result. Large companies use the Studio product to scan live emails, web pages and adverts and find the weakest ones. An API puts the scores in other marketing software, and a cheaper add-on gives the same scoring inside ChatGPT, Claude, Copilot or Gemini. It also flags wording that may break financial marketing rules. Banks are its longest-standing customers, and JPMorgan Chase signed up in 2019 after trials. Its figures come from its own tests, and a compliance officer still has to approve financial wording.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "Its predictions come from 17.5 million of its own A/B tests with known winners. An assistant has read plenty of adverts but has never seen which ones customers acted on.",
+    "assistantInstead": "For a local firm's newsletter or a first draft of any advert, an assistant is enough."
+  },
+  "bestFor": "Banks, card issuers, telecoms and large retailers sending messages to millions of customers.",
+  "notFor": "Small businesses with short mailing lists, or brands whose main problem is the offer and not the words.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "retail-and-hospitality",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 49.99,
+  "pricingNote": "Add-on for AI assistants from $49.99 a month after a 14-day trial of 15 uses. Studio for large firms and the API by quote. Checked 2026-12-20.",
+  "integrations": [
+    "Claude",
+    "ChatGPT",
+    "Microsoft Copilot",
+    "Google Gemini",
+    "API"
+  ],
+  "alternatives": [
+    "Anyword",
+    "Jacquard"
+  ],
+  "useCases": [
+    {
+      "slug": "copywriting",
+      "fitScore": 86,
+      "bestFor": "Improving high-volume messages where a small lift in response is worth real money.",
+      "limitations": "The headline results are its own, and studio pricing needs a sales process.",
+      "implementationNote": "Begin with one high-volume email and hold back a random group on the old wording to measure the lift."
+    },
+    {
+      "slug": "email-marketing",
+      "fitScore": 70,
+      "bestFor": "Ranking subject lines and bodies before a large send.",
+      "limitations": "It does not send email or manage lists.",
+      "implementationNote": "Pair it with your existing email platform and compare its ranking with your last ten tests."
+    }
+  ],
+  "evidence": "The Philadelphia Inquirer reported in 2019 that JPMorgan Chase said adverts written with Persado drew two to five times the response of its human copy; newer figures are the vendor's own.",
+  "sources": [
+    "https://www.persado.com/",
+    "https://www.inquirer.com/business/phillydeals/jpmorgan-artificial-intelligence-copy-writing-persado-ads-20190730.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

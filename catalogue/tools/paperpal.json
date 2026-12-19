@@ -1,0 +1,73 @@
+{
+  "slug": "paperpal",
+  "name": "Paperpal",
+  "vendor": "Cactus Communications",
+  "websiteUrl": "https://paperpal.com/",
+  "slice": "writing-and-publishing",
+  "categorySlug": "research",
+  "shortDescription": "Language editing, similarity and submission checks for researchers preparing papers and theses in English.",
+  "longDescription": "Paperpal helps researchers, many of them writing in a second language, get a paper ready for a journal. It suggests academic wording and grammar trained on scholarly edits, finds and formats references from a library of research articles, and runs more than 30 checks before a paper is sent to a journal. A similarity check compares the text with published sources. It works in Word, Google Docs, Overleaf and the browser, and publishers offer the same checks to authors before peer review. The company behind it has worked in academic publishing for over 24 years. It can also draft text, so follow your journal's rules on declaring AI, and have a co-author check every change in meaning.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It runs the checks some publishers use before peer review and compares your draft with a large store of published work. An assistant can polish English but cannot run a similarity check or a journal's technical screening.",
+    "assistantInstead": "To improve the English of an abstract or cover letter, ChatGPT or Claude is usually enough."
+  },
+  "bestFor": "Researchers and doctoral students who write papers in English as a second language.",
+  "notFor": "Business, marketing or fiction writing, or theses written in languages other than English.",
+  "audience": [
+    "individual",
+    "small-team",
+    "enterprise"
+  ],
+  "industries": [
+    "science-and-academia",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "A free version exists. Paid plan amounts did not appear on the pricing page on 2026-12-20; institutions are asked to contact the company.",
+  "integrations": [
+    "Microsoft Word",
+    "Google Docs",
+    "Overleaf",
+    "Chrome"
+  ],
+  "alternatives": [
+    "Writefull",
+    "Trinka",
+    "Grammarly"
+  ],
+  "useCases": [
+    {
+      "slug": "writing-assistant",
+      "fitScore": 84,
+      "bestFor": "Correcting academic English while keeping the technical meaning.",
+      "limitations": "Suits research papers only, and no independent accuracy test was found.",
+      "implementationNote": "Edit one section with changes tracked, and have a colleague in your field read it before using it on the rest."
+    },
+    {
+      "slug": "originality-checking",
+      "fitScore": 70,
+      "bestFor": "Seeing likely overlaps before your university or journal runs its own check.",
+      "limitations": "Your institution's own report may give a different figure.",
+      "implementationNote": "Run it once near the end, then fix citations first and wording second."
+    }
+  ],
+  "evidence": "The publishers' association ALPSP carried news in March 2026 that Taylor & Francis renewed its deal with Cactus, centred on Paperpal checks for authors before peer review.",
+  "sources": [
+    "https://paperpal.com/",
+    "https://paperpal.com/pricing",
+    "https://www.alpsp.org/news-publications/industry-news/taylor-francis-and-cactus-communications-renew-partnership-providing-language-support-to-authors/"
+  ],
+  "checkedAt": "2026-12-20"
+}

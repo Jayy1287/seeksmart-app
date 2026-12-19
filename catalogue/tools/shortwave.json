@@ -1,0 +1,65 @@
+{
+  "slug": "shortwave",
+  "name": "Shortwave",
+  "vendor": "Shortwave",
+  "websiteUrl": "https://www.shortwave.com/",
+  "slice": "personal-productivity",
+  "categorySlug": "productivity",
+  "shortDescription": "Gmail app whose assistant searches years of mail, groups the clutter and drafts replies from past messages.",
+  "longDescription": "Shortwave is a mail app for Gmail accounts on the web, phones, Mac and Windows. It bundles newsletters, receipts and travel mail so they can be cleared in one click, and holds chosen senders until a time you set. Its assistant answers questions across your mail history, such as what a supplier quoted last spring, pulls details out of threads, writes in your style and sorts messages by rules written in plain words. Teams can share threads and comments. Zapier's writers rank it highly for searching old mail, while finding the screen crowded at times. Higher plans search more history with stronger models. Answers can miss a message, so open the original email before acting on a figure or date.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It keeps an index of years of your mail and runs filters on each new message, then labels, bundles and drafts inside the inbox. A general assistant with a mail connection reads only a few threads at a time.",
+    "assistantInstead": "To find one old message or draft a single reply, the assistant built into Gmail or a connected ChatGPT is enough."
+  },
+  "bestFor": "Gmail users with years of history who often need to find facts buried in old threads.",
+  "notFor": "Outlook and other non-Gmail accounts, or people with a quiet inbox.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "professional-services",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "It works with Gmail and Google Workspace accounts."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 18,
+  "pricingNote": "A free plan and a personal plan from $18 a month were reported by Zapier in January 2026. Business is $30 a person a month, Premier $45 and Max $120, with a 14-day trial. Checked 2026-12-20.",
+  "integrations": [
+    "Gmail",
+    "Google Calendar",
+    "MCP"
+  ],
+  "alternatives": [
+    "Superhuman Mail",
+    "Spark",
+    "Fyxer"
+  ],
+  "useCases": [
+    {
+      "slug": "email-management",
+      "fitScore": 85,
+      "bestFor": "Asking questions of old mail and clearing low-value messages in groups.",
+      "limitations": "Gmail only, and search depth depends on the plan.",
+      "implementationNote": "In the trial, ask ten questions whose answers you already know and check each against the original message."
+    }
+  ],
+  "evidence": "Zapier's January 2026 hands-on comparison preferred its assistant and easier sorting to Superhuman's, and noted that it supported only Gmail.",
+  "sources": [
+    "https://www.shortwave.com/pricing/",
+    "https://zapier.com/blog/shortwave-vs-superhuman/",
+    "https://zapier.com/blog/best-ai-email-assistant/"
+  ],
+  "checkedAt": "2026-12-20"
+}

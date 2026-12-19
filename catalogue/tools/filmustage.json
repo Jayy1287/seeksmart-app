@@ -1,0 +1,64 @@
+{
+  "slug": "filmustage",
+  "name": "Filmustage",
+  "vendor": "Filmustage",
+  "websiteUrl": "https://filmustage.com/",
+  "slice": "writing-and-publishing",
+  "categorySlug": "writing",
+  "shortDescription": "Turns a screenplay into a tagged breakdown, shooting schedule, budget and call sheets for film and TV crews.",
+  "longDescription": "Filmustage reads a screenplay and tags everything the shoot will need: cast, locations, props, costumes, vehicles, effects and scenes that carry a safety risk. From that breakdown it builds a stripboard schedule, day-out-of-days reports, a draft budget, storyboards and call sheets, and keeps them in step when a scene moves. It imports PDF, Final Draft, Fountain and Word scripts and exports to Movie Magic, so it fits the way assistant directors already work. It also offers a script analysis and synopsis. Producers, first assistant directors, production managers and film schools use it, on independent films and larger productions. An experienced assistant director still has to check tags, timings and costs.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "specialised-model"
+    ],
+    "why": "It produces linked industry documents, such as stripboards, day-out-of-days reports and Movie Magic files, that update when the script changes. An assistant can list props but cannot keep a schedule and budget in step.",
+    "assistantInstead": "For notes on story, dialogue or a logline, an assistant gives you about as much as its script analysis does."
+  },
+  "bestFor": "Producers and assistant directors who must turn a finished script into a schedule and budget quickly.",
+  "notFor": "Writers looking for help with the story itself, or crews content with a manual breakdown of a short film.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "media-and-creators",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 49,
+  "pricingNote": "Free plan with manual tools and AI breakdown of 20% of scenes. Director's Cut from $49 a month for 1,000 coins, or $408 a year; studios by quote. Checked 2026-12-20.",
+  "integrations": [
+    "Final Draft",
+    "Movie Magic Scheduling",
+    "Movie Magic Budgeting"
+  ],
+  "alternatives": [
+    "StudioBinder",
+    "RivetAI"
+  ],
+  "useCases": [
+    {
+      "slug": "book-and-script-writing",
+      "fitScore": 74,
+      "bestFor": "Seeing what a finished screenplay will take to shoot, and how a rewrite changes cost and days.",
+      "limitations": "It serves pre-production, not the writing; the creative analysis is the weaker part.",
+      "implementationNote": "Run a script you have already shot and compare its breakdown and day count with your own."
+    }
+  ],
+  "evidence": "Tech.eu profiled it in July 2026, describing breakdowns, schedules, budgets and exports to Final Draft and Movie Magic; no independent accuracy test was found.",
+  "sources": [
+    "https://tech.eu/2026/07/24/when-hollywood-feared-ai-filmustage-bet-on-pre-production-instead/",
+    "https://filmustage.com/pricing/",
+    "https://filmustage.com/"
+  ],
+  "checkedAt": "2026-12-20"
+}

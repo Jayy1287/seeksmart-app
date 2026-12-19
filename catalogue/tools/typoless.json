@@ -1,0 +1,78 @@
+{
+  "slug": "typoless",
+  "name": "Typoless",
+  "vendor": "The Asahi Shimbun Company",
+  "websiteUrl": "https://typoless.asahi.com/",
+  "slice": "writing-and-publishing",
+  "categorySlug": "writing",
+  "shortDescription": "Japanese proofreading tool from the Asahi newspaper, trained on its own record of corrected articles.",
+  "longDescription": "Typoless checks Japanese text for typing slips, wrong kanji, misused particles, uneven spelling of terms and wording that may cause offence. Its model learned from the Asahi Shimbun's history of article corrections, and it adds a dictionary of about 210,000 rules based on the paper's style handbook. Teams add their own word lists so that everyone writes product and company names the same way. It works in the browser and inside Word, Excel, Outlook and Google Docs; the higher plan also checks PDF and PowerPoint files. Press offices, publishers, councils and manufacturers use it before anything goes out. It suggests changes and leaves the choice to the writer, so an editor should still check facts, names and figures.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It learned from a national newspaper's private record of real corrections and applies the same fixed rules each time. A general assistant tends to rewrite Japanese prose and may apply a house style differently on each run.",
+    "assistantInstead": "For rewriting one Japanese email in a politer tone, an assistant is quick and good enough."
+  },
+  "bestFor": "Press offices, publishers and public bodies that release Japanese text and must keep one house style.",
+  "notFor": "Anyone writing in languages other than Japanese, or a person who only checks a short note now and then.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "public-sector",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "It checks Japanese only, and the site and support are in Japanese."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Teams: ¥4,950 a month per person including tax, minimum five people; Plus with PDF and PowerPoint ¥7,150. Separate personal plans exist. 30-day trial. Checked 2026-12-20.",
+  "integrations": [
+    "Microsoft Word",
+    "Microsoft Excel",
+    "Microsoft Outlook",
+    "Microsoft PowerPoint",
+    "Google Docs",
+    "Chrome",
+    "API"
+  ],
+  "alternatives": [
+    "Shodo",
+    "Bunken",
+    "wordrabbit"
+  ],
+  "useCases": [
+    {
+      "slug": "writing-assistant",
+      "fitScore": 88,
+      "bestFor": "Final checks on Japanese press releases, articles and public notices by a team.",
+      "limitations": "Japanese only, with a five-person minimum on team plans.",
+      "implementationNote": "Load your word list first, then run last month's published pieces to see what slipped through."
+    },
+    {
+      "slug": "east-asian-language-ai",
+      "fitScore": 78,
+      "bestFor": "Catching kanji, particle and honorific errors in Japanese business writing.",
+      "limitations": "It proofreads; it does not translate or draft.",
+      "implementationNote": "Compare it with Shodo's free plan on the same three documents before paying."
+    }
+  ],
+  "evidence": "A Japanese consultancy's comparison, updated in December 2026, recommends it among seven tools for newspaper-derived rules and team control; named users include the city of Ryugasaki.",
+  "sources": [
+    "https://typoless.asahi.com/",
+    "https://typoless.asahi.com/price",
+    "https://uravation.com/media/bunsho-kousei-ai-tools-comparison-2026/"
+  ],
+  "checkedAt": "2026-12-20"
+}

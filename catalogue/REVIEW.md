@@ -24,6 +24,7 @@ it is settled.
 - video-generation: Kling price from a third-party guide; D-ID price unknown
 - image-creation: Adobe, Canva, Imagen and Midjourney prices are third-party; Magnific and Meitu use approximate exchange rates
 - design-and-brand: Adobe, Gamma and PandaDoc prices are from reviews; Pacdora, MasterGo and WRITER prices unknown
+- writing-and-publishing: Paperpal, Markup AI and CopyKiller prices not visible
 - video-editing: Premiere and Jumper prices are from a March 2026 guide; Vrew's phone-app closure from search results
 - legal-contracts-research: Beck-Noxtua price is from a comparison site; the Jus IA study was run by its maker
 - tax-and-audit: Optro's Forrester marks come from its own page; Avalara's starting price only applies to some sellers
@@ -54,6 +55,7 @@ it is settled.
 - video-generation: Vyond, NoLang; thin for D-ID
 - localisation: Perso Dubbing, Lara Translate, SyncWords, Care to Translate, Mirai Translate
 - design-and-brand: Templafy, Prezent, Frontify
+- writing-and-publishing: Markup AI, Hypotenuse AI, Describely; thin for Spark Mail
 - recruiting: LinkedIn Hiring Assistant
 - customer-insight: Appbot, Chattermill, Conjointly, Dovetail, Enterpret, Lyssna, Tastewise
 
@@ -93,3 +95,4 @@ social-and-influence.
 - A ready-made kit for talking game characters
 - Restoring old family photos
 - Live or dubbed African and indigenous Latin American languages
+- Rights clearance for publishers

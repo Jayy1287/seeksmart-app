@@ -1,0 +1,63 @@
+{
+  "slug": "imagetwin",
+  "name": "Imagetwin",
+  "vendor": "Imagetwin AI",
+  "websiteUrl": "https://imagetwin.ai/",
+  "slice": "writing-and-publishing",
+  "categorySlug": "research",
+  "shortDescription": "Checks figures in scientific papers for duplicated, altered, reused or AI-made images before publication.",
+  "longDescription": "Imagetwin takes a research paper as a PDF, or up to 25 images, splits composite figures into their parts and looks for trouble: the same blot or cell picture used twice, splicing, copy-and-move edits, figures that already appear in another paper, and pictures made by AI. Matches are shown side by side with viewing filters, and an expert can be paid to judge one image or a whole manuscript. Journals and universities screen submissions in bulk or by API; an author can buy a single scan before submitting. A microbiology society ran it for a year and reported its results in a peer-reviewed paper. It only raises candidates. An editor must look at the original data before anyone is accused, as most cases are honest mistakes.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It compares each figure with a private index of over 150 million published scientific images and spots rotated, cropped or edited copies. An assistant can look at one picture but has nothing to match it against.",
+    "assistantInstead": "To check that your figure labels and captions agree with the text, an assistant is enough."
+  },
+  "bestFor": "Journals, research integrity offices and authors in the life sciences who need figures checked before publication.",
+  "notFor": "Photo libraries, newsrooms or marketing teams; it is built for figures in research papers.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "science-and-academia",
+    "pharmaceutical-and-life-sciences"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "One scan €29, 10 for €199, 50 for €499 (VAT included). Yearly plans from €999 for 200 scans, without VAT. Expert review €9 an image or €35 a manuscript. Checked 2026-12-20.",
+  "integrations": [
+    "API"
+  ],
+  "alternatives": [
+    "Proofig AI",
+    "Turnitin iThenticate"
+  ],
+  "useCases": [
+    {
+      "slug": "originality-checking",
+      "fitScore": 89,
+      "bestFor": "Finding duplicated or altered figures in life-science manuscripts before they are published.",
+      "limitations": "Produces candidates, not verdicts, and adds little for papers without photographic images.",
+      "implementationNote": "Run 50 recent accepted papers through it first, so editors learn what an honest mistake looks like."
+    }
+  ],
+  "evidence": "The American Society for Microbiology reported in mBio that a one-year pilot on 2,627 accepted manuscripts raised duplication concerns in 3.9%, and six acceptances were revoked.",
+  "sources": [
+    "https://imagetwin.ai/",
+    "https://imagetwin.ai/pricing/",
+    "https://casrai.org/news/ai-image-integrity-screening-mdpi-asm-adoption"
+  ],
+  "checkedAt": "2026-12-20"
+}

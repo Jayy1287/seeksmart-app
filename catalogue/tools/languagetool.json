@@ -1,0 +1,80 @@
+{
+  "slug": "languagetool",
+  "name": "LanguageTool",
+  "vendor": "LanguageTool (Learneo)",
+  "websiteUrl": "https://languagetool.org/",
+  "slice": "writing-and-publishing",
+  "categorySlug": "writing",
+  "shortDescription": "Grammar and style checker for more than 30 languages that an organisation can run on its own server.",
+  "longDescription": "LanguageTool underlines spelling, grammar, punctuation and style problems in more than 30 languages and explains each one. People use it in Word, LibreOffice, Google Docs, email and the browser. Its main distinction is that the core is open source: a school, court or hospital can install it on its own server, connect the browser extension to it and let staff check confidential text without sending anything out. It works from written rules and word statistics, so it flags a mistake and does not rewrite your page. Paid plans add deeper checks in seven languages, rephrasing and shared style rules. Since 2026 the extension needs a paid plan when it uses the company's cloud. A careful reader is still needed for meaning and facts.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "It can check text in 30 languages on your own computer or server with nothing leaving the building, and gives the same answer every time. A paid assistant account sends your text to its maker.",
+    "assistantInstead": "If your text is not confidential and you are happy to have it reworded, an assistant gives richer edits."
+  },
+  "bestFor": "Public bodies, schools and firms in Europe that write in several languages and must keep text in house.",
+  "notFor": "People who want drafts written for them, or who expect a free browser extension with no setup.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "education-and-training",
+    "legal-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "The self-hosted open-source version is free. Premium prices did not display on the page on 2026-12-20 and vary by country, so check them at checkout.",
+  "integrations": [
+    "Microsoft Word",
+    "LibreOffice",
+    "Google Docs",
+    "Thunderbird",
+    "Apple Mail",
+    "Chrome",
+    "Firefox",
+    "API"
+  ],
+  "alternatives": [
+    "Grammarly",
+    "Antidote",
+    "DeepL Write"
+  ],
+  "useCases": [
+    {
+      "slug": "writing-assistant",
+      "fitScore": 84,
+      "bestFor": "Checking confidential or multilingual text on your own server.",
+      "limitations": "Rule-based checks miss awkward meaning, the self-hosted version lacks most paid features, and someone must run the server.",
+      "implementationNote": "Ask your IT person to install the open-source server, then point the browser extension at it for a small group."
+    },
+    {
+      "slug": "european-sovereign-ai",
+      "fitScore": 66,
+      "bestFor": "Keeping German, French or Polish drafts inside your own network.",
+      "limitations": "The company now belongs to a US group, so only self-hosting removes that dependence.",
+      "implementationNote": "Use the open-source release and keep updates under your own control."
+    }
+  ],
+  "evidence": "The German open-source firm credativ described running it on a private network in February 2026, and confirmed that cloud use of the extension now needs a paid plan.",
+  "sources": [
+    "https://languagetool.org/premium",
+    "https://languagetool.org/business",
+    "https://languagetool.org/dev",
+    "https://www.credativ.de/en/blog/credativ-inside/languagetool-powerful-language-checking-on-your-own-network/",
+    "https://hackceleration.com/labs/european/grammar-checker"
+  ],
+  "checkedAt": "2026-12-20"
+}

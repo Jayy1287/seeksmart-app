@@ -1,0 +1,57 @@
+{
+  "slug": "sudowrite",
+  "name": "Sudowrite",
+  "vendor": "Sudowrite",
+  "websiteUrl": "https://sudowrite.com/",
+  "slice": "writing-and-publishing",
+  "categorySlug": "writing",
+  "shortDescription": "Fiction writing app with its own story models, a story bible for long books and notes on finished drafts.",
+  "longDescription": "Sudowrite is a writing app for novelists and screenwriters. You keep characters, setting and outline in a Story Bible, then ask it to continue a scene, rewrite a paragraph, add sensory detail or draft a chapter in a style matched to yours. It has two models built for fiction, Muse and Ballad, beside more than 30 general ones, and gives developmental notes, line edits and beta-reader style reactions on the higher plans. It works in credits, so long drafts cost more. A reviewer who used it on a short story, a novella outline and a 70,000-word revision found the prose livelier than a general chatbot but often overwritten. Expect to edit heavily, and check what your publisher or competition requires you to disclose.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "Its Muse and Ballad models are built for fiction, and the Story Bible feeds character and plot facts into each request across a whole series. An assistant starts from a general voice and loses track over a long book.",
+    "assistantInstead": "For brainstorming, a synopsis or comments on one chapter, ChatGPT or Claude does well and you may already pay for it."
+  },
+  "bestFor": "Novelists and genre authors who draft or revise long fiction and want help inside the manuscript itself.",
+  "notFor": "Non-fiction, business writing, or authors whose publisher bars generated text in the manuscript.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "media-and-creators",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 10,
+  "pricingNote": "Hobby & Student $10 a month (300,000 credits), Professional $22 (1 million), Max $75 (2 million); free trial without a card. Less when paid yearly. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Novelcrafter",
+    "ProWritingAid"
+  ],
+  "useCases": [
+    {
+      "slug": "book-and-script-writing",
+      "fitScore": 88,
+      "bestFor": "Getting through stuck scenes and revising flat prose in a long novel.",
+      "limitations": "Prose can be overwrought, and credits go quickly on full chapters.",
+      "implementationNote": "Fill in the Story Bible for one finished book first, then judge its output on a scene you know well."
+    }
+  ],
+  "evidence": "A January 2026 hands-on review across a short story, novella and 70,000-word revision preferred its fiction to ChatGPT but noted overwritten prose and credit costs; the review may earn affiliate income.",
+  "sources": [
+    "https://sudowrite.com/",
+    "https://sudowrite.com/pricing",
+    "https://ucstrategies.com/news/sudowrite-review-i-tested-the-22-month-ai-against-chatgpt-across-70000-words/"
+  ],
+  "checkedAt": "2026-12-20"
+}

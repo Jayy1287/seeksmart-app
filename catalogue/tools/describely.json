@@ -1,0 +1,62 @@
+{
+  "slug": "describely",
+  "name": "Describely",
+  "vendor": "Describely",
+  "websiteUrl": "https://describely.ai/",
+  "slice": "ecommerce-growth",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Writes and checks product descriptions in bulk for small and mid-sized shops, priced per product.",
+  "longDescription": "Describely writes titles, descriptions and search text for a whole product list, following rules you set for length, tone and banned words. You bring products in from Shopify, WooCommerce, Wix, Squarespace, Akeneo or a spreadsheet, and publish back after review. It can fill in missing details, tidy product images in bulk, and audit existing pages for weak content or claims that need checking. You pay once per product and can rewrite it as often as you like, which suits a shop with a few hundred items. Target Australia is its best-known published customer. A person who knows the stock should check every size, material and health or safety claim before the page goes live.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It reads the shop's product list, applies the same rules to every item and sends finished pages back to the shop. With an assistant you would copy each product in and out by hand.",
+    "assistantInstead": "For a shop with 20 products, write them with ChatGPT or Claude in an afternoon."
+  },
+  "bestFor": "Online shops and agencies with 50 to several hundred products that need better pages quickly.",
+  "notFor": "Very large catalogues that need full product data management, or handmade goods with a personal story.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Pay as you go: $0.75 a product for up to 500 products, plus $0.55 a credit for filling in data and $0.05 a credit for images. Larger catalogues by quote. No monthly price. Checked 2026-12-20.",
+  "integrations": [
+    "Shopify",
+    "WooCommerce",
+    "Akeneo",
+    "Wix",
+    "Squarespace"
+  ],
+  "alternatives": [
+    "Hypotenuse AI"
+  ],
+  "useCases": [
+    {
+      "slug": "product-catalogue-content",
+      "fitScore": 77,
+      "bestFor": "Writing pages for a few hundred products at a known cost.",
+      "limitations": "Better at wording than at managing product data, and facts still need checking.",
+      "implementationNote": "Buy 20 products first, correct the results by hand and turn your corrections into rules."
+    }
+  ],
+  "evidence": "Vendor sources only: its site says Target Australia writes over 1,000 descriptions a week with it at 98% first-draft accuracy, a figure nobody independent has confirmed.",
+  "sources": [
+    "https://describely.ai/",
+    "https://describely.ai/pricing"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "antidote",
+  "name": "Antidote",
+  "vendor": "Druide informatique",
+  "websiteUrl": "https://www.antidote.info/en/",
+  "slice": "writing-and-publishing",
+  "categorySlug": "writing",
+  "shortDescription": "French and English corrector from Quebec with full dictionaries and grammar guides that also works offline.",
+  "longDescription": "Antidote checks French or English writing for grammar, spelling, typography and style, and explains every correction so you learn the rule. It comes with large dictionaries of meanings, synonyms, word combinations and conjugations, language guides and, for people who buy both languages, 2.8 million translated expressions. Antidote 12 installs on Windows or Mac and runs on your own machine; the subscription adds web and phone versions and a rewriting mode trained by its linguists. Editors, translators, civil servants and students use it, above all in Quebec and France. It is strongest on agreement, accents and punctuation, where French writers are judged. It will not check facts or plan a document, so a human editor still has the last word.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "Its makers' own dictionaries, usage examples and grammar engine sit on your computer and explain each rule. An assistant corrects French well but often rewrites your sentence, and may give a wrong reason for the change.",
+    "assistantInstead": "For turning rough notes into a short polite letter in French, an assistant is faster."
+  },
+  "bestFor": "Editors, translators, students and public servants who write in French, or in both French and English.",
+  "notFor": "People who write in other languages, or who mainly want text drafted for them.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "education-and-training",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "It handles only French and English."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 5,
+  "pricingNote": "Antidote+ personal costs $59.95 for the first year in one language, about $5 a month, or $89.95 for both; family plans cover five people. 30-day trial. Currency shown only as $. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "LanguageTool",
+    "Grammarly",
+    "ProWritingAid"
+  ],
+  "useCases": [
+    {
+      "slug": "writing-assistant",
+      "fitScore": 86,
+      "bestFor": "Careful correction of French text, with the rule explained.",
+      "limitations": "French and English only, and its interface takes a while to learn.",
+      "implementationNote": "Use the 30-day trial on one finished document and read the explanations, not only the corrections."
+    }
+  ],
+  "evidence": "A 2026 French review of European checkers calls it excellent and often recommended for French, leaving it out only because it is made in Montreal; no independent accuracy test was read.",
+  "sources": [
+    "https://www.antidote.info/en/",
+    "https://www.antidote.info/en/antidote-12",
+    "https://www.antidote.info/en/antidote-plus",
+    "https://www.antidote.info/en/store/first-purchase",
+    "https://hackceleration.com/labs/european/grammar-checker"
+  ],
+  "checkedAt": "2026-12-20"
+}

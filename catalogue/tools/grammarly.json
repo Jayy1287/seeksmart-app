@@ -1,0 +1,70 @@
+{
+  "slug": "grammarly",
+  "name": "Grammarly",
+  "vendor": "Superhuman",
+  "websiteUrl": "https://www.grammarly.com/",
+  "slice": "writing-and-publishing",
+  "categorySlug": "writing",
+  "shortDescription": "Corrects and rewrites English as you type in almost any app, with plagiarism and authorship checks.",
+  "longDescription": "Grammarly sits in the browser, desktop and phone and marks mistakes while you write in email, documents, chat or a web form. It fixes grammar, suggests clearer sentences, shows how your tone may come across and can draft short text. Paid plans add full rewrites, a plagiarism check and an AI text detector; Authorship records how a document was written, which helps students show their own work. Companies can add their own style rules and brand tones. The maker now trades as Superhuman, and the enterprise plan is sold through its Superhuman Go assistant. Suggestions can flatten a personal voice or change meaning, so read each one before accepting.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "proprietary-data"
+    ],
+    "why": "It checks every box you type into without copying text elsewhere, and compares work with other published text to find copied passages. An assistant sees only what you paste in.",
+    "assistantInstead": "If you write a few important documents a month, paste them into ChatGPT or Claude and save the subscription."
+  },
+  "bestFor": "People and teams who write in English all day across many apps and want mistakes caught as they type.",
+  "notFor": "Confidential text that must not leave your network, or careful work in French, Japanese or other languages.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 30,
+  "pricingNote": "Free basic plan. Pro $30 a month, or $144 a year ($12 a month), up to 149 people; Enterprise by quote. Cheaper local plan in India. Checked 2026-12-20.",
+  "integrations": [
+    "Google Docs",
+    "Chrome"
+  ],
+  "alternatives": [
+    "LanguageTool",
+    "ProWritingAid",
+    "Antidote"
+  ],
+  "useCases": [
+    {
+      "slug": "writing-assistant",
+      "fitScore": 85,
+      "bestFor": "Catching slips and unclear sentences in everyday emails and documents.",
+      "limitations": "Overlaps with assistants you may already pay for, and monthly billing costs far more than yearly.",
+      "implementationNote": "Use the free plan for two weeks and count how many paid-only suggestions you would really have taken."
+    },
+    {
+      "slug": "originality-checking",
+      "fitScore": 68,
+      "bestFor": "Checking your own essay or article for accidental copying before you hand it in.",
+      "limitations": "It is not the database journals use, and its AI score is not proof.",
+      "implementationNote": "Turn on Authorship before you start writing, not after someone questions the work."
+    }
+  ],
+  "evidence": "It is one of the longest-used tools of its kind, with the company reporting 40 million daily users; a long-time Kindlepreneur reviewer calls it fast and simple but finds ProWritingAid more thorough.",
+  "sources": [
+    "https://www.grammarly.com/plans",
+    "https://support.grammarly.com/hc/en-us/articles/115000090011",
+    "https://blog.superhuman.com/superhuman-to-acquire-gptzero/",
+    "https://kindlepreneur.com/prowritingaid-review/"
+  ],
+  "checkedAt": "2026-12-20"
+}

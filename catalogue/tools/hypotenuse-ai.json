@@ -1,0 +1,63 @@
+{
+  "slug": "hypotenuse-ai",
+  "name": "Hypotenuse AI",
+  "vendor": "Hypotenuse AI",
+  "websiteUrl": "https://www.hypotenuse.ai/",
+  "slice": "ecommerce-growth",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Fills gaps in product data, tags items and writes product pages in bulk for large online shops.",
+  "longDescription": "Hypotenuse AI is built for shops and brands with thousands of products and poor supplier data. It looks up missing details from the web, barcodes, spec sheets and product photos, cleans up formats, and sorts items into Google, Amazon or your own categories. From that data it writes product pages in your brand voice, translates them, edits images and checks listings against each retailer's rules. It connects to Shopify, Salesforce Commerce Cloud and other systems, so approved content can go straight to the shop. Someone must check sizes, materials, allergens and safety claims before publishing, because a detail found on the web may belong to a different model, and the shop answers for what it tells customers.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model"
+    ],
+    "why": "It finds missing facts, fixes categories and writes thousands of pages inside the shop's own systems with approval steps. An assistant writes a few descriptions at a time from whatever you paste in.",
+    "assistantInstead": "For fewer than about 50 products, a spreadsheet and ChatGPT or Claude will do."
+  },
+  "bestFor": "Retailers, brands and distributors with thousands of products and incomplete supplier information.",
+  "notFor": "Small shops, or anyone who wants to see a price and start today without a sales call.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are shown; the Basic and Enterprise plans are both by quote. Checked 2026-12-20.",
+  "integrations": [
+    "Shopify",
+    "Salesforce Commerce Cloud",
+    "NetSuite",
+    "Stibo"
+  ],
+  "alternatives": [
+    "Describely",
+    "Akeneo"
+  ],
+  "useCases": [
+    {
+      "slug": "product-catalogue-content",
+      "fitScore": 82,
+      "bestFor": "Completing and writing up a catalogue of thousands of items from thin supplier data.",
+      "limitations": "Prices are hidden, and facts found automatically need checking.",
+      "implementationNote": "Pilot one category of 200 products and count wrong facts before letting it publish."
+    }
+  ],
+  "evidence": "Vendor sources only: its site quotes a Crunchyroll ecommerce head who says output tripled; no independent test was found.",
+  "sources": [
+    "https://www.hypotenuse.ai/",
+    "https://www.hypotenuse.ai/pricing"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,234 @@
+{
+  "slice": "writing-and-publishing",
+  "checkedAt": "2026-12-20",
+  "summary": "For planning, drafting and rewriting, a general assistant such as ChatGPT or Claude is usually enough, and most paid AI writers add little to it. Separate tools earn their place when they check text as you type, compare it with published work, use past campaign results, or read whole books and scripts. AI detectors make mistakes, so their result should start a conversation and never decide one.",
+  "useCases": [
+    {
+      "slug": "writing-assistant",
+      "outcome": "Everyday emails, reports and papers go out clear and correct, including those written in a second language.",
+      "painPoints": [
+        "Mistakes slip into messages sent in a hurry",
+        "Writers working in a second language worry about sounding wrong",
+        "Copying text in and out of a chat window is slow"
+      ],
+      "requiredInputs": [
+        "The apps and languages people write in",
+        "House style or journal rules, if there are any",
+        "Rules on what text may leave the organisation"
+      ],
+      "successMetrics": [
+        "Corrections needed by a reviewer per page",
+        "Time spent editing each document",
+        "Share of suggestions accepted"
+      ],
+      "implementationSteps": [
+        "Try a general assistant on five real documents and note what it misses",
+        "Pick a checker that suits your main language and apps",
+        "Use the free plan for two weeks and count the useful suggestions",
+        "Pay only for the people who write every day"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 days",
+      "asks": [
+        "Check my email for mistakes before I send it",
+        "English isn't my first language, how do I make my thesis sound right?",
+        "Can something fix my spelling while I type?",
+        "¿Cómo corrijo mis textos en español sin copiar y pegar?",
+        "Corriger les fautes dans mon mémoire en français",
+        "My reports always come back covered in red pen",
+        "I need a grammar checker that works in Russian",
+        "Is there a free spell checker that does German and Spanish too?"
+      ]
+    },
+    {
+      "slug": "copywriting",
+      "outcome": "Adverts, emails and web pages are chosen on evidence of what customers respond to, and stay within the rules.",
+      "painPoints": [
+        "Nobody knows which of ten versions will work",
+        "Copy sounds the same as every competitor",
+        "Large lists are sent untested messages"
+      ],
+      "requiredInputs": [
+        "Results of past adverts or emails",
+        "Approved claims, offers and banned words",
+        "Enough traffic or recipients to test two versions"
+      ],
+      "successMetrics": [
+        "Click or response rate against the old version",
+        "Cost per sale or enquiry",
+        "Time from brief to approved copy"
+      ],
+      "implementationSteps": [
+        "Draft with a general assistant, using real customer words",
+        "Connect past results to a scoring tool if you send at volume",
+        "Test two versions against each other on live customers",
+        "Keep the winner and have someone check every claim"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "Write an advert for my bakery",
+        "Which of these two email subject lines will get more opens?",
+        "My Facebook ads get no clicks, what should they say?",
+        "How do I make my shop's website sound less boring?",
+        "Can something tell me which ad will sell better before I pay for it?",
+        "We text thousands of customers and hardly any reply",
+        "Escribe un anuncio para mi peluquería"
+      ]
+    },
+    {
+      "slug": "book-and-script-writing",
+      "outcome": "A book or script is drafted, revised and prepared for editors or filming without losing the writer's own voice.",
+      "painPoints": [
+        "Long drafts lose track of characters and repeat themselves",
+        "Professional editing costs more than many writers can pay",
+        "Breaking a script into a filming schedule takes days"
+      ],
+      "requiredInputs": [
+        "The manuscript or script in an editable file",
+        "A note of the style and voice to keep",
+        "The publisher's or producer's rules on AI"
+      ],
+      "successMetrics": [
+        "Words finished or revised each week",
+        "Repeats and slips found by the human editor",
+        "Days taken to break down a script"
+      ],
+      "implementationSteps": [
+        "Decide what AI may do and what stays yours",
+        "Use a fiction or editing tool on one chapter and compare it with your own edit",
+        "Send the revised draft to a human reader or editor",
+        "Say where AI was used if the publisher asks"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-4 weeks",
+      "asks": [
+        "I'm stuck halfway through my novel",
+        "Help me write a children's book",
+        "Can something read my whole book and tell me what's wrong with it?",
+        "I can't afford an editor for my memoir",
+        "How do I turn my script into a shooting schedule?",
+        "मुझे अपनी कहानी की किताब लिखने में मदद चाहिए",
+        "We get hundreds of manuscripts and can't read them all"
+      ]
+    },
+    {
+      "slug": "originality-checking",
+      "outcome": "Copied text, reused images and likely AI writing are found early, and a person decides fairly what they mean.",
+      "painPoints": [
+        "Copied passages are found only after publication",
+        "Honest writers are accused because a detector was wrong",
+        "Reused or altered images in papers are hard to see by eye"
+      ],
+      "requiredInputs": [
+        "A written policy on copying and AI use",
+        "Permission to upload the work to the checker",
+        "Drafts or version history for disputed work"
+      ],
+      "successMetrics": [
+        "Problems found before publication",
+        "Flags overturned after a human review",
+        "Time taken per check"
+      ],
+      "implementationSteps": [
+        "Write down what is allowed and tell people first",
+        "Test the checker on work you know to be human and work you know to be AI",
+        "Read the matched sources, not only the score",
+        "Ask the writer for drafts before any decision, and allow an appeal"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "Was this essay written by ChatGPT?",
+        "My teacher says I used AI but I didn't",
+        "Check my thesis for plagiarism before I hand it in",
+        "Someone copied my article, how do I find it?",
+        "I pay freelance writers, how do I know it's their own work?",
+        "내 논문 표절 검사를 하고 싶어요",
+        "Are the pictures in this research paper faked?"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "check-work-for-originality-fairly",
+      "name": "Check work for originality without false accusations",
+      "description": "Combine a similarity check, a tested AI detector and a short conversation with the writer, with the rules written down first.",
+      "painPoint": "Schools, journals and editors face more AI-written work, while detectors sometimes accuse people who did nothing wrong.",
+      "expectedBenefit": "Problems found before publication or marking, with a record that stands up if a decision is challenged.",
+      "startingPoint": "Run the chosen checker on 50 older pieces written before AI tools existed and count the false alarms.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "3-6 weeks",
+      "successMetrics": [
+        "False alarms on known human work",
+        "Decisions changed on appeal",
+        "Problems found after publication"
+      ],
+      "businessFunction": "teaching-and-research",
+      "industries": [
+        "education-and-training",
+        "science-and-academia",
+        "media-and-creators"
+      ],
+      "useCases": [
+        "originality-checking"
+      ]
+    },
+    {
+      "slug": "help-second-language-writers",
+      "name": "Help staff and researchers write well in a second language",
+      "description": "Give people who write in a second language a checker inside the apps they use, and keep expert reading for the work that matters most.",
+      "painPoint": "Good ideas are held back or rejected because of language, and colleagues lose hours correcting each other.",
+      "expectedBenefit": "Fewer rounds of correction and more confident writing, with meaning still checked by someone who knows the subject.",
+      "startingPoint": "Pick ten people and one type of document, and count the corrections before and after.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Corrections per page",
+        "Hours colleagues spend editing",
+        "Papers returned for language"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "science-and-academia",
+        "global-teams",
+        "professional-services"
+      ],
+      "useCases": [
+        "writing-assistant"
+      ]
+    },
+    {
+      "slug": "test-marketing-messages",
+      "name": "Choose marketing messages from results",
+      "description": "Use past campaign results to score new wording, then test the best versions on real customers.",
+      "painPoint": "Teams pick copy by opinion, so weak messages go to the whole list.",
+      "expectedBenefit": "More replies from the same spending, and a growing record of what works for your customers.",
+      "startingPoint": "Take the last 50 emails or adverts with their results and see whether a scoring tool would have picked the winners.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-8 weeks",
+      "successMetrics": [
+        "Response rate against a control version",
+        "Share of campaigns tested",
+        "Scoring tool picks that won the live test"
+      ],
+      "businessFunction": "marketing",
+      "industries": [
+        "ecommerce",
+        "retail-and-hospitality",
+        "banking-and-payments"
+      ],
+      "useCases": [
+        "copywriting"
+      ]
+    }
+  ],
+  "gaps": "No independent accuracy test was found for tools that predict how well copy will perform, or for manuscript assessment. Nothing could be confirmed for writing in Arabic, African or Indian languages or for Latin America, which were not searched in depth. No tool for clearing rights or licences was confirmed. Several vendors hide prices or block readers, including Paperpal, Markup AI and CopyKiller."
+}
