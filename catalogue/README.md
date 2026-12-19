@@ -1,0 +1,40 @@
+# Catalogue v3
+
+About 1,000 specialised AI tools, each doing something a general assistant
+cannot, mapped to use cases, industries and regions. The bar is in
+[STANDARD.md](STANDARD.md), the map in `taxonomy.json`.
+
+## Resume here
+All state is in these files; nothing depends on a chat session.
+
+```
+node scripts/catalogue.mjs status      # what is done
+node scripts/catalogue.mjs next 8      # what to do next
+node scripts/catalogue.mjs check       # is it all valid
+```
+
+To continue: take the next slices, give each to one researcher with the prompt
+below, then run `check` and commit `catalogue/`. A `partial` slice resumes where
+it stopped, because every decided tool already has its file.
+
+> Work in the seeksmart-app repository. Read catalogue/STANDARD.md and follow it
+> exactly for the slice `<slice>`. Start with
+> `node scripts/catalogue.mjs brief <slice>`. Write only inside catalogue/tools,
+> catalogue/rejected and catalogue/slices. Do not commit. Do not read .env.
+
+## Plan
+1. [x] Standard, taxonomy, checker
+2. [ ] Research every slice (`status` shows progress)
+3. [ ] Cross-slice review: duplicates, score calibration, thin use cases, dead links
+4. [ ] Schema, migration and loader for edge, region, industry and audience;
+       unpublish rejected tools and the general assistants
+5. [ ] MCP discovery from a plain-language problem, by industry and region
+6. [ ] Audit and site: industry, region and "why not just ChatGPT?"
+7. [ ] Logos, full checks, then production (needs the owner's approval)
+
+## Decisions
+- Unit of work is a slice: one job area, industry or region, 13 to 16 tools at most.
+- General assistants (`baselines`) are the yardstick, not listings.
+- Quality beats the number: a slice may finish below its target.
+- `prisma/data/tools-v2.json` and `base-tool-fits.json` stay the live source until
+  step 4 replaces them.

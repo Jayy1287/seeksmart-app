@@ -1,0 +1,2645 @@
+{
+ "categories": [
+  {
+   "slug": "writing",
+   "isNew": false
+  },
+  {
+   "slug": "productivity",
+   "isNew": false
+  },
+  {
+   "slug": "developer-tools",
+   "isNew": false
+  },
+  {
+   "slug": "image-generation",
+   "isNew": false
+  },
+  {
+   "slug": "video",
+   "isNew": false
+  },
+  {
+   "slug": "audio",
+   "isNew": false
+  },
+  {
+   "slug": "marketing",
+   "isNew": false
+  },
+  {
+   "slug": "research",
+   "isNew": false
+  },
+  {
+   "slug": "design",
+   "isNew": false
+  },
+  {
+   "slug": "meetings",
+   "isNew": false
+  },
+  {
+   "slug": "automation",
+   "isNew": false
+  },
+  {
+   "slug": "presentations",
+   "isNew": false
+  },
+  {
+   "slug": "customer-support",
+   "isNew": false
+  },
+  {
+   "slug": "sales",
+   "isNew": false
+  },
+  {
+   "slug": "knowledge-management",
+   "isNew": false
+  },
+  {
+   "slug": "data-analysis",
+   "isNew": false
+  },
+  {
+   "slug": "app-builders",
+   "isNew": false
+  },
+  {
+   "slug": "legal",
+   "isNew": false
+  },
+  {
+   "slug": "hr-and-recruiting",
+   "isNew": false
+  },
+  {
+   "slug": "finance",
+   "isNew": false
+  },
+  {
+   "slug": "security-and-compliance",
+   "isNew": false
+  },
+  {
+   "slug": "localization",
+   "isNew": false
+  },
+  {
+   "slug": "healthcare",
+   "name": "Healthcare",
+   "isNew": true
+  },
+  {
+   "slug": "life-sciences",
+   "name": "Life Sciences",
+   "isNew": true
+  },
+  {
+   "slug": "education",
+   "name": "Education",
+   "isNew": true
+  },
+  {
+   "slug": "manufacturing-and-engineering",
+   "name": "Manufacturing and Engineering",
+   "isNew": true
+  },
+  {
+   "slug": "logistics-and-supply-chain",
+   "name": "Logistics and Supply Chain",
+   "isNew": true
+  },
+  {
+   "slug": "construction-and-property",
+   "name": "Construction and Property",
+   "isNew": true
+  },
+  {
+   "slug": "agriculture-and-environment",
+   "name": "Agriculture and Environment",
+   "isNew": true
+  },
+  {
+   "slug": "ecommerce-and-retail",
+   "name": "Ecommerce and Retail",
+   "isNew": true
+  },
+  {
+   "slug": "hospitality-and-travel",
+   "name": "Hospitality and Travel",
+   "isNew": true
+  },
+  {
+   "slug": "insurance-and-banking",
+   "name": "Insurance and Banking",
+   "isNew": true
+  },
+  {
+   "slug": "investing",
+   "name": "Investing",
+   "isNew": true
+  },
+  {
+   "slug": "3d-and-games",
+   "name": "3D and Games",
+   "isNew": true
+  },
+  {
+   "slug": "ai-infrastructure",
+   "name": "AI Infrastructure",
+   "isNew": true
+  },
+  {
+   "slug": "accessibility",
+   "name": "Accessibility",
+   "isNew": true
+  },
+  {
+   "slug": "personal-life",
+   "name": "Personal Life",
+   "isNew": true
+  },
+  {
+   "slug": "public-and-nonprofit",
+   "name": "Public and Nonprofit",
+   "isNew": true
+  },
+  {
+   "slug": "media-and-journalism",
+   "name": "Media and Journalism",
+   "isNew": true
+  },
+  {
+   "slug": "geospatial",
+   "name": "Geospatial",
+   "isNew": true
+  }
+ ],
+ "industries": [
+  {
+   "slug": "consulting-and-agencies",
+   "isNew": false
+  },
+  {
+   "slug": "ecommerce",
+   "isNew": false
+  },
+  {
+   "slug": "saas-teams",
+   "isNew": false
+  },
+  {
+   "slug": "local-services",
+   "isNew": false
+  },
+  {
+   "slug": "real-estate",
+   "isNew": false
+  },
+  {
+   "slug": "education-and-training",
+   "isNew": false
+  },
+  {
+   "slug": "finance-and-accounting",
+   "isNew": false
+  },
+  {
+   "slug": "healthcare-operations",
+   "isNew": false
+  },
+  {
+   "slug": "legal-services",
+   "isNew": false
+  },
+  {
+   "slug": "manufacturing-and-logistics",
+   "isNew": false
+  },
+  {
+   "slug": "retail-and-hospitality",
+   "isNew": false
+  },
+  {
+   "slug": "media-and-creators",
+   "isNew": false
+  },
+  {
+   "slug": "nonprofits",
+   "isNew": false
+  },
+  {
+   "slug": "insurance-operations",
+   "isNew": false
+  },
+  {
+   "slug": "pharmaceutical-and-life-sciences",
+   "isNew": false
+  },
+  {
+   "slug": "professional-services",
+   "isNew": false
+  },
+  {
+   "slug": "public-sector",
+   "isNew": false
+  },
+  {
+   "slug": "private-equity-and-investing",
+   "isNew": false
+  },
+  {
+   "slug": "human-resources-and-staffing",
+   "isNew": false
+  },
+  {
+   "slug": "technology-and-cybersecurity",
+   "isNew": false
+  },
+  {
+   "slug": "global-teams",
+   "isNew": false
+  },
+  {
+   "slug": "agriculture-and-food",
+   "name": "Agriculture and food production",
+   "isNew": true
+  },
+  {
+   "slug": "construction-and-engineering",
+   "name": "Construction and engineering",
+   "isNew": true
+  },
+  {
+   "slug": "energy-and-utilities",
+   "name": "Energy and utilities",
+   "isNew": true
+  },
+  {
+   "slug": "automotive-and-mobility",
+   "name": "Automotive and mobility",
+   "isNew": true
+  },
+  {
+   "slug": "travel-and-tourism",
+   "name": "Travel and tourism",
+   "isNew": true
+  },
+  {
+   "slug": "architecture-and-design",
+   "name": "Architecture and design",
+   "isNew": true
+  },
+  {
+   "slug": "dental-and-veterinary",
+   "name": "Dental and veterinary practices",
+   "isNew": true
+  },
+  {
+   "slug": "fitness-and-wellbeing",
+   "name": "Fitness and wellbeing",
+   "isNew": true
+  },
+  {
+   "slug": "science-and-academia",
+   "name": "Science and academia",
+   "isNew": true
+  },
+  {
+   "slug": "individuals-and-households",
+   "name": "Individuals and households",
+   "isNew": true
+  },
+  {
+   "slug": "banking-and-payments",
+   "name": "Banking and payments",
+   "isNew": true
+  },
+  {
+   "slug": "games-and-entertainment",
+   "name": "Games and entertainment",
+   "isNew": true
+  }
+ ],
+ "businessFunctions": [
+  {
+   "slug": "marketing",
+   "isNew": false
+  },
+  {
+   "slug": "sales",
+   "isNew": false
+  },
+  {
+   "slug": "customer-support",
+   "isNew": false
+  },
+  {
+   "slug": "operations",
+   "isNew": false
+  },
+  {
+   "slug": "finance",
+   "isNew": false
+  },
+  {
+   "slug": "human-resources",
+   "isNew": false
+  },
+  {
+   "slug": "product-and-engineering",
+   "isNew": false
+  },
+  {
+   "slug": "knowledge-management",
+   "isNew": false
+  },
+  {
+   "slug": "data-and-analytics",
+   "isNew": false
+  },
+  {
+   "slug": "legal-and-compliance",
+   "isNew": false
+  },
+  {
+   "slug": "personal",
+   "name": "Personal life",
+   "isNew": true
+  },
+  {
+   "slug": "clinical-care",
+   "name": "Clinical care",
+   "isNew": true
+  },
+  {
+   "slug": "production-and-field",
+   "name": "Production and field work",
+   "isNew": true
+  },
+  {
+   "slug": "teaching-and-research",
+   "name": "Teaching and research",
+   "isNew": true
+  },
+  {
+   "slug": "creative-production",
+   "name": "Creative production",
+   "isNew": true
+  }
+ ],
+ "regions": [
+  {
+   "slug": "global",
+   "name": "Available worldwide"
+  },
+  {
+   "slug": "north-america",
+   "name": "United States and Canada"
+  },
+  {
+   "slug": "latin-america",
+   "name": "Latin America"
+  },
+  {
+   "slug": "uk-ireland",
+   "name": "UK and Ireland"
+  },
+  {
+   "slug": "europe",
+   "name": "EU and wider Europe"
+  },
+  {
+   "slug": "middle-east-north-africa",
+   "name": "Middle East and North Africa"
+  },
+  {
+   "slug": "sub-saharan-africa",
+   "name": "Sub-Saharan Africa"
+  },
+  {
+   "slug": "south-asia",
+   "name": "India and South Asia"
+  },
+  {
+   "slug": "southeast-asia",
+   "name": "Southeast Asia"
+  },
+  {
+   "slug": "east-asia",
+   "name": "China, Japan, Korea, Taiwan"
+  },
+  {
+   "slug": "australia-nz",
+   "name": "Australia and New Zealand"
+  }
+ ],
+ "edges": [
+  "proprietary-data",
+  "specialised-model",
+  "acts-in-systems",
+  "real-world-input",
+  "regulated",
+  "professional-output",
+  "runs-continuously"
+ ],
+ "useCases": [
+  {
+   "slug": "web-research",
+   "name": "Web research",
+   "description": "Faster source gathering and market understanding.",
+   "existing": true
+  },
+  {
+   "slug": "writing-assistant",
+   "name": "Writing assistant",
+   "description": "Clearer drafts, rewrites, and everyday business writing.",
+   "existing": true
+  },
+  {
+   "slug": "copywriting",
+   "name": "Copywriting",
+   "description": "More consistent conversion copy across channels.",
+   "existing": true
+  },
+  {
+   "slug": "seo-content",
+   "name": "SEO content",
+   "description": "Repeatable search content briefs and drafts.",
+   "existing": true
+  },
+  {
+   "slug": "code-generation",
+   "name": "Code generation",
+   "description": "Faster implementation support and code scaffolding.",
+   "existing": true
+  },
+  {
+   "slug": "code-review",
+   "name": "Code review",
+   "description": "Better review preparation and test ideas.",
+   "existing": true
+  },
+  {
+   "slug": "image-creation",
+   "name": "Image creation",
+   "description": "Faster visual exploration and campaign assets.",
+   "existing": true
+  },
+  {
+   "slug": "video-generation",
+   "name": "Video generation",
+   "description": "Faster short-form and explainer video production.",
+   "existing": true
+  },
+  {
+   "slug": "audio-transcription",
+   "name": "Audio transcription",
+   "description": "Searchable calls, interviews, and source material.",
+   "existing": true
+  },
+  {
+   "slug": "voice-generation",
+   "name": "Voice generation",
+   "description": "Faster narration, demos, and audio assets.",
+   "existing": true
+  },
+  {
+   "slug": "meeting-summaries",
+   "name": "Meeting summaries",
+   "description": "Cleaner notes, decisions, and action items.",
+   "existing": true
+  },
+  {
+   "slug": "presentation-creation",
+   "name": "Presentation creation",
+   "description": "Faster decks, proposals, and business storytelling.",
+   "existing": true
+  },
+  {
+   "slug": "workflow-automation",
+   "name": "Workflow automation",
+   "description": "Less repetitive manual routing and handoff work.",
+   "existing": true
+  },
+  {
+   "slug": "design-assets",
+   "name": "Design assets",
+   "description": "Faster brand-safe visuals and creative drafts.",
+   "existing": true
+  },
+  {
+   "slug": "knowledge-management",
+   "name": "Knowledge management",
+   "description": "Faster internal answers and better documentation reuse.",
+   "existing": true
+  },
+  {
+   "slug": "sales-outreach",
+   "name": "Sales outreach",
+   "description": "Faster lead follow-up and more consistent outreach.",
+   "existing": true
+  },
+  {
+   "slug": "customer-support",
+   "name": "Customer support",
+   "description": "Faster, more consistent customer replies.",
+   "existing": true
+  },
+  {
+   "slug": "help-desk-automation",
+   "name": "Help desk automation",
+   "description": "Deflect repeated tickets and route complex issues to the right human.",
+   "existing": true
+  },
+  {
+   "slug": "lead-enrichment",
+   "name": "Lead enrichment",
+   "description": "Richer prospect records and better prioritization before outreach.",
+   "existing": true
+  },
+  {
+   "slug": "sales-email-personalization",
+   "name": "Sales email personalization",
+   "description": "More relevant outbound messages with less manual drafting.",
+   "existing": true
+  },
+  {
+   "slug": "crm-update-automation",
+   "name": "CRM update automation",
+   "description": "Cleaner CRM records from calls, emails, forms, and handoffs.",
+   "existing": true
+  },
+  {
+   "slug": "internal-knowledge-search",
+   "name": "Internal knowledge search",
+   "description": "Source-grounded answers from approved company knowledge.",
+   "existing": true
+  },
+  {
+   "slug": "data-analysis",
+   "name": "Data analysis",
+   "description": "Faster summaries, charts, and explanations from business data.",
+   "existing": true
+  },
+  {
+   "slug": "spreadsheet-automation",
+   "name": "Spreadsheet automation",
+   "description": "Automated spreadsheet cleanup, formulas, summaries, and repeat analysis.",
+   "existing": true
+  },
+  {
+   "slug": "document-extraction",
+   "name": "Document extraction",
+   "description": "Extract fields, summaries, and routing signals from structured documents.",
+   "existing": true
+  },
+  {
+   "slug": "customer-feedback-analysis",
+   "name": "Customer feedback analysis",
+   "description": "Recurring themes and prioritized issues from reviews, calls, and tickets.",
+   "existing": true
+  },
+  {
+   "slug": "training-content",
+   "name": "Training content",
+   "description": "Reusable lessons, onboarding modules, scripts, and internal guides.",
+   "existing": true
+  },
+  {
+   "slug": "recruiting-support",
+   "name": "Recruiting support",
+   "description": "Structured recruiting summaries, scorecards, and interview notes.",
+   "existing": true
+  },
+  {
+   "slug": "social-media-content",
+   "name": "Social media content",
+   "description": "More consistent social posts, repurposed assets, and campaign calendars.",
+   "existing": true
+  },
+  {
+   "slug": "app-prototyping",
+   "name": "App prototyping",
+   "description": "Faster prototypes, landing pages, dashboards, and internal tools.",
+   "existing": true
+  },
+  {
+   "slug": "contract-review",
+   "name": "Contract review",
+   "description": "Faster contract review, clause comparison, and obligation tracking.",
+   "existing": true
+  },
+  {
+   "slug": "legal-research",
+   "name": "Legal research",
+   "description": "Faster issue spotting and source-grounded legal research preparation.",
+   "existing": true
+  },
+  {
+   "slug": "market-intelligence",
+   "name": "Market intelligence",
+   "description": "Clearer market, competitor, company, and industry intelligence.",
+   "existing": true
+  },
+  {
+   "slug": "research-synthesis",
+   "name": "Research synthesis",
+   "description": "Evidence-backed summaries from papers, reports, interviews, and documents.",
+   "existing": true
+  },
+  {
+   "slug": "enterprise-knowledge-search",
+   "name": "Enterprise knowledge search",
+   "description": "Permission-aware answers across company documents, apps, and workflows.",
+   "existing": true
+  },
+  {
+   "slug": "learning-and-enablement",
+   "name": "Learning and enablement",
+   "description": "Faster employee training, enablement, onboarding, and knowledge checks.",
+   "existing": true
+  },
+  {
+   "slug": "internal-tool-generation",
+   "name": "Internal tool generation",
+   "description": "Faster internal apps, admin panels, and workflow tools.",
+   "existing": true
+  },
+  {
+   "slug": "bi-dashboard-analysis",
+   "name": "BI dashboard analysis",
+   "description": "Faster dashboard exploration, metric explanation, and data storytelling.",
+   "existing": true
+  },
+  {
+   "slug": "executive-reporting",
+   "name": "Executive reporting",
+   "description": "Clearer narratives from operating metrics, KPIs, and leadership updates.",
+   "existing": true
+  },
+  {
+   "slug": "ai-customer-service-agents",
+   "name": "AI customer service agents",
+   "description": "Automated customer answers with escalation, policy, and quality controls.",
+   "existing": true
+  },
+  {
+   "slug": "governed-brand-content",
+   "name": "Governed brand content",
+   "description": "Brand-safe campaign, product, and lifecycle content at enterprise scale.",
+   "existing": true
+  },
+  {
+   "slug": "sales-and-service-agents",
+   "name": "Sales and service agents",
+   "description": "Agent-assisted CRM, account planning, support handoffs, and revenue workflows.",
+   "existing": true
+  },
+  {
+   "slug": "compliance-evidence-collection",
+   "name": "Compliance evidence collection",
+   "description": "Faster collection, summarization, and review of audit and control evidence.",
+   "existing": true
+  },
+  {
+   "slug": "diligence-document-analysis",
+   "name": "Diligence document analysis",
+   "description": "Faster review and synthesis of data rooms, filings, contracts, and reports.",
+   "existing": true
+  },
+  {
+   "slug": "software-engineering-agents",
+   "name": "Software engineering agents",
+   "description": "Delegated coding, debugging, migration, and implementation support for scoped engineering tasks.",
+   "existing": true
+  },
+  {
+   "slug": "ai-code-security-review",
+   "name": "AI code security review",
+   "description": "Earlier vulnerability detection, dependency review, and remediation guidance inside engineering workflows.",
+   "existing": true
+  },
+  {
+   "slug": "data-engineering-assistance",
+   "name": "Data engineering assistance",
+   "description": "Faster SQL, notebook, pipeline, and documentation support for analytics engineering teams.",
+   "existing": true
+  },
+  {
+   "slug": "compliance-automation",
+   "name": "Compliance automation",
+   "description": "Continuous evidence collection, control monitoring, and audit readiness workflows.",
+   "existing": true
+  },
+  {
+   "slug": "ediscovery-review",
+   "name": "eDiscovery review",
+   "description": "Faster review, privilege triage, and issue discovery across legal document sets.",
+   "existing": true
+  },
+  {
+   "slug": "recruiting-automation",
+   "name": "Recruiting automation",
+   "description": "Faster candidate scheduling, screening coordination, and recruiter follow-up.",
+   "existing": true
+  },
+  {
+   "slug": "talent-intelligence",
+   "name": "Talent intelligence",
+   "description": "Better workforce planning, role matching, skill visibility, and internal mobility decisions.",
+   "existing": true
+  },
+  {
+   "slug": "accounts-payable-automation",
+   "name": "Accounts payable automation",
+   "description": "Faster invoice capture, coding, approval routing, and payment preparation.",
+   "existing": true
+  },
+  {
+   "slug": "spend-policy-review",
+   "name": "Spend policy review",
+   "description": "Cleaner expense, card, procurement, and vendor decisions against company policy.",
+   "existing": true
+  },
+  {
+   "slug": "fp-a-reporting",
+   "name": "FP&A reporting",
+   "description": "Faster variance explanations, forecast narratives, and board-ready finance commentary.",
+   "existing": true
+  },
+  {
+   "slug": "translation-and-localization",
+   "name": "Translation and localization",
+   "description": "More consistent multilingual content, support, and internal communication.",
+   "existing": true
+  },
+  {
+   "slug": "video-localization",
+   "name": "Video localization",
+   "description": "Faster multilingual videos, translated voiceovers, subtitles, and avatar-led explainers.",
+   "existing": true
+  },
+  {
+   "slug": "voice-dubbing",
+   "name": "Voice dubbing",
+   "description": "Faster narration, voiceover, and dubbing for training, campaigns, and product education.",
+   "existing": true
+  },
+  {
+   "slug": "music-generation",
+   "name": "Music generation",
+   "description": "Faster creation of draft music, jingles, sonic concepts, and social audio experiments.",
+   "existing": true
+  },
+  {
+   "slug": "phone-answering",
+   "name": "Answer and route phone calls",
+   "description": "Pick up calls round the clock, answer questions, book and hand over.",
+   "businessFunction": "customer-support",
+   "slice": "phone-voice-agents"
+  },
+  {
+   "slug": "call-centre-quality",
+   "name": "Call centre quality and live coaching",
+   "description": "Score every call and guide agents while they talk.",
+   "businessFunction": "customer-support",
+   "slice": "phone-voice-agents"
+  },
+  {
+   "slug": "sales-call-coaching",
+   "name": "Sales call coaching and deal risk",
+   "description": "Learn from recorded calls which deals and habits need attention.",
+   "businessFunction": "sales",
+   "slice": "sales-execution"
+  },
+  {
+   "slug": "proposal-and-rfp-response",
+   "name": "Proposals, bids and RFP answers",
+   "description": "Assemble accurate tender and questionnaire responses from approved content.",
+   "businessFunction": "sales",
+   "slice": "sales-execution"
+  },
+  {
+   "slug": "ai-search-visibility",
+   "name": "Visibility in AI answers",
+   "description": "Track and improve how AI assistants and search describe a brand.",
+   "businessFunction": "marketing",
+   "slice": "search-visibility"
+  },
+  {
+   "slug": "social-listening",
+   "name": "Social listening and brand monitoring",
+   "description": "Know what people say about a brand across networks, forums and news.",
+   "businessFunction": "marketing",
+   "slice": "social-and-influence"
+  },
+  {
+   "slug": "influencer-discovery",
+   "name": "Influencer discovery and vetting",
+   "description": "Find creators with a real, relevant audience.",
+   "businessFunction": "marketing",
+   "slice": "social-and-influence"
+  },
+  {
+   "slug": "ad-creative-production",
+   "name": "Ad creative production and testing",
+   "description": "Produce many ad variants and learn which work.",
+   "businessFunction": "marketing",
+   "slice": "advertising"
+  },
+  {
+   "slug": "ad-spend-optimisation",
+   "name": "Ad spend optimisation",
+   "description": "Move budget and bids across channels using live results.",
+   "businessFunction": "marketing",
+   "slice": "advertising"
+  },
+  {
+   "slug": "product-photography",
+   "name": "Product photography",
+   "description": "Create consistent product and on-model images without a shoot.",
+   "businessFunction": "marketing",
+   "slice": "ecommerce-growth"
+  },
+  {
+   "slug": "store-search-and-personalisation",
+   "name": "Store search and personalisation",
+   "description": "Show each shopper relevant products.",
+   "businessFunction": "marketing",
+   "slice": "ecommerce-growth"
+  },
+  {
+   "slug": "product-catalogue-content",
+   "name": "Product data and listing content",
+   "description": "Enrich, clean and syndicate product attributes at scale.",
+   "businessFunction": "marketing",
+   "slice": "ecommerce-growth"
+  },
+  {
+   "slug": "demand-forecasting",
+   "name": "Demand forecasting and stock planning",
+   "description": "Predict sales and decide what to reorder.",
+   "businessFunction": "operations",
+   "slice": "ecommerce-operations"
+  },
+  {
+   "slug": "dynamic-pricing",
+   "name": "Price tracking and optimisation",
+   "description": "Watch competitors and set better prices.",
+   "businessFunction": "operations",
+   "slice": "ecommerce-operations"
+  },
+  {
+   "slug": "returns-and-order-fraud",
+   "name": "Returns and order fraud",
+   "description": "Spot abusive returns and stolen-card orders.",
+   "businessFunction": "operations",
+   "slice": "ecommerce-operations"
+  },
+  {
+   "slug": "user-research",
+   "name": "User research and testing",
+   "description": "Recruit, interview and analyse real users.",
+   "businessFunction": "product-and-engineering",
+   "slice": "customer-insight"
+  },
+  {
+   "slug": "consumer-market-research",
+   "name": "Consumer market research",
+   "description": "Survey or model how a market will respond.",
+   "businessFunction": "product-and-engineering",
+   "slice": "customer-insight"
+  },
+  {
+   "slug": "bookkeeping",
+   "name": "Bookkeeping and month-end close",
+   "description": "Categorise, reconcile and close the books.",
+   "businessFunction": "finance",
+   "slice": "bookkeeping-and-payables"
+  },
+  {
+   "slug": "accounts-receivable",
+   "name": "Getting paid",
+   "description": "Chase, match and forecast customer payments.",
+   "businessFunction": "finance",
+   "slice": "bookkeeping-and-payables"
+  },
+  {
+   "slug": "cash-flow-forecasting",
+   "name": "Cash flow forecasting",
+   "description": "See cash position and shortfalls early.",
+   "businessFunction": "finance",
+   "slice": "financial-planning"
+  },
+  {
+   "slug": "tax-compliance",
+   "name": "Tax preparation and compliance",
+   "description": "Prepare, check and file tax across places.",
+   "businessFunction": "finance",
+   "slice": "tax-and-audit"
+  },
+  {
+   "slug": "audit-automation",
+   "name": "Audit testing and evidence",
+   "description": "Test full transaction populations and tie out documents.",
+   "businessFunction": "finance",
+   "slice": "tax-and-audit"
+  },
+  {
+   "slug": "patent-and-trademark-search",
+   "name": "Patent and trademark work",
+   "description": "Search prior art, draft and monitor IP.",
+   "businessFunction": "legal-and-compliance",
+   "slice": "legal-disputes-ip"
+  },
+  {
+   "slug": "litigation-preparation",
+   "name": "Litigation and claims preparation",
+   "description": "Build chronologies, demands and case files.",
+   "businessFunction": "legal-and-compliance",
+   "slice": "legal-disputes-ip"
+  },
+  {
+   "slug": "third-party-risk",
+   "name": "Supplier and third-party risk",
+   "description": "Assess and monitor suppliers.",
+   "businessFunction": "legal-and-compliance",
+   "slice": "compliance-and-risk"
+  },
+  {
+   "slug": "regulatory-monitoring",
+   "name": "Regulatory change monitoring",
+   "description": "Track new rules and map them to obligations.",
+   "businessFunction": "legal-and-compliance",
+   "slice": "compliance-and-risk"
+  },
+  {
+   "slug": "workforce-scheduling",
+   "name": "Shift and workforce scheduling",
+   "description": "Build fair, compliant rotas from demand.",
+   "businessFunction": "human-resources",
+   "slice": "people-operations"
+  },
+  {
+   "slug": "employee-support",
+   "name": "Employee questions and HR service",
+   "description": "Resolve HR and IT requests across systems.",
+   "businessFunction": "human-resources",
+   "slice": "people-operations"
+  },
+  {
+   "slug": "engagement-and-performance",
+   "name": "Engagement and performance insight",
+   "description": "Understand morale, skills and attrition risk.",
+   "businessFunction": "human-resources",
+   "slice": "people-operations"
+  },
+  {
+   "slug": "roleplay-practice",
+   "name": "Role-play and conversation practice",
+   "description": "Rehearse difficult conversations with feedback.",
+   "businessFunction": "human-resources",
+   "slice": "workplace-learning"
+  },
+  {
+   "slug": "browser-and-desktop-automation",
+   "name": "Browser and desktop automation",
+   "description": "Run repetitive clicks in systems without an API.",
+   "businessFunction": "operations",
+   "slice": "workflow-automation"
+  },
+  {
+   "slug": "idp-forms-and-records",
+   "name": "Forms, handwriting and records digitisation",
+   "description": "Turn paper, scans and archives into checked data.",
+   "businessFunction": "operations",
+   "slice": "document-processing"
+  },
+  {
+   "slug": "predictive-modelling",
+   "name": "Predictive modelling without code",
+   "description": "Train and use forecasts and classifications on your own data.",
+   "businessFunction": "data-and-analytics",
+   "slice": "data-and-bi"
+  },
+  {
+   "slug": "data-labelling",
+   "name": "Data labelling and training data",
+   "description": "Produce and check training data.",
+   "businessFunction": "data-and-analytics",
+   "slice": "data-and-ml-engineering"
+  },
+  {
+   "slug": "ml-monitoring",
+   "name": "Model monitoring and evaluation",
+   "description": "Catch drift, failures and bad outputs in production.",
+   "businessFunction": "data-and-analytics",
+   "slice": "data-and-ml-engineering"
+  },
+  {
+   "slug": "model-hosting",
+   "name": "Model hosting and inference",
+   "description": "Run open or custom models in production.",
+   "businessFunction": "product-and-engineering",
+   "slice": "ai-infrastructure"
+  },
+  {
+   "slug": "agent-building",
+   "name": "Agent frameworks, memory and tools",
+   "description": "Give software agents memory, tools and control.",
+   "businessFunction": "product-and-engineering",
+   "slice": "ai-infrastructure"
+  },
+  {
+   "slug": "speech-and-vision-apis",
+   "name": "Speech and vision APIs",
+   "description": "Add hearing, speaking and seeing to a product.",
+   "businessFunction": "product-and-engineering",
+   "slice": "ai-infrastructure"
+  },
+  {
+   "slug": "legacy-modernisation",
+   "name": "Legacy code modernisation",
+   "description": "Migrate and document old systems.",
+   "businessFunction": "product-and-engineering",
+   "slice": "coding"
+  },
+  {
+   "slug": "test-automation",
+   "name": "Software test automation",
+   "description": "Create and maintain tests as the product changes.",
+   "businessFunction": "product-and-engineering",
+   "slice": "testing-and-operations"
+  },
+  {
+   "slug": "incident-response",
+   "name": "Incident detection and response",
+   "description": "Find causes of outages faster.",
+   "businessFunction": "product-and-engineering",
+   "slice": "testing-and-operations"
+  },
+  {
+   "slug": "it-service-management",
+   "name": "IT service desk",
+   "description": "Resolve access, device and software requests.",
+   "businessFunction": "product-and-engineering",
+   "slice": "testing-and-operations"
+  },
+  {
+   "slug": "threat-detection",
+   "name": "Threat detection and response",
+   "description": "Spot and contain attacks.",
+   "businessFunction": "product-and-engineering",
+   "slice": "cyber-security"
+  },
+  {
+   "slug": "phishing-and-email-security",
+   "name": "Phishing and email protection",
+   "description": "Stop fraudulent messages.",
+   "businessFunction": "product-and-engineering",
+   "slice": "cyber-security"
+  },
+  {
+   "slug": "penetration-testing",
+   "name": "Continuous penetration testing",
+   "description": "Find exploitable weaknesses.",
+   "businessFunction": "product-and-engineering",
+   "slice": "cyber-security"
+  },
+  {
+   "slug": "photo-editing",
+   "name": "Photo editing and retouching",
+   "description": "Cull, retouch, upscale and restore photographs.",
+   "businessFunction": "creative-production",
+   "slice": "image-creation"
+  },
+  {
+   "slug": "interface-design",
+   "name": "Interface design",
+   "description": "Design and test product screens.",
+   "businessFunction": "creative-production",
+   "slice": "design-and-brand"
+  },
+  {
+   "slug": "vector-and-logo-design",
+   "name": "Vector, logo and print design",
+   "description": "Produce editable artwork.",
+   "businessFunction": "creative-production",
+   "slice": "design-and-brand"
+  },
+  {
+   "slug": "avatar-video",
+   "name": "Presenter and avatar video",
+   "description": "Turn scripts into presenter-led video.",
+   "businessFunction": "creative-production",
+   "slice": "video-generation"
+  },
+  {
+   "slug": "video-editing",
+   "name": "Video editing and post-production",
+   "description": "Cut, clean, colour and finish footage.",
+   "businessFunction": "creative-production",
+   "slice": "video-editing"
+  },
+  {
+   "slug": "clip-repurposing",
+   "name": "Clips from long recordings",
+   "description": "Find and format the best moments.",
+   "businessFunction": "creative-production",
+   "slice": "video-editing"
+  },
+  {
+   "slug": "audio-cleanup",
+   "name": "Audio clean-up and podcast production",
+   "description": "Remove noise and finish spoken audio.",
+   "businessFunction": "creative-production",
+   "slice": "voice-and-audio"
+  },
+  {
+   "slug": "music-production",
+   "name": "Mixing, mastering and stems",
+   "description": "Separate, mix, master and practise with real audio.",
+   "businessFunction": "creative-production",
+   "slice": "music"
+  },
+  {
+   "slug": "live-interpretation",
+   "name": "Live interpretation and captions",
+   "description": "Understand each other live across languages.",
+   "businessFunction": "creative-production",
+   "slice": "localisation"
+  },
+  {
+   "slug": "3d-asset-creation",
+   "name": "3D models and textures",
+   "description": "Make usable 3D assets.",
+   "businessFunction": "creative-production",
+   "slice": "three-d-and-games"
+  },
+  {
+   "slug": "motion-capture-and-animation",
+   "name": "Motion capture and animation",
+   "description": "Animate from video or text.",
+   "businessFunction": "creative-production",
+   "slice": "three-d-and-games"
+  },
+  {
+   "slug": "game-development",
+   "name": "Game development and characters",
+   "description": "Build, test and voice games.",
+   "businessFunction": "creative-production",
+   "slice": "three-d-and-games"
+  },
+  {
+   "slug": "book-and-script-writing",
+   "name": "Books and scripts",
+   "description": "Plan, draft and analyse long fiction and screenplays.",
+   "businessFunction": "creative-production",
+   "slice": "writing-and-publishing"
+  },
+  {
+   "slug": "originality-checking",
+   "name": "Originality and rights checks",
+   "description": "Check plagiarism, AI text and licensing.",
+   "businessFunction": "creative-production",
+   "slice": "writing-and-publishing"
+  },
+  {
+   "slug": "clinical-documentation",
+   "name": "Clinical documentation",
+   "description": "Turn consultations into notes in the patient record.",
+   "businessFunction": "clinical-care",
+   "slice": "clinical-documentation"
+  },
+  {
+   "slug": "clinical-decision-support",
+   "name": "Clinical evidence at the point of care",
+   "description": "Find trusted, cited medical answers.",
+   "businessFunction": "clinical-care",
+   "slice": "clinical-documentation"
+  },
+  {
+   "slug": "medical-imaging-analysis",
+   "name": "Medical image analysis",
+   "description": "Flag findings on scans for a clinician.",
+   "businessFunction": "clinical-care",
+   "slice": "medical-imaging"
+  },
+  {
+   "slug": "pathology-and-lab-analysis",
+   "name": "Pathology and lab analysis",
+   "description": "Analyse slides, ECGs and lab signals.",
+   "businessFunction": "clinical-care",
+   "slice": "medical-imaging"
+  },
+  {
+   "slug": "remote-patient-monitoring",
+   "name": "Remote patient monitoring",
+   "description": "Detect deterioration at home or on wards.",
+   "businessFunction": "clinical-care",
+   "slice": "medical-imaging"
+  },
+  {
+   "slug": "medical-coding-and-billing",
+   "name": "Medical coding and billing",
+   "description": "Code, submit and appeal claims.",
+   "businessFunction": "clinical-care",
+   "slice": "healthcare-administration"
+  },
+  {
+   "slug": "patient-access",
+   "name": "Patient booking and intake",
+   "description": "Book, triage and prepare patients.",
+   "businessFunction": "clinical-care",
+   "slice": "healthcare-administration"
+  },
+  {
+   "slug": "prior-authorisation",
+   "name": "Prior authorisation",
+   "description": "Assemble and chase approvals.",
+   "businessFunction": "clinical-care",
+   "slice": "healthcare-administration"
+  },
+  {
+   "slug": "drug-discovery",
+   "name": "Drug and protein discovery",
+   "description": "Predict structures and rank molecules.",
+   "businessFunction": "clinical-care",
+   "slice": "life-sciences"
+  },
+  {
+   "slug": "clinical-trial-operations",
+   "name": "Clinical trials",
+   "description": "Match patients and run trials.",
+   "businessFunction": "clinical-care",
+   "slice": "life-sciences"
+  },
+  {
+   "slug": "lab-automation-and-analysis",
+   "name": "Lab data and experiments",
+   "description": "Plan, record and analyse experiments.",
+   "businessFunction": "clinical-care",
+   "slice": "life-sciences"
+  },
+  {
+   "slug": "dental-imaging",
+   "name": "Dental imaging and planning",
+   "description": "Detect and plan from dental scans.",
+   "businessFunction": "clinical-care",
+   "slice": "dental-and-veterinary"
+  },
+  {
+   "slug": "veterinary-care",
+   "name": "Veterinary notes and diagnostics",
+   "description": "Record and diagnose animal patients.",
+   "businessFunction": "clinical-care",
+   "slice": "dental-and-veterinary"
+  },
+  {
+   "slug": "mental-wellbeing",
+   "name": "Mental wellbeing support",
+   "description": "Structured, evidence-based self-help.",
+   "businessFunction": "personal",
+   "slice": "wellbeing-and-health"
+  },
+  {
+   "slug": "sleep-and-chronic-conditions",
+   "name": "Sleep and long-term conditions",
+   "description": "Track and manage a condition.",
+   "businessFunction": "personal",
+   "slice": "wellbeing-and-health"
+  },
+  {
+   "slug": "symptom-and-skin-checks",
+   "name": "Symptom and skin checks",
+   "description": "Decide whether to seek care.",
+   "businessFunction": "personal",
+   "slice": "wellbeing-and-health"
+  },
+  {
+   "slug": "training-plans",
+   "name": "Training plans and form feedback",
+   "description": "Adapt workouts and correct movement.",
+   "businessFunction": "personal",
+   "slice": "fitness-and-nutrition"
+  },
+  {
+   "slug": "nutrition-tracking",
+   "name": "Nutrition tracking",
+   "description": "Log and understand food.",
+   "businessFunction": "personal",
+   "slice": "fitness-and-nutrition"
+  },
+  {
+   "slug": "visual-inspection",
+   "name": "Visual quality inspection",
+   "description": "Find defects on the line.",
+   "businessFunction": "production-and-field",
+   "slice": "manufacturing"
+  },
+  {
+   "slug": "predictive-maintenance",
+   "name": "Predictive maintenance",
+   "description": "Predict machine failure.",
+   "businessFunction": "production-and-field",
+   "slice": "manufacturing"
+  },
+  {
+   "slug": "production-optimisation",
+   "name": "Production scheduling and optimisation",
+   "description": "Raise throughput and cut waste.",
+   "businessFunction": "production-and-field",
+   "slice": "manufacturing"
+  },
+  {
+   "slug": "generative-design",
+   "name": "CAD and generative design",
+   "description": "Create and modify engineering geometry.",
+   "businessFunction": "production-and-field",
+   "slice": "engineering-and-cad"
+  },
+  {
+   "slug": "engineering-simulation",
+   "name": "Simulation",
+   "description": "Predict physical behaviour quickly.",
+   "businessFunction": "production-and-field",
+   "slice": "engineering-and-cad"
+  },
+  {
+   "slug": "electronics-design",
+   "name": "Electronics and PCB design",
+   "description": "Lay out and check boards and chips.",
+   "businessFunction": "production-and-field",
+   "slice": "engineering-and-cad"
+  },
+  {
+   "slug": "route-optimisation",
+   "name": "Route and fleet optimisation",
+   "description": "Plan deliveries and drivers.",
+   "businessFunction": "production-and-field",
+   "slice": "logistics"
+  },
+  {
+   "slug": "freight-and-customs",
+   "name": "Freight and customs",
+   "description": "Quote, book and clear shipments.",
+   "businessFunction": "production-and-field",
+   "slice": "logistics"
+  },
+  {
+   "slug": "supply-chain-visibility",
+   "name": "Supply chain visibility and warehousing",
+   "description": "Predict delays and run warehouses.",
+   "businessFunction": "production-and-field",
+   "slice": "logistics"
+  },
+  {
+   "slug": "construction-takeoff",
+   "name": "Takeoff and estimating",
+   "description": "Measure drawings and price work.",
+   "businessFunction": "production-and-field",
+   "slice": "construction"
+  },
+  {
+   "slug": "site-progress-and-safety",
+   "name": "Site progress and safety",
+   "description": "Compare site to plan and spot hazards.",
+   "businessFunction": "production-and-field",
+   "slice": "construction"
+  },
+  {
+   "slug": "construction-planning",
+   "name": "Construction scheduling and documents",
+   "description": "Plan, check drawings and manage submittals.",
+   "businessFunction": "production-and-field",
+   "slice": "construction"
+  },
+  {
+   "slug": "building-design",
+   "name": "Building and site design",
+   "description": "Test massing, layouts and performance.",
+   "businessFunction": "creative-production",
+   "slice": "architecture-and-interiors"
+  },
+  {
+   "slug": "interior-and-space-visualisation",
+   "name": "Interior visualisation",
+   "description": "See a real room redesigned.",
+   "businessFunction": "creative-production",
+   "slice": "architecture-and-interiors"
+  },
+  {
+   "slug": "property-valuation",
+   "name": "Property valuation and sourcing",
+   "description": "Value and find property from live data.",
+   "businessFunction": "sales",
+   "slice": "real-estate"
+  },
+  {
+   "slug": "property-marketing",
+   "name": "Property marketing",
+   "description": "Stage, tour and list homes.",
+   "businessFunction": "sales",
+   "slice": "real-estate"
+  },
+  {
+   "slug": "tenant-and-lease-management",
+   "name": "Tenants and leases",
+   "description": "Answer, screen and abstract leases.",
+   "businessFunction": "sales",
+   "slice": "real-estate"
+  },
+  {
+   "slug": "crop-monitoring",
+   "name": "Crop and field monitoring",
+   "description": "Spot pests, stress and yield risk.",
+   "businessFunction": "production-and-field",
+   "slice": "agriculture"
+  },
+  {
+   "slug": "livestock-monitoring",
+   "name": "Livestock and fish monitoring",
+   "description": "Watch animal health.",
+   "businessFunction": "production-and-field",
+   "slice": "agriculture"
+  },
+  {
+   "slug": "farm-automation",
+   "name": "Farm machines and precision inputs",
+   "description": "Weed, spray and harvest selectively.",
+   "businessFunction": "production-and-field",
+   "slice": "agriculture"
+  },
+  {
+   "slug": "carbon-accounting",
+   "name": "Carbon accounting and reporting",
+   "description": "Measure and report emissions.",
+   "businessFunction": "production-and-field",
+   "slice": "energy-and-climate"
+  },
+  {
+   "slug": "energy-optimisation",
+   "name": "Energy optimisation and forecasting",
+   "description": "Cut use and predict supply.",
+   "businessFunction": "production-and-field",
+   "slice": "energy-and-climate"
+  },
+  {
+   "slug": "climate-risk",
+   "name": "Climate and weather risk",
+   "description": "Assess physical risk to places.",
+   "businessFunction": "production-and-field",
+   "slice": "energy-and-climate"
+  },
+  {
+   "slug": "claims-processing",
+   "name": "Claims processing",
+   "description": "Assess damage and settle claims.",
+   "businessFunction": "operations",
+   "slice": "insurance"
+  },
+  {
+   "slug": "underwriting",
+   "name": "Underwriting and submissions",
+   "description": "Price and triage risk.",
+   "businessFunction": "operations",
+   "slice": "insurance"
+  },
+  {
+   "slug": "fraud-detection",
+   "name": "Payment fraud detection",
+   "description": "Stop bad transactions.",
+   "businessFunction": "operations",
+   "slice": "banking-and-fraud"
+  },
+  {
+   "slug": "identity-and-aml",
+   "name": "Identity checks and money laundering",
+   "description": "Verify people and screen risk.",
+   "businessFunction": "operations",
+   "slice": "banking-and-fraud"
+  },
+  {
+   "slug": "credit-decisions",
+   "name": "Credit decisions",
+   "description": "Assess lending risk.",
+   "businessFunction": "operations",
+   "slice": "banking-and-fraud"
+  },
+  {
+   "slug": "portfolio-and-trading-research",
+   "name": "Portfolio and trading research",
+   "description": "Screen, test and monitor investments.",
+   "businessFunction": "finance",
+   "slice": "investing"
+  },
+  {
+   "slug": "revenue-management",
+   "name": "Hotel revenue management",
+   "description": "Set room rates from demand.",
+   "businessFunction": "operations",
+   "slice": "hospitality-and-travel"
+  },
+  {
+   "slug": "restaurant-operations",
+   "name": "Restaurant operations",
+   "description": "Cut waste, take orders and plan prep.",
+   "businessFunction": "operations",
+   "slice": "hospitality-and-travel"
+  },
+  {
+   "slug": "guest-service",
+   "name": "Guest messaging and concierge",
+   "description": "Answer and upsell guests.",
+   "businessFunction": "operations",
+   "slice": "hospitality-and-travel"
+  },
+  {
+   "slug": "job-quoting-and-dispatch",
+   "name": "Quoting and dispatch",
+   "description": "Price jobs and send the right person.",
+   "businessFunction": "operations",
+   "slice": "local-and-field-services"
+  },
+  {
+   "slug": "local-reputation",
+   "name": "Reviews and local reputation",
+   "description": "Win and answer reviews.",
+   "businessFunction": "operations",
+   "slice": "local-and-field-services"
+  },
+  {
+   "slug": "appointment-businesses",
+   "name": "Appointment businesses",
+   "description": "Fill and protect the diary.",
+   "businessFunction": "operations",
+   "slice": "local-and-field-services"
+  },
+  {
+   "slug": "store-analytics",
+   "name": "Store and shelf analytics",
+   "description": "See footfall, shelves and shrink.",
+   "businessFunction": "operations",
+   "slice": "physical-retail"
+  },
+  {
+   "slug": "retail-merchandising",
+   "name": "Assortment and merchandising",
+   "description": "Choose ranges and layouts.",
+   "businessFunction": "operations",
+   "slice": "physical-retail"
+  },
+  {
+   "slug": "lesson-planning",
+   "name": "Lesson planning and classroom resources",
+   "description": "Prepare curriculum-aligned lessons.",
+   "businessFunction": "teaching-and-research",
+   "slice": "teaching"
+  },
+  {
+   "slug": "marking-and-feedback",
+   "name": "Marking and feedback",
+   "description": "Grade consistently and quickly.",
+   "businessFunction": "teaching-and-research",
+   "slice": "teaching"
+  },
+  {
+   "slug": "learning-support-needs",
+   "name": "Reading and learning support",
+   "description": "Help pupils who need more.",
+   "businessFunction": "teaching-and-research",
+   "slice": "teaching"
+  },
+  {
+   "slug": "tutoring",
+   "name": "Tutoring and exam practice",
+   "description": "Learn a subject step by step.",
+   "businessFunction": "teaching-and-research",
+   "slice": "studying-and-languages"
+  },
+  {
+   "slug": "language-learning",
+   "name": "Language learning",
+   "description": "Practise speaking and listening.",
+   "businessFunction": "teaching-and-research",
+   "slice": "studying-and-languages"
+  },
+  {
+   "slug": "scientific-data-analysis",
+   "name": "Scientific data and image analysis",
+   "description": "Analyse experimental data.",
+   "businessFunction": "teaching-and-research",
+   "slice": "academic-research"
+  },
+  {
+   "slug": "qualitative-analysis",
+   "name": "Interviews and qualitative analysis",
+   "description": "Code and compare transcripts.",
+   "businessFunction": "teaching-and-research",
+   "slice": "academic-research"
+  },
+  {
+   "slug": "grants-and-fundraising",
+   "name": "Grants and fundraising",
+   "description": "Find funders and donors.",
+   "businessFunction": "operations",
+   "slice": "public-and-nonprofit"
+  },
+  {
+   "slug": "citizen-services",
+   "name": "Citizen services and casework",
+   "description": "Serve residents and process cases.",
+   "businessFunction": "operations",
+   "slice": "public-and-nonprofit"
+  },
+  {
+   "slug": "emergency-response",
+   "name": "Emergency and disaster response",
+   "description": "Detect and coordinate incidents.",
+   "businessFunction": "operations",
+   "slice": "public-and-nonprofit"
+  },
+  {
+   "slug": "fact-checking-and-verification",
+   "name": "Fact checking and media verification",
+   "description": "Check claims, images and voices.",
+   "businessFunction": "creative-production",
+   "slice": "journalism-and-media"
+  },
+  {
+   "slug": "media-monitoring",
+   "name": "Media monitoring and archives",
+   "description": "Search and track broadcast and print.",
+   "businessFunction": "creative-production",
+   "slice": "journalism-and-media"
+  },
+  {
+   "slug": "geospatial-analysis",
+   "name": "Satellite and map analysis",
+   "description": "Detect change on the ground.",
+   "businessFunction": "production-and-field",
+   "slice": "geospatial-and-drones"
+  },
+  {
+   "slug": "drone-inspection",
+   "name": "Drone and asset inspection",
+   "description": "Inspect structures safely.",
+   "businessFunction": "production-and-field",
+   "slice": "geospatial-and-drones"
+  },
+  {
+   "slug": "vehicle-and-fleet-safety",
+   "name": "Vehicle and fleet safety",
+   "description": "Prevent crashes and assess vehicles.",
+   "businessFunction": "production-and-field",
+   "slice": "geospatial-and-drones"
+  },
+  {
+   "slug": "vision-assistance",
+   "name": "Help with sight",
+   "description": "Describe and navigate the world.",
+   "businessFunction": "personal",
+   "slice": "accessibility"
+  },
+  {
+   "slug": "hearing-and-speech-assistance",
+   "name": "Help with hearing and speech",
+   "description": "Caption, speak and be understood.",
+   "businessFunction": "personal",
+   "slice": "accessibility"
+  },
+  {
+   "slug": "accessible-content",
+   "name": "Accessible documents and sites",
+   "description": "Make content usable by everyone.",
+   "businessFunction": "personal",
+   "slice": "accessibility"
+  },
+  {
+   "slug": "email-management",
+   "name": "Email triage",
+   "description": "Reach the mail that matters.",
+   "businessFunction": "personal",
+   "slice": "personal-productivity"
+  },
+  {
+   "slug": "calendar-and-time-planning",
+   "name": "Calendar and time planning",
+   "description": "Protect time automatically.",
+   "businessFunction": "personal",
+   "slice": "personal-productivity"
+  },
+  {
+   "slug": "dictation",
+   "name": "Dictation and voice notes",
+   "description": "Write by speaking anywhere.",
+   "businessFunction": "personal",
+   "slice": "personal-productivity"
+  },
+  {
+   "slug": "personal-knowledge",
+   "name": "Personal notes and memory",
+   "description": "Save and find what you read and think.",
+   "businessFunction": "personal",
+   "slice": "personal-productivity"
+  },
+  {
+   "slug": "personal-finance",
+   "name": "Personal finance",
+   "description": "Budget, invest and cut bills.",
+   "businessFunction": "personal",
+   "slice": "personal-money-and-admin"
+  },
+  {
+   "slug": "consumer-rights-and-admin",
+   "name": "Claims, forms and life admin",
+   "description": "Fight bills and complete paperwork.",
+   "businessFunction": "personal",
+   "slice": "personal-money-and-admin"
+  },
+  {
+   "slug": "job-search",
+   "name": "Job search and careers",
+   "description": "Find and prepare for jobs.",
+   "businessFunction": "personal",
+   "slice": "personal-money-and-admin"
+  },
+  {
+   "slug": "trip-planning",
+   "name": "Trip planning and travel deals",
+   "description": "Plan and book with live data.",
+   "businessFunction": "personal",
+   "slice": "home-travel-and-family"
+  },
+  {
+   "slug": "home-and-garden",
+   "name": "Home, garden and repairs",
+   "description": "Identify, fix and plan.",
+   "businessFunction": "personal",
+   "slice": "home-travel-and-family"
+  },
+  {
+   "slug": "family-and-care",
+   "name": "Family, parenting and elder care",
+   "description": "Look after people.",
+   "businessFunction": "personal",
+   "slice": "home-travel-and-family"
+  },
+  {
+   "slug": "identify-nature-and-objects",
+   "name": "Identify plants, animals and objects",
+   "description": "Name what is in front of you.",
+   "businessFunction": "personal",
+   "slice": "home-travel-and-family"
+  },
+  {
+   "slug": "indian-language-ai",
+   "name": "Indian language speech and text",
+   "description": "Serve people in Indian languages.",
+   "businessFunction": "operations",
+   "slice": "region-india"
+  },
+  {
+   "slug": "india-business-operations",
+   "name": "Indian business operations",
+   "description": "GST, UPI, WhatsApp commerce and local rules.",
+   "businessFunction": "operations",
+   "slice": "region-india"
+  },
+  {
+   "slug": "east-asian-language-ai",
+   "name": "East Asian language AI",
+   "description": "Work natively in Chinese, Japanese or Korean.",
+   "businessFunction": "operations",
+   "slice": "region-east-asia"
+  },
+  {
+   "slug": "east-asia-business-operations",
+   "name": "East Asian business operations",
+   "description": "Local platforms, rules and commerce.",
+   "businessFunction": "operations",
+   "slice": "region-east-asia"
+  },
+  {
+   "slug": "southeast-asia-business",
+   "name": "Southeast Asian and Oceanian business",
+   "description": "Local languages, commerce and rules.",
+   "businessFunction": "operations",
+   "slice": "region-southeast-asia"
+  },
+  {
+   "slug": "arabic-language-ai",
+   "name": "Arabic language AI",
+   "description": "Work in Arabic and its dialects.",
+   "businessFunction": "operations",
+   "slice": "region-mena"
+  },
+  {
+   "slug": "mena-business-operations",
+   "name": "Middle Eastern business operations",
+   "description": "Local rules, commerce and services.",
+   "businessFunction": "operations",
+   "slice": "region-mena"
+  },
+  {
+   "slug": "african-language-ai",
+   "name": "African language AI",
+   "description": "Serve people in African languages.",
+   "businessFunction": "operations",
+   "slice": "region-africa"
+  },
+  {
+   "slug": "africa-business-operations",
+   "name": "African business, health and farming",
+   "description": "Work with local conditions.",
+   "businessFunction": "operations",
+   "slice": "region-africa"
+  },
+  {
+   "slug": "latin-america-business",
+   "name": "Latin American business",
+   "description": "WhatsApp, e-invoicing, Pix, Spanish and Portuguese.",
+   "businessFunction": "operations",
+   "slice": "region-latin-america"
+  },
+  {
+   "slug": "european-sovereign-ai",
+   "name": "European and sovereign AI",
+   "description": "Keep data and models under European control.",
+   "businessFunction": "operations",
+   "slice": "region-europe"
+  },
+  {
+   "slug": "europe-business-operations",
+   "name": "European business operations",
+   "description": "E-invoicing, multi-country rules and languages.",
+   "businessFunction": "operations",
+   "slice": "region-europe"
+  }
+ ],
+ "slices": [
+  {
+   "id": "support-agents",
+   "name": "Customer support agents",
+   "target": 13,
+   "useCases": [
+    "ai-customer-service-agents",
+    "customer-support",
+    "help-desk-automation"
+   ]
+  },
+  {
+   "id": "phone-voice-agents",
+   "name": "Phone answering and call centres",
+   "target": 13,
+   "useCases": [
+    "phone-answering",
+    "call-centre-quality"
+   ]
+  },
+  {
+   "id": "sales-prospecting",
+   "name": "Finding and contacting buyers",
+   "target": 13,
+   "useCases": [
+    "lead-enrichment",
+    "sales-outreach",
+    "sales-email-personalization"
+   ]
+  },
+  {
+   "id": "sales-execution",
+   "name": "Running deals",
+   "target": 16,
+   "useCases": [
+    "crm-update-automation",
+    "sales-and-service-agents",
+    "sales-call-coaching",
+    "proposal-and-rfp-response"
+   ]
+  },
+  {
+   "id": "search-visibility",
+   "name": "Search and AI visibility",
+   "target": 13,
+   "useCases": [
+    "seo-content",
+    "ai-search-visibility"
+   ]
+  },
+  {
+   "id": "social-and-influence",
+   "name": "Social media and influence",
+   "target": 13,
+   "useCases": [
+    "social-media-content",
+    "social-listening",
+    "influencer-discovery"
+   ]
+  },
+  {
+   "id": "advertising",
+   "name": "Advertising",
+   "target": 13,
+   "useCases": [
+    "ad-creative-production",
+    "ad-spend-optimisation"
+   ]
+  },
+  {
+   "id": "ecommerce-growth",
+   "name": "Selling more online",
+   "target": 13,
+   "useCases": [
+    "product-photography",
+    "store-search-and-personalisation",
+    "product-catalogue-content"
+   ]
+  },
+  {
+   "id": "ecommerce-operations",
+   "name": "Stock, pricing and returns",
+   "target": 13,
+   "useCases": [
+    "demand-forecasting",
+    "dynamic-pricing",
+    "returns-and-order-fraud"
+   ]
+  },
+  {
+   "id": "customer-insight",
+   "name": "Customer and market insight",
+   "target": 13,
+   "useCases": [
+    "customer-feedback-analysis",
+    "user-research",
+    "consumer-market-research"
+   ]
+  },
+  {
+   "id": "bookkeeping-and-payables",
+   "name": "Bookkeeping and payables",
+   "target": 16,
+   "useCases": [
+    "accounts-payable-automation",
+    "spend-policy-review",
+    "bookkeeping",
+    "accounts-receivable"
+   ]
+  },
+  {
+   "id": "financial-planning",
+   "name": "Financial planning and treasury",
+   "target": 13,
+   "useCases": [
+    "fp-a-reporting",
+    "cash-flow-forecasting"
+   ]
+  },
+  {
+   "id": "tax-and-audit",
+   "name": "Tax and audit",
+   "target": 13,
+   "useCases": [
+    "tax-compliance",
+    "audit-automation"
+   ]
+  },
+  {
+   "id": "legal-contracts-research",
+   "name": "Contracts and legal research",
+   "target": 13,
+   "useCases": [
+    "contract-review",
+    "legal-research"
+   ]
+  },
+  {
+   "id": "legal-disputes-ip",
+   "name": "Disputes, discovery and IP",
+   "target": 13,
+   "useCases": [
+    "ediscovery-review",
+    "patent-and-trademark-search",
+    "litigation-preparation"
+   ]
+  },
+  {
+   "id": "compliance-and-risk",
+   "name": "Compliance and risk",
+   "target": 16,
+   "useCases": [
+    "compliance-automation",
+    "compliance-evidence-collection",
+    "third-party-risk",
+    "regulatory-monitoring"
+   ]
+  },
+  {
+   "id": "recruiting",
+   "name": "Recruiting",
+   "target": 13,
+   "useCases": [
+    "recruiting-automation",
+    "recruiting-support",
+    "talent-intelligence"
+   ]
+  },
+  {
+   "id": "people-operations",
+   "name": "People operations",
+   "target": 13,
+   "useCases": [
+    "workforce-scheduling",
+    "employee-support",
+    "engagement-and-performance"
+   ]
+  },
+  {
+   "id": "workplace-learning",
+   "name": "Workplace learning",
+   "target": 13,
+   "useCases": [
+    "learning-and-enablement",
+    "training-content",
+    "roleplay-practice"
+   ]
+  },
+  {
+   "id": "meetings-and-transcription",
+   "name": "Meetings and transcription",
+   "target": 13,
+   "useCases": [
+    "meeting-summaries",
+    "audio-transcription"
+   ]
+  },
+  {
+   "id": "knowledge-and-search",
+   "name": "Company knowledge and search",
+   "target": 16,
+   "useCases": [
+    "internal-knowledge-search",
+    "enterprise-knowledge-search",
+    "knowledge-management",
+    "web-research"
+   ]
+  },
+  {
+   "id": "workflow-automation",
+   "name": "Workflow and browser automation",
+   "target": 13,
+   "useCases": [
+    "workflow-automation",
+    "browser-and-desktop-automation"
+   ]
+  },
+  {
+   "id": "document-processing",
+   "name": "Document processing",
+   "target": 13,
+   "useCases": [
+    "document-extraction",
+    "idp-forms-and-records"
+   ]
+  },
+  {
+   "id": "data-and-bi",
+   "name": "Data analysis and BI",
+   "target": 16,
+   "useCases": [
+    "data-analysis",
+    "bi-dashboard-analysis",
+    "spreadsheet-automation",
+    "executive-reporting",
+    "predictive-modelling"
+   ]
+  },
+  {
+   "id": "data-and-ml-engineering",
+   "name": "Data and ML engineering",
+   "target": 13,
+   "useCases": [
+    "data-engineering-assistance",
+    "data-labelling",
+    "ml-monitoring"
+   ]
+  },
+  {
+   "id": "ai-infrastructure",
+   "name": "Building with AI",
+   "target": 13,
+   "useCases": [
+    "model-hosting",
+    "agent-building",
+    "speech-and-vision-apis"
+   ]
+  },
+  {
+   "id": "app-building",
+   "name": "App building",
+   "target": 13,
+   "useCases": [
+    "app-prototyping",
+    "internal-tool-generation"
+   ]
+  },
+  {
+   "id": "coding",
+   "name": "Coding and code review",
+   "target": 16,
+   "useCases": [
+    "code-generation",
+    "software-engineering-agents",
+    "code-review",
+    "legacy-modernisation"
+   ]
+  },
+  {
+   "id": "testing-and-operations",
+   "name": "Testing and IT operations",
+   "target": 13,
+   "useCases": [
+    "test-automation",
+    "incident-response",
+    "it-service-management"
+   ]
+  },
+  {
+   "id": "cyber-security",
+   "name": "Cyber security",
+   "target": 16,
+   "useCases": [
+    "ai-code-security-review",
+    "threat-detection",
+    "phishing-and-email-security",
+    "penetration-testing"
+   ]
+  },
+  {
+   "id": "image-creation",
+   "name": "Image creation and editing",
+   "target": 13,
+   "useCases": [
+    "image-creation",
+    "design-assets",
+    "photo-editing"
+   ]
+  },
+  {
+   "id": "design-and-brand",
+   "name": "Design, brand and slides",
+   "target": 16,
+   "useCases": [
+    "presentation-creation",
+    "governed-brand-content",
+    "interface-design",
+    "vector-and-logo-design"
+   ]
+  },
+  {
+   "id": "video-generation",
+   "name": "Video generation",
+   "target": 13,
+   "useCases": [
+    "video-generation",
+    "avatar-video"
+   ]
+  },
+  {
+   "id": "video-editing",
+   "name": "Video editing and repurposing",
+   "target": 13,
+   "useCases": [
+    "video-editing",
+    "clip-repurposing"
+   ]
+  },
+  {
+   "id": "voice-and-audio",
+   "name": "Voice and audio production",
+   "target": 13,
+   "useCases": [
+    "voice-generation",
+    "audio-cleanup"
+   ]
+  },
+  {
+   "id": "music",
+   "name": "Music",
+   "target": 13,
+   "useCases": [
+    "music-generation",
+    "music-production"
+   ]
+  },
+  {
+   "id": "localisation",
+   "name": "Translation and dubbing",
+   "target": 16,
+   "useCases": [
+    "translation-and-localization",
+    "video-localization",
+    "voice-dubbing",
+    "live-interpretation"
+   ]
+  },
+  {
+   "id": "three-d-and-games",
+   "name": "3D, animation and games",
+   "target": 13,
+   "useCases": [
+    "3d-asset-creation",
+    "motion-capture-and-animation",
+    "game-development"
+   ]
+  },
+  {
+   "id": "writing-and-publishing",
+   "name": "Writing and publishing",
+   "target": 16,
+   "useCases": [
+    "writing-assistant",
+    "copywriting",
+    "book-and-script-writing",
+    "originality-checking"
+   ]
+  },
+  {
+   "id": "clinical-documentation",
+   "name": "Clinical notes",
+   "target": 13,
+   "useCases": [
+    "clinical-documentation",
+    "clinical-decision-support"
+   ]
+  },
+  {
+   "id": "medical-imaging",
+   "name": "Medical imaging and diagnostics",
+   "target": 13,
+   "useCases": [
+    "medical-imaging-analysis",
+    "pathology-and-lab-analysis",
+    "remote-patient-monitoring"
+   ]
+  },
+  {
+   "id": "healthcare-administration",
+   "name": "Healthcare administration",
+   "target": 13,
+   "useCases": [
+    "medical-coding-and-billing",
+    "patient-access",
+    "prior-authorisation"
+   ]
+  },
+  {
+   "id": "life-sciences",
+   "name": "Drug discovery and labs",
+   "target": 13,
+   "useCases": [
+    "drug-discovery",
+    "clinical-trial-operations",
+    "lab-automation-and-analysis"
+   ]
+  },
+  {
+   "id": "dental-and-veterinary",
+   "name": "Dental and veterinary",
+   "target": 13,
+   "useCases": [
+    "dental-imaging",
+    "veterinary-care"
+   ]
+  },
+  {
+   "id": "wellbeing-and-health",
+   "name": "Personal health and wellbeing",
+   "target": 13,
+   "useCases": [
+    "mental-wellbeing",
+    "sleep-and-chronic-conditions",
+    "symptom-and-skin-checks"
+   ]
+  },
+  {
+   "id": "fitness-and-nutrition",
+   "name": "Fitness and nutrition",
+   "target": 13,
+   "useCases": [
+    "training-plans",
+    "nutrition-tracking"
+   ]
+  },
+  {
+   "id": "manufacturing",
+   "name": "Manufacturing",
+   "target": 13,
+   "useCases": [
+    "visual-inspection",
+    "predictive-maintenance",
+    "production-optimisation"
+   ]
+  },
+  {
+   "id": "engineering-and-cad",
+   "name": "Engineering and CAD",
+   "target": 13,
+   "useCases": [
+    "generative-design",
+    "engineering-simulation",
+    "electronics-design"
+   ]
+  },
+  {
+   "id": "logistics",
+   "name": "Logistics and supply chain",
+   "target": 13,
+   "useCases": [
+    "route-optimisation",
+    "freight-and-customs",
+    "supply-chain-visibility"
+   ]
+  },
+  {
+   "id": "construction",
+   "name": "Construction",
+   "target": 13,
+   "useCases": [
+    "construction-takeoff",
+    "site-progress-and-safety",
+    "construction-planning"
+   ]
+  },
+  {
+   "id": "architecture-and-interiors",
+   "name": "Architecture and interiors",
+   "target": 13,
+   "useCases": [
+    "building-design",
+    "interior-and-space-visualisation"
+   ]
+  },
+  {
+   "id": "real-estate",
+   "name": "Property sales and management",
+   "target": 13,
+   "useCases": [
+    "property-valuation",
+    "property-marketing",
+    "tenant-and-lease-management"
+   ]
+  },
+  {
+   "id": "agriculture",
+   "name": "Agriculture",
+   "target": 13,
+   "useCases": [
+    "crop-monitoring",
+    "livestock-monitoring",
+    "farm-automation"
+   ]
+  },
+  {
+   "id": "energy-and-climate",
+   "name": "Energy and climate",
+   "target": 13,
+   "useCases": [
+    "carbon-accounting",
+    "energy-optimisation",
+    "climate-risk"
+   ]
+  },
+  {
+   "id": "insurance",
+   "name": "Insurance",
+   "target": 13,
+   "useCases": [
+    "claims-processing",
+    "underwriting"
+   ]
+  },
+  {
+   "id": "banking-and-fraud",
+   "name": "Banking, lending and fraud",
+   "target": 13,
+   "useCases": [
+    "fraud-detection",
+    "identity-and-aml",
+    "credit-decisions"
+   ]
+  },
+  {
+   "id": "investing",
+   "name": "Investing and deals",
+   "target": 13,
+   "useCases": [
+    "market-intelligence",
+    "diligence-document-analysis",
+    "portfolio-and-trading-research"
+   ]
+  },
+  {
+   "id": "hospitality-and-travel",
+   "name": "Hospitality, restaurants and travel",
+   "target": 13,
+   "useCases": [
+    "revenue-management",
+    "restaurant-operations",
+    "guest-service"
+   ]
+  },
+  {
+   "id": "local-and-field-services",
+   "name": "Local and field services",
+   "target": 13,
+   "useCases": [
+    "job-quoting-and-dispatch",
+    "local-reputation",
+    "appointment-businesses"
+   ]
+  },
+  {
+   "id": "physical-retail",
+   "name": "Shops and physical retail",
+   "target": 13,
+   "useCases": [
+    "store-analytics",
+    "retail-merchandising"
+   ]
+  },
+  {
+   "id": "teaching",
+   "name": "Teaching",
+   "target": 13,
+   "useCases": [
+    "lesson-planning",
+    "marking-and-feedback",
+    "learning-support-needs"
+   ]
+  },
+  {
+   "id": "studying-and-languages",
+   "name": "Studying and languages",
+   "target": 13,
+   "useCases": [
+    "tutoring",
+    "language-learning"
+   ]
+  },
+  {
+   "id": "academic-research",
+   "name": "Academic research",
+   "target": 13,
+   "useCases": [
+    "research-synthesis",
+    "scientific-data-analysis",
+    "qualitative-analysis"
+   ]
+  },
+  {
+   "id": "public-and-nonprofit",
+   "name": "Public services and nonprofits",
+   "target": 13,
+   "useCases": [
+    "grants-and-fundraising",
+    "citizen-services",
+    "emergency-response"
+   ]
+  },
+  {
+   "id": "journalism-and-media",
+   "name": "Journalism and media",
+   "target": 13,
+   "useCases": [
+    "fact-checking-and-verification",
+    "media-monitoring"
+   ]
+  },
+  {
+   "id": "geospatial-and-drones",
+   "name": "Maps, satellites and drones",
+   "target": 13,
+   "useCases": [
+    "geospatial-analysis",
+    "drone-inspection",
+    "vehicle-and-fleet-safety"
+   ]
+  },
+  {
+   "id": "accessibility",
+   "name": "Accessibility",
+   "target": 13,
+   "useCases": [
+    "vision-assistance",
+    "hearing-and-speech-assistance",
+    "accessible-content"
+   ]
+  },
+  {
+   "id": "personal-productivity",
+   "name": "Email, calendar and dictation",
+   "target": 16,
+   "useCases": [
+    "email-management",
+    "calendar-and-time-planning",
+    "dictation",
+    "personal-knowledge"
+   ]
+  },
+  {
+   "id": "personal-money-and-admin",
+   "name": "Money and life admin",
+   "target": 13,
+   "useCases": [
+    "personal-finance",
+    "consumer-rights-and-admin",
+    "job-search"
+   ]
+  },
+  {
+   "id": "home-travel-and-family",
+   "name": "Home, travel and family",
+   "target": 16,
+   "useCases": [
+    "trip-planning",
+    "home-and-garden",
+    "family-and-care",
+    "identify-nature-and-objects"
+   ]
+  },
+  {
+   "id": "region-india",
+   "name": "India and South Asia",
+   "target": 13,
+   "useCases": [
+    "indian-language-ai",
+    "india-business-operations"
+   ]
+  },
+  {
+   "id": "region-east-asia",
+   "name": "China, Japan, Korea and Taiwan",
+   "target": 13,
+   "useCases": [
+    "east-asian-language-ai",
+    "east-asia-business-operations"
+   ]
+  },
+  {
+   "id": "region-southeast-asia",
+   "name": "Southeast Asia and Oceania",
+   "target": 13,
+   "useCases": [
+    "southeast-asia-business"
+   ]
+  },
+  {
+   "id": "region-mena",
+   "name": "Middle East and North Africa",
+   "target": 13,
+   "useCases": [
+    "arabic-language-ai",
+    "mena-business-operations"
+   ]
+  },
+  {
+   "id": "region-africa",
+   "name": "Sub-Saharan Africa",
+   "target": 13,
+   "useCases": [
+    "african-language-ai",
+    "africa-business-operations"
+   ]
+  },
+  {
+   "id": "region-latin-america",
+   "name": "Latin America",
+   "target": 13,
+   "useCases": [
+    "latin-america-business"
+   ]
+  },
+  {
+   "id": "region-europe",
+   "name": "Europe and the UK",
+   "target": 13,
+   "useCases": [
+    "european-sovereign-ai",
+    "europe-business-operations"
+   ]
+  }
+ ],
+ "baselines": [
+  "chatgpt",
+  "claude",
+  "gemini",
+  "microsoft-365-copilot"
+ ]
+}
