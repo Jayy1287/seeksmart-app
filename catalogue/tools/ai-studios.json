@@ -1,0 +1,78 @@
+{
+  "slug": "ai-studios",
+  "name": "AI Studios",
+  "vendor": "DeepBrain AI",
+  "websiteUrl": "https://www.aistudios.com",
+  "slice": "video-generation",
+  "categorySlug": "video",
+  "shortDescription": "Korean presenter-video maker used for news bulletins, bank kiosks and staff training.",
+  "longDescription": "AI Studios, made by DeepBrain AI in South Korea, turns a script, slides, document or web address into a video read by a realistic on-screen presenter. It offers more than 2,000 presenters, templates for news, teaching and marketing, dubbing into over 70 languages, and custom presenters made from a real person or invented for the purpose. A separate live version holds conversations on a screen or web page, which is how banks have used it at counters. Broadcasters feed it bulletins such as weather, where the format repeats daily. Individuals can start on a cheap plan, while larger organisations get learning-system export, quizzes and bulk production.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "Its presenter models are used on air and can produce a repeating bulletin in many languages from text alone. An assistant can write the bulletin but has no broadcast-style presenter or bulk video output.",
+    "assistantInstead": "For a one-off announcement, ask an assistant to tidy your wording and record yourself on a phone."
+  },
+  "bestFor": "Broadcasters, banks and training teams, especially in Korea and Japan, producing repeated presenter videos.",
+  "notFor": "Teams needing learning-system export or single sign-on without an Enterprise contract, or who want story scenes.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 29,
+  "pricingNote": "Free for three one-minute videos; Personal $29 a month ($24 billed annually), Team $69 a seat (from two seats), Enterprise by quote. Live avatars from $99 a month. Checked 20 December 2026.",
+  "integrations": [
+    "PowerPoint import",
+    "MCP",
+    "API",
+    "SCORM (Enterprise)"
+  ],
+  "alternatives": [
+    "HeyGen",
+    "Synthesia",
+    "D-ID"
+  ],
+  "useCases": [
+    {
+      "slug": "avatar-video",
+      "fitScore": 85,
+      "bestFor": "Regular bulletins and lessons with a consistent, realistic presenter.",
+      "limitations": "SCORM export, quizzes and bulk generation are only on Enterprise.",
+      "implementationNote": "Run one repeating bulletin for a month and have an editor approve each script before broadcast."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 68,
+      "bestFor": "Korean and Japanese organisations wanting a regional supplier for presenters and kiosks.",
+      "limitations": "It covers presenter video and conversation, not wider business processes.",
+      "implementationNote": "Ask for references from a local bank or broadcaster and check national AI labelling rules."
+    },
+    {
+      "slug": "video-localization",
+      "fitScore": 70,
+      "bestFor": "Dubbing presenter videos into other languages with matched lips.",
+      "limitations": "Editing translated scripts needs the Team plan.",
+      "implementationNote": "Have a fluent colleague approve names and figures in each language."
+    }
+  ],
+  "evidence": "CIO Korea reported that NEC built an automatic announcer video system with it for Japan's Ryukyu Asahi Broadcasting, intended for weather forecasts from January 2025.",
+  "sources": [
+    "https://www.aistudios.com/pricing",
+    "https://www.aistudios.com/ko/customers/tv-chosun",
+    "https://www.cio.com/article/3614199/%EB%94%A5%EB%B8%8C%EB%A0%88%EC%9D%B8ai-nec%EC%99%80-%ED%98%91%EB%A0%A5%ED%95%B4-%EB%A5%98%ED%81%90%EC%95%84%EC%82%AC%ED%9E%88-%EB%B0%A9%EC%86%A1%EC%97%90-ai-%EC%95%84%EB%82%98%EC%9A%B4%EC%84%9C.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

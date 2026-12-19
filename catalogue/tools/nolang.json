@@ -1,0 +1,82 @@
+{
+  "slug": "nolang",
+  "name": "NoLang",
+  "vendor": "Mavericks",
+  "websiteUrl": "https://no-lang.com",
+  "slice": "video-generation",
+  "categorySlug": "video",
+  "shortDescription": "Japanese service that turns text, PDFs, slides or web pages into narrated, subtitled explainer videos.",
+  "longDescription": "NoLang takes a sentence, a PDF, a PowerPoint file, a web address or a recording and returns a finished explainer with narration, subtitles and pictures in natural Japanese. An uploaded document is shown page by page while a voice explains it, and an on-screen character or a presenter made from one photo can be added. You correct the script, captions and images in an editor, then download the file or, on the higher plan, post it to social channels. It works in 34 languages, though Japanese is its strength, with more than 500 Japanese voices. Shops, clinics, schools and corporate training teams in Japan use it for manuals, recruitment clips and short adverts.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "specialised-model"
+    ],
+    "why": "It returns an edited, voiced and captioned Japanese video from a document, with over 500 Japanese voices and its own drawn characters. An assistant can write the Japanese script but leaves narration, timing and layout to you.",
+    "assistantInstead": "If the reader would be happy with a summary or slides, ask ChatGPT or Claude to condense the document instead."
+  },
+  "bestFor": "Japanese businesses, schools and creators turning existing documents into short explainers without an editor.",
+  "notFor": "Cinematic footage, or teams outside Japan who need local support in their own language.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Built for Japan first; the site also offers English, Korean and other languages."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 19,
+  "pricingNote": "Free for three videos; Standard ¥2,980 a month (about $19 at ¥155 to the dollar, first month half price), Premium ¥7,980, Business by quote. Checked 20 December 2026.",
+  "integrations": [
+    "YouTube",
+    "Instagram",
+    "TikTok",
+    "Threads",
+    "Facebook",
+    "Claude Code",
+    "API"
+  ],
+  "alternatives": [
+    "AI Studios",
+    "Synthesia",
+    "Pictory"
+  ],
+  "useCases": [
+    {
+      "slug": "video-generation",
+      "fitScore": 80,
+      "bestFor": "Document-led explainers and short social clips in natural Japanese.",
+      "limitations": "One user in a published case found early videos came out too long and had to cut lines.",
+      "implementationNote": "Upload one existing PDF, trim the script first, then generate the voice and pictures."
+    },
+    {
+      "slug": "avatar-video",
+      "fitScore": 76,
+      "bestFor": "Illustrated, Live2D or photo-based presenters speaking Japanese.",
+      "limitations": "Custom and realistic presenters need a paid plan.",
+      "implementationNote": "Use your own character or a photo of a consenting member of staff."
+    },
+    {
+      "slug": "east-asian-language-ai",
+      "fitScore": 74,
+      "bestFor": "Japanese narration, subtitles and typography without odd phrasing.",
+      "limitations": "Focused on video, so it is not a general Japanese writing or translation tool.",
+      "implementationNote": "Have a native speaker check names and readings, which voices often get wrong."
+    }
+  ],
+  "evidence": "Vendor sources only: the maker says over 500 companies and 200,000 creators use it, lists ISO 27001 and ISO 9001 certification, and published a school clerk's account of using it.",
+  "sources": [
+    "https://no-lang.com/",
+    "https://no-lang.com/pricing",
+    "https://no-lang.com/business",
+    "https://koubo.jp/article/61401"
+  ],
+  "checkedAt": "2026-12-20"
+}

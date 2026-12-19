@@ -1,0 +1,82 @@
+{
+  "slug": "runway",
+  "name": "Runway",
+  "vendor": "Runway AI",
+  "websiteUrl": "https://runway.com",
+  "slice": "video-generation",
+  "categorySlug": "video",
+  "shortDescription": "Generates and alters video shots for film, advertising and design teams, with exports suited to finishing suites.",
+  "longDescription": "Runway is a workspace for making and changing video with AI. You describe a shot or supply a picture, and it generates a short clip; you can also give it existing footage and describe what should change, such as the light, the weather or an object. Other tools transfer an actor's performance to a character, extend a frame, upscale to 4K, or turn ordinary footage into HDR. It hosts its own models alongside Seedance, Kling and others, so a team can compare results on one bill. Directors, agencies and visual effects artists use it for concepts, inserts, effects and social edits, then finish the piece in their normal editing software.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It edits footage you already shot, captures a performance and exports HDR, ProRes and image sequences, which a finishing suite needs. A chat assistant's built-in video tool returns short clips with little control over existing shots.",
+    "assistantInstead": "For one short clip to amuse friends or brighten a slide, the video tool inside an assistant plan you already pay for may do."
+  },
+  "bestFor": "Creative teams who need to alter real footage as well as generate shots, and want several models in one place.",
+  "notFor": "People wanting a finished explainer from a script, or anyone expecting long scenes to come out right first time.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "consulting-and-agencies",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 15,
+  "pricingNote": "125 one-time free credits; Standard $15, Pro $35, Max $95 a month. Gen-4.5 uses 12 credits a second, so Standard covers about 52 seconds. HDR and ProRes need Max. Checked 20 December 2026.",
+  "integrations": [
+    "ChatGPT",
+    "MCP",
+    "API"
+  ],
+  "alternatives": [
+    "Luma",
+    "Kling AI",
+    "LTX Studio"
+  ],
+  "useCases": [
+    {
+      "slug": "video-generation",
+      "fitScore": 90,
+      "bestFor": "Shot-by-shot work where control over footage matters more than the cheapest clip.",
+      "limitations": "In a 2026 test of 15 models, Gen-4.5 garbled on-screen text, and credits run out fast.",
+      "implementationNote": "Budget for several attempts per usable shot and test the same prompt on two models first."
+    },
+    {
+      "slug": "video-editing",
+      "fitScore": 76,
+      "bestFor": "Changing objects, light or weather in shots already filmed.",
+      "limitations": "It replaces effects work on single shots, not a full editing timeline.",
+      "implementationNote": "Keep the original files and review every altered frame at full size."
+    },
+    {
+      "slug": "motion-capture-and-animation",
+      "fitScore": 70,
+      "bestFor": "Driving a character from a filmed performance without a capture suit.",
+      "limitations": "Output is video, not animation data a 3D artist can adjust.",
+      "implementationNote": "Film the performer in plain light with the face clearly visible."
+    }
+  ],
+  "evidence": "Lionsgate, a customer since 2024, took a stake in June 2026 and plans short series made with it, though TheWrap also reported limits when trying to make AI films.",
+  "sources": [
+    "https://runway.com/pricing",
+    "https://runway.com/data-security",
+    "https://www.thewrap.com/creative-content/movies/lionsgate-runway-ai-short-films-franchises-ip/",
+    "https://dantaylorwatt.substack.com/p/ai-video-supertest-e11"
+  ],
+  "checkedAt": "2026-12-20"
+}

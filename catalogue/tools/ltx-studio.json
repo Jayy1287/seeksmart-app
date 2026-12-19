@@ -1,0 +1,69 @@
+{
+  "slug": "ltx-studio",
+  "name": "LTX Studio",
+  "vendor": "Lightricks",
+  "websiteUrl": "https://ltx.io/studio",
+  "slice": "video-generation",
+  "categorySlug": "video",
+  "shortDescription": "Breaks a script into scenes, draws the storyboard, then generates the shots in one project.",
+  "longDescription": "LTX Studio starts from the script instead of a single clip. Paste a screenplay or describe an idea and it splits the story into scenes, proposes framing and draws a storyboard you can rearrange. Recurring characters, places and props can be saved and reused so they stay recognisable, then each frame becomes a moving shot, with camera direction, sound and simple editing in the same project. It can also export a pitch deck. Filmmakers, agencies and marketing teams use it to show a client how a piece will look before spending on a shoot, and sometimes to make the finished video. The company, Lightricks, is based in Israel and builds its own LTX video model.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It keeps scenes, saved characters and camera choices together from script to generated shots, using its own video model and others. An assistant can list scenes, but you would generate and match every clip by hand.",
+    "assistantInstead": "If you need only a written shot list or a few rough frames, an assistant with image generation will do that for a short piece."
+  },
+  "bestFor": "Filmmakers and agencies who must show a client a storyboard and moving draft before a shoot is approved.",
+  "notFor": "Paid client work on the two cheapest plans, whose licence TechRadar describes as personal use only.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "consulting-and-agencies",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 15,
+  "pricingNote": "Free plan has 800 one-time credits; Lite $15, Standard $35, Pro $125 a month. Commercial use is listed from Standard. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Runway",
+    "Luma",
+    "invideo AI"
+  ],
+  "useCases": [
+    {
+      "slug": "video-generation",
+      "fitScore": 82,
+      "bestFor": "Planned pieces with several scenes and recurring characters.",
+      "limitations": "TechRadar found the AI often gives odd results, and usage costs were hard to predict.",
+      "implementationNote": "Agree the storyboard before turning any frame into video, since motion uses most of the credits."
+    },
+    {
+      "slug": "presentation-creation",
+      "fitScore": 60,
+      "bestFor": "Pitch decks for film and advertising ideas, built from the storyboard.",
+      "limitations": "Only suits visual pitches, and the deck tool needs the Standard plan.",
+      "implementationNote": "Export the deck after the storyboard has been approved by the director."
+    }
+  ],
+  "evidence": "TechRadar's hands-on review in August 2025 called it simple and surprisingly versatile for storyboards, while warning that generated scenes often look odd.",
+  "sources": [
+    "https://ltx.io/studio/pricing",
+    "https://www.techradar.com/pro/software-services/ltx-studio-ai-video-production-review"
+  ],
+  "checkedAt": "2026-12-20"
+}

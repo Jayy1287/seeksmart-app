@@ -1,0 +1,80 @@
+{
+  "slug": "heygen",
+  "name": "HeyGen",
+  "vendor": "HeyGen",
+  "websiteUrl": "https://www.heygen.com",
+  "slice": "video-generation",
+  "categorySlug": "video",
+  "shortDescription": "Makes talking-presenter videos from a script or a short recording of you, in up to 175 languages and dialects.",
+  "longDescription": "HeyGen produces videos of a person speaking without filming each one. You record yourself briefly, or choose a ready-made presenter, then supply a script, slides or a one-line request, and it returns a finished video with voice and lip movement. The same video can be translated, with the speaker's mouth matched to the new language. A chat-style agent can plan and assemble the whole piece, and longer videos can be edited scene by scene. Course makers, estate agents, marketers and small firms use it to publish regularly with their own face; larger companies use shared workspaces, branching and learning-system export.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "Its avatar models copy your face and voice from a short recording and speak any script in up to 175 languages and dialects. An assistant can draft the words but cannot give you a reusable on-screen version of yourself.",
+    "assistantInstead": "If you are happy to film yourself on a phone, ask an assistant for a tight script and record it; viewers often prefer the real thing."
+  },
+  "bestFor": "Individuals and small firms who want to publish often as themselves, or speak to customers in other languages.",
+  "notFor": "Anyone without clear consent from the person shown, or messages where viewers would feel misled by a synthetic speaker.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 29,
+  "pricingNote": "Free plan gives three watermarked one-minute videos a month; Creator $29, Pro $49, Business $149 a month plus $20 a seat. Checked 20 December 2026.",
+  "integrations": [
+    "ChatGPT",
+    "HubSpot",
+    "Zapier",
+    "Make",
+    "n8n",
+    "SCORM (Business)"
+  ],
+  "alternatives": [
+    "Synthesia",
+    "AI Studios",
+    "D-ID"
+  ],
+  "useCases": [
+    {
+      "slug": "avatar-video",
+      "fitScore": 93,
+      "bestFor": "A believable presenter, including a copy of yourself, at a price one person can pay.",
+      "limitations": "G2 data puts range of tone and accents among its weaker scores.",
+      "implementationNote": "Record your avatar in good light, then show a test to people who know you before publishing."
+    },
+    {
+      "slug": "video-localization",
+      "fitScore": 86,
+      "bestFor": "Putting one talking-head video into several languages with matched lips.",
+      "limitations": "Editing the translated script before release needs the Pro plan.",
+      "implementationNote": "Have a native speaker correct the script before the final render."
+    },
+    {
+      "slug": "video-generation",
+      "fitScore": 70,
+      "bestFor": "Simple explainers assembled by its agent from a single request.",
+      "limitations": "Best when someone is talking; less suited to story scenes without a presenter.",
+      "implementationNote": "Approve the plan it proposes before spending credits on the full video."
+    }
+  ],
+  "evidence": "G2's April 2026 hands-on comparison judged its avatars more realistic than Synthesia's and reports 4.8 out of 5 from about 1,194 reviews.",
+  "sources": [
+    "https://www.heygen.com/pricing",
+    "https://www.heygen.com/customer-stories",
+    "https://learn.g2.com/synthesia-vs-heygen"
+  ],
+  "checkedAt": "2026-12-20"
+}

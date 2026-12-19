@@ -1,0 +1,73 @@
+{
+  "slug": "pictory",
+  "name": "Pictory",
+  "vendor": "Pictory",
+  "websiteUrl": "https://pictory.ai",
+  "slice": "video-generation",
+  "categorySlug": "video",
+  "shortDescription": "Turns an article, script, slide deck or recording into a captioned video using matched stock footage.",
+  "longDescription": "Pictory is for people who already have the words. Paste a script or blog post, give a web address, or upload slides or a recording, and it breaks the text into scenes, finds a matching stock clip for each, adds captions, music and a computer voice, and lets you swap anything that does not fit. Long recordings can be edited by deleting words in the transcript or cut into shorter clips. Plans include a large royalty-free library from Getty Images and Storyblocks, so there is no separate licence to arrange. Bloggers, course makers, coaches and small marketing teams use it to publish regularly without learning a video editor.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "professional-output"
+    ],
+    "why": "It matches each sentence to millions of licensed Getty Images and Storyblocks clips and returns an editable, captioned video. An assistant cannot reach or license that footage, nor time it to a voice for you.",
+    "assistantInstead": "If a short written summary or a few slides would do, ask an assistant to condense the article and skip the video."
+  },
+  "bestFor": "Bloggers, trainers and small marketing teams turning existing writing into simple videos each week.",
+  "notFor": "Technical subjects, where stock clips rarely fit, and brands that want a distinctive look.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 29,
+  "pricingNote": "Starter $29 a month for up to 30 minutes of video, Professional $59, Teams $199, Enterprise by quote; annual billing costs less. A 14-day watermarked trial is available. Checked 20 December 2026.",
+  "integrations": [
+    "ChatGPT",
+    "Claude",
+    "Notion",
+    "Slack",
+    "Google Drive",
+    "WordPress",
+    "HubSpot",
+    "Canva"
+  ],
+  "alternatives": [
+    "invideo AI",
+    "NoLang",
+    "CapCut"
+  ],
+  "useCases": [
+    {
+      "slug": "video-generation",
+      "fitScore": 78,
+      "bestFor": "Plain informational videos made from articles, scripts or slides.",
+      "limitations": "A 2026 reviewer found footage that did not match, robotic voices and generic results.",
+      "implementationNote": "Shorten the article to about 150 words first, then replace every clip that is only loosely related."
+    },
+    {
+      "slug": "clip-repurposing",
+      "fitScore": 66,
+      "bestFor": "Cutting a webinar into captioned highlights by editing its transcript.",
+      "limitations": "Dedicated clipping tools choose moments and reframe speakers better.",
+      "implementationNote": "Mark the best two minutes yourself before asking for highlights."
+    }
+  ],
+  "evidence": "Unite.AI's reviewer turned their own article into a video with it in 2026, praising the ease while noting mismatched stock clips, robotic voices and generic output.",
+  "sources": [
+    "https://pictory.ai/pricing/",
+    "https://www.unite.ai/pictory-review/"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "luma",
+  "name": "Luma",
+  "vendor": "Luma AI",
+  "websiteUrl": "https://lumalabs.ai",
+  "slice": "video-generation",
+  "categorySlug": "video",
+  "shortDescription": "Generates and reworks film-quality video shots, with agents that carry a brief across video, image and sound.",
+  "longDescription": "Luma pairs its own Ray video models with agents that work through a creative brief. You give it an idea, a brand kit or existing footage, and it plans, generates and refines shots, stills and audio on one project board. Its strength is changing filmed material: moving a performance to another character, relighting, swapping the setting or product, and reframing for other screen shapes. Shots come out at up to 1080p, with 16-bit HDR and EXR frames that colour and effects artists can grade. Agencies use it for pitches, previsualisation and market versions of a campaign. It replaces Dream Machine, Luma's earlier product, which new users no longer start with.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "Its model produces native 16-bit HDR and EXR frames ready for colour grading, and keeps a performance while changing the setting. An assistant's video tool gives a compressed clip that a finishing team can do little with.",
+    "assistantInstead": "If you only want to see whether an idea works as a moving image, an assistant with a built-in video tool is quicker and cheaper."
+  },
+  "bestFor": "Agencies and film teams who grade their footage and need many versions of one approved shot.",
+  "notFor": "Casual users: there is no free plan on the price list and a ten-second 1080p shot uses over a tenth of the Plus allowance.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "consulting-and-agencies",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 30,
+  "pricingNote": "Plus $30, Pro $90, Ultra $300 a month; Team and Enterprise by quote. A 5-second 1080p shot costs 400 of the 10,000 Plus credits, and HDR doubles that. Checked 20 December 2026.",
+  "integrations": [
+    "ChatGPT",
+    "Claude",
+    "MCP",
+    "API"
+  ],
+  "alternatives": [
+    "Runway",
+    "Kling AI",
+    "LTX Studio"
+  ],
+  "useCases": [
+    {
+      "slug": "video-generation",
+      "fitScore": 86,
+      "bestFor": "Shots that must be graded, composited or adapted for several markets.",
+      "limitations": "Credits are used quickly at 1080p and HDR, and Ray output has no listed audio.",
+      "implementationNote": "Draft at 360p, agree the shot, then pay for the 1080p or HDR version."
+    },
+    {
+      "slug": "video-editing",
+      "fitScore": 74,
+      "bestFor": "Relighting, changing settings or swapping products in footage already shot.",
+      "limitations": "Works on individual shots; assembly still happens in an editing program.",
+      "implementationNote": "Test on one shot with clear movement before planning a campaign around it."
+    }
+  ],
+  "evidence": "IBC reported in April 2026 that Luma and Wonder Project, backed by AWS, opened a production company whose first project is a Prime Video special starring Ben Kingsley.",
+  "sources": [
+    "https://lumalabs.ai/pricing",
+    "https://lumalabs.ai/ray",
+    "https://www.ibc.org/artificial-intelligence/news/luma-wonder-project-and-aws-launch-ai-production-services-company/22794"
+  ],
+  "checkedAt": "2026-12-20"
+}

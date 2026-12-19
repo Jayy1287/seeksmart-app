@@ -1,0 +1,78 @@
+{
+  "slug": "synthesia",
+  "name": "Synthesia",
+  "vendor": "Synthesia",
+  "websiteUrl": "https://www.synthesia.io",
+  "slice": "video-generation",
+  "categorySlug": "video",
+  "shortDescription": "Turns scripts, documents and slides into presenter videos for staff training and internal updates.",
+  "longDescription": "Synthesia makes videos with an on-screen AI presenter, so a company can explain a procedure or policy without booking a camera, a room or a speaker. You type a script or bring in a document or PowerPoint, choose a presenter and a voice, and edit scene by scene in a layout much like a slide deck. Videos can be translated, given quizzes and branching, shared by link, or downloaded in full HD. Embedded copies update when you edit the original. You can also make a digital version of yourself to present. Training, HR, IT and operations teams in large companies are the main users, usually to keep the same material current in several languages.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "Its own presenter models speak a script in more than 140 languages and voices, and embedded videos refresh when the script changes. An assistant can write the script but does not give a training team a presenter library or a SCORM package.",
+    "assistantInstead": "If staff only need a written procedure, or a colleague can record a two-minute screen video, ask ChatGPT or Claude for the script and stop there."
+  },
+  "bestFor": "Companies that must explain the same procedures to many staff in several languages and change them often.",
+  "notFor": "Emotional or brand storytelling, and small teams that need learning-system export without an Enterprise contract.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 19,
+  "pricingNote": "Free plan with watermark; Starter $19 and Pro $89 a month, Team from $99 a month for one member, Enterprise by quote. A first-month sale was running. Checked 20 December 2026.",
+  "integrations": [
+    "ChatGPT",
+    "Claude",
+    "PowerPoint import",
+    "SCORM (Enterprise)"
+  ],
+  "alternatives": [
+    "HeyGen",
+    "Colossyan",
+    "AI Studios"
+  ],
+  "useCases": [
+    {
+      "slug": "avatar-video",
+      "fitScore": 92,
+      "bestFor": "Training and internal communication where consistency and easy updates matter more than flair.",
+      "limitations": "G2's reviewer found the presenters more formal and less realistic than HeyGen's.",
+      "implementationNote": "Rebuild one outdated training video, have its owner check it, then time how long the next edit takes."
+    },
+    {
+      "slug": "training-content",
+      "fitScore": 85,
+      "bestFor": "Procedures, safety and compliance lessons with quizzes in many languages.",
+      "limitations": "SCORM export, needed to record completion in most learning systems, is only on Enterprise.",
+      "implementationNote": "Settle how completion will be recorded before choosing a plan."
+    },
+    {
+      "slug": "video-localization",
+      "fitScore": 76,
+      "bestFor": "Offering one company video in each viewer's language from a single player.",
+      "limitations": "Machine translation still needs a fluent checker, and dubbing uses up credits.",
+      "implementationNote": "Pilot two languages and ask local staff to mark every wrong term."
+    }
+  ],
+  "evidence": "G2's April 2026 hands-on comparison reports 4.7 out of 5 from about 2,376 reviews and strong scores for languages, while rating HeyGen's presenters as more realistic.",
+  "sources": [
+    "https://www.synthesia.io/pricing",
+    "https://www.synthesia.io/features/avatars",
+    "https://www.synthesia.io/case-studies",
+    "https://learn.g2.com/synthesia-vs-heygen"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,164 @@
+{
+  "slice": "video-generation",
+  "checkedAt": "2026-12-20",
+  "summary": "AI now makes usable presenter videos, simple explainers and short film shots without a camera or crew, and it makes later corrections and translations cheap. It is weaker at long scenes, exact on-screen text, hands and anything that depends on real emotion or trust. Expect several attempts per usable shot, and have a person check every fact, face and label before publishing.",
+  "useCases": [
+    {
+      "slug": "video-generation",
+      "outcome": "Explainers, adverts and short scenes are made in days from a script, document or picture, with no film crew.",
+      "painPoints": [
+        "Filming and editing cost too much for small or frequent videos",
+        "Useful articles and slides sit unread because nobody turns them into video",
+        "A shot that is needed cannot be filmed, or the idea is hard to show a client"
+      ],
+      "requiredInputs": [
+        "A short approved script or source document",
+        "Reference pictures of the product, character or setting you have rights to use",
+        "A budget for several attempts at each shot"
+      ],
+      "successMetrics": [
+        "Cost and hours per finished minute",
+        "Share of generated shots that are usable",
+        "Viewers who watch to the end"
+      ],
+      "implementationSteps": [
+        "Decide whether you need a document explainer, an advert or film shots, since different tools suit each",
+        "Write a script under 150 words and collect pictures you may use",
+        "Make one 30-second piece with two tools and count the attempts",
+        "Check facts, faces, logos and text, then add required AI labels before publishing"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I need a little video for my shop but can't afford a film crew",
+        "Can something turn my blog post into a video?",
+        "How do people make those adverts without filming anything?",
+        "I have a script for a short film and no money to shoot it",
+        "Turn my PowerPoint into a video with a voice over it",
+        "I want to show a client what the advert will look like before we film",
+        "Can I make a photo of my product move?",
+        "パンフレットを動画にしたいけど編集ができない",
+        "I've got an idea for a cartoon to explain handwashing to children"
+      ]
+    },
+    {
+      "slug": "avatar-video",
+      "outcome": "A clear presenter-led video is made from a script, and corrected or translated without filming again.",
+      "painPoints": [
+        "Nobody wants to be on camera, or the expert has no time",
+        "One changed rule means filming the whole video again",
+        "Staff or customers speak several languages"
+      ],
+      "requiredInputs": [
+        "A final script checked by the person responsible for the facts",
+        "Written consent from anyone whose face or voice is copied",
+        "Brand colours, logo and a list of names that are hard to pronounce"
+      ],
+      "successMetrics": [
+        "Time from script change to updated video",
+        "Share of viewers who finish",
+        "Corrections reported after release"
+      ],
+      "implementationSteps": [
+        "Choose one video that is out of date and annoying to refilm",
+        "Pick a stock presenter, or record a consenting colleague",
+        "Show a one-minute test to real viewers and ask if it feels honest",
+        "Set a rule for approval, labelling and who may use each person's likeness"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I hate being on camera but need a video of someone talking",
+        "Can I make a video of me speaking without filming it every time?",
+        "Our training video is out of date and the person in it has left",
+        "How do I get the same safety message out in Polish and Romanian?",
+        "I want a newsreader type person to read my announcement",
+        "Can a computer person explain our forms to patients?",
+        "My boss wants a video message for staff but never has time to record",
+        "Necesito un vídeo con una persona hablando y no tengo cámara"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "replace-outdated-training-videos",
+      "name": "Replace outdated training videos",
+      "description": "Rebuild the most out-of-date staff video with an on-screen presenter or animated characters, so later changes are made by editing the script.",
+      "painPoint": "A single changed rule or departed colleague makes an expensive filmed video wrong, so staff keep watching the old one.",
+      "expectedBenefit": "Updates take hours instead of a new filming day, and the same message can be offered in each language staff speak.",
+      "startingPoint": "List videos that contain an error today, then rebuild the shortest one and have its process owner approve it.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Days from rule change to corrected video",
+        "Number of videos known to be out of date",
+        "Staff who complete the video"
+      ],
+      "businessFunction": "human-resources",
+      "industries": [
+        "manufacturing-and-logistics",
+        "healthcare-operations",
+        "retail-and-hospitality"
+      ],
+      "useCases": [
+        "avatar-video",
+        "training-content",
+        "video-localization"
+      ]
+    },
+    {
+      "slug": "show-the-idea-before-the-shoot",
+      "name": "Show the idea before the shoot",
+      "description": "Turn a script into a storyboard and rough moving shots so clients or funders can react before money is spent on filming.",
+      "painPoint": "Clients struggle to picture a script, then ask for costly changes once filming is finished.",
+      "expectedBenefit": "Disagreements come out while changes are still cheap, and pitches are easier to understand.",
+      "startingPoint": "Take one approved script, make a ten-frame storyboard, animate only the three shots people argue about, and label it as a draft.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "1-3 weeks",
+      "successMetrics": [
+        "Changes requested after filming",
+        "Pitches won",
+        "Cost of each draft"
+      ],
+      "businessFunction": "creative-production",
+      "industries": [
+        "media-and-creators",
+        "consulting-and-agencies",
+        "games-and-entertainment"
+      ],
+      "useCases": [
+        "video-generation"
+      ]
+    },
+    {
+      "slug": "test-more-product-videos",
+      "name": "Test more product videos",
+      "description": "Make several short adverts for one product with different openings, run them on a small budget and keep the one that sells.",
+      "painPoint": "A small shop can afford one filmed advert, so it never learns which message works.",
+      "expectedBenefit": "More ideas are tried for the price of one shoot, and spending follows evidence, not taste.",
+      "startingPoint": "Choose one good seller, make three 15-second versions, check every claim and run them for a week on the same budget.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-3 weeks",
+      "successMetrics": [
+        "Cost per sale for each version",
+        "Number of versions tested each month"
+      ],
+      "businessFunction": "marketing",
+      "industries": [
+        "ecommerce",
+        "retail-and-hospitality",
+        "local-services"
+      ],
+      "useCases": [
+        "video-generation",
+        "ad-creative-production"
+      ]
+    }
+  ],
+  "gaps": "No presenter tool with strong independent proof was found for African languages, and searches for Arabic, Indian and Latin American makers produced only vendor claims. Film models trained solely on licensed footage (Adobe Firefly's own video model, Moonvalley Marey) trailed badly in an independent 2026 test; Firefly is listed under image creation. Google's Veo won that test but was not listed separately because Flow's page could not be read in detail, and hosts such as Runway and Luma offer several models. ByteDance's Seedance is reached the same way. Independent evidence for Vyond, NoLang and D-ID is thin, and the D-ID and Kling price pages did not show prices."
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "invideo-ai",
+  "name": "invideo AI",
+  "vendor": "invideo",
+  "websiteUrl": "https://invideo.io",
+  "slice": "video-generation",
+  "categorySlug": "video",
+  "shortDescription": "Plans, generates and edits a whole video through conversation, using many video models plus licensed stock.",
+  "longDescription": "invideo AI acts like a small production team you brief in plain language. You describe the idea, characters and setting, and its agent writes a script, proposes shots, generates them with models such as Seedance, Kling or Runway, and places them on an editing timeline with voice and music. It remembers the brief, so later changes should not alter a character by accident. Licensed stock clips can be mixed in, and a timeline editor with colour and audio tools allows hand corrections. It suits marketers, YouTube channels and small film teams who want a complete piece, not loose clips. The company now aims it more at filmmakers than at the quick stock-footage videos it was first known for.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "specialised-model"
+    ],
+    "why": "It carries one brief through script, dozens of generated shots, voice and an editable timeline, with licensed stock included. An assistant can plan the same video but hands back text or single clips for you to assemble.",
+    "assistantInstead": "If you only want a script and shot list to film yourself, an assistant gives you that without credits."
+  },
+  "bestFor": "Marketers and small film teams who want a complete advert or short film and will revise it by conversation.",
+  "notFor": "Tight budgets: the cheapest plan gives about seven short clips a month and has no access to the fuller agents.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "consulting-and-agencies",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 9,
+  "pricingNote": "Basic $9, Pro $30, Ultra $80 a seat a month (Ultra discounted to $72 at the time). TechRadar found a limited free tier in July; the pricing page now starts at Basic. Checked 20 December 2026.",
+  "integrations": [
+    "MCP"
+  ],
+  "alternatives": [
+    "LTX Studio",
+    "Runway",
+    "Pictory"
+  ],
+  "useCases": [
+    {
+      "slug": "video-generation",
+      "fitScore": 83,
+      "bestFor": "Finished multi-scene pieces made and revised by conversation.",
+      "limitations": "TechRadar calls it expensive and slow to render, and users complain of credits spent on failed results.",
+      "implementationNote": "Write the characters, setting and beats into the brief first, and approve stills before any shot is generated."
+    },
+    {
+      "slug": "ad-creative-production",
+      "fitScore": 72,
+      "bestFor": "Short product adverts in several styles from one brief.",
+      "limitations": "It does not place adverts or report which version sold more.",
+      "implementationNote": "Make three openings for one product and let your advertising account decide."
+    }
+  ],
+  "evidence": "TechRadar's July 2026 hands-on review rated its agent among the most capable it had tested and its output realistic, while criticising the price and waiting time.",
+  "sources": [
+    "https://invideo.io/pricing/",
+    "https://www.techradar.com/reviews/invideo-review"
+  ],
+  "checkedAt": "2026-12-20"
+}

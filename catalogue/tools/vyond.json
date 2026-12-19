@@ -1,0 +1,68 @@
+{
+  "slug": "vyond",
+  "name": "Vyond",
+  "vendor": "GoAnimate",
+  "websiteUrl": "https://www.vyond.com",
+  "slice": "video-generation",
+  "categorySlug": "video",
+  "shortDescription": "Makes animated training and explainer videos from a prompt or document, with every scene editable afterwards.",
+  "longDescription": "Vyond produces cartoon-style videos in which characters act out a workplace situation, as well as presenter and live-action styles. Give it a prompt, document, slide deck or web page and it drafts the script and scenes; you then change characters, settings, gestures and timing by hand in its studio. Because scenes are built from reusable parts, a changed rule means editing one scene, not generating the video again. Text can be translated into 95 languages and brand rules can be locked. Training and communication teams in large organisations use it for safety, fraud, onboarding and sensitive subjects that are awkward to film with real people.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "specialised-model"
+    ],
+    "why": "It returns a fully editable animation, with characters, props and timing you can change one by one, not a fixed clip. An assistant's video tool makes short footage that must be generated again for each correction.",
+    "assistantInstead": "If a diagram, checklist or short slide deck explains the point, an assistant can draft it at no extra cost."
+  },
+  "bestFor": "Training teams explaining behaviour, safety or sensitive situations that are hard to film, and who update often.",
+  "notFor": "Occasional users: monthly billing is expensive, and the cartoon style does not suit premium advertising.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 99,
+  "pricingNote": "Starter $99 and Professional $199 a month for one user, or $699 and $1,199 a year; Enterprise from $1,649 a user a year. Free trial offered. Checked 20 December 2026.",
+  "integrations": [
+    "PowerPoint import",
+    "SCORM",
+    "Shutterstock"
+  ],
+  "alternatives": [
+    "Synthesia",
+    "Colossyan",
+    "Pictory"
+  ],
+  "useCases": [
+    {
+      "slug": "video-generation",
+      "fitScore": 77,
+      "bestFor": "Animated explainers that must stay editable for years.",
+      "limitations": "More costly than most rivals, and finer animation takes practice.",
+      "implementationNote": "Draft from an existing policy, then rebuild the two key scenes by hand with your own characters."
+    },
+    {
+      "slug": "training-content",
+      "fitScore": 80,
+      "bestFor": "Acting out fraud, safety or conduct situations with characters.",
+      "limitations": "How well people learn depends on the script, and the animated style can feel childish for some audiences.",
+      "implementationNote": "Test the story with five staff before producing translations."
+    }
+  ],
+  "evidence": "Vendor sources only: its case studies name KPMG, Amazon teams, Equinix and Advocate Health, which used it in orientation for more than 40,000 nurses.",
+  "sources": [
+    "https://www.vyond.com/plans/",
+    "https://www.vyond.com/case-studies/"
+  ],
+  "checkedAt": "2026-12-20"
+}

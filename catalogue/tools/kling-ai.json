@@ -1,0 +1,74 @@
+{
+  "slug": "kling-ai",
+  "name": "Kling AI",
+  "vendor": "Kuaishou",
+  "websiteUrl": "https://kling.ai",
+  "slice": "video-generation",
+  "categorySlug": "video",
+  "shortDescription": "Chinese video generator known for convincing movement, making clips up to 30 seconds from text or pictures.",
+  "longDescription": "Kling turns a written description or a still picture into a video clip with sound. You can fix the first and last frame, add keyframes for changes in pose or scene, and supply reference pictures so a person or product looks the same from shot to shot. A motion control tool copies movement from another video, and a separate avatar tool makes a portrait speak. A canvas holds scripts, storyboards and clips for a longer piece. It is run by the Chinese short-video company Kuaishou and is used for adverts, music videos, short drama and effects shots, including by professional directors, as well as by hobbyists.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "Its video model handles large, fast movement and speaking characters, with keyframes and up to 15 reference items per clip. An assistant can describe such a scene but its own video feature offers far less control over each moment.",
+    "assistantInstead": "If you need one simple clip and already pay for an assistant that includes video, try that first; the gap shows mainly in action and dialogue."
+  },
+  "bestFor": "Creators and small studios who want strong character movement at a lower entry price than most rivals.",
+  "notFor": "Confidential or sensitive footage where a Chinese operator is a problem, and shots that depend on exact on-screen text.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "consulting-and-agencies",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 10,
+  "pricingNote": "The official page did not show prices to us. A guide updated 29 November 2026 lists Standard $10, Pro $37, Premier $92 and Ultra $180 a month, with small free credits. Checked 20 December 2026.",
+  "integrations": [
+    "MCP",
+    "API"
+  ],
+  "alternatives": [
+    "Runway",
+    "Luma",
+    "LTX Studio"
+  ],
+  "useCases": [
+    {
+      "slug": "video-generation",
+      "fitScore": 88,
+      "bestFor": "Action, dialogue and expressive characters in short scenes.",
+      "limitations": "A 2026 test of 15 models found its text rendering unusable in one challenge.",
+      "implementationNote": "Add titles and labels later in an editor, and budget for several tries per shot."
+    },
+    {
+      "slug": "avatar-video",
+      "fitScore": 66,
+      "bestFor": "Making a single portrait speak for a short social clip.",
+      "limitations": "It lacks the script, brand and learning-system features of presenter products.",
+      "implementationNote": "Use your own portrait or one with written consent."
+    }
+  ],
+  "evidence": "In a February 2026 test of 15 video models by media technologist Dan Taylor-Watt, Kling 3.0 won two of five challenges; Caixin reports $150 million revenue for 2025.",
+  "sources": [
+    "https://kling.ai/",
+    "https://www.eesel.ai/blog/kling-ai-pricing",
+    "https://dantaylorwatt.substack.com/p/ai-video-supertest-e11",
+    "https://www.caixinglobal.com/2026-03-25/kuaishou-ramps-up-ai-commercialization-as-kling-revenue-hits-150-million-102427380.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

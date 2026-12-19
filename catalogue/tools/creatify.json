@@ -1,0 +1,88 @@
+{
+  "slug": "creatify",
+  "name": "Creatify",
+  "vendor": "Creatify",
+  "websiteUrl": "https://creatify.ai",
+  "slice": "video-generation",
+  "categorySlug": "video",
+  "shortDescription": "Turns a product page into batches of short video adverts with AI actors, then launches and compares them.",
+  "longDescription": "Creatify is for shops and app makers who need many adverts, not one perfect film. Paste a product link and it pulls in the pictures, description and price, writes several scripts, and produces short videos with synthetic actors, product shots, captions and voice. You can imitate the structure of an advert that already works, make still or playable versions, and see what competitors are running. On higher plans it connects to your advertising accounts, launches the set once you approve it, then suggests raising or pausing budgets. Small online shops use the self-serve plans; agencies and larger advertisers use team and enterprise versions. Results still depend on a sound product and offer.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output",
+      "specialised-model"
+    ],
+    "why": "It makes dozens of finished advert videos from one product link, launches them in Meta, Google or TikTok accounts after approval, and reads back results. An assistant can write hooks but does not film, publish and measure the set.",
+    "assistantInstead": "If you run one or two adverts a month, ask an assistant for scripts and film them on a phone with a real customer."
+  },
+  "bestFor": "Online shops, app makers and agencies who test many short adverts every week on social platforms.",
+  "notFor": "Testimonials: a synthetic actor must not be passed off as a real customer. It also adds little where few adverts run.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "consulting-and-agencies",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 15,
+  "pricingNote": "Free plan gives 10 credits a month, about two videos. Standard was listed at $15 and Pro at $55 a month, with holiday annual offers from $10 and $27; Enterprise by quote. Checked 20 December 2026.",
+  "integrations": [
+    "Meta",
+    "Google",
+    "TikTok",
+    "Shopify",
+    "Google Analytics",
+    "HubSpot",
+    "Slack",
+    "Claude and ChatGPT"
+  ],
+  "alternatives": [
+    "Arcads",
+    "HeyGen",
+    "invideo AI"
+  ],
+  "useCases": [
+    {
+      "slug": "ad-creative-production",
+      "fitScore": 85,
+      "bestFor": "Testing many actor, hook and format combinations for one product.",
+      "limitations": "Volume does not fix a weak offer, and avatars can look alike across brands.",
+      "implementationNote": "Start with three hooks for one product and stop any version that misstates it."
+    },
+    {
+      "slug": "video-generation",
+      "fitScore": 72,
+      "bestFor": "Short vertical product videos from a web link.",
+      "limitations": "Built around adverts, so it suits little else; Standard videos stop at two minutes.",
+      "implementationNote": "Correct the product facts it scraped before generating anything."
+    },
+    {
+      "slug": "avatar-video",
+      "fitScore": 68,
+      "bestFor": "Presenter-style adverts without hiring a creator.",
+      "limitations": "No training or document features, and disclosure rules for synthetic people vary by country.",
+      "implementationNote": "Label synthetic presenters where the platform or local law asks for it."
+    }
+  ],
+  "evidence": "Sacra's independent profile estimates $9 million annual recurring revenue by May 2025 and names Comcast, Alibaba.com and NewsBreak among its customers.",
+  "sources": [
+    "https://creatify.ai/",
+    "https://creatify.ai/pricing",
+    "https://sacra.com/c/creatify",
+    "https://www.omniconvert.com/commander/compare/arcads-vs-creatify/"
+  ],
+  "checkedAt": "2026-12-20"
+}
