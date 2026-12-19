@@ -1,0 +1,141 @@
+{
+  "slice": "financial-planning",
+  "checkedAt": "2026-12-19",
+  "summary": "Software helps most here by keeping bank, ledger and payroll figures joined up and current, so a forecast or budget comparison no longer starts with a day of copying. Written explanations save time but only say what the data shows; someone who knows the business must supply the reason and check the sums. No tool can foresee a customer who decides not to pay, so a forecast is a warning to act on, not a promise.",
+  "useCases": [
+    {
+      "slug": "fp-a-reporting",
+      "outcome": "Owners, managers and the board get correct monthly figures within days of month end, with a plain account of what changed and why.",
+      "painPoints": [
+        "Days go on copying exports into the same workbook every month",
+        "Two reports show different totals for the same cost",
+        "The numbers arrive too late to change anything"
+      ],
+      "requiredInputs": [
+        "Closed ledger data for at least the last 12 months",
+        "An approved budget or forecast in the same categories",
+        "A named person who can explain and sign off movements"
+      ],
+      "successMetrics": [
+        "Working days from month end to final report",
+        "Corrections made after a report is sent",
+        "Hours spent collecting data against hours spent discussing it"
+      ],
+      "implementationSteps": [
+        "Choose one monthly report and list where each figure comes from",
+        "Connect the ledger and agree how accounts map to report lines",
+        "Run old and new reports side by side for two month ends",
+        "Add drafted commentary once totals match, with a person approving it"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-12 weeks",
+      "asks": [
+        "Every month I spend three days making the same report for my boss",
+        "We made less money than planned and I cannot say why",
+        "How do I explain the numbers to our trustees in plain words",
+        "Our spreadsheet has forty tabs and only Janet understands it",
+        "Why did we spend so much more on wages this month",
+        "I run three small companies and want one set of figures",
+        "The board keeps asking questions I have to go away and look up",
+        "How do I make a budget and see if we are sticking to it"
+      ]
+    },
+    {
+      "slug": "cash-flow-forecasting",
+      "outcome": "The person in charge can see the bank balance weeks ahead and has time to chase money, delay spending or speak to the bank.",
+      "painPoints": [
+        "Sales look healthy but the account is nearly empty on payday",
+        "Balances sit in several banks and nobody sees the total",
+        "The forecast is out of date the day after it is made"
+      ],
+      "requiredInputs": [
+        "Bank balances and movements for every account",
+        "Unpaid customer invoices and supplier bills with realistic dates",
+        "Known dates for wages, tax, rent and loan payments"
+      ],
+      "successMetrics": [
+        "Gap between forecast and actual cash after four weeks",
+        "Weeks of warning before a shortfall",
+        "Days when an account went overdrawn unexpectedly"
+      ],
+      "implementationSteps": [
+        "List every account and the large payments due in 13 weeks",
+        "Connect the ledger or banks and correct unrealistic payment dates",
+        "Set the lowest balance you are willing to reach and an alert",
+        "Compare forecast with actual each week and adjust"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-4 weeks",
+      "asks": [
+        "Will I have enough to pay everyone at the end of the month",
+        "We are busy all the time but there is never any money in the bank",
+        "My customers pay late and I do not know if I can cover the rent",
+        "Can I afford to take on another person",
+        "The tax bill always catches me out",
+        "We have accounts with five banks and no idea what we have in total",
+        "The bank wants to see a cash forecast and I have never made one",
+        "January is always dead for my shop, how much should I put aside",
+        "What happens to us if our biggest customer pays a month late"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "see-a-cash-shortfall-weeks-ahead",
+      "name": "See a cash shortfall weeks ahead",
+      "description": "Keep a rolling 13-week view of money in and out, built from the ledger or bank feeds, and act when it dips below a level you choose.",
+      "painPoint": "Many firms learn they are short when wages or tax are already due, and the cheap choices have gone.",
+      "expectedBenefit": "Time to chase invoices, move a payment or arrange borrowing before it becomes urgent.",
+      "startingPoint": "List the next 13 weeks of wages, tax, rent and loan payments, then trial one forecasting tool on your existing ledger.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-4 weeks",
+      "successMetrics": [
+        "Weeks of notice before a shortfall",
+        "Forecast error after four weeks",
+        "Unplanned overdraft days"
+      ],
+      "businessFunction": "finance",
+      "industries": [
+        "local-services",
+        "construction-and-engineering",
+        "retail-and-hospitality",
+        "manufacturing-and-logistics"
+      ],
+      "useCases": [
+        "cash-flow-forecasting",
+        "accounts-receivable"
+      ]
+    },
+    {
+      "slug": "finish-the-monthly-report-in-days",
+      "name": "Finish the monthly report in days",
+      "description": "Link the ledger to the report so totals refresh by themselves, then have software draft the notes on what moved for a person to correct.",
+      "painPoint": "Finance staff spend most of the reporting week gathering figures and have little time left to question them.",
+      "expectedBenefit": "Earlier reports, fewer copying mistakes and more useful talks about costs.",
+      "startingPoint": "Pick the one report that takes longest and run a linked version beside it for two month ends.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-12 weeks",
+      "successMetrics": [
+        "Working days to final report",
+        "Corrections after sending",
+        "Hours spent gathering data"
+      ],
+      "businessFunction": "finance",
+      "industries": [
+        "finance-and-accounting",
+        "saas-teams",
+        "nonprofits",
+        "private-equity-and-investing"
+      ],
+      "useCases": [
+        "fp-a-reporting",
+        "executive-reporting"
+      ]
+    }
+  ],
+  "gaps": "No cash forecasting tool for Africa or India met the bar: TBX's Indian product is still in development, and Klak (Nigeria and Kenya) and OpenCFO (India) appeared only in search results and were not assessed. No good option was found that forecasts across mobile money accounts. Treasy and LeverPro (Brazil), Abacum and Runway were seen in searches but not compared in depth. Most planning and treasury vendors publish no prices. G2 and Capterra refused access, and no independent test of forecast accuracy or of drafted commentary was found."
+}

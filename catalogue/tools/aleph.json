@@ -1,0 +1,80 @@
+{
+  "slug": "aleph",
+  "name": "Aleph",
+  "vendor": "Aleph Labs, Inc.",
+  "websiteUrl": "https://www.getaleph.com",
+  "slice": "financial-planning",
+  "categorySlug": "finance",
+  "shortDescription": "Feeds live ledger, payroll and sales figures into existing Google Sheets or Excel models and drafts variance notes.",
+  "longDescription": "Aleph copies data from accounting, HR, CRM and billing systems into one mapped store, then links it both ways to Google Sheets and Excel. Finance keeps its own models: cells refresh on a schedule, budgets can be pushed back, and a double click opens the records behind a figure. Its Scan feature writes notes on what drove a change between periods or against budget. An agent answers budget questions in Slack, Microsoft Teams or the web app, follows each person's access rights and shows its sources. It suits growing companies with one to a handful of finance staff. Someone in finance must check mappings and any generated explanation before it goes to the board.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It keeps a permissioned copy of ledger, payroll and sales data refreshed on a schedule and wired into live spreadsheet cells in both directions, with drill-down to the source record. An assistant only sees the export you give it.",
+    "assistantInstead": "If one person closes the month from a single ledger export, upload that file to an assistant and ask what moved against budget."
+  },
+  "bestFor": "Small finance teams at growing companies that plan in Google Sheets or Excel and want to keep those models.",
+  "notFor": "Owners without a finance person, or groups wanting a full planning model held outside spreadsheets.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "saas-teams",
+    "ecommerce",
+    "private-equity-and-investing"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Plans page shows no prices. Essentials has one regular and one lite user with QuickBooks Online or Xero; Premium has two of each and all ledgers. A free trial is offered. Checked 19 December 2026.",
+  "integrations": [
+    "Google Sheets",
+    "Excel",
+    "QuickBooks Online",
+    "Xero",
+    "NetSuite",
+    "Salesforce",
+    "Slack",
+    "Microsoft Teams"
+  ],
+  "alternatives": [
+    "Cube",
+    "Datarails",
+    "Vena",
+    "Abacum"
+  ],
+  "useCases": [
+    {
+      "slug": "fp-a-reporting",
+      "fitScore": 86,
+      "bestFor": "Monthly reporting and budget comparisons built in a team's own sheets.",
+      "limitations": "The entry plan allows two standard connections and daily refresh only; other ledgers need Premium.",
+      "implementationNote": "Connect the ledger, rebuild one existing report beside the old one, and match totals for a month before switching."
+    },
+    {
+      "slug": "spreadsheet-automation",
+      "fitScore": 76,
+      "bestFor": "Replacing copied exports in finance workbooks with refreshed, traceable cells.",
+      "limitations": "Made for finance data; poor value for general office spreadsheets.",
+      "implementationNote": "Start with the workbook that takes longest to refresh, and limit who can push figures back."
+    }
+  ],
+  "evidence": "Turo's finance chief said on an outside podcast, quoted by Aleph, that the team went from 10-15 forecast drivers to about 50; FinTech Global reported a $29 million round in September 2025.",
+  "sources": [
+    "https://www.getaleph.com/plans",
+    "https://www.getaleph.com/platform/spreadsheets",
+    "https://www.getaleph.com/platform/ai/agent",
+    "https://www.getaleph.com/success-story/turo",
+    "https://fintech.global/2025/09/22/aleph-raises-29m-to-advance-ai-powered-finance-software/"
+  ],
+  "checkedAt": "2026-12-19"
+}

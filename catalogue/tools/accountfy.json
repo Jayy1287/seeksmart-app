@@ -1,0 +1,78 @@
+{
+  "slug": "accountfy",
+  "name": "Accountfy",
+  "vendor": "Accountfy",
+  "websiteUrl": "https://accountfy.com",
+  "slice": "financial-planning",
+  "categorySlug": "finance",
+  "shortDescription": "Brazilian finance platform joining budgets, group accounts, daily cash and linked board documents for complex firms.",
+  "longDescription": "Accountfy draws on ERP systems, bank statements and uploaded trial balances to build financial statements, budgets and daily cash flow for Brazilian and other Latin American companies. Teams compare actual results with budget, project the next 12 months, and drill into the entries behind a number. The treasury module sets bank movements against payables, receivables and debt instalments, shown by day, week or month and converted between currencies. Tables then feed linked documents and slides, including notes to the accounts. Built-in assistants help with analysis, dashboards and small custom apps. Controllers and treasurers in larger companies use it. A qualified accountant must review statements, notes and projections.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "It holds consolidated ledgers, bank movements and debt schedules together with access control, and regenerates statements, notes and slides from them when a date changes. An assistant would need every file again each month.",
+    "assistantInstead": "To understand one set of accounts or draft a paragraph on results in Portuguese, give the trial balance to an assistant and check its sums."
+  },
+  "bestFor": "Controllers in Brazilian groups who close, budget and report across several companies or branches.",
+  "notFor": "Micro businesses wanting simple bookkeeping, or groups seeking direct payments and currency hedging.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "manufacturing-and-logistics",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america"
+    ],
+    "note": "Sold in Portuguese, Spanish and English; reporting formats, support hours and the named customers are centred on Brazil."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price on the pages read; a demonstration and quote are needed. Checked 19 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Treasy",
+    "LeverPro",
+    "Jedox"
+  ],
+  "useCases": [
+    {
+      "slug": "fp-a-reporting",
+      "fitScore": 84,
+      "bestFor": "Budget comparison and recurring board or audit documents in Brazil.",
+      "limitations": "One customer's set-up took almost four months, and prices are not public.",
+      "implementationNote": "Load a closed year first, agree the account mapping, and reproduce one signed-off report."
+    },
+    {
+      "slug": "cash-flow-forecasting",
+      "fitScore": 80,
+      "bestFor": "Daily projected cash that includes payables, receivables and loan instalments.",
+      "limitations": "Quality depends on dates kept in the ERP; the pages describe projections from entries, not a learned model.",
+      "implementationNote": "Compare projected with actual cash each week and correct late-paying customers' dates."
+    },
+    {
+      "slug": "latin-america-business",
+      "fitScore": 79,
+      "bestFor": "Larger Brazilian companies wanting finance software and support in Portuguese.",
+      "limitations": "It complements the ERP and does not issue tax invoices.",
+      "implementationNote": "Ask for a reference customer on the same ERP before signing."
+    }
+  ],
+  "evidence": "KPMG in Brazil runs a formal alliance as an implementer of the product; health insurer GEAP says 75% of the tables in its accounting notes are now automated.",
+  "sources": [
+    "https://accountfy.com/",
+    "https://accountfy.com/fpa/",
+    "https://accountfy.com/treasury/",
+    "https://accountfy.com/reports/",
+    "https://accountfy.com/cases/geap/",
+    "https://kpmg.com/br/pt/services/strategic-alliances/accountfy-kpmg.html"
+  ],
+  "checkedAt": "2026-12-19"
+}
