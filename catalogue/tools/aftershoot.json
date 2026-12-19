@@ -1,0 +1,65 @@
+{
+  "slug": "aftershoot",
+  "name": "Aftershoot",
+  "vendor": "Aftershoot",
+  "websiteUrl": "https://aftershoot.com",
+  "slice": "image-creation",
+  "categorySlug": "image-generation",
+  "shortDescription": "Desktop app that picks the keepers from a photo shoot, edits them in your own style and retouches faces, all offline.",
+  "longDescription": "Aftershoot takes the folder from a wedding, event or school shoot and makes the first pass for you. It groups near-identical frames, marks closed eyes and missed focus, and can stop at the number of pictures you promised the client. A second module learns colour and exposure from at least 2,500 of your past edits and applies them to new files. A third cleans skin, stray hair and glasses glare. Ratings and edits pass to Lightroom Classic or Capture One. Everything runs on your own Mac or PC, so speed depends on that machine. Check the rejects yourself, because it cannot tell which slightly soft frame matters to the family.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "It sorts and edits thousands of raw camera files on your own computer, with no upload and no charge per picture. An assistant cannot open a 4,000-frame shoot, compare every burst or return ratings to Lightroom.",
+    "assistantInstead": "For choosing between a dozen holiday snaps, upload them to an assistant and ask which are sharpest, or just pick by eye."
+  },
+  "bestFor": "Wedding, event and portrait photographers who deliver large galleries and must keep client files off the internet.",
+  "notFor": "Casual photographers, or anyone with an older laptop that has a weak graphics chip.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 15,
+  "pricingNote": "Billed monthly: culling $15, editing $35, retouching $25, all three $55. Paid yearly they work out at $10, $30, $20 and $45 a month. 30-day free trial without a card. Checked 20 December 2026.",
+  "integrations": [
+    "Lightroom Classic",
+    "Capture One",
+    "Photo Mechanic",
+    "Adobe Bridge",
+    "Photoshop"
+  ],
+  "alternatives": [
+    "Imagen",
+    "Narrative Select",
+    "Neurapix",
+    "Evoto"
+  ],
+  "useCases": [
+    {
+      "slug": "photo-editing",
+      "fitScore": 92,
+      "bestFor": "Cutting a very large shoot down to the keepers, then giving them one consistent look.",
+      "limitations": "Speed depends on your graphics chip, and the retouching module is newer and less proven than the culling.",
+      "implementationNote": "Run the trial on a finished wedding and compare its selection with the one you delivered before trusting it on live work."
+    }
+  ],
+  "evidence": "Fstoppers named it best culling tool in its 2026 buying guide, for blink, focus and duplicate detection on the photographer's own computer, though that verdict leans partly on vendor documents.",
+  "sources": [
+    "https://fstoppers.com/best-ai-retouching-and-culling-tools-2026",
+    "https://aftershoot.com",
+    "https://aftershoot.com/blog/aftershoot-pricing-tiers/"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,8 @@
+{
+  "slug": "microsoft-designer",
+  "name": "Microsoft Designer",
+  "websiteUrl": "https://designer.microsoft.com",
+  "slice": "image-creation",
+  "reason": "Simple image and card maker. ChatGPT, Gemini or Copilot with image generation give much the same result, and nothing found shows specialised data, models or production files beyond them.",
+  "checkedAt": "2026-12-20"
+}

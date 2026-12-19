@@ -1,0 +1,69 @@
+{
+  "slug": "meitu-design-studio",
+  "name": "Meitu Design Studio",
+  "vendor": "Meitu",
+  "websiteUrl": "https://www.designkit.cn",
+  "slice": "image-creation",
+  "categorySlug": "image-generation",
+  "shortDescription": "Chinese design suite for shop owners: product pictures, posters, logos and short videos from a few phone photos.",
+  "longDescription": "Meitu Design Studio, called 美图设计室 in China and Designkit abroad, is built for people who sell online or run a small business without a designer. You add a product photo and it returns matching sets for a shop listing, including white-background shots, room scenes, clothing on generated models and the long detail pages Chinese marketplaces expect. It also makes posters, logos, packaging mock-ups and social posts, repairs blurry pictures, and edits a batch to one look. It runs on the web and on phones. The Chinese version knows local formats and festivals best. Check each picture against the real item, because generated models and scenes can misstate fit, colour or size.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It turns one product photo into a full set of listing images and long detail pages sized for Chinese and overseas marketplaces, and edits batches to match. Assistants produce loose single pictures without those formats.",
+    "assistantInstead": "For one poster or a single listing picture, an assistant with image generation will do, provided that you check the Chinese lettering."
+  },
+  "bestFor": "Small sellers in China, or firms selling into Chinese marketplaces, with no in-house designer.",
+  "notFor": "Brand teams needing strict control of layout, or buyers who want contracts and support in English.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The full version is in Chinese. The separate English site, Designkit, serves sellers outside mainland China and has its own plans."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 4.2,
+  "pricingNote": "A Chinese tool directory lists membership at about ¥29.9 a month or ¥199 a year, roughly $4.20 a month at about ¥7.1 to the dollar. Free exports carry a watermark. The vendor's price was not shown to us. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Gaoding Design",
+    "Photoroom",
+    "Canva"
+  ],
+  "useCases": [
+    {
+      "slug": "design-assets",
+      "fitScore": 84,
+      "bestFor": "Posters, listing sets and shop graphics in Chinese formats, made without a designer.",
+      "limitations": "Best templates and wording are in Chinese, and free exports are watermarked.",
+      "implementationNote": "Pick your best-selling item, make one full listing set and have a colleague compare it with the product."
+    },
+    {
+      "slug": "product-photography",
+      "fitScore": 79,
+      "bestFor": "White-background, scene and model shots from phone photos for marketplace listings.",
+      "limitations": "Generated models may show the wrong fit, fabric or size.",
+      "implementationNote": "Photograph each item from the front, back and side in daylight before you start."
+    }
+  ],
+  "evidence": "Meitu, listed in Hong Kong, reported 2.35 million paying users across its productivity apps in June 2026, up 29.8 per cent; Design Studio rates 4.9 from about 93,000 ratings in China's App Store.",
+  "sources": [
+    "https://www.designkit.cn",
+    "https://www.designkit.com/pricing",
+    "https://apps.apple.com/cn/app/id875654777",
+    "https://www.aitoollab.cn/tools/meitu-design-ai/",
+    "https://nannews.ng/article/meitu-2026-interim-results-ai-applications-for-productivity-continue-to-break-new-ground-as-net-profit-grows-39-5-yoy/"
+  ],
+  "checkedAt": "2026-12-20"
+}

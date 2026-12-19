@@ -1,0 +1,73 @@
+{
+  "slug": "bria",
+  "name": "Bria",
+  "vendor": "Bria AI",
+  "websiteUrl": "https://bria.ai",
+  "slice": "image-creation",
+  "categorySlug": "image-generation",
+  "shortDescription": "Image generation and editing service trained only on licensed pictures, with legal cover for business use.",
+  "longDescription": "Bria makes and edits images with models trained on pictures licensed from agencies such as Getty Images. Developers call it from their own product, and design teams can use its web app or plug-ins for Photoshop and Figma. It covers generating pictures, cutting out or replacing backgrounds, erasing objects, extending a frame and enlarging. Firms can tune it on their own brand pictures or run it on their own servers. Owners of the training images are paid according to how much they influenced a result. It will not reproduce famous brands or faces, since it never saw them. Ask a lawyer to read the indemnity terms before relying on them.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "Every model is trained on licensed pictures, and a company can run it inside its own systems with a record of the data behind each image. General assistants do not offer that origin trail or on-site hosting.",
+    "assistantInstead": "For internal slides or early sketches where copyright risk is low, the image tool in ChatGPT or Gemini is simpler."
+  },
+  "bestFor": "Retailers, agencies and software firms whose lawyers need to know what the image model was trained on.",
+  "notFor": "One-off personal projects, or pictures that must show a known brand, character or celebrity.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "saas-teams",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "100 free generations, then from $0.018 each, with standard images at $0.032. Pay-as-you-go indemnity is capped; unlimited indemnity, audit logs and on-site hosting need an enterprise quote. Checked 20 December 2026.",
+  "integrations": [
+    "Figma",
+    "Photoshop"
+  ],
+  "alternatives": [
+    "Adobe Firefly",
+    "Getty Images generator",
+    "Shutterstock AI"
+  ],
+  "useCases": [
+    {
+      "slug": "image-creation",
+      "fitScore": 80,
+      "bestFor": "Commercial images where the source of the training data will be questioned.",
+      "limitations": "It cannot draw known brands, characters or faces, and full legal cover is only in the enterprise contract.",
+      "implementationNote": "Have legal compare the capped and unlimited indemnity, then test twenty real briefs before connecting the API."
+    },
+    {
+      "slug": "design-assets",
+      "fitScore": 74,
+      "bestFor": "Producing background swaps, extensions and cut-outs automatically inside a company's own tools.",
+      "limitations": "Best results need a developer and a set of brand pictures to tune on.",
+      "implementationNote": "Begin with background removal on a few hundred images, where quality is easy to judge."
+    }
+  ],
+  "evidence": "TechCrunch reported in March 2025 that Bria licenses images from partners including Getty Images, pays owners by influence, had about 40 customers and raised $40m; the customer figure is the company's.",
+  "sources": [
+    "https://bria.ai/pricing",
+    "https://docs.bria.ai/safety",
+    "https://techcrunch.com/2025/03/13/bria-lands-new-funding-for-ai-models-trained-on-licensed-data"
+  ],
+  "checkedAt": "2026-12-20"
+}

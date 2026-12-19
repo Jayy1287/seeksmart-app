@@ -1,0 +1,65 @@
+{
+  "slug": "topaz-photo",
+  "name": "Topaz Photo",
+  "vendor": "Topaz Labs (Adobe)",
+  "websiteUrl": "https://www.topazlabs.com/topaz-photo",
+  "slice": "image-creation",
+  "categorySlug": "image-generation",
+  "shortDescription": "Repairs noisy, blurry or small photos and enlarges them for print, on your own computer or in the cloud.",
+  "longDescription": "Topaz Photo rescues files that are technically poor but cannot be reshot: a dark reception at high ISO, a bird slightly out of focus, a small crop that has to become a large print, or a dusty film scan. You open the picture, choose a model for noise, sharpness, enlargement or faces, and export a new file. It works alone or as a plug-in for Lightroom Classic, Photoshop and Capture One, and can process batches. It is a repair tool, so cropping and colour work happen elsewhere. All the models invent some detail. Face recovery can produce someone subtly different, which rules it out for evidence or news pictures.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "Its models are trained to remove noise and blur from raw camera files and enlarge them at full resolution, staying close to the original. Assistants return a redrawn picture at limited size, not a faithful repair.",
+    "assistantInstead": "If you only need a clearer small picture for a message or social post, an assistant or your phone's editor will usually do."
+  },
+  "bestFor": "Wildlife, sports, event and print photographers saving important frames that cannot be taken again.",
+  "notFor": "People wanting a full photo editor, or anyone who needs the picture to stand as factual evidence.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 39,
+  "pricingNote": "Topaz Photo is $39 a month, or $199 a year in an independent review. The web image version is $19 a month. These plans cover firms under $1m yearly revenue. No working trial, but a 7-day refund period. Checked 20 December 2026.",
+  "integrations": [
+    "Photoshop",
+    "Lightroom Classic",
+    "Capture One",
+    "Apple Photos"
+  ],
+  "alternatives": [
+    "DxO PureRAW",
+    "Let's Enhance",
+    "Adobe Lightroom"
+  ],
+  "useCases": [
+    {
+      "slug": "photo-editing",
+      "fitScore": 90,
+      "bestFor": "Noise, missed focus and enlargement on single pictures that matter.",
+      "limitations": "Strong settings create waxy skin, false eyelashes or garbled text, and recovered faces may not match the person.",
+      "implementationNote": "Work at half the suggested strength, view at full size beside the original and keep the untouched file."
+    }
+  ],
+  "evidence": "PhotoWorkout rated it 4.5 out of 5 after testing (updated December 2026), and Fstoppers calls its noise removal the reference in the field while warning that high settings invent detail.",
+  "sources": [
+    "https://www.topazlabs.com/topaz-photo",
+    "https://www.photoworkout.com/topaz-photo-ai-review",
+    "https://fstoppers.com/best-ai-retouching-and-culling-tools-2026"
+  ],
+  "checkedAt": "2026-12-20"
+}

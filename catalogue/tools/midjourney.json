@@ -1,0 +1,63 @@
+{
+  "slug": "midjourney",
+  "name": "Midjourney",
+  "vendor": "Midjourney",
+  "websiteUrl": "https://www.midjourney.com",
+  "slice": "image-creation",
+  "categorySlug": "image-generation",
+  "shortDescription": "Image generator known for art-directed pictures, with saved styles that keep a whole series looking related.",
+  "longDescription": "Midjourney turns short descriptions and reference pictures into illustration, concept art, book covers and mood images. People choose it for taste: light, colour and composition tend to look considered without long instructions. You can attach a style reference or reuse a saved style code so that twenty pictures share one look, and train it on your own preferences. A quick draft mode makes cheap variations before a final version. It works in a browser or Discord. It follows literal instructions and long lettering less well than its rivals. Film studios are suing the company over training and output, so avoid known characters and take advice on important commercial work.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "Reusable style codes, taste profiles and fast drafts let one person steer a large set of pictures to a single distinctive look. Assistants tend to drift in style from one request to the next.",
+    "assistantInstead": "If the picture must follow exact instructions or contain readable text, ChatGPT or Gemini is usually the better choice."
+  },
+  "bestFor": "Illustrators, art directors and authors exploring a strong visual style across many images.",
+  "notFor": "Companies that need licensed training data, or anyone wanting a free plan or exact control of layout.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "media-and-creators",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 10,
+  "pricingNote": "Independent reviews list $10, $30, $60 and $120 a month, with 20 per cent off yearly and no free plan. Firms with over $1m yearly revenue need the $60 plan or above. The vendor's site could not be read. Checked 20 December 2026.",
+  "integrations": [
+    "Discord"
+  ],
+  "alternatives": [
+    "Adobe Firefly",
+    "Krea",
+    "Ideogram"
+  ],
+  "useCases": [
+    {
+      "slug": "image-creation",
+      "fitScore": 84,
+      "bestFor": "Concept art, covers and mood pictures where style matters more than literal accuracy.",
+      "limitations": "Open copyright cases, weak long lettering, and pictures are public unless you pay for privacy.",
+      "implementationNote": "Spend the first hour building a small set of style references, then reuse them for every picture in the project."
+    }
+  ],
+  "evidence": "BitsMinds scored it 4.8 out of 5 after more than 500 images in spring 2026, and TechRadar ranks it first in a guide last updated in October 2024; Tom's Guide now finds ChatGPT better for realism.",
+  "sources": [
+    "https://techradar.com/pro/best-ai-image-generator-of-year",
+    "https://www.bitsminds.com/reviews/midjourney-review",
+    "https://saascrmreview.com/midjourney-review/",
+    "https://www.theartnewspaper.com/2026/07/09/midjourney-demands-hollywood-AI-secrets",
+    "https://www.tomsguide.com/best-picks/best-ai-image-generators"
+  ],
+  "checkedAt": "2026-12-20"
+}

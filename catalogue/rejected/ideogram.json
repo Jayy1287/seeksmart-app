@@ -1,0 +1,8 @@
+{
+  "slug": "ideogram",
+  "name": "Ideogram",
+  "websiteUrl": "https://ideogram.ai",
+  "slice": "image-creation",
+  "reason": "Close call. Its lead was readable lettering in pictures, which ChatGPT and Gemini now do well. Batch runs, custom models and SVG export are real, but Recraft is stronger for vectors and Magnific and ComfyUI can run Ideogram models.",
+  "checkedAt": "2026-12-20"
+}

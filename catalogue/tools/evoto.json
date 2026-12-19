@@ -1,0 +1,60 @@
+{
+  "slug": "evoto",
+  "name": "Evoto",
+  "vendor": "Evoto",
+  "websiteUrl": "https://www.evoto.ai",
+  "slice": "image-creation",
+  "categorySlug": "image-generation",
+  "shortDescription": "Portrait retouching software that cleans skin, hair, glasses glare, clothes and backdrops across a whole shoot at once.",
+  "longDescription": "Evoto opens a folder of unedited portraits and lets you fix skin, teeth, flyaway hair, creased clothes, backgrounds, light and colour with sliders. Once one picture looks right, the same treatment is pushed across the rest, with each face handled separately. It also supports shooting with the camera connected, so a sitter can see a finished frame on the spot. Headshot, school, newborn and family studios are the main users. You edit freely and spend a credit on each export. Most retouching is done on the vendor's servers, so client consent matters. Default settings are heavy and can look plastic, and reshaping a person should only happen if they ask.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It finds skin, hair, glasses and fabric in each raw portrait and applies one adjustable treatment to hundreds of people in a batch. Assistants redraw one image at a time and can quietly change the face.",
+    "assistantInstead": "For one profile picture, ask an assistant to tidy the background and lighting, then check it still looks like you."
+  },
+  "bestFor": "Headshot, school, family and newborn studios that finish hundreds of faces to a deadline.",
+  "notFor": "High-end beauty retouchers, or studios whose contracts forbid uploading client pictures.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 7.42,
+  "pricingNote": "Yearly plans only. The smallest is $89 a year for 800 credits, about $7.42 a month, and was on offer at $67. Pay-as-you-go credits last two years. Exports cost from 1 credit a photo. 7-day trial. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Retouch4me",
+    "Aftershoot",
+    "Luminar Neo"
+  ],
+  "useCases": [
+    {
+      "slug": "photo-editing",
+      "fitScore": 88,
+      "bestFor": "Finishing many portraits to the same standard without opening Photoshop.",
+      "limitations": "Files go to the vendor's servers, re-exports can cost again, and full-strength skin smoothing looks artificial.",
+      "implementationNote": "Halve the default skin settings, save that as your preset and test it on ten varied faces and skin tones."
+    }
+  ],
+  "evidence": "Fstoppers picked it as best overall AI retoucher for 2026, and its reviewer judged the results slightly better than Retouch4me in a 2024 comparison while warning that credits add up.",
+  "sources": [
+    "https://fstoppers.com/best-ai-retouching-and-culling-tools-2026",
+    "https://www.evoto.ai/pricing",
+    "https://www.evoto.ai"
+  ],
+  "checkedAt": "2026-12-20"
+}

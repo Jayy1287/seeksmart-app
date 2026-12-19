@@ -1,0 +1,86 @@
+{
+  "slug": "magnific",
+  "name": "Magnific",
+  "vendor": "Magnific AI (formerly Freepik)",
+  "websiteUrl": "https://www.magnific.com",
+  "slice": "image-creation",
+  "categorySlug": "image-generation",
+  "shortDescription": "Stock library, image and video generators, and a detail-adding enlarger in one subscription. Formerly Freepik.",
+  "longDescription": "Magnific is the new name for Freepik after it joined its stock library with the enlarging tool it bought in 2024. One account gives access to more than 250 million photos, vectors, templates and videos, a choice of many outside image and video models, and editing tools for light, camera angle, background and size. A shared canvas lets a team link steps into a repeatable process. Marketers, agencies and freelance designers use it to find or make a picture and finish it in one place. The enlarger invents texture, so use it for artwork, not for evidence or exact product shots. Credits vary widely by model, so estimate a month's use first.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It pairs a licensed library of over 250 million files with an enlarger that adds fine detail at print size. Assistants have no stock licence to offer and return pictures at fixed, modest sizes.",
+    "assistantInstead": "If you need a couple of made-up pictures a week and no stock files, your assistant's own image tool will cover it."
+  },
+  "bestFor": "Freelancers, agencies and marketing teams who use stock pictures and generated images every week.",
+  "notFor": "Occasional users, or anyone who needs a faithful enlargement with no invented detail.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "consulting-and-agencies",
+    "media-and-creators",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 15,
+  "pricingNote": "The page showed rupees: Premium is ₹1,340 a month, or ₹910 paid yearly; Plus is ₹3,000 and Pro ₹7,350. That puts Premium at roughly $15 at about ₹90 to the dollar, and local prices will differ. Checked 20 December 2026.",
+  "integrations": [
+    "Claude",
+    "ChatGPT",
+    "Photoshop",
+    "Figma",
+    "Google Drive",
+    "ComfyUI"
+  ],
+  "alternatives": [
+    "Adobe Firefly",
+    "Krea",
+    "Envato",
+    "Topaz Photo"
+  ],
+  "useCases": [
+    {
+      "slug": "design-assets",
+      "fitScore": 86,
+      "bestFor": "Getting stock, generated pictures and mock-ups for campaigns from one licence.",
+      "limitations": "Credits are hard to predict, and some customers complain about annual plans and support.",
+      "implementationNote": "List last month's picture needs, price them in credits and begin on monthly billing."
+    },
+    {
+      "slug": "image-creation",
+      "fitScore": 82,
+      "bestFor": "Trying the same idea on several image models and then enlarging the best one.",
+      "limitations": "Most of the generators belong to other firms and are available elsewhere.",
+      "implementationNote": "Run one brief through three models, note the credit cost of each and settle on a default."
+    },
+    {
+      "slug": "photo-editing",
+      "fitScore": 72,
+      "bestFor": "Adding texture and size to artwork or generated pictures.",
+      "limitations": "It makes up detail, so faces and products can change.",
+      "implementationNote": "Keep creativity settings low for anything showing a real person or item."
+    }
+  ],
+  "evidence": "The Next Web reported in April 2026 that it has over one million paying subscribers and more than 250 enterprise customers, including the BBC, Puma and Delivery Hero.",
+  "sources": [
+    "https://www.magnific.com/pricing",
+    "https://thenextweb.com/news/freepik-rebrands-as-magnific",
+    "https://tech.eu/2026/04/28/freepik-rebrands-as-magnific-unifying-its-ai-creative-stack-as-enterprise-and-no-collar-growth-accelerates/"
+  ],
+  "checkedAt": "2026-12-20"
+}

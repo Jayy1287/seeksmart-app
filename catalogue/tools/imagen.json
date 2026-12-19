@@ -1,0 +1,62 @@
+{
+  "slug": "imagen",
+  "name": "Imagen",
+  "vendor": "Imagen AI",
+  "websiteUrl": "https://imagen-ai.com",
+  "slice": "image-creation",
+  "categorySlug": "image-generation",
+  "shortDescription": "Learns a photographer's own editing style from past work and applies it to whole shoots inside Lightroom.",
+  "longDescription": "Imagen studies a few thousand pictures you have already edited and builds a profile of how you handle exposure, white balance, tone and colour. You then send it a new shoot and it returns Lightroom settings for every frame, which you can still change one by one. Photographers without enough past work can start from a profile made by an established photographer. Extras such as cropping, straightening, masks, skin smoothing and a first selection of keepers are charged on top. The work is done on the vendor's servers, so a slow laptop copes, but a whole wedding has to be uploaded. It copies habits, so an inconsistent back catalogue gives muddled results.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It trains on your own edited catalogue and writes adjustable settings back into Lightroom for thousands of raw files. An assistant can describe a colour style but cannot apply yours across a shoot.",
+    "assistantInstead": "If you want one look on a few pictures, ask an assistant to suggest Lightroom slider values and copy them across yourself."
+  },
+  "bestFor": "Busy wedding and event photographers with a steady style and a large Lightroom Classic back catalogue.",
+  "notFor": "New photographers still changing style, or jobs where client files must not be uploaded.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Independent guides give $0.05 a photo with a $7 monthly minimum, about $129 a month for unlimited use paid yearly, and $0.01 a photo for each extra tool. The vendor's own page could not be read. Checked 20 December 2026.",
+  "integrations": [
+    "Lightroom Classic"
+  ],
+  "alternatives": [
+    "Aftershoot",
+    "Neurapix",
+    "Narrative Select"
+  ],
+  "useCases": [
+    {
+      "slug": "photo-editing",
+      "fitScore": 87,
+      "bestFor": "Matching colour and exposure to your own past work over a full wedding.",
+      "limitations": "Needs at least 2,000 consistent edited photos for a personal profile, and extra tools raise the cost per picture.",
+      "implementationNote": "Train it on your most recent, most consistent year, then compare fifty frames from one finished job with your own edits."
+    }
+  ],
+  "evidence": "SLR Lounge, a wedding studio and training site, says it saved the studio countless hours; Fstoppers names it best for high volume in 2026. The vendor's site blocked automated reading.",
+  "sources": [
+    "https://fstoppers.com/best-ai-retouching-and-culling-tools-2026",
+    "https://www.slrlounge.com/imagen-review/",
+    "https://www.photoworkout.com/ai-editing-pricing-wars/",
+    "https://filterpixel.com/imagen-ai-pricing"
+  ],
+  "checkedAt": "2026-12-20"
+}

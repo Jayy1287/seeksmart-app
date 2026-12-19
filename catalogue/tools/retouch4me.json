@@ -1,0 +1,67 @@
+{
+  "slug": "retouch4me",
+  "name": "Retouch4me",
+  "vendor": "RELU",
+  "websiteUrl": "https://retouch4.me",
+  "slice": "image-creation",
+  "categorySlug": "image-generation",
+  "shortDescription": "Set of single-purpose plug-ins that repair skin, stray hair, fabric and backdrops while keeping real texture.",
+  "longDescription": "Retouch4me splits portrait retouching into separate tools: one removes blemishes, another evens light and shade on skin, others deal with stray hair, creased fabric, shine, sensor dust or a dirty backdrop. Each adds its work as a layer in Photoshop, so a retoucher can soften or mask it. The plug-ins also run from Lightroom and Capture One, and a separate app sorts and treats whole folders. You can buy a plug-in once and run it offline, or pay per picture in the cloud. Beauty, fashion and catalogue retouchers are the main users. Watch freckles, tattoos, lace and black-and-white files, which testers found it can damage.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "Each model does one retouching step on the full-size file and returns it as an adjustable Photoshop layer. An assistant gives back one flattened, redrawn picture with no way to dial a single change down.",
+    "assistantInstead": "If you only want a spot removed from one casual photo, use the healing brush on your phone or ask an assistant."
+  },
+  "bestFor": "Beauty, fashion and catalogue retouchers who need skin to look real in large prints.",
+  "notFor": "Photographers wanting one program that sorts, colours, retouches and delivers a whole wedding.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 20,
+  "pricingNote": "Plug-ins are bought once, from $145 each ($101.50 in the winter sale). Cloud plans start at $20 a month; Heal costs $0.10 a photo pay-as-you-go. Two plug-ins are free, plus 20 free cloud retouches. Checked 20 December 2026.",
+  "integrations": [
+    "Photoshop",
+    "Lightroom",
+    "Capture One",
+    "Affinity Photo",
+    "DaVinci Resolve",
+    "Final Cut Pro",
+    "Premiere Pro"
+  ],
+  "alternatives": [
+    "Evoto",
+    "Aftershoot",
+    "Adobe Photoshop"
+  ],
+  "useCases": [
+    {
+      "slug": "photo-editing",
+      "fitScore": 86,
+      "bestFor": "Close-up skin and fabric work that must survive a large print.",
+      "limitations": "Costs add up across several plug-ins, offline use needs a capable graphics chip, and it can erase freckles.",
+      "implementationNote": "Start with the free plug-ins and the cloud credits, then buy only the one or two steps that take you longest."
+    }
+  ],
+  "evidence": "Fstoppers chose it as best for skin retouching in 2026, having run it on fashion and shop images; its reviewer also recorded faults with lace, tattoos and freckles.",
+  "sources": [
+    "https://fstoppers.com/best-ai-retouching-and-culling-tools-2026",
+    "https://retouch4.me/pricing",
+    "https://retouch4.me"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "dxo-pureraw",
+  "name": "DxO PureRAW",
+  "vendor": "DxO Labs",
+  "websiteUrl": "https://www.dxo.com/dxo-pureraw/",
+  "slice": "image-creation",
+  "categorySlug": "image-generation",
+  "shortDescription": "Cleans noise and corrects lens faults in raw camera files before you edit them. Bought once, not rented.",
+  "longDescription": "PureRAW sits at the start of a photographer's routine. You drop in raw files, and it removes speckling, sharpens according to the known weaknesses of your exact camera and lens, and corrects colour fringes, dark corners and bent lines. The result is a new raw-type file that you carry on editing in Lightroom or another program. It works as a separate app or a Lightroom Classic plug-in and handles big batches with little input. It suits travel, wildlife, concert and night-sky pictures. It needs raw files from a supported camera, so phone JPEGs gain nothing, and the files it makes are much larger than the originals.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It holds over 100,000 camera and lens profiles and cleans the raw sensor data itself, keeping a file you can still edit fully. Assistants cannot work on raw files at all in this way.",
+    "assistantInstead": "If your pictures are phone JPEGs, skip this and use the noise or clarity control in your phone's editor."
+  },
+  "bestFor": "Photographers who shoot raw in poor light and prefer to pay once.",
+  "notFor": "Phone photographers, or people wanting enlargement, face repair or full editing.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "One-off licence: PureRAW 6 is $139.99, on offer at $99.99 until 3 January 2027. Upgrades from versions 4 or 5 are $89.99, on offer at $69.99. Checked 20 December 2026.",
+  "integrations": [
+    "Lightroom Classic"
+  ],
+  "alternatives": [
+    "Topaz Photo",
+    "Adobe Lightroom"
+  ],
+  "useCases": [
+    {
+      "slug": "photo-editing",
+      "fitScore": 83,
+      "bestFor": "Cleaning whole batches of raw files before any other editing.",
+      "limitations": "Raw files only, with no enlargement or face repair, and output files are very large.",
+      "implementationNote": "Compare it with the noise removal already in your raw editor on five high-ISO pictures before paying."
+    }
+  ],
+  "evidence": "PCMag tested version 5 in June 2025 and found it kept more detail than Lightroom's noise removal and ran faster, though slightly behind Topaz. Version 6 was not covered.",
+  "sources": [
+    "https://shop.dxo.com/en/dxo-pureraw.html",
+    "https://tech.yahoo.com/articles/dxo-pureraw-review-sharper-images-142155116.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

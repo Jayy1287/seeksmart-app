@@ -1,0 +1,77 @@
+{
+  "slug": "adobe-photoshop",
+  "name": "Adobe Photoshop",
+  "vendor": "Adobe",
+  "websiteUrl": "https://www.adobe.com/products/photoshop.html",
+  "slice": "image-creation",
+  "categorySlug": "image-generation",
+  "shortDescription": "Professional image editor whose AI selects, removes, extends and blends parts of a picture on separate layers.",
+  "longDescription": "Photoshop is the standard program for detailed picture editing, now with AI built into its ordinary tools. It can pick out a person, hair or fur in one click, erase a passer-by and rebuild what was behind them, extend a frame, add an object that follows a reference picture, or match the light on something dropped into a scene. Each result arrives as a layer or mask that can be softened, repainted or undone. Designers, retouchers and photographers use it to finish files for print and screen. It is slow for hundreds of pictures and takes months to learn well. Adding or removing real content with AI may need to be disclosed, particularly in the EU.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "specialised-model"
+    ],
+    "why": "It keeps the original at full size and puts every AI change on its own editable layer. Assistants return one flat picture, usually smaller, where untouched areas may also have shifted.",
+    "assistantInstead": "For a quick cut-out, a removed object or a social post, ChatGPT, Gemini or your phone will often be good enough."
+  },
+  "bestFor": "Designers, retouchers and photographers who need exact control over the finished file.",
+  "notFor": "People editing large batches, or those who only need a simple fix a few times a year.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 19.99,
+  "pricingNote": "The Photography plan with Lightroom is $19.99 a month and Photoshop alone is $22.99, both yearly contracts billed monthly, per an October 2026 guide. Adobe's pages could not be read. AI features use credits. Checked 20 December 2026.",
+  "integrations": [
+    "Lightroom"
+  ],
+  "alternatives": [
+    "Affinity",
+    "Luminar Neo",
+    "Krita"
+  ],
+  "useCases": [
+    {
+      "slug": "photo-editing",
+      "fitScore": 90,
+      "bestFor": "Careful cut-outs, object removal and combining several pictures into one.",
+      "limitations": "Long learning curve, subscription only, and the AI credits on the single-app plan are small.",
+      "implementationNote": "Choose the Photography plan, learn masks first, and keep each AI change on its own layer."
+    },
+    {
+      "slug": "design-assets",
+      "fitScore": 80,
+      "bestFor": "Final artwork that mixes photographs, lettering and effects.",
+      "limitations": "Not suited to quick template work by people without training.",
+      "implementationNote": "Set up one layered master file with locked brand elements and swap only the picture."
+    },
+    {
+      "slug": "image-creation",
+      "fitScore": 71,
+      "bestFor": "Adding generated elements to an existing photograph.",
+      "limitations": "Making images from nothing is quicker in a dedicated generator.",
+      "implementationNote": "Give Generative Fill a reference picture so that the added object matches the real one."
+    }
+  ],
+  "evidence": "Fstoppers ranks it best for masking and selection in its 2026 guide, above every one-click rival, and G2 reviewers give it 4.6 out of 5 across 13,416 reviews as reported in October 2026.",
+  "sources": [
+    "https://fstoppers.com/best-ai-retouching-and-culling-tools-2026",
+    "https://dupple.com/learn/how-much-does-photoshop-cost"
+  ],
+  "checkedAt": "2026-12-20"
+}

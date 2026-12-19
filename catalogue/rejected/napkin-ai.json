@@ -1,0 +1,8 @@
+{
+  "slug": "napkin-ai",
+  "name": "Napkin AI",
+  "websiteUrl": "https://www.napkin.ai",
+  "slice": "image-creation",
+  "reason": "Turns text into editable diagrams and charts. Neat, but ChatGPT and Claude can now draw the same flowcharts and charts as editable SVG or slides, so it is a convenience and not a real edge.",
+  "checkedAt": "2026-12-20"
+}

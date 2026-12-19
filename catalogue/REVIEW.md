@@ -22,6 +22,7 @@ it is settled.
 - voice-and-audio: WellSaid (quote-only on its site, $19 and $49 in a review); iZotope and Adobe Podcast prices partial
 - three-d-and-games: Flow Studio prices date from August 2025; Meshy, Tripo and Adobe pages blocked
 - video-generation: Kling price from a third-party guide; D-ID price unknown
+- image-creation: Adobe, Canva, Imagen and Midjourney prices are third-party; Magnific and Meitu use approximate exchange rates
 - video-editing: Premiere and Jumper prices are from a March 2026 guide; Vrew's phone-app closure from search results
 - legal-contracts-research: Beck-Noxtua price is from a comparison site; the Jus IA study was run by its maker
 - tax-and-audit: Optro's Forrester marks come from its own page; Avalara's starting price only applies to some sellers
@@ -86,3 +87,4 @@ social-and-influence.
 - A low-cost HR question tool for small employers; African rota tools
 - Arabic handwriting; document and app tools for Latin America
 - A ready-made kit for talking game characters
+- Restoring old family photos

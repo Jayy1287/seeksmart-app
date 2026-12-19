@@ -1,0 +1,178 @@
+{
+  "slice": "image-creation",
+  "checkedAt": "2026-12-20",
+  "summary": "General assistants now make and fix single pictures well, so a separate tool earns its place in four cases: a whole shoot to sort and edit, a damaged or tiny file to repair, artwork that must stay editable, or pictures whose legal origin matters. Repair and face tools invent detail, so the original should always be kept. None of them replaces a photographer for real people, places and products.",
+  "useCases": [
+    {
+      "slug": "image-creation",
+      "outcome": "You have pictures in a consistent style that you may use legally and can make again when needed.",
+      "painPoints": [
+        "Every generated picture comes out in a different style",
+        "Nobody can say whether the picture is safe to use in an advert",
+        "Stock photos look the same as everyone else's"
+      ],
+      "requiredInputs": [
+        "Three to five example pictures of the look you want",
+        "Where the picture will appear and at what size",
+        "Your rules on brands, real people and telling viewers that AI was used"
+      ],
+      "successMetrics": [
+        "Share of pictures used without remaking",
+        "Time from brief to approved picture",
+        "Cost per approved picture"
+      ],
+      "implementationSteps": [
+        "Try the job in the assistant you already pay for",
+        "If style, rights or volume is the problem, pick the tool that fixes that one thing",
+        "Save the settings and examples that work as a house recipe",
+        "Have a person check hands, lettering, logos and likenesses before use"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I need pictures for my children's book that all look like the same artist drew them",
+        "Can I use a computer-made picture in my advert without being sued",
+        "I am sick of the same stock photos everyone has",
+        "I can picture the cover of my book but I cannot draw",
+        "Our lawyer wants to know where the AI pictures come from",
+        "I need the same character in twenty different scenes",
+        "How do I show a client what the event will look like before it exists",
+        "I want to make pictures on my own computer, not on somebody's website"
+      ]
+    },
+    {
+      "slug": "design-assets",
+      "outcome": "Posters, posts, labels and shop graphics match each other, can be corrected later and print properly.",
+      "painPoints": [
+        "Each poster or post looks as if a different business made it",
+        "The printer rejects the file or it comes out blurry",
+        "A small wording change means starting the design again"
+      ],
+      "requiredInputs": [
+        "Logo, colours and fonts, even if only from an old leaflet",
+        "List of sizes and places you need",
+        "The final wording, checked by a person"
+      ],
+      "successMetrics": [
+        "Hours spent per finished design",
+        "Files rejected by the printer",
+        "Share of designs made from your own templates"
+      ],
+      "implementationSteps": [
+        "List the five designs you make most often",
+        "Build one editable template for each",
+        "Print or post one real example and fix what looks wrong",
+        "Share the templates and lock the parts that must not change"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I run a cafe and need a menu and posters that match",
+        "The printers say my logo is too small and fuzzy",
+        "I want to sell T-shirts but I cannot design",
+        "Our church flyers look different every single week",
+        "I need a sale poster by tonight and have no designer",
+        "I made a nice picture with AI but I cannot change the words on it",
+        "I sell on Taobao and need the long product page pictures",
+        "How do I make one advert fit Facebook, a banner and a shop window"
+      ]
+    },
+    {
+      "slug": "photo-editing",
+      "outcome": "The best photos are picked, look consistent and are clean enough to print or deliver, with the originals kept.",
+      "painPoints": [
+        "Thousands of photos to sort after every event",
+        "A precious photo is dark, grainy, blurred or too small",
+        "Retouching makes people look plastic or unlike themselves"
+      ],
+      "requiredInputs": [
+        "Original files, raw if the camera saves them",
+        "A few finished photos that show the look you like",
+        "Permission from the people pictured if files go to an outside server"
+      ],
+      "successMetrics": [
+        "Hours from shoot to delivery",
+        "Share of automatic picks you keep",
+        "Photos the client sends back"
+      ],
+      "implementationSteps": [
+        "Decide which job hurts most: choosing, colouring, retouching or repairing",
+        "Run a trial on a job that is already finished and compare",
+        "Turn retouching strength down and leave body reshaping off",
+        "Review every rejected or repaired photo that matters and keep the originals"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-7 days",
+      "asks": [
+        "I took 4,000 photos at a wedding and it takes me days to choose",
+        "The only photo I have of my dad is blurry",
+        "My pictures of the school play are dark and grainy",
+        "I want to print a small photo really big for the wall",
+        "How do I get rid of the stranger in the background",
+        "I photograph whole schools and every face needs tidying",
+        "My glasses have a glare in every headshot",
+        "I want skin to look nice but not fake",
+        "All my photos from one day come out different colours",
+        "The bird was slightly out of focus and I will never see it again"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "image-creation-deliver-shoots-faster",
+      "name": "Deliver photo shoots days sooner",
+      "description": "Let software make the first selection, apply your usual colour and do light retouching, while you make the final choices.",
+      "painPoint": "Sorting and editing a wedding, school or event shoot takes longer than taking the pictures, and nobody pays extra for it.",
+      "expectedBenefit": "Galleries reach clients sooner and busy months need fewer late nights.",
+      "startingPoint": "Take one finished job, run it through a trial and count how many of the software's picks and edits you would have accepted.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Days from shoot to delivery",
+        "Hours spent editing per job",
+        "Share of automatic picks accepted"
+      ],
+      "businessFunction": "creative-production",
+      "industries": [
+        "media-and-creators",
+        "education-and-training"
+      ],
+      "useCases": [
+        "photo-editing"
+      ]
+    },
+    {
+      "slug": "image-creation-set-safe-picture-rules",
+      "name": "Set safe rules for AI pictures",
+      "description": "Decide which image tools staff may use for what, based on training data, legal cover and whether the public must be told.",
+      "painPoint": "Staff already put AI pictures into adverts and reports with no record of the tool used or the rights attached.",
+      "expectedBenefit": "Fewer awkward surprises over copyright, likeness or undisclosed editing, and quicker approval of ordinary pictures.",
+      "startingPoint": "Collect the last twenty pictures you published, note where each came from, and sort them into free use, needs checking and never. Have a lawyer review the rules.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "successMetrics": [
+        "Share of pictures with a recorded source",
+        "Days to approve a picture",
+        "Pictures withdrawn after publication"
+      ],
+      "businessFunction": "marketing",
+      "industries": [
+        "consulting-and-agencies",
+        "ecommerce",
+        "media-and-creators",
+        "public-sector"
+      ],
+      "useCases": [
+        "image-creation",
+        "design-assets",
+        "governed-brand-content"
+      ]
+    }
+  ],
+  "gaps": "No fully independent side-by-side test of wedding sorting and editing tools was found; most comparisons are written by vendors. Neurapix (Germany) looked promising for European data rules but had only vendor evidence. Sites for Adobe, Canva, Imagen and Midjourney refused automated reading, so their prices rest on other publications. Nothing for restoring old family photos had proof that faces stay true. Gaoding's page could not be read, and searches outside China, Europe and North America were not made."
+}

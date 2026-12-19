@@ -1,0 +1,84 @@
+{
+  "slug": "comfyui",
+  "name": "ComfyUI",
+  "vendor": "Comfy Org",
+  "websiteUrl": "https://www.comfy.org",
+  "slice": "image-creation",
+  "categorySlug": "image-generation",
+  "shortDescription": "Free, open-source workbench for building repeatable image and video pipelines from connected steps.",
+  "longDescription": "ComfyUI shows image making as a diagram. Each box does one thing, such as loading a model, following a sketch or pose, masking an area, enlarging or saving, and you join the boxes into a workflow. Once it works, the same recipe runs on hundreds of inputs and can be handed to a colleague or called by other software. It runs free on your own machine with downloaded models, so unreleased work can stay in house, or in a paid cloud if you have no graphics card. Visual effects, advertising and games studios use it. Expect weeks of learning, and be careful with add-ons from strangers, which run code on your computer.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously",
+      "professional-output"
+    ],
+    "why": "You control and save every step, use your own trained models and rerun the same recipe in bulk on your own machine. An assistant hides those steps and gives a different result each time.",
+    "assistantInstead": "If you need a few pictures and do not care how they were made, an assistant is far quicker to learn."
+  },
+  "bestFor": "Studios and technical artists who must repeat a precise look across many images or frames.",
+  "notFor": "Beginners wanting a quick picture, or teams with nobody willing to maintain workflows.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "games-and-entertainment",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 20,
+  "pricingNote": "The desktop program is free and open source, but needs your own graphics card. Comfy Cloud is $20 a month, or $16 paid yearly, after five free runs; importing your own models needs the $35 plan. Checked 20 December 2026.",
+  "integrations": [
+    "Ideogram",
+    "Seedance",
+    "Nano Banana",
+    "Topaz"
+  ],
+  "alternatives": [
+    "Krea",
+    "Magnific",
+    "Invoke"
+  ],
+  "useCases": [
+    {
+      "slug": "image-creation",
+      "fitScore": 87,
+      "bestFor": "Repeatable, controlled image production using your own models and references.",
+      "limitations": "Steep learning curve, graphics card costs and frequent breakage when add-ons change.",
+      "implementationNote": "Copy a published workflow close to your job, get it running unchanged, then replace one box at a time."
+    },
+    {
+      "slug": "design-assets",
+      "fitScore": 72,
+      "bestFor": "Turning one approved look into a recipe that makes every size and variation.",
+      "limitations": "Layout and lettering still need a design program.",
+      "implementationNote": "Let one technical person own the recipe and give others a simple form to run it."
+    },
+    {
+      "slug": "video-generation",
+      "fitScore": 78,
+      "bestFor": "Batches of shots that must share one look, made with open video models on private hardware.",
+      "limitations": "Video is heavy work: Nvidia's guide for one open model asks for at least 16 GB of graphics memory.",
+      "implementationNote": "Start from a published video template and prove it on one five-second shot before building a batch."
+    }
+  ],
+  "evidence": "The GitHub project has about 152,000 stars, and the vendor's case studies describe use by Ubisoft, Moment Factory and Silverside AI for a Super Bowl advert.",
+  "sources": [
+    "https://www.comfy.org/pricing",
+    "https://www.comfy.org/customers",
+    "https://github.com/comfyanonymous/ComfyUI",
+    "https://www.nvidia.com/en-gb/geforce/news/rtx-ai-video-generation-guide"
+  ],
+  "checkedAt": "2026-12-20"
+}

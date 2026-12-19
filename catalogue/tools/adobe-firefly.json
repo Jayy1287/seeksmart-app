@@ -1,0 +1,74 @@
+{
+  "slug": "adobe-firefly",
+  "name": "Adobe Firefly",
+  "vendor": "Adobe",
+  "websiteUrl": "https://www.adobe.com/products/firefly.html",
+  "slice": "image-creation",
+  "categorySlug": "image-generation",
+  "shortDescription": "Adobe's image generator, trained on licensed pictures and linked to Photoshop, for lower-risk commercial work.",
+  "longDescription": "Firefly makes images, vector graphics and short video from a description, a sketch or a reference, and fills or extends existing pictures. Adobe's own models were trained on licensed and public-domain material, which is why cautious companies choose it. Work can move straight on to Photoshop, and the Pro plan includes the web and mobile versions. Firefly also offers other firms' models, which have different origins, so check which one is selected before using a result commercially. Contractual protection against copyright claims is an enterprise purchase, not something every subscriber gets. Testers find its own pictures safer but sometimes plainer than those of the leading rivals.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "professional-output",
+      "specialised-model"
+    ],
+    "why": "Its own models learned from licensed stock, and enterprises can buy legal cover for what they make. Assistants offer less clarity on training pictures and no layered route into Photoshop.",
+    "assistantInstead": "For internal drafts, mood pictures or jokes, use the image tool you already pay for in ChatGPT or Gemini."
+  },
+  "bestFor": "Marketing and design teams already using Adobe whose lawyers ask where AI pictures come from.",
+  "notFor": "People chasing the most striking artistic style, or those who dislike credit limits.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "consulting-and-agencies",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 9.99,
+  "pricingNote": "Free tier with limited daily use. Standard is $9.99 a month and Pro $19.99, as shown by Tom's Guide; Adobe's pages could not be read. Paid plans include unlimited standard image generation, while other firms' models use credits. Checked 20 December 2026.",
+  "integrations": [
+    "Photoshop",
+    "Adobe Express"
+  ],
+  "alternatives": [
+    "Bria",
+    "Midjourney",
+    "Getty Images generator"
+  ],
+  "useCases": [
+    {
+      "slug": "image-creation",
+      "fitScore": 86,
+      "bestFor": "Commercial pictures where the source of the model matters to the client.",
+      "limitations": "Results can be plainer than rivals, and partner models do not share the same licensed origin.",
+      "implementationNote": "Agree which models staff may use, switch the rest off where you can, and record the model with each saved file."
+    },
+    {
+      "slug": "design-assets",
+      "fitScore": 83,
+      "bestFor": "Filling, extending and varying campaign artwork that will be finished in Adobe programs.",
+      "limitations": "Less useful if your team does not work in Adobe programs.",
+      "implementationNote": "Try it first on resizing and extending existing campaign pictures, where savings are easiest to see."
+    }
+  ],
+  "evidence": "Tom's Guide picks it as best for ethical training because its models use licensed images, and TechCrunch reported the paid copyright indemnity for enterprises when it launched in 2023.",
+  "sources": [
+    "https://www.tomsguide.com/best-picks/best-ai-image-generators",
+    "https://community.adobe.com/announcements-402/what-s-included-in-my-adobe-firefly-plan-features-credits-and-models-1658477",
+    "https://techcrunch.com/2023/06/26/adobe-indemnity-clause-designed-to-ease-enterprise-fears-about-ai-generated-art/"
+  ],
+  "checkedAt": "2026-12-20"
+}
