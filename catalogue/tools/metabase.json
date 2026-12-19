@@ -1,0 +1,80 @@
+{
+  "slug": "metabase",
+  "name": "Metabase",
+  "vendor": "Metabase",
+  "websiteUrl": "https://www.metabase.com",
+  "slice": "data-and-bi",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Open-source dashboards and reports on your own database, with an assistant that builds the charts when asked.",
+  "longDescription": "Metabase connects to more than 20 kinds of database and lets staff explore data by clicking, writing SQL or asking Metabot in plain words. Metabot makes charts, writes and repairs SQL, explains a chart and finds existing reports, and the query behind each answer can be opened and checked. Dashboards refresh from live data, and alerts and scheduled reports go out without anyone running them. A technical person usually installs it and tidies the tables first; after that, operations, sales and product staff can serve themselves. Firms can run it free on their own server, pay for hosting, or embed charts in a customer-facing product.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It queries the live database under each user's permissions, then keeps dashboards, alerts and scheduled reports running. An assistant sees only a pasted extract and nothing is there for colleagues to open tomorrow.",
+    "assistantInstead": "If you have one export and one question, upload the file to ChatGPT or Claude and ask for the chart."
+  },
+  "bestFor": "Small and mid-sized firms whose data sits in a database and who want shared dashboards at low cost.",
+  "notFor": "Teams whose data lives only in spreadsheets, or with nobody able to connect and tidy a database.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 100,
+  "pricingNote": "Open-source edition is free to self-host. Hosted Starter is $100 a month with 5 users, then $6 a user; Pro is $575 with 10 users. AI needs your own model key or costs $3.75 per million tokens. Checked 20 December 2026.",
+  "integrations": [
+    "PostgreSQL",
+    "MySQL",
+    "Snowflake",
+    "BigQuery",
+    "MotherDuck",
+    "Slack"
+  ],
+  "alternatives": [
+    "Holistics",
+    "Zoho Analytics",
+    "Wren AI",
+    "Sigma"
+  ],
+  "useCases": [
+    {
+      "slug": "bi-dashboard-analysis",
+      "fitScore": 90,
+      "bestFor": "A first shared set of dashboards that non-technical staff can question themselves.",
+      "limitations": "Answers are only as good as the table names and definitions someone has set up.",
+      "implementationNote": "Connect a read-only copy of the database and define five metrics before switching on Metabot."
+    },
+    {
+      "slug": "data-analysis",
+      "fitScore": 78,
+      "bestFor": "Quick questions on live business tables without waiting for an analyst.",
+      "limitations": "Not built for statistics or free-form modelling.",
+      "implementationNote": "Ask staff to open the query behind an answer for the first month."
+    },
+    {
+      "slug": "executive-reporting",
+      "fitScore": 70,
+      "bestFor": "Scheduled dashboards and alerts sent to managers.",
+      "limitations": "It sends charts and figures; the written story still needs a person.",
+      "implementationNote": "Build one leadership dashboard and schedule it weekly."
+    }
+  ],
+  "evidence": "The public code repository shows about 51,000 stars and 47,000 commits, and the AI features, limits and prices are documented openly.",
+  "sources": [
+    "https://www.metabase.com/pricing/",
+    "https://www.metabase.com/docs/latest/ai/metabot",
+    "https://github.com/metabase/metabase"
+  ],
+  "checkedAt": "2026-12-20"
+}

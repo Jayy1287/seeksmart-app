@@ -1,0 +1,82 @@
+{
+  "slug": "coefficient",
+  "name": "Coefficient",
+  "vendor": "Coefficient",
+  "websiteUrl": "https://coefficient.io",
+  "slice": "data-and-bi",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Feeds live CRM, finance and database figures into Google Sheets or Excel, and writes edits back.",
+  "longDescription": "Coefficient is an add-on that links a Google Sheet or Excel workbook to more than 150 business systems, including Salesforce, HubSpot, NetSuite, QuickBooks and Snowflake. Reports refresh hourly or daily, snapshots keep past versions, and alerts go out when a figure changes. Edits made in the sheet can be sent back to the source system. An assistant inside the sheet cleans data, builds pivots and drafts charts. A separate product, SuperAgent, answers questions across connected systems in Slack, Teams or the sheet. Sales operations and finance staff use it to stop exporting files by hand. Test write-back on a few records first, because a bad edit reaches the live system.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It holds authorised connections to business systems, refreshes the sheet on a timer and pushes changes back. An assistant works on whatever was exported, with no schedule and no safe route to update hundreds of CRM records.",
+    "assistantInstead": "If you export a report once a month and only need it cleaned or charted, paste it into an assistant."
+  },
+  "bestFor": "Sales operations and finance teams who run reports in Sheets or Excel from CRM and accounting data.",
+  "notFor": "Anyone whose data is already in one spreadsheet, or who needs many sources on a small budget.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 49,
+  "pricingNote": "Free plan with 3 sources and manual refresh. Starter is $49 a month and Pro $99 per user. Snowflake, NetSuite and similar sources need the quoted Enterprise plan. Checked 20 December 2026.",
+  "integrations": [
+    "Google Sheets",
+    "Microsoft Excel",
+    "Salesforce",
+    "HubSpot",
+    "NetSuite",
+    "QuickBooks",
+    "Snowflake",
+    "Slack"
+  ],
+  "alternatives": [
+    "Quadratic",
+    "Autosheet",
+    "Databox"
+  ],
+  "useCases": [
+    {
+      "slug": "spreadsheet-automation",
+      "fitScore": 89,
+      "bestFor": "Replacing manual exports into sales and finance spreadsheets.",
+      "limitations": "Refresh, row and source limits bite on the cheaper plans.",
+      "implementationNote": "Start with one Salesforce or QuickBooks report and turn on daily refresh."
+    },
+    {
+      "slug": "executive-reporting",
+      "fitScore": 72,
+      "bestFor": "Weekly numbers kept current in a sheet leaders already use.",
+      "limitations": "The layout and story are still yours to build.",
+      "implementationNote": "Use snapshots so each week's figures can be compared."
+    },
+    {
+      "slug": "data-analysis",
+      "fitScore": 66,
+      "bestFor": "Questions that join CRM and finance records.",
+      "limitations": "The cross-system agent is a separate product sold by demo.",
+      "implementationNote": "Agree how revenue is counted before joining systems."
+    }
+  ],
+  "evidence": "G2 shows a rating of 4.7 out of 5 from about 195 reviews; users praise the Salesforce sync and complain of import limits and slow loading on large data.",
+  "sources": [
+    "https://coefficient.io/",
+    "https://coefficient.io/pricing",
+    "https://workspace.google.com/marketplace/app/coefficient_salesforce_hubspot_data_conn/182621001506"
+  ],
+  "checkedAt": "2026-12-20"
+}

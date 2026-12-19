@@ -1,0 +1,72 @@
+{
+  "slug": "databricks-genie",
+  "name": "Databricks Genie",
+  "vendor": "Databricks",
+  "websiteUrl": "https://www.databricks.com/product/genie/agents",
+  "slice": "data-and-bi",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Question-and-answer agents for staff, built by the data team on tables held in Databricks.",
+  "longDescription": "Genie lets a data team build small, subject-specific agents on top of the tables and files a company keeps in Databricks. Experts add definitions, example questions and instructions; staff then ask in ordinary language and get a figure, a chart or a cited passage, limited to what they are allowed to see. It can also draw on tools such as Jira, Slack and Google Drive and create tickets or post summaries. Webmotors, a Brazilian car marketplace, runs 26 official agents for 353 users. Transferz, another customer, found early versions weak on harder questions until the team curated them. It is for companies already on Databricks, with someone to maintain each agent.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It reads governed company tables in place, applies each user's permissions and uses the data team's curated definitions, with no exports. An assistant on its own has no access to that data or those rules.",
+    "assistantInstead": "If your figures fit in a few spreadsheets, an assistant will answer faster than setting up a data platform."
+  },
+  "bestFor": "Companies already keeping their data in Databricks, with analysts swamped by routine questions.",
+  "notFor": "Small firms, or anyone who would have to adopt Databricks just to get the chat feature.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No seat fee. Each named user gets 150 units of free model use a month, worth $10.50 in US East, then pays by use; the computing behind each query is billed separately. Checked 20 December 2026.",
+  "integrations": [
+    "Slack",
+    "Jira",
+    "Google Drive",
+    "Salesforce",
+    "Workday",
+    "SAP"
+  ],
+  "alternatives": [
+    "ThoughtSpot Spotter",
+    "Sigma",
+    "Hex"
+  ],
+  "useCases": [
+    {
+      "slug": "bi-dashboard-analysis",
+      "fitScore": 88,
+      "bestFor": "Cutting the queue of routine data requests in a firm already on Databricks.",
+      "limitations": "Accuracy on complex questions depends on careful curation by the data team.",
+      "implementationNote": "Launch one agent on one subject, log wrong answers weekly and fix the definitions."
+    },
+    {
+      "slug": "data-analysis",
+      "fitScore": 82,
+      "bestFor": "Follow-up questions and root-cause checks by product and operations staff.",
+      "limitations": "Of little use outside the Databricks platform.",
+      "implementationNote": "Give it verified example queries for the twenty most common questions."
+    }
+  ],
+  "evidence": "Customer-supplied figures only: Webmotors reports 504 hours a month returned and negative feedback falling from 41.9% to 10.6% over 16 months; Transferz admits early accuracy problems.",
+  "sources": [
+    "https://www.databricks.com/product/genie/agents",
+    "https://www.databricks.com/product/pricing/genie",
+    "https://www.databricks.com/customers/webmotors/genie-agents",
+    "https://community.databricks.com/t5/technical-blog/beyond-the-dashboard-how-transferz-built-a-truly-data-driven/ba-p/165106"
+  ],
+  "checkedAt": "2026-12-20"
+}

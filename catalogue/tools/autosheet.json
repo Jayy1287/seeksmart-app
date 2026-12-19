@@ -1,0 +1,76 @@
+{
+  "slug": "autosheet",
+  "name": "Autosheet",
+  "vendor": "Talarian",
+  "websiteUrl": "https://autosheet.com",
+  "slice": "data-and-bi",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Add-in for Excel and Google Sheets that cleans, sorts, translates or enriches thousands of rows.",
+  "longDescription": "Autosheet, known until recently as GPT for Work, adds an AI agent and bulk tools to Excel or Google Sheets. One instruction can be applied to every row: sorting customer comments into categories, tidying addresses, translating product names, scoring leads or filling gaps from the web. The agent also writes formulas, formats, builds pivots and looks for errors in the open workbook. Users choose the AI model, and usage is metered, so a large job has a visible cost. Shops, search marketers, researchers and consultants use it for lists too long to paste into a chat. Sample at least 50 rows before trusting a whole column, since mistakes repeat quietly.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It applies one instruction separately to each row across thousands of rows and writes the result to the right cell. Chat assistants tend to skip, shorten or merge rows when handed a long list.",
+    "assistantInstead": "For a list of under about a hundred rows, or a single formula, paste it into ChatGPT or Claude."
+  },
+  "bestFor": "People with long lists in Excel or Google Sheets that need reading, sorting or rewriting row by row.",
+  "notFor": "Occasional formula help, or work needing live links to a CRM or database.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 25,
+  "pricingNote": "Free trial credits, then $25 a month for one person or $45 a seat for teams, each with $25 of AI use included. A plan covers either Excel or Sheets. Checked 20 December 2026.",
+  "integrations": [
+    "Microsoft Excel",
+    "Google Sheets"
+  ],
+  "alternatives": [
+    "Quadratic",
+    "Coefficient",
+    "Claude for Excel"
+  ],
+  "useCases": [
+    {
+      "slug": "spreadsheet-automation",
+      "fitScore": 87,
+      "bestFor": "Bulk cleaning, categorising and translating of long lists.",
+      "limitations": "Very long jobs can use up the included allowance quickly.",
+      "implementationNote": "Run 50 rows, check them by hand, then run the rest."
+    },
+    {
+      "slug": "product-catalogue-content",
+      "fitScore": 68,
+      "bestFor": "Drafting or translating descriptions held in a product sheet.",
+      "limitations": "It has no link to the shop platform, so results must be imported.",
+      "implementationNote": "Keep a fixed instruction and a sample of approved descriptions."
+    },
+    {
+      "slug": "customer-feedback-analysis",
+      "fitScore": 66,
+      "bestFor": "Tagging survey comments by theme in a sheet.",
+      "limitations": "No trend tracking or theme management over time.",
+      "implementationNote": "Write the list of allowed tags first."
+    }
+  ],
+  "evidence": "Research firm AIMultiple gave GPT for Excel, its former name, 97.5% on a workbook benchmark, joint top; Google's marketplace shows 4.8 from 4,097 ratings, as quoted by the vendor.",
+  "sources": [
+    "https://autosheet.com/",
+    "https://gptforwork.com/pricing",
+    "https://aimultiple.com/ai-excel"
+  ],
+  "checkedAt": "2026-12-20"
+}

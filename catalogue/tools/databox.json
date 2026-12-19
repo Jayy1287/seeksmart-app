@@ -1,0 +1,75 @@
+{
+  "slug": "databox",
+  "name": "Databox",
+  "vendor": "Databox",
+  "websiteUrl": "https://databox.com",
+  "slice": "data-and-bi",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Pulls marketing, sales and finance metrics into one scoreboard, then reports and explains changes.",
+  "longDescription": "Databox connects to more than 130 tools, such as HubSpot, Google Analytics, Shopify and QuickBooks, and turns them into agreed metrics with targets. Owners and managers see them on dashboards, phones or an office screen, and reports go out by link, PDF or scheduled email. Its AI Analyst answers questions from live figures, writes a summary of what changed and why, and can build the report itself. It is made for people who must explain numbers every week without an analyst: agency account managers, marketing leads and owner-managers. The free plan ended in 2026, so it now needs real reporting volume to pay back. Read each summary against the chart before sending it to a client or board.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It collects live figures from dozens of business accounts, tracks them against targets and sends the same report on schedule with a drafted explanation. An assistant needs every export gathered and pasted each week.",
+    "assistantInstead": "If you report monthly from one or two sources, export them and ask an assistant to draft the summary."
+  },
+  "bestFor": "Agencies and mid-sized firms that send regular performance reports drawn from many online tools.",
+  "notFor": "Very small firms on a tight budget, or deep analysis of raw database tables.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 499,
+  "pricingNote": "Business plan $499 a month, or $399 on yearly billing, with up to 10 users and 30 sources. Separate agency pricing by client account. 14-day trial, no free plan. Checked 20 December 2026.",
+  "integrations": [
+    "HubSpot",
+    "Google Analytics",
+    "Google Ads",
+    "Shopify",
+    "QuickBooks",
+    "Stripe",
+    "Google Sheets",
+    "LinkedIn Ads"
+  ],
+  "alternatives": [
+    "Coefficient",
+    "Zoho Analytics",
+    "Metabase"
+  ],
+  "useCases": [
+    {
+      "slug": "executive-reporting",
+      "fitScore": 87,
+      "bestFor": "Weekly or monthly performance reports with a drafted explanation of changes.",
+      "limitations": "The entry price is high for a small firm, and AI use is metered by credits.",
+      "implementationNote": "Agree ten metrics and their targets before connecting anything else."
+    },
+    {
+      "slug": "bi-dashboard-analysis",
+      "fitScore": 76,
+      "bestFor": "Scoreboards across marketing, sales and finance tools without a database.",
+      "limitations": "Not suited to detailed analysis of raw records.",
+      "implementationNote": "Start from a ready-made template and remove what nobody reads."
+    }
+  ],
+  "evidence": "German agency Raven51 reports saving about 20 hours a month on client reports, per the vendor; rival Porter Metrics confirms the AI summaries but criticises price and source limits.",
+  "sources": [
+    "https://databox.com/",
+    "https://databox.com/pricing",
+    "https://databox.com/integrations",
+    "https://databox.com/customers/raven51",
+    "https://portermetrics.com/en/compare/databox-overview/"
+  ],
+  "checkedAt": "2026-12-20"
+}

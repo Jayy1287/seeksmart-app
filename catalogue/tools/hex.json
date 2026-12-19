@@ -1,0 +1,77 @@
+{
+  "slug": "hex",
+  "name": "Hex",
+  "vendor": "Hex Technologies",
+  "websiteUrl": "https://hex.tech",
+  "slice": "data-and-bi",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Shared analysis workspace where an agent writes SQL and Python on company data and staff ask follow-ups.",
+  "longDescription": "Hex is a notebook for data teams that mixes SQL, Python, charts and text on top of a company's own databases. Its agent drafts and edits the analysis, and the finished work can be published as an interactive app. Threads is the version for everyone else: a manager asks a question in Hex or Slack, and the answer draws on the definitions the data team has approved, with each step open to inspection. Recurring questions can run on a schedule and arrive by email or Slack. It suits companies that already have at least one analyst and want fewer one-off requests. An analyst should check new kinds of question before they guide a decision.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously",
+      "professional-output"
+    ],
+    "why": "It runs code against connected databases, uses the company's approved metric definitions, and keeps the result as a shared, versioned project or app. An assistant's analysis disappears into one person's chat.",
+    "assistantInstead": "For a single file and a one-off question, the data analysis mode in ChatGPT or Claude writes similar Python at no extra cost."
+  },
+  "bestFor": "Companies with a data analyst or team who want deeper analysis than a dashboard tool allows.",
+  "notFor": "Firms with no analyst and no database, or those wanting only fixed dashboards for many viewers.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 36,
+  "pricingNote": "Free Community plan with an agent trial. Professional is $36 and Team $75 per editor a month; Enterprise is by quote. Larger compute is billed by the minute. Checked 20 December 2026.",
+  "integrations": [
+    "Slack"
+  ],
+  "alternatives": [
+    "Metabase",
+    "Julius AI",
+    "ThoughtSpot"
+  ],
+  "useCases": [
+    {
+      "slug": "data-analysis",
+      "fitScore": 91,
+      "bestFor": "Analysts doing investigative work in SQL and Python, with an agent drafting the steps.",
+      "limitations": "Needs someone who can read code to judge the result.",
+      "implementationNote": "Move one recurring analysis in and compare the agent's version with the original."
+    },
+    {
+      "slug": "bi-dashboard-analysis",
+      "fitScore": 80,
+      "bestFor": "Self-service questions that fall outside the existing dashboards.",
+      "limitations": "Less suited to large numbers of viewers on fixed reports than a dashboard tool.",
+      "implementationNote": "Write down approved metric definitions before opening Threads to the business."
+    },
+    {
+      "slug": "predictive-modelling",
+      "fitScore": 66,
+      "bestFor": "Analysts building a forecast or classification in Python.",
+      "limitations": "This is code-based modelling, not a guided tool for non-specialists.",
+      "implementationNote": "Hold back recent months to test any model before sharing it."
+    }
+  ],
+  "evidence": "Semantic-layer vendor Cube, a rival, still names Hex its pick for notebook-first analysis; Hex lists over 2,000 organisations, with named users at StubHub and Brex.",
+  "sources": [
+    "https://hex.tech/pricing/",
+    "https://hex.tech/product/threads/",
+    "https://hex.tech/customers/",
+    "https://cube.dev/articles/best-agentic-analytics-platforms-2026"
+  ],
+  "checkedAt": "2026-12-20"
+}

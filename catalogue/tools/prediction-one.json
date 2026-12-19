@@ -1,0 +1,74 @@
+{
+  "slug": "prediction-one",
+  "name": "Prediction One",
+  "vendor": "Sony Network Communications",
+  "websiteUrl": "https://predictionone.sony.biz/",
+  "slice": "data-and-bi",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Japanese point-and-click tool that learns from past records to forecast sales, orders, faults or cancellations.",
+  "longDescription": "Prediction One is Sony's forecasting tool for staff with no training in statistics. The user loads a table of past records, picks the column to predict, and the software builds a model and shows which factors mattered. It handles yes-or-no outcomes, categories, amounts and time series, for jobs such as daily visitors, shipments, machine faults or likely buyers. A desktop version keeps data on the user's own computer. A version guided by a chat agent was announced in 2026, starting as a beta. Food maker Nippn tested it on demand forecasts at one site before going wider. It suits Japanese firms and researchers who want to start small. Test against past months before acting on it.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It builds, tests and explains a forecasting model on the user's own data with a few clicks, and can do so entirely on a local computer. An assistant needs the data uploaded and gives no reusable model to a non-coder.",
+    "assistantInstead": "For a rough trend from a small monthly table, ask an assistant to fit a simple forecast."
+  },
+  "bestFor": "Japanese companies, sole traders and researchers making a first forecast without a specialist.",
+  "notFor": "Anyone outside Japan or who does not read Japanese; use is limited to Japan.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Sony states that use is limited to Japan and that only Japanese is supported."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 112,
+  "pricingNote": "Personal plan from 217,800 yen a year including tax, about $112 a month at 161.5 yen to the dollar. Company plans by quote. 14-day trial uses sample data only. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "KNIME",
+    "Pecan AI",
+    "Graphite Note"
+  ],
+  "useCases": [
+    {
+      "slug": "predictive-modelling",
+      "fitScore": 88,
+      "bestFor": "First forecasts and classifications by staff who know the work but not statistics.",
+      "limitations": "Japanese only, and advice on the content of your data costs extra.",
+      "implementationNote": "Pick one decision made by experience today and compare three months of forecasts with the expert's."
+    },
+    {
+      "slug": "demand-forecasting",
+      "fitScore": 76,
+      "bestFor": "Shipment, visitor or order forecasts for a single site or product group.",
+      "limitations": "It does not place orders or plan stock.",
+      "implementationNote": "Begin with one depot or shop, as Nippn did."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 70,
+      "bestFor": "Japanese firms training ordinary staff to use forecasting.",
+      "limitations": "Cannot be used by branches or partners outside Japan.",
+      "implementationNote": "Use the vendor's training if staff have never built a model."
+    }
+  ],
+  "evidence": "Nippn, a large food maker, says the tool's forecasts beat its staff's in a trial; trade title Cloud Watch covered the 2026 agent version. The trial result is published by Sony.",
+  "sources": [
+    "https://predictionone.sony.biz/",
+    "https://predictionone.sony.biz/about/personal-use/",
+    "https://predictionone.sony.biz/case/42nippn/",
+    "https://cloud.watch.impress.co.jp/docs/news/2111686.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

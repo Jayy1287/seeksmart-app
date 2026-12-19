@@ -1,0 +1,79 @@
+{
+  "slug": "thoughtspot-spotter",
+  "name": "ThoughtSpot Spotter",
+  "vendor": "ThoughtSpot",
+  "websiteUrl": "https://www.thoughtspot.com/product/conversational-analytics",
+  "slice": "data-and-bi",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Ask business questions in plain language and get repeatable answers from governed warehouse data.",
+  "longDescription": "Spotter is the question-and-answer agent in ThoughtSpot's analytics platform. A manager types a question; the system translates it into search terms and compiles the query through a layer of agreed definitions, so the same question returns the same figure. The metrics, filters and dates used are shown for checking. It can look into why a number moved, add context from tools such as Slack or Salesforce, and repeat an answer on a schedule. Companion agents build dashboards and the definitions themselves. It suits larger firms with a cloud data warehouse and many staff who ask questions. The data team must model and test the subject area before staff rely on it.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "Its own query engine, rather than a language model, compiles the SQL from approved definitions and row-level permissions, so figures repeat and can be traced. An assistant may calculate the same metric differently each time.",
+    "assistantInstead": "If one analyst answers a few questions a month from exports, an assistant with file upload is enough."
+  },
+  "bestFor": "Mid-sized and large firms with a cloud warehouse and many non-technical staff asking questions.",
+  "notFor": "Small firms without a warehouse, or teams who mainly need pixel-perfect printed reports.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Essentials from $25 and Pro from $50 per user a month, billed annually; Pro needs at least 25 users and AI use draws credits from $0.10. Enterprise by quote. Checked 20 December 2026.",
+  "integrations": [
+    "Slack",
+    "Salesforce",
+    "Confluence",
+    "Jira",
+    "Microsoft Teams",
+    "Google Workspace"
+  ],
+  "alternatives": [
+    "Databricks Genie",
+    "Sigma",
+    "Metabase"
+  ],
+  "useCases": [
+    {
+      "slug": "bi-dashboard-analysis",
+      "fitScore": 90,
+      "bestFor": "Self-service questions across hundreds of staff on one governed model.",
+      "limitations": "Modelling the data properly takes weeks and spans more than one team.",
+      "implementationNote": "Start with one subject, such as sales, and test 50 real questions against known answers."
+    },
+    {
+      "slug": "data-analysis",
+      "fitScore": 79,
+      "bestFor": "Finding what drove a change in a key figure.",
+      "limitations": "Depends on data already being in a supported warehouse.",
+      "implementationNote": "Have an analyst review the first root-cause findings."
+    },
+    {
+      "slug": "executive-reporting",
+      "fitScore": 74,
+      "bestFor": "Scheduled answers and dashboards for leaders.",
+      "limitations": "Written commentary still needs an owner.",
+      "implementationNote": "Schedule one weekly answer and check it against the current report."
+    }
+  ],
+  "evidence": "TechTarget reported in December 2025 on the new Spotter agents, with a Constellation Research analyst calling the end-to-end automation significant.",
+  "sources": [
+    "https://www.thoughtspot.com/product/conversational-analytics",
+    "https://www.thoughtspot.com/pricing",
+    "https://www.techtarget.com/data-technologies/news/366636078/ThoughtSpot-automates-full-platform-with-new-Spotter-agents"
+  ],
+  "checkedAt": "2026-12-20"
+}

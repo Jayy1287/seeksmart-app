@@ -1,0 +1,79 @@
+{
+  "slug": "quick-bi",
+  "name": "Quick BI",
+  "vendor": "Alibaba Cloud",
+  "websiteUrl": "https://www.alibabacloud.com/en/product/quickbi",
+  "slice": "data-and-bi",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Alibaba Cloud's dashboard platform with an analysis agent, hosted in Asian and other regions.",
+  "longDescription": "Quick BI is Alibaba Cloud's reporting platform. It joins data from databases and business systems, shows it in dashboards and spreadsheets, and passes results to office apps such as DingTalk, Lark and Teams. Its agent, called Smart Q in China and AI Pro abroad, turns a plain question into trend, anomaly and cause analysis, and can produce slides or scheduled reports using a choice of Chinese models such as Qwen and DeepSeek. GoTo in Indonesia and DEVELON in Korea are named customers. It fits companies operating in China or Southeast Asia that need local hosting and local office tools. Check which region stores the data and which model is used before loading personal records.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It connects to live company systems under row and role permissions, hosts data in the region required and pushes reports into DingTalk or Lark. Western assistants are often not available to staff in China.",
+    "assistantInstead": "For a single spreadsheet and no need for shared reports, use whichever assistant your staff can access."
+  },
+  "bestFor": "Firms in China and Southeast Asia, especially those already on Alibaba Cloud or DingTalk.",
+  "notFor": "Firms with no Asian operations, or whose policies rule out Chinese cloud hosting.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "east-asia",
+      "southeast-asia"
+    ],
+    "note": "Sold in eight hosting regions and usable elsewhere, but office integrations, support and customers are concentrated in China and Southeast Asia."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 50,
+  "pricingNote": "The international AI Pro plan is $600 a seat for a year, about $50 a month, with a credit allowance; team editions are priced at checkout. 30-day trial. Checked 20 December 2026.",
+  "integrations": [
+    "DingTalk",
+    "Lark",
+    "Microsoft Teams",
+    "Snowflake",
+    "Salesforce",
+    "Notion"
+  ],
+  "alternatives": [
+    "FineBI",
+    "Holistics",
+    "ThoughtSpot Spotter"
+  ],
+  "useCases": [
+    {
+      "slug": "bi-dashboard-analysis",
+      "fitScore": 84,
+      "bestFor": "Shared dashboards and questions for teams in China and neighbouring markets.",
+      "limitations": "Some older plans and prices appear only at checkout, and published detail is thinner in English.",
+      "implementationNote": "Choose the hosting region first, then pilot one dashboard with one team."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 80,
+      "bestFor": "Reporting that reaches staff inside DingTalk or Lark.",
+      "limitations": "Best value for firms already on Alibaba Cloud.",
+      "implementationNote": "Connect one sales source and push a daily summary to one group."
+    },
+    {
+      "slug": "southeast-asia-business",
+      "fitScore": 73,
+      "bestFor": "Large regional firms needing fast queries on very large tables.",
+      "limitations": "Evidence outside China rests on a few customer stories from the vendor.",
+      "implementationNote": "Ask for a reference customer in your country."
+    }
+  ],
+  "evidence": "Alibaba says Gartner's June 2026 Magic Quadrant placed it as a Challenger for a seventh time; GoTo reports queries cut from 10 to 15 minutes to seconds. Both are relayed by the vendor.",
+  "sources": [
+    "https://www.alibabacloud.com/en/product/quickbi",
+    "https://developer.aliyun.com/article/1750222"
+  ],
+  "checkedAt": "2026-12-20"
+}

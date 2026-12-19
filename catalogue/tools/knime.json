@@ -1,0 +1,77 @@
+{
+  "slug": "knime",
+  "name": "KNIME",
+  "vendor": "KNIME",
+  "websiteUrl": "https://www.knime.com/platform",
+  "slice": "data-and-bi",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Drag-and-drop workflows that clean, join and model data, free on the desktop, with AI help to build them.",
+  "longDescription": "KNIME is a visual workbench for data work that has outgrown spreadsheets. Each step, such as open a file, join, filter, train a model or write a report, is a box on a canvas, so anyone can follow how a figure was made. An assistant called K-AI answers questions and adds connected steps from a written request. Over 300 sources and AI models can be linked, and the same workflow can be re-run each month. Prediction models can be built without code. The desktop program is free; paid plans add automation, sharing and access control. Finance, quality and research teams use it. It asks for a few days of learning, and someone should review each workflow before it is relied on.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "It leaves a repeatable, inspectable workflow that runs on full data on your own machine and includes tested modelling steps. An assistant's one-off script is hard for a non-coder to check or re-run.",
+    "assistantInstead": "For a single clean-up or chart from one file, an assistant is quicker than learning a new program."
+  },
+  "bestFor": "Analysts, finance and quality staff who repeat the same multi-file work and want it traceable.",
+  "notFor": "People wanting instant answers with no learning, or polished dashboards for a wide audience.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Desktop Analytics Platform is free to download. Business and Enterprise plans are by quote, sold by yearly capacity rather than per seat; a monthly Pro plan was marked as coming soon. Checked 20 December 2026.",
+  "integrations": [
+    "Microsoft Excel"
+  ],
+  "alternatives": [
+    "Pecan AI",
+    "Prediction One",
+    "TabPFN"
+  ],
+  "useCases": [
+    {
+      "slug": "predictive-modelling",
+      "fitScore": 85,
+      "bestFor": "Building and checking models without code and without a licence fee.",
+      "limitations": "You still choose the method and judge the result, so some statistics helps.",
+      "implementationNote": "Start from a published template close to your task and swap in your own data."
+    },
+    {
+      "slug": "spreadsheet-automation",
+      "fitScore": 84,
+      "bestFor": "Monthly jobs that join many files or systems by hand.",
+      "limitations": "Unattended runs and team sharing need a paid plan.",
+      "implementationNote": "Rebuild one monthly report and run it beside the old spreadsheet twice."
+    },
+    {
+      "slug": "data-analysis",
+      "fitScore": 76,
+      "bestFor": "Traceable analysis where auditors or colleagues ask how a number was reached.",
+      "limitations": "Less conversational than newer tools.",
+      "implementationNote": "Name and annotate each step as you build."
+    }
+  ],
+  "evidence": "Named users give figures on KNIME's site: BGIS Finance reports 420 hours a year saved on revenue recognition, and Bosch cut time spent finding errors by 90%.",
+  "sources": [
+    "https://www.knime.com/platform",
+    "https://www.knime.com/pricing",
+    "https://docs.knime.com/ap/latest/analytics_platform_user_guide/",
+    "https://www.knime.com/case-studies/how-bgis-finance-work-smarter-with-knime",
+    "https://www.knime.com/case-studies/how-bosch-gained-90-time-savings-using-knime"
+  ],
+  "checkedAt": "2026-12-20"
+}

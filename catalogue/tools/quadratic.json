@@ -1,0 +1,81 @@
+{
+  "slug": "quadratic",
+  "name": "Quadratic",
+  "vendor": "Quadratic Growth",
+  "websiteUrl": "https://www.quadratichq.com",
+  "slice": "data-and-bi",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Online spreadsheet that runs Python and SQL in cells, pulls from live sources and re-runs on a schedule.",
+  "longDescription": "Quadratic looks like a spreadsheet but any cell can hold Python, SQL or JavaScript as well as a formula. An AI agent builds the model from a request, and its work stays in the grid as code and cells that can be read and edited. It connects to databases such as Postgres, MySQL and Snowflake and to business accounts such as QuickBooks, Google Analytics and Plaid. Tasks can run hourly, daily or weekly in the cloud so a report is current when opened. The vendor says it copes with 100 million rows, against about one million in Excel. It suits analysts, finance staff and researchers who have outgrown Excel and can check a formula or a few lines of code.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "The analysis stays alive in a shared sheet: live connections refresh, code re-runs on a timer and files far beyond Excel's row limit open. An assistant returns a one-off file that goes stale.",
+    "assistantInstead": "If your workbook fits in Excel and you need a formula or a tidy-up, an assistant or its spreadsheet add-in will do."
+  },
+  "bestFor": "People comfortable with spreadsheets who need bigger data, live connections and visible code.",
+  "notFor": "Teams tied to Excel macros and templates, or staff who will never look at code.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 20,
+  "pricingNote": "Free personal plan with limited AI. Pro is $20 a month ($18 billed annually) with $20 of AI credit; Business is $36 a user on annual billing. The $20 figure comes from an April 2026 comparison. Checked 20 December 2026.",
+  "integrations": [
+    "PostgreSQL",
+    "MySQL",
+    "Snowflake",
+    "QuickBooks",
+    "Google Analytics",
+    "Mixpanel",
+    "Plaid"
+  ],
+  "alternatives": [
+    "Autosheet",
+    "Coefficient",
+    "Hex"
+  ],
+  "useCases": [
+    {
+      "slug": "spreadsheet-automation",
+      "fitScore": 88,
+      "bestFor": "Rebuilding a repeated spreadsheet report so it refreshes itself.",
+      "limitations": "It replaces Excel rather than working inside it, so colleagues must open a new tool.",
+      "implementationNote": "Pick one weekly report, connect its source and run both versions side by side for a month."
+    },
+    {
+      "slug": "data-analysis",
+      "fitScore": 85,
+      "bestFor": "Mixing formulas, SQL and Python over large files in one grid.",
+      "limitations": "Heavy AI use can exhaust the monthly credit.",
+      "implementationNote": "Check row counts and totals against the source before building on top."
+    },
+    {
+      "slug": "executive-reporting",
+      "fitScore": 63,
+      "bestFor": "Keeping a linked weekly figures pack current.",
+      "limitations": "It lacks the permissions and metric definitions of a full reporting platform.",
+      "implementationNote": "Schedule the refresh for the hour before the meeting."
+    }
+  ],
+  "evidence": "Research firm AIMultiple scored it at 97.5% on its workbook benchmark, joint top among the tools tested, though 75% on an earlier test with handwritten tables.",
+  "sources": [
+    "https://www.quadratichq.com/",
+    "https://www.quadratichq.com/pricing",
+    "https://aimultiple.com/ai-excel",
+    "https://awesomeagents.ai/tools/best-ai-spreadsheet-tools-2026/"
+  ],
+  "checkedAt": "2026-12-20"
+}

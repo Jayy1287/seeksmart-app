@@ -1,0 +1,70 @@
+{
+  "slug": "tabpfn",
+  "name": "TabPFN",
+  "vendor": "Prior Labs",
+  "websiteUrl": "https://priorlabs.ai/",
+  "slice": "data-and-bi",
+  "categorySlug": "data-analysis",
+  "shortDescription": "German model that predicts outcomes from a table of past cases in seconds, strong on small datasets.",
+  "longDescription": "TabPFN is a model trained specifically on tables rather than text. Give it rows of past cases with known outcomes and it predicts the outcome for new rows without the usual round of training and tuning. It handles categories and amounts, and a related method covers time series. It is reached through Python, a web interface for programs, or a connector that lets an AI assistant call it; firms with sensitive data can run it in their own cloud or on their own machines. TD Bank and Creditplus Bank appear among its case studies. It is meant for analysts, researchers and engineers rather than complete beginners. Predictions about people's credit, health or jobs need expert and legal review.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "The underlying model was built for tabular prediction and beat tuned standard methods on small data in a peer-reviewed study. A language model guessing from pasted rows has no comparable accuracy.",
+    "assistantInstead": "To explore or chart a table, or explain a trend, an assistant is simpler and needs no setup."
+  },
+  "bestFor": "Analysts and researchers with hundreds to thousands of past cases who need a strong prediction quickly.",
+  "notFor": "People who want buttons and dashboards, or forecasts delivered into business software.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free access with daily and monthly limits, which the terms allow for commercial use. Running it on your own systems commercially needs a quoted licence, as do higher limits. Checked 20 December 2026.",
+  "integrations": [
+    "Python",
+    "AWS SageMaker",
+    "Azure Machine Learning"
+  ],
+  "alternatives": [
+    "KNIME",
+    "Pecan AI",
+    "Nixtla"
+  ],
+  "useCases": [
+    {
+      "slug": "predictive-modelling",
+      "fitScore": 84,
+      "bestFor": "Accurate predictions from modest tables without tuning.",
+      "limitations": "Needs a little code or an assistant connected to it, and has no reporting screens.",
+      "implementationNote": "Hide a fifth of past cases, predict them, and compare with the real outcomes."
+    },
+    {
+      "slug": "scientific-data-analysis",
+      "fitScore": 83,
+      "bestFor": "Studies with few samples and many measurements.",
+      "limitations": "A prediction is not evidence of cause.",
+      "implementationNote": "Record the model version and the held-back test in the methods section."
+    }
+  ],
+  "evidence": "A 2025 paper in Nature found it beat all earlier methods on datasets of up to 10,000 samples, taking 2.8 seconds against four hours of tuning for rivals.",
+  "sources": [
+    "https://priorlabs.ai/",
+    "https://priorlabs.ai/pricing",
+    "https://docs.priorlabs.ai/",
+    "https://www.nature.com/articles/s41586-024-08328-6"
+  ],
+  "checkedAt": "2026-12-20"
+}

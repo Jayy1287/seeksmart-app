@@ -1,0 +1,83 @@
+{
+  "slug": "zoho-analytics",
+  "name": "Zoho Analytics",
+  "vendor": "Zoho",
+  "websiteUrl": "https://www.zoho.com/analytics/",
+  "slice": "data-and-bi",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Low-cost dashboards for small firms, with question-answering, forecasts and no-code prediction models.",
+  "longDescription": "Zoho Analytics gathers data from spreadsheets, databases and business software such as Salesforce, Shopify and SAP, and adds ready-made reports for many of them. The assistant, Ask Zia, answers questions, explains why a figure moved, builds dashboards from a description and writes queries. Forecasts, what-if scenarios and alerts for odd values are included, and a separate studio lets users train and compare prediction models without code. It can run in the cloud or on a firm's own server. Made by an Indian company, it costs far less than enterprise platforms, and suits owner-managers and operations staff. It offers a great deal, so setup needs a patient person. Check forecasts against last year before planning around them.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It syncs data from business systems, keeps dashboards and forecasts current and limits who sees what, at small-firm prices. An assistant starts from scratch with each upload and shares nothing with the team.",
+    "assistantInstead": "If you need one forecast or chart from one spreadsheet, an assistant will do it without any setup."
+  },
+  "bestFor": "Small and mid-sized firms wanting one affordable tool for reports, questions and simple forecasts.",
+  "notFor": "Teams wanting a code-first workspace, or very polished design with little configuration.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 30,
+  "pricingNote": "Free plan for 2 users and 10,000 rows. Basic is $30 a month for 2 users per an independent price guide; a Zoho comparison page gives about $24 on yearly billing. The main price page did not show figures to us. Checked 20 December 2026.",
+  "integrations": [
+    "Salesforce",
+    "HubSpot",
+    "Shopify",
+    "SAP",
+    "Oracle NetSuite",
+    "Microsoft Dynamics 365",
+    "Zoho CRM",
+    "Microsoft Teams"
+  ],
+  "alternatives": [
+    "Metabase",
+    "Databox",
+    "Copilot in Power BI reports"
+  ],
+  "useCases": [
+    {
+      "slug": "bi-dashboard-analysis",
+      "fitScore": 86,
+      "bestFor": "Affordable shared dashboards for a firm using several online business tools.",
+      "limitations": "Row limits on cheaper plans push growing firms up the price list.",
+      "implementationNote": "Connect one sales and one finance system and begin with the ready-made reports."
+    },
+    {
+      "slug": "predictive-modelling",
+      "fitScore": 78,
+      "bestFor": "Forecasts and simple models beside the reports people already read.",
+      "limitations": "Less guidance on model quality than a dedicated prediction tool.",
+      "implementationNote": "Try the built-in forecast first and keep the no-code studio for a clear yes-or-no question."
+    },
+    {
+      "slug": "executive-reporting",
+      "fitScore": 73,
+      "bestFor": "Scheduled dashboards with generated commentary for owners.",
+      "limitations": "Commentary is descriptive and needs context added.",
+      "implementationNote": "Send one page a week with five measures."
+    }
+  ],
+  "evidence": "Small Business Trends reported in October on six new Ask Zia agents and advised firms to review AI recommendations and watch credit use; Zoho cites 16,000 customers.",
+  "sources": [
+    "https://www.zoho.com/analytics/zia/",
+    "https://www.zoho.com/analytics/pricing.html",
+    "https://smallbiztrends.com/zoho-upgrades-ask-zia-with-six-ai-agents-for-business-analytics/",
+    "https://coefficient.io/zoho-analytics-pricing",
+    "https://www.zoho.com/analytics/insightshq/zoho-analytics-vs-power-bi-vs-tableau-smbs-2026.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

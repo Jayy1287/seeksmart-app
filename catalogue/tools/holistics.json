@@ -1,0 +1,69 @@
+{
+  "slug": "holistics",
+  "name": "Holistics",
+  "vendor": "Holistics Software",
+  "websiteUrl": "https://www.holistics.io/ai/",
+  "slice": "data-and-bi",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Singapore-built reporting platform where AI answers come from metrics the data team has written as code.",
+  "longDescription": "Holistics is a reporting platform for companies with a data team and a cloud database. The team defines measures such as revenue or active customer once, in version-controlled code, and everyone else builds reports by picking from those measures. The AI chat turns a question into the platform's own query language against those definitions, so the logic can be read and corrected. Reports are delivered by email or Slack, and can be embedded in a customer product. Plans include a set number of users and charge modestly for more, which helps firms with many occasional readers. Regional customers include 99.co and ShopBack. Expect several weeks of modelling before staff see the benefit.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "Answers are built from definitions held under version control and run on the live database, so two people asking about revenue get the same figure. An assistant has to guess which tables and rules to use.",
+    "assistantInstead": "If you have no data warehouse and only a few reports, an assistant or a simple dashboard tool is enough."
+  },
+  "bestFor": "Growing firms with a data team, conflicting reports and many occasional report readers.",
+  "notFor": "Small firms with no SQL skills in house; the entry price and modelling work are too much.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 960,
+  "pricingNote": "Entry plan $960 a month with 10 users and 100 reports, or $800 on yearly billing; Standard is $1,200. Extra users cost from $15 a month. Checked 20 December 2026.",
+  "integrations": [
+    "Slack",
+    "dbt",
+    "Git"
+  ],
+  "alternatives": [
+    "Metabase",
+    "Quick BI",
+    "ThoughtSpot Spotter"
+  ],
+  "useCases": [
+    {
+      "slug": "bi-dashboard-analysis",
+      "fitScore": 85,
+      "bestFor": "Ending arguments over whose number is right across many teams.",
+      "limitations": "Needs people who can model data in code.",
+      "implementationNote": "Define the ten most disputed measures first and retire the old reports that use them."
+    },
+    {
+      "slug": "data-analysis",
+      "fitScore": 72,
+      "bestFor": "Follow-up questions by staff within agreed measures.",
+      "limitations": "Questions outside the model need the data team.",
+      "implementationNote": "Review unanswered questions weekly and extend the model."
+    }
+  ],
+  "evidence": "Aurora reviewed over 40 tools before choosing it for about 1,000 users, according to a case study on the vendor's site; regional customer 99.co is also documented there.",
+  "sources": [
+    "https://www.holistics.io/ai/",
+    "https://www.holistics.io/pricing/",
+    "https://www.holistics.io/customers/aurora-golden-source-of-truth/",
+    "https://www.holistics.io/customers/"
+  ],
+  "checkedAt": "2026-12-20"
+}

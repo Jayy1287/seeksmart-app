@@ -1,0 +1,8 @@
+{
+  "slug": "bigml",
+  "name": "BigML",
+  "websiteUrl": "https://bigml.com/",
+  "slice": "data-and-bi",
+  "reason": "A long-standing point-and-click modelling service, but the free tier caps datasets at 16 MB and private use starts at $10,000 a year. KNIME, Zoho Analytics and TabPFN cover the same need with less cost and clearer recent progress.",
+  "checkedAt": "2026-12-20"
+}

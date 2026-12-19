@@ -1,0 +1,78 @@
+{
+  "slug": "pecan-ai",
+  "name": "Pecan AI",
+  "vendor": "Pecan AI",
+  "websiteUrl": "https://www.pecan.ai",
+  "slice": "data-and-bi",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Predicts which customers will leave, buy again or convert, and sends the lists to marketing and CRM tools.",
+  "longDescription": "Pecan builds prediction models from a company's customer history without needing a data scientist. A marketing or operations lead asks a question such as which subscribers are likely to cancel next month. The agent frames it as something measurable, checks that the history can answer it, prepares the data, trains the model and shows how it did on customers it had not seen. Scores then land in the warehouse, CRM or tools such as Braze and Klaviyo on a schedule, and models are monitored as behaviour changes. Zola uses it to estimate customer lifetime value. It suits consumer firms with thousands of customers and someone ready to act on the scores. Compare results with a group left untouched.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It trains and monitors models on the company's own customer records, reports accuracy on held-back data and refreshes scores inside marketing tools. An assistant can sketch such a model once but will not run it every week.",
+    "assistantInstead": "If you have a few hundred customers, ask an assistant to group them by last purchase and spend; a model adds little."
+  },
+  "bestFor": "Consumer and subscription firms with a long customer history and an active marketing team.",
+  "notFor": "Small firms with little history, or one-off forecasts that do not justify a subscription.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "saas-teams",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 950,
+  "pricingNote": "Pecan's own pricing address now leads to a demo form. The directory Toolradar recorded a starting price of $950 a month on Pecan's site on 3 October 2026; confirm by quote. Checked 20 December 2026.",
+  "integrations": [
+    "Salesforce",
+    "HubSpot",
+    "Braze",
+    "Klaviyo",
+    "Iterable",
+    "Databricks"
+  ],
+  "alternatives": [
+    "Graphite Note",
+    "KNIME",
+    "Prediction One"
+  ],
+  "useCases": [
+    {
+      "slug": "predictive-modelling",
+      "fitScore": 89,
+      "bestFor": "Churn, repeat purchase, lead conversion and lifetime value scores for marketing teams.",
+      "limitations": "Focused on customer behaviour, and the price assumes a sizeable customer base.",
+      "implementationNote": "Start with one prediction and keep a control group so the gain can be measured."
+    },
+    {
+      "slug": "demand-forecasting",
+      "fitScore": 66,
+      "bestFor": "Simple sales or location forecasts alongside customer models.",
+      "limitations": "Specialist planning tools handle stock, promotions and lead times better.",
+      "implementationNote": "Compare the forecast with last year's figure before relying on it."
+    }
+  ],
+  "evidence": "SiliconANGLE covered the launch of its predictive agent in January 2026 after interviewing the chief executive; Zola is a named customer for lifetime value prediction.",
+  "sources": [
+    "https://www.pecan.ai/",
+    "https://www.pecan.ai/how-it-works",
+    "https://www.pecan.ai/customers/",
+    "https://siliconangle.com/2026/01/28/pecan-ai-unveils-predictive-agent-automates-business-forecasting/",
+    "https://toolradar.com/tools/pecan.md"
+  ],
+  "checkedAt": "2026-12-20"
+}

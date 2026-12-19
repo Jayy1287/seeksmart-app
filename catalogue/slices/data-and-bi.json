@@ -1,0 +1,274 @@
+{
+  "slice": "data-and-bi",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most when it sits on live company data with agreed definitions, so staff can ask routine questions and reports refresh themselves. It also makes simple predictions possible without a statistician. It does not repair messy records or settle what a measure means, and for one file and one question a general assistant is usually enough.",
+  "useCases": [
+    {
+      "slug": "data-analysis",
+      "outcome": "Questions about the business are answered from real records, with workings that someone else can check.",
+      "painPoints": [
+        "Simple questions wait days for the one person who can query the data",
+        "Figures in different files do not agree",
+        "Nobody can repeat how last month's answer was reached"
+      ],
+      "requiredInputs": [
+        "Read access to the sales, finance or operations records",
+        "A short list of agreed measures and their meaning",
+        "Someone who knows the data well enough to spot a wrong answer"
+      ],
+      "successMetrics": [
+        "Time from question to checked answer",
+        "Share of sampled answers that match a manual check",
+        "Number of requests waiting for an analyst"
+      ],
+      "implementationSteps": [
+        "Collect the twenty questions people ask most",
+        "Connect one source with read-only access",
+        "Compare answers with known figures for a month",
+        "Add sources only once the first is trusted"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-4 weeks",
+      "asks": [
+        "I've got years of sales records and no idea what they're telling me",
+        "Why did we sell less this month than last year?",
+        "Which of my customers actually make me money?",
+        "Our numbers person is off sick and nobody else can get the figures",
+        "I have a huge file that crashes Excel when I open it",
+        "How do I find out which products always sell together?",
+        "Two departments gave the boss different numbers for the same thing"
+      ]
+    },
+    {
+      "slug": "bi-dashboard-analysis",
+      "outcome": "Staff see current figures in one place and can ask why a number moved without raising a request.",
+      "painPoints": [
+        "There are dozens of dashboards and nobody trusts or opens them",
+        "A chart shows a drop but not the reason",
+        "Every follow-up question goes back to the data team"
+      ],
+      "requiredInputs": [
+        "A database or connected business systems",
+        "Agreed definitions for the main measures",
+        "Rules on who may see which records"
+      ],
+      "successMetrics": [
+        "Weekly active users of the dashboards",
+        "Share of questions answered without the data team",
+        "Wrong answers reported each month"
+      ],
+      "implementationSteps": [
+        "Remove or merge dashboards nobody uses",
+        "Define the ten most used measures in one place",
+        "Switch on questions in plain words for one team",
+        "Review wrong answers weekly and correct the definitions"
+      ],
+      "effortLevel": "HIGH",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-10 weeks",
+      "asks": [
+        "I want to see how the shops are doing on one screen",
+        "The chart went red and nobody can tell me why",
+        "I have to ask IT every time I want a number",
+        "We pay for reports that nobody looks at",
+        "Can I just ask the computer how many orders we had last week?",
+        "Each branch counts sales differently and we argue about it every Monday",
+        "I want to check takings from my phone"
+      ]
+    },
+    {
+      "slug": "spreadsheet-automation",
+      "outcome": "Repeated spreadsheet work runs on its own or in minutes, with fewer copying mistakes.",
+      "painPoints": [
+        "The same files are downloaded, pasted and tidied every week",
+        "One broken formula goes unnoticed for months",
+        "Long lists must be read and sorted by hand"
+      ],
+      "requiredInputs": [
+        "An example of the finished spreadsheet",
+        "The source files or account access",
+        "A checked sample to compare results against"
+      ],
+      "successMetrics": [
+        "Hours spent on the report each month",
+        "Errors found when compared with the source",
+        "Share of rows needing correction by hand"
+      ],
+      "implementationSteps": [
+        "Write down each manual step of one report",
+        "Choose between linking live data, bulk row work or a repeatable workflow",
+        "Run old and new side by side twice",
+        "Hand over with a named owner and a monthly check"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I spend every Monday copying numbers from one sheet to another",
+        "I've got 5,000 customer comments to sort into groups",
+        "The addresses in my list are all typed differently",
+        "How do I get my till sales into a spreadsheet without typing them?",
+        "The person who built our spreadsheet left and now it's broken",
+        "I need product names translated in a long list",
+        "Joining twelve monthly files takes me a whole day"
+      ]
+    },
+    {
+      "slug": "executive-reporting",
+      "outcome": "Leaders get a short, current report that says what changed, why it matters and what to decide.",
+      "painPoints": [
+        "Days go into building slides instead of thinking about the results",
+        "Reports list numbers without saying what they mean",
+        "Figures are out of date by the time of the meeting"
+      ],
+      "requiredInputs": [
+        "Five to ten agreed measures with targets",
+        "Connected sources or a reliable monthly extract",
+        "A named person who approves the commentary"
+      ],
+      "successMetrics": [
+        "Hours to prepare each report",
+        "Corrections made after it is sent",
+        "Decisions recorded per meeting"
+      ],
+      "implementationSteps": [
+        "Agree what leaders need to decide from the report",
+        "Fix the measures, targets and layout",
+        "Let the tool draft the summary and have the owner edit it",
+        "Stop sending the old version after two good cycles"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "asks": [
+        "I lose two days a month making slides for the directors",
+        "My boss wants one page, not forty charts",
+        "I need to send clients a report every week and it takes ages",
+        "The owner keeps asking how we did and I have to dig it out each time",
+        "How do I explain to the board why costs went up?",
+        "By the time the report is ready the numbers are old",
+        "The trustees want simple figures every quarter"
+      ]
+    },
+    {
+      "slug": "predictive-modelling",
+      "outcome": "A team uses past records to predict a specific outcome, tests how often it is right, and acts on it.",
+      "painPoints": [
+        "Decisions about stock, staff or customers rest on one person's hunch",
+        "Problems are noticed only after customers have left or machines have failed",
+        "Hiring a data scientist is out of reach"
+      ],
+      "requiredInputs": [
+        "Past cases with the known outcome, ideally several hundred or more",
+        "One clear question with a date, such as who will cancel within 30 days",
+        "A person ready to act on the prediction and record the result"
+      ],
+      "successMetrics": [
+        "Accuracy on cases the model never saw, against a simple rule of thumb",
+        "Gain compared with a group handled the usual way",
+        "Change in accuracy over time"
+      ],
+      "implementationSteps": [
+        "Pick one decision that repeats often",
+        "Check the past records for gaps and remove anything not known at the time",
+        "Build a model and test it on recent months held back",
+        "Run it beside current practice before relying on it"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "3-8 weeks",
+      "asks": [
+        "Can I tell which customers are about to leave?",
+        "I never know how much bread to bake for Saturday",
+        "Which of these people is most likely to say yes if I ring them?",
+        "We have ten years of records, can they tell us what happens next?",
+        "How many staff will I need on the phones next month?",
+        "I want to know which machine will break before it does",
+        "I'm not a maths person but I need a forecast for the bank",
+        "売上の予測をしたいけど、専門知識がありません"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "retire-the-weekly-copy-and-paste-report",
+      "name": "Retire the weekly copy-and-paste report",
+      "description": "Take one report that is rebuilt by hand each week, link it to its sources, and let a tool refresh it and draft the explanation for a person to approve.",
+      "painPoint": "Skilled staff lose hours moving figures between files, and mistakes slip in unseen.",
+      "expectedBenefit": "Hours returned every week, figures that are current at the meeting, and a record of how each one was made.",
+      "startingPoint": "Choose the report that takes longest to build and write down every step and source behind it.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Hours per report",
+        "Corrections after sending",
+        "Days between data and report"
+      ],
+      "businessFunction": "data-and-analytics",
+      "industries": [
+        "professional-services",
+        "consulting-and-agencies",
+        "ecommerce",
+        "finance-and-accounting"
+      ],
+      "useCases": [
+        "spreadsheet-automation",
+        "executive-reporting"
+      ]
+    },
+    {
+      "slug": "let-staff-ask-their-own-data-questions",
+      "name": "Let staff ask their own data questions",
+      "description": "Agree what the main measures mean, then give one team a tool that answers plain questions from live data within their permissions.",
+      "painPoint": "A small data team is buried in routine requests while managers wait or guess.",
+      "expectedBenefit": "Routine questions are answered in minutes and analysts have time for harder problems.",
+      "startingPoint": "Log every data request for two weeks and find the twenty that repeat.",
+      "effortLevel": "HIGH",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "6-10 weeks",
+      "successMetrics": [
+        "Requests reaching the data team",
+        "Share of answers checked as correct"
+      ],
+      "businessFunction": "data-and-analytics",
+      "industries": [
+        "saas-teams",
+        "retail-and-hospitality",
+        "finance-and-accounting",
+        "manufacturing-and-logistics"
+      ],
+      "useCases": [
+        "bi-dashboard-analysis",
+        "data-analysis"
+      ]
+    },
+    {
+      "slug": "predict-one-outcome-that-costs-you-money",
+      "name": "Predict one outcome that costs you money",
+      "description": "Use past records to predict a single repeated event, such as a cancelled subscription or a busy day, and test it against current practice.",
+      "painPoint": "Losses are seen only after the customer has gone or the stock has been thrown away.",
+      "expectedBenefit": "Earlier action on the cases that matter, with proof of whether the prediction beats experience.",
+      "startingPoint": "List three repeated decisions made by instinct and pick the one with the best past records.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "4-8 weeks",
+      "successMetrics": [
+        "Accuracy on unseen cases",
+        "Money saved against a comparison group"
+      ],
+      "businessFunction": "data-and-analytics",
+      "industries": [
+        "ecommerce",
+        "retail-and-hospitality",
+        "manufacturing-and-logistics",
+        "saas-teams"
+      ],
+      "useCases": [
+        "predictive-modelling"
+      ]
+    }
+  ],
+  "gaps": "One search each for Africa, Brazil and the Gulf found early candidates (Tennsa in South Africa, Just a Little Data in Brazil, the Saudi government's INSAIGHTS beta) but nothing with enough proof to list. Independent accuracy tests exist for spreadsheet tools and for TabPFN but not for question-answering on company data, where most results come from vendors. Tableau and Julius AI refuse automated reading of their sites, Sigma and Omni publish no price, and FineBI in China had no readable price page, so none is listed. Prediction tools with clear prices for very small firms remain scarce."
+}

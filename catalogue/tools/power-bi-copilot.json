@@ -1,0 +1,66 @@
+{
+  "slug": "power-bi-copilot",
+  "name": "Copilot in Power BI reports",
+  "vendor": "Microsoft",
+  "websiteUrl": "https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-introduction",
+  "slice": "data-and-bi",
+  "categorySlug": "data-analysis",
+  "shortDescription": "Assistant pane inside Power BI reports that answers questions, builds pages and writes summaries.",
+  "longDescription": "This is the Copilot pane that opens beside a Power BI report. Readers can ask about the report in front of them or request a written summary, and report authors can have it draft pages and visuals. It works on the company's existing data model and respects its access rules. Microsoft says the model must be prepared first, because without that Copilot can misread the data. The separate full-screen Copilot and the version inside workspace apps are being withdrawn in January 2027 in favour of Microsoft 365 Copilot, so only the report pane is covered here. It makes sense for organisations that already run Power BI on paid capacity. A report owner should check summaries before they circulate.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It works inside the live report on the organisation's governed data model and access rules, and creates native Power BI pages. An assistant can only read a screenshot or an export.",
+    "assistantInstead": "If you only want a few lines describing a chart, paste the exported figures into an assistant."
+  },
+  "bestFor": "Organisations already using Power BI on paid Fabric or Premium capacity.",
+  "notFor": "Small teams on per-user Power BI licences, or anyone wanting one chat across all reports.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Needs paid Fabric capacity (F2 or above) or Premium P1, on top of Power BI licences listed at $14 and $24 a user. Capacity is priced by region and hours; ask Microsoft. Checked 20 December 2026.",
+  "integrations": [
+    "Microsoft Fabric",
+    "Power BI"
+  ],
+  "alternatives": [
+    "ThoughtSpot Spotter",
+    "Databricks Genie",
+    "Zoho Analytics"
+  ],
+  "useCases": [
+    {
+      "slug": "bi-dashboard-analysis",
+      "fitScore": 79,
+      "bestFor": "Questions and draft pages within reports a company already maintains.",
+      "limitations": "Covers one open report at a time, and capacity costs rule out small teams.",
+      "implementationNote": "Prepare one well-used data model for AI and test known questions before switching it on."
+    },
+    {
+      "slug": "executive-reporting",
+      "fitScore": 74,
+      "bestFor": "First-draft written summaries of a monthly report.",
+      "limitations": "Wording can be generic and must be checked against the figures.",
+      "implementationNote": "Fix the summary instructions once and reuse them each month."
+    }
+  ],
+  "evidence": "Vendor sources only: Microsoft's documentation lists the report pane as generally available, states its limits openly and confirms it survives the January 2027 retirement of other versions.",
+  "sources": [
+    "https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-introduction",
+    "https://mc.merill.net/message/MC1546429",
+    "https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing"
+  ],
+  "checkedAt": "2026-12-20"
+}
