@@ -1,0 +1,134 @@
+{
+  "slice": "legal-contracts-research",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most here when it works from a licensed or well-kept law library, or inside the contracts a business already runs. Independent tests show general assistants now come close to legal tools on simple questions, so the gain lies in checkable sources, citation status and control of the work. It does not replace a qualified lawyer: even the best research tools still give some wrong answers.",
+  "useCases": [
+    {
+      "slug": "contract-review",
+      "outcome": "Risky or missing terms are spotted before you sign, routine agreements move quickly, and you know what you have already promised.",
+      "painPoints": [
+        "Deals wait for days because one person reads every agreement",
+        "Unusual clauses on liability, renewal or exit are missed",
+        "Nobody can say what was agreed once the contract is filed away"
+      ],
+      "requiredInputs": [
+        "The contract in Word or PDF",
+        "Your preferred positions and the points you will not accept",
+        "A qualified person who can approve changes"
+      ],
+      "successMetrics": [
+        "Days from first draft to signature",
+        "Share of standard agreements closed without a lawyer rewriting them",
+        "Missed renewal or notice dates"
+      ],
+      "implementationSteps": [
+        "List your most common agreements and pick the one that wastes most time",
+        "Write down your usual position and fallback for its ten main clauses",
+        "Run ten finished contracts through the tool and compare with what your lawyer decided",
+        "Set who approves exceptions, then move to live documents"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "a big customer sent me a 40 page contract and I don't know what I'm agreeing to",
+        "our lawyer takes two weeks to look at every supplier agreement",
+        "I got stuck in a contract that renewed itself",
+        "we sign the same kind of agreement every week and still read it all from scratch",
+        "how do I know if this clause is normal or if they are taking advantage",
+        "nobody here can find what we agreed with that supplier three years ago",
+        "sales keep waiting on legal and deals go cold",
+        "we're buying a company and have hundreds of agreements to read"
+      ]
+    },
+    {
+      "slug": "legal-research",
+      "outcome": "You reach the right law and leading cases sooner, with every point tied to a source you can open and check.",
+      "painPoints": [
+        "Searching case law takes hours and good cases are still missed",
+        "General chatbots can invent cases or rely on law that has changed",
+        "The main law libraries are costly for small practices"
+      ],
+      "requiredInputs": [
+        "A clear question with the key facts",
+        "The country, state or court that matters",
+        "A qualified lawyer to read the sources and decide"
+      ],
+      "successMetrics": [
+        "Hours from question to checked answer",
+        "Share of citations that hold up when opened",
+        "Leading cases missed, found on later review"
+      ],
+      "implementationSteps": [
+        "Choose a tool that covers your country's law, not just the best known name",
+        "Test it on ten questions you have already answered",
+        "Open every cited source and record what was wrong or missing",
+        "Agree a rule that nothing is filed or sent until a lawyer has read the sources"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I need to find past cases like this one before Friday",
+        "how do I check this court case is real and not made up",
+        "I work alone and can't afford the big law databases",
+        "has this law changed since I last looked at it",
+        "my student essay needs proper cases and I don't know where to start",
+        "I spend whole evenings reading judgments to find one useful line",
+        "we have a question about the law in another country and no one to ask",
+        "the judge told off a lawyer for fake cases and I don't want that to be me"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "speed-up-routine-agreements",
+      "name": "Clear routine agreements without a legal queue",
+      "description": "Write down your standard positions once, let a review tool mark up incoming agreements against them, and send only the exceptions to a lawyer.",
+      "painPoint": "Simple confidentiality, supplier and sales agreements sit in the same queue as the difficult ones.",
+      "expectedBenefit": "Faster signatures on ordinary deals and more lawyer time for the risky ones.",
+      "startingPoint": "Take ten signed confidentiality agreements and note which changes you always ask for.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "successMetrics": [
+        "Days to signature on standard agreements",
+        "Share of agreements needing a lawyer"
+      ],
+      "businessFunction": "legal-and-compliance",
+      "industries": [
+        "saas-teams",
+        "professional-services",
+        "manufacturing-and-logistics"
+      ],
+      "useCases": [
+        "contract-review"
+      ]
+    },
+    {
+      "slug": "check-citations-before-filing",
+      "name": "Check every citation before it goes to court",
+      "description": "Run each brief through a tool that confirms the cases exist, the quotations match and the decisions still stand, then have a lawyer open the ones it flags.",
+      "painPoint": "Invented or overruled cases can slip into documents drafted in a hurry or with a general chatbot.",
+      "expectedBenefit": "Fewer embarrassing errors in court papers and less time spent on manual checking.",
+      "startingPoint": "Test it on a brief you have already filed and compare what it flags with what you know.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Citation errors found before filing",
+        "Minutes spent checking each brief"
+      ],
+      "businessFunction": "legal-and-compliance",
+      "industries": [
+        "legal-services",
+        "public-sector"
+      ],
+      "useCases": [
+        "legal-research",
+        "litigation-preparation"
+      ]
+    }
+  ],
+  "gaps": "No specialist contract reader was found for private individuals or very small firms that clearly beats a general assistant plus a fixed-fee lawyer; Rocket Lawyer's contract review turned up late and was not vetted. Most contract tools publish no price. Vincent by Clio could not be read and deserves another look. Independent accuracy tests are nearly all about US law, with none found for Arabic, German or Korean tools. No distinct local choice was confirmed for Australia and New Zealand, and China, Japan, France and Southeast Asia were not searched in depth."
+}

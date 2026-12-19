@@ -1,0 +1,62 @@
+{
+  "slug": "legalon",
+  "name": "LegalOn",
+  "vendor": "LegalOn Technologies",
+  "websiteUrl": "https://www.legalontech.com",
+  "slice": "legal-contracts-research",
+  "categorySlug": "legal",
+  "shortDescription": "Contract review in Word that comes with over 50 lawyer-written playbooks, plus intake and tracking for legal teams.",
+  "longDescription": "LegalOn checks a contract against a set of positions written and kept up to date by its own lawyers, flags risky or missing clauses and puts suggested wording into Word as tracked changes. More than 50 playbooks for common commercial agreements are ready at the start, and larger plans let a team add its own rules. Higher tiers collect requests from email, Slack or Teams, approve standard documents, track who is working on what and search signed contracts for dates and duties. It suits in-house teams and fractional general counsel who have no time to write rules from scratch. A lawyer should decide on every change the tool proposes.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "Its reviews apply clause positions maintained by its own lawyers, with no set-up by you, and it carries requests and approvals through a tracked legal queue as well as marking up the Word file.",
+    "assistantInstead": "For one or two simple agreements a year, ask ChatGPT or Claude to list the unusual clauses and pay a lawyer to check the result."
+  },
+  "bestFor": "In-house teams of one to a dozen lawyers that review many supplier, sales and confidentiality agreements.",
+  "notFor": "Litigation, case law research, or companies without anyone qualified to judge the suggested changes.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only, per seat, in three plans: Core Review, Contracting Suite and Productivity Suite. The vendor says there are no set-up or per-contract fees. Checked 2026-12-19.",
+  "integrations": [
+    "Microsoft Word",
+    "Slack",
+    "Microsoft Teams"
+  ],
+  "alternatives": [
+    "Spellbook",
+    "Ironclad AI",
+    "Juro"
+  ],
+  "useCases": [
+    {
+      "slug": "contract-review",
+      "fitScore": 89,
+      "bestFor": "Teams that want sound review rules on the first day instead of writing their own.",
+      "limitations": "No public price, and your own custom rules need the middle plan or above.",
+      "implementationNote": "Run ten signed contracts through the standard playbooks and mark where your company's position differs."
+    }
+  ],
+  "evidence": "Vendor sources only: LegalOn reports over 9,000 customer teams and ranked itself first in its own 2026 benchmark of 3,282 contract comparisons, which is not independent.",
+  "sources": [
+    "https://www.legalontech.com/",
+    "https://www.legalontech.com/post/legalon-roi"
+  ],
+  "checkedAt": "2026-12-19"
+}

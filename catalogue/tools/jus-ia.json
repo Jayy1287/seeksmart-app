@@ -1,0 +1,66 @@
+{
+  "slug": "jus-ia",
+  "name": "Jus IA",
+  "vendor": "Jusbrasil",
+  "websiteUrl": "https://www.jusbrasil.com.br/pro",
+  "slice": "legal-contracts-research",
+  "categorySlug": "legal",
+  "shortDescription": "Brazilian legal assistant that researches, drafts and checks citations against Jusbrasil's own court archive.",
+  "longDescription": "Jus IA is the assistant inside Jusbrasil, Brazil's large legal information site. It answers questions from an archive of more than 90 million court decisions, along with legislation and, on higher plans, over 1,900 legal textbooks. It drafts petitions and other court papers, reads uploaded files and checks that each citation exists in the archive. It also watches court cases and sends a notice, with a suggested next step, when something moves. The price puts it within reach of sole practitioners, and firms and public bodies can buy group plans. A Brazilian lawyer must review each draft and read the cited decisions before filing.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It checks citations against a private archive of over 90 million Brazilian decisions and watches live court cases for movement, which a general assistant has no access to do.",
+    "assistantInstead": "For rewriting a letter or explaining a term in Brazilian law, the free version of ChatGPT or Claude is enough."
+  },
+  "bestFor": "Sole lawyers and small firms in Brazil who write petitions every week on a modest budget.",
+  "notFor": "Lawyers working outside Brazilian law, or firms that need contract approval and signature workflows.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "legal-services"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america"
+    ],
+    "note": "Covers Brazilian law, in Portuguese."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 14,
+  "pricingNote": "Essencial R$78.90 a month (about $14) with 30 AI messages, Profissional R$108.90 with 150, Premium R$208.90 unlimited. First month R$1.90. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "CoCounsel",
+    "Inspira"
+  ],
+  "useCases": [
+    {
+      "slug": "legal-research",
+      "fitScore": 87,
+      "bestFor": "Finding Brazilian case law and drafting petitions with citations that can be checked.",
+      "limitations": "The cheapest plan allows only 30 AI messages a month and limits textbook access.",
+      "implementationNote": "Start on the low-cost first month and test it on three petitions you have already filed."
+    },
+    {
+      "slug": "latin-america-business",
+      "fitScore": 60,
+      "bestFor": "Small Brazilian companies' lawyers tracking lawsuits and new filings.",
+      "limitations": "It deals with legal sources and court cases, not wider business administration.",
+      "implementationNote": "Register the company's open cases first so that movements are reported."
+    }
+  ],
+  "evidence": "In a 2025 study with 48 legal professionals, Jus IA beat ChatGPT and Gemini on everyday legal tasks, but Jusbrasil ran it; trade press reports 300,000 lawyers using it monthly.",
+  "sources": [
+    "https://www.jusbrasil.com.br/pro",
+    "https://arxiv.org/abs/2510.18108",
+    "https://jurinews.com.br/ia/jusbrasil-integra-ia-em-todos-os-planos-para-facilitar-o-acesso-dos-advogados-brasileiros-a-inteligencia-artificial"
+  ],
+  "checkedAt": "2026-12-19"
+}

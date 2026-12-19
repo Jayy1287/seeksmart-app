@@ -1,0 +1,76 @@
+{
+  "slug": "lexis-plus-protege",
+  "name": "Lexis+ with Protégé",
+  "vendor": "LexisNexis",
+  "websiteUrl": "https://www.lexisnexis.com/en-us/products/lexis-plus-protege.page",
+  "slice": "legal-contracts-research",
+  "categorySlug": "legal",
+  "shortDescription": "LexisNexis law library with an assistant that researches, drafts and checks citations against Shepard's.",
+  "longDescription": "Lexis+ with Protégé, called Lexis+ AI until February 2026, puts an assistant on top of the LexisNexis collection of cases, statutes, commentary and practice notes. A lawyer can ask a question, run a longer piece of research, draft a contract or court paper, or load a large set of files into a secure vault. Shepard's shows whether each case has been followed, questioned or overruled. It can also draw on a firm's own documents through iManage, SharePoint or NetDocuments. Country editions exist, including one for the Gulf. Firms of all sizes, legal departments, courts and universities use it. A lawyer must read the sources, since independent testing has found wrong answers.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It answers from a licensed library of cases, commentary and practice notes that is closed to general assistants, and runs each citation through Shepard's to show whether it still stands.",
+    "assistantInstead": "If free public sources such as government statute sites and published judgments cover your question, Claude or ChatGPT with web search may do."
+  },
+  "bestFor": "Firms and legal departments that need commentary and practice notes as well as cases, or already pay for Lexis.",
+  "notFor": "Occasional users and very small budgets, or teams that only need contracts marked up.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Sold in country editions with different content. Check what your own edition covers before signing."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only; no figures on the product page. A free trial can be requested. Checked 2026-12-19.",
+  "integrations": [
+    "iManage",
+    "SharePoint",
+    "NetDocuments",
+    "Lex Machina",
+    "Intelligize",
+    "CourtLink",
+    "Law360"
+  ],
+  "alternatives": [
+    "CoCounsel",
+    "Midpage",
+    "Harvey"
+  ],
+  "useCases": [
+    {
+      "slug": "legal-research",
+      "fitScore": 89,
+      "bestFor": "Research that needs commentary, practice notes and citation checks in one place.",
+      "limitations": "Price is by quote, and answers can still misread a case even when the citation is real.",
+      "implementationNote": "During the trial, ask ten questions with known answers and read every source it cites."
+    },
+    {
+      "slug": "contract-review",
+      "fitScore": 70,
+      "bestFor": "Drafting agreements from tested forms and practice notes, and reviewing sets of documents.",
+      "limitations": "Built for drafting and checking wording, so you need another system to sign and store agreements.",
+      "implementationNote": "Start with one agreement type that has a Lexis practice note and compare it with your own template."
+    }
+  ],
+  "evidence": "A Stanford-led study in 2024 found LexisNexis and Thomson Reuters tools made fewer false statements than GPT-4, but still did so in 17% to 33% of answers.",
+  "sources": [
+    "https://www.lexisnexis.com/en-us/products/lexis-plus-protege.page",
+    "https://www.lexisnexis.com/en-ae/products/lexis-plus-protege",
+    "https://arxiv.org/abs/2405.20362"
+  ],
+  "checkedAt": "2026-12-19"
+}

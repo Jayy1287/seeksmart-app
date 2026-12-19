@@ -1,0 +1,76 @@
+{
+  "slug": "qistas",
+  "name": "Qistas",
+  "vendor": "CyberLaw",
+  "websiteUrl": "https://qistas.com/en",
+  "slice": "legal-contracts-research",
+  "categorySlug": "legal",
+  "shortDescription": "Arabic and English legal research over laws and judgments from nine Arab countries, with cited AI answers.",
+  "longDescription": "Qistas, founded in Amman in 2012, is a library of legislation and court rulings from Jordan, the UAE, Saudi Arabia, Bahrain, Qatar, Kuwait, Oman, Egypt and Palestine. Lawyers on its staff read and classify the texts, and repealed or amended laws are marked as such. Users can search by exact words or by meaning, look at a law as it stood on an earlier date and compare countries. Separate assistants answer research questions, assess a dispute, review contracts against local law and help draft legislation, each citing the article or judgment used. It serves law firms, ministries, courts and company legal teams, and can be installed on an institution's own servers. A locally qualified lawyer must check the result.",
+  "edge": {
+    "types": [
+      "proprietary-data"
+    ],
+    "why": "It holds over 7.6 million Arab court rulings and 200,000 laws and regulations, classified by lawyers with past versions kept, most of which general assistants cannot find or date reliably.",
+    "assistantInstead": "To translate an Arabic letter or get the gist of one law you already hold, ChatGPT or Claude is enough."
+  },
+  "bestFor": "Law firms, government bodies and company lawyers working across the Gulf, Jordan, Egypt or Palestine.",
+  "notFor": "People wanting personal legal advice, or lawyers working only in North African countries other than Egypt.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "middle-east-north-africa"
+    ],
+    "note": "Covers Jordan, UAE, Saudi Arabia, Bahrain, Qatar, Kuwait, Oman, Egypt and Palestine."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only, by direct subscription or institutional deployment; no figures found on the site. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Lexis+ with Protégé",
+    "Legora",
+    "Harvey"
+  ],
+  "useCases": [
+    {
+      "slug": "legal-research",
+      "fitScore": 85,
+      "bestFor": "Finding the current law and leading judgments in an Arab country, in Arabic or English.",
+      "limitations": "No public price and no independent accuracy test found. Depth may differ by country.",
+      "implementationNote": "Ask for a trial and test it on five closed matters in your main country, checking dates of amendments."
+    },
+    {
+      "slug": "mena-business-operations",
+      "fitScore": 66,
+      "bestFor": "Company legal teams comparing rules across several Gulf countries.",
+      "limitations": "It covers legal sources, not licences, filings or tax returns.",
+      "implementationNote": "Choose one recurring question, such as ending an employment contract, and compare three countries."
+    },
+    {
+      "slug": "contract-review",
+      "fitScore": 67,
+      "bestFor": "Checking whether a clause holds up under local law in the Gulf or Jordan.",
+      "limitations": "It is not a contract store with approvals and signatures.",
+      "implementationNote": "Use it on termination and liability clauses first, then have local counsel confirm."
+    }
+  ],
+  "evidence": "Two other companies, LEGALFLY and Arabic.AI, announced in 2026 that they would build on its legal content; both reports are press releases, and usage figures are the vendor's own.",
+  "sources": [
+    "https://qistas.com/en",
+    "https://qistas.com/en/about",
+    "https://gulfnews.com/gn-focus/company-news/legalfly-partners-with-qistas-to-deliver-gcc-native-legal-ai-for-in-house-teams-1.500502358",
+    "https://www.wamda.com/en/2026/03/arabicai-partners-qistas-deliver-sovereign-arabic-legal-ai"
+  ],
+  "checkedAt": "2026-12-19"
+}

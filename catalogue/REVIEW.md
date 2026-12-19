@@ -19,6 +19,7 @@ it is settled.
 - advertising: Optmyzr rating came from a search summary
 - ecommerce-growth: Photoroom price; Channable read through OMR and Shopify; Botika price is the yearly rate
 - sales-prospecting: Econodata price
+- legal-contracts-research: Beck-Noxtua price is from a comparison site; the Jus IA study was run by its maker
 - tax-and-audit: Optro's Forrester marks come from its own page; Avalara's starting price only applies to some sellers
 
 ## Vendor evidence only (look for an independent source)
@@ -29,6 +30,7 @@ it is settled.
 - advertising: six tools
 - ecommerce-growth: Algolia, Claid, Doofinder, Lily AI
 - ecommerce-operations: Omnia, Ravelin
+- legal-contracts-research: LegalOn, Qistas
 - customer-insight: Appbot, Chattermill, Conjointly, Dovetail, Enterpret, Lyssna, Tastewise
 
 ## Researched partly without web search
@@ -46,12 +48,13 @@ social-and-influence.
 
 ## Candidates
 - First reserves: Entropik Decode, Nabla, HeartFlow, Track3D, Lorikeet
-- Site blocked, vet by hand: Medallia (pricing page only), Riskified (rejected partly for this), Buildxact, Hand Talk, INDmoney, Envision
+- Site blocked, vet by hand: Vincent by Clio, Medallia (pricing page only), Riskified (rejected partly for this), Buildxact, Hand Talk, INDmoney, Envision
 - Suggested for another slice: Keeper and Basis (tax-and-audit), Botpress (ai-infrastructure)
-- Not vetted: Klak, OpenCFO, Treasy, LeverPro, Abacum, Runway, Byron, Magnetic, 11x, Orum, Lusha, FullEnrich, Adobe LLM Optimizer, BrightLocal, Replicant, Level AI, Krisp, Bloomreach, Coveo, Inriver, Plytix, FASHN, Cognigy, Channel Talk, Zoho Desk, Lunit, Harrison.ai
+- Not vetted: Rocket Lawyer, Klak, OpenCFO, Treasy, LeverPro, Abacum, Runway, Byron, Magnetic, 11x, Orum, Lusha, FullEnrich, Adobe LLM Optimizer, BrightLocal, Replicant, Level AI, Krisp, Bloomreach, Coveo, Inriver, Plytix, FASHN, Cognigy, Channel Talk, Zoho Desk, Lunit, Harrison.ai
 
 ## Gaps found
 - Bangladesh, Nepal and Sri Lanka; Latin American and Arabic music and healthcare
 - Sign languages outside Europe and North America; immigration, bereavement and small claims
 - Cheap invoice chasing for very small firms
 - Lesson planning; a simple proposal tool for very small firms; forecasting for small shops outside Shopify
+- A contract reader for individuals; legal tools for Australia and New Zealand

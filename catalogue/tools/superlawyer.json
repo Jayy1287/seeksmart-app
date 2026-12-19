@@ -1,0 +1,70 @@
+{
+  "slug": "superlawyer",
+  "name": "SuperLawyer",
+  "vendor": "Law&Company",
+  "websiteUrl": "https://superlawyer.co.kr",
+  "slice": "legal-contracts-research",
+  "categorySlug": "legal",
+  "shortDescription": "Korean legal research and drafting built on 5.5 million judgments and a leading law publisher's textbooks.",
+  "longDescription": "SuperLawyer is a Korean-language assistant for lawyers. It answers questions from statutes, administrative rulings and what its maker calls the country's largest store of full-text judgments, and it can quote some 650 textbooks and practice manuals from the publisher Parkyoungsa. Each answer links to the original ruling where the source has been confirmed, and a separate check rates whether the cited case supports the point made. It also drafts long court documents, exports them in the Korean HWPX format as well as Word, and works through large case files. Sole lawyers, firms and company legal teams use it, and team plans need at least one qualified lawyer. A Korean lawyer must confirm each citation and draft.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "professional-output"
+    ],
+    "why": "It searches 5.5 million full-text Korean judgments and exclusively licensed law books, then checks whether each cited case fits the point, material a general assistant cannot reach.",
+    "assistantInstead": "For a plain explanation of a Korean statute that is published online, ChatGPT or Claude will usually be enough."
+  },
+  "bestFor": "Korean lawyers, from sole practitioners to in-house teams, who research and draft court papers daily.",
+  "notFor": "Anyone outside Korean law, and members of the public looking for personal legal advice.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Covers South Korean law, in Korean. Sign-up for full use asks for a professional qualification."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 33,
+  "pricingNote": "Listed monthly rates: Starter 44,000 won (about $33), Standard 99,000 and Professional 154,000, VAT included, with promotions running. Seven-day trial, then a limited free plan. Checked 2026-12-19.",
+  "integrations": [
+    "Microsoft Word"
+  ],
+  "alternatives": [
+    "LBOX",
+    "Lexis+ with Protégé"
+  ],
+  "useCases": [
+    {
+      "slug": "legal-research",
+      "fitScore": 88,
+      "bestFor": "Finding Korean precedents and turning them into a draft brief.",
+      "limitations": "Credits run down with use, and large tasks consume more of them.",
+      "implementationNote": "Use the free week on a closed case and open every linked judgment before trusting the summary."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 62,
+      "bestFor": "Company legal teams in Korea checking rules and contract questions.",
+      "limitations": "It is written for legal professionals, not general managers.",
+      "implementationNote": "Have the company's qualified lawyer hold the team account and check answers."
+    }
+  ],
+  "evidence": "The Asia Business Daily reported in December 2025 that the maker received a Prime Minister's commendation for SuperLawyer, and the national law school association agreed free access for its 25 schools.",
+  "sources": [
+    "https://superlawyer.co.kr/",
+    "https://superlawyer.co.kr/pricing-personal",
+    "https://view.asiae.co.kr/en/article/2025120209293877647",
+    "https://en.fnnews.com/news/202508081529082782"
+  ],
+  "checkedAt": "2026-12-19"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "descrybe",
+  "name": "Descrybe",
+  "vendor": "Descrybe",
+  "websiteUrl": "https://descrybe.com",
+  "slice": "legal-contracts-research",
+  "categorySlug": "legal",
+  "shortDescription": "Low-cost US legal research that checks quotes and citations in a brief and shows how later courts treated a case.",
+  "longDescription": "Descrybe searches US court opinions, statutes, regulations, court rules and state constitutions by question, facts, exact words or citation. Its review tool reads a finished brief and flags cases that do not exist, misquoted passages and wrong page references, up to 250 citations at a time. The citator explains, issue by issue, which later courts followed or overruled a decision. Research memos list each authority as binding or persuasive for your court and export to Word. It can be used on its own site or added to Claude, ChatGPT or Microsoft 365 Copilot for half the price. Solo lawyers, legal aid groups and law schools are its natural users. Results still need a lawyer's reading before filing.",
+  "edge": {
+    "types": [
+      "proprietary-data"
+    ],
+    "why": "It holds a structured collection of over six million US opinions with its own citator, and compares every quotation with the court's actual words, catching invented cases that an assistant may produce.",
+    "assistantInstead": "If you only want a ruling you already hold explained in plain words, upload it to Claude or ChatGPT instead."
+  },
+  "bestFor": "Solo lawyers, legal aid and students in the US who need citation checks on a small budget.",
+  "notFor": "Firms needing treatises, court analytics or law from outside the United States.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "legal-services"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Covers United States primary law only."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 25,
+  "pricingNote": "Legal Engine, for use inside an assistant, is $25 a month. The full platform is $50 a month with 150 full research runs. Checked 2026-12-19.",
+  "integrations": [
+    "Claude",
+    "ChatGPT",
+    "Microsoft 365 Copilot",
+    "Perplexity",
+    "Microsoft Word"
+  ],
+  "alternatives": [
+    "Midpage",
+    "CoCounsel"
+  ],
+  "useCases": [
+    {
+      "slug": "legal-research",
+      "fitScore": 82,
+      "bestFor": "Checking every citation in a brief before filing, and everyday US case research on a tight budget.",
+      "limitations": "Primary law only, with a monthly cap on full research runs.",
+      "implementationNote": "Run a brief you have already filed through the review tool first, so you learn what it flags."
+    }
+  ],
+  "evidence": "NELLCO, a consortium of nearly 150 law libraries, approved Descrybe as a research resource in March 2026 after its own review.",
+  "sources": [
+    "https://descrybe.com/",
+    "https://descrybe.com/pricing",
+    "https://www.lawnext.com/2026/03/descrybe-selected-as-nellco-e-resource-expanding-access-to-purpose-built-legal-ai-across-nearly-150-law-libraries.html"
+  ],
+  "checkedAt": "2026-12-19"
+}

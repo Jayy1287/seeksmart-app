@@ -1,0 +1,66 @@
+{
+  "slug": "midpage",
+  "name": "Midpage",
+  "vendor": "Midpage AI",
+  "websiteUrl": "https://www.midpage.ai",
+  "slice": "legal-contracts-research",
+  "categorySlug": "legal",
+  "shortDescription": "US case law, dockets and statutes with an AI citator, used on its own site or inside Claude and ChatGPT.",
+  "longDescription": "Midpage is a US legal research service built on its own store of more than 16 million court opinions and 50 million trial dockets, refreshed daily. A lawyer asks a question and gets an answer in which each citation opens the opinion at the quoted passage. Its citator shows whether a case is still good law, and an agent can pull filings from the federal PACER system. The same collection can be connected to Claude, ChatGPT, Copilot, Perplexity or Harvey, so research can happen in the assistant a firm already pays for. Litigators in small and large firms use it, and law students get a lower rate. A lawyer must open and read every authority before citing it.",
+  "edge": {
+    "types": [
+      "proprietary-data"
+    ],
+    "why": "It searches opinions and trial court orders that mostly never reach the open web, checks later treatment of each case and links the quoted passage, which an assistant with web search cannot do.",
+    "assistantInstead": "For a plain explanation of a legal idea, or a well-known Supreme Court case you will read yourself, ChatGPT or Claude is enough."
+  },
+  "bestFor": "US litigators and small firms that want serious case research at a published monthly price.",
+  "notFor": "Anyone researching law outside the United States, or people without a lawyer who want advice on their own case.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Covers United States law only."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 100,
+  "pricingNote": "Professional is $100 per seat a month and Law Student $25, before tax, with a two-week free trial. PACER use above $25 a month costs extra if you switch it on. Checked 2026-12-19.",
+  "integrations": [
+    "Claude",
+    "ChatGPT",
+    "Perplexity",
+    "Harvey",
+    "Microsoft Copilot"
+  ],
+  "alternatives": [
+    "CoCounsel",
+    "Descrybe",
+    "Lexis+ with Protégé"
+  ],
+  "useCases": [
+    {
+      "slug": "legal-research",
+      "fitScore": 87,
+      "bestFor": "Finding and checking US case law for briefs and memos without a large publisher contract.",
+      "limitations": "US only, and it lacks the treatises and practice guides that the big publishers own.",
+      "implementationNote": "Connect it to the assistant you already use and rerun two old memos to see which cases it finds or misses."
+    }
+  ],
+  "evidence": "Vals AI's October 2025 test on US research questions scored Midpage 79% for accuracy, against 71% for lawyers and 80% for ChatGPT; legal tools scored better overall.",
+  "sources": [
+    "https://www.midpage.ai/",
+    "https://www.midpage.ai/pricing",
+    "https://www.lawnext.com/2025/10/vals-ais-latest-benchmark-finds-legal-and-general-ai-now-outperform-lawyers-in-legal-research-accuracy.html"
+  ],
+  "checkedAt": "2026-12-19"
+}

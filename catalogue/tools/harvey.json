@@ -1,0 +1,77 @@
+{
+  "slug": "harvey",
+  "name": "Harvey",
+  "vendor": "Harvey AI",
+  "websiteUrl": "https://www.harvey.ai",
+  "slice": "legal-contracts-research",
+  "categorySlug": "legal",
+  "shortDescription": "Shared legal workspace for big matters: agents work across thousands of files, with playbooks in Word.",
+  "longDescription": "Harvey is a workspace for law firms and large legal departments. Teams load thousands of documents into a vault, ask the same questions of all of them and get a table in which each answer is linked to its source. Its Word add-in drafts and marks up agreements using a firm's playbooks and past documents, and an Outlook add-in deals with long threads. Agents carry out multi-step jobs such as due diligence, and shared spaces let outside counsel and clients work together behind access walls. Case law comes through partners such as LexisNexis, licensed separately. Data can be kept in the EU, Switzerland, the US or Australia. Lawyers must check every output before relying on it.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "professional-output"
+    ],
+    "why": "It works across thousands of confidential files with ethical walls, audit logs and firm playbooks, and links to document systems and licensed case law, beyond what one person can do by uploading files.",
+    "assistantInstead": "A lawyer with a handful of documents and no strict client data rules can get much of the same from a paid Claude or ChatGPT plan."
+  },
+  "bestFor": "Law firms and large legal departments running due diligence, big reviews and cross-border matters.",
+  "notFor": "Sole lawyers, small firms on tight budgets, or anyone wanting a case law library included in the price.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Used in more than 85 countries, with data storage in the US, EU, Switzerland or Australia."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only. Harvey's own FAQ says the average is several hundred US dollars per user a month, and the LexisNexis add-on is licensed separately. Checked 2026-12-19.",
+  "integrations": [
+    "Microsoft Word",
+    "Microsoft Outlook",
+    "LexisNexis",
+    "Trellis",
+    "Midpage",
+    "Claude",
+    "Google Gemini",
+    "Microsoft 365 Copilot"
+  ],
+  "alternatives": [
+    "Legora",
+    "CoCounsel",
+    "Lexis+ with Protégé"
+  ],
+  "useCases": [
+    {
+      "slug": "contract-review",
+      "fitScore": 84,
+      "bestFor": "Comparing terms across thousands of agreements in a deal or portfolio review.",
+      "limitations": "Costly, and it takes firm-wide training and playbook work to repay the price.",
+      "implementationNote": "Pilot with one practice group on a finished deal, and compare its table with the team's own findings."
+    },
+    {
+      "slug": "legal-research",
+      "fitScore": 74,
+      "bestFor": "Firms that want research, files and drafting in one workspace.",
+      "limitations": "The main case law sources are partner add-ons, often with their own licence.",
+      "implementationNote": "List the legal databases you already pay for and confirm each one connects before you buy."
+    }
+  ],
+  "evidence": "In the first Vals AI study, run with law firms in February 2025, Harvey scored highest in five of its six tasks, including 94.8% on document questions, though lawyers did better at redlining.",
+  "sources": [
+    "https://www.harvey.ai/",
+    "https://help.harvey.ai/articles/harvey-faq",
+    "https://www.lawnext.com/2025/02/legal-ai-tools-show-promise-in-first-of-its-kind-benchmark-study-with-harvey-and-cocounsel-leading-the-pack.html",
+    "https://www.lawnext.com/2026/12/harvey-adds-trellis-for-state-trial-court-research.html"
+  ],
+  "checkedAt": "2026-12-19"
+}

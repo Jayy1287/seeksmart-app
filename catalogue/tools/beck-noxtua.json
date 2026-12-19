@@ -1,0 +1,68 @@
+{
+  "slug": "beck-noxtua",
+  "name": "Beck-Noxtua",
+  "vendor": "C.H.BECK and Noxtua",
+  "websiteUrl": "https://www.beck-noxtua.de",
+  "slice": "legal-contracts-research",
+  "categorySlug": "legal",
+  "shortDescription": "German legal research and drafting grounded in the beck-online library, with European hosting for client secrets.",
+  "longDescription": "Beck-Noxtua is a workspace for German lawyers, made by the publisher C.H.BECK with the Berlin company Noxtua. It answers legal questions from the beck-online commentaries, journals and judgments and gives references that can be cited, then helps analyse files and draft documents. Users pick between an open model run wholly on European-controlled servers and a stronger international model in a European set-up. It is built to meet German professional secrecy rules for lawyers. Firms, company legal departments and public bodies use it. A new version with full-text access to sources is due from February 2027. A German-qualified lawyer must check each answer and reference.",
+  "edge": {
+    "types": [
+      "proprietary-data"
+    ],
+    "why": "The publisher says no other legal AI workspace may draw on beck-online, the paid library of commentaries and judgments German lawyers rely on, which general assistants cannot open.",
+    "assistantInstead": "For general questions about the wording of a German statute, which is free online, ChatGPT or Claude will usually do."
+  },
+  "bestFor": "German law firms and legal departments that need citable commentary and strict confidentiality.",
+  "notFor": "Lawyers outside German law, or occasional users who cannot commit for six months.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services"
+  ],
+  "regions": {
+    "availability": [
+      "europe"
+    ],
+    "note": "Built for German law and in German. Noxtua works with publishers in other European countries separately."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 320,
+  "pricingNote": "A comparison site lists PLUS from €299 (about $320) and PREMIUM from €499 a month for one licence, plus VAT, with four weeks free then a six-month minimum. Checked 2026-12-19.",
+  "integrations": [],
+  "alternatives": [
+    "Libra",
+    "Legora",
+    "Lexis+ with Protégé"
+  ],
+  "useCases": [
+    {
+      "slug": "legal-research",
+      "fitScore": 88,
+      "bestFor": "Answering German law questions with references to commentaries a court will recognise.",
+      "limitations": "Costly for a sole lawyer, and full-text reading inside the tool arrives only in 2027.",
+      "implementationNote": "Use the four free weeks on questions from closed files and check each reference in beck-online."
+    },
+    {
+      "slug": "contract-review",
+      "fitScore": 68,
+      "bestFor": "Checking a German-law agreement against current case law and commentary.",
+      "limitations": "Not a contract store and has no approvals, signature or renewal tracking.",
+      "implementationNote": "Use it for the legal questions a clause raises, and keep the negotiation in Word."
+    }
+  ],
+  "evidence": "Asked which legal tech they know, 34% named Beck-Noxtua in the 2026 Legal Tech Monitor (Legora 35%); C.H.BECK part-sponsored that trade body study. A Würth in-house lawyer is quoted as a regular user.",
+  "sources": [
+    "https://www.beck-noxtua.de/",
+    "https://www.noxtua.com/",
+    "https://www.beck-aktuell.de/rechtsbranche/anwaltschaft/legal-tech-monitor-2026-ki-tools-2026-09-17",
+    "https://hackceleration.com/de/labs/vergleich/ki-fuer-anwaelte"
+  ],
+  "checkedAt": "2026-12-19"
+}
