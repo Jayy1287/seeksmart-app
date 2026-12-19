@@ -1,0 +1,137 @@
+{
+  "slice": "studying-and-languages",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most with steady practice: finding what a learner has missed, choosing the next question, hearing how they speak and bringing back what they are about to forget. The best trials show modest gains, and only when people use the tool regularly, often with an adult keeping time. A general assistant already explains homework and chats in other languages well, so a separate tool is worth paying for only if it adds a real course, official exam material or proper listening.",
+  "useCases": [
+    {
+      "slug": "tutoring",
+      "outcome": "Gaps are found and filled in the right order, and the learner can solve exam questions without help.",
+      "painPoints": [
+        "Private tutors cost too much for weekly lessons",
+        "Old gaps make every new topic harder",
+        "Revision feels busy but nobody marks the practice"
+      ],
+      "requiredInputs": [
+        "Course, exam board or target test and its date",
+        "An honest starting assessment done without help",
+        "Three or more fixed study times each week"
+      ],
+      "successMetrics": [
+        "Topics mastered each month",
+        "Marks on timed past papers",
+        "Weeks with every planned session done"
+      ],
+      "implementationSteps": [
+        "Take the starting assessment alone and note the weak topics",
+        "Try a free tool or trial for two weeks at fixed times",
+        "Sit a timed paper or test and compare with the start",
+        "Pay only if sessions are happening and marks are moving"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "4-8 weeks",
+      "asks": [
+        "My daughter is falling behind in maths and a tutor is too expensive",
+        "I want to learn maths again from scratch as an adult",
+        "My son has his GCSEs in May and does not know where to start revising",
+        "Who can mark my practice exam answers when my teacher is busy",
+        "I need a certain TOEFL score to get into university",
+        "My child says they understand it but then fails the test",
+        "We only have one phone at home, can my children still practise maths",
+        "I am home schooling and I am not good at maths myself"
+      ]
+    },
+    {
+      "slug": "language-learning",
+      "outcome": "The learner speaks aloud most days, is understood more easily and keeps going past the first month.",
+      "painPoints": [
+        "Years of classes but still unable to speak",
+        "Too embarrassed to practise with real people",
+        "People keep asking you to repeat yourself"
+      ],
+      "requiredInputs": [
+        "The language and the reason for learning it",
+        "A quiet place and a microphone",
+        "Ten to twenty minutes on most days"
+      ],
+      "successMetrics": [
+        "Days practised each week",
+        "Minutes spent speaking aloud",
+        "Length of a real conversation you can hold"
+      ],
+      "implementationSteps": [
+        "Decide which skill is missing: speaking, pronunciation, writing or a test score",
+        "Use the free version or trial of one tool for two weeks",
+        "Record yourself at the start and again after a month",
+        "Add a weekly conversation with a person once basics are in place"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "4-8 weeks",
+      "asks": [
+        "I studied Spanish for years at school and still cannot say anything",
+        "I am moving to Germany and need to talk to people",
+        "People at work do not understand my accent",
+        "I am too shy to practise English with real people",
+        "How do I remember Chinese characters when I keep forgetting them",
+        "I want to learn my grandmother's language before I visit",
+        "I have an English job interview and I get nervous speaking",
+        "I am memorising the Quran and have nobody to listen to me"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "find-and-fill-maths-gaps",
+      "name": "Find and fill the maths gaps behind poor marks",
+      "description": "The learner takes an adaptive assessment, then follows short sessions on the topics that were missed, at fixed times each week.",
+      "painPoint": "New topics keep failing because something from years ago was never learned.",
+      "expectedBenefit": "Steadier progress at a fraction of the price of weekly tutoring, if the sessions really happen.",
+      "startingPoint": "Use free practice for two weeks, and pay for a guided course only if the habit holds.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "4-8 weeks",
+      "successMetrics": [
+        "Sessions completed each week",
+        "Topics mastered each month",
+        "Score on a repeated test"
+      ],
+      "businessFunction": "personal",
+      "industries": [
+        "individuals-and-households",
+        "education-and-training"
+      ],
+      "useCases": [
+        "tutoring",
+        "learning-support-needs"
+      ]
+    },
+    {
+      "slug": "speak-a-language-every-day",
+      "name": "Speak a new language aloud every day",
+      "description": "Short spoken lessons with correction replace silent tapping, so the learner is ready for conversations with real people.",
+      "painPoint": "Learners know words and rules but freeze when they have to talk.",
+      "expectedBenefit": "More speaking time and less embarrassment before work, travel or an interview.",
+      "startingPoint": "Pick one speaking tool, use its trial for ten minutes a day and record yourself on the first and last day.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Minutes spoken each day",
+        "Days practised each week",
+        "Recording compared after a month"
+      ],
+      "businessFunction": "personal",
+      "industries": [
+        "individuals-and-households",
+        "global-teams",
+        "education-and-training"
+      ],
+      "useCases": [
+        "language-learning",
+        "roleplay-practice"
+      ]
+    }
+  ],
+  "gaps": "No tutoring tool for Latin America or Arabic-speaking students, and no proven JEE or NEET tool, was found; most Indian results were promotional. Chinese study tablets and Korean or Japanese exam apps need a local-language check. No English tutor for young children had independent evidence. No IELTS tool with licensed official scoring was confirmed. AI marking of UK exam answers has no independent accuracy test. Speaking tools for less common languages were not good enough to list."
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "aleks",
+  "name": "ALEKS",
+  "vendor": "McGraw Hill",
+  "websiteUrl": "https://www.aleks.com/",
+  "slice": "studying-and-languages",
+  "categorySlug": "education",
+  "shortDescription": "Maths and science course that keeps testing what you know and only offers topics you are ready for.",
+  "longDescription": "ALEKS opens with an assessment and draws the result as a pie chart of what you have mastered in a course. You then choose from the topics you are ready to learn, read an explanation, solve problems without multiple-choice clues, and are retested from time to time; forgotten topics go back on the list. McGraw Hill sells it to schools and colleges, and families can subscribe directly for school grades 3 to 12, with lessons in English and Spanish. Parents can set quizzes and see automatic progress reports for several children. It suits steady catch-up work, and is plainer and less motivating than game-like apps.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "It estimates exactly which topics you have mastered and are ready for, and checks again later, using a long-studied model of how topics depend on each other. An assistant has no measured picture of what you know.",
+    "assistantInstead": "If you know which topic is the problem and just want it explained in another way, an assistant is quicker and cheaper."
+  },
+  "bestFor": "Home-schooling families and students filling gaps before a college maths course, especially in English or Spanish.",
+  "notFor": "Children who need play or stories to stay interested, and anyone who wants human-style conversation.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Courses follow US grades and standards."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 19.95,
+  "pricingNote": "Home subscriptions are $19.95 for one month, $49.95 for three, $99.95 for six or $179.95 for twelve, with family discounts. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Math Academy",
+    "Khan Academy"
+  ],
+  "useCases": [
+    {
+      "slug": "tutoring",
+      "fitScore": 83,
+      "bestFor": "Catching up on a full maths course at your own pace",
+      "limitations": "Plain to use, and no better on average than ordinary class teaching",
+      "implementationNote": "Use the first assessment without help, or the whole plan will be too hard"
+    },
+    {
+      "slug": "learning-support-needs",
+      "fitScore": 65,
+      "bestFor": "Showing exactly which maths topics an older pupil is missing",
+      "limitations": "It shows gaps in knowledge but not the cause",
+      "implementationNote": "Share the progress report with the teacher or support specialist"
+    }
+  ],
+  "evidence": "A peer-reviewed meta-analysis of 15 studies found ALEKS as good as, but not better than, traditional classroom teaching, a useful result for someone learning without a class.",
+  "sources": [
+    "https://www.mheducation.com/prek-12/program/microsites/aleks-consumer/choose-subscription.html",
+    "https://www.mheducation.com/prek-12/program/microsites/aleks-consumer/browse/parents-students.html",
+    "https://digitalcommons.memphis.edu/facpubs/7254/"
+  ],
+  "checkedAt": "2026-12-20"
+}

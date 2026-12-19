@@ -1,0 +1,58 @@
+{
+  "slug": "speak",
+  "name": "Speak",
+  "vendor": "Speakeasy Labs",
+  "websiteUrl": "https://www.speak.com/",
+  "slice": "studying-and-languages",
+  "categorySlug": "education",
+  "shortDescription": "Phone course that makes beginners say a new language aloud, then use the phrases in AI conversations.",
+  "longDescription": "Speak is a speaking course for people who freeze when they have to talk. Each lesson teaches phrases, has you say them repeatedly in new situations, and then puts you in a role-play with an AI tutor that replies and corrects you. The order of lessons is written by language teachers and then adjusted to you. It covers English, Spanish, French, Italian, Japanese, Korean and Chinese, depending on the language you start from, and runs on iPhone and Android. Because most of a lesson is spoken, you need somewhere you can talk aloud. Reading and writing get little attention, so many learners pair it with a reading or grammar resource.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "It listens to learner speech inside a planned course and repeats weak phrases until they come easily. Voice chat in an assistant will talk with you, but it has no syllabus and tends to let mistakes pass.",
+    "assistantInstead": "If you already hold conversations and just want someone to chat with, the voice mode in ChatGPT or Gemini does much of this."
+  },
+  "bestFor": "Beginners and lower-intermediate learners who can read some of a language but cannot get a sentence out.",
+  "notFor": "Advanced speakers, people learning less common languages, or anyone who wants grammar, reading and writing in one place.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "education-and-training",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 17.99,
+  "pricingNote": "US App Store lists Premium at $17.99 a month or $83.99 a year, with Premium Plus from $29.99 a month; you can start free before paying. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Langua",
+    "Duolingo",
+    "Praktika"
+  ],
+  "useCases": [
+    {
+      "slug": "language-learning",
+      "fitScore": 89,
+      "bestFor": "Getting beginners to talk aloud every day",
+      "limitations": "Few languages, and little reading or writing practice",
+      "implementationNote": "Do one lesson a day somewhere you can speak, and repeat the role-play until it feels easy"
+    }
+  ],
+  "evidence": "A language teacher who earns nothing from Speak picks it for beginners wanting a speaking course, and the US App Store shows 4.8 from about 70,000 ratings; no independent study of learning gains was found.",
+  "sources": [
+    "https://www.speak.com/",
+    "https://apps.apple.com/us/app/speak-language-learning/id1286609883",
+    "https://storylearning.com/best-ai-language-learning-apps"
+  ],
+  "checkedAt": "2026-12-20"
+}

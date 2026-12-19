@@ -1,0 +1,59 @@
+{
+  "slug": "skritter",
+  "name": "Skritter",
+  "vendor": "Inkren",
+  "websiteUrl": "https://skritter.com/",
+  "slice": "studying-and-languages",
+  "categorySlug": "education",
+  "shortDescription": "Teaches you to write Chinese and Japanese characters by hand, checking every stroke on screen.",
+  "longDescription": "Skritter asks you to write each character from memory with a finger or stylus, checks the shape and order of every stroke, and brings the character back just before you are likely to forget it. You can practise tones and meanings too. There are more than 700 ready-made lists, including the HSK, TOCFL and JLPT exams and popular textbooks, and you can build your own. It covers simplified and traditional Chinese and Japanese kanji and kana, on iPhone, Android and the web. It does one job: you will need something else for grammar and conversation, and many learners can now type rather than write.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "It recognises your handwriting stroke by stroke and schedules thousands of characters for review. An assistant can describe stroke order but cannot watch you write or remember what you are about to forget.",
+    "assistantInstead": "If you only need to read or type characters, ask an assistant for word lists and use a free flashcard app."
+  },
+  "bestFor": "Students of Chinese or Japanese with handwriting in their course or exam, and people who remember by writing.",
+  "notFor": "Travellers who want spoken phrases, or learners who will never need to write by hand.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "education-and-training",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 14.99,
+  "pricingNote": "US App Store lists $14.99 a month and $99.99 a year; a reviewer reports a seven-day free trial and $59.99 for six months. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Anki",
+    "Duolingo"
+  ],
+  "useCases": [
+    {
+      "slug": "language-learning",
+      "fitScore": 81,
+      "bestFor": "Learning to write Chinese and Japanese characters from memory",
+      "limitations": "Covers characters and words only, not conversation",
+      "implementationNote": "Load your textbook's list and clear the reviews daily before adding new characters"
+    }
+  ],
+  "evidence": "A long-term user reports learning over 2,500 characters with it and advises against buying it if handwriting is not your goal; a Chinese teacher also recommends it but earns affiliate fees.",
+  "sources": [
+    "https://skritter.com/",
+    "https://apps.apple.com/us/app/skritter-write-chinese/id1370892114",
+    "https://discoverdiscomfort.com/skritter-review-learn-chinese-characters/",
+    "https://www.hackingchinese.com/skritter-chinese-review-boosting-your-character-learning/"
+  ],
+  "checkedAt": "2026-12-20"
+}

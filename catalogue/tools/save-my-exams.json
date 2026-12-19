@@ -1,0 +1,67 @@
+{
+  "slug": "save-my-exams",
+  "name": "Save My Exams",
+  "vendor": "Save My Exams",
+  "websiteUrl": "https://www.savemyexams.com/",
+  "slice": "studying-and-languages",
+  "categorySlug": "education",
+  "shortDescription": "GCSE and A level revision site that marks typed or handwritten answers against the exam board's scheme.",
+  "longDescription": "Save My Exams gathers revision notes, past papers, flashcards and practice questions arranged by exam board and course, written by teachers and examiners. Its Smart Mark tool takes a typed or handwritten answer, marks it against the scheme for that question, shows which marks were lost and suggests what to change. Other tools build tests from weak areas and full mock papers. It covers GCSE, IGCSE, AS and A level, plus IB and AP courses, though the marking tool works on selected courses only. Treat its marks as practice guidance: the accuracy figures come from the company, so have a teacher check longer essays.",
+  "edge": {
+    "types": [
+      "proprietary-data"
+    ],
+    "why": "It holds questions, mark schemes and notes matched to your exact exam board, and marks against that scheme. An assistant often does not know the specification and has to guess how marks are given.",
+    "assistantInstead": "If you have the past paper and its official mark scheme, you can give both to an assistant and get usable feedback."
+  },
+  "bestFor": "Students aged 14 to 18 sitting UK or international GCSEs and A levels who want marked practice between lessons.",
+  "notFor": "Younger children, university students, and anyone needing a mark they can rely on without a teacher's check.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "education-and-training",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Most useful in the UK and in schools abroad that teach British qualifications."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 19.5,
+  "pricingNote": "Free plan with limits. The join page lists plans at £15 a month (about $19.50 at an assumed rate of 1.30) and £30 a month, or £60 and £120 a year. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Medly AI",
+    "MarkMe AI",
+    "tutor2u"
+  ],
+  "useCases": [
+    {
+      "slug": "tutoring",
+      "fitScore": 87,
+      "bestFor": "Marked exam practice matched to a UK exam board",
+      "limitations": "Smart Mark covers selected courses, and its accuracy is the company's own claim",
+      "implementationNote": "Choose your exact board first, then do one timed question a day and rewrite the weakest answer"
+    },
+    {
+      "slug": "marking-and-feedback",
+      "fitScore": 70,
+      "bestFor": "Quick feedback on practice answers before a teacher sees them",
+      "limitations": "It is a student tool, not a class marking system",
+      "implementationNote": "Compare ten answers with your own marks before recommending it to a class"
+    }
+  ],
+  "evidence": "Vendor sources only: it says over 3 million students, teachers and parents use it and that 2,505 students were surveyed in September 2026; no independent test of its marking was found.",
+  "sources": [
+    "https://www.savemyexams.com/study-tools/smart-mark/",
+    "https://www.savemyexams.com/join/",
+    "https://www.savemyexams.com/learning-hub/support/is-save-my-exams-worth-it/"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "elsa-speak",
+  "name": "ELSA Speak",
+  "vendor": "ELSA",
+  "websiteUrl": "https://elsaspeak.com/en/",
+  "slice": "studying-and-languages",
+  "categorySlug": "education",
+  "shortDescription": "English pronunciation coach that scores each sound you say and shows how to correct it.",
+  "longDescription": "ELSA Speak listens to you read or speak English and marks individual sounds, stress and rhythm, so you learn that one vowel or word ending is causing trouble instead of hearing that you sound unclear. Lessons repeat those sounds in words and sentences, and there are role-plays, interview practice and a tool for analysing longer speech. You can aim for an American, British or Australian accent, and beginners can start with a tutor that also uses their own language. It is sold to individuals, schools and employers. Learners in studies liked the clear feedback, but some reported misheard accents and thin content.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "Its speech model is trained on accented English and points to the exact sound that went wrong. Voice assistants are built to understand you despite mistakes, so they rarely notice or correct pronunciation.",
+    "assistantInstead": "If people already understand you and you want freer conversation or grammar help, talk to an assistant instead."
+  },
+  "bestFor": "English learners whose grammar is fine but who are often asked to repeat themselves at work, in interviews or in exams.",
+  "notFor": "Learning any language other than English, or building grammar and writing from the beginning.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Teaches English only; widely studied with learners in Vietnam."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 19.99,
+  "pricingNote": "Free to download with upgrades and a 7-day trial; the US App Store lists $19.99 a month and yearly plans from $82. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Speak",
+    "Santa"
+  ],
+  "useCases": [
+    {
+      "slug": "language-learning",
+      "fitScore": 87,
+      "bestFor": "Fixing specific English sounds that make you hard to understand",
+      "limitations": "English only, and it sometimes misjudges accents",
+      "implementationNote": "Take the speaking check, pick your two worst sounds and drill them daily for a month"
+    },
+    {
+      "slug": "roleplay-practice",
+      "fitScore": 68,
+      "bestFor": "Rehearsing English job interviews and presentations",
+      "limitations": "It judges the language, not the quality of your answers",
+      "implementationNote": "Record the same answer each week and compare the scores"
+    }
+  ],
+  "evidence": "In a four-month study of 37 English majors in Ho Chi Minh City, more practice went with better pronunciation scores; the group was small and teacher guidance was essential.",
+  "sources": [
+    "https://elsaspeak.com/en",
+    "https://elsaspeak.com/en/efficacy",
+    "https://callej.org/index.php/journal/article/download/519/439/2179",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0317378",
+    "https://apps.apple.com/us/app/elsa-speak-english-learning/id1083804886"
+  ],
+  "checkedAt": "2026-12-20"
+}

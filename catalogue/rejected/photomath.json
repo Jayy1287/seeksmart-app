@@ -1,0 +1,8 @@
+{
+  "slug": "photomath",
+  "name": "Photomath",
+  "websiteUrl": "https://photomath.com/",
+  "slice": "studying-and-languages",
+  "reason": "Scans a maths problem and shows the steps. Any assistant with a camera now does this, and it offers no course, record of progress or check that the student has learned anything.",
+  "checkedAt": "2026-12-20"
+}

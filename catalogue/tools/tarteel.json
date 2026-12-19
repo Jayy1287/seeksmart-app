@@ -1,0 +1,60 @@
+{
+  "slug": "tarteel",
+  "name": "Tarteel",
+  "vendor": "Tarteel",
+  "websiteUrl": "https://www.tarteel.ai/",
+  "slice": "studying-and-languages",
+  "categorySlug": "education",
+  "shortDescription": "Listens to you recite the Quran from memory and marks missed, wrong or extra words as you go.",
+  "longDescription": "Tarteel follows a person reciting the Quran and reveals the words on screen as they are spoken. For memorising, you hide the verses and recite; the app flags skipped words, wrong words and incorrect vowel marks, shows what you said beside the correct verse, and keeps a history of repeated errors. You can set revision goals and find a verse by reciting part of it. Following along, listening and voice search are free, while mistake checking is paid. It needs a microphone and an internet connection. It supports revision between lessons and does not replace a qualified teacher, especially for the finer rules of pronunciation.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "Its speech recognition is built for Quranic recitation and compares each word with the fixed text while you speak. General assistants are not made to follow recitation and may misquote verses.",
+    "assistantInstead": "If you want the meaning or background of a verse, start with a trusted translation or teacher; this tool is for recitation."
+  },
+  "bestFor": "People memorising or revising the Quran who have no partner available to listen to them every day.",
+  "notFor": "Learning conversational Arabic, or correcting detailed recitation rules without a teacher.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The app offers Arabic, English, French, Hausa, Indonesian, Malay, Turkish, Urdu and other languages."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 12.99,
+  "pricingNote": "Following along, listening and voice search are free. The US App Store lists Premium at $12.99 or $19.99 a month and from $99 a year. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [],
+  "useCases": [
+    {
+      "slug": "language-learning",
+      "fitScore": 72,
+      "bestFor": "Checking memorised Quran recitation between lessons",
+      "limitations": "Not a general Arabic course, and some users report repeated false errors",
+      "implementationNote": "Recite a passage your teacher has already corrected and see whether the app agrees"
+    },
+    {
+      "slug": "arabic-language-ai",
+      "fitScore": 73,
+      "bestFor": "Recognising recited Arabic with its vowel marks",
+      "limitations": "Works on the text of the Quran only, not everyday Arabic",
+      "implementationNote": "Test it in a quiet room with your own recitation style before paying"
+    }
+  ],
+  "evidence": "Vendor and app-store sources only: rated 4.7 from about 11,000 US ratings and updated in December 2026; no independent accuracy test was found, and one reviewer describes a repeated false error.",
+  "sources": [
+    "https://apps.apple.com/us/app/tarteel-ai-quran-memorization/id1391009396",
+    "https://www.tarteel.ai/"
+  ],
+  "checkedAt": "2026-12-20"
+}

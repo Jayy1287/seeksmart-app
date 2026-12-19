@@ -60,6 +60,13 @@
       "bestFor": "Medical exam preparation beside daily ward work",
       "limitations": "Only useful for medical and related health training",
       "implementationNote": "Choose the question-bank bundle only if an exam is coming up"
+    },
+    {
+      "slug": "tutoring",
+      "fitScore": 80,
+      "bestFor": "Exam-style question practice for medical students and residents",
+      "limitations": "Medicine only, and the content leans towards US exams and guidance",
+      "implementationNote": "Start question blocks early and read the linked article for each one you get wrong"
     }
   ],
   "evidence": "AMBOSS reports the top score in the July 2026 NOHARM benchmark; the study paper confirms clinical tools as a group beat general models.",

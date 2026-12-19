@@ -1,0 +1,8 @@
+{
+  "slug": "wolfram-alpha",
+  "name": "Wolfram|Alpha",
+  "websiteUrl": "https://www.wolframalpha.com/",
+  "slice": "studying-and-languages",
+  "reason": "Reliable computation with step-by-step solutions, but assistants now calculate with code and explain steps about as well for study. Its practice-problem generator was offline when checked on 20 December 2026.",
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "math-academy",
+  "name": "Math Academy",
+  "vendor": "Math Academy",
+  "websiteUrl": "https://mathacademy.com/",
+  "slice": "studying-and-languages",
+  "categorySlug": "education",
+  "shortDescription": "Self-running maths courses from age-nine level to university linear algebra, driven by a map of 5,000 topics.",
+  "longDescription": "Math Academy replaces a maths class rather than helping with one. A placement test finds what you know and which earlier ideas are missing, then the system sets a daily mix of short lessons, reviews, quizzes and exams. It is an expert system built on a hand-made map of more than 5,000 linked topics, not a chatbot. Courses run from US 4th grade to multivariable calculus and linear algebra, and three Mathematical Foundations courses are written for adults starting again from fractions. The work is mostly reading worked examples and solving problems, for around 30 to 50 minutes each weekday. People use it for home schooling, acceleration and going back to study.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "It schedules every lesson and review from a detailed map of which ideas depend on which, and will not move you on until you can solve the problems. A chat assistant explains well but does not plan or enforce years of practice.",
+    "assistantInstead": "If you only need help with one topic, or want a conversation about why something works, use an assistant with your textbook."
+  },
+  "bestFor": "Adults returning to maths and motivated teenagers who want to cover several years of maths without a teacher.",
+  "notFor": "Casual learners, young children, anyone who wants video lessons, or families who cannot commit to daily practice.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "education-and-training",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Courses follow US grade names and Advanced Placement exams."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 49,
+  "pricingNote": "$49 a month per student, with lower prices for schools buying many accounts. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Khan Academy",
+    "ALEKS"
+  ],
+  "useCases": [
+    {
+      "slug": "tutoring",
+      "fitScore": 90,
+      "bestFor": "Working through whole maths courses alone, up to early university level",
+      "limitations": "Maths only, costly beside free options, and tiring without daily discipline",
+      "implementationNote": "Take the placement test honestly, then set a daily points goal you can keep for a month"
+    }
+  ],
+  "evidence": "One adult blogger earned over 3,600 points, at roughly a minute each, and judged it worth the money; in Education Week the co-founder says there are 10,000 customers but that results so far are mostly anecdotal.",
+  "sources": [
+    "https://mathacademy.com/",
+    "https://mathacademy.com/adult-students",
+    "https://mathacademy.com/faq",
+    "https://www.edweek.org/teaching-learning/opinion-can-this-ai-tutor-turbocharge-math-learning/2026/12",
+    "https://frankhecker.com/2025/02/18/math-academy-part-11/"
+  ],
+  "checkedAt": "2026-12-20"
+}

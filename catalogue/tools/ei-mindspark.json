@@ -1,0 +1,67 @@
+{
+  "slug": "ei-mindspark",
+  "name": "Ei Mindspark",
+  "vendor": "Educational Initiatives",
+  "websiteUrl": "https://ei.study/mindspark/",
+  "slice": "studying-and-languages",
+  "categorySlug": "education",
+  "shortDescription": "Indian adaptive maths practice for classes 1 to 10 that starts at the child's real level, not their grade.",
+  "longDescription": "Mindspark gives each child maths questions at the level they have actually reached, which in many Indian classrooms is several years behind the textbook. It explains every answer, steps back when a basic idea is missing and moves on once the topic is secure. The home app covers maths for classes 1 to 10 in line with CBSE, ICSE and IGCSE. Government schools use versions for maths and Hindi in computer rooms, with a staff member helping children log in. Games and points keep practice going. Expect better understanding first: in the main trial, marks in ordinary school exams did not rise.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data"
+    ],
+    "why": "It chooses each question from years of Indian pupils' answers and works below grade level when a child needs it. An assistant cannot test where the child really is or lead them back up over months.",
+    "assistantInstead": "If the child is at grade level and only stuck on tonight's homework, a parent with an assistant can explain it."
+  },
+  "bestFor": "Indian families and schools with children in classes 1 to 10 whose maths is behind the textbook.",
+  "notFor": "JEE or NEET coaching, quick rises in school exam marks, or pupils outside the Indian and IGCSE syllabuses.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "south-asia"
+    ],
+    "note": "Built for Indian syllabuses and used by schools in thirteen Indian states."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "The app is free to download, but no price for home use was shown on the pages read; schools and families need to ask for a quote. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Khan Academy",
+    "Maths-Whizz"
+  ],
+  "useCases": [
+    {
+      "slug": "tutoring",
+      "fitScore": 84,
+      "bestFor": "Rebuilding maths basics for Indian schoolchildren",
+      "limitations": "No published home price, and trial gains did not show in school exams",
+      "implementationNote": "Let the child take the starting questions alone, then plan short daily sessions"
+    },
+    {
+      "slug": "learning-support-needs",
+      "fitScore": 70,
+      "bestFor": "Teaching a class whose real levels span several years",
+      "limitations": "Needs working computers and an adult to run sessions",
+      "implementationNote": "Fix two lab periods a week and watch time spent, since gains rose with use"
+    }
+  ],
+  "evidence": "An independent randomised trial in 80 Rajasthan schools found gains of 0.22 standard deviations in maths and 0.20 in Hindi after 18 months, though school exam scores did not change.",
+  "sources": [
+    "https://www.povertyactionlab.org/print/pdf/node/8138364?lang=en",
+    "https://apps.apple.com/us/app/ei-mindspark-learning-app/id1541664545"
+  ],
+  "checkedAt": "2026-12-20"
+}

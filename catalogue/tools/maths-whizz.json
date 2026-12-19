@@ -1,0 +1,67 @@
+{
+  "slug": "maths-whizz",
+  "name": "Maths-Whizz",
+  "vendor": "Whizz Education",
+  "websiteUrl": "https://whizz.com/",
+  "slice": "studying-and-languages",
+  "categorySlug": "education",
+  "shortDescription": "Virtual maths tutor for ages 5 to 13 that finds gaps, then teaches and tests each topic in turn.",
+  "longDescription": "Maths-Whizz starts with an assessment that places a child topic by topic, so a nine-year-old can be ahead in shapes and behind in fractions. It then serves animated lessons, exercises and short tests, and moves the child on or back depending on the results. Parents see progress as a 'maths age' and can subscribe at home; schools use the same tutor with whole classes and can ask for a free pilot. It works in a browser, and there are English, Spanish and Thai versions. The vendor suggests about an hour a week. A parent or teacher still needs to keep the routine going and help with topics that do not click.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "It holds a running profile of each child across maths topics and picks the next lesson from a tested course. An assistant has no finished course, no memory of mastery and no check that a child really moved on.",
+    "assistantInstead": "If your child needs one homework question explained tonight, ask an assistant and sit with them while they read the answer."
+  },
+  "bestFor": "Parents of primary-age children who are behind or uneven in maths and can manage an hour a week at home.",
+  "notFor": "Teenagers preparing for exams, subjects other than maths, or children who will not work alone on a screen.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "education-and-training",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The course follows the English national curriculum, with US, New Zealand, Mexican Spanish and Thai versions."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 26,
+  "pricingNote": "Home plan £19.99 a month (about $26 at an assumed rate of 1.30) or £149.99 a year, with a 7-day free trial. Schools are priced separately. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Eedi",
+    "Synthesis Tutor",
+    "Khan Academy"
+  ],
+  "useCases": [
+    {
+      "slug": "tutoring",
+      "fitScore": 88,
+      "bestFor": "Filling maths gaps for children aged 5 to 13",
+      "limitations": "Maths only, and the measured gain is about one month of progress",
+      "implementationNote": "Book three 20-minute sessions a week and check the parent report each weekend"
+    },
+    {
+      "slug": "learning-support-needs",
+      "fitScore": 68,
+      "bestFor": "Giving a pupil who is behind in maths work at the right level",
+      "limitations": "It does not diagnose dyscalculia or any other difficulty",
+      "implementationNote": "Share the topic profile with the class teacher before changing support"
+    }
+  ],
+  "evidence": "An Education Endowment Foundation trial in 63 English schools found about one extra month of maths progress from 32 minutes a week; read through the vendor's summary because the evaluator's site blocks automated access.",
+  "sources": [
+    "https://whizz.com/",
+    "https://whizz.com/parents/",
+    "https://whizz.com/teachers/eef-whizz-efficacy-trial/"
+  ],
+  "checkedAt": "2026-12-20"
+}

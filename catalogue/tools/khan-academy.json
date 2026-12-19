@@ -1,0 +1,68 @@
+{
+  "slug": "khan-academy",
+  "name": "Khan Academy",
+  "vendor": "Khan Academy",
+  "websiteUrl": "https://www.khanacademy.org/",
+  "slice": "studying-and-languages",
+  "categorySlug": "education",
+  "shortDescription": "Free lessons and exercises in maths, science and more, with official SAT practice and an optional AI tutor.",
+  "longDescription": "Khan Academy is a non-profit library of short videos, articles and marked exercises covering school maths and science, economics, history and computing. You work through skills one at a time, get hints and worked steps, and the site recommends what to try next. The College Board sends SAT students here for official practice that turns into a study plan. Khanmigo, a paid add-on, is an AI tutor placed beside the exercises that asks questions rather than giving answers, and parents can read their child's chats. In the best trial so far, most students barely used that tutor, so treat the free practice as the main reason to come.",
+  "edge": {
+    "types": [
+      "proprietary-data"
+    ],
+    "why": "It holds thousands of checked exercises, tracks which skills you have mastered and carries official SAT practice from the test's owner. An assistant makes up questions as it goes and can get its own answers wrong.",
+    "assistantInstead": "If you understand the topic and only want a different explanation of one idea, any assistant will do that well."
+  },
+  "bestFor": "Families and adults who want solid, free practice in school maths and science, and anyone preparing for the SAT.",
+  "notFor": "Students who need close help with other countries' exam papers, or who will not practise without someone keeping them to it.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "education-and-training",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Content is in many languages, but course order follows US school standards."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 4,
+  "pricingNote": "Lessons and practice are free. The Khanmigo tutor is $4 a month or $44 a year plus tax for learners and families, and free for teachers. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Math Academy",
+    "ALEKS",
+    "Maths-Whizz"
+  ],
+  "useCases": [
+    {
+      "slug": "tutoring",
+      "fitScore": 92,
+      "bestFor": "Free step-by-step practice in maths and science, and SAT preparation",
+      "limitations": "The AI tutor has not been shown to add to the gains from practice",
+      "implementationNote": "Start with the free exercises for a month before paying for the tutor"
+    },
+    {
+      "slug": "lesson-planning",
+      "fitScore": 66,
+      "bestFor": "Finding ready-made exercises and videos for a topic",
+      "limitations": "Planning is a side feature and follows US standards",
+      "implementationNote": "Assign one exercise set and check the results before the next lesson"
+    }
+  ],
+  "evidence": "A two-year randomised trial in 18 Tennessee middle schools found gains of 0.06 to 0.08 standard deviations a year, about the same as Khan Academy practice gives without the AI tutor.",
+  "sources": [
+    "https://www.nber.org/papers/w35620",
+    "https://www.khanmigo.ai/pricing",
+    "https://satsuite.collegeboard.org/practice",
+    "https://apps.apple.com/us/app/khan-academy/id469863705"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "duolingo",
+  "name": "Duolingo",
+  "vendor": "Duolingo",
+  "websiteUrl": "https://www.duolingo.com/",
+  "slice": "studying-and-languages",
+  "categorySlug": "education",
+  "shortDescription": "Free daily lessons in over 40 languages that adjust to your mistakes and are built to keep you coming back.",
+  "longDescription": "Duolingo splits a language into very short lessons of reading, listening, typing and speaking, and reminds you to return each day. It adapts practice to what you get wrong and moves from single words towards everyday conversation. More than 40 languages are free with adverts and limits. In six languages there are also short AI video calls with a character, which give intermediate learners a chance to talk. Streaks and leagues make it easy to keep going and also easy to play without learning much. Most people need extra conversation practice to become comfortable speaking.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It has complete, tested courses and adjusts review using answers from a very large number of learners. An assistant can teach a lesson, but has no graded course and nothing that brings you back tomorrow.",
+    "assistantInstead": "If you already have a textbook or class and only need grammar explained or someone to chat with, use an assistant."
+  },
+  "bestFor": "Beginners who want a free start and a daily habit, including in languages that smaller apps leave out.",
+  "notFor": "People who must speak well within weeks, advanced learners, or anyone put off by games and reminders.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "education-and-training",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 12.99,
+  "pricingNote": "Whole courses are free with adverts and limits. The US App Store lists Super Duolingo at $9.99 or $12.99 and yearly plans from $83.99; higher tiers cost more. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Speak",
+    "Busuu",
+    "Babbel"
+  ],
+  "useCases": [
+    {
+      "slug": "language-learning",
+      "fitScore": 86,
+      "bestFor": "Starting a language for free and practising every day",
+      "limitations": "Little open conversation, and AI calls exist in only six languages",
+      "implementationNote": "Keep to one new lesson a day and add a weekly conversation with a person"
+    }
+  ],
+  "evidence": "Mostly the company's own research: its blog reports better scores on a standard speaking test after a month of video calls; a language teacher rates it for the daily habit and nothing else.",
+  "sources": [
+    "https://blog.duolingo.com/results-duolingo-efficacy-studies/",
+    "https://blog.duolingo.com/ko/speaking-skills-research-video-call/",
+    "https://apps.apple.com/us/app/duolingo-learn-languages/id570060128",
+    "https://storylearning.com/best-ai-language-learning-apps"
+  ],
+  "checkedAt": "2026-12-20"
+}

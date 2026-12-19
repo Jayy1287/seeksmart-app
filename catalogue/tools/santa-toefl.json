@@ -1,0 +1,66 @@
+{
+  "slug": "santa-toefl",
+  "name": "Santa",
+  "vendor": "Socra AI",
+  "websiteUrl": "https://www.aitutorsanta.com/",
+  "slice": "studying-and-languages",
+  "categorySlug": "education",
+  "shortDescription": "TOEFL preparation with licensed official mock tests and scoring from the test maker's own software.",
+  "longDescription": "Santa prepares people for the TOEFL iBT, the English test used for study abroad. A short level test predicts your score across reading, listening, speaking and writing, and a study plan then concentrates on weak areas. Its maker, the Korean company Socra AI (formerly Riiid), licenses official mock tests from ETS, which runs the TOEFL. Spoken and written answers are scored with the engines ETS uses, with feedback on what to change. Content was updated for the January 2026 test. Kyoto and Kyushu universities have adopted it. Predicted scores are only estimates, so sit a timed full mock before booking. The company also has a TOEIC product for Korea and Japan.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It has licensed official test papers and the test maker's scoring software for speaking and writing. An assistant can invent TOEFL-style questions but cannot tell you how the real scoring would treat your answer.",
+    "assistantInstead": "If your test is months away and you mainly need general English or essay feedback, an assistant is cheaper to start with."
+  },
+  "bestFor": "Students who need a set TOEFL score for university or a visa and want realistic practice with scored speaking and writing.",
+  "notFor": "IELTS candidates, beginners in English, or people who want to learn for conversation rather than a test.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "education-and-training",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Strongest in Japan and Korea, with distributors in India and Pakistan."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 79,
+  "pricingNote": "The US App Store lists Santa TOEFL at $79 for one month and a 90-day premium pass at $239.99; prices differ by country. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "ELSA Speak"
+  ],
+  "useCases": [
+    {
+      "slug": "language-learning",
+      "fitScore": 78,
+      "bestFor": "Reaching a target TOEFL score for university or a visa",
+      "limitations": "Teaches to one test and costs far more than general language apps",
+      "implementationNote": "Take the level test first and buy only the months you need before the exam"
+    },
+    {
+      "slug": "tutoring",
+      "fitScore": 80,
+      "bestFor": "Timed TOEFL mocks with scored speaking and writing",
+      "limitations": "Predicted scores are not official results",
+      "implementationNote": "Sit one full mock each week and work on the lowest section in between"
+    }
+  ],
+  "evidence": "Korean trade press reports an ETS content licence and adoption since April 2026 by Kyoto and Kyushu universities; an independent TOEFL teacher also noted the licence. No study of score gains was found.",
+  "sources": [
+    "https://www.venturesquare.net/en/1106102/",
+    "https://www.toeflresources.com/blog/socra-partners-with-ets-on-toefl-app/",
+    "https://apps.apple.com/us/app/santa-ai-toeic-toefl/id1148006701"
+  ],
+  "checkedAt": "2026-12-20"
+}

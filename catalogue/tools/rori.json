@@ -1,0 +1,60 @@
+{
+  "slug": "rori",
+  "name": "Rori",
+  "vendor": "Rising Academies",
+  "websiteUrl": "https://rori.ai/",
+  "slice": "studying-and-languages",
+  "categorySlug": "education",
+  "shortDescription": "Free maths tutor on WhatsApp for schoolchildren in Africa, designed for basic phones and weak signal.",
+  "longDescription": "Rori teaches maths through WhatsApp messages. A pupil says hello, agrees to start and answers a few questions, then works through short lessons with practice problems, hints and instant marking. Lessons follow an international framework of basic maths skills, and difficulty changes with the answers. Rising Academies, a school group founded in Sierra Leone, develops it with more than 90 schools in Ghana, Sierra Leone, Kenya, Rwanda and The Gambia. It needs no laptop or extra app. The best results came from two supervised half-hour sessions a week, so a school or parent should set a time and supply the phone.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "It delivers a ready-made maths course with marking inside WhatsApp, on cheap phones with little data. General assistants expect the child to know what to ask and usually need a better connection.",
+    "assistantInstead": "If your child has a laptop, good internet and an adult to guide the session, an assistant or Khan Academy offers more."
+  },
+  "bestFor": "Schools, clubs and parents in Africa who want regular maths practice using a shared or low-cost phone.",
+  "notFor": "Exam coaching, advanced maths, other subjects, or children who would be left alone with a phone.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "education-and-training",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Anyone with WhatsApp can start, but it is designed with schools in West and East Africa."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free to use through WhatsApp; you pay only for mobile data. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Khan Academy"
+  ],
+  "useCases": [
+    {
+      "slug": "tutoring",
+      "fitScore": 85,
+      "bestFor": "Basic maths practice where only a simple phone is available",
+      "limitations": "Maths only, and the strongest trial had weaknesses in its design",
+      "implementationNote": "Set two 30-minute sessions a week with an adult in the room"
+    }
+  ],
+  "evidence": "A trial of about 1,000 pupils in 11 Ghanaian schools found maths gains of about 0.37 standard deviations; an October 2026 IZA review rates that trial at high risk of bias.",
+  "sources": [
+    "https://rori.ai/",
+    "https://rori.ai/about",
+    "https://rori.ai/get-rori",
+    "https://arxiv.org/abs/2402.09809",
+    "https://docs.iza.org/dp19025.pdf"
+  ],
+  "checkedAt": "2026-12-20"
+}
