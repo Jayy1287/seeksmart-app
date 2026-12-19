@@ -1,0 +1,6 @@
+# Store and check out text as LF on every platform, so a Windows checkout
+# never shows the whole tree as modified.
+* text=auto eol=lf
+
+*.png binary
+*.ico binary
