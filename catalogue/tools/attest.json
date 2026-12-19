@@ -6,7 +6,7 @@
   "slice": "customer-insight",
   "categorySlug": "research",
   "shortDescription": "Runs consumer surveys in 59 countries, with checked answers and a named research adviser included in the plan.",
-  "longDescription": "Attest is a survey service for brand, marketing and product teams without a large research department. You write or adapt a questionnaire, choose the kind of consumer you want and send it through hundreds of partner panels. Automated checks and people remove poor responses before results appear. Teams use it to track how well known a brand is, compare pack or product ideas, size an audience and find evidence for a retailer pitch. Every plan includes a research adviser who helps with questions and reading results. Customers shown include Nando's, Wild, Premier Foods and Suntory. Any number of colleagues can use the account.",
+  "longDescription": "Attest is a survey service for brand, marketing and product teams without a large research department. You write or adapt a questionnaire, choose the kind of consumer you want and send it through hundreds of partner panels. Automated checks and people remove poor responses before results appear. Teams use it to track how well known a brand is, compare pack or product ideas, size an audience and find evidence for a retailer pitch. Since June 2026 it also offers one-to-one interviews held by an AI, with themes linked to transcript excerpts. Every plan includes a research adviser who helps with questions and reading results. Customers shown include Nando's, Wild, Premier Foods and Suntory. Any number of colleagues can use the account.",
   "edge": {
     "types": [
       "proprietary-data",
@@ -53,11 +53,12 @@
       "implementationNote": "List every survey planned for the year and count questions times people before choosing a plan."
     }
   ],
-  "evidence": "Vendor sources only: named case studies include Nando's, Premier Foods and Reddit; it is ISO 27001 certified and has signed the Global Data Quality Excellence Pledge.",
+  "evidence": "Trade press covered its AI interview launch in June 2026, drawing on company statements; the vendor's named case studies include Nando's, Premier Foods and Reddit, and it holds ISO 27001 certification.",
   "sources": [
     "https://www.askattest.com/pricing",
     "https://www.askattest.com/data-quality",
-    "https://www.askattest.com/customers"
+    "https://www.askattest.com/customers",
+    "https://ecommercenews.asia/story/attest-launches-ai-moderated-interviews-for-research"
   ],
   "checkedAt": "2026-12-19"
 }

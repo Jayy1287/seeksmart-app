@@ -1,0 +1,202 @@
+{
+  "slice": "customer-insight",
+  "checkedAt": "2026-12-19",
+  "summary": "AI helps most in two places: sorting a constant flow of comments the same way every month, and holding or recruiting for dozens of interviews in days. It does not replace asking people. In September 2026 Pew Research Center found that AI stand-ins for its panel members missed real answers by more than 15 points on about 28% of questions, so treat simulated customers as a way to prepare a study, not as a result.",
+  "useCases": [
+    {
+      "slug": "customer-feedback-analysis",
+      "outcome": "The team knows which customer problems are growing, how many people they affect and what to fix first.",
+      "painPoints": [
+        "Reviews, tickets, calls and survey comments sit in separate tools",
+        "The loudest complaint gets fixed rather than the most common one",
+        "Themes change each time a different person sorts the comments"
+      ],
+      "requiredInputs": [
+        "Access to the help desk, review pages and survey tool",
+        "Six to twelve months of past comments",
+        "One person who owns the list of themes"
+      ],
+      "successMetrics": [
+        "Share of comments given the right theme in a hand-checked sample",
+        "Days between a problem starting and someone noticing it",
+        "Complaints about a theme before and after the fix"
+      ],
+      "implementationSteps": [
+        "Choose one part of the customer journey and connect its two busiest sources",
+        "Check 200 sorted comments by hand and correct the themes",
+        "Share the top three problems each week with a named owner",
+        "Measure whether complaints fall after each fix"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "We get hundreds of reviews and nobody has time to read them all",
+        "What are our customers actually complaining about most?",
+        "Our app rating dropped and I don't know why",
+        "The same problems keep coming up but I can't prove it to my boss",
+        "I have a spreadsheet with thousands of survey comments, what do I do with it?",
+        "How do I know which complaint to fix first?",
+        "Guests keep saying things in different places and we never join it up",
+        "Is there a quicker way to go through all these customer emails?"
+      ]
+    },
+    {
+      "slug": "user-research",
+      "outcome": "Decisions about a product or service rest on watching and hearing real users, not on opinions in a meeting.",
+      "painPoints": [
+        "Finding the right people and booking them takes weeks",
+        "Teams launch a page or app without seeing anyone use it",
+        "Findings are lost in old recordings and slide decks"
+      ],
+      "requiredInputs": [
+        "One clear question or decision to settle",
+        "A prototype, live page or interview guide",
+        "A description of who to speak to, plus money to pay them and their consent"
+      ],
+      "successMetrics": [
+        "Days from question to usable answer",
+        "Share of people who finish the key task",
+        "Product decisions that cite a study"
+      ],
+      "implementationSteps": [
+        "Write down the decision the study will change",
+        "Pilot with five people and fix confusing questions",
+        "Run the full study and watch several recordings yourself",
+        "Store the findings with consent records and a date to delete recordings"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-3 weeks",
+      "asks": [
+        "People leave our website halfway and I can't tell why",
+        "I need to find people to try out my app before we launch",
+        "How do I get strangers to give me honest feedback on my idea?",
+        "I want to interview fifty customers but there's only me",
+        "Can I watch someone use my site and hear what they're thinking?",
+        "I'm a student and need people to fill in my questionnaire",
+        "Which of these two designs do people like better?",
+        "We did loads of interviews last year and nobody can find the notes"
+      ]
+    },
+    {
+      "slug": "consumer-market-research",
+      "outcome": "A business knows who would buy, at what price and why, before it pays for stock, packaging or a launch.",
+      "painPoints": [
+        "Agency research costs too much for a small decision",
+        "Friends and staff say nice things that do not predict sales",
+        "Prices are set by guessing or copying a rival"
+      ],
+      "requiredInputs": [
+        "A short list of ideas, packs or prices to compare",
+        "A description of the buyers and countries that matter",
+        "A budget for responses and someone who can read the results"
+      ],
+      "successMetrics": [
+        "Predicted choice compared with sales after launch",
+        "Cost and days for each decision",
+        "Share of responses removed for poor quality"
+      ],
+      "implementationSteps": [
+        "Write the choice you face and what result would change your mind",
+        "Gather existing evidence before paying for new answers",
+        "Survey or interview real buyers, with a rival product included",
+        "Confirm the result with a small live trial before spending heavily"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-4 weeks",
+      "asks": [
+        "Would people buy this, and how much would they pay?",
+        "I want to put my prices up but I'm scared of losing customers",
+        "We've got three label designs and can't agree on one",
+        "Will our snacks sell in another country?",
+        "What flavours will people want next summer?",
+        "I can't afford a research agency but I need proof for the bank",
+        "A supermarket wants to know why shoppers would pick our sauce",
+        "How many people round here have even heard of us?"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "fix-what-customers-complain-about-most",
+      "name": "Find and fix the complaints that cost you most",
+      "description": "Bring reviews, tickets and survey comments into one place, sort them the same way each week, and give the top three problems to a named person.",
+      "painPoint": "Complaints are scattered, so the team argues about which problem is real and fixes whatever was mentioned last.",
+      "expectedBenefit": "Earlier warning of new problems and a clear record of whether each fix worked.",
+      "startingPoint": "Take last quarter's comments from two sources and compare the tool's top ten themes with your support lead's own list.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "3-6 weeks",
+      "successMetrics": [
+        "Complaints about the top three themes",
+        "Days from first complaint to assigned owner",
+        "Accuracy on a hand-checked sample"
+      ],
+      "businessFunction": "customer-support",
+      "industries": [
+        "ecommerce",
+        "saas-teams",
+        "banking-and-payments",
+        "travel-and-tourism"
+      ],
+      "useCases": [
+        "customer-feedback-analysis"
+      ]
+    },
+    {
+      "slug": "test-price-and-packs-before-launch",
+      "name": "Test a price or pack with real buyers before you commit",
+      "description": "Show real buyers a few versions at different prices, add interviews to learn the reasons, then check the winner in a small live trial.",
+      "painPoint": "Prices and packs are picked by the most senior person in the room, and mistakes show up only after stock is bought.",
+      "expectedBenefit": "Fewer costly launches that miss, and evidence to show a retailer or lender.",
+      "startingPoint": "Pick one product due for a price or pack change and compare three options with your main rival included.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Predicted compared with actual sales",
+        "Cost per decision",
+        "Launch changes made because of the research"
+      ],
+      "businessFunction": "marketing",
+      "industries": [
+        "agriculture-and-food",
+        "retail-and-hospitality",
+        "ecommerce",
+        "saas-teams"
+      ],
+      "useCases": [
+        "consumer-market-research"
+      ]
+    },
+    {
+      "slug": "watch-five-customers-every-month",
+      "name": "Watch real customers use your product every month",
+      "description": "Run a small test each month with people who match your customers, and keep the clips and findings where everyone can find them.",
+      "painPoint": "Teams see customers only when something has already gone wrong.",
+      "expectedBenefit": "Confusing steps are found before launch, and past findings are reused rather than repeated.",
+      "startingPoint": "Test the one page or step where most people give up, using five participants.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Share of people finishing the key task",
+        "Problems fixed before launch",
+        "Colleagues who watched a session"
+      ],
+      "businessFunction": "product-and-engineering",
+      "industries": [
+        "saas-teams",
+        "ecommerce",
+        "nonprofits",
+        "public-sector"
+      ],
+      "useCases": [
+        "user-research"
+      ]
+    }
+  ],
+  "gaps": "No tool was found that proves simulated customers can stand in for real ones, so none is listed for that alone. Analysts name Medallia first for very large firms, but it changed owners in 2026 and its price could not be checked. AI interview panels in Japan and India, such as GMO Research & AI and InquiSight, showed only vendor or directory claims. No well-evidenced option turned up for Africa or Latin America, though one search covered several regions at once. Most published results come from vendors, and low-cost feedback analysis for small shops remains thin."
+}

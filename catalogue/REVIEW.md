@@ -28,6 +28,7 @@ it is settled.
 - advertising: six tools
 - ecommerce-growth: Algolia, Claid, Doofinder, Lily AI
 - ecommerce-operations: Omnia, Ravelin
+- customer-insight: Appbot, Chattermill, Conjointly, Dovetail, Enterpret, Lyssna, Tastewise
 
 ## Researched partly without web search
 The session limit of 200 searches ran out, so later picks came from vendors the
@@ -43,8 +44,8 @@ social-and-influence.
 - Rogervoice: conditional FCC certification ends 13 January 2027
 
 ## Candidates
-- First reserves: Nabla, HeartFlow, Track3D, Lorikeet
-- Site blocked, vet by hand: Riskified (rejected partly for this), Buildxact, Hand Talk, INDmoney, Envision
+- First reserves: Entropik Decode, Nabla, HeartFlow, Track3D, Lorikeet
+- Site blocked, vet by hand: Medallia (pricing page only), Riskified (rejected partly for this), Buildxact, Hand Talk, INDmoney, Envision
 - Suggested for another slice: Keeper and Basis (tax-and-audit), Botpress (ai-infrastructure)
 - Not vetted: 11x, Orum, Lusha, FullEnrich, Adobe LLM Optimizer, BrightLocal, Replicant, Level AI, Krisp, Bloomreach, Coveo, Inriver, Plytix, FASHN, Cognigy, Channel Talk, Zoho Desk, Lunit, Harrison.ai
 

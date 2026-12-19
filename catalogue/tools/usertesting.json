@@ -55,7 +55,7 @@
       "slug": "user-research",
       "fitScore": 87,
       "bestFor": "Ongoing recorded testing across several teams, countries and products.",
-      "limitations": "No public price, and practised panel members may behave differently from first-time customers.",
+      "limitations": "No public price, and the firm admitted in 2026 that its UserZoom merger had slowed new features and disrupted account teams.",
       "implementationNote": "Train a small group to write neutral tasks, and mix panel members with your own customers."
     },
     {
@@ -66,11 +66,13 @@
       "implementationNote": "Have a researcher watch the clips behind each AI summary before it reaches managers."
     }
   ],
-  "evidence": "Vendor sources only: named stories cover Wells Fargo, AT&T, Grubhub, BT Group and The Co-operative Bank, which trained 20 colleagues to run their own studies.",
+  "evidence": "Forrester rated it a Leader in experience research platforms in early 2026, as reported by the vendor; named customer stories include Wells Fargo, BT Group and The Co-operative Bank.",
   "sources": [
     "https://www.usertesting.com/platform",
     "https://www.usertesting.com/plans",
-    "https://www.usertesting.com/resources/customers"
+    "https://www.usertesting.com/resources/customers",
+    "https://www.usertesting.com/blog/usertesting-named-leader-forrester-wavetm-experience-research-platforms",
+    "https://www.usertesting.com/blog/2026-note-to-customers"
   ],
   "checkedAt": "2026-12-19"
 }
