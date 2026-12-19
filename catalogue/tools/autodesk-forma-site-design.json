@@ -1,0 +1,68 @@
+{
+  "slug": "autodesk-forma-site-design",
+  "name": "Autodesk Forma Site Design",
+  "vendor": "Autodesk",
+  "websiteUrl": "https://www.autodesk.com/products/forma-site-design/overview",
+  "slice": "architecture-and-interiors",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Early site design tool that tests building blocks for sun, wind, noise and carbon while you move them.",
+  "longDescription": "Forma Site Design, sold simply as Autodesk Forma until September 2025 and before that as Spacemaker, is a browser tool for the first weeks of a project. You bring in terrain, plots and neighbouring buildings, sketch or generate building blocks, then check sun hours, daylight, wind, noise, microclimate and carbon on each version. A quick wind result comes from a trained model, and a slower detailed one from simulation. Chosen options move into Revit as native geometry. Architects and urban designers use it to compare schemes and explain choices to clients. It produces no construction drawings, and its analysis points you in a direction: formal wind, noise or daylight reports still need a specialist. The wider Autodesk Forma name now also covers construction management products.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It runs trained wind and noise predictions on your real massing among its real neighbours and passes the chosen option to Revit. An assistant cannot calculate either from a description.",
+    "assistantInstead": "If you want to understand daylight rules or draft the text of a design statement, use an assistant."
+  },
+  "bestFor": "Practices that already pay for Revit or the AEC Collection and want environmental checks at the first massing stage.",
+  "notFor": "Detailed drawings, certified environmental reports, or teams that want to stay outside Autodesk's products.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "architecture-and-design",
+    "real-estate",
+    "construction-and-engineering"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 85,
+  "pricingNote": "$85 a month or $700 a year in the US, with a 30-day trial, according to an independent review. It is included in the AEC Collection and, since April 2026, for Revit subscribers. Autodesk's own site blocked our reader. Checked 2026-12-20.",
+  "integrations": [
+    "Revit",
+    "Civil 3D",
+    "Esri ArcGIS"
+  ],
+  "alternatives": [
+    "infrared.city",
+    "TestFit",
+    "Giraffe",
+    "Snaptrude"
+  ],
+  "useCases": [
+    {
+      "slug": "building-design",
+      "fitScore": 91,
+      "bestFor": "Comparing early massing options for sun, wind and noise before handing one to Revit.",
+      "limitations": "Analysis is indicative only, and there is no drawing output.",
+      "implementationNote": "Check whether your Revit licence already includes it, then import real surroundings before running any study."
+    }
+  ],
+  "evidence": "AEC Magazine confirms the Revit link and licence change, and an ArchFine review judged sun results trustworthy and wind results good for comparing options only. Autodesk's site could not be read.",
+  "sources": [
+    "https://aecmag.com/news/autodesk-strengthens-bridge-between-revit-and-forma/",
+    "https://aecmag.com/bim/autodesk-targets-bim-with-forma-building-design/",
+    "https://archfine.com/compare/autodesk-forma-review",
+    "https://aibimtool.com/blog/autodesk-forma-pricing"
+  ],
+  "checkedAt": "2026-12-20"
+}

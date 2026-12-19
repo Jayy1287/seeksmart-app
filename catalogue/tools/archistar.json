@@ -1,0 +1,70 @@
+{
+  "slug": "archistar",
+  "name": "Archistar",
+  "vendor": "Archistar",
+  "websiteUrl": "https://www.archistar.ai/",
+  "slice": "architecture-and-interiors",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Shows planning rules, risks and sales data for Australian plots and generates building concepts that fit them.",
+  "longDescription": "Archistar's Property Platform lets you click a plot in Australia and see its zoning, height limits, flood, bushfire and heritage layers, plus market listings. It then generates 3D building concepts for the site and runs a simple feasibility sum, so you can judge whether a project is worth pursuing. Paid plans add downloadable due diligence reports, larger sites, aerial images and CAD export. Small developers, architects, builders and agents use it. A separate product, AI PreCheck, reads submitted plans against local codes for councils and has been tried in Los Angeles for rebuilding after the 2025 fires. Neither result is a planning approval: a planner or certifier still has to confirm the rules that apply.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It holds licensed Australian planning, hazard and sales data for each plot and generates massing from those limits, which an assistant cannot look up or draw reliably.",
+    "assistantInstead": "To understand what a zoning code means in general, ask an assistant and check the council's own page."
+  },
+  "bestFor": "Small developers, architects and builders in Australia who want to check a plot's rules and potential the same day.",
+  "notFor": "Sites outside Australia on the Property Platform, or anyone who needs a formal planning opinion.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "real-estate",
+    "architecture-and-design",
+    "construction-and-engineering"
+  ],
+  "regions": {
+    "availability": [
+      "australia-nz"
+    ],
+    "note": "The Property Platform covers Australian data only. AI PreCheck is sold separately to councils, including in North America."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 61,
+  "pricingNote": "Free plan covers sites under 2,000 square metres. Basic is A$95 a month for one state, about $61 converted; Professional A$345, National A$595, including GST. Checked 2026-12-20.",
+  "integrations": [
+    "Nearmap",
+    "Domain",
+    "Cotality",
+    "Cordell",
+    "CAD export"
+  ],
+  "alternatives": [
+    "Giraffe",
+    "Autodesk Forma",
+    "TestFit"
+  ],
+  "useCases": [
+    {
+      "slug": "building-design",
+      "fitScore": 83,
+      "bestFor": "Testing what could be built on an Australian plot using its real planning limits and hazards.",
+      "limitations": "Generated designs are concepts, and the data is only for Australia.",
+      "implementationNote": "Check the first few sites against the council's own planning certificate before trusting the rules shown."
+    }
+  ],
+  "evidence": "Facilities Dive reported in June 2025 that Austin and Los Angeles use its plan-checking tool to speed permit review; on the property side Archistar lists Stockland, CBRE and the NSW Government as users.",
+  "sources": [
+    "https://www.archistar.ai/",
+    "https://www.archistar.ai/pricing/",
+    "https://propmodo.com/can-ai-really-help-speed-up-the-construction-permitting-process/",
+    "https://www.facilitiesdive.com/news/austin-honolulu-los-angeles-permit-ai/751198/"
+  ],
+  "checkedAt": "2026-12-20"
+}

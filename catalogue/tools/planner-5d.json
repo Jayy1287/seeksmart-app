@@ -1,0 +1,76 @@
+{
+  "slug": "planner-5d",
+  "name": "Planner 5D",
+  "vendor": "Planner 5D",
+  "websiteUrl": "https://planner5d.com/",
+  "slice": "architecture-and-interiors",
+  "categorySlug": "personal-life",
+  "shortDescription": "Builds an editable 3D home from a floor plan and a chat, for people with no design training.",
+  "longDescription": "Planner 5D is a home planning app for phones, computers and the web. You draw rooms or upload a floor plan, and it becomes a 3D model you can walk through and furnish from a catalogue. Its Copilot takes spoken or typed requests, such as fitting a desk and a sofa bed into one room, and arranges the furniture in the model. It also estimates flooring, paint and finishes from the room sizes and prepares drawings to show a builder. A separate studio restyles photos and makes images or short videos. Homeowners, students and small design businesses use it. Measure your rooms yourself before ordering anything, and have structural, plumbing and electrical changes checked by a qualified person.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It keeps one measured 3D project that you can edit, furnish and take quantities from, so a layout change updates everything. An assistant's room picture has no reliable dimensions.",
+    "assistantInstead": "For colour ideas, a furniture shopping list or a single mood picture, ChatGPT or Gemini is enough."
+  },
+  "bestFor": "Homeowners and renters planning a move or refit who want to test layouts in their own room sizes.",
+  "notFor": "Permit drawings, structural changes, or designers who need exact branded products and factory drawings.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "architecture-and-design",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 18,
+  "pricingNote": "The core planner is free with no AI credits. Premium showed as INR 1,700 month to month, about $18 converted, and is far cheaper billed yearly; Professional as INR 4,200. Prices were shown for India and may differ elsewhere. Checked 2026-12-20.",
+  "integrations": [
+    "ChatGPT",
+    "Claude",
+    "iOS",
+    "Android",
+    "OBJ, FBX and BLEND import"
+  ],
+  "alternatives": [
+    "Coohom",
+    "Homestyler",
+    "IKEA Kreativ",
+    "Floorplanner"
+  ],
+  "useCases": [
+    {
+      "slug": "interior-and-space-visualisation",
+      "fitScore": 86,
+      "bestFor": "Seeing a whole flat or house laid out in 3D before moving walls or buying furniture.",
+      "limitations": "AI use is limited by credits, and images can flatter a room that is tight in reality.",
+      "implementationNote": "Enter measured room sizes first, then ask Copilot for two or three layouts and walk through each one."
+    },
+    {
+      "slug": "home-and-garden",
+      "fitScore": 80,
+      "bestFor": "Planning a room refresh, kitchen move or garden layout without hiring a designer at first.",
+      "limitations": "Furniture is mostly generic, so match sizes to real products before ordering.",
+      "implementationNote": "Start on the free plan with one room and upgrade for a single month if you need better images."
+    }
+  ],
+  "evidence": "The US App Store listing showed 4.4 out of 5 from about 43,700 ratings and an update on 18 December 2026; the vendor claims over 100 million users.",
+  "sources": [
+    "https://planner5d.com/pricing",
+    "https://planner5d.com/ai",
+    "https://planner5d.com/",
+    "https://itunes.apple.com/lookup?id=606173978"
+  ],
+  "checkedAt": "2026-12-20"
+}

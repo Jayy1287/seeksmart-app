@@ -2,27 +2,27 @@
   "slug": "reimaginehome",
   "name": "REimagineHome",
   "vendor": "Styldod",
-  "websiteUrl": "https://www.reimaginehome.ai",
-  "slice": "real-estate",
-  "categorySlug": "construction-and-property",
-  "shortDescription": "Furnishes empty rooms, clears clutter and improves exteriors in listing photos, a whole property at a time.",
-  "longDescription": "REimagineHome edits property photos for sale or rent. You upload a picture of an empty room and choose a style, and it returns the same room with furniture. It can also strip out existing furniture, repaint walls, replace a lawn, or turn a daytime exterior into dusk. The higher plans process a whole listing at once, accept reference photos and can match furniture you can actually buy. Agents, photographers and landlords download the images without a watermark. Altered pictures must be labelled, and permanent features such as walls, damp or views must not be changed; the agent is responsible for local advertising rules.",
+  "websiteUrl": "https://www.reimaginehome.ai/",
+  "slice": "architecture-and-interiors",
+  "categorySlug": "personal-life",
+  "shortDescription": "Restyles a photo of your real room with furniture you can buy, matched to your budget and preferred shops.",
+  "longDescription": "REimagineHome starts from a photo of a room. You say what you want, set a budget and name shops you like, and it shows the same room with a set of real products, their prices and alternatives at different price levels. You can swap one item, keep another and send the set to a cart on Amazon or a Shopify shop. It is designed to leave walls, windows and doors in place. It also clears cluttered rooms, changes paint and surfaces, restyles gardens and furnishes empty rooms for property listings. Homeowners, estate agents and designers use it. Pictures carry no measurements, and furniture is sometimes misplaced, so check every size. Agents should label edited listing photos. The company earns commission on some purchases.",
   "edge": {
     "types": [
-      "specialised-model",
-      "professional-output"
+      "proprietary-data",
+      "specialised-model"
     ],
-    "why": "It takes a full listing set of up to 50 photos, sorts them by room, flags compliance problems and can lock walls, windows and doors while staging. A general image tool works picture by picture and may shift the structure.",
-    "assistantInstead": "For one room or a quick mood picture, ask ChatGPT or Gemini to furnish the photo, then check that nothing structural moved."
+    "why": "It matches the redesign to live products and prices from named shops and prepares the cart, while aiming to keep the room's structure fixed. An assistant's image usually shows furniture nobody sells.",
+    "assistantInstead": "If you only want style ideas from a photo and do not care about buying the exact pieces, use ChatGPT or Gemini."
   },
-  "bestFor": "Agents and photographers who market empty or cluttered homes every month and need many consistent pictures.",
-  "notFor": "Buyers wanting an exact renovation plan, or listings where the home's true condition would be hidden.",
+  "bestFor": "People about to furnish a room on a set budget who want to see buyable pieces in their own space first.",
+  "notFor": "Anyone needing accurate dimensions, floor plans or building work, and shoppers in places its partner shops do not serve.",
   "audience": [
     "individual",
-    "small-team",
-    "mid-market"
+    "small-team"
   ],
   "industries": [
+    "individuals-and-households",
     "real-estate",
     "architecture-and-design"
   ],
@@ -30,39 +30,51 @@
     "availability": [
       "global"
     ],
-    "note": null
+    "note": "Redesign works anywhere, but the shops named for real products, such as West Elm, Target and Wayfair, mainly serve the United States."
   },
   "pricingType": "FREEMIUM",
   "hasFreePlan": true,
   "startingPrice": 14,
-  "pricingNote": "Five free designs, then about $14 to $99 a month for 30 to 900 credits; one image uses one credit, or two with real products. Checked 20 December 2026.",
-  "integrations": [],
+  "pricingNote": "Five free designs, then Essential at $14 a month. Real product matching needs Pro, which a July 2026 review lists at $49 a month; the top plan is $99. Checked 2026-12-20.",
+  "integrations": [
+    "Amazon cart",
+    "Shopify cart"
+  ],
   "alternatives": [
-    "Collov AI",
-    "Virtual Staging AI",
-    "Styldod"
+    "IKEA Kreativ",
+    "Interior AI",
+    "Planner 5D",
+    "DecorMatters"
   ],
   "useCases": [
     {
-      "slug": "property-marketing",
+      "slug": "interior-and-space-visualisation",
       "fitScore": 84,
-      "bestFor": "Showing empty or cluttered rooms furnished at well under a dollar a picture.",
-      "limitations": "Results vary between attempts, and altered photos need a clear label.",
-      "implementationNote": "Stage three rooms, compare each with the original for moved walls or windows, and publish both versions."
+      "bestFor": "Testing a full set of buyable furniture in a photo of your own room.",
+      "limitations": "No measurements, occasional warped or badly placed furniture, and shopping features cost extra.",
+      "implementationNote": "Photograph the room in daylight, give a budget and what must stay, then measure before ordering."
     },
     {
-      "slug": "interior-and-space-visualisation",
-      "fitScore": 68,
-      "bestFor": "Trying furniture, paint or garden ideas on a photo of your own home.",
-      "limitations": "Pictures only, with no measurements or drawings.",
-      "implementationNote": "Use the free designs on one room before choosing a plan."
+      "slug": "property-marketing",
+      "fitScore": 77,
+      "bestFor": "Furnishing photos of empty rooms or tidying tired ones for a listing.",
+      "limitations": "Edited photos must be disclosed, and each one needs checking for altered features.",
+      "implementationNote": "Keep the original next to each edited image and follow your portal's labelling rules."
+    },
+    {
+      "slug": "home-and-garden",
+      "fitScore": 74,
+      "bestFor": "Trying paint, surfaces or planting ideas before spending money.",
+      "limitations": "Garden results show a look, not which plants will survive there.",
+      "implementationNote": "Take the chosen image to a local supplier and ask what is realistic."
     }
   ],
-  "evidence": "HousingWire staged the same photo in several apps and named it best overall, with the best furniture removal; the site may earn commission on links.",
+  "evidence": "ToolDirectory's 2026 review gives it 3.4 out of 5 and describes the real-product and structure-lock features; AI Tools Bakery warns that furniture can be misplaced or warped.",
   "sources": [
-    "https://www.reimaginehome.ai/pricing",
     "https://www.reimaginehome.ai/",
-    "https://www.housingwire.com/articles/virtual-staging-companies-apps/"
+    "https://www.reimaginehome.ai/pricing",
+    "https://aitoolsbakery.com/blog/reimaginehome-review/",
+    "https://tooldirectory.ai/tools/reimaginehome"
   ],
   "checkedAt": "2026-12-20"
 }

@@ -1,0 +1,67 @@
+{
+  "slug": "testfit",
+  "name": "TestFit",
+  "vendor": "TestFit",
+  "websiteUrl": "https://www.testfit.io/",
+  "slice": "architecture-and-interiors",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Lays out buildings, parking and roads on a site and shows unit counts, yield and deal figures as you change it.",
+  "longDescription": "TestFit answers what will fit on a plot. You draw or pick a site, set rules such as density, stall sizes and unit types, and it produces an editable layout with buildings, parking, roads and running totals. It covers garden and denser apartments, low-density subdivisions, industrial sheds, data centres, retail and hotels. Options can be generated in bulk within zoning limits and tied to a spreadsheet pro forma, and an add-on brings in zoning, terrain and utility data. Developers, architects and contractors use it before a land offer or a pitch. A planner can also use the cheaper massing plan live in public meetings. It stops at feasibility: detailed design happens in other software.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data"
+    ],
+    "why": "Its solver places real parking stalls, drive aisles and unit types to your dimensions and recalculates yield at once, which an assistant cannot do reliably from a description.",
+    "assistantInstead": "For a rough sum, such as how many homes 30 to the hectare gives on two hectares, ask an assistant."
+  },
+  "bestFor": "Developers and architects who screen many plots a month, especially where car parking decides whether the scheme works.",
+  "notFor": "Design-led single buildings, interiors, or sites where parking and repetition are not the problem.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "real-estate",
+    "architecture-and-design",
+    "construction-and-engineering"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Sites can be modelled anywhere, but customer stories and zoning data centre on the United States."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 75,
+  "pricingNote": "Urban Planner $75 and Parking Solver $195 per user a month, cancel anytime. Site Solver, which has the detailed building types and generative design, starts at $15,000 a year per organisation with unlimited users. No free trial. Checked 2026-12-20.",
+  "integrations": [
+    "Microsoft Excel",
+    "MCP"
+  ],
+  "alternatives": [
+    "Autodesk Forma",
+    "Giraffe",
+    "Finch",
+    "Archistar"
+  ],
+  "useCases": [
+    {
+      "slug": "building-design",
+      "fitScore": 90,
+      "bestFor": "Checking quickly how many homes, bays or square metres a site can hold before buying it.",
+      "limitations": "The generative building types sit behind a $15,000 annual plan, and output is a study, not a design.",
+      "implementationNote": "Run three past sites with known outcomes and compare unit and stall counts before using it on an offer."
+    }
+  ],
+  "evidence": "AEC Magazine's directory describes the solver and notes it relies mainly on rules and optimisation, not learned AI; the magazine also reported Prologis piloting it. Ware Malcomb and AC Martin are vendor case studies.",
+  "sources": [
+    "https://www.testfit.io/pricing",
+    "https://www.testfit.io/customers",
+    "https://aidirectory.aecmag.com/entry/testfit/",
+    "https://aecmag.com/tag/testfit/"
+  ],
+  "checkedAt": "2026-12-20"
+}

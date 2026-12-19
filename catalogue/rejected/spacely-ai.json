@@ -1,0 +1,8 @@
+{
+  "slug": "spacely-ai",
+  "name": "Spacely AI",
+  "websiteUrl": "https://www.spacely.ai/",
+  "slice": "architecture-and-interiors",
+  "reason": "Room image generator with links to SketchUp, Revit, AutoCAD and Rhino, but it overlaps Veras for modelled rooms and REimagineHome for photos, and we found no independent evidence that it does either better.",
+  "checkedAt": "2026-12-20"
+}

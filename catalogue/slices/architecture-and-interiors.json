@@ -1,0 +1,138 @@
+{
+  "slice": "architecture-and-interiors",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most at the start of a project: testing what fits on a site, comparing layouts and checking sun and wind while the design can still change. For interiors it makes choices visible, either as a measured 3D room or a convincing picture. It does not replace measured surveys, code checks, engineering or the judgement of a registered architect, and attractive images often hide rooms that would not work.",
+  "useCases": [
+    {
+      "slug": "building-design",
+      "outcome": "Several workable site or building options compared on area, layout, sun, wind and rough return within days, with one ready to develop properly.",
+      "painPoints": [
+        "Only one or two options get tested because drawing each one takes days",
+        "Light, wind or parking problems show up after the design is fixed",
+        "Clients pay for drawings before anyone knows whether the site works"
+      ],
+      "requiredInputs": [
+        "The site boundary, levels and surrounding buildings",
+        "Local planning limits such as height, density and parking",
+        "The brief, including unit mix, floor areas and budget"
+      ],
+      "successMetrics": [
+        "Options compared before one is chosen",
+        "Days from site enquiry to a first feasibility answer",
+        "Redesigns caused by late planning or environmental findings"
+      ],
+      "implementationSteps": [
+        "Pick one finished project with known areas and results",
+        "Rebuild it in the tool and compare areas, layouts and analysis",
+        "Agree which checks an architect, planner or engineer must still make",
+        "Use it on one live early-stage job before buying more seats"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-4 weeks",
+      "asks": [
+        "How many flats could I fit on this piece of land?",
+        "I found a plot for sale and need to know if it is worth buying",
+        "Will the new building put the neighbours' garden in the shade?",
+        "We spend weeks drawing options the client throws away",
+        "How do I find out what I am allowed to build here?",
+        "I want to try different layouts without redrawing everything",
+        "Will it be too windy to sit outside between these buildings?",
+        "Is there room for enough parking if we build this?"
+      ]
+    },
+    {
+      "slug": "interior-and-space-visualisation",
+      "outcome": "A clear view of how a real room or floor could look and be laid out before money is spent on furniture, building work or a lease.",
+      "painPoints": [
+        "People cannot picture a finished room from a flat plan or paint chart",
+        "Furniture is bought and then turns out too big or wrong together",
+        "Client images take days, so each change of mind is expensive"
+      ],
+      "requiredInputs": [
+        "Clear daylight photos, a room scan or a floor plan",
+        "Real measurements of walls, doors, windows and ceiling height",
+        "A budget, the items that must stay and the style wanted"
+      ],
+      "successMetrics": [
+        "Time from brief to an agreed design",
+        "Changes or returns after ordering",
+        "Client meetings needed before sign-off"
+      ],
+      "implementationSteps": [
+        "Measure the room and decide what must stay",
+        "Choose a photo tool for ideas or a 3D planner for fit",
+        "Make two or three versions and check sizes against real products",
+        "Get building, plumbing and electrical changes checked before ordering"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "Same day to 1 week",
+      "asks": [
+        "I want to see what my living room would look like before I buy a sofa",
+        "Will this bed actually fit in the spare room?",
+        "I can't picture how the kitchen would look if we moved the sink",
+        "My flat is empty and I have no idea where to start",
+        "Can I take a photo of my room and see it in a different style?",
+        "My client keeps changing their mind and I have to redo the pictures each time",
+        "How do I show a tenant what this empty office could be?",
+        "I have a small budget and want furniture that goes together"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "test-a-site-before-you-buy",
+      "name": "Test a site before you buy it",
+      "description": "Sketch several building options on the real plot and check homes, parking, light and rough return before paying for full drawings or making an offer.",
+      "painPoint": "Land offers are made on guesswork, or money goes on drawings for sites that never worked.",
+      "expectedBenefit": "Poor sites are dropped sooner and good ones reach an architect with clear limits. The gain depends on how accurate the local planning data is.",
+      "startingPoint": "Take one site you already built or rejected and see whether the tool reaches the same answer.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Sites screened each month",
+        "Spend on drawings for abandoned sites",
+        "Estimated against approved unit numbers"
+      ],
+      "businessFunction": "product-and-engineering",
+      "industries": [
+        "real-estate",
+        "architecture-and-design",
+        "construction-and-engineering"
+      ],
+      "useCases": [
+        "building-design",
+        "property-valuation"
+      ]
+    },
+    {
+      "slug": "show-the-room-before-the-work-starts",
+      "name": "Show clients the room before work starts",
+      "description": "Give clients a measured 3D view or realistic image of their own space with real products, and settle choices before anything is ordered.",
+      "painPoint": "Clients agree to a plan they cannot picture, then change their mind once work has begun.",
+      "expectedBenefit": "Fewer late changes and quicker sign-off, provided every image is checked against real measurements.",
+      "startingPoint": "Rebuild one recent room in a free plan and ask that client whether it would have changed a decision.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Days from first visit to sign-off",
+        "Changes requested after ordering"
+      ],
+      "businessFunction": "creative-production",
+      "industries": [
+        "architecture-and-design",
+        "local-services",
+        "retail-and-hospitality",
+        "individuals-and-households"
+      ],
+      "useCases": [
+        "interior-and-space-visualisation",
+        "home-and-garden"
+      ]
+    }
+  ],
+  "gaps": "No independent test compares room photo tools on whether they keep doors, windows and proportions, and no peer-reviewed check of the fast wind models was found. We found no strong tool built for architects in Africa, Latin America or the Middle East. Korea's Landbook needs fresh independent evidence. D5 Render and Foyr Neo block automated reading and were not assessed, nor were Higharc, Cedreo or Hypar in depth. Planner 5D and Coohom prices were only visible as Indian rates."
+}

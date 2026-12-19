@@ -1,0 +1,74 @@
+{
+  "slug": "ikea-kreativ",
+  "name": "IKEA Kreativ",
+  "vendor": "IKEA",
+  "websiteUrl": "https://www.ikea.com/us/en/home-design/",
+  "slice": "architecture-and-interiors",
+  "categorySlug": "personal-life",
+  "shortDescription": "Scans your room with a phone, erases the old furniture and lets you place IKEA products at size, free.",
+  "longDescription": "IKEA Kreativ is a free planner inside the IKEA app and website. You scan a room with your phone, and it rebuilds the space as a scene you can edit. An eraser removes the furniture that is there now, and you drop in sofas, beds, rugs and lamps from the IKEA range, move them round and add them to your basket. Phones with a depth sensor, such as an iPhone Pro, can capture the full room; others use a wide photo scan. If you would rather not scan, there are ready-made showrooms. Scanning happens in the app, and you can carry on designing at a computer with the same account. It only offers IKEA products, and IKEA suggests its separate planners for kitchens and bathrooms.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "proprietary-data"
+    ],
+    "why": "It measures your room through the phone camera and places true-to-size products from a live shop range, which a chat assistant cannot do from a photo.",
+    "assistantInstead": "If you want ideas that are not tied to one shop, describe the room to an assistant or use a restyling tool."
+  },
+  "bestFor": "Anyone furnishing a living room or bedroom from IKEA who wants to see whether pieces fit before buying.",
+  "notFor": "Mixing brands, changing walls, or planning kitchens and bathrooms in detail.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "north-america",
+      "uk-ireland",
+      "europe",
+      "south-asia",
+      "australia-nz"
+    ],
+    "note": "IKEA pages we found cover the US, Canada, UK, Ireland, Australia, India and several European countries. Check your local IKEA site."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free with an IKEA account; you pay only for products you buy. Checked 2026-12-20.",
+  "integrations": [
+    "IKEA app",
+    "IKEA website"
+  ],
+  "alternatives": [
+    "REimagineHome",
+    "Planner 5D",
+    "Homestyler"
+  ],
+  "useCases": [
+    {
+      "slug": "interior-and-space-visualisation",
+      "fitScore": 82,
+      "bestFor": "Checking how IKEA furniture fits and looks in a scan of your own room.",
+      "limitations": "IKEA products only, and full room scans need a phone with a depth sensor.",
+      "implementationNote": "Clear the floor, scan in daylight and confirm one known measurement before trusting the fit."
+    },
+    {
+      "slug": "home-and-garden",
+      "fitScore": 78,
+      "bestFor": "Choosing a sofa, bed or storage without carrying a tape measure round the shop.",
+      "limitations": "It will not help with decorating work, repairs or other brands.",
+      "implementationNote": "Save two versions of the room and compare the basket totals before ordering."
+    }
+  ],
+  "evidence": "Engadget covered the room scan and furniture eraser at launch in 2022; IKEA's current help pages document both scan modes, and the IKEA app was updated in December 2026.",
+  "sources": [
+    "https://www.ikea.com/us/en/home-design/blog/mobile-try-it/",
+    "https://www.ikea.com/us/en/customer-service/knowledge/articles/e86d70g6-3673-4306-b373-20f7cg7fd5ed.html",
+    "https://www.ikea.com/in/en/customer-service/knowledge/articles/05de8ed1-e3ac-4ca1-9871-6df0119e0667.html",
+    "https://www.engadget.com/ikea-ar-app-lets-you-preview-its-furniture-in-your-own-house-130004284.html",
+    "https://itunes.apple.com/lookup?id=1452164827"
+  ],
+  "checkedAt": "2026-12-20"
+}

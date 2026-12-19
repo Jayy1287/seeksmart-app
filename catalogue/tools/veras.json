@@ -1,0 +1,79 @@
+{
+  "slug": "veras",
+  "name": "Veras",
+  "vendor": "Chaos",
+  "websiteUrl": "https://www.chaos.com/veras",
+  "slice": "architecture-and-interiors",
+  "categorySlug": "image-generation",
+  "shortDescription": "Renders a Revit, SketchUp or Rhino model as realistic images from a prompt, inside the design software.",
+  "longDescription": "Veras sits as a panel inside Revit, SketchUp, Rhino, Archicad, Vectorworks and other design programs. It takes the current view of your model and returns a finished-looking image in seconds, guided by a prompt, preset, reference picture or mood board. You can change only one wall or material, make short video clips, turn a floor plan into a room view, and convert some images back into 3D objects. A slider-like control sets how far it may depart from your geometry. Architects and interior designers use it to show a client several material or facade directions before any detailed rendering. Images are persuasive, not accurate: reviewers report window details and proportions drifting, so check each one against the model before showing it.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It reads the live camera view, geometry and materials from your design software and renders that, so options stay tied to the real model instead of a pasted screenshot.",
+    "assistantInstead": "If you have one photo or screenshot and want a quick restyle, the image tool in ChatGPT or Gemini may be enough."
+  },
+  "bestFor": "Architects and interior designers who already model in Revit, SketchUp or Rhino and need quick visuals for client meetings.",
+  "notFor": "Final marketing images that must match the design exactly, or homeowners with only a photo of a room.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "architecture-and-design",
+    "construction-and-engineering"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 16.9,
+  "pricingNote": "Starter is $16.90 a month and Pro $29 a month, both billed yearly, with 500 and 2,000 credits a month. 14-day free trial. It also comes with Enscape plans. Checked 2026-12-20.",
+  "integrations": [
+    "Revit",
+    "SketchUp",
+    "Rhino",
+    "Archicad",
+    "Vectorworks",
+    "Autodesk Forma",
+    "Allplan",
+    "Enscape"
+  ],
+  "alternatives": [
+    "D5 Render",
+    "Enscape",
+    "mnml.ai",
+    "Twinmotion"
+  ],
+  "useCases": [
+    {
+      "slug": "interior-and-space-visualisation",
+      "fitScore": 86,
+      "bestFor": "Trying finishes, lighting and furniture moods on a room that is already modelled.",
+      "limitations": "Needs a 3D model for best results, and small details can change without warning.",
+      "implementationNote": "Lock the geometry setting low at first, save a set of firm prompts and compare each image with the model view."
+    },
+    {
+      "slug": "building-design",
+      "fitScore": 72,
+      "bestFor": "Picturing facade and material options during early design.",
+      "limitations": "It makes images only and tells you nothing about area, cost or performance.",
+      "implementationNote": "Use it after massing is fixed so that clients judge materials and not changing shapes."
+    }
+  ],
+  "evidence": "Autodesk's developer site describes its Forma and Revit integration; a Tooliverse round-up of 395 user reviews praises speed but reports geometry drift and a tight credit system.",
+  "sources": [
+    "https://www.chaos.com/veras",
+    "https://aps.autodesk.com/customer-stories/chaos",
+    "https://tooliverse.ai/tools/veras"
+  ],
+  "checkedAt": "2026-12-20"
+}

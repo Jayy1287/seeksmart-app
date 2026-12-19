@@ -1,0 +1,68 @@
+{
+  "slug": "coohom",
+  "name": "Coohom",
+  "vendor": "Manycore Tech",
+  "websiteUrl": "https://www.coohom.com/",
+  "slice": "architecture-and-interiors",
+  "categorySlug": "3d-and-games",
+  "shortDescription": "Interior design software for professionals and furniture sellers, from floor plan to 4K images and build drawings.",
+  "longDescription": "Coohom is the international version of Kujiale, the interior design platform from Hangzhou's Manycore Tech. A designer draws or uploads a floor plan, furnishes it from a large model library or their own uploaded models, and gets realistic images, walk-through tours and, on higher plans, dimensioned drawings and CAD files. AI features suggest furniture layouts, turn a product photo into a 3D model, propose kitchen cabinets and create a design from a description. Furniture and cabinet brands can load their own catalogue, with quotes and parts lists on enterprise plans. It suits studios and shops that produce many rooms a month. It takes longer to learn than a photo restyling app, and site measurements must be checked before anything is made.",
+  "edge": {
+    "types": [
+      "professional-output",
+      "specialised-model"
+    ],
+    "why": "It produces a dimensioned room with real product models, then 4K images, tours, construction drawings and parts lists from the same file, which an image generator cannot supply.",
+    "assistantInstead": "If a client only wants a feel for colours and style, an assistant's image tool is quicker."
+  },
+  "bestFor": "Interior designers, kitchen firms and furniture retailers who need many client-ready rooms using specific products.",
+  "notFor": "A homeowner redoing one room once, or architects working on whole buildings.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "architecture-and-design",
+    "retail-and-hospitality",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Kujiale is the separate version for mainland China."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 31,
+  "pricingNote": "Basic is free with watermarks, one plan import a month and up to three projects. Pro showed as INR 2,890 a month, about $31 converted; Elite as INR 6,400 a seat. Prices were shown for India and may differ elsewhere. Checked 2026-12-20.",
+  "integrations": [
+    "CAD export",
+    "OBJ, FBX and SKP import",
+    "Codex"
+  ],
+  "alternatives": [
+    "Homestyler",
+    "Foyr Neo",
+    "Planner 5D",
+    "Infurnia"
+  ],
+  "useCases": [
+    {
+      "slug": "interior-and-space-visualisation",
+      "fitScore": 89,
+      "bestFor": "Producing detailed client images and drawings of rooms filled with real products.",
+      "limitations": "Construction drawings need the Elite plan, and cabinet production output needs an enterprise contract.",
+      "implementationNote": "Upload one finished project, rebuild it and compare the drawings and images with what you delivered."
+    }
+  ],
+  "evidence": "Fortune reported parent company Manycore's Hong Kong listing in April 2026 and customers in over 200 countries, with a library of almost 500 million 3D assets by its chairman's account.",
+  "sources": [
+    "https://www.coohom.com/",
+    "https://www.coohom.com/pricing",
+    "https://fortune.com/2026/04/16/manycore-ipo-hong-kong-shares-debut-victor-huang-jixun-foo/"
+  ],
+  "checkedAt": "2026-12-20"
+}

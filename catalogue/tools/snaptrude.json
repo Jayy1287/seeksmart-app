@@ -1,0 +1,68 @@
+{
+  "slug": "snaptrude",
+  "name": "Snaptrude",
+  "vendor": "Snaptrude",
+  "websiteUrl": "https://www.snaptrude.com/",
+  "slice": "architecture-and-interiors",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Browser-based building design tool whose agent turns a brief into massing options, a BIM model and drawing sheets.",
+  "longDescription": "Snaptrude is a building modeller that runs in the browser. You can start from an empty site or bring in a Revit, Rhino or SketchUp model. Its agent reads a prompt or brief, proposes a plan of work for you to approve, then builds room programmes, massing options and a detailed model, and can add structure, services and drawing sheets. Several people can work in the same model, and areas update as you draw. Models transfer to Revit with existing families kept, and also to Rhino, DWG and IFC. Architects use it to get from a client's brief to a model a team can develop. The claims about construction-level detail are recent, so an architect and the relevant engineers must check everything it produces.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It builds and edits a live building model with rooms, areas and walls that transfers to Revit or IFC, where an assistant on its own gives text or a flat picture.",
+    "assistantInstead": "If you only need to organise a brief into a room schedule or write design notes, use an assistant."
+  },
+  "bestFor": "Small and mid-sized practices that want concept design and early BIM in one shared browser model without starting in Revit.",
+  "notFor": "Firms needing proven, signed-off construction documents straight from an agent, or homeowners planning a single room.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "architecture-and-design",
+    "construction-and-engineering"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 60,
+  "pricingNote": "Free plan has one project, 200 one-time credits, no exports and no BIM mode. Pro is $60 a month, or $50 billed yearly; Max is $100 a seat a month billed yearly. Checked 2026-12-20.",
+  "integrations": [
+    "Revit",
+    "Rhino",
+    "SketchUp",
+    "DWG",
+    "IFC"
+  ],
+  "alternatives": [
+    "Autodesk Forma",
+    "Finch",
+    "Arcol",
+    "Revit"
+  ],
+  "useCases": [
+    {
+      "slug": "building-design",
+      "fitScore": 87,
+      "bestFor": "Going from a written brief to comparable massing options and an early model for Revit.",
+      "limitations": "Agent output at LOD 400 is a vendor claim reported by the press, not independently tested.",
+      "implementationNote": "Use it for one schematic phase on a low-risk project and compare the Revit transfer with your own template."
+    }
+  ],
+  "evidence": "AEC Magazine reported the October 2026 agent launch, covering approval steps, imports and Revit transfer with families kept, while attributing the speed and detail claims to the company.",
+  "sources": [
+    "https://www.snaptrude.com/pricing",
+    "https://snaptrude.com/vs/revit",
+    "https://aecmag.com/bim/snaptrude-agent-launches-for-bim-workflows/"
+  ],
+  "checkedAt": "2026-12-20"
+}

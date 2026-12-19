@@ -1,0 +1,70 @@
+{
+  "slug": "giraffe",
+  "name": "Giraffe",
+  "vendor": "Giraffe Technology",
+  "websiteUrl": "https://www.giraffe.build/",
+  "slice": "architecture-and-interiors",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Map-based 3D design tool linking masterplans and building blocks to live areas, yields and development sums.",
+  "longDescription": "Giraffe is a browser tool for designing on a real map. You open a site by address, switch on layers such as zoning, plots and contours, then draw blocks, roads, parking or apartment plans and see areas and financial results update. Formulas and custom apps let a firm build its own method once and reuse it, and AI credits are included in team plans for help with the work. It suits neighbourhood, campus and precinct studies where many people need to see the numbers behind a drawing. Architects, developers and public planning bodies use it, including in Australia and the United States. Models and drawings can be exported for detailed work elsewhere. It is a planning and feasibility tool, so building detail belongs in BIM software.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It joins live map and zoning layers to a 3D scheme and recalculates areas and returns as you draw, keeping one shared model that an assistant has no access to.",
+    "assistantInstead": "If you only need a simple development appraisal in a spreadsheet, an assistant can build that for you."
+  },
+  "bestFor": "Teams planning large or multi-building sites who need drawings, map data and money in the same place.",
+  "notFor": "Interior layouts, single houses, or buyers who want a published price and instant sign-up.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "architecture-and-design",
+    "real-estate",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Map data packs vary by country. Pricing pages are split between Australia, the United States and international."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public prices: Teams is per user and priced by region, Enterprise is by quote. Extra AI credits can be bought at any time. Checked 2026-12-20.",
+  "integrations": [
+    "DXF",
+    "GeoJSON",
+    "OBJ",
+    "glTF",
+    "MCP"
+  ],
+  "alternatives": [
+    "TestFit",
+    "Autodesk Forma",
+    "Archistar"
+  ],
+  "useCases": [
+    {
+      "slug": "building-design",
+      "fitScore": 85,
+      "bestFor": "Masterplans and precinct studies where land data, massing and returns change together.",
+      "limitations": "It takes setting up to match your own method, and prices need a sales call.",
+      "implementationNote": "Rebuild one finished masterplan with your own formulas before inviting clients or other teams in."
+    }
+  ],
+  "evidence": "AEC Magazine profiled it in depth in 2023 and Architosh in 2025; HKS describes using it for a 900-acre Atlanta study and the NSW Government built its Land iQ planning tool on it.",
+  "sources": [
+    "https://www.giraffe.build/customers",
+    "https://www.giraffe.build/pricing/",
+    "https://www.giraffe.build/case-studies/hks/",
+    "https://aecmag.com/concept-design/giraffe-for-urban-planning/",
+    "https://architosh.com/2025/09/tooltalk-giraffe-reimagines-urban-design-and-development/"
+  ],
+  "checkedAt": "2026-12-20"
+}

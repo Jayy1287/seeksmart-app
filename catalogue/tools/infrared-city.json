@@ -1,0 +1,69 @@
+{
+  "slug": "infrared-city",
+  "name": "infrared.city",
+  "vendor": "Infrared City GmbH",
+  "websiteUrl": "https://infrared.city/",
+  "slice": "architecture-and-interiors",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Estimates wind, sun, daylight and outdoor heat comfort around buildings in seconds, from one room to a whole city.",
+  "longDescription": "infrared.city tells you how a building or street will feel outside before it is built. You place a design in its surroundings, choose a study such as wind speed, pedestrian wind comfort, sun hours, daylight or perceived heat, and get a colour map back in seconds. That makes it practical to compare several tower positions, or test trees and shade, while the design can still move. It runs in the browser, through an API and Python kit, and as plugins for common design tools including Grasshopper. Architects, urban planners, developers and city teams use it. The company grew out of the Austrian Institute of Technology in Vienna. Results guide early choices; formal wind or safety reports still need a qualified consultant.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "Its models are trained on physical simulations and return a wind or heat value at each point of your actual geometry. A chat assistant can only offer rules of thumb about windy corners.",
+    "assistantInstead": "To learn what causes downdraughts or which shading types suit a climate, a general assistant explains it well."
+  },
+  "bestFor": "Architects and planners comparing building shapes or street layouts for wind, sun and summer heat at concept stage.",
+  "notFor": "Statutory wind assessments, structural wind loads, or detailed heating and cooling design, all of which need specialist engineers.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "architecture-and-design",
+    "public-sector",
+    "real-estate"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 21,
+  "pricingNote": "Free account includes 900 tokens once. Starter is EUR 240 a year, about $21 a month converted; Advanced is EUR 1,200 and Pro EUR 6,000 a year. All plans are billed yearly. Checked 2026-12-20.",
+  "integrations": [
+    "Revit",
+    "Rhino",
+    "SketchUp",
+    "Grasshopper",
+    "Python SDK"
+  ],
+  "alternatives": [
+    "Autodesk Forma",
+    "Ladybug Tools",
+    "SimScale"
+  ],
+  "useCases": [
+    {
+      "slug": "building-design",
+      "fitScore": 86,
+      "bestFor": "Ranking several massing options by wind comfort, sun and street-level heat before one is chosen.",
+      "limitations": "It covers outdoor climate and daylight, not layouts, cost or structure, and accuracy figures come from the company.",
+      "implementationNote": "Start with the free tokens on a site where you already hold a consultant's wind study, then compare the two maps."
+    }
+  ],
+  "evidence": "AEC Magazine's directory confirms the Austrian Institute of Technology origin and design plugins; the company reports a 0.31 m/s mean error against detailed airflow simulation, which is not independently checked.",
+  "sources": [
+    "https://infrared.city/",
+    "https://infrared.city/pricing",
+    "https://website-48w.pages.dev/knowledge-base/wind-model-validation/",
+    "https://aidirectory.aecmag.com/entry/infrared-city/"
+  ],
+  "checkedAt": "2026-12-20"
+}

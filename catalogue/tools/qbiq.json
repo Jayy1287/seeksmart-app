@@ -1,0 +1,74 @@
+{
+  "slug": "qbiq",
+  "name": "qbiq",
+  "vendor": "qbiq",
+  "websiteUrl": "https://www.qbiq.ai/",
+  "slice": "architecture-and-interiors",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Turns an empty office floor plan and a headcount brief into layouts, walk-through tours, CAD files and quantities.",
+  "longDescription": "qbiq plans commercial interiors, mostly offices. You upload a floor as CAD, PDF or an image, describe the tenant's needs, pick a finish theme, and receive a package: one or more space plans, rendered images, a virtual tour, editable Revit or CAD files and a list of materials and furniture. The company's own architects check plans before they are released. It can compare options on efficiency, privacy and daylight. Landlords and brokers use it to show a tenant how an empty floor could work, and fit-out firms use it to start a design. In September 2026 it opened early access to a version where architects steer the layout by instruction. A licensed architect still has to take any plan through code checks and permits.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "Its planner is built on a large body of architect-checked office layouts and returns editable CAD or Revit files with quantities, not a picture that only looks like a floor plan.",
+    "assistantInstead": "For a rough headcount per square metre or a first list of rooms to ask for, an assistant is enough."
+  },
+  "bestFor": "Office landlords, brokers and fit-out firms who must show tenants several workable layouts within a day or two.",
+  "notFor": "Homes, small shops, or one-off layouts where buying through a sales call is not worth the effort.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "real-estate",
+    "architecture-and-design",
+    "construction-and-engineering"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public prices; you book a demo and get a quote. Checked 2026-12-20.",
+  "integrations": [
+    "Revit",
+    "AutoCAD (DWG)",
+    "PDF plans"
+  ],
+  "alternatives": [
+    "TestFit",
+    "Finch",
+    "Coohom"
+  ],
+  "useCases": [
+    {
+      "slug": "interior-and-space-visualisation",
+      "fitScore": 84,
+      "bestFor": "Showing a prospective office tenant their own team laid out on an empty floor.",
+      "limitations": "Focused on commercial floors, with no public price and some waiting while plans are checked.",
+      "implementationNote": "Send one vacant floor you have already had test-fitted and compare seat counts and code issues."
+    },
+    {
+      "slug": "building-design",
+      "fitScore": 74,
+      "bestFor": "Producing office test fits as editable files a design team can develop.",
+      "limitations": "It plans inside an existing floor and does not design the building itself.",
+      "implementationNote": "Ask for the Revit output early and check it against your office template and local code."
+    }
+  ],
+  "evidence": "SiliconANGLE reported a $16 million round led by Insight Partners with JLL Spark taking part; the vendor publishes a Cushman & Wakefield case study, but its speed and leasing figures are its own.",
+  "sources": [
+    "https://www.qbiq.ai/",
+    "https://www.qbiq.ai/case-studies",
+    "https://aidirectory.aecmag.com/entry/qbiq/",
+    "https://siliconangle.com/2025/01/15/qbiq-raises-16m-automate-architectural-design-visualization-ai/"
+  ],
+  "checkedAt": "2026-12-20"
+}

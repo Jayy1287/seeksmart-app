@@ -26,6 +26,7 @@ it is settled.
 - design-and-brand: Adobe, Gamma and PandaDoc prices are from reviews; Pacdora, MasterGo and WRITER prices unknown
 - writing-and-publishing: Paperpal, Markup AI and CopyKiller prices not visible
 - real-estate: SRE AI Satei Cloud and Matterport
+- architecture-and-interiors: Autodesk Forma from outside sources; Planner 5D and Coohom converted from Indian rates
 - video-editing: Premiere and Jumper prices are from a March 2026 guide; Vrew's phone-app closure from search results
 - legal-contracts-research: Beck-Noxtua price is from a comparison site; the Jus IA study was run by its maker
 - tax-and-audit: Optro's Forrester marks come from its own page; Avalara's starting price only applies to some sellers
@@ -79,15 +80,16 @@ social-and-influence.
 - testing-and-operations: the coding researcher added `momentic` after the set was chosen; compare with the other testing tools
 - coding: GitHub Copilot and Devin overlap Claude Code and Codex; decide whether they stay
 - design-and-brand: 18 tools against a target of 16; Prezent is the weakest
+- architecture-and-interiors: TestFit is said to be mostly rules-based; decide whether it counts as AI
 
 ## Recheck on a date
 - Rogervoice: conditional FCC certification ends 13 January 2027
 
 ## Candidates
 - First reserves: OptimoRoute, Casafari, Abnormal AI, SuperAnnotate, CAST Imaging, TestGorilla, Moka AI (for the Asia areas), Entropik Decode, Nabla, HeartFlow, Track3D, Lorikeet
-- Site blocked, vet by hand: AiDash, ignitia, Shippeo, Hyro, Infinitus, Google Flow (Veo), NodeZero and McAfee (accepted from independent coverage), Tableau, Julius AI, Superblocks, Rossum, Happy Scribe, Leena AI, EvenUp, Jus AI (accepted from outside reviews), Drata (accepted from trade press), Vincent by Clio, Medallia (pricing page only), Riskified (rejected partly for this), Buildxact, Hand Talk, INDmoney, Envision
+- Site blocked, vet by hand: D5 Render, Foyr, AiDash, ignitia, Shippeo, Hyro, Infinitus, Google Flow (Veo), NodeZero and McAfee (accepted from independent coverage), Tableau, Julius AI, Superblocks, Rossum, Happy Scribe, Leena AI, EvenUp, Jus AI (accepted from outside reviews), Drata (accepted from trade press), Vincent by Clio, Medallia (pricing page only), Riskified (rejected partly for this), Buildxact, Hand Talk, INDmoney, Envision
 - Suggested for another slice: Tennsa (region-africa), Scaleway and Nebius (region-europe, price pages blocked), ElevenLabs (voice-and-audio), Dify, UMU (region-east-asia), Synthesia (video-generation), Keeper and Basis (tax-and-audit), Botpress (ai-infrastructure)
-- Not vetted: Xeneta, Windward, Optibus, Adobe GenStudio, Dubverse, AudioStack, Narakeet, Veo (match camera), Clipchamp, Final Cut Pro, Mindbreeze, Stack Internal, Lark, ServiceNow, ManageEngine, Darwinbox, Buk, Flip, 7shifts (restaurants), Corsearch, CompuMark, MikeLegal, Rocket Lawyer, Klak, OpenCFO, Treasy, LeverPro, Abacum, Runway, Byron, Magnetic, 11x, Orum, Lusha, FullEnrich, Adobe LLM Optimizer, BrightLocal, Replicant, Level AI, Krisp, Bloomreach, Coveo, Inriver, Plytix, FASHN, Cognigy, Channel Talk, Zoho Desk, Lunit, Harrison.ai
+- Not vetted: Higharc, Cedreo, Hypar, Xeneta, Windward, Optibus, Adobe GenStudio, Dubverse, AudioStack, Narakeet, Veo (match camera), Clipchamp, Final Cut Pro, Mindbreeze, Stack Internal, Lark, ServiceNow, ManageEngine, Darwinbox, Buk, Flip, 7shifts (restaurants), Corsearch, CompuMark, MikeLegal, Rocket Lawyer, Klak, OpenCFO, Treasy, LeverPro, Abacum, Runway, Byron, Magnetic, 11x, Orum, Lusha, FullEnrich, Adobe LLM Optimizer, BrightLocal, Replicant, Level AI, Krisp, Bloomreach, Coveo, Inriver, Plytix, FASHN, Cognigy, Channel Talk, Zoho Desk, Lunit, Harrison.ai
 
 ## Gaps found
 - Bangladesh, Nepal and Sri Lanka; Latin American and Arabic music and healthcare

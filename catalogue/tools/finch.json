@@ -1,0 +1,69 @@
+{
+  "slug": "finch",
+  "name": "Finch",
+  "vendor": "Chaos (Finch)",
+  "websiteUrl": "https://www.finch3d.com/",
+  "slice": "architecture-and-interiors",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Generates and edits apartment and office floor plans inside a building shape, with live area and performance figures.",
+  "longDescription": "Finch fills a building massing with floor plans. You set the unit mix, and it lays out circulation, apartments or office floors and shows how areas and other metrics change as you edit. Larger firms load their own approved plans, accessibility rules and local code limits into a plan library, which the generator then draws on. An agent called Archie handles detailed chores such as door positions, compliance checks and keeping linked units consistent. Results go out as BIM geometry at roughly LOD 300, and it connects with Revit, Archicad, Rhino, Grasshopper and Autodesk Forma. Housing architects use it between the first site study and schematic design. Chaos bought Finch in December 2026 and says licences, prices and support stay the same for now.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It produces dimensioned, editable plans that obey a unit mix and the firm's own plan library, then exports BIM geometry. A chat assistant cannot return a coordinated building model.",
+    "assistantInstead": "To talk through a brief, compare unit mix ideas or draft a design statement, a general assistant will do."
+  },
+  "bestFor": "Practices designing apartment buildings or offices that want to test many layouts against area targets and reuse plans they already trust.",
+  "notFor": "Single houses, refurbishments, or anyone without a building shape to start from. The plan library and compliance checks are only in the enterprise plan.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "architecture-and-design",
+    "real-estate"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 85,
+  "pricingNote": "Free editor for one user. Basic is EUR 79 a month, converted to about $85. Enterprise starts at EUR 14,500 a year for three seats. Chaos plans a combined offer later in 2027. Checked 2026-12-20.",
+  "integrations": [
+    "Revit",
+    "Archicad",
+    "Rhino",
+    "Grasshopper",
+    "Autodesk Forma"
+  ],
+  "alternatives": [
+    "TestFit",
+    "Architechtures",
+    "Snaptrude",
+    "Autodesk Forma"
+  ],
+  "useCases": [
+    {
+      "slug": "building-design",
+      "fitScore": 90,
+      "bestFor": "Comparing unit mixes and floor layouts for multi-unit housing inside a fixed building volume.",
+      "limitations": "It does not replace site analysis or detailed documentation, and the strongest features need three enterprise seats.",
+      "implementationNote": "Recreate one finished housing scheme first and check its areas, then load ten or so approved plans before generating new work."
+    }
+  ],
+  "evidence": "AEC Magazine covered the December 2026 acquisition and described the plan library and LOD 300 export; Dark Arkitekter, Nordic Office of Architecture and Sheppard Robson are quoted as users on the vendor's site.",
+  "sources": [
+    "https://www.finch3d.com/get-started",
+    "https://www.finch3d.com/product",
+    "https://www.finch3d.com/customers",
+    "https://aecmag.com/cad/chaos-acquires-finch-to-expand-into-ai-driven-architectural-design/"
+  ],
+  "checkedAt": "2026-12-20"
+}
