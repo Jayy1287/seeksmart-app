@@ -1,0 +1,71 @@
+{
+  "slug": "asksuite",
+  "name": "Asksuite",
+  "vendor": "Asksuite",
+  "websiteUrl": "https://asksuite.com",
+  "slice": "hospitality-and-travel",
+  "categorySlug": "hospitality-and-travel",
+  "shortDescription": "Reservation assistant that quotes live room rates to travellers on WhatsApp, Instagram and web chat, strongest in Brazil.",
+  "longDescription": "Asksuite is built around selling rooms by message. Its agent, Sophia, reads the traveller's dates and party size, fetches live rates from the booking engine and sends a quote with a booking button on WhatsApp, Instagram, Messenger or web chat. It understands voice notes, offers other dates when full and follows up on quotes that were not booked. Reservation staff work from the same inbox, where enquiries are sorted by stage. Other agents handle check-in messages, extras and feedback. It began in Brazil and works in Portuguese, Spanish, English and dozens of other languages.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It pulls real availability and rates from the booking engine into a WhatsApp chat and chases unfinished bookings. An assistant has no access to your rooms, prices or WhatsApp line.",
+    "assistantInstead": "If enquiries are few, use WhatsApp quick replies and ask an assistant to write and translate them."
+  },
+  "bestFor": "Hotels and resorts in Latin America that sell many rooms through WhatsApp and social messages.",
+  "notFor": "Hotels wanting telephone answering outside Brazil, or a full check-in and payments platform.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Price by quote, based on the hotel's size and needs. Meta also charges for WhatsApp messages. Checked 20 December 2026.",
+  "integrations": [
+    "WhatsApp",
+    "Instagram",
+    "Facebook Messenger"
+  ],
+  "alternatives": [
+    "HiJiffy",
+    "Canary Technologies",
+    "Quicktext"
+  ],
+  "useCases": [
+    {
+      "slug": "guest-service",
+      "fitScore": 88,
+      "bestFor": "Turning WhatsApp and web enquiries into direct bookings.",
+      "limitations": "Reviewers want deeper links to property systems and more training material.",
+      "implementationNote": "Connect the booking engine first and test quotes for children, pets and minimum stays."
+    },
+    {
+      "slug": "latin-america-business",
+      "fitScore": 78,
+      "bestFor": "Portuguese and Spanish reservation desks working mainly on WhatsApp.",
+      "limitations": "Only for hotels and similar lodging.",
+      "implementationNote": "Review the WhatsApp message charges with the vendor before switching on follow-ups."
+    }
+  ],
+  "evidence": "Hotel Tech Report ranks it first of 36 hotel chatbots, with 1,075 reviews averaging 4.9; 684 of those come from hoteliers in Brazil.",
+  "sources": [
+    "https://asksuite.com/llms.txt",
+    "https://hoteltechreport.com/marketing/hotel-chatbots/asksuite-hotel-chatbot"
+  ],
+  "checkedAt": "2026-12-20"
+}

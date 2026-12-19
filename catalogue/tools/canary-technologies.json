@@ -1,0 +1,74 @@
+{
+  "slug": "canary-technologies",
+  "name": "Canary Technologies",
+  "vendor": "Canary Technologies",
+  "websiteUrl": "https://www.canarytechnologies.com",
+  "slice": "hospitality-and-travel",
+  "categorySlug": "hospitality-and-travel",
+  "shortDescription": "Hotel guest platform with check-in, messaging, phone answering, upsells and card authorisation in one system.",
+  "longDescription": "Canary covers the contact between a hotel and its guest. Guests check in by phone, tablet or kiosk, message by text, WhatsApp, LINE or WeChat, accept upgrades and tip staff. AI answers routine messages, turns requests into service tickets and translates into more than 100 languages; a separate voice agent takes calls and a web chat agent handles enquiries. Card authorisations and contracts are handled online, which cuts disputed payments. Head office staff at hotel groups can see every property. Independent hotels, franchisees and large brands use it, and AI features start on the middle plan.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously",
+      "real-world-input"
+    ],
+    "why": "It answers calls and texts, opens service tickets, offers upgrades and takes card authorisations against the live booking. An assistant can write a welcome message but cannot check a guest in or take payment.",
+    "assistantInstead": "For a small inn, an assistant can write your arrival messages and you can send them from your booking system."
+  },
+  "bestFor": "Mid-sized and large hotels and groups wanting check-in, messages, calls and upsells from one supplier.",
+  "notFor": "Guest houses and holiday lets with a handful of rooms, or hotels that only need a website chat box.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Three plans (Core, Advanced, Pro), all priced by quote; AI replies begin at Advanced. Hotel Tech Report shows a guide price of $300 a month. Checked 20 December 2026.",
+  "integrations": [
+    "Opera",
+    "WhatsApp",
+    "LINE",
+    "WeChat"
+  ],
+  "alternatives": [
+    "Duve",
+    "HiJiffy",
+    "Asksuite",
+    "Akia"
+  ],
+  "useCases": [
+    {
+      "slug": "guest-service",
+      "fitScore": 91,
+      "bestFor": "Covering check-in, messages, calls and upsells in one system.",
+      "limitations": "AI replies are not in the entry plan, and prices are not published.",
+      "implementationNote": "Start with mobile check-in and messaging at one hotel, then add upsells and calls."
+    },
+    {
+      "slug": "phone-answering",
+      "fitScore": 70,
+      "bestFor": "Hotel reception calls that staff cannot reach.",
+      "limitations": "The voice agent is a separate product within a larger hotel system.",
+      "implementationNote": "Send out-of-hours calls first and keep a clear route to the night manager."
+    }
+  ],
+  "evidence": "Hotel Tech Report gives it the top score among guest platforms for North America, with 2,182 hotelier reviews averaging 4.7; Wyndham and Choice Hotels are named customers.",
+  "sources": [
+    "https://www.canarytechnologies.com/",
+    "https://www.canarytechnologies.com/pricing",
+    "https://hoteltechreport.com/products/duve-upselling/alternatives"
+  ],
+  "checkedAt": "2026-12-20"
+}

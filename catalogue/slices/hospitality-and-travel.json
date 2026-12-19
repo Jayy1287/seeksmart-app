@@ -1,0 +1,202 @@
+{
+  "slice": "hospitality-and-travel",
+  "checkedAt": "2026-12-20",
+  "summary": "AI earns its place here where demand changes daily or the questions never stop: pricing rooms, deciding how much food to buy and cook, and answering guests at all hours in many languages. It helps less in a small café or guest house with steady trade, where a clipboard and an assistant go a long way. Most savings figures come from vendors, so a trial at one site matters more than any case study.",
+  "useCases": [
+    {
+      "slug": "revenue-management",
+      "outcome": "Room rates move with demand every day, so busy nights are not sold too cheaply and quiet nights still fill.",
+      "painPoints": [
+        "Prices are set once a season and forgotten",
+        "A local event sells out the hotel at the ordinary rate",
+        "Checking rival hotels and changing rates takes hours each week"
+      ],
+      "requiredInputs": [
+        "At least a year of booking history from the property system",
+        "Lowest and highest acceptable price for each room type",
+        "A list of local events, holidays and closures"
+      ],
+      "successMetrics": [
+        "Revenue per available room",
+        "Average room rate on busy nights",
+        "Hours spent changing prices each week"
+      ],
+      "implementationSteps": [
+        "Clean up room types and rate plans in the property system",
+        "Set price floors and ceilings with the owner",
+        "Compare suggested prices with your own for two to four weeks",
+        "Switch on automatic updates and review exceptions weekly"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-8 weeks",
+      "asks": [
+        "what should I charge for a room this weekend",
+        "we sold out in an hour for the festival and I could have charged more",
+        "the hotel down the road keeps changing its prices and we never do",
+        "my B&B is empty midweek and I do not know whether to drop the price",
+        "how much should I ask per night for my Airbnb",
+        "I spend every Sunday updating room rates by hand",
+        "we are full all summer but still not making money",
+        "should I take the coach party or wait for normal guests"
+      ]
+    },
+    {
+      "slug": "restaurant-operations",
+      "outcome": "Each site buys, preps and staffs for the trade it will really have, orders are answered, and less food goes in the bin.",
+      "painPoints": [
+        "Food is prepared by habit and thrown away at close",
+        "The phone or the drive-through goes unanswered when it is busiest",
+        "Food and wage costs are only known weeks later"
+      ],
+      "requiredInputs": [
+        "Sales by item and hour from the till",
+        "Recipes with quantities, supplier prices and delivery days",
+        "Opening hours, staff availability and labour rules"
+      ],
+      "successMetrics": [
+        "Food cost as a share of sales",
+        "Weight or value of food wasted each week",
+        "Labour cost as a share of sales"
+      ],
+      "implementationSteps": [
+        "Pick the costliest problem: waste, ordering, rotas or missed calls",
+        "Tidy recipes, units and till buttons at one site",
+        "Run the forecast beside the manager for a month",
+        "Roll out once staff trust it and savings show in the accounts"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "4-12 weeks",
+      "asks": [
+        "we throw away so much food at the end of the night",
+        "how much chicken should I prep for tomorrow",
+        "nobody can pick up the phone on a Friday night",
+        "I always have too many staff on a quiet day and not enough on a busy one",
+        "my food costs keep going up and I do not know why",
+        "the delivery apps take all my profit",
+        "only the head chef knows how much to order",
+        "how do I work out what each dish really costs me",
+        "the breakfast buffet is half full when we clear it"
+      ]
+    },
+    {
+      "slug": "guest-service",
+      "outcome": "Guests get a correct answer in minutes at any hour and in their own language, while staff deal with the people in front of them.",
+      "painPoints": [
+        "The same questions about parking, check-in and Wi-Fi arrive all day",
+        "Messages are spread over email, WhatsApp and several booking sites",
+        "Enquiries at night go cold or book elsewhere"
+      ],
+      "requiredInputs": [
+        "Written policies, room facts and local information",
+        "Access to the booking and property systems",
+        "Rules on which requests must reach a person"
+      ],
+      "successMetrics": [
+        "Time to first reply",
+        "Share of messages settled without staff",
+        "Direct bookings and extras sold through messages"
+      ],
+      "implementationSteps": [
+        "List the 50 questions guests ask most and agree the answers",
+        "Connect one channel and let staff approve replies",
+        "Allow automatic replies for safe topics only",
+        "Add check-in links and extras, then review failures weekly"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "guests keep messaging me at midnight asking for the door code",
+        "I answer the same parking question twenty times a day",
+        "we have guests from everywhere and I only speak English",
+        "reception cannot check people in and answer the phone at once",
+        "people ask for a price on WhatsApp and then disappear",
+        "how do I get guests to book with us instead of Booking.com",
+        "I run three holiday flats and the messages never stop",
+        "how can I sell more late checkouts and breakfasts"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "stop-underpricing-busy-nights",
+      "name": "Stop underpricing busy nights",
+      "description": "Let a pricing tool watch bookings and local demand, then adjust room rates every day within limits you set.",
+      "painPoint": "Rates are changed by hand once a week or less, so popular dates sell out early at the ordinary price.",
+      "expectedBenefit": "Higher rates on strong dates, fewer empty quiet nights and several hours a week back for the owner.",
+      "startingPoint": "Use a free trial at one property, set firm floor and ceiling prices, and compare its suggestions with yours for two weeks before syncing.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "successMetrics": [
+        "Revenue per available room",
+        "Average rate on event dates",
+        "Hours spent on pricing"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "travel-and-tourism",
+        "retail-and-hospitality",
+        "real-estate"
+      ],
+      "useCases": [
+        "revenue-management",
+        "dynamic-pricing"
+      ]
+    },
+    {
+      "slug": "cut-food-thrown-away-in-kitchens",
+      "name": "Cut food thrown away in kitchens",
+      "description": "Measure what goes in the bin and forecast tomorrow's covers, so chefs order and prepare closer to what guests will eat.",
+      "painPoint": "Kitchens cook by habit and nobody can say which dishes are wasted or what they cost.",
+      "expectedBenefit": "Lower food cost, less prep time and real waste figures for owners and sustainability reports.",
+      "startingPoint": "Record waste by item at one site for two weeks, even on paper, then decide whether a camera system or forecast-led ordering fits.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "4-12 weeks",
+      "successMetrics": [
+        "Food waste per cover",
+        "Food cost as a share of sales",
+        "Stock held at week end"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "retail-and-hospitality",
+        "travel-and-tourism",
+        "agriculture-and-food"
+      ],
+      "useCases": [
+        "restaurant-operations",
+        "demand-forecasting"
+      ]
+    },
+    {
+      "slug": "answer-guests-day-and-night",
+      "name": "Answer guests day and night",
+      "description": "Give guests quick, correct replies by chat or phone at any hour, and pass anything sensitive to a person.",
+      "painPoint": "Small teams cannot serve the guest at the desk and keep up with calls, WhatsApp and booking site messages.",
+      "expectedBenefit": "Faster replies, fewer lost enquiries and more direct bookings without adding a night shift.",
+      "startingPoint": "Write down the 50 most common questions and answers, then switch on one channel with staff approving every reply.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "successMetrics": [
+        "Time to first reply",
+        "Messages settled without staff",
+        "Direct bookings from messages"
+      ],
+      "businessFunction": "customer-support",
+      "industries": [
+        "travel-and-tourism",
+        "retail-and-hospitality"
+      ],
+      "useCases": [
+        "guest-service",
+        "phone-answering"
+      ]
+    }
+  ],
+  "gaps": "No measured comparison of waste trackers (Winnow, Orbisk, Leanpath, KITRO) or pricing systems was found that names vendors. Supy (UAE, restaurant stock and forecasting) looks promising and should be assessed for the Middle East; Duetto, Duve, Wheelhouse, SoundHound and Guesty were noted but not assessed in depth. Nothing was confirmed for Africa, India or China. Airline, tour operator and travel agency tools were not researched. Review sites blocked access, so Hospitable rests on vendor sources."
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "nory",
+  "name": "Nory",
+  "vendor": "Nory",
+  "websiteUrl": "https://www.nory.ai",
+  "slice": "hospitality-and-travel",
+  "categorySlug": "hospitality-and-travel",
+  "shortDescription": "Runs the back office of restaurant groups: sales forecasts, rotas, stock orders, payroll and daily profit by site.",
+  "longDescription": "Nory forecasts sales and items for each restaurant in 15-minute steps from till history, weather and other signals, then uses that forecast to build rotas, suggest prep and draft supplier orders. Managers check and change the result before it goes out. It matches invoices to orders and deliveries, runs payroll from actual shifts and shows each site's gross profit and labour cost during the day. An assistant called Norito answers questions for each role. It is used by groups with several sites, mainly in the UK and Ireland, with a US launch in 2026.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It links live till sales to rotas, stock and supplier orders, so a forecast becomes tomorrow's shifts and deliveries. An assistant can analyse an exported report but cannot run the week for you.",
+    "assistantInstead": "With one small site, export last month's sales and ask an assistant to spot quiet shifts and slow dishes."
+  },
+  "bestFor": "Restaurant, café and quick-service groups with several sites and thin control of labour and food cost.",
+  "notFor": "A single small restaurant, or anyone looking for a till, table booking or customer ordering system.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "uk-ireland",
+      "north-america"
+    ],
+    "note": "Customers, payroll and supplier links are centred on the UK and Ireland; US expansion began in March 2026."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; the pricing page leads to a booking form for a quote. Checked 20 December 2026.",
+  "integrations": [
+    "Oracle Micros Simphony",
+    "NCR Aloha",
+    "Revel",
+    "Syrve",
+    "SumUp Goodtill",
+    "Brakes",
+    "Bidfood",
+    "Booker"
+  ],
+  "alternatives": [
+    "Fourth",
+    "Tenzo",
+    "MarketMan"
+  ],
+  "useCases": [
+    {
+      "slug": "restaurant-operations",
+      "fitScore": 89,
+      "bestFor": "Joining forecast, rota, stock and profit across several sites.",
+      "limitations": "Replaces several systems at once, so the move takes real effort.",
+      "implementationNote": "Pilot two sites, count stock properly and compare forecasts with actual sales for a month."
+    },
+    {
+      "slug": "workforce-scheduling",
+      "fitScore": 78,
+      "bestFor": "Rotas built from expected covers and labour budget.",
+      "limitations": "Designed for hospitality shifts only, and sold with the wider platform.",
+      "implementationNote": "Enter skills, contracts and break rules before using suggested rotas."
+    },
+    {
+      "slug": "demand-forecasting",
+      "fitScore": 70,
+      "bestFor": "Hourly sales and item forecasts for restaurants.",
+      "limitations": "Forecasts stay inside the restaurant platform and need clean till data.",
+      "implementationNote": "Record events, closures and promotions so odd days do not mislead it."
+    }
+  ],
+  "evidence": "Trade press names Jamie Oliver Group, Azzurri Group and Dave's Hot Chicken UK as customers and reports $63 million raised; the savings figures are Nory's own.",
+  "sources": [
+    "https://www.nory.ai/",
+    "https://www.nory.ai/integrations",
+    "https://itbrief.co.uk/story/nory-opens-new-york-base-to-power-ai-for-us-eateries",
+    "https://restauranttechnologynews.com/2026/06/nory-brings-agentic-ai-to-restaurant-forecasting-labor-optimization-inventory-management-and-profitability/"
+  ],
+  "checkedAt": "2026-12-20"
+}

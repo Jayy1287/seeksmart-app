@@ -1,0 +1,63 @@
+{
+  "slug": "presto-voice",
+  "name": "Presto Voice",
+  "vendor": "Presto Phoenix",
+  "websiteUrl": "https://presto.com",
+  "slice": "hospitality-and-travel",
+  "categorySlug": "hospitality-and-travel",
+  "shortDescription": "Voice ordering for drive-through lanes that takes the spoken order, suggests extras and sends it to the till.",
+  "longDescription": "Presto Voice answers drivers at the drive-through speaker, takes the order in conversation, offers add-ons and enters it into the restaurant's till. A chain can choose how much it does alone: some sites run without help, while others have the vendor's remote agents listening in or stepping in when an order goes wrong. It connects to the existing speaker, confirmation board and till, and menus are managed centrally. Customers are North American fast-food chains and their franchisees. Dairy Queen began extending it to franchised sites in 2026.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It listens through a noisy outdoor speaker, keeps to the live menu and puts the order into the till. A general voice assistant is not wired to the lane, the headsets or the kitchen.",
+    "assistantInstead": "If you only want better add-on lines for staff to say at the window, an assistant can write them."
+  },
+  "bestFor": "Fast-food chains and franchisees with busy drive-through lanes and trouble staffing the headset.",
+  "notFor": "Table-service restaurants, small takeaways, or brands whose guests come for personal service.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Named customers and current rollouts are in the United States and Canada."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; contact sales for a quote. Checked 20 December 2026.",
+  "integrations": [
+    "Toast"
+  ],
+  "alternatives": [
+    "SoundHound",
+    "Hi Auto",
+    "Slang AI"
+  ],
+  "useCases": [
+    {
+      "slug": "restaurant-operations",
+      "fitScore": 80,
+      "bestFor": "Taking drive-through orders at chains with many lanes.",
+      "limitations": "Remote people still support some orders, and diners are divided about talking to a machine.",
+      "implementationNote": "Ask what share of orders remote agents touch, trial a few lanes, then track corrections, waits and complaints."
+    }
+  ],
+  "evidence": "Restaurant Dive reported in April 2026 that Dairy Queen is extending it to at least 25 franchisees after tests. A 2026 mystery-shop study put voice ordering accuracy across vendors at 89%.",
+  "sources": [
+    "https://presto.com/",
+    "https://presto.com/voice-ai/",
+    "https://www.restaurantdive.com/news/presto-dairy-queen-drive-thru-voice-automation-franchisees/817574/",
+    "https://foodinstitute.com/focus/drive-thru-ai-is-getting-better-is-service-getting-worse/"
+  ],
+  "checkedAt": "2026-12-20"
+}

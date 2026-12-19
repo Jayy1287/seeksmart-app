@@ -1,0 +1,77 @@
+{
+  "slug": "hospitable",
+  "name": "Hospitable",
+  "vendor": "Hospitable",
+  "websiteUrl": "https://hospitable.com",
+  "slice": "hospitality-and-travel",
+  "categorySlug": "hospitality-and-travel",
+  "shortDescription": "Runs holiday lets across Airbnb, Vrbo and Booking.com, with automatic guest replies, pricing, cleaners and door locks.",
+  "longDescription": "Hospitable joins a host's Airbnb, Vrbo, Booking.com and Agoda listings into one calendar and inbox. It sends check-in details on schedule, drafts answers from what it knows about each home and flags guest problems. On the top plan it replies without anyone checking first. It also sets nightly prices, books and pays cleaners, changes smart lock codes and runs a direct booking site. Managers can produce owner statements and payouts. There is a free plan for the inbox and calendar, so a host with one flat can begin without paying.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It is connected to the booking sites, locks and cleaners, so a guest's midnight question gets an answer and the door code arrives on time. An assistant cannot receive Airbnb messages or change a booking by itself.",
+    "assistantInstead": "With one let and few bookings, save standard replies in Airbnb and use an assistant to polish the house guide."
+  },
+  "bestFor": "Holiday-let hosts and managers, from one flat to around 100 homes, tired of answering the same questions.",
+  "notFor": "Hotels with a front desk, or owners who let long term to a single tenant.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "travel-and-tourism",
+    "real-estate",
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Damage cover, guest tax handling and some direct booking features depend on country."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 29,
+  "pricingNote": "Free Essentials plan. Host is $29 a month for one home, Professional from $59 for two, Mogul from $99 for three; fully automatic replies need Mogul. Annual billing saves 12%. Checked 20 December 2026.",
+  "integrations": [
+    "Airbnb",
+    "Vrbo",
+    "Booking.com",
+    "Agoda",
+    "PriceLabs",
+    "Wheelhouse",
+    "QuickBooks"
+  ],
+  "alternatives": [
+    "Guesty",
+    "Hostaway",
+    "HostBuddy AI"
+  ],
+  "useCases": [
+    {
+      "slug": "guest-service",
+      "fitScore": 86,
+      "bestFor": "Answering holiday-let guests day and night.",
+      "limitations": "Replies sent without review are limited to the dearest plan; lower plans draft or use set answers.",
+      "implementationNote": "Fill in the knowledge notes for each home, approve drafts for a fortnight, then allow automatic sending."
+    },
+    {
+      "slug": "revenue-management",
+      "fitScore": 68,
+      "bestFor": "Basic automatic pricing included for hosts.",
+      "limitations": "Less adjustable than a dedicated pricing tool such as PriceLabs.",
+      "implementationNote": "Set minimum prices before turning it on and check holidays by hand."
+    }
+  ],
+  "evidence": "Vendor sources only: review sites refused automated access. The company names Ready Set Stay, which runs 140 homes in Victoria with it, and states more than 27,000 hosts.",
+  "sources": [
+    "https://hospitable.com/",
+    "https://hospitable.com/pricing",
+    "https://hospitable.com/llms.txt"
+  ],
+  "checkedAt": "2026-12-20"
+}

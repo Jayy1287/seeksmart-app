@@ -1,0 +1,69 @@
+{
+  "slug": "winnow",
+  "name": "Winnow",
+  "vendor": "Winnow Solutions",
+  "websiteUrl": "https://www.winnowsolutions.com",
+  "slice": "hospitality-and-travel",
+  "categorySlug": "hospitality-and-travel",
+  "shortDescription": "Camera and scale over the kitchen bin that records what food is thrown away and what it cost, so chefs can cook less of it.",
+  "longDescription": "Winnow puts a camera and scale at the kitchen bin. Each time food is thrown away the system recognises it, weighs it and adds the cost, with nothing for staff to key in. Chefs get daily reports on what was over-produced, trimmed or left on plates, and a coach from Winnow helps them change batch sizes and menus. A newer part, Foresight, forecasts how much to prepare for each service. Groups can compare sites and use the figures in sustainability reports. A tablet-only version without camera or scale is sold to smaller kitchens.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "It sees and weighs what goes in the bin at every service and prices it by ingredient. An assistant can suggest ways to reduce waste but has no idea what your kitchen threw away last night.",
+    "assistantInstead": "For a small café, note waste on a clipboard for two weeks and ask an assistant to find the pattern."
+  },
+  "bestFor": "Hotels, resorts, caterers, cruise ships and canteens with buffets or high-volume production.",
+  "notFor": "Small cook-to-order restaurants where little is prepared ahead and the fee would outweigh the saving.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "travel-and-tourism",
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "One-off setup fee for each system plus a subscription quoted per site; no public price list. The vendor says payback usually takes 6 to 12 months. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Orbisk",
+    "Leanpath",
+    "KITRO"
+  ],
+  "useCases": [
+    {
+      "slug": "restaurant-operations",
+      "fitScore": 86,
+      "bestFor": "Cutting over-production and food cost in buffet and volume kitchens.",
+      "limitations": "Covers food waste only, and savings depend on chefs acting on the reports.",
+      "implementationNote": "Measure for a few weeks before changing anything, then tackle the three costliest items."
+    },
+    {
+      "slug": "carbon-accounting",
+      "fitScore": 60,
+      "bestFor": "Auditable food waste figures for a sustainability report.",
+      "limitations": "One category of emissions, not a full footprint.",
+      "implementationNote": "Agree with finance how waste cost and emissions will be reported before rollout."
+    }
+  ],
+  "evidence": "Skift reported in December 2025 that Accor, Hilton, Marriott and Mandarin Oriental hotels use its scales; IHG and IKEA are also named users. Savings figures come from Winnow itself.",
+  "sources": [
+    "https://www.winnowsolutions.com/",
+    "https://www.winnowsolutions.com/pricing",
+    "https://skift.com/2025/12/08/ai-food-waste-trackers-help-hotels-avoid-tons-of-co%e2%82%82-emissions/",
+    "https://trellis.net/article/ai-secret-ingredient-curbing-food-waste/"
+  ],
+  "checkedAt": "2026-12-20"
+}

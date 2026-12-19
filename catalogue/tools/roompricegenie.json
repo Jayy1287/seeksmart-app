@@ -1,0 +1,72 @@
+{
+  "slug": "roompricegenie",
+  "name": "RoomPriceGenie",
+  "vendor": "RoomPriceGenie",
+  "websiteUrl": "https://roompricegenie.com",
+  "slice": "hospitality-and-travel",
+  "categorySlug": "hospitality-and-travel",
+  "shortDescription": "Automatic room pricing for small independent hotels, inns and serviced apartments without a revenue manager.",
+  "longDescription": "RoomPriceGenie works out a price for each room type up to 12 or 18 months ahead and uploads it to the hotel's property system between four and 24 times a day. The owner sets lowest and highest prices, seasons and weekday patterns with help from the vendor's team, then lets it run or approves changes by hand. Dashboards show booking pace and revenue. Higher plans react to sudden surges, automate minimum stays and weigh up group requests; the top plan includes a named revenue manager. It is aimed at owners and managers who set prices themselves.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It recalculates prices from your own bookings and local demand all day and writes them into the property system. An assistant has neither the live booking pace nor a connection to change rates.",
+    "assistantInstead": "If you have five rooms and steady prices, an assistant can help you draft a seasonal rate sheet once a year."
+  },
+  "bestFor": "Independent hotels, inns and apartments of roughly 10 to 100 rooms where the owner sets the rates.",
+  "notFor": "Large hotels with complex group, event and corporate business, or properties without a supported property system.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Priced per property by room count across three plans; the figure appears only after choosing a size. Hotel Tech Report lists about $4 to $6 a room each month. 14-day trial. Checked 20 December 2026.",
+  "integrations": [
+    "Mews",
+    "Cloudbeds",
+    "Apaleo",
+    "Opera",
+    "Protel",
+    "Little Hotelier",
+    "Guestline",
+    "RMS Cloud"
+  ],
+  "alternatives": [
+    "IDeaS",
+    "PriceLabs",
+    "Pricepoint",
+    "Duetto"
+  ],
+  "useCases": [
+    {
+      "slug": "revenue-management",
+      "fitScore": 91,
+      "bestFor": "Hands-off pricing for a small hotel with no specialist on staff.",
+      "limitations": "The entry plan updates four times a day and lacks live surge protection.",
+      "implementationNote": "Agree floor and ceiling prices, watch the suggestions during the trial, then switch on automatic upload."
+    }
+  ],
+  "evidence": "Hotel Tech Report scores it highest in its revenue systems table, with 756 hotelier reviews averaging 4.8, and ranks it first for hotels under 50 rooms.",
+  "sources": [
+    "https://roompricegenie.com/",
+    "https://roompricegenie.com/pricing/",
+    "https://roompricegenie.com/integrations/",
+    "https://hoteltechreport.com/revenue-management/revenue-management-systems"
+  ],
+  "checkedAt": "2026-12-20"
+}

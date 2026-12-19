@@ -1,0 +1,76 @@
+{
+  "slug": "hanzo",
+  "name": "HANZO",
+  "vendor": "Goals Inc.",
+  "websiteUrl": "https://hanzo.goals.co.jp",
+  "slice": "hospitality-and-travel",
+  "categorySlug": "hospitality-and-travel",
+  "shortDescription": "Japanese service that forecasts restaurant sales and automatically orders ingredients, with food cost and staffing tools.",
+  "longDescription": "HANZO learns from a restaurant's past sales, dishes sold, weather, weekday and season to predict takings, guest numbers and portions. Using recipe data and delivery lead times it works out how much of each ingredient to buy and passes the order to the ordering system. A lighter version only advises the person placing the order. Other parts compare expected with actual food cost for each ingredient and store, and suggest how many staff each shift needs. It is sold in Japan to chains from about ten sites to several hundred, with help preparing the first data.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It turns each store's forecast into ingredient quantities and places the order daily, using recipes and till data. An assistant can do the sum once from a spreadsheet but not for every ingredient in every store each day.",
+    "assistantInstead": "A single restaurant with a short menu can ask an assistant to build a simple order sheet from last month's sales."
+  },
+  "bestFor": "Restaurant chains in Japan where ordering depends on each manager's experience.",
+  "notFor": "Independent single restaurants, or businesses outside Japan, since the product and support are in Japanese.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Sold and supported in Japan, in Japanese."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price; contact the vendor for a quote. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Nory",
+    "PreciTaste",
+    "Fourth"
+  ],
+  "useCases": [
+    {
+      "slug": "restaurant-operations",
+      "fitScore": 88,
+      "bestFor": "Automatic ingredient ordering across a Japanese chain.",
+      "limitations": "Needs accurate recipes and till data for every dish before it works well.",
+      "implementationNote": "Tidy recipes and units first, then pilot in a few stores and compare stock levels."
+    },
+    {
+      "slug": "demand-forecasting",
+      "fitScore": 74,
+      "bestFor": "Store-level sales, guest and portion forecasts.",
+      "limitations": "Designed for restaurants and food service.",
+      "implementationNote": "Check forecasts against actual sales on holidays and bad-weather days."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 76,
+      "bestFor": "Chains in Japan short of experienced store managers.",
+      "limitations": "Japanese only, with no published prices.",
+      "implementationNote": "Ask for a reference customer with a similar menu and store count."
+    }
+  ],
+  "evidence": "IT Leaders Japan reported in March 2025 that Royal Host and Tendon Tenya run it in 326 restaurants; the vendor says Royal Host cut store stock by about 32%.",
+  "sources": [
+    "https://hanzo.goals.co.jp/",
+    "https://goals.co.jp/",
+    "https://it.impress.co.jp/articles/-/27561",
+    "https://thebridge.jp/2026/02/goals-raises-1-billion-yen-in-debt-financing-for-hanzo-expansion"
+  ],
+  "checkedAt": "2026-12-20"
+}

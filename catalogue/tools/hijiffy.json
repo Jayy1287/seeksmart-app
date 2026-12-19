@@ -1,0 +1,77 @@
+{
+  "slug": "hijiffy",
+  "name": "HiJiffy",
+  "vendor": "HiJiffy",
+  "websiteUrl": "https://www.hijiffy.com",
+  "slice": "hospitality-and-travel",
+  "categorySlug": "hospitality-and-travel",
+  "shortDescription": "Answers hotel guests on the website, WhatsApp, social media and booking sites, from first question to checkout.",
+  "longDescription": "HiJiffy brings a hotel's messages from its website, WhatsApp, Instagram, Facebook, email and booking sites into one inbox and answers the routine ones itself. Before a stay it replies to questions, checks dates where the booking engine allows it and passes the guest to book direct. During a stay it sends check-in links, takes requests, offers extras and collects feedback. Anything it cannot handle goes to the right team with the history and a suggested reply. Hotel groups can run many properties from the same console.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It sits on the hotel's live message channels day and night, reads the booking engine and property system, and hands over to staff with context. An assistant can draft a reply but cannot receive or send guest messages.",
+    "assistantInstead": "If you get a few emails a day, keep a page of standard answers and use an assistant to adapt and translate them."
+  },
+  "bestFor": "European independent hotels and groups that want clear published prices and many languages.",
+  "notFor": "Small guest houses with few messages, or hotels whose main problem is unanswered phone calls.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 115,
+  "pricingNote": "Month to month from $115 for Basic, $190 for Pro; yearly billing from $109, $179 and $359 for Premium. Setup fees of $109 to $699 per five properties, and cost rises with room count. Checked 20 December 2026.",
+  "integrations": [
+    "WhatsApp",
+    "Booking.com",
+    "Airbnb",
+    "Opera",
+    "Apaleo",
+    "Cloudbeds",
+    "Guestline"
+  ],
+  "alternatives": [
+    "Canary Technologies",
+    "Asksuite",
+    "Duve"
+  ],
+  "useCases": [
+    {
+      "slug": "guest-service",
+      "fitScore": 87,
+      "bestFor": "Answering and upselling guests across chat channels in many languages.",
+      "limitations": "WhatsApp campaigns and the in-stay concierge need the far dearer Premium plan.",
+      "implementationNote": "Load policies and room facts first, then read every unanswered question weekly."
+    },
+    {
+      "slug": "ai-customer-service-agents",
+      "fitScore": 68,
+      "bestFor": "Hotels wanting a ready-made service agent.",
+      "limitations": "Built for hotels and other lodging only, so it will not suit a wider service desk.",
+      "implementationNote": "Decide which requests must always reach a person, such as complaints and access needs."
+    }
+  ],
+  "evidence": "Hotel Tech Report places it in its top three guest platforms for Europe and Asia Pacific, rated 4.5 by hoteliers; the vendor states more than 2,600 hotels use it.",
+  "sources": [
+    "https://www.hijiffy.com/",
+    "https://www.hijiffy.com/plans-and-pricing",
+    "https://www.hijiffy.com/integrations",
+    "https://hoteltechreport.com/products/duve-upselling/alternatives"
+  ],
+  "checkedAt": "2026-12-20"
+}

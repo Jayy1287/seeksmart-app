@@ -1,0 +1,82 @@
+{
+  "slug": "pricelabs",
+  "name": "PriceLabs",
+  "vendor": "PriceLabs",
+  "websiteUrl": "https://hello.pricelabs.co",
+  "slice": "hospitality-and-travel",
+  "categorySlug": "hospitality-and-travel",
+  "shortDescription": "Sets nightly prices and minimum stays for holiday lets from local booking demand, then sends them to Airbnb and others.",
+  "longDescription": "PriceLabs reprices every open night for Airbnb hosts, holiday-let managers and small hotels. It reads supply, bookings, season and events in the surrounding area, suggests a base price, and adjusts each date within limits you set. Rules cover gaps between bookings, last-minute discounts and minimum stays. Prices go to Airbnb, Vrbo, Booking.com or your property system at least once a day. Separate market dashboards show how nearby homes are filling, and an estimator gives likely earnings for an address before you buy or let it.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It holds neighbourhood booking and price data for holiday lets and rewrites your calendar every day. An assistant can suggest a pricing rule but cannot see how the streets around you are filling or change the rates.",
+    "assistantInstead": "If you let one room a few weekends a year, ask an assistant for a simple season and weekend price list."
+  },
+  "bestFor": "Holiday-let hosts and managers who want close control of price rules across one to several hundred homes.",
+  "notFor": "Large full-service hotels with groups and events, or hosts who do not want to adjust any settings.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "travel-and-tourism",
+    "real-estate",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 9.99,
+  "pricingNote": "$19.99 a listing each month in the US, UK, Canada, Europe, Australia, New Zealand and Israel; 47.50 reais in Brazil; $9.99 elsewhere. Cheaper from the second listing. A plan at 1% of revenue also exists. 30-day trial. Checked 20 December 2026.",
+  "integrations": [
+    "Airbnb",
+    "Vrbo",
+    "Booking.com",
+    "Hostfully"
+  ],
+  "alternatives": [
+    "Wheelhouse",
+    "Beyond",
+    "RoomPriceGenie"
+  ],
+  "useCases": [
+    {
+      "slug": "revenue-management",
+      "fitScore": 88,
+      "bestFor": "Daily pricing of holiday lets and serviced apartments.",
+      "limitations": "Many settings to learn, and data is thinner in areas with few lets.",
+      "implementationNote": "Set a firm minimum price first, review suggestions for two weeks, then turn on syncing."
+    },
+    {
+      "slug": "dynamic-pricing",
+      "fitScore": 72,
+      "bestFor": "Rental operators who price by night and by neighbourhood.",
+      "limitations": "Only for accommodation, not shop goods or services.",
+      "implementationNote": "Compare booked income with the same months last year, not just occupancy."
+    },
+    {
+      "slug": "property-valuation",
+      "fitScore": 60,
+      "bestFor": "Estimating what a home could earn as a holiday let.",
+      "limitations": "Gives rental income estimates, not a sale value, and takes no account of local letting rules.",
+      "implementationNote": "Check local licence rules before relying on the estimate."
+    }
+  ],
+  "evidence": "Hostfully, a property software firm that also integrates with it, studied 31,474 integrations and found PriceLabs and Wheelhouse the pricing tools professional hosts use most.",
+  "sources": [
+    "https://hello.pricelabs.co/",
+    "https://hello.pricelabs.co/pricing/",
+    "https://www.hostfully.com/blog/airbnb-pricing-tools/"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "ideas-rms",
+  "name": "IDeaS RMS",
+  "vendor": "IDeaS (a SAS company)",
+  "websiteUrl": "https://ideas.com",
+  "slice": "hospitality-and-travel",
+  "categorySlug": "hospitality-and-travel",
+  "shortDescription": "Forecasting and pricing system for larger hotels and chains, covering rates, stay controls, overbooking and meeting space.",
+  "longDescription": "IDeaS forecasts demand by guest segment and room type as far as two years ahead, then sets rates, length-of-stay limits and overbooking levels to suit. It weighs competitor prices, what guests are likely to pay and the hotel's own strategy, and shows the reasoning behind each recommendation. Revenue managers can let decisions run or step in. Related modules cover budgets, portfolio reports, meeting rooms and marketing timing, with separate versions for cruise lines and car parks. It suits hotels with a revenue manager and is used from single resorts to global brands.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "Its forecasting engine works through every segment, room type and night, then applies rates and overbooking limits in the hotel's systems. An assistant can explain the theory but cannot hold or act on that live demand picture.",
+    "assistantInstead": "For a one-off look at last year's booking pace, export the figures and ask an assistant to chart and explain them."
+  },
+  "bestFor": "Full-service hotels, resorts and chains of about 100 rooms upwards with a revenue manager.",
+  "notFor": "Small inns without a specialist, where a cheaper and simpler pricing tool will be used more fully.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. Hotel Tech Report gives a guide price of about $11 to $13 a room each month. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Duetto",
+    "Mews RMS",
+    "FLYR Hospitality",
+    "RoomPriceGenie"
+  ],
+  "useCases": [
+    {
+      "slug": "revenue-management",
+      "fitScore": 92,
+      "bestFor": "Pricing and stay controls for large or complex hotels.",
+      "limitations": "One of the dearest options, and it needs clean segment data and a trained user.",
+      "implementationNote": "Agree segment codes first, then compare its decisions with your own for a full booking cycle."
+    },
+    {
+      "slug": "demand-forecasting",
+      "fitScore": 64,
+      "bestFor": "Room and event demand at hotels, resorts and car parks.",
+      "limitations": "Lodging, cruise and parking only.",
+      "implementationNote": "Share the forecast with housekeeping and kitchens so staffing follows it."
+    }
+  ],
+  "evidence": "IDC named it a leader in its 2026 review of hotel revenue systems. Hotel Tech Report ranks it first for hotels of 100 rooms or more, with 677 reviews averaging 4.6.",
+  "sources": [
+    "https://ideas.com/revenue-management-for-hospitality/",
+    "https://ideas.com/success-story/nayara-resorts-streamlines-revenue-management-and-achieves-record-growth/",
+    "https://itbrief.com.au/story/ideas-named-leader-in-idc-hospitality-revenue-study",
+    "https://hoteltechreport.com/revenue-management/revenue-management-systems"
+  ],
+  "checkedAt": "2026-12-20"
+}
