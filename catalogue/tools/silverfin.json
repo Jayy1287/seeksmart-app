@@ -1,0 +1,84 @@
+{
+  "slug": "silverfin",
+  "name": "Silverfin",
+  "vendor": "Silverfin (Visma)",
+  "websiteUrl": "https://silverfin.com",
+  "slice": "region-europe",
+  "categorySlug": "finance",
+  "shortDescription": "Year-end accounts workspace for European accounting firms, with AI checks on every client file.",
+  "longDescription": "Silverfin takes over where bookkeeping stops. It pulls client ledgers from packages such as Xero, Sage, Exact, Twinfield and Yuki, maps each one to a single chart of accounts with AI, and fills in working papers, annual accounts and tax returns. Its Assistant scans files all year for odd postings, missing entries and tax points, so a senior accountant starts the review with a list of things to look at. Local versions cover the United Kingdom, Ireland, Belgium, the Netherlands, Luxembourg and Denmark, though modules differ between them. It is sold to accounting firms, not to their clients. A qualified accountant remains responsible for every set of accounts.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It holds live data for all of a firm's clients, checks each file in the background, and produces local statutory accounts and tax filings with a review trail. An assistant sees one exported ledger and cannot file.",
+    "assistantInstead": "For a single odd trial balance, export it without names and ask ChatGPT or Claude what looks unusual."
+  },
+  "bestFor": "Accounting firms in the UK, Ireland, Benelux and Denmark preparing hundreds of year-end files",
+  "notFor": "Businesses doing their own books, or tiny practices with a few dozen simple clients",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "finance-and-accounting"
+  ],
+  "regions": {
+    "availability": [
+      "uk-ireland",
+      "europe"
+    ],
+    "note": "Local accounts and tax templates exist for certain countries only, and modules vary by region."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Packages are quoted after a conversation; no price is shown. Checked 20 December 2026.",
+  "integrations": [
+    "Xero",
+    "QuickBooks",
+    "Sage",
+    "Exact",
+    "Twinfield",
+    "Yuki",
+    "HMRC filing"
+  ],
+  "alternatives": [
+    "CaseWare",
+    "DataSnipper",
+    "Xero"
+  ],
+  "useCases": [
+    {
+      "slug": "audit-automation",
+      "fitScore": 72,
+      "bestFor": "Catching odd postings before a manager reviews the client file",
+      "limitations": "Built for accounts and tax preparation, not full statutory audit",
+      "implementationNote": "Run the checks on last year's finished files to see what they would have caught"
+    },
+    {
+      "slug": "tax-compliance",
+      "fitScore": 80,
+      "bestFor": "Preparing company accounts and corporation tax from one set of client data",
+      "limitations": "Tax modules are not the same in every country",
+      "implementationNote": "Confirm which returns your country version can file before moving clients"
+    },
+    {
+      "slug": "europe-business-operations",
+      "fitScore": 75,
+      "bestFor": "Standardising year-end work for a firm with offices in several northern European countries",
+      "limitations": "Little coverage of southern or eastern Europe",
+      "implementationNote": "Agree one shared chart of accounts across offices before importing files"
+    }
+  ],
+  "evidence": "Vendor sources only: London firm Gravita says about 100 automatic checks on one client file found four real errors that would have taken an accountant 30 minutes or more.",
+  "sources": [
+    "https://silverfin.com/",
+    "https://silverfin.com/en-gb/",
+    "https://silverfin.com/en-gb/product/silverfin-assistant/",
+    "https://silverfin.com/en-ie/customers/gravita-unlocking-power-of-ai/"
+  ],
+  "checkedAt": "2026-12-20"
+}

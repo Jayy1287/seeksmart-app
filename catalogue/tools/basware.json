@@ -59,6 +59,13 @@
       "bestFor": "Catching duplicate, altered or unusual supplier payments before release.",
       "limitations": "Covers supplier payments only, and works best on invoices already passing through Basware.",
       "implementationNote": "Run the audit on past payments first to see what it would have caught."
+    },
+    {
+      "slug": "europe-business-operations",
+      "fitScore": 76,
+      "bestFor": "Large groups receiving legal e-invoices in many European countries",
+      "limitations": "Enterprise project and quote, and it covers supplier invoices more than sales",
+      "implementationNote": "Confirm the set-up for each country's mandate with local tax staff before go-live"
     }
   ],
   "evidence": "Named a Leader in Gartner's 2026 report on accounts payable applications and included in Forrester's Q2 2026 evaluation of 15 providers.",

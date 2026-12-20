@@ -1,0 +1,69 @@
+{
+  "slug": "datev-automatisierungsservice-rechnungen",
+  "name": "DATEV Automatisierungsservice Rechnungen",
+  "vendor": "DATEV eG",
+  "websiteUrl": "https://www.datev.de/web/de/steuerberatung/loesungen/rechnungswesen/buchfuehrung-erstellen/automatisierungsservices-rechnungswesen/datev-automatisierungsservice-rechnungen",
+  "slice": "region-europe",
+  "categorySlug": "finance",
+  "shortDescription": "Suggests German bookkeeping entries from client invoices inside the DATEV system tax advisers already use.",
+  "longDescription": "German businesses upload invoices to DATEV's cloud, and this service turns them into suggested ledger entries for the tax adviser. It recognises the business partner, picks the account and tax key by comparing earlier bookings, and splits a bill whose items carry different tax rates. Each suggestion is marked as safe, uncertain or incomplete; the firm decides whether safe ones post automatically or wait for a click. Corrections feed back into later suggestions. Structured e-invoices give clearly better results than scanned paper. Tax advisers' offices are the buyers, and DATEV itself warns that a wrong suggestion can never be ruled out, so a trained bookkeeper still reviews the books.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It learns from the booking history already held in DATEV's data centre and places entries straight into the German ledger format tax advisers file from. An assistant has neither that history nor that access.",
+    "assistantInstead": "For a one-off question about which account a cost belongs in, ChatGPT or Claude can suggest one for your tax adviser to confirm."
+  },
+  "bestFor": "German tax advisers, and their business clients, who already exchange documents through DATEV Unternehmen online",
+  "notFor": "Businesses outside Germany, or owners who do their own books without a tax adviser",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "europe"
+    ],
+    "note": "German tax rules and account charts (SKR03 or SKR04) only."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "DATEV's shop page showed no readable price, so ask DATEV or your tax adviser. The firm also needs DATEV accounting and Unternehmen online. Checked 20 December 2026.",
+  "integrations": [
+    "DATEV Unternehmen online"
+  ],
+  "alternatives": [
+    "Candis",
+    "Pennylane",
+    "Dext"
+  ],
+  "useCases": [
+    {
+      "slug": "bookkeeping",
+      "fitScore": 87,
+      "bestFor": "High volumes of client invoices in a German tax office",
+      "limitations": "Needs a standard account chart, open-item bookkeeping and data kept at DATEV",
+      "implementationNote": "Start with clients whose suppliers repeat, and let only the entries marked safe post themselves"
+    },
+    {
+      "slug": "europe-business-operations",
+      "fitScore": 77,
+      "bestFor": "Getting more from the e-invoices German firms must now accept",
+      "limitations": "Germany only, and bought through the tax adviser rather than by the business",
+      "implementationNote": "Ask suppliers for structured e-invoices, because they produce better suggestions than scans"
+    }
+  ],
+  "evidence": "Vendor sources only: DATEV reported in September 2025 that about 7,000 tax offices use it for more than 100,000 sets of books, with 7.5 million suggestions a month.",
+  "sources": [
+    "https://www.datev.de/web/de/presse/pressemeldungen/meldungen-2025/ki-reduziert-manuellen-aufwand-beim-buchen/",
+    "https://www.datev.de/web/de/steuerberatung/loesungen/rechnungswesen/buchfuehrung-erstellen/automatisierungsservices-rechnungswesen/datev-automatisierungsservice-rechnungen",
+    "https://www.datev.de/web/de/shop/produkt-details/automatisierungsservice-rechnungen-24099"
+  ],
+  "checkedAt": "2026-12-20"
+}

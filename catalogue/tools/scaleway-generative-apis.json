@@ -1,0 +1,70 @@
+{
+  "slug": "scaleway-generative-apis",
+  "name": "Scaleway Generative APIs",
+  "vendor": "Scaleway",
+  "websiteUrl": "https://www.scaleway.com/en/generative-apis/",
+  "slice": "region-europe",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Open AI models run in Paris by a French cloud, billed per token with a free monthly allowance.",
+  "longDescription": "Scaleway, part of the French Iliad group, hosts open language, vision, speech and search models that developers call in the same way as OpenAI's service. Small jobs use shared endpoints billed by the token; larger ones can rent a dedicated deployment, including for a model the customer has trained. Buyers can move from a quick test to a private set-up without leaving the same French supplier, and can add ordinary cloud servers and storage beside it. The health data hosting certificate it is reported to hold matters to French clinics and insurers. It is for developers: there is no ready-made workspace for office staff in this product.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It gives your own software a supply of open models processed in Paris by a French-owned company, with the option of a dedicated machine. A chat assistant cannot be built into your product on those terms.",
+    "assistantInstead": "If you are not building software and only need an assistant for staff, choose ChatGPT, Claude or a ready-made European workspace instead."
+  },
+  "bestFor": "European start-ups and software teams adding AI features who want French hosting without a contract negotiation",
+  "notFor": "Offices without developers, or buyers whose auditor insists on a German C5 report",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "saas-teams",
+    "healthcare-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Can be used from anywhere, but models are served from Paris."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Billed per token. Scaleway's own price page refused our reader; a rival's table read in October 2026 gives GLM 5.3 at €1.80 in and €5.50 out per million. A directory confirms a continuing free monthly allowance. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "STACKIT AI Model Serving",
+    "Mistral AI",
+    "Together AI"
+  ],
+  "useCases": [
+    {
+      "slug": "european-sovereign-ai",
+      "fitScore": 84,
+      "bestFor": "Building AI features on French-owned servers with no minimum spend",
+      "limitations": "Processing is European, but open models may trail the best closed ones on hard tasks",
+      "implementationNote": "Use the free monthly allowance to rerun prompts you already have and compare the answers"
+    },
+    {
+      "slug": "model-hosting",
+      "fitScore": 80,
+      "bestFor": "Shared endpoints first, then a dedicated deployment for your own model",
+      "limitations": "On some models the price is higher than specialist hosts charge",
+      "implementationNote": "Check the price of your exact model, since rates vary widely between them"
+    }
+  ],
+  "evidence": "Eden AI, a gateway that sells access to many hosts, ranks it best all-round among European model hosts and lists ISO 27001 and French health data hosting certificates.",
+  "sources": [
+    "https://www.scaleway.com/en/generative-apis/",
+    "https://european-alternatives.eu/product/scaleway-generative-apis",
+    "https://www.edenai.co/post/best-european-ai-inference-providers",
+    "https://lyceum.technology/magazine/eu-hosted-llm-api-providers-compared/"
+  ],
+  "checkedAt": "2026-12-20"
+}

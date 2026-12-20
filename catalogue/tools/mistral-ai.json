@@ -1,0 +1,69 @@
+{
+  "slug": "mistral-ai",
+  "name": "Mistral AI",
+  "vendor": "Mistral AI",
+  "websiteUrl": "https://mistral.ai",
+  "slice": "region-europe",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "French AI models you can run on your own servers, or call through an endpoint that keeps processing in the EU.",
+  "longDescription": "Mistral is a Paris company that trains its own language, document-reading and speech models. Many can be downloaded and run on hardware you control, so prompts never leave your building; for larger roll-outs its engineers help install and adapt them. Teams that do not want servers can call the models through an API or use Vibe, its chat and coding assistant. One detail matters for European buyers: the standard API address makes no promise about where work is processed. You have to pick the EU address, which costs 10% more, and account and billing records may still sit elsewhere. Banks, ministries and manufacturers use it, usually with an IT team in charge.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "The models can run inside your own data centre, under your own access rules and logs. A bank or ministry can use them on records it may not send to any outside service, which rules out a hosted assistant.",
+    "assistantInstead": "If your policy already allows a hosted assistant and you only need chat and drafting, ChatGPT or Claude will do the same work without any setup."
+  },
+  "bestFor": "Organisations with an IT team that need strong AI on their own servers or a contractual EU processing location",
+  "notFor": "Small firms without technical staff that just want a chat assistant, where Vibe is one option among many",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Sold worldwide. EU-only processing needs the separate EU endpoint; the default one gives no location commitment."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 14.99,
+  "pricingNote": "Vibe has a free plan, then Pro at $14.99 and Team at $24.99 per user a month before tax. API use is per token, for example $0.70 in and $2.10 out per million for Mistral Large 4, plus 10% for EU processing. Private deployments are quoted. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "STACKIT AI Model Serving",
+    "Scaleway Generative APIs",
+    "basebox"
+  ],
+  "useCases": [
+    {
+      "slug": "european-sovereign-ai",
+      "fitScore": 91,
+      "bestFor": "Running capable models on your own servers, with European engineers to help",
+      "limitations": "Self-hosting needs graphics servers and people who can run them",
+      "implementationNote": "Start on the EU endpoint to prove the task, then price the move to your own hardware"
+    },
+    {
+      "slug": "model-hosting",
+      "fitScore": 76,
+      "bestFor": "Per-token access to Mistral's own models plus some open ones",
+      "limitations": "A narrower model range than the large hosting marketplaces",
+      "implementationNote": "Set the base address to the EU endpoint explicitly and test that nothing falls back to the global one"
+    }
+  ],
+  "evidence": "La Banque Postale announced in May 2026 a three-year deal to run Mistral models on the bank's own servers; France's government confirmed a €6 million contract for 2026 and 2027.",
+  "sources": [
+    "https://mistral.ai/pricing",
+    "https://docs.mistral.ai/inference/regional-inference",
+    "https://docs.mistral.ai/inference/pricing",
+    "https://docs.mistral.ai/inference/deployment/local-deployment",
+    "https://www.lapostegroupe.com/en/news/la-banque-postale-signs-a-strategic-partnership-with-mistral-ai-to-accelerate-progress-in-ai",
+    "https://www.actuia.com/en/news/mistral-ai-in-ministries-what-the-state-buys-for-eur6m/"
+  ],
+  "checkedAt": "2026-12-20"
+}

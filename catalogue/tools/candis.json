@@ -1,0 +1,77 @@
+{
+  "slug": "candis",
+  "name": "Candis",
+  "vendor": "Candis GmbH",
+  "websiteUrl": "https://www.candis.io",
+  "slice": "region-europe",
+  "categorySlug": "finance",
+  "shortDescription": "Reads, checks and routes supplier invoices for German companies, then hands them to DATEV or the ERP.",
+  "longDescription": "Candis takes supplier invoices in any form, including the XRechnung and ZUGFeRD files German firms must now accept, and pulls out the details. It checks each one for the items German VAT law requires, looks for duplicates and changed bank details, proposes the account and cost centre, and sends it to the right person for approval. Approved items go to DATEV, SAP Business One, Business Central or Sage 100, and the originals are kept in a certified archive for ten years. Finance teams in mid-sized companies use it, often with several legal entities. Someone in finance should still approve payments and review suggested codes.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "regulated"
+    ],
+    "why": "It runs the approval chain on live invoices, passes postings directly into DATEV and keeps a GoBD-certified archive, the German standard for tax records. An assistant can read one invoice but cannot do any of that.",
+    "assistantInstead": "If you get a few supplier bills a month, ask ChatGPT or Claude to pull out the figures and let your tax adviser post them."
+  },
+  "bestFor": "Mid-sized German companies with many supplier invoices, several approvers and a DATEV accountant",
+  "notFor": "Very small firms, for whom reviewers find it expensive, or companies outside German accounting rules",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "professional-services",
+    "manufacturing-and-logistics",
+    "healthcare-operations",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "europe"
+    ],
+    "note": "Built for German VAT law, GoBD record rules and DATEV."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 436,
+  "pricingNote": "From €389 a month (about $436) for Basis, €599 for Plus and €789 for Max, rising with document volume; users and legal entities are unlimited. Company cards cost from €149 more. 30-day trial. Checked 20 December 2026.",
+  "integrations": [
+    "DATEV",
+    "SAP Business One",
+    "Microsoft Business Central",
+    "Sage 100",
+    "Addison",
+    "Agenda",
+    "BMD"
+  ],
+  "alternatives": [
+    "Basware",
+    "Pleo",
+    "DATEV Automatisierungsservice Rechnungen"
+  ],
+  "useCases": [
+    {
+      "slug": "accounts-payable-automation",
+      "fitScore": 84,
+      "bestFor": "Approving and coding supplier invoices for a mid-sized German firm",
+      "limitations": "Some users report invoices read or categorised wrongly",
+      "implementationNote": "Clean up supplier master data first, then let it suggest codes for your twenty most frequent suppliers"
+    },
+    {
+      "slug": "europe-business-operations",
+      "fitScore": 78,
+      "bestFor": "Handling Germany's e-invoice formats beside ordinary PDFs",
+      "limitations": "German rules only, so foreign subsidiaries may need another system",
+      "implementationNote": "Check that your tax adviser accepts the direct DATEV link before signing"
+    }
+  ],
+  "evidence": "Users on the German review site OMR rate it 4.5 out of 5 across 30 reviews, praising the DATEV link and support but reporting misread invoices and slow loading.",
+  "sources": [
+    "https://www.candis.io/",
+    "https://www.candis.io/preise",
+    "https://omr.com/de/reviews/product/candis"
+  ],
+  "checkedAt": "2026-12-20"
+}

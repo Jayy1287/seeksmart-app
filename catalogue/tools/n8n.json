@@ -61,6 +61,13 @@
       "bestFor": "Putting AI agents inside wider workflows with approval steps and visible logs.",
       "limitations": "It is a workflow tool first, so complex agent memory and evaluation need other frameworks.",
       "implementationNote": "Give the agent a few narrow tools, require structured output, and place a human approval step before anything is sent or paid."
+    },
+    {
+      "slug": "european-sovereign-ai",
+      "fitScore": 72,
+      "bestFor": "Running automations on your own server so data does not pass through an outside service",
+      "limitations": "It moves the work, not the thinking: you still choose and host the AI model",
+      "implementationNote": "Connect it to a locally run or EU-hosted model, and check every step for hidden outside calls"
     }
   ],
   "evidence": "Named case studies include Trendyol, with 700 active workflows in under a year, and StepStone; the public GitHub repository shows over 214,000 stars.",

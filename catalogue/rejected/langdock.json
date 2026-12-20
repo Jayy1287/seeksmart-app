@@ -1,0 +1,8 @@
+{
+  "slug": "langdock",
+  "name": "Langdock",
+  "websiteUrl": "https://langdock.com",
+  "slice": "region-europe",
+  "reason": "Well-made workspace from Berlin with €23.20 Core seats, but it mainly resells the big chat models with shared agents and connectors, close to what a ChatGPT or Claude team plan now gives. It runs on Microsoft Azure, so it does not answer the European control need either. Dust already covers governed company agents.",
+  "checkedAt": "2026-12-20"
+}

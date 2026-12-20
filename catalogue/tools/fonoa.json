@@ -1,0 +1,78 @@
+{
+  "slug": "fonoa",
+  "name": "Fonoa",
+  "vendor": "Fonoa",
+  "websiteUrl": "https://www.fonoa.com",
+  "slice": "region-europe",
+  "categorySlug": "finance",
+  "shortDescription": "VAT and sales tax engine for firms selling in many countries: checks tax IDs, charges, e-invoices and files.",
+  "longDescription": "Fonoa plugs into a company's billing or sales system and handles indirect tax across borders. It checks customers' VAT numbers against official registers, works out the tax on each sale, sends electronic invoices in the form each authority demands in more than 35 countries, and prepares returns. Its AI layer follows rule changes from tax authorities and parliaments, judges which ones affect your business and suggests a response that can be assigned and tracked. Tax and finance teams at fast-growing online firms are the main users. Your tax director or adviser must still approve registrations, returns and how each rule is read.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "acts-in-systems"
+    ],
+    "why": "It is wired to official tax ID registers and government invoice systems and acts on every sale as it happens. An assistant can summarise a VAT rule but cannot validate, report or clear an invoice with an authority.",
+    "assistantInstead": "If you sell in two or three countries at low volume, ask ChatGPT or Claude to explain the rules and have an accountant file."
+  },
+  "bestFor": "Online platforms, software firms and groups charging VAT or sales tax in many countries at high volume",
+  "notFor": "Single-country firms, or small sellers who want a published price and no integration work",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "saas-teams",
+    "travel-and-tourism",
+    "global-teams"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price is published; a demo and quote are needed. Expect integration work on your billing system. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Avalara",
+    "Basware",
+    "Sovos"
+  ],
+  "useCases": [
+    {
+      "slug": "europe-business-operations",
+      "fitScore": 88,
+      "bestFor": "VAT checks, e-invoices and returns across many European countries from one connection",
+      "limitations": "Priced and built for larger firms, not a shop with a few foreign orders",
+      "implementationNote": "List the countries with e-invoice deadlines in the next year and start with those"
+    },
+    {
+      "slug": "tax-compliance",
+      "fitScore": 84,
+      "bestFor": "High-volume online sales that need tax decided on each transaction",
+      "limitations": "Covers indirect tax only, not corporate or payroll tax",
+      "implementationNote": "Run it beside your present calculation for one month and investigate every mismatch"
+    },
+    {
+      "slug": "regulatory-monitoring",
+      "fitScore": 66,
+      "bestFor": "Following VAT and e-invoicing changes that touch your own markets",
+      "limitations": "Covers indirect tax rules only, not employment, product or data law",
+      "implementationNote": "Name one owner per country who decides what to do with each alert"
+    }
+  ],
+  "evidence": "A Forrester study that Fonoa paid for interviewed four customers and modelled a 436% return over three years. In May 2026 Fonoa bought PwC's Indirect Tax Edge software and raised $110 million.",
+  "sources": [
+    "https://www.fonoa.com/",
+    "https://www.fonoa.com/solutions/e-invoicing",
+    "https://www.fonoa.com/solutions/knowledge",
+    "https://www.cityam.com/fonoas-tax-operating-system-delivered-436-roi-for-scaling-global-businesses-independent-study-finds/",
+    "https://www.fonoa.com/resources/blog/fonoa-raises-funding-and-acquires-indirect-tax-edge"
+  ],
+  "checkedAt": "2026-12-20"
+}

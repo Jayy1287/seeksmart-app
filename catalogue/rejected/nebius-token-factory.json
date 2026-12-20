@@ -1,0 +1,8 @@
+{
+  "slug": "nebius-token-factory",
+  "name": "Nebius Token Factory",
+  "websiteUrl": "https://nebius.com/token-factory",
+  "slice": "region-europe",
+  "reason": "Suggested for European data control, but its own documentation says public endpoints give no regional guarantee, can move between places such as eu-north1 and us-central1 without notice, and are not meant for uses that need a fixed region. Only reserved dedicated endpoints fix the location, and the price page refused automated reading. Together AI already covers general open-model hosting.",
+  "checkedAt": "2026-12-20"
+}

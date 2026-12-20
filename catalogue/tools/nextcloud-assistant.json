@@ -1,0 +1,72 @@
+{
+  "slug": "nextcloud-assistant",
+  "name": "Nextcloud Assistant",
+  "vendor": "Nextcloud",
+  "websiteUrl": "https://nextcloud.com/assistant/",
+  "slice": "region-europe",
+  "categorySlug": "knowledge-management",
+  "shortDescription": "Open-source AI inside a self-hosted file, mail and chat suite, able to run on your own hardware.",
+  "longDescription": "Nextcloud is an open-source alternative to Microsoft 365 or Google Workspace that an organisation installs on servers it chooses. The Assistant adds AI to it: summaries of mail threads, translation, transcription of recordings, and answers drawn from files already stored there. Each task can be pointed at a model running on local hardware or at an outside service, and an administrator can turn tasks off one by one. Public administrations, universities and schools are typical users. It needs somebody to run it, and local models need a graphics card with enough memory, so plan for IT time as well as licence cost.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "The AI sits where the files, mail and calls already are, on machines you control, and the code is open to inspection. An administrator decides for each task whether anything may leave the building.",
+    "assistantInstead": "If your files already live in Microsoft or Google and your rules allow it, connecting ChatGPT or Claude to them is much less work."
+  },
+  "bestFor": "Public bodies, schools and firms that already use Nextcloud or plan to leave US office suites",
+  "notFor": "Organisations with nobody to look after a server, or that expect the strongest available model by default",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "education-and-training",
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "German company; the software can be installed anywhere."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "The community version is free to install. Enterprise support starts at 100 users, with Nextcloud Files from €71.29 per user a year; ask which plan covers AI support. Hardware is extra. Checked 20 December 2026.",
+  "integrations": [
+    "DeepL",
+    "OpenAI API",
+    "IBM watsonx.ai"
+  ],
+  "alternatives": [
+    "basebox",
+    "Zeta Alpha"
+  ],
+  "useCases": [
+    {
+      "slug": "european-sovereign-ai",
+      "fitScore": 83,
+      "bestFor": "Private AI inside an office suite you run yourself",
+      "limitations": "Local models need a suitable graphics card, and some add-ons have community support only",
+      "implementationNote": "Switch on one task, such as summaries, with a local model and check speed before adding more"
+    },
+    {
+      "slug": "internal-knowledge-search",
+      "fitScore": 68,
+      "bestFor": "Asking questions about files already stored in Nextcloud",
+      "limitations": "Finds only what is in Nextcloud, not other systems",
+      "implementationNote": "Tidy folder permissions first so people see answers only from files meant for them"
+    }
+  ],
+  "evidence": "Schleswig-Holstein is moving its state administration to Nextcloud and agreed in April 2026 to develop AI for official correspondence with the company, according to a German technology news site.",
+  "sources": [
+    "https://nextcloud.com/assistant/",
+    "https://docs.nextcloud.com/server/stable/admin_manual/ai/app_assistant.html",
+    "https://nextcloud.com/pricing/",
+    "https://borncity.com/news/nextcloud-souveraene-ki-fuer-behoerden-und-milliarden-markt/"
+  ],
+  "checkedAt": "2026-12-20"
+}

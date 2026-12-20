@@ -62,6 +62,13 @@
       "bestFor": "Case workers and engineers searching long German documents.",
       "limitations": "Less suited to teams living in US cloud apps.",
       "implementationNote": "Agree a list of 30 hard searches, including names and compound words, as the acceptance test."
+    },
+    {
+      "slug": "european-sovereign-ai",
+      "fitScore": 81,
+      "bestFor": "German authorities that want search and AI answers inside their own network",
+      "limitations": "Usually needs a project with the vendor or a partner, and no price is public",
+      "implementationNote": "Pair it with a language model you host yourself so questions stay inside too"
     }
   ],
   "evidence": "Germany's Federal Archives built the search of its public digital reading room on iFinder, and its president is quoted on the project page; Audi uses it for its dealer portal.",

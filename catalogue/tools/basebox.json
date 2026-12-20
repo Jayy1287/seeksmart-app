@@ -1,0 +1,69 @@
+{
+  "slug": "basebox",
+  "name": "basebox",
+  "vendor": "basebox GmbH",
+  "websiteUrl": "https://basebox.ai",
+  "slice": "region-europe",
+  "categorySlug": "knowledge-management",
+  "shortDescription": "AI workspace on a server in your own building, able to run with no internet, for hospitals and public bodies.",
+  "longDescription": "basebox is a German system that gives staff document search, chat and small task apps using open models on a server the organisation owns. The company supplies the machine through a hardware partner, or licenses the software for servers you already have, and says delivery takes about three weeks. By default nothing leaves the server, and updates can arrive as an offline package. Access follows your existing user groups, and connectors to other systems are included in the licence. There is also a cloud version run in Germany. Hospitals, councils, health insurers and utilities are its stated buyers. It is not a medical device, so clinicians must check anything used in care.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It works entirely inside the building, even with the internet switched off, and applies your own user rights to internal files. Hosted assistants need a connection and send each question to an outside data centre.",
+    "assistantInstead": "If your documents hold no patient, citizen or security data, a business ChatGPT or Claude plan with file upload will be far cheaper."
+  },
+  "bestFor": "Hospitals, councils and critical infrastructure operators with about 200 or more staff and records that must stay on site",
+  "notFor": "Small teams, or anyone who needs the strongest commercial models for hard reasoning or coding",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "healthcare-operations",
+    "public-sector",
+    "energy-and-utilities",
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "europe"
+    ],
+    "note": "Website in German, English and French; support runs on German weekday hours."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Cloud costs €178 to €490 per person a year, about €240 each for 200 people. A licence for your own hardware starts at €21,569 a year, and the server is bought separately with a compulsory service contract. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Nextcloud Assistant",
+    "Mistral AI",
+    "Zeta Alpha"
+  ],
+  "useCases": [
+    {
+      "slug": "european-sovereign-ai",
+      "fitScore": 86,
+      "bestFor": "Giving staff AI on site, with public prices and no internet link",
+      "limitations": "Uptime is not guaranteed as standard, and support is weekdays only",
+      "implementationNote": "Try the cloud version with harmless files first, then size the server by questions asked at once"
+    },
+    {
+      "slug": "enterprise-knowledge-search",
+      "fitScore": 73,
+      "bestFor": "Searching internal guidelines and policies under existing access rights",
+      "limitations": "Independent tests of its search quality were not found",
+      "implementationNote": "Load one set of current guidelines and have their owners score the answers"
+    }
+  ],
+  "evidence": "A comparison by innFactory, which sells a rival product, names Klinikum Nürnberg and the Leipzig and TU Munich university hospitals as customers. No independent review was found.",
+  "sources": [
+    "https://basebox.ai/preise",
+    "https://basebox.ai/server",
+    "https://basebox.ai/sicherheit",
+    "https://innfactory.ai/de/blog/dsgvo-konforme-ki-plattformen-unternehmen-vergleich-2026/"
+  ],
+  "checkedAt": "2026-12-20"
+}

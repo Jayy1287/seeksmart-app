@@ -1,0 +1,76 @@
+{
+  "slug": "sibill",
+  "name": "Sibill",
+  "vendor": "Sibill S.r.l.",
+  "websiteUrl": "https://sibill.com",
+  "slice": "region-europe",
+  "categorySlug": "finance",
+  "shortDescription": "Italian finance hub: e-invoices through SdI, AI bank matching, cash forecast and entries for the accountant.",
+  "longDescription": "Sibill brings an Italian small company's bank accounts, electronic invoices and due dates into one screen. It sends and collects invoices through SdI, the state exchange every Italian business must use, pairs payments with invoices, sorts spending and shows expected cash. Users can pay suppliers and F24 tax forms from it and put questions about the figures to an agent called Perla. A version for accounting firms, launched in September 2026, proposes the ledger entry for each invoice or bank movement, which the accountant accepts or corrects. A commercialista should confirm entries and filings before they are final.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It is connected to Italy's SdI invoice exchange and your bank feeds, so it can send legal invoices, match payments and propose postings on live data that an assistant cannot see.",
+    "assistantInstead": "To understand an Italian tax deadline or tidy a spreadsheet of invoices you export yourself, ChatGPT or Claude is enough."
+  },
+  "bestFor": "Italian small and mid-sized firms juggling several bank accounts, and accounting offices tired of manual entries",
+  "notFor": "Firms outside Italy, or a sole trader who sends few invoices and needs only a cheap invoicing app",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "retail-and-hospitality",
+    "construction-and-engineering",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "europe"
+    ],
+    "note": "Italian language, Italian e-invoicing and Italian tax forms."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 77,
+  "pricingNote": "From €69 a month (about $77) for young companies and €129 for firms under €1 million in sales, billed a year in advance. Larger companies and accounting offices need a quote. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Agicap",
+    "TeamSystem",
+    "Fatture in Cloud"
+  ],
+  "useCases": [
+    {
+      "slug": "europe-business-operations",
+      "fitScore": 82,
+      "bestFor": "Italian e-invoices, payments and tax due dates seen together",
+      "limitations": "Italy only, and you pay for the year up front",
+      "implementationNote": "Connect every bank account on day one, or the matching will look worse than it is"
+    },
+    {
+      "slug": "cash-flow-forecasting",
+      "fitScore": 76,
+      "bestFor": "Seeing expected cash from real invoices and bank movements",
+      "limitations": "Forecasts depend on due dates being entered correctly",
+      "implementationNote": "Compare its thirty-day forecast with the actual balance for the first two months"
+    },
+    {
+      "slug": "bookkeeping",
+      "fitScore": 74,
+      "bestFor": "Suggesting ledger entries for an Italian accounting office",
+      "limitations": "The accountants' product only launched in September 2026 and lacked annual accounts",
+      "implementationNote": "Trial it on a few simple clients and count how many entries you have to correct"
+    }
+  ],
+  "evidence": "Italian business press reported a €25.6 million round in December 2026 led by state-backed CDP Venture Capital, with clients up from 2,600 to over 6,000 in 18 months. The 95% automation figure is the company's own.",
+  "sources": [
+    "https://sibill.com/pricing/",
+    "https://sibill.com/",
+    "https://www.economyup.it/fintech/startup-fintech/sibill-e-la-contabilita-agentica-i-piani-della-fintech-dopo-un-nuovo-round-da-256-milioni/",
+    "https://forbes.it/2026/12/15/sibill-round-25-milioni-ia-automatizza-contabilita"
+  ],
+  "checkedAt": "2026-12-20"
+}

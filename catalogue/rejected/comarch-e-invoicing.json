@@ -1,0 +1,8 @@
+{
+  "slug": "comarch-e-invoicing",
+  "name": "Comarch e-Invoicing",
+  "websiteUrl": "https://www.comarch.com/trade-and-services/data-management/e-invoicing/",
+  "slice": "region-europe",
+  "reason": "Capable enterprise e-invoicing from Poland, but AI plays a side role (anomaly and fraud flags), price needs a quote and roll-out is a project. Fonoa, Basware and Avalara already cover multi-country invoicing with clearer automation, so it would add a near duplicate.",
+  "checkedAt": "2026-12-20"
+}

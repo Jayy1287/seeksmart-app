@@ -1,0 +1,69 @@
+{
+  "slug": "lighton",
+  "name": "LightOn",
+  "vendor": "LightOn",
+  "websiteUrl": "https://www.lighton.ai",
+  "slice": "region-europe",
+  "categorySlug": "knowledge-management",
+  "shortDescription": "French AI search over contracts, scans and procedures, hosted in Paris or on your own servers.",
+  "longDescription": "LightOn connects an organisation's document stores, reads every file including scans and tables, and answers questions with a link to the page it used. On top of that sit small applications for one job each, such as checking supplier contracts against buying policy or mapping procedures to an ISO 9001 checklist. The company builds its own reading and search models and publishes them openly. Customers choose between shared hosting in Paris, a separate environment there, their own cloud account, or their own servers; LightOn runs and updates the platform in every case. Ministries, regions and industrial firms use it. People should check the linked source before acting on an answer.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It keeps a standing index of a whole archive, scans included, under access rules, with document-reading models made for that job, and can do so on your own servers. An assistant handles a few uploads at a time.",
+    "assistantInstead": "For a handful of contracts or manuals with nothing secret in them, upload them to ChatGPT or Claude and ask there."
+  },
+  "bestFor": "French and European public bodies and industrial firms with large archives that must stay in a chosen location",
+  "notFor": "Small teams with few documents, or buyers who already need an ISO 27001 certificate from the supplier itself",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "manufacturing-and-logistics",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "French company; standard hosting is in Paris, and customers can use their own site instead."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are published, so a quote is needed. Infrastructure is included when LightOn hosts; you pay for graphics servers yourself on site or in your own cloud. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Zeta Alpha",
+    "intraFind iFinder",
+    "basebox"
+  ],
+  "useCases": [
+    {
+      "slug": "european-sovereign-ai",
+      "fitScore": 85,
+      "bestFor": "Moving from shared Paris hosting to your own servers on the same platform",
+      "limitations": "ISO 27001 and the fuller SOC 2 audit were still in progress when checked",
+      "implementationNote": "Choose the hosting option with your security officer before picking the first use case"
+    },
+    {
+      "slug": "enterprise-knowledge-search",
+      "fitScore": 81,
+      "bestFor": "Answering from scanned archives with the source page shown",
+      "limitations": "No public price and no independent accuracy test found",
+      "implementationNote": "Begin with one department's documents and a list of questions whose answers you already know"
+    }
+  ],
+  "evidence": "French financial press reported in June 2026 that it runs in production at about fifteen French public bodies, including ministries and regions, on multi-year contracts.",
+  "sources": [
+    "https://www.lighton.ai/",
+    "https://www.lighton.ai/deployment",
+    "https://bourse.fortuneo.fr/actualites/lighton-s-impose-dans-le-secteur-public-francais-7277648",
+    "https://www.ideal-investisseur.fr/actions-b/lighton-signe-un-contrat-avec-lafnic-pour-une-ia-souveraine/6646.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

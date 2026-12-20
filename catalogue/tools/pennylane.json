@@ -1,0 +1,77 @@
+{
+  "slug": "pennylane",
+  "name": "Pennylane",
+  "vendor": "Pennylane",
+  "websiteUrl": "https://www.pennylane.com",
+  "slice": "region-europe",
+  "categorySlug": "finance",
+  "shortDescription": "French accounting shared by a business and its accountant, with AI entry and approved e-invoicing built in.",
+  "longDescription": "Pennylane puts invoicing, a business account, supplier payments and the ledger in one place, so a French company and its accountant work on the same live books. It reads receipts and supplier bills, suggests categories, matches bank movements and flags duplicates or odd entries. In its Copilot mode a person approves each step; Autopilot handles agreed tasks and leaves exceptions to check. It is registered with the French tax authority as a platform for the electronic invoices that became compulsory to receive in September 2026. The company itself is not an accounting firm, so a chartered accountant should still check and sign off the accounts and tax returns.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "regulated"
+    ],
+    "why": "It is a registered platform for France's compulsory e-invoices and writes straight into the live ledger, bank feed and VAT return. A general assistant can explain the rules but cannot receive a legal invoice or post it.",
+    "assistantInstead": "To understand a French tax term or draft a chasing letter, ChatGPT or Claude is enough; they can also read Pennylane data through its connector."
+  },
+  "bestFor": "French small firms and their accountants who want one shared set of books and compliant e-invoices",
+  "notFor": "Companies outside France, or groups that need one ledger across several countries",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "professional-services",
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "europe"
+    ],
+    "note": "This listing covers the French product and French e-invoicing rules."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 8,
+  "pricingNote": "For a sole trader: €7 a month (about $8) before VAT, €14, €24, or €79 with the accounting module. Larger teams pay more, for example €149 for Premium with 1 to 5 staff. 15-day trial. Checked 20 December 2026.",
+  "integrations": [
+    "Stripe",
+    "Shopify",
+    "PayFit",
+    "Claude",
+    "ChatGPT",
+    "Mistral"
+  ],
+  "alternatives": [
+    "Dext",
+    "Holded",
+    "Accountable"
+  ],
+  "useCases": [
+    {
+      "slug": "europe-business-operations",
+      "fitScore": 89,
+      "bestFor": "French e-invoicing, payments and bookkeeping in one shared system",
+      "limitations": "Built around French rules, so it does not help with other countries' tax",
+      "implementationNote": "Ask your accountant whether they already work in it before choosing a plan"
+    },
+    {
+      "slug": "bookkeeping",
+      "fitScore": 86,
+      "bestFor": "Letting routine French entries post themselves while the accountant handles exceptions",
+      "limitations": "The cheaper plans lack the accounting module, and the Basic plan offers chat support without phone calls back",
+      "implementationNote": "Keep approval switched on for the first two month-ends, then relax it for suppliers that are always right"
+    }
+  ],
+  "evidence": "French technology site Clubic reviewed it in 2026, confirmed its registration with the tax authority for e-invoicing, and found no direct French equivalent for firms that work closely with an accountant.",
+  "sources": [
+    "https://www.pennylane.com/fr/tarifs",
+    "https://www.pennylane.com/fr/intelligence-artificielle",
+    "https://www.clubic.com/avis-603655-avis-pennylane-2026.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

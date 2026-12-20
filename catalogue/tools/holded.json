@@ -1,0 +1,78 @@
+{
+  "slug": "holded",
+  "name": "Holded",
+  "vendor": "Holded (Visma)",
+  "websiteUrl": "https://www.holded.com",
+  "slice": "region-europe",
+  "categorySlug": "finance",
+  "shortDescription": "Spanish all-in-one business software: compliant invoices, AI receipt entry, bank matching and tax forms.",
+  "longDescription": "Holded runs the back office of small Spanish companies: invoices in the VERI*FACTU format, accounting, bank feeds, stock, projects and staff records. Its scanner reads a photographed receipt, works out supplier, date and VAT, and suggests the account to post it to; a second feature proposes which bank payment matches which invoice. It prepares Spanish tax forms such as the 303 and 130 for review and filing, and the outside accountant gets free access to the same books. It belongs to the Visma group and says more than 900,000 people use it. An accountant or tax adviser should review the forms before they go to the tax agency.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "regulated"
+    ],
+    "why": "It issues invoices in the form Spain's tax agency requires, posts entries to a live ledger and prepares the official tax forms from them. An assistant can describe a form but holds none of your bank or invoice records.",
+    "assistantInstead": "To ask how a Spanish tax form works or tidy a quote, ChatGPT or Claude will do; either can also query a Holded account once connected."
+  },
+  "bestFor": "Spanish companies of roughly 2 to 15 people that want invoices, books, stock and projects in one place",
+  "notFor": "Businesses outside Spain, or a freelancer who only sends a few invoices and wants the lowest price",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "professional-services",
+    "ecommerce",
+    "retail-and-hospitality",
+    "construction-and-engineering"
+  ],
+  "regions": {
+    "availability": [
+      "europe"
+    ],
+    "note": "Tax forms and invoice rules are for Spain."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 21,
+  "pricingNote": "Free for one user and 20 invoices a year. Paid from €19 a month (about $21) for freelancers; company plans are €34 to €229 before VAT, half price for the first three months. Corporate tax and SII cost more. Checked 20 December 2026.",
+  "integrations": [
+    "Amazon",
+    "Stripe",
+    "PayPal",
+    "Revolut",
+    "Zapier",
+    "Claude",
+    "ChatGPT"
+  ],
+  "alternatives": [
+    "Pennylane",
+    "TaxDown",
+    "Xero"
+  ],
+  "useCases": [
+    {
+      "slug": "europe-business-operations",
+      "fitScore": 86,
+      "bestFor": "Meeting Spanish invoicing and VAT rules from one system",
+      "limitations": "Useful in Spain only, and key tax features are missing from entry plans",
+      "implementationNote": "Price the second year at full rate, since the first-quarter discount ends"
+    },
+    {
+      "slug": "bookkeeping",
+      "fitScore": 80,
+      "bestFor": "Reading receipts and matching bank payments for a small Spanish firm",
+      "limitations": "Automatic entries are not in the entry plans, and users complain of slow support",
+      "implementationNote": "Invite your accountant at the start so they can correct account choices early"
+    }
+  ],
+  "evidence": "Spanish review site GuiaDeSoftware scored it 8.0 out of 10 in November 2026, with 6.5 for support, and reports 4.2 out of 5 from 2,316 Trustpilot reviews.",
+  "sources": [
+    "https://www.holded.com/pricing",
+    "https://www.holded.com/",
+    "https://www.holded.com/ai-demo",
+    "https://www.guiadesoftware.com/software/holded"
+  ],
+  "checkedAt": "2026-12-20"
+}

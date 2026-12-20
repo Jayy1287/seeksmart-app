@@ -62,6 +62,13 @@
       "bestFor": "Seeing who won past public contracts and which are due to end.",
       "limitations": "This data is a paid add-on and covers public buyers only.",
       "implementationNote": "List ten target buyers and look up their expiring contracts before paying for a full year."
+    },
+    {
+      "slug": "europe-business-operations",
+      "fitScore": 76,
+      "bestFor": "Finding and reading public tenders from several European countries in other languages",
+      "limitations": "Covers selling to public bodies only, not tax or invoicing",
+      "implementationNote": "Save filters for one neighbouring country first and see how many notices really suit you"
     }
   ],
   "evidence": "Vendor sources only: Adecco Sweden says it halved the time spent identifying suitable tenders, and Innofactor and Dedicare give named accounts.",

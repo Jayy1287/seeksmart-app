@@ -1,0 +1,8 @@
+{
+  "slug": "ionos-ai-model-hub",
+  "name": "IONOS AI Model Hub",
+  "websiteUrl": "https://docs.ionos.com/cloud/ai/ai-model-hub",
+  "slice": "region-europe",
+  "reason": "Sound service: its data page says prompts stay in German data centres, are never logged and involve no outside processors. Left out as a near twin of STACKIT, which has the C5 report on its model service. A 2026 comparison calls the IONOS catalogue small and older. First reserve if STACKIT changes.",
+  "checkedAt": "2026-12-20"
+}

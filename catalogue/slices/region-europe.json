@@ -1,0 +1,143 @@
+{
+  "slice": "region-europe",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most here in two places: keeping sensitive work on servers a European organisation controls, and handling invoices, VAT and books under each country's own rules. 'European' is a label to check, since some services promise no processing location unless you pick a special address or plan. No single tool covers every country's tax rules well, so small firms usually do best with a strong local product, and an accountant or lawyer still signs off.",
+  "useCases": [
+    {
+      "slug": "european-sovereign-ai",
+      "outcome": "Staff can use AI on confidential records, and you can show an auditor exactly where the data went and who could reach it.",
+      "painPoints": [
+        "Staff paste patient, client or citizen details into public chat tools because nothing approved exists",
+        "Suppliers say 'EU hosted' but the contract does not promise where work is processed",
+        "Legal and security checks stall every AI project for months"
+      ],
+      "requiredInputs": [
+        "A list of the records involved and how sensitive each type is",
+        "Your rules on location, ownership and professional secrecy",
+        "The name of whoever will run it: your IT team, a partner or the supplier"
+      ],
+      "successMetrics": [
+        "Share of staff using the approved tool instead of public ones",
+        "Share of data flows with a written processing location",
+        "Answers judged correct on a fixed set of your own questions"
+      ],
+      "implementationSteps": [
+        "Sort the work into three groups: may leave the EU, must stay in the EU, must stay in the building",
+        "Ask each supplier in writing where processing, support access and account data sit",
+        "Test two options with harmless documents and the same questions",
+        "Get sign-off from data protection and staff representatives, then open it to one team"
+      ],
+      "effortLevel": "HIGH",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-3 months",
+      "asks": [
+        "We are a hospital and nurses want to use AI but patient details cannot leave the building",
+        "My boss says we are not allowed to use American AI, what else is there",
+        "Can I have something like ChatGPT on our own computer in the office",
+        "The council wants help with letters but people's data must stay in the country",
+        "I am a lawyer and I cannot put client files on some website",
+        "How do I know where my documents go when I ask the AI something",
+        "Our customers ask us to prove their data stays in Europe",
+        "We have no internet on site and still want to search our manuals by asking questions"
+      ]
+    },
+    {
+      "slug": "europe-business-operations",
+      "outcome": "Invoices arrive and leave in the form each country demands, the books stay current, and tax dates are not missed.",
+      "painPoints": [
+        "Each country wants a different electronic invoice, on a different date",
+        "Receipts and supplier bills are typed in by hand at month end",
+        "Selling abroad brings VAT numbers, rates and returns nobody in the firm understands"
+      ],
+      "requiredInputs": [
+        "The countries where you sell, buy and are registered for VAT",
+        "Three months of sales and supplier invoices",
+        "Your accountant's name and the software they use"
+      ],
+      "successMetrics": [
+        "Invoices rejected by a customer or tax authority",
+        "Days from month end to finished books",
+        "Share of entries accepted without correction"
+      ],
+      "implementationSteps": [
+        "Ask your accountant which e-invoice dates apply to you and which software they accept",
+        "Pick a local product if you trade in one country, or a tax engine if you sell in many",
+        "Run one month beside your old method and compare every difference",
+        "Let safe entries post automatically only after two clean months"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-8 weeks",
+      "asks": [
+        "They say I cannot send my invoices as a PDF any more, what do I do now",
+        "I sell online to Germany, France and Spain and I have no idea what VAT to charge",
+        "My accountant keeps asking for receipts I have lost",
+        "I spend every Sunday typing bills into the computer",
+        "A customer in another country sent back my invoice because the format was wrong",
+        "How do I check that a foreign customer's VAT number is real",
+        "I want to know if I can pay the tax bill next month without guessing",
+        "We want to sell to town halls abroad but cannot read the paperwork",
+        "Our parcels to Britain get stuck because of the customs forms"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "get-ready-for-electronic-invoices",
+      "name": "Get ready for electronic invoices",
+      "description": "Move from PDF and paper bills to the structured invoices your country requires, and use the cleaner data to fill the books automatically.",
+      "painPoint": "Deadlines differ by country, and firms that ignore them risk rejected invoices, late payment and fines.",
+      "expectedBenefit": "Invoices accepted first time and far less typing at month end.",
+      "startingPoint": "Ask your accountant which dates apply, then send and receive five real invoices through one local product.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-8 weeks",
+      "successMetrics": [
+        "Share of invoices accepted first time",
+        "Hours spent typing bills each month",
+        "Days taken to close the month"
+      ],
+      "businessFunction": "finance",
+      "industries": [
+        "finance-and-accounting",
+        "professional-services",
+        "retail-and-hospitality",
+        "ecommerce"
+      ],
+      "useCases": [
+        "europe-business-operations",
+        "bookkeeping",
+        "accounts-payable-automation"
+      ]
+    },
+    {
+      "slug": "give-staff-ai-that-keeps-data-in-europe",
+      "name": "Give staff AI that keeps data in Europe",
+      "description": "Replace unapproved chat tools with one approved service that runs in a European data centre or on your own server, starting with internal guidelines and letters.",
+      "painPoint": "Staff already use public tools with confidential details because the organisation offers nothing else.",
+      "expectedBenefit": "Safe everyday help for staff, and clear answers when an auditor or patient asks where data goes.",
+      "startingPoint": "Choose one department and one set of non-personal documents, and compare a hosted European option with one on your own server.",
+      "effortLevel": "HIGH",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-3 months",
+      "successMetrics": [
+        "Weekly users of the approved tool",
+        "Answers rated correct by document owners",
+        "Confidentiality incidents reported"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "public-sector",
+        "healthcare-operations",
+        "legal-services",
+        "finance-and-accounting"
+      ],
+      "useCases": [
+        "european-sovereign-ai",
+        "enterprise-knowledge-search",
+        "internal-knowledge-search"
+      ]
+    }
+  ],
+  "gaps": "No independent test compares European-run AI systems for answer quality, so location and ownership are far better evidenced than performance. Nothing for the Nordics' small firms, Portugal, Greece or the Baltics was searched for. One Polish search showed national e-invoicing software but no clear AI evidence. EU product, packaging and deforestation rules for small makers turned up no convincing tool in one search. Nebius and Scaleway price pages refused automated reading; Nebius was rejected because its shared service guarantees no region. IONOS, Infomaniak and OVHcloud are reserves for hosting, and OVHcloud was not assessed. Prices for DATEV, Silverfin, LightOn and Fonoa could not be found."
+}

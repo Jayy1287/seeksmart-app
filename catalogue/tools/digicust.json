@@ -67,6 +67,13 @@
       "bestFor": "Reading multi-page trade documents into structured data",
       "limitations": "Only suited to customs and shipping papers",
       "implementationNote": "Start by email forwarding before building an API link"
+    },
+    {
+      "slug": "europe-business-operations",
+      "fitScore": 74,
+      "bestFor": "Preparing customs declarations between the EU, UK and Switzerland",
+      "limitations": "Useful only if you move goods across a customs border",
+      "implementationNote": "Test it on past shipments whose declarations were accepted, and compare the codes"
     }
   ],
   "evidence": "Trade magazine Logistik Heute covered its entry into Germany and links with customs software firms; the Wackler figure of 16,000 automated declarations in three months comes from Digicust.",

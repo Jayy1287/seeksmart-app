@@ -1,0 +1,70 @@
+{
+  "slug": "stackit-ai-model-serving",
+  "name": "STACKIT AI Model Serving",
+  "vendor": "Schwarz Digits",
+  "websiteUrl": "https://stackit.com/en/products/data-ai/stackit-ai-model-serving",
+  "slice": "region-europe",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Pay-per-use open AI models run in Germany by the Lidl and Kaufland group's cloud, with a BSI C5 audit report.",
+  "longDescription": "STACKIT is the cloud business of the Schwarz Group, which owns Lidl and Kaufland. Its model service gives developers a small set of open language and embedding models, including Gemma, Qwen, Llama, GPT-OSS and an Aleph Alpha model, through the same request format OpenAI uses. Work is processed in the German region and billed per token in euros. The service is listed in STACKIT's C5 Type 2 audit, the cloud security standard set by Germany's federal security office, which shortens supplier checks for public bodies and health or finance firms. It is a building block: your own team or an integrator must connect it to an application that staff can use.",
+  "edge": {
+    "types": [
+      "regulated",
+      "acts-in-systems"
+    ],
+    "why": "It is covered by a BSI C5 Type 2 report and ISO 27001, 27017 and 27018 certificates under a German owner. That paper trail, plus processing fixed to one German region, is what regulated buyers must show an auditor.",
+    "assistantInstead": "For staff who only need help with writing or analysis of non-sensitive material, a business ChatGPT or Claude plan is simpler than building on an API."
+  },
+  "bestFor": "German and Austrian public bodies and regulated companies with developers who need audited, German-run model hosting",
+  "notFor": "Teams wanting the newest or widest range of models, or a finished chat tool for staff",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "healthcare-operations",
+    "finance-and-accounting",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "europe"
+    ],
+    "note": "Models run in the German region (EU01) and prices are in euros."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Per million tokens: most chat models €0.45 in and €0.65 out, GPT-OSS 20B €0.15 and €0.25, the largest Qwen model €1.50 and €1.75. No base fee is shown in the model price table. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Scaleway Generative APIs",
+    "IONOS AI Model Hub",
+    "Mistral AI"
+  ],
+  "useCases": [
+    {
+      "slug": "european-sovereign-ai",
+      "fitScore": 87,
+      "bestFor": "Passing German security and procurement checks for AI hosting",
+      "limitations": "A short list of models, and you must build or buy the application on top",
+      "implementationNote": "Ask for the C5 report early, since your auditor will want to read it"
+    },
+    {
+      "slug": "model-hosting",
+      "fitScore": 70,
+      "bestFor": "Steady workloads on well-known open models at flat euro prices",
+      "limitations": "Few models and prices above the cheapest hosts",
+      "implementationNote": "Compare answer quality on your own examples, because only a handful of models are offered"
+    }
+  ],
+  "evidence": "STACKIT's certificate page lists AI Model Serving in its C5 Type 2 scope. Baden-Württemberg's government named STACKIT as the sovereign cloud partner for its F13 assistant for state employees.",
+  "sources": [
+    "https://stackit.com/en/products/data-ai/stackit-ai-model-serving",
+    "https://stackit.com/en/why-stackit/benefits/certificates",
+    "https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/mit-dem-neuen-f13-in-die-verwaltung-der-zukunft",
+    "https://dev.to/valeria_bernhardt_c9473b7/choosing-an-eu-hosted-inference-provider-a-2026-comparison-5d5h"
+  ],
+  "checkedAt": "2026-12-20"
+}

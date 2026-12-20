@@ -1,0 +1,8 @@
+{
+  "slug": "invopop",
+  "name": "Invopop",
+  "websiteUrl": "https://invopop.com",
+  "slice": "region-europe",
+  "reason": "Strong e-invoicing interface for developers, with public prices (€500 a month plus €300 for each extra country) and Mews and Payhawk as customers. Rejected because it is rules-based invoice plumbing with no AI at its core, so it does not belong in a catalogue of AI products.",
+  "checkedAt": "2026-12-20"
+}
