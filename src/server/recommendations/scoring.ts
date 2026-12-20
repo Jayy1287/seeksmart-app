@@ -1,5 +1,5 @@
 import { resolveMediaUrl } from "@/lib/media";
-import { buildSearchIndex, searchIndex, tokenize } from "@/server/catalogue/search";
+import { buildSearchIndex, searchIndex, stem, tokenize } from "@/server/catalogue/search";
 import { UNKNOWN_REGION_POINTS, isOfferedIn, mayNotBeOffered } from "@/shared/catalogue";
 import {
   AUDIT_RULE_VERSION,
@@ -108,8 +108,12 @@ function matchProblem(problem: string | undefined, dataset: AuditDataset) {
     { text: opportunity.useCases.flatMap(({ asks }) => asks).join(" "), weight: 1 }
   ]);
   const hits = searchIndex(index, problem);
-  // One shared word out of several is a weak sign, even on the best hit.
-  const wordsNeeded = Math.min(new Set(tokenize(problem)).size, 2);
+  // One shared word out of several is a weak sign, even on the best hit. Words
+  // no opportunity uses say nothing either way, so they do not count.
+  const knownWords = new Set(
+    tokenize(problem).map(stem).filter((term) => index.documentFrequency.has(term))
+  );
+  const wordsNeeded = Math.min(knownWords.size, 2);
   return hits.length > 0
     ? new Map(
         hits.map(({ item, matchedTerms, score }) => [

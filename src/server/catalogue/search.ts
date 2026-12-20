@@ -25,18 +25,20 @@ export type SearchHit<T> = {
 
 const K1 = 1.2;
 const B = 0.6;
+/** How strongly an answer that covers more of the question is preferred. */
+const COVERAGE = 0.5;
 
 const stopWords = new Set(
   (
     "a about afford again ai all always am an and any anyone are as at be because been " +
-    "before being best but by can cannot could d did didn do does doesn don else " +
-    "even every few for from get good got had has have he help her him his how i " +
+    "before being best but by can cannot could d day days did didn do does doesn doing don done else " +
+    "even every few for from get good got had happen happens has have he help her him his how i " +
     "if in into is isn it its just keep know let like ll looking lot lots m make " +
-    "many me more most much my myself need never no not now of off often on one " +
-    "only or other our out over re s same she since so some something still such t " +
+    "many me month more most much my myself need never no not now of off often on one " +
+    "only or other our out over re s said same say says see seeing she since so some something still such t " +
     "take takes than that the their them then there these they thing this those " +
     "through to too tool tools try trying until up us use using ve very want way " +
-    "we were what when where which while who why will with without won would yet " +
+    "we week weeks were what when where which while who why will with without won would yet " +
     "you your"
   ).split(" ")
 );
@@ -124,7 +126,8 @@ export function searchIndex<T>(
       matchedTerms.push(word);
     }
     if (score > 0) {
-      hits.push({ item: index.items[position], matchedTerms, score });
+      const covered = matchedTerms.length / queryTerms.size;
+      hits.push({ item: index.items[position], matchedTerms, score: score * covered ** COVERAGE });
     }
   });
 

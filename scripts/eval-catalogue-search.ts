@@ -15,7 +15,9 @@ import { getAuditDataset } from "@/server/recommendations/queries";
 import { scoreAudit } from "@/server/recommendations/scoring";
 import type { AuditInput } from "@/shared/recommendations/audit";
 
-const cases: Array<[problem: string, accepted: string[]]> = [
+type Case = [problem: string, accepted: string[]];
+
+const cases: Case[] = [
   // Office and online business.
   ["answer customer emails faster", ["customer-support", "help-desk-automation", "ai-customer-service-agents"]],
   ["customers wait too long for a reply", ["customer-support", "help-desk-automation", "ai-customer-service-agents"]],
@@ -55,6 +57,56 @@ const cases: Array<[problem: string, accepted: string[]]> = [
   ["translate court hearings into Hindi", ["indian-language-ai"]]
 ];
 
+// Written once all research was in and before the search was tuned, then never
+// used to choose a word or a weight. A change that helps only `cases` is overfitted.
+const unseenCases: Case[] = [
+  ["my truck drivers waste fuel driving back and forth", ["route-optimisation", "vehicle-and-fleet-safety"]],
+  ["our machines break down without warning", ["predictive-maintenance"]],
+  ["guests ask the hotel the same things at midnight", ["guest-service"]],
+  ["restaurant throws away too much food", ["restaurant-operations"]],
+  ["I want to learn Spanish by talking", ["language-learning"]],
+  ["marking sixty essays every weekend", ["marking-and-feedback"]],
+  ["my daughter is struggling with maths", ["tutoring", "learning-support-needs"]],
+  ["find grants for our charity", ["grants-and-fundraising"]],
+  ["is this photo fake", ["fact-checking-and-verification"]],
+  ["what plant is this", ["identify-nature-and-objects", "home-and-garden"]],
+  ["podcast recording has background noise", ["audio-cleanup"]],
+  ["turn a long podcast into short clips", ["clip-repurposing"]],
+  ["music for my youtube video without copyright trouble", ["music-generation"]],
+  ["retouch hundreds of wedding photos", ["photo-editing"]],
+  ["design a logo", ["vector-and-logo-design"]],
+  ["photos of my clothes on models without a photo shoot", ["product-photography"]],
+  ["patients do not turn up to appointments", ["patient-access", "appointment-businesses"]],
+  ["I sleep badly", ["sleep-and-chronic-conditions"]],
+  ["feeling anxious and cannot get a therapist", ["mental-wellbeing"]],
+  ["count calories from a picture of my plate", ["nutrition-tracking"]],
+  ["someone is using stolen cards in my shop", ["returns-and-order-fraud", "fraud-detection"]],
+  ["check if a supplier is on a sanctions list", ["identity-and-aml", "third-party-risk"]],
+  ["employees click on scam emails", ["phishing-and-email-security"]],
+  ["stock runs out or sits unsold", ["demand-forecasting"]],
+  ["should I change my prices", ["dynamic-pricing", "revenue-management"]],
+  ["will we have enough cash next month", ["cash-flow-forecasting"]],
+  ["plan staff shifts for two cafes", ["workforce-scheduling"]],
+  ["write a bid for a government tender", ["proposal-and-rfp-response"]],
+  ["too many emails in my inbox", ["email-management"]],
+  ["find a job abroad and fix my CV", ["job-search"]],
+  ["inspect a roof without climbing", ["drone-inspection"]],
+  ["how much is my house worth", ["property-valuation"]],
+  ["show buyers an empty flat with furniture", ["property-marketing", "interior-and-space-visualisation"]],
+  ["workers not wearing helmets on site", ["site-progress-and-safety"]],
+  ["report our carbon emissions", ["carbon-accounting"]],
+  ["electricity bill at the factory is too high", ["energy-optimisation"]],
+  ["has someone already invented this", ["patent-and-trademark-search"]],
+  ["new regulations keep catching us out", ["regulatory-monitoring"]],
+  ["interview transcripts need sorting into themes", ["qualitative-analysis", "research-synthesis", "user-research"]],
+  ["speak to customers in Arabic", ["arabic-language-ai"]],
+  ["put subtitles and another language on our training video", ["video-localization", "voice-dubbing"]],
+  ["claims for damaged cars take weeks", ["claims-processing"]],
+  ["server went down and nobody knows why", ["incident-response"]],
+  ["our old COBOL system needs replacing", ["legacy-modernisation"]],
+  ["cracks in parts are missed on the production line", ["visual-inspection"]]
+];
+
 // The boxes say "a small online shop that wants better marketing", so only the
 // typed problem can lead the audit to the right place.
 const misleadingBoxes: AuditInput = {
@@ -76,7 +128,7 @@ const misleadingBoxes: AuditInput = {
   pilotTimeline: "2 weeks"
 };
 
-async function evalAudit() {
+async function evalAudit(set: Case[]) {
   const dataset = await getAuditDataset();
   const covered = new Set(
     dataset.opportunities.flatMap(({ useCases }) => useCases.map(({ slug }) => slug))
@@ -86,7 +138,7 @@ async function evalAudit() {
   let total = 0;
 
   console.log("\nAudit, with boxes ticked for something else");
-  for (const [problem, accepted] of cases) {
+  for (const [problem, accepted] of set) {
     if (!accepted.some((slug) => covered.has(slug))) continue;
     total += 1;
     const top = scoreAudit({ ...misleadingBoxes, problem }, dataset).topOpportunities;
@@ -100,13 +152,13 @@ async function evalAudit() {
   console.log(`audit first ${first}/${total}, top three ${topThree}/${total}`);
 }
 
-async function main() {
+async function evalSearch(set: Case[]) {
   const catalogue = await getCatalogue();
   let first = 0;
   let topThree = 0;
   let total = 0;
 
-  for (const [problem, accepted] of cases) {
+  for (const [problem, accepted] of set) {
     if (!accepted.some((slug) => catalogue.useCasesBySlug.has(slug))) {
       console.log(`skip ${problem} (no accepted use case in this database)`);
       continue;
@@ -122,7 +174,14 @@ async function main() {
   }
 
   console.log(`\nRight answer first: ${first}/${total}. In the top three: ${topThree}/${total}.`);
-  await evalAudit();
+}
+
+async function main() {
+  for (const [name, set] of [["Known problems", cases], ["Unseen problems", unseenCases]] as const) {
+    console.log(`\n== ${name}`);
+    await evalSearch(set);
+    await evalAudit(set);
+  }
 }
 
 main()
