@@ -1,8 +1,8 @@
 # Putting the catalogue live
 
-Rehearsed from start to finish on 2026-12-20 against a local copy of the old schema and the
-old 276 tools. Every step can be run again if it stops halfway. Each one changes production,
-so get the owner's approval first.
+**Done on 2026-12-20, except the logos (step 6).** Kept as the record, and as the way to
+publish later updates (steps 1, 5 and 7). Each step changes production, so get the owner's
+approval first.
 
 The order matters. Vercel builds `main` as soon as it is pushed, and the new code reads
 columns the live database does not have yet. So the new columns go in before the push, and
@@ -33,8 +33,19 @@ the rest of the database changes after it.
 4. **Finish the database changes.** `npx prisma migrate deploy` clears the invented fit
    scores and derives each tool's top fit.
 
-5. **Load the catalogue.** `npm run db:seed:catalogue` (4 seconds locally, longer over the
-   network). Expect 1,045 tools loaded and 129 archived. Nothing is deleted.
+5. **Load the catalogue.** The plain loader needs hours over a slow link, so load a local
+   copy and send the result in one transaction. It takes about a minute. Run it without
+   `--commit` first: that does everything and rolls back.
+
+   ```sh
+   createdb seeksmart_publish
+   export TARGET_URL="$DIRECT_URL" LOCAL_URL=postgresql://localhost/seeksmart_publish
+   bash scripts/publish-catalogue.sh
+   bash scripts/publish-catalogue.sh --commit
+   ```
+
+   Expect 1,045 tools published and 129 archived. No tool is deleted, and users, likes and
+   audits are not touched. Later catalogue updates go out the same way.
 
 6. **Logos, in this order.** Upload first, or the pages link to files that are not there.
    Needs `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY`, which are not in `.env`.

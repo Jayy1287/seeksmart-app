@@ -40,8 +40,7 @@ batch in a new turn. One slice costs roughly 300,000 tokens and 10 to 30 minutes
 5. [x] MCP discovery from a plain-language problem, by industry and region
        (`seeksmart_discover`). Run `npm run eval:search` again once research is finished
 6. [x] Audit and site: industry, region and "why not just ChatGPT?" (`/discover`)
-7. [ ] Logos and full checks are done. Production: follow [GO_LIVE.md](GO_LIVE.md)
-       (needs the owner's approval)
+7. [x] Live since 2026-12-20. Logo upload is still open: [GO_LIVE.md](GO_LIVE.md), step 6
 
 ## Decisions
 - Unit of work is a slice: one job area, industry or region, 13 to 16 tools at most.
