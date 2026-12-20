@@ -177,7 +177,9 @@ Admin role:
 - Google accounts whose email is in `ADMIN_EMAILS` get effective admin access.
 - There is also legacy password admin auth through `ADMIN_PASSWORD` and `ADMIN_SESSION_SECRET`.
 
-### Tool Catalogue (v2)
+### Tool Catalogue (v2, being replaced)
+
+The current catalogue lives in `catalogue/`; start with `catalogue/README.md`. This section describes the older files, kept until the new catalogue is live.
 
 The catalogue has two layers:
 

@@ -204,14 +204,16 @@ request.
 
 ## 10. Catalogue pipeline
 
-Research JSON -> `merge-tool-research.mjs` (validate, dedupe) ->
-`prisma/data/tools-v2.json` -> `seed-tools-v2.ts` -> Postgres. Separate scripts
-fetch logos, capture screenshots and upload both to Supabase Storage.
+`catalogue/tools/*.json` (one file per tool, held to `catalogue/STANDARD.md`) ->
+`scripts/catalogue.mjs check` (validate) -> `npm run db:seed:catalogue` -> Postgres.
+Every step of the load is an upsert, so an interrupted run continues when run again.
+`catalogue/rejected/` records what was turned down and why; the loader archives those
+tools and their old links lead to the category. Separate scripts fetch logos, capture
+screenshots and upload both to Supabase Storage.
 
-186 tools come from this researched file and 90 from the thinner base seed in
-`prisma/seed.ts`. The base tools' fits live in `prisma/data/base-tool-fits.json`
-with their sources, check date and any removed mappings. `npm run db:seed` loads
-them, and `npm run db:seed:fits` updates them without reseeding. Prices were checked in October 2026 and nothing refreshes them.
+Prices were checked in December 2026 and nothing refreshes them. The older files
+(`prisma/data/tools-v2.json`, `base-tool-fits.json`, `seed-tools-v2.ts`) stay as a way
+back until the new catalogue is live.
 
 ## 11. Quality checks
 

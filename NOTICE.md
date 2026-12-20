@@ -10,7 +10,7 @@ Commercial licences on other terms are available from the maintainer. Contact se
 
 ## 2. Catalogue dataset: CC BY-NC-SA 4.0
 
-The researched tool catalogue in [`prisma/data/`](prisma/data/) (tool write-ups, pricing notes, best-for and not-for guidance, use-case fits, alternatives and the base seed content in `prisma/seed.ts`) is a database of editorial content, not code. It is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (see [prisma/data/LICENSE](prisma/data/LICENSE)). You may reuse and adapt it for non-commercial purposes with attribution to SeekSmart and under the same licence. Commercial use of the dataset requires permission from the maintainer.
+The researched tool catalogue in [`catalogue/`](catalogue/) and [`prisma/data/`](prisma/data/) (tool write-ups, pricing notes, best-for and not-for guidance, use-case fits, alternatives and the base seed content in `prisma/seed.ts`) is a database of editorial content, not code. It is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (see [prisma/data/LICENSE](prisma/data/LICENSE)). You may reuse and adapt it for non-commercial purposes with attribution to SeekSmart and under the same licence. Commercial use of the dataset requires permission from the maintainer.
 
 ## 3. Brand: all rights reserved
 

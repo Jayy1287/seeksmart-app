@@ -19,7 +19,7 @@ npm install
 cp .env.example .env              # fill in DATABASE_URL and DIRECT_URL at minimum
 npx prisma migrate deploy
 npm run db:seed                   # taxonomy and the base catalogue
-npx tsx prisma/seed-tools-v2.ts   # the researched catalogue (optional, takes a few minutes)
+npm run db:seed:catalogue         # the researched catalogue (optional, takes a few minutes)
 npm run dev
 ```
 
@@ -67,7 +67,7 @@ Dependency direction is `app -> features/server -> shared/lib`. UI components ne
 
 ## Adding or correcting tools in the catalogue
 
-The catalogue is data, not code. Edit `prisma/data/tools-v2.json`, or open an issue with the correction, and run `node scripts/merge-tool-research.mjs` to validate. Fits for the 90 base tools are in `prisma/data/base-tool-fits.json`; check them with `npm run test:catalogue`. Never estimate a fit score: leave the use case out until someone has assessed it. Every entry needs a source URL for pricing claims. By contributing catalogue content you license it under CC BY-NC-SA 4.0 with the rest of the dataset.
+The catalogue is data, not code. Read `catalogue/STANDARD.md`, edit the tool's file in `catalogue/tools/`, or open an issue with the correction, and run `node scripts/catalogue.mjs check` to validate. Never estimate a fit score: leave the use case out until someone has assessed it. Every entry needs a source URL for pricing claims. By contributing catalogue content you license it under CC BY-NC-SA 4.0 with the rest of the dataset.
 
 ## Code of conduct
 

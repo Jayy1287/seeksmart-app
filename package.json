@@ -2,7 +2,7 @@
   "name": "seeksmart-app",
   "version": "0.1.0",
   "private": true,
-  "description": "Open-source AI tool directory and rules-based AI readiness audit for small businesses.",
+  "description": "Open-source directory of specialised AI tools, with an audit and an MCP server that find the right one for a task.",
   "license": "AGPL-3.0-only",
   "homepage": "https://seeksmart.in",
   "repository": {

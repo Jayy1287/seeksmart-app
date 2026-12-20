@@ -1,6 +1,6 @@
 # SeekSmart
 
-**Find the right AI workflow first, then the tool.** SeekSmart is an open-source directory of 276 researched AI tools and a rules-based AI readiness audit for small businesses: online stores, local shops and restaurants, and small service firms. Live at [seeksmart.in](https://seeksmart.in).
+**Find the right AI workflow first, then the tool.** SeekSmart helps people find the specialised AI tool for a task, including people who do not yet know AI can help. It lists about 1,000 tools, and each one does something a general assistant such as ChatGPT or Claude cannot do alone. Live at [seeksmart.in](https://seeksmart.in).
 
 [![CI](https://github.com/Jayy1287/seeksmart-app/actions/workflows/ci.yml/badge.svg)](https://github.com/Jayy1287/seeksmart-app/actions/workflows/ci.yml)
 [![License: AGPL-3.0](https://img.shields.io/badge/code-AGPL--3.0-blue.svg)](LICENSE)
@@ -8,9 +8,10 @@
 
 ## What it does
 
-- **Tool directory.** 276 AI tools across 22 categories, each with a researched write-up, checked pricing, who it is for and who it is not for, integrations, use-case fit scores, and alternatives. Filter by category, pricing and use case.
+- **Tool directory.** About 1,000 specialised tools across 40 categories, 33 industries and 11 regions, each with a researched write-up, the reason not to just ask an assistant, checked pricing, who it is for and who it is not for, integrations, use-case fit scores, and alternatives. Filter by category, pricing and use case.
 - **AI audit.** An 11-step wizard that asks about the business, its systems and its pain points, then ranks AI opportunities with a deterministic rules engine (no LLM in the loop) and produces a pilot plan with recommended tools. Results get a permanent URL.
-- **Guides.** Use-case pages, industry guides for the three focus verticals, opportunity write-ups, playbooks and a published methodology.
+- **Guides.** Use-case pages, industry guides, opportunity write-ups, playbooks and a published methodology.
+- **Discovery.** Describe a problem in everyday words at `/discover` and get the jobs AI can do, with tools for each. It is ranked search, so it costs nothing per question.
 - **MCP server.** Claude and other AI assistants can search, open and compare the catalogue directly at `https://www.seeksmart.in/api/mcp`. Setup in [docs/MCP.md](docs/MCP.md).
 - **Accounts.** Google and magic-link sign-in to save audits and like tools. An admin workspace reviews submissions and edits the catalogue.
 
@@ -31,7 +32,7 @@ npm install
 cp .env.example .env               # set DATABASE_URL and DIRECT_URL at minimum
 npx prisma migrate deploy
 npm run db:seed                    # taxonomy, use cases, opportunities, base catalogue
-npx tsx prisma/seed-tools-v2.ts    # researched catalogue (a few minutes against a remote DB)
+npm run db:seed:catalogue          # the catalogue in catalogue/ (a few minutes against a remote DB)
 npm run dev                        # http://localhost:3000
 ```
 
@@ -69,7 +70,8 @@ src/features/   UI modules by domain (home, tools, audit, admin, ...)
 src/server/     queries, mutations, scoring engine, mappers (server only)
 src/shared/     types shared by client and server
 src/lib/        framework helpers (prisma, site config, media, structured data)
-prisma/         schema, migrations, seeds and the catalogue dataset
+catalogue/      the tools: one JSON file each, with the listing standard and taxonomy
+prisma/         schema, migrations and seeds
 scripts/        catalogue pipeline, media sync, smoke test
 docs/           architecture, API contract, design system, product plan
 ```
@@ -84,9 +86,11 @@ Dependency direction is `app -> features/server -> shared/lib`. UI components ne
 | `npm run lint` / `npm run typecheck` | ESLint, `next typegen` + `tsc` |
 | `npm run test:recommendations` | Unit tests for the audit scoring engine |
 | `npm run test:mcp` | MCP server tests through a real client (no database needed) |
-| `npm run eval:search` | Scores catalogue search on 24 plain-language problems (reads the database) |
+| `npm run eval:search` | Scores catalogue search on 80 plain-language problems (reads the database) |
 | `npm run test:smoke` | Fetches the main routes of a running instance (`SMOKE_BASE_URL`) |
 | `npm run db:seed` | Base seed |
+| `npm run db:seed:catalogue` | Loads `catalogue/`; safe to run again |
+| `node scripts/catalogue.mjs check` | Validates every catalogue file |
 | `npx prisma studio` | Browse the database |
 
 ## Deploying
@@ -104,7 +108,7 @@ Issues and pull requests are welcome, from typo fixes to catalogue corrections t
 ## Licence
 
 - **Code:** [GNU AGPL-3.0-only](LICENSE). Run it, change it, self-host it; if you offer a modified version as a service, share the source. Commercial licences on other terms are available from the maintainer.
-- **Catalogue dataset** (`prisma/data/`, seed content): [CC BY-NC-SA 4.0](prisma/data/LICENSE).
+- **Catalogue dataset** (`catalogue/`, `prisma/data/`, seed content): [CC BY-NC-SA 4.0](prisma/data/LICENSE).
 - **SeekSmart name and logo:** all rights reserved.
 - **Third-party logos and screenshots:** property of their owners, not distributed here.
 

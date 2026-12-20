@@ -55,7 +55,7 @@ export function SiteFooter() {
 
         <div className="grid gap-10 py-14 sm:grid-cols-3 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <p className="hidden max-w-xs text-sm leading-6 text-white/50 md:block">
-            Rules-based audits, researched tools, and pilot plans for small businesses.
+            Specialised AI tools for almost any task, each checked for what a general assistant cannot do.
           </p>
           {groups.map((group) => (
             <nav aria-label={group.heading} className="flex flex-col gap-3" key={group.heading}>
