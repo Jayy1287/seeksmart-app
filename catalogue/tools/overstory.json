@@ -56,10 +56,11 @@
       "implementationNote": "Have arborists check a random sample of flagged trees on the ground before changing the plan."
     }
   ],
-  "evidence": "Vendor sources only: Overstory reports 48 percent fewer vegetation outages year over year at Hydro Ottawa and says six of North America's ten largest utilities use it.",
+  "evidence": "A Hydro Ottawa vice president reports in T&D World that tree-contact outages fell 44% against the two years before a 2022 storm; the utility calls the results preliminary.",
   "sources": [
     "https://www.overstory.com/",
-    "https://www.aap.com.au/aapreleases/cision20260421ae40056/"
+    "https://www.aap.com.au/aapreleases/cision20260421ae40056/",
+    "https://www.tdworld.com/vegetation-management/article/55373019/the-trees-are-winning-hydro-ottawa-is-using-remote-sensing-to-fight-back"
   ],
   "checkedAt": "2026-12-20"
 }

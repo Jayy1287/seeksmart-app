@@ -60,10 +60,11 @@
       "implementationNote": "Agree which treatments need a consultation first and make the agent pass those calls to staff."
     }
   ],
-  "evidence": "Vendor sources only: Zenoti says 30,000 businesses in over 50 countries use it and that its phone agent turns one in three missed calls into bookings; review sites blocked our checks.",
+  "evidence": "Trustpilot shows 4.4 out of 5 from 275 reviews, praising onboarding help and breadth, though 13% gave one star and some report slow support; its AI call results remain the vendor's own claim.",
   "sources": [
     "https://www.zenoti.com/pricing-zenoti",
-    "https://www.zenoti.com/ai-for-salons-and-spas"
+    "https://www.zenoti.com/ai-for-salons-and-spas",
+    "https://www.trustpilot.com/review/zenoti.com"
   ],
   "checkedAt": "2026-12-20"
 }

@@ -65,10 +65,11 @@
       "implementationNote": "Send a daily alert for firms viewing the price page, and never mention in the message that you saw their visit."
     }
   ],
-  "evidence": "Vendor sources only: the company reports over 15,000 customers and 870 G2 reviews, and publishes full price tables by number of companies identified.",
+  "evidence": "Info-Tech's SoftwareReviews scores it 7.9 out of 10 from only 21 user reviews, which praise ease of use and visitor tracking but complain that contact emails cost extra; we found no independent accuracy test.",
   "sources": [
     "https://www.leadfeeder.com/",
-    "https://www.dealfront.com/pricing/"
+    "https://www.dealfront.com/pricing/",
+    "https://www.softwarereviews.com/products/leadfeeder"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

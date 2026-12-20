@@ -74,10 +74,11 @@
       "implementationNote": "Set different note templates for first calls, demonstrations and renewals."
     }
   ],
-  "evidence": "Vendor sources only: pricing, integrations and features are published in full; review sites could not be read and its claimed 40% win rate gain is unverified.",
+  "evidence": "Info-Tech's SoftwareReviews scores it 8.6 out of 10 from 45 user reviews, strongest on transcription and weakest on seeing the sales pipeline; we found no independent test of its claimed win rate gain.",
   "sources": [
     "https://www.avoma.com/pricing",
-    "https://www.avoma.com/"
+    "https://www.avoma.com/",
+    "https://www.softwarereviews.com/products/avoma"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

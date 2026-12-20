@@ -60,12 +60,13 @@
       "implementationNote": "Run one branch on it for a month beside the old register, and compare totals weekly."
     }
   ],
-  "evidence": "Vendor sources only: BigBasket's head of procurement is quoted saying it saved almost INR 3 crore in six months, and a UAE services firm is also named. Zoho gives 40,000 business customers.",
+  "evidence": "SoftwareReviews, run by Info-Tech, scores it 8.1 out of 10 from 33 user reviews, with 96% planning to renew; one reviewer found integrations slow to work out.",
   "sources": [
     "https://www.zoho.com/creator/",
     "https://www.zoho.com/creator/pricing.html",
     "https://www.zoho.com/creator/ai-app-builder.html",
-    "https://www.zoho.com/creator/customers.html"
+    "https://www.zoho.com/creator/customers.html",
+    "https://www.softwarereviews.com/products/zoho-creator"
   ],
   "checkedAt": "2026-12-20"
 }

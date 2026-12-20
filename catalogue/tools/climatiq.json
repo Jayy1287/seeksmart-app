@@ -51,10 +51,11 @@
       "implementationNote": "Test 50 typical purchase lines on the free plan and have someone check the chosen factors."
     }
   ],
-  "evidence": "Vendor sources only: it states outside verification against ISO 14067 and the GHG Protocol and names its datasets. The free plan lets a buyer check the factors directly.",
+  "evidence": "German sustainability software firm VERSO uses Climatiq as the external factor database in its own product, where customers search it for scope 3; no outside accuracy test was found.",
   "sources": [
     "https://www.climatiq.io/",
-    "https://www.climatiq.io/pricing"
+    "https://www.climatiq.io/pricing",
+    "https://helpdesk.verso.de/en/release-notes/external-database-release-100-000-new-emission-factors"
   ],
   "checkedAt": "2026-12-20"
 }

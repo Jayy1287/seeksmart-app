@@ -63,11 +63,12 @@
       "implementationNote": "Buy the matching package; the base plan alone has no IBM platform depth."
     }
   ],
-  "evidence": "Vendor sources only: IBM documents the Z and IBM i workflows in detail, and Japanese trade site @IT reports Fujitsu is pairing it with its own converter for COBOL moves.",
+  "evidence": "A Better Stack writer used it to turn a small COBOL banking app into Python in about three minutes; the first output lacked database error handling, which Bob's own review then caught.",
   "sources": [
     "https://bob.ibm.com/pricing",
     "https://www.ibm.com/products/ai-coding-agent/mainframe-modernization",
-    "https://atmarkit.itmedia.co.jp/ait/articles/2607/27/news041.html"
+    "https://atmarkit.itmedia.co.jp/ait/articles/2607/27/news041.html",
+    "https://betterstack.com/community/guides/ai/ai-development/ibm-bob-ai.md"
   ],
   "checkedAt": "2026-12-20"
 }

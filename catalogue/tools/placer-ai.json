@@ -57,12 +57,13 @@
       "implementationNote": "Watch a fixed group of rivals monthly and look at trends, not single-week numbers."
     }
   ],
-  "evidence": "Vendor sources only: Placer.ai reports over 4,000 customers and says flooring chain Floor & Decor improved its estimates of sales moving between stores by 80%.",
+  "evidence": "Tennessee Town & City reported in 2024 that Sweetwater paid $15,000 for a year's access and used the visit data to site billboards and advise shops; its city recorder planned to keep it.",
   "sources": [
     "https://www.placer.ai/",
     "https://www.placer.ai/pricing",
     "https://connect.placer.ai/use-cases/location-data-at-placer-ai",
-    "https://www.placer.ai/lp/foot-traffic-data"
+    "https://www.placer.ai/lp/foot-traffic-data",
+    "https://ttc.tml1.org/node/2006"
   ],
   "checkedAt": "2026-12-20"
 }

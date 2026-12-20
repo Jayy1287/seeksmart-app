@@ -35,8 +35,8 @@
   },
   "pricingType": "FREEMIUM",
   "hasFreePlan": true,
-  "startingPrice": 27,
-  "pricingNote": "Pro is EUR 24 a seat per month and Max EUR 120, before tax, converted to about $27; the page offers 20% off for yearly billing and did not make clear which rate was shown. Free has 500 lifetime credits. Enterprise by quote. Checked 20 December 2026.",
+  "startingPrice": 34,
+  "pricingNote": "Pro is EUR 30 a seat per month, or EUR 24 billed yearly; Max is EUR 150, or EUR 120 yearly, before tax. EUR 30 is roughly $34. Free seats have 500 lifetime credits. Enterprise by quote. Seen on dust.tt/home/pricing, 20 December 2026.",
   "integrations": [
     "Slack",
     "Notion",

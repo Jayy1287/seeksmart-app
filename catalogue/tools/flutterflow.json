@@ -63,12 +63,13 @@
       "implementationNote": "Prove one task with ten staff, and settle how phones will receive the app before adding features."
     }
   ],
-  "evidence": "Vendor sources only: named case studies include NTUC FairPrice's app for 13,000 employees in Singapore, and the vendor reports more than 50,000 apps shipped.",
+  "evidence": "App agency In The Pocket tried it in January 2024 and judged it good for simple apps and prototypes, but not ready for complex ones because exported code was hard to maintain.",
   "sources": [
     "https://flutterflow.io/",
     "https://flutterflow.io/pricing",
     "https://flutterflow.io/customer-stories",
-    "https://docs.flutterflow.io/"
+    "https://docs.flutterflow.io/",
+    "https://inthepocket.com/blog/flutterflow-hit-or-miss"
   ],
   "checkedAt": "2026-12-20"
 }

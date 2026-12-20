@@ -69,10 +69,11 @@
       "implementationNote": "Begin with small bugs that already have a failing test."
     }
   ],
-  "evidence": "Vendor sources only: GitHub's documentation sets out plans, supported editors, agents and policy controls in detail, including what is not available.",
+  "evidence": "Randomised trials with over 4,000 developers at three firms, by Microsoft and university researchers, found 26% more pull requests a week; they used a 2022-23 version.",
   "sources": [
     "https://github.com/features/copilot/plans",
-    "https://docs.github.com/en/copilot/get-started/plans"
+    "https://docs.github.com/en/copilot/get-started/plans",
+    "https://www.infoq.com/news/2024/09/copilot-developer-productivity"
   ],
   "checkedAt": "2026-12-20"
 }

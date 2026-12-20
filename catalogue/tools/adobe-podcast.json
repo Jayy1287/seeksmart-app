@@ -34,8 +34,8 @@
   },
   "pricingType": "FREEMIUM",
   "hasFreePlan": true,
-  "startingPrice": null,
-  "pricingNote": "Free: an hour a day, files up to 30 minutes. The paid level now comes with Adobe Firefly Pro, up to 4 hours a day; its price varies by region and was not readable. Checked 20 December 2026.",
+  "startingPrice": 20.58,
+  "pricingNote": "Free: an hour a day, files up to 30 minutes. Paid use comes with Firefly Pro: S$26.79 a month with tax on Adobe's Singapore plans page, about $20.58 at the 18 December rate; your region will differ. Checked 20 December 2026.",
   "integrations": [],
   "alternatives": [
     "Auphonic",
@@ -55,7 +55,8 @@
   "sources": [
     "https://podcast.adobe.com/en/plans",
     "https://www.provideocoalition.com/adobe-enhance-speech-v2-tested/",
-    "https://gauravtiwari.org/adobe-podcast-review/"
+    "https://gauravtiwari.org/adobe-podcast-review/",
+    "https://www.adobe.com/products/firefly/plans.html"
   ],
   "checkedAt": "2026-12-20"
 }

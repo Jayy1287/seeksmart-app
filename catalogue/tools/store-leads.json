@@ -67,10 +67,11 @@
       "implementationNote": "Use the free reports first, then track one category over several months."
     }
   ],
-  "evidence": "Vendor sources only: it claims over 1,300 monthly customers and publishes its counts openly: 14,627,918 active stores and 430 platforms when checked, so coverage can be sampled free.",
+  "evidence": "Ecomm.design uses its data to break down Shopify shops by size, and calls its count of about 2.8 million live stores stricter than BuiltWith's 6.9 million because it counts only shops that respond.",
   "sources": [
     "https://storeleads.app/",
-    "https://storeleads.app/help/integrations"
+    "https://storeleads.app/help/integrations",
+    "https://ecomm.design/how-many-shopify-stores-are-there/"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

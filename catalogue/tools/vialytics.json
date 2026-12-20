@@ -59,11 +59,12 @@
       "implementationNote": "Agree who answers safety flags, since recording a hazard creates a duty to act."
     }
   ],
-  "evidence": "Vendor sources only: public works staff in Edison and North Tonawanda are quoted by name of town, and the company says more than 1,000 municipalities use it.",
+  "evidence": "Patch reports that Randolph, New Jersey surveyed all 419 of its roads in three days, logging about 90,000 data points that now help the public works director choose which streets to pave.",
   "sources": [
     "https://www.vialytics.com/",
     "https://www.vialytics.com/applications/condition-assessment",
-    "https://www.vialytics.com/packages-and-pricing"
+    "https://www.vialytics.com/packages-and-pricing",
+    "https://patch.com/new-jersey/randolph/randolph-uses-ai-scan-all-419-roads-potholes-cracks"
   ],
   "checkedAt": "2026-12-20"
 }

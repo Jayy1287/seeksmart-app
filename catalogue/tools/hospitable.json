@@ -67,11 +67,12 @@
       "implementationNote": "Set minimum prices before turning it on and check holidays by hand."
     }
   ],
-  "evidence": "Vendor sources only: review sites refused automated access. The company names Ready Set Stay, which runs 140 homes in Victoria with it, and states more than 27,000 hosts.",
+  "evidence": "Trustpilot shows 4.1 out of 5 from 708 reviews: hosts praise the automated guest messages and shared calendar, while critics report slow support and some booking sync errors.",
   "sources": [
     "https://hospitable.com/",
     "https://hospitable.com/pricing",
-    "https://hospitable.com/llms.txt"
+    "https://hospitable.com/llms.txt",
+    "https://www.trustpilot.com/review/hospitable.com"
   ],
   "checkedAt": "2026-12-20"
 }

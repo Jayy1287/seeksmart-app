@@ -70,11 +70,12 @@
       "implementationNote": "Ask for a small list, check ten entries by hand, then refine the wording before spending more credits."
     }
   ],
-  "evidence": "Vendor sources only: named case studies include Perplexity adding $1.7 million of pipeline in three months and Justworks reporting 6.8 times return in five.",
+  "evidence": "Upstarts Media interviewed users in July 2025: Cursor runs its outbound email through it, and Navattic's growth lead credits it with over $100,000 of pipeline and 10 meetings in the first week, figures not independently checked.",
   "sources": [
     "https://www.unifygtm.com/",
     "https://www.unifygtm.com/pricing",
-    "https://www.unifygtm.com/customers"
+    "https://www.unifygtm.com/customers",
+    "https://upstartsmedia.com/p/unify-ai-gtm-pipeline-40-million-raise"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

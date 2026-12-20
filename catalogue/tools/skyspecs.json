@@ -57,12 +57,13 @@
       "implementationNote": "Load past inspection reports first so that trends do not start from zero."
     }
   ],
-  "evidence": "Vendor sources only: a named ScottishPower Renewables project lead described joining offshore inspections at East Anglia ONE, and EDF UK reported 25 turbines inspected in one day at Teesside.",
+  "evidence": "Windpower Engineering reported in 2018 that SkySpecs inspected an 8 MW Ørsted turbine with 80-metre blades at Burbo Bank Extension, and gave under 15 minutes per inspection.",
   "sources": [
     "https://skyspecs.com/",
     "https://skyspecs.com/inspections/",
     "https://skyspecs.com/about/",
-    "https://skyspecs.com/blog/offshore-wind-inspections-2025/"
+    "https://skyspecs.com/blog/offshore-wind-inspections-2025/",
+    "https://www.windpowerengineering.com/skyspecs-conducts-drone-inspection-of-worlds-largest-offshore-wind-turbine-blades/"
   ],
   "checkedAt": "2026-12-20"
 }

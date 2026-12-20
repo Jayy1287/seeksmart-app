@@ -58,10 +58,11 @@
       "implementationNote": "Have the security lead approve and date every answer before it can be reused."
     }
   ],
-  "evidence": "Vendor sources only: Microsoft's global proposals director reports 21,100 hours and $4.2m in response costs saved, and IFS, Haworth and Tenable are named users.",
+  "evidence": "Diginomica reported in December 2024 that Microsoft's 65-person proposals team chose it after a 2019 evaluation and keeps 20,000 approved answers in it; its AI drafting was then still in testing.",
   "sources": [
     "https://www.responsive.io/pricing",
-    "https://www.responsive.io/"
+    "https://www.responsive.io/",
+    "https://diginomica.com/using-ai-improve-proposal-processes-and-boost-bottom-line-microsoft"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

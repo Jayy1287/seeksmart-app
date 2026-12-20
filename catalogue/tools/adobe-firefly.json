@@ -38,7 +38,7 @@
   "pricingType": "FREEMIUM",
   "hasFreePlan": true,
   "startingPrice": 9.99,
-  "pricingNote": "Free tier with limited daily use. Standard is $9.99 a month and Pro $19.99, as shown by Tom's Guide; Adobe's pages could not be read. Paid plans include unlimited standard image generation, while other firms' models use credits. Checked 20 December 2026.",
+  "pricingNote": "Adobe's pages confirm a free plan with limited daily use but showed us only local prices, tax included: Standard S$13.39 or ₹797.68 a month, Pro S$26.79 or ₹1,596.54. Dollar prices, $9.99 and $19.99, are from Tom's Guide. Checked 20 December 2026.",
   "integrations": [
     "Photoshop",
     "Adobe Express"
@@ -68,7 +68,9 @@
   "sources": [
     "https://www.tomsguide.com/best-picks/best-ai-image-generators",
     "https://community.adobe.com/announcements-402/what-s-included-in-my-adobe-firefly-plan-features-credits-and-models-1658477",
-    "https://techcrunch.com/2023/06/26/adobe-indemnity-clause-designed-to-ease-enterprise-fears-about-ai-generated-art/"
+    "https://techcrunch.com/2023/06/26/adobe-indemnity-clause-designed-to-ease-enterprise-fears-about-ai-generated-art/",
+    "https://www.adobe.com/products/firefly/plans.html",
+    "https://www.adobe.com/products/firefly.html"
   ],
   "checkedAt": "2026-12-20"
 }

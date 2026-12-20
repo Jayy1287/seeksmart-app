@@ -35,7 +35,7 @@
   "pricingType": "PAID",
   "hasFreePlan": false,
   "startingPrice": 19.95,
-  "pricingNote": "Chatfuel, a rival, lists $19.95 a month for one person or $14.95 per team member, with the AI at $29.95 per location for messages or $99.95 with calls (October 2026). From India we saw free plans and no AI calls yet. New marketplace clients can carry a 20% fee. Checked 20 December 2026.",
+  "pricingNote": "Fresha's page, seen in rupees, shows free subscriptions and messaging AI at ₹1,900 a location a month. Dollar prices are from rival Chatfuel: $19.95 a month for one person, $14.95 per team member, AI from $29.95. New marketplace clients incur a one-off fee, reported as 20%. Checked 20 December 2026.",
   "integrations": [
     "Google Analytics",
     "Xero"

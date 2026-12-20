@@ -60,11 +60,12 @@
       "implementationNote": "Share with ten test users free of charge, and collect a week of entries before paying."
     }
   ],
-  "evidence": "Vendor sources only: Airbus, Veolia and Pantechs Laboratories are quoted by name, with Veolia citing offline use and role-based access; licence terms are set out in Google's help pages.",
+  "evidence": "InfoWorld's reviewer built prototypes with it in 2021, found them responsive on a phone, and rated it best for firms already on Google Workspace; the editor was hard to learn.",
   "sources": [
     "https://about.appsheet.com/home/",
     "https://about.appsheet.com/pricing/",
-    "https://support.google.com/appsheet/answer/14797537"
+    "https://support.google.com/appsheet/answer/14797537",
+    "https://www.infoworld.com/article/3640975/google-cloud-appsheet-review-no-code-with-extras.html"
   ],
   "checkedAt": "2026-12-20"
 }

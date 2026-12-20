@@ -51,10 +51,11 @@
       "implementationNote": "Mount the phone high and central behind the baseline, and check one set against your own score first"
     }
   ],
-  "evidence": "Vendor sources only: its listing says it is the official tracking app of Tennis Australia and the LTA; Apple gave it an Editors' Choice, and 5,100 users rate it 4.7.",
+  "evidence": "A 2024 peer-reviewed study compared it with human analysts over 1,065 strokes from six players and found high agreement on most measures, though a poor camera angle caused errors.",
   "sources": [
     "https://swing.vision/",
-    "https://apps.apple.com/us/app/swingvision-tennis-pickleball/id989461317"
+    "https://apps.apple.com/us/app/swingvision-tennis-pickleball/id989461317",
+    "https://ideas.repec.org/a/taf/rpanxx/v24y2024i1p58-73.html"
   ],
   "checkedAt": "2026-12-20"
 }

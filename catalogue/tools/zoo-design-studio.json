@@ -51,12 +51,13 @@
       "implementationNote": "Give dimensions, hole sizes and standards in the prompt, then measure the model before you print or machine it."
     }
   ],
-  "evidence": "Vendor sources only: Zoo documents the agent, its limits and a research note, and runs a public gallery of user models. No independent hands-on test was found.",
+  "evidence": "Parts marketplace Haizol ran three identical prompts in November 2026 and Zoo passed all three with exact STEP solids, though the thread and tolerance went into a notes file.",
   "sources": [
     "https://zoo.dev/",
     "https://zoo.dev/zookeeper",
     "https://zoo.dev/pricing",
-    "https://zoo.dev/blog/announcing-zookeeper"
+    "https://zoo.dev/blog/announcing-zookeeper",
+    "https://www.haizol.com/blog/best-text-to-cad-ai-tools"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

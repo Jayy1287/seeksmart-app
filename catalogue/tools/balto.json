@@ -63,11 +63,12 @@
       "implementationNote": "Build the playbook from recordings of your three strongest sellers."
     }
   ],
-  "evidence": "Vendor sources only: its site has named case studies from InteLogix and One Mnet Health and quotes agents' reviews; no independent test was found.",
+  "evidence": "SoftwareReviews, run by Info-Tech, scores it 7.5 out of 10 from 24 user reviews; 95% plan to renew, though some report difficult playbook setup and missed speech.",
   "sources": [
     "https://www.balto.ai",
     "https://www.balto.ai/customers/",
-    "https://www.balto.ai/integrations/"
+    "https://www.balto.ai/integrations/",
+    "https://www.softwarereviews.com/products/balto"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

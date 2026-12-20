@@ -67,10 +67,11 @@
       "implementationNote": "Keep your present sending tool at first and pass the finished list to it."
     }
   ],
-  "evidence": "Vendor sources only: published case studies name Anthropic tripling its enrichment rate, Intercom raising outbound pipeline 140% and Rippling doubling outbound impact.",
+  "evidence": "Upstarts Media reported in July 2025 that Cursor and Navattic use it to fill in prospect data, though Navattic's growth lead, who also buys rival Unify, finds it too complex for junior sales staff.",
   "sources": [
     "https://www.clay.com/pricing",
-    "https://www.clay.com/customers"
+    "https://www.clay.com/customers",
+    "https://upstartsmedia.com/p/unify-ai-gtm-pipeline-40-million-raise"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

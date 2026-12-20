@@ -31,7 +31,7 @@
   "pricingType": "PAID",
   "hasFreePlan": false,
   "startingPrice": 29,
-  "pricingNote": "Reviews list Starter at $29 a month, Build $99, Experiment $149 and Optimize $249, less if yearly; Smart Traffic needs Optimize. The vendor's site could not be read. Checked 20 December 2026.",
+  "pricingNote": "Seen on unbounce.com/pricing: month to month, Starter $29, Build $99, Experiment $149 and Optimize $249; billed yearly, $22, $74, $112 and $187 a month. Agency starts at $349, billed yearly. 14-day free trial. Smart Traffic needs Optimize, according to reviews. Checked 20 December 2026.",
   "integrations": [],
   "alternatives": [
     "Leadpages",
@@ -53,10 +53,11 @@
       "implementationNote": "Check last month's visits against the plan limit before moving any live campaign."
     }
   ],
-  "evidence": "The vendor's site could not be read. Reviews by Crazy Egg and Dupple describe Smart Traffic as its main strength and cost as the main drawback; the 30% lift quoted is the vendor's claim.",
+  "evidence": "Reviews by Crazy Egg and Dupple describe Smart Traffic as its main strength and cost as the main drawback; the 30% lift quoted is the vendor's claim.",
   "sources": [
     "https://www.crazyegg.com/blog/unbounce-review/",
-    "https://dupple.com/reviews/unbounce"
+    "https://dupple.com/reviews/unbounce",
+    "https://unbounce.com/pricing/"
   ],
   "checkedAt": "2026-12-20"
 }

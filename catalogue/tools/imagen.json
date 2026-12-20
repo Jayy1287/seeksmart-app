@@ -32,8 +32,8 @@
   },
   "pricingType": "PAID",
   "hasFreePlan": false,
-  "startingPrice": null,
-  "pricingNote": "Independent guides give $0.05 a photo with a $7 monthly minimum, about $129 a month for unlimited use paid yearly, and $0.01 a photo for each extra tool. The vendor's own page could not be read. Checked 20 December 2026.",
+  "startingPrice": 7,
+  "pricingNote": "Pay as you go: $7 a month, kept as export credit, then from $0.05 a photo and $0.01 for most extra tools. Unlimited: $165 a month, or $129 paid yearly. 1,000 free trial edits. Seen on imagen-ai.com/pricing, 20 December 2026.",
   "integrations": [
     "Lightroom Classic"
   ],
@@ -51,12 +51,13 @@
       "implementationNote": "Train it on your most recent, most consistent year, then compare fifty frames from one finished job with your own edits."
     }
   ],
-  "evidence": "SLR Lounge, a wedding studio and training site, says it saved the studio countless hours; Fstoppers names it best for high volume in 2026. The vendor's site blocked automated reading.",
+  "evidence": "SLR Lounge, a wedding studio and training site, says it saved the studio countless hours; Fstoppers names it best for high volume in 2026.",
   "sources": [
     "https://fstoppers.com/best-ai-retouching-and-culling-tools-2026",
     "https://www.slrlounge.com/imagen-review/",
     "https://www.photoworkout.com/ai-editing-pricing-wars/",
-    "https://filterpixel.com/imagen-ai-pricing"
+    "https://filterpixel.com/imagen-ai-pricing",
+    "https://imagen-ai.com/pricing/"
   ],
   "checkedAt": "2026-12-20"
 }

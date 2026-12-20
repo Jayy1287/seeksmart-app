@@ -1,7 +1,7 @@
 {
   "slug": "intercom-fin",
   "name": "Fin",
-  "vendor": "Intercom",
+  "vendor": "Salesforce (formerly Intercom)",
   "websiteUrl": "https://fin.ai",
   "slice": "support-agents",
   "categorySlug": "customer-support",
@@ -38,7 +38,7 @@
   "pricingType": "PAID",
   "hasFreePlan": false,
   "startingPrice": null,
-  "pricingNote": "$0.99 per outcome and $1.99 per voice outcome, with at most one charge per conversation. Intercom's own help desk adds from $19 a seat a month. Checked 19 December 2026.",
+  "pricingNote": "$0.99 per outcome and $1.99 per voice outcome. Used with another help desk there is a $49 monthly minimum, which includes 50 outcomes. The Intercom help desk adds from $19 a seat a month. Seen on fin.ai/pricing, 20 December 2026.",
   "integrations": [
     "Intercom",
     "Zendesk",
@@ -79,7 +79,8 @@
   "sources": [
     "https://fin.ai/pricing",
     "https://fin.ai/",
-    "https://stripe.com/customers/fin-ai"
+    "https://stripe.com/customers/fin-ai",
+    "https://investor.salesforce.com/news/news-details/2026/Salesforce-Completes-Acquisition-of-Fin/default.aspx"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

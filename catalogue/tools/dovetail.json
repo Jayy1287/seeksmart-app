@@ -74,11 +74,12 @@
       "implementationNote": "Start one channel from the help desk and compare its top themes with the support lead's own list."
     }
   ],
-  "evidence": "Vendor sources only: named users at Itaú Unibanco, Atlassian, Breville and CNH describe how they use it to analyse and find past research.",
+  "evidence": "Thoughtworks, a technology consultancy, put it in the Trial ring of its Technology Radar in November 2025, saying it was especially useful in product discovery for tracing customer evidence back to product ideas.",
   "sources": [
     "https://dovetail.com/pricing/",
     "https://dovetail.com/customers/",
-    "https://docs.dovetail.com/integrations/home"
+    "https://docs.dovetail.com/integrations/home",
+    "https://www.thoughtworks.com/en-ec/radar/platforms/dovetail"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

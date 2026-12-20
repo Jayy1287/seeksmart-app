@@ -30,7 +30,7 @@
   "pricingType": "FREEMIUM",
   "hasFreePlan": true,
   "startingPrice": 10,
-  "pricingNote": "Free plan. Plus $10 a month ($99 a year); Pro $20 a month. Seven-day trial of paid plans; AI use is capped each month. Checked 2026-12-20.",
+  "pricingNote": "Free plan. Plus $10 a month or $99 a year; Pro $20 a month or $199 a year, per user. Seven-day trial of paid plans; AI use is capped each month. Seen on sparkmailapp.com/pricing, 20 December 2026.",
   "integrations": [
     "HubSpot"
   ],

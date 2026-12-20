@@ -66,13 +66,14 @@
       "implementationNote": "Use separate workspaces so that HR cases stay private from IT staff."
     }
   ],
-  "evidence": "Vendor sources only: named case studies say the University of Aberdeen cut resolution time by 81% and England's Office for Students logs 30% of its tickets through the AI agent.",
+  "evidence": "TechRadar's reviewer used it in a test environment in 2025 and praised its automation and asset records, but found reporting limited and customer support inconsistent.",
   "sources": [
     "https://www.freshworks.com/freshservice/",
     "https://www.freshworks.com/freshservice/pricing/",
     "https://www.freshworks.com/freshservice/ai-agent-studio/",
     "https://www.freshworks.com/customers/stories/university-of-aberdeen/",
-    "https://www.freshworks.com/customers/stories/the-office-for-students/"
+    "https://www.freshworks.com/customers/stories/the-office-for-students/",
+    "https://www.techradar.com/reviews/freshservice"
   ],
   "checkedAt": "2026-12-20"
 }

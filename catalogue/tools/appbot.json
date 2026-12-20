@@ -62,10 +62,11 @@
       "implementationNote": "Add your app and two rivals, then compare the weeks before and after your last release."
     }
   ],
-  "evidence": "Vendor sources only: it says more than a quarter of Fortune 100 companies use it and claims 93% accuracy in judging feeling, without publishing the test on the pages read.",
+  "evidence": "A peer-reviewed study in the Journal of Systems and Software used a paid Appbot licence to collect and sort 39,425 reviews of nine European COVID contact-tracing apps by feeling, problem and feature request.",
   "sources": [
     "https://appbot.co/",
-    "https://appbot.co/plans/"
+    "https://appbot.co/plans/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8566091/"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

@@ -38,7 +38,7 @@
   "pricingType": "PAID",
   "hasFreePlan": false,
   "startingPrice": 15,
-  "pricingNote": "The page showed rupees: Premium is ₹1,340 a month, or ₹910 paid yearly; Plus is ₹3,000 and Pro ₹7,350. That puts Premium at roughly $15 at about ₹90 to the dollar, and local prices will differ. Checked 20 December 2026.",
+  "pricingNote": "The vendor's pricing page showed rupees: billed yearly, Premium is ₹910 a month, Plus ₹2,250 and Pro ₹5,512.50, against ₹1,340, ₹3,000 and ₹7,350 at full price. Premium at ₹1,340 is roughly $15 at about ₹90 to the dollar; local prices will differ. Seen on magnific.com/pricing, 20 December 2026.",
   "integrations": [
     "Claude",
     "ChatGPT",
