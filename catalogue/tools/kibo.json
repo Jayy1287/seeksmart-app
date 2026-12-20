@@ -32,7 +32,11 @@
   "sources": [
     "https://trestlelabs.com/",
     "https://trestlelabs.com/faqs",
-    "https://zeroproject.org/view/project/6d808d89-4caa-ef11-b8e9-0022489c2733"
+    "https://zeroproject.org/view/project/6d808d89-4caa-ef11-b8e9-0022489c2733",
+    "https://www.trestlelabs.com/solutions/kibo-v1",
+    "https://www.trestlelabs.com/about-us",
+    "https://www.trestlelabs.com/resources/inclusive-learning-arunachal-pradesh-government",
+    "https://www.cartierwomensinitiative.com/fellow/akshita-sachdeva"
   ],
   "slice": "region-india",
   "checkedAt": "2026-12-19",
@@ -46,9 +50,12 @@
   },
   "regions": {
     "availability": [
-      "south-asia"
+      "south-asia",
+      "sub-saharan-africa",
+      "southeast-asia",
+      "middle-east-north-africa"
     ],
-    "note": "Built and supported in India, with a focus on Indian scripts."
+    "note": "Sold mostly to Indian institutions, with distributors elsewhere; confirm local supply and support."
   },
   "useCases": [
     {
@@ -71,6 +78,13 @@
       "bestFor": "Making library collections readable for everyone",
       "limitations": "Scanning still takes staff time",
       "implementationNote": "Start with the set books students ask for most"
+    },
+    {
+      "slug": "learning-support-needs",
+      "fitScore": 76,
+      "bestFor": "Giving blind students access to ordinary textbooks",
+      "limitations": "Diagrams, maths and layout-heavy pages still need a person to explain them",
+      "implementationNote": "Place it in the library and train two members of staff"
     }
   ]
 }

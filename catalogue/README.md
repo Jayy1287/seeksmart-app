@@ -32,7 +32,7 @@ batch in a new turn. One slice costs roughly 300,000 tokens and 10 to 30 minutes
 
 ## Plan
 1. [x] Standard, taxonomy, checker
-2. [ ] Research every slice (`status` shows progress)
+2. [x] Research every slice (`status` shows progress)
 3. [ ] Cross-slice review: duplicates, score calibration, thin use cases, dead links;
        settle [REVIEW.md](REVIEW.md)
 4. [x] Schema, migration and loader (`npm run db:seed:catalogue`). It archives rejected
