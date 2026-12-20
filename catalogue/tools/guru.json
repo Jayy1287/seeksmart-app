@@ -65,12 +65,13 @@
       "implementationNote": "Connect the one or two systems that hold most answers before adding more."
     }
   ],
-  "evidence": "Vendor sources only: Steno, a legal services firm, reports 48% fewer support tickets after giving field videographers one Guru agent.",
+  "evidence": "Info-Tech's SoftwareReviews scores it 7.8 out of 10 from 51 user reviews, with search among the best-rated features; reviewers complain of too many notifications.",
   "sources": [
     "https://www.getguru.com/",
     "https://www.getguru.com/pricing",
     "https://www.getguru.com/customers",
-    "https://www.getguru.com/customers/steno"
+    "https://www.getguru.com/customers/steno",
+    "https://www.softwarereviews.com/products/guru"
   ],
   "checkedAt": "2026-12-20"
 }

@@ -60,10 +60,12 @@
       "implementationNote": "List the videos with the most viewers first and agree one subtitle style before ordering in bulk."
     }
   ],
-  "evidence": "Vendor sources only: the site states ISO 27001 certification, EU storage and accuracy levels. Utrecht University has a staff manual for it, but that page could not be opened.",
+  "evidence": "Utrecht University offers it to all staff and students, approves it for sensitive data and puts automatic transcripts at 85 to 90% accurate on average; VU Amsterdam has a blanket data processing agreement.",
   "sources": [
     "https://www.amberscript.com/en/",
-    "https://www.amberscript.com/en/pricing/"
+    "https://www.amberscript.com/en/pricing/",
+    "https://www.uu.nl/en/research/research-data-management/tools/transcription-of-audio-data/transcription-service-amberscript",
+    "https://rdm.vu.nl/topics/transcription.html"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

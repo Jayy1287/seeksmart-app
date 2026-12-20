@@ -63,14 +63,15 @@
       "implementationNote": "Build one extractor from a typical form, then test it on messy examples before the full batch."
     }
   ],
-  "evidence": "Vendor sources only: named customer stories include a foundation that transcribed nearly 10,000 damaged pages after testing eight other tools, and a Belize clinic charity using it for intake forms.",
+  "evidence": "Trustpilot shows 4.4 out of 5, with 12 reviews in the past year, several from people reading 17th- to 19th-century records; a small sample, and one says faded words needed correcting by hand.",
   "sources": [
     "https://www.handwritingocr.com/",
     "https://www.handwritingocr.com/transkribus-alternative",
     "https://www.handwritingocr.com/customer-stories/ted-owens-archive",
     "https://www.handwritingocr.com/customer-stories/project-belize",
     "https://workspace.google.com/marketplace/app/handwriting_ocr_handwritten_notes_pdf_to/3010873286",
-    "https://arxiv.org/abs/2604.16504"
+    "https://arxiv.org/abs/2604.16504",
+    "https://www.trustpilot.com/review/handwritingocr.com"
   ],
   "checkedAt": "2026-12-20"
 }

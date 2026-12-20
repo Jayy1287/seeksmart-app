@@ -67,10 +67,11 @@
       "implementationNote": "Load one closed case, test ten known facts, and confirm that each result links to the right second of audio."
     }
   ],
-  "evidence": "Vendor sources only: Rev names the law firm Doubek, Pyfer & Storrar as a customer and publishes accuracy, turnaround and per-minute prices; no independent accuracy test was found.",
+  "evidence": "Zapier's April 2026 guide, based on hands-on trials of 68 apps, picks it for combining machine and human transcription; it passed on reports of refund problems and gave no accuracy score.",
   "sources": [
     "https://www.rev.com/pricing",
-    "https://www.rev.com/solutions/jail-calls"
+    "https://www.rev.com/solutions/jail-calls",
+    "https://zapier.com/blog/best-transcription-apps"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

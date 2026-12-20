@@ -67,12 +67,13 @@
       "implementationNote": "List your systems and check each has a deep connector, not only an action link."
     }
   ],
-  "evidence": "Vendor sources only: machinery group ENTECCO uses it across merged firms; before that, over 70% of its staff spent more than 15 minutes a day looking for information.",
+  "evidence": "CIO.de reported in 2021 that the former coal group RAG chose amber's search after a tender, to search files, maps and SAP data with staff access rights kept; it gave no measured time savings.",
   "sources": [
     "https://amber.de/",
     "https://amber.de/preise/",
     "https://amber.de/integrationen/",
-    "https://amber.de/case-studies/ki-im-maschinenbau/"
+    "https://amber.de/case-studies/ki-im-maschinenbau/",
+    "https://www.cio.de/article/3695276/die-smarte-suchmaschine-fuer-rag-mitarbeiter.html"
   ],
   "checkedAt": "2026-12-20"
 }

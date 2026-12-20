@@ -66,10 +66,11 @@
       "implementationNote": "Connect past advert results first so that scores reflect your own audience."
     }
   ],
-  "evidence": "Vendor sources only: Anyword reports 82% accuracy in picking the better of two versions, against 52% for a general model, without publishing a test others can repeat.",
+  "evidence": "Info-Tech's SoftwareReviews scores it 7.7 out of 10 from only 10 user reviews, with ease of use rated highest; no independent test of its response predictions was found.",
   "sources": [
     "https://www.anyword.com/",
-    "https://www.anyword.com/pricing"
+    "https://www.anyword.com/pricing",
+    "https://www.softwarereviews.com/products/anyword"
   ],
   "checkedAt": "2026-12-20"
 }

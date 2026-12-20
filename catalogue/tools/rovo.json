@@ -71,13 +71,14 @@
       "implementationNote": "Archive dead spaces before judging its answers."
     }
   ],
-  "evidence": "Vendor sources only: Pythian's head of enterprise apps says staff search Atlassian and Google tools together; we found no independent test of its search quality.",
+  "evidence": "TechTarget reported in April 2025 that HarperCollins used it to draft features and summarise projects, but its agents failed at several Jira actions in a row; Pythian staff had to learn how to prompt its search.",
   "sources": [
     "https://www.atlassian.com/software/rovo",
     "https://www.atlassian.com/software/rovo/connectors",
     "https://www.atlassian.com/licensing/rovo",
     "https://www.atlassian.com/software/confluence/pricing",
-    "https://www.eesel.ai/blog/rovo-search"
+    "https://www.eesel.ai/blog/rovo-search",
+    "https://techtarget.com/searchitoperations/news/366622263/Atlassian-Rovo-pricing-shifts-amid-AI-adoption-struggles"
   ],
   "checkedAt": "2026-12-20"
 }

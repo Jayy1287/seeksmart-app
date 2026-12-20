@@ -33,8 +33,8 @@
   },
   "pricingType": "PAID",
   "hasFreePlan": false,
-  "startingPrice": null,
-  "pricingNote": "Lease only: a one-time USD 249 initiation fee plus a monthly membership whose price could not be read on the page. Some state and local ageing offices provide it free. Checked 20 December 2026.",
+  "startingPrice": 59,
+  "pricingNote": "The membership page shows $59 a month if paid monthly, $49 a month billed yearly ($588) or $39 a month billed for two years ($936), plus a one-time $249 fee. US only. Some ageing offices provide it free. Checked 20 December 2026.",
   "integrations": [],
   "alternatives": [
     "Hyodol",
@@ -61,7 +61,8 @@
     "https://elliq.com/",
     "https://elliq.com/pages/faqs",
     "https://roboticsandautomationnews.com/2026/10/10/new-york-extends-ai-companion-program-in-partnership-with-intuition-robotics/105806/",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10917141/"
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10917141/",
+    "https://elliq.com/products/membership"
   ],
   "checkedAt": "2026-12-20"
 }

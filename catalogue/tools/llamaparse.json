@@ -65,12 +65,13 @@
       "implementationNote": "Keep the page reference with every extracted passage so users can check the source."
     }
   ],
-  "evidence": "Vendor sources only: a case study says life insurance firm Pathwork reads 40,000 pages a week with it. Its leading benchmark scores come from tests LlamaIndex ran itself, though an independent directory notes the data and code are public.",
+  "evidence": "An Offenburg University test of reading mathematical formulas from PDFs scored it 8.14 out of 10, 15th of 21 parsers; its leading scores elsewhere come from LlamaIndex's own benchmark.",
   "sources": [
     "https://www.llamaindex.ai/llamaparse",
     "https://www.llamaindex.ai/pricing",
     "https://www.llamaindex.ai/customers",
-    "https://idp-software.com/vendors/llamaparse/"
+    "https://idp-software.com/vendors/llamaparse/",
+    "https://arxiv.org/html/2512.09874"
   ],
   "checkedAt": "2026-12-20"
 }

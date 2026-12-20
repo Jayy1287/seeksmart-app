@@ -33,8 +33,8 @@
   },
   "pricingType": "PAID",
   "hasFreePlan": false,
-  "startingPrice": null,
-  "pricingNote": "Free trial, no card. Prices did not load on the vendor's page; MASV's March 2026 guide lists $169 once for the basic version and $599 once for Pro, each with one year of updates. Checked 20 December 2026.",
+  "startingPrice": 49,
+  "pricingNote": "The vendor's pricing page describes plans as starting at $49 a month; Pro is the plan sold monthly, yearly or once. MASV's March 2026 guide lists one-off prices of $169 (basic) and $599 (Pro) with a year of updates. Free trial. Checked 20 December 2026.",
   "integrations": [
     "Premiere Pro",
     "Final Cut Pro",

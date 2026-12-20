@@ -35,8 +35,8 @@
   },
   "pricingType": "PAID",
   "hasFreePlan": false,
-  "startingPrice": 34.49,
-  "pricingNote": "MASV's March 2026 guide lists the single app at $34.49 a month, with a lower rate for a yearly commitment. Adobe's page shows $35.99 per business licence and a 7-day trial; its personal price changes by country. Checked 20 December 2026.",
+  "startingPrice": 22.99,
+  "pricingNote": "Adobe's US plans page shows $22.99 a month for one person and $37.99 per business licence, both on a yearly commitment billed monthly. MASV's March 2026 guide lists $34.49 without the commitment. 7-day trial. Checked 20 December 2026.",
   "integrations": [
     "After Effects",
     "Photoshop",
@@ -68,7 +68,8 @@
     "https://www.adobe.com/products/premiere.html",
     "https://blog.adobe.com/en/publish/2026/09/08/generate-create-directly-in-your-timeline-with-new-ai-powered-innovations-in-premiere-after-effects",
     "https://zapier.com/blog/best-video-editing-software/",
-    "https://masv.io/blog/best-ai-video-editor"
+    "https://masv.io/blog/best-ai-video-editor",
+    "https://www.adobe.com/products/premiere/plans.html"
   ],
   "checkedAt": "2026-12-20"
 }

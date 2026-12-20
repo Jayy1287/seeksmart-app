@@ -67,12 +67,13 @@
       "implementationNote": "Try the Pro trial with your real Slack questions before choosing a plan."
     }
   ],
-  "evidence": "Vendor sources only: Dutch technology group Nedap, with over 1,200 staff, has used it since 2019 and now searches Slack, GitHub, Jira, HubSpot and in-house systems through it.",
+  "evidence": "Product Hunt users rate it 4.8 out of 5 from 18 reviews, praising easy writing and AI answers that cite documents; most are several years old, and a recent one found it slow with clunky search.",
   "sources": [
     "https://slite.com/pricing",
     "https://slite.com/slite-agent",
     "https://slite.com/customers/nedap",
-    "https://slite.com/changelog"
+    "https://slite.com/changelog",
+    "https://www.producthunt.com/products/slite/reviews"
   ],
   "checkedAt": "2026-12-20"
 }
