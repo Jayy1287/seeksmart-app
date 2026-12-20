@@ -1,0 +1,62 @@
+{
+  "slice": "journalism-and-media",
+  "checkedAt": "2026-12-20",
+  "slug": "tveyes",
+  "name": "TVEyes",
+  "vendor": "TVEyes",
+  "websiteUrl": "https://www.tveyes.com/",
+  "categorySlug": "media-and-journalism",
+  "shortDescription": "Makes television, radio and podcasts searchable by spoken word, with clips you can cut, share and report on.",
+  "longDescription": "TVEyes records broadcast channels and podcasts, turns the speech into text and lets you search it by word, station, city and time. Press officers use it to find the moment a spokesperson or client was mentioned, cut the clip, send a link and show estimated audience and advertising value. Alerts arrive by email when a chosen term is spoken. Other monitoring companies buy its broadcast feed for their own products. The company is based in the United States and has been adding markets, with 19 in Europe announced in March 2026. Names are often misspelt in the text, so try several spellings before deciding something was not aired, and treat audience figures as estimates.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It captures and stores live television and radio from many countries, then finds a spoken phrase inside it. None of that audio is on the open web for an assistant to search.",
+    "assistantInstead": "If the programme is already on YouTube with captions, copy the transcript into an assistant and ask for the passage."
+  },
+  "bestFor": "Press offices, agencies, campaigns and newsrooms that need proof of what was said on air.",
+  "notFor": "Teams that mainly follow websites and social media, or stations outside its recorded list.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "consulting-and-agencies",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Station lists vary greatly by country; ask for yours before buying."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "A quotation is needed, as no price was found in the sources read. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Meltwater",
+    "Truescope"
+  ],
+  "useCases": [
+    {
+      "slug": "media-monitoring",
+      "fitScore": 88,
+      "bestFor": "Finding and clipping an exact mention on television or radio.",
+      "limitations": "Searches depend on transcripts and captions that misspell names, and reviewers are divided about the newer interface.",
+      "implementationNote": "Give the vendor ten known broadcasts and see how many it finds before signing."
+    }
+  ],
+  "evidence": "The vendor's site could not be read. G2's October 2026 comparison names it best for broadcast monitoring, with reviewers praising clip search but reporting missed spellings.",
+  "sources": [
+    "https://learn.g2.com/best-media-monitoring-software",
+    "https://briefglance.com/articles/tveyes-boosts-global-reach-with-new-tech-and-market-expansion",
+    "https://www.meltwater.com/en/blog/media-monitoring-tools"
+  ]
+}

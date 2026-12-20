@@ -1,0 +1,64 @@
+{
+  "slice": "journalism-and-media",
+  "checkedAt": "2026-12-20",
+  "slug": "newsguard",
+  "name": "NewsGuard",
+  "vendor": "NewsGuard Technologies",
+  "websiteUrl": "https://www.newsguardtech.com/",
+  "categorySlug": "media-and-journalism",
+  "shortDescription": "Journalist-written trust scores for news sites, shown beside links, plus a news chatbot limited to sources rated reliable.",
+  "longDescription": "NewsGuard employs journalists to rate news and information sites out of 100 against nine published criteria, such as correcting errors and naming owners. A browser extension shows the score next to search results and social posts, with a written report behind each one. The same subscription includes NewsGuard AI, launched in June 2026, a chatbot that answers questions about current events only from about 12,000 sources that pass its tests and checks answers against a catalogue of known false claims. Larger organisations can license the data on sites and false claims. A score describes a publisher's habits, not whether one article is true, and some people dispute how the company judges outlets, so read the reasons as well as the number.",
+  "edge": {
+    "types": [
+      "proprietary-data"
+    ],
+    "why": "The site ratings and the catalogue of more than 64,000 false claims are produced and updated by its own staff and are not freely available. A general assistant cites whatever it finds and gives no consistent score for the source.",
+    "assistantInstead": "To look into one unfamiliar website, ask an assistant to find who owns it and what others have reported about it."
+  },
+  "bestFor": "Readers, librarians, teachers and families who want a quick guide to unfamiliar news sites.",
+  "notFor": "Checking photos or video, or work use on a personal subscription, which its terms forbid.",
+  "audience": [
+    "individual",
+    "enterprise"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "education-and-training",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "north-america",
+      "uk-ireland",
+      "europe",
+      "australia-nz"
+    ],
+    "note": "Ratings are fullest for the US, Canada, UK, France, Germany, Austria, Italy, Australia and New Zealand, with selected sites elsewhere."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 8,
+  "pricingNote": "USD 8 a month for personal use after a two-week free trial, covering the extension, mobile app and chatbot. Business data licences are by quotation. Checked 20 December 2026.",
+  "integrations": [
+    "Google Chrome"
+  ],
+  "alternatives": [
+    "Perplexity"
+  ],
+  "useCases": [
+    {
+      "slug": "fact-checking-and-verification",
+      "fitScore": 72,
+      "bestFor": "Judging whether an unfamiliar news site deserves trust.",
+      "limitations": "Rates publishers, so it cannot confirm a single claim, picture or recording.",
+      "implementationNote": "Use the trial on the sites you already read and see whether the written reasons make sense to you."
+    }
+  ],
+  "evidence": "CNN covered the chatbot's launch in June 2026, describing vetted sources and a half share of revenue for cited publishers, while doubting how many people would switch to it.",
+  "sources": [
+    "https://www.newsguardtech.com/newsguard-faq/",
+    "https://www.newsguardtech.com/about-newsguard-ai/",
+    "https://ktvz.com/money/cnn-business-consumer/2026/06/22/this-chatbot-wants-to-solve-ais-news-problem/",
+    "https://chromewebstore.google.com/detail/newsguard/hcgajcpgaalgpeholhdooeddllhedegi"
+  ]
+}

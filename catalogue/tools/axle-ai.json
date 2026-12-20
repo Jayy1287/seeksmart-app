@@ -1,0 +1,64 @@
+{
+  "slice": "journalism-and-media",
+  "checkedAt": "2026-12-20",
+  "slug": "axle-ai",
+  "name": "Axle AI",
+  "vendor": "Axle AI",
+  "websiteUrl": "https://www.axle.ai/",
+  "categorySlug": "video",
+  "shortDescription": "Makes a newsroom or production team's own video archive searchable by speech, faces, logos and what appears in shot.",
+  "longDescription": "Axle AI catalogues footage a team already owns. It connects to existing drives, servers or cloud storage, makes small preview copies, transcribes speech and tags faces, logos, objects and on-screen words. Producers then search in a browser for a quote or a kind of shot, share clips and collect comments and approvals. It can run entirely on the organisation's own machines, which matters for unreleased or sensitive material, or as a simple online service charged by storage. Local broadcasters, production companies, sports and corporate video teams use it. Face and object tags will contain mistakes, so confirm who is shown before broadcasting, and check the law on face recognition where you work.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It indexes terabytes of private footage where it is stored, including on a closed network, and recognises faces, logos, speech and scenes. An assistant cannot open a server full of video, let alone keep it searchable.",
+    "assistantInstead": "For a few interviews, get transcripts and ask an assistant to find the best quotes."
+  },
+  "bestFor": "Small and mid-sized broadcasters, production houses and video teams with disks full of unlabelled footage.",
+  "notFor": "Following what other outlets publish, or text and newspaper archives.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "games-and-entertainment"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "The online service is USD 20 per terabyte a month. The tagging engine starts at USD 200 a month and the version for your own servers at USD 2,995. Checked 20 December 2026.",
+  "integrations": [
+    "Backblaze"
+  ],
+  "alternatives": [
+    "Moments Lab",
+    "TwelveLabs",
+    "Jumper"
+  ],
+  "useCases": [
+    {
+      "slug": "media-monitoring",
+      "fitScore": 70,
+      "bestFor": "Finding shots and quotes in your own video archive.",
+      "limitations": "Covers only footage you hold; it does not monitor outside media.",
+      "implementationNote": "Load one year of footage, then time how long staff take to find ten known shots."
+    }
+  ],
+  "evidence": "ProVideo Coalition reported in 2024, from the company's announcement, that Malaysian state broadcaster RTM uses it across the organisation to search news footage.",
+  "sources": [
+    "https://www.axle.ai/",
+    "https://www.axle.ai/axle-ai-cloud",
+    "https://www.provideocoalition.com/axle-ai-platform-on-premise-ai-and-mam-at-nab-2024/"
+  ]
+}

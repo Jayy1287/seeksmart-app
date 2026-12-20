@@ -1,0 +1,139 @@
+{
+  "slice": "journalism-and-media",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most with the listening and sorting: following hours of broadcasts, podcasts and messages, and pointing people to the claim, clip or rumour worth their time. It is much weaker as a judge. Independent tests show that detectors miss real fakes and flag genuine pictures, so a person must trace the source and make the final call.",
+  "useCases": [
+    {
+      "slug": "fact-checking-and-verification",
+      "outcome": "Before you publish, share or act on a claim, picture or recording, you know where it came from, what the evidence shows and what remains uncertain.",
+      "painPoints": [
+        "False pictures and voice clips spread before anyone has time to check them",
+        "There are too many speeches, programmes and posts for staff to follow",
+        "The same debunked claim keeps coming back in slightly different words"
+      ],
+      "requiredInputs": [
+        "The original file or link, in the best quality you can get",
+        "Who sent it, when, and what they say it shows",
+        "Trusted sources and earlier fact checks to compare with"
+      ],
+      "successMetrics": [
+        "Time from receiving a claim to a documented decision",
+        "Corrections issued because of false or mislabelled material",
+        "Share of detector warnings that proved wrong on review"
+      ],
+      "implementationSteps": [
+        "Write a one-page rule: who checks, what evidence is enough and who decides",
+        "Trace the source with reverse image search and key frames before using any detector",
+        "Test detectors on files you already know are real or fake",
+        "Record the evidence and publish your uncertainty when you cannot be sure"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "Is this photo going round our village group real or made up",
+        "Someone sent us a recording of the mayor and I don't know if it is really him",
+        "My mum keeps forwarding health scares and I want to show her what is true",
+        "A reader sent a flood picture and we go to print in an hour",
+        "The candidate said ten things in that debate, which ones are wrong",
+        "How do I teach my class to spot a fake video",
+        "People keep asking our clinic about the same rumour on WhatsApp",
+        "I need to know if this picture is old or from today"
+      ]
+    },
+    {
+      "slug": "media-monitoring",
+      "outcome": "You hear quickly when your subject is mentioned on air, in print or online, and can find the exact clip or article again later.",
+      "painPoints": [
+        "Radio and television mentions pass unnoticed and cannot be searched",
+        "Someone loses the first hours of each day reading and pasting clippings",
+        "Old footage sits on drives with no labels, so it is filmed again"
+      ],
+      "requiredInputs": [
+        "Names, spellings and topics to follow, including words to exclude",
+        "A list of the stations, papers and sites that matter to you",
+        "Who needs to be told, how quickly and in what form"
+      ],
+      "successMetrics": [
+        "Share of known mentions the service found",
+        "Hours a week spent preparing the coverage summary",
+        "Minutes taken to find and share a requested clip"
+      ],
+      "implementationSteps": [
+        "List your last twenty mentions and where they appeared",
+        "Ask two suppliers to find those same items during a trial",
+        "Adjust spellings and exclusions for two to three weeks",
+        "Have a person check summaries and tone scores before they go to managers"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "2-4 weeks",
+      "asks": [
+        "We were on the local radio yesterday and nobody recorded it",
+        "How do I find out every time our charity is in the news",
+        "I spend every morning cutting out newspaper stories for the boss",
+        "Someone said something about our hospital on TV and I need the clip",
+        "We have years of old video tapes and can't find anything on them",
+        "I want to know what they are saying about us in other countries",
+        "Can something listen to the talk shows and tell me when our town comes up",
+        "The council wants a report of all the press we got this year"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "media-check-pictures-before-publishing",
+      "name": "Check striking pictures before publishing",
+      "description": "Give every incoming photo, clip or voice recording a short, recorded check: trace the source, look for earlier copies, then use a detector as one clue among several.",
+      "painPoint": "Staff decide under time pressure, by eye, with no record of why an image was trusted.",
+      "expectedBenefit": "Fewer embarrassing corrections, and a clear note to show an editor or reader when a decision is questioned.",
+      "startingPoint": "Collect twenty real and fake files from past stories and run your proposed check on all of them.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Share of incoming files with a recorded check",
+        "Minutes needed per check",
+        "Known fakes missed in a monthly test"
+      ],
+      "businessFunction": "creative-production",
+      "industries": [
+        "media-and-creators",
+        "nonprofits",
+        "public-sector",
+        "education-and-training"
+      ],
+      "useCases": [
+        "fact-checking-and-verification"
+      ]
+    },
+    {
+      "slug": "media-hear-broadcast-mentions-same-day",
+      "name": "Catch radio and television mentions the same day",
+      "description": "Have chosen stations transcribed and searched for your names and topics, with an alert and a clip sent to the right person.",
+      "painPoint": "Claims and praise on air reach the office days later, by word of mouth, when it is too late to respond.",
+      "expectedBenefit": "Press officers and reporters can hear the exact words and reply, correct or follow up while the subject is still current.",
+      "startingPoint": "Pick three programmes and five terms, and compare one week of alerts with someone listening in full.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Share of known mentions caught",
+        "Minutes from broadcast to alert",
+        "False alerts per week"
+      ],
+      "businessFunction": "marketing",
+      "industries": [
+        "public-sector",
+        "media-and-creators",
+        "nonprofits",
+        "consulting-and-agencies"
+      ],
+      "useCases": [
+        "media-monitoring",
+        "fact-checking-and-verification"
+      ]
+    }
+  ],
+  "gaps": "No well-evidenced, openly available service was found for monitoring council and public meetings: LocalLens is a limited beta and Hearst's Assembly is in-house. India has News That Matters and Nemi Insights, but only launch announcements could be read. Nothing suitable was confirmed for Arabic, Hausa, Yoruba or Brazilian broadcast monitoring, and the brief search did not cover Japan, Korea or China. Independent tests of detectors for cloned voices, and of accuracy in monitoring services, are scarce. Sites for TVEyes, Meedan, Isentia, Gartner and G2's product pages refused automated reading. Searchable newspaper archives for small publishers also need a proper look."
+}

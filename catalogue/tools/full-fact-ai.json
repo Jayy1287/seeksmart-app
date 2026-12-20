@@ -1,0 +1,67 @@
+{
+  "slice": "journalism-and-media",
+  "checkedAt": "2026-12-20",
+  "slug": "full-fact-ai",
+  "name": "Full Fact AI",
+  "vendor": "Full Fact",
+  "websiteUrl": "https://fullfact.org/ai/",
+  "categorySlug": "media-and-journalism",
+  "shortDescription": "Watches news sites, live TV, podcasts and social pages for checkable claims and flags ones already proved wrong.",
+  "longDescription": "Full Fact AI comes from the UK fact-checking charity of the same name and is licensed to other organisations. A team picks the news sites, broadcasts, podcasts and social pages it wants to follow. The software turns speech into text, splits everything into sentences, marks those that contain a checkable claim, sorts them by topic and shows when someone repeats a claim that has already been checked. Fact checkers use it to choose what to look at each morning and to follow debates and manifesto launches as they happen. It finds claims; people still do the checking, write the verdict and seek corrections. It works in a limited number of languages, so ask about yours before planning around it.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "specialised-model"
+    ],
+    "why": "It reads about a third of a million sentences on a typical weekday from broadcasts, sites and social pages, and matches them to earlier fact checks with models trained on fact checkers' own labels. A chat cannot listen to live television all day.",
+    "assistantInstead": "To pull the factual claims out of one speech, paste the transcript into an assistant and check each claim yourself."
+  },
+  "bestFor": "Fact-checking organisations, newsrooms and civil society groups that monitor many speakers, especially around elections.",
+  "notFor": "A person checking one rumour, or a team working in a language the service does not cover.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "media-and-creators",
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The charity says the tools work in three languages; confirm coverage for your language and broadcasters."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Sold on a paid licence with no public price; contact the charity. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Factiverse",
+    "Dubawa Audio Platform"
+  ],
+  "useCases": [
+    {
+      "slug": "fact-checking-and-verification",
+      "fitScore": 91,
+      "bestFor": "Finding the claims worth checking each day and catching repeats of ones already debunked.",
+      "limitations": "It does not decide what is true, and language coverage is limited.",
+      "implementationNote": "Load your past fact checks first, so repeat matching is useful from the first week."
+    },
+    {
+      "slug": "media-monitoring",
+      "fitScore": 72,
+      "bestFor": "Following politicians and public debate across broadcast, web and social sources.",
+      "limitations": "Built around claims, with no reach figures or press reports for communications teams.",
+      "implementationNote": "Choose a short list of programmes and sites, then widen it once staff trust the filter."
+    }
+  ],
+  "evidence": "Fact checkers in 26 countries used it in 2024, including Africa Check for South African manifesto launches. Press Gazette reported in 2026 that the charity cut about a quarter of staff but still develops the tools.",
+  "sources": [
+    "https://fullfact.org/ai/",
+    "https://ijnet.org/en/story/5-ai-powered-fact-checking-tools-journalists",
+    "https://pressgazette.co.uk/platforms/cost-cuts-and-new-donors-help-full-fact-weather-loss-of-1m-google-funding/",
+    "https://fullfact.org/blog/2024/dec/full-fact-ai-supports-african-fact-checkers/"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "slice": "journalism-and-media",
+  "checkedAt": "2026-12-20",
+  "slug": "hive-moderation",
+  "name": "Hive AI detection",
+  "websiteUrl": "https://hivemoderation.com/",
+  "reason": "A 2025 Purdue-led test on real political deepfakes found it wrongly flagged 66% of genuine videos and 18.5% of genuine images. Reality Defender did better on images in the same test, and Hive is aimed at platform moderation."
+}

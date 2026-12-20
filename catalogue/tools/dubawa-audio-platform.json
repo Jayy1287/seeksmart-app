@@ -1,0 +1,67 @@
+{
+  "slice": "journalism-and-media",
+  "checkedAt": "2026-12-20",
+  "slug": "dubawa-audio-platform",
+  "name": "Dubawa Audio Platform",
+  "vendor": "Centre for Journalism Innovation and Development",
+  "websiteUrl": "https://www.dubawa.ai/",
+  "categorySlug": "media-and-journalism",
+  "shortDescription": "Records and transcribes West African radio and uploaded audio, then flags statements that may need fact checking.",
+  "longDescription": "Dubawa is a West African fact-checking project, and it built this platform because false claims on radio often go unanswered. The service transcribes monitored radio programmes, public YouTube videos and audio files you upload, in Nigerian English, Ghanaian English and Pidgin. You can search past programmes for a name or topic and ask for an alert when it next comes up. It also marks statements that look checkable and shows each one with the station, date and recording, so a reporter can hear the words in context. Uploads are limited to 200 MB each. It flags claims; it does not prove them wrong, and users say it sometimes picks statements of no importance. Listen to the audio before quoting anyone.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "specialised-model"
+    ],
+    "why": "It keeps a searchable store of transcribed West African radio and understands local English accents and Pidgin, which general speech tools often mishear. An assistant has no access to what was said on a station this morning.",
+    "assistantInstead": "If you already have a clean transcript, an assistant can list the checkable claims in it for you."
+  },
+  "bestFor": "Journalists, fact checkers and campaigners in Nigeria and Ghana who follow talk radio and political broadcasts.",
+  "notFor": "Hausa, Yoruba, Igbo or Twi programmes, which were not supported when checked, and newsrooms outside West Africa.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "media-and-creators",
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "sub-saharan-africa"
+    ],
+    "note": "Built for Nigeria and Ghana; languages are Nigerian English, Ghanaian English and Pidgin."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Sign-up is open and the public pages mention no charge; confirm this before planning heavy use. Checked 20 December 2026.",
+  "integrations": [
+    "YouTube"
+  ],
+  "alternatives": [
+    "Full Fact AI",
+    "Factiverse"
+  ],
+  "useCases": [
+    {
+      "slug": "fact-checking-and-verification",
+      "fitScore": 80,
+      "bestFor": "Finding doubtful statements in Nigerian and Ghanaian radio talk.",
+      "limitations": "Three varieties of English only, with some flagged claims out of context.",
+      "implementationNote": "Register, choose a few stations and keywords, and compare a week of alerts with a person listening."
+    },
+    {
+      "slug": "media-monitoring",
+      "fitScore": 74,
+      "bestFor": "Keyword alerts and searchable transcripts for local radio.",
+      "limitations": "No print coverage, audience figures or clipping reports.",
+      "implementationNote": "Ask which stations are recorded before relying on it for an election or campaign."
+    }
+  ],
+  "evidence": "IJNet reported in December 2024 on its use by Nigerian reporters, who valued its grasp of local accents but said it can miss context.",
+  "sources": [
+    "https://www.dubawa.ai/",
+    "https://ijnet.org/en/story/debunking-disinformation-turning-datasets-stories-ai-changing-newsrooms-nigeria"
+  ]
+}

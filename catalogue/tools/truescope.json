@@ -1,0 +1,75 @@
+{
+  "slice": "journalism-and-media",
+  "checkedAt": "2026-12-20",
+  "slug": "truescope",
+  "name": "Truescope",
+  "vendor": "Truescope",
+  "websiteUrl": "https://truescope.com/",
+  "categorySlug": "media-and-journalism",
+  "shortDescription": "Media monitoring for press teams in Australia, New Zealand, Singapore and North America, covering broadcast, print and web.",
+  "longDescription": "Truescope was started by people who had earlier run one of Australia's main clipping services. It gathers newspaper, radio, television, online and social coverage about an organisation and places it in one inbox, with alerts, charts and branded email reports. Two assistants added in 2026 answer questions about the coverage and explain changes, with links to the items behind each answer. Universities, school districts, health bodies, charities and sports organisations use it. Broadcast and print cost extra on the smaller plans, so compare like with like when asking for a quote. Have someone read a sample of articles before passing on a tone score or an automatic summary.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It collects local radio, television and print alongside web and social items all day, with sources that open web search does not reach. Its answers link to that collected coverage, which an assistant could not see.",
+    "assistantInstead": "If you are only mentioned online a few times a year, a free news alert and an assistant to summarise the articles will do."
+  },
+  "bestFor": "Public bodies, universities and company press teams in Australia, New Zealand, Singapore and North America.",
+  "notFor": "Teams whose coverage is mostly in Europe, Africa or Latin America, or who need a published price.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "consulting-and-agencies",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "australia-nz",
+      "southeast-asia",
+      "north-america"
+    ],
+    "note": "Clients are in Australia, New Zealand, Singapore and North America; it entered the Australian market in October 2026."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Four plans are described without prices. Broadcast and print are an extra on Campaign and Essentials and included in Corporate and Enterprise. Checked 20 December 2026.",
+  "integrations": [
+    "Claude",
+    "ChatGPT",
+    "Microsoft Copilot"
+  ],
+  "alternatives": [
+    "Meltwater",
+    "TVEyes"
+  ],
+  "useCases": [
+    {
+      "slug": "media-monitoring",
+      "fitScore": 84,
+      "bestFor": "Daily coverage briefings for Asia-Pacific and North American press teams.",
+      "limitations": "Narrower country coverage than global rivals, and a new entrant in Australia.",
+      "implementationNote": "Ask for a trial feed of your local radio and newspapers and compare it with your present service for two weeks."
+    },
+    {
+      "slug": "social-listening",
+      "fitScore": 66,
+      "bestFor": "Seeing social posts next to press coverage.",
+      "limitations": "Social analysis is lighter than in specialist products.",
+      "implementationNote": "Use it for alerts and keep a specialist service if social research is central to your work."
+    }
+  ],
+  "evidence": "Vendor sources only: published customer accounts include New Zealand Rugby and Omaha Public Schools, and it reports being an AFR BOSS 2026 innovation finalist.",
+  "sources": [
+    "https://truescope.com/pricing",
+    "https://truescope.com/customers",
+    "https://truescope.com/news/truescope-named-on-afr-2026-most-innovative-companies",
+    "https://truescope.com/news/telum-media-truescope-partnership"
+  ]
+}

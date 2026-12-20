@@ -1,0 +1,61 @@
+{
+  "slice": "journalism-and-media",
+  "checkedAt": "2026-12-20",
+  "slug": "imagewhisperer",
+  "name": "ImageWhisperer",
+  "vendor": "Digital Digging (Henk van Ess)",
+  "websiteUrl": "https://imagewhisperer.org/",
+  "categorySlug": "media-and-journalism",
+  "shortDescription": "Checks a photo with several AI detectors, forensic tests and a fact-check database, then explains why it looks real or fake.",
+  "longDescription": "ImageWhisperer was made by a Dutch investigative journalist for people who must decide whether to publish a picture. You upload an image and it runs several detectors, looks for edited areas, reads camera data and content credentials, searches for earlier copies and compares the picture with images already debunked. The result is one of four colours: AI detected, edits detected, investigate, or none detected, with the reasons and any disagreement between detectors shown. Paid plans add a fuller investigation, follow-up questions and PDF reports. Corporate plans add a contract and a choice of which outside services see the image. It judges pixels, not captions, so a real photo with a false story attached can still pass. An editor should make the final call.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data"
+    ],
+    "why": "It combines dedicated image detectors, forensic tests and a fact-check image database updated twice a day, and publishes monthly figures on how often its detectors are wrong. An assistant shown a picture has no calibrated detector behind its opinion.",
+    "assistantInstead": "If you want to know where a landmark is or what a sign says, an assistant that can see images will usually tell you."
+  },
+  "bestFor": "Newsrooms, freelancers, claims teams and investigators checking single photographs who need reasons they can show an editor.",
+  "notFor": "Video or audio checks, memes and screenshots of text, or bulk scanning on the small monthly plans.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "media-and-creators",
+    "insurance-operations",
+    "legal-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 27,
+  "pricingNote": "Free account gives 2 checks a day. Solo is EUR 25 a month for 50 checks, Professional EUR 59, Team EUR 149, organisations from EUR 250, all without VAT. Solo converted at about USD 1.07 to the euro. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "InVID WeVerify",
+    "Reality Defender"
+  ],
+  "useCases": [
+    {
+      "slug": "fact-checking-and-verification",
+      "fitScore": 87,
+      "bestFor": "Deciding whether a single striking photo was generated or altered, with reasons set out.",
+      "limitations": "Still images only. Small edits to a real photo can be missed, and its location guesses vary in quality.",
+      "implementationNote": "Run ten pictures whose origin you already know, then write down which colours need a second person before publication."
+    }
+  ],
+  "evidence": "Nieuwscheckers at Leiden University tested it in November 2025 and found the explanations useful, though it missed several AI edits and misplaced a photo from Egypt.",
+  "sources": [
+    "https://imagewhisperer.org/plans",
+    "https://imagewhisperer.org/accuracy",
+    "https://nieuwscheckers.nl/image-whisperer-helpt-bij-beeldverificatie/"
+  ]
+}

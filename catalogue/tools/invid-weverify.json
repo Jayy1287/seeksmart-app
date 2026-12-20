@@ -1,0 +1,62 @@
+{
+  "slice": "journalism-and-media",
+  "checkedAt": "2026-12-20",
+  "slug": "invid-weverify",
+  "name": "InVID WeVerify verification plugin",
+  "vendor": "vera.ai project partners",
+  "websiteUrl": "https://www.veraai.eu/",
+  "categorySlug": "media-and-journalism",
+  "shortDescription": "Free browser extension that helps check whether a photo, video or voice clip from social media is old, edited or synthetic.",
+  "longDescription": "The plugin sits in the browser and gathers the routine checks a verification desk makes. Give it a link or file and it splits a video into key frames, runs reverse image searches on several engines, reads metadata, magnifies details and applies forensic filters that show possible edits. It also searches published fact checks and a database of known fakes. Registered journalists, fact checkers and researchers can try beta detectors for generated images and cloned voices. The menus come in ten languages, and a classroom section holds worked examples for teachers. The filters produce clues and frequent false alarms, so a person has to interpret them. Some detectors send the file to project servers, which rules them out for sensitive source material.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data"
+    ],
+    "why": "It pulls frames and metadata from social posts, runs forensic filters and detectors built in European research projects, and checks a database of known fakes. An assistant can only look at the picture you paste and guess.",
+    "assistantInstead": "If you only need to know whether a claim in words has already been debunked, ask an assistant with web search for published fact checks."
+  },
+  "bestFor": "Reporters, fact checkers, human rights researchers and teachers who need a free set of checks for social media pictures and video.",
+  "notFor": "Anyone wanting a single yes or no verdict, or handling confidential files that must not leave their own computer.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "media-and-creators",
+    "nonprofits",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free from the Chrome Web Store. Some beta detectors need a free registration as a journalist, fact checker or researcher. Checked 20 December 2026.",
+  "integrations": [
+    "Google Chrome"
+  ],
+  "alternatives": [
+    "ImageWhisperer",
+    "Truly Media"
+  ],
+  "useCases": [
+    {
+      "slug": "fact-checking-and-verification",
+      "fitScore": 90,
+      "bestFor": "Tracing where a viral photo or clip first appeared and spotting signs of editing.",
+      "limitations": "Forensic views raise many false alarms, and the detectors for generated images and voices are still in beta.",
+      "implementationNote": "Start with key frames and reverse search, and use the forensic and synthetic media tools only to decide what to look at next."
+    }
+  ],
+  "evidence": "A March 2026 academic test with professional investigators found it and similar forensic tools caught most fakes but wrongly flagged many real images, and that people did better than every tool tested.",
+  "sources": [
+    "https://chromewebstore.google.com/detail/fake-news-debunker-invid/mhccpoafgdgbhnjfhkcmgknndkeenfhe",
+    "https://arxiv.org/abs/2603.04456",
+    "https://media-and-learning.eu/type/tools/vera-ai-ai-tools-to-spot-deepfakes-and-disinformation/"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "slice": "journalism-and-media",
+  "checkedAt": "2026-12-20",
+  "slug": "factiverse",
+  "name": "Factiverse",
+  "vendor": "Factiverse",
+  "websiteUrl": "https://www.factiverse.ai/",
+  "categorySlug": "media-and-journalism",
+  "shortDescription": "Listens to political video, podcasts and live debates, pulls out factual claims and compares them with trusted sources.",
+  "longDescription": "Factiverse is a Norwegian company that grew out of university research. Its monitoring service, Gather, follows chosen YouTube and Telegram channels and other video, transcribes them, lists the factual claims and can send editors one morning summary. A live version does the same during a debate or broadcast and shows whether sources support or dispute each claim within seconds. Text can be checked too, and the models can be connected to a newsroom's own system. The company says it handles 114 languages, although quality will differ between them. Labels such as supported or disputed come from a machine reading sources, so a journalist must read those sources before repeating a verdict.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "specialised-model"
+    ],
+    "why": "It watches hundreds of hours of video without staff present and uses its own claim-detection models, with results in time for a live programme. An assistant works on one transcript at a time, after you have found it.",
+    "assistantInstead": "For a single article or speech, ask an assistant to list the factual claims and search for sources on each."
+  },
+  "bestFor": "Broadcasters and news groups covering elections or debates, particularly in smaller European languages.",
+  "notFor": "Individuals wanting a cheap checker, or teams expecting a verdict they can publish without reading the sources.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Named customers are mostly Nordic and European."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices are shown; a demonstration and quotation are needed. Checked 20 December 2026.",
+  "integrations": [
+    "YouTube",
+    "Telegram"
+  ],
+  "alternatives": [
+    "Full Fact AI",
+    "Dubawa Audio Platform"
+  ],
+  "useCases": [
+    {
+      "slug": "fact-checking-and-verification",
+      "fitScore": 83,
+      "bestFor": "Live checking of debates and spotting disputed claims in long video.",
+      "limitations": "Automatic verdicts depend on which sources are searched and can misread context.",
+      "implementationNote": "Run it beside human checkers for one recorded debate and compare which claims each side picked."
+    },
+    {
+      "slug": "media-monitoring",
+      "fitScore": 74,
+      "bestFor": "A daily summary of political YouTube channels nobody has time to watch.",
+      "limitations": "Aimed at claims in video and social sources, with no print clippings service.",
+      "implementationNote": "Agree the list of channels with editors and review it monthly for balance."
+    }
+  ],
+  "evidence": "Vendor sources only: its May 2026 case study quotes a named editor at the Swedish broadcaster SVT on using it to follow political parties on YouTube before the election.",
+  "sources": [
+    "https://www.factiverse.ai/industries/media-and-research",
+    "https://www.factiverse.ai/blog/how-svt-can-now-see-every-story-before-it-breaks",
+    "https://hellofuture.orange.com/en/factiverse-reliable-ai-fact-checking-in-more-than-100-languages"
+  ]
+}

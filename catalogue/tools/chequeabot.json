@@ -1,0 +1,60 @@
+{
+  "slice": "journalism-and-media",
+  "checkedAt": "2026-12-20",
+  "slug": "chequeabot",
+  "name": "Chequeabot",
+  "vendor": "Chequeado",
+  "websiteUrl": "https://chequeado.com/chequeabot/",
+  "categorySlug": "media-and-journalism",
+  "shortDescription": "Finds checkable statements in Spanish-language speeches, news, podcasts and social posts, and spots claims already checked.",
+  "longDescription": "Chequeabot is a set of tools built by Chequeado, a fact-checking non-profit in Buenos Aires, for its own newsroom and shared with other checking organisations. It reads text and transcripts to pick out phrases that can be checked, looks for earlier checks of the same claim, warns of likely misinformation on social networks, news sites and podcasts, and transcribes speeches as they are given. Reporters use it to choose claims during debates and campaign events. A related service, Desgrabador, is open to the public and turns online video into Spanish text. Chequeabot is not bought with a card: an organisation has to approach Chequeado. The final rating of any claim remains a reporter's decision.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "Its models were developed by Spanish-speaking fact checkers for local political speech, and they follow podcasts, media and social feeds all day. An assistant waits to be given a text and does not know what that newsroom has already checked.",
+    "assistantInstead": "For one speech in Spanish, paste the transcript into an assistant and ask which statements could be checked against public data."
+  },
+  "bestFor": "Fact-checking teams and newsrooms in Latin America and Spain that follow politicians, podcasts and social media in Spanish.",
+  "notFor": "Individuals wanting instant access, or newsrooms working mainly in English.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "media-and-creators",
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america",
+      "europe"
+    ],
+    "note": "Built around Spanish; a checking organisation in Catalonia has also used it."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No terms are published for organisations, so whether there is a charge must be asked. The separate Desgrabador transcriber has a free monthly allowance. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Full Fact AI",
+    "Factiverse"
+  ],
+  "useCases": [
+    {
+      "slug": "fact-checking-and-verification",
+      "fitScore": 81,
+      "bestFor": "Picking out checkable claims in Spanish and finding earlier checks.",
+      "limitations": "Access is by arrangement, with no public service terms or accuracy figures.",
+      "implementationNote": "Contact Chequeado with your country, sources and volume, and ask to trial it on a recorded debate."
+    }
+  ],
+  "evidence": "Vendor sources only: Chequeado says it is used in seven countries, and that the Catalan fact checker Verificat adopted it to follow podcasts.",
+  "sources": [
+    "https://chequeado.com/chequeabot/",
+    "https://chequeado.com/chequeabot-ahora-chequea-podcasts/",
+    "https://chequeado.com/inteligencia-artificial/"
+  ]
+}

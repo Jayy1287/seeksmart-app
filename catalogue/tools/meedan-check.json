@@ -1,0 +1,68 @@
+{
+  "slice": "journalism-and-media",
+  "checkedAt": "2026-12-20",
+  "slug": "meedan-check",
+  "name": "Meedan Check",
+  "vendor": "Meedan",
+  "websiteUrl": "https://meedan.org/check",
+  "categorySlug": "media-and-journalism",
+  "shortDescription": "Runs a tip line on WhatsApp and other messaging apps, groups similar rumours and sends back existing fact checks.",
+  "longDescription": "Check is open-source software from a non-profit that lets a newsroom or campaign receive questions from the public in the messaging apps they already use, including WhatsApp, Messenger, Telegram, Viber and LINE. Someone forwards a suspicious message, picture or video. The software looks for a matching fact check and returns it, or places the item in a queue for staff. Similar items are grouped, so a team sees which rumours are spreading and answers many people at once. Several organisations can share findings during an election or health emergency. It depends on people: without reporters checking the queue, unanswered tips pile up. Messages can contain personal details, so agree rules for handling and deleting them.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It sits inside messaging services, recognises that thousands of forwarded texts, pictures and videos are the same rumour, and replies automatically with your own published checks. An assistant has no access to private forwards your audience receives.",
+    "assistantInstead": "If you only need to answer one rumour yourself, ask an assistant with web search for an existing fact check and forward the link."
+  },
+  "bestFor": "Fact-checking groups, newsrooms, health bodies and election coalitions where rumours spread through private messaging.",
+  "notFor": "Single reporters, or any group without staff to answer the public every day.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "media-and-creators",
+    "nonprofits",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Message charges and app coverage vary by country."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 400,
+  "pricingNote": "IJNet listed USD 400 a month for the business plan plus USD 150 activation, and USD 2,900 for enterprise, in August 2025. Message fees may be added. The vendor page could not be read, so confirm. Checked 20 December 2026.",
+  "integrations": [
+    "WhatsApp",
+    "Messenger",
+    "Telegram",
+    "Viber",
+    "LINE"
+  ],
+  "alternatives": [
+    "Full Fact AI",
+    "Chequeabot"
+  ],
+  "useCases": [
+    {
+      "slug": "fact-checking-and-verification",
+      "fitScore": 85,
+      "bestFor": "Collecting and answering rumours sent by the public through messaging apps.",
+      "limitations": "Needs daily staffing and a stock of published checks to match against.",
+      "implementationNote": "Open the line for one event, such as a local election, with named staff and a promised reply time."
+    }
+  ],
+  "evidence": "The vendor's site could not be read. US fact checker Lead Stories describes its own WhatsApp tip line built on Check, which returns matching checks or passes the tip to reporters.",
+  "sources": [
+    "https://ijnet.org/en/story/5-ai-powered-fact-checking-tools-journalists",
+    "https://leadstories.com/analysis/2024/08/tipline.html",
+    "https://www.thesilab.com/vendor-directory/meedan-check",
+    "https://en.wikipedia.org/wiki/Meedan"
+  ]
+}

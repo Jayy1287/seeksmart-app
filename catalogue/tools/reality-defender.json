@@ -1,0 +1,61 @@
+{
+  "slice": "journalism-and-media",
+  "checkedAt": "2026-12-20",
+  "slug": "reality-defender",
+  "name": "Reality Defender",
+  "vendor": "Reality Defender",
+  "websiteUrl": "https://www.realitydefender.com/",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Scans images, recordings and video for signs of AI generation or cloning, in a browser or through an interface to other systems.",
+  "longDescription": "Reality Defender examines a file and reports whether it looks authentic, suspicious or manipulated, with scores from several detection models. Staff can drop files into a web page called RealScan, while technical teams can send them automatically from a publishing, claims or moderation system. Other versions listen to call-centre lines and join online meetings to flag synthetic speech. Publishers use it when a clip of a politician arrives from an unknown sender; banks and recruiters use it against impersonation. Some files cannot be assessed, and a clean result does not prove a recording is genuine. Treat the score as a reason to ask for the original file, contact the person shown and look for other recordings of the same event.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "Its detectors are trained for synthetic faces, scenes and voices, and they can run automatically on incoming files, calls and meetings. A general assistant cannot reliably tell a cloned voice from a real one.",
+    "assistantInstead": "If a suspicious picture is already famous, ask an assistant with web search whether fact checkers have covered it."
+  },
+  "bestFor": "Broadcasters, publishers, banks and public bodies that receive suspicious audio, video and pictures often enough to need a routine.",
+  "notFor": "A reader checking one photo, or anyone who needs proof fit for court without a human forensic examiner.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "media-and-creators",
+    "banking-and-payments",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 399,
+  "pricingNote": "The browser version is USD 399 a month for one seat and 1,000 scans, or USD 319 a month billed yearly. The free plan for developers covers 50 image scans a month. Larger plans by quotation. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "ImageWhisperer",
+    "InVID WeVerify"
+  ],
+  "useCases": [
+    {
+      "slug": "fact-checking-and-verification",
+      "fitScore": 84,
+      "bestFor": "A second opinion on suspicious political images and voice recordings.",
+      "limitations": "Costly for a small newsroom, and the independent test behind its strong image result did not score it on video.",
+      "implementationNote": "Test it on recent fakes and genuine clips in your own language before letting a score influence publication."
+    }
+  ],
+  "evidence": "A Purdue-led 2025 test on real political deepfakes gave it the highest image accuracy of the commercial tools, 93.5%, with 5.5% of genuine images wrongly flagged.",
+  "sources": [
+    "https://www.realitydefender.com/product/realscan",
+    "https://www.realitydefender.com/product/realapi",
+    "https://arxiv.org/html/2510.16556v2"
+  ]
+}
