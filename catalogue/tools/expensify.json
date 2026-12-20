@@ -70,11 +70,12 @@
       "implementationNote": "Ask staff to photograph receipts on the day, and check tips and foreign currency by hand."
     }
   ],
-  "evidence": "Vendor sources only: Expensify says the Brooklyn Nets run travel, cards and expenses on it across the organisation. The company is long established and publishes its full price table.",
+  "evidence": "Trustpilot shows 4.5 out of 5 from 1,392 reviews (seen 20 December 2026): users praise receipt capture and faster repayment, while 10% give one star, with complaints about the new interface and some misread receipts.",
   "sources": [
     "https://www.expensify.com/",
     "https://help.expensify.com/articles/new-expensify/billing-and-subscriptions/explore-plans-subscriptions-and-pricing/Understand-Expensify-Pricing",
-    "https://help.expensify.com/articles/new-expensify/billing-and-subscriptions/explore-plans-subscriptions-and-pricing/Compare-Collect-and-Control-Plans"
+    "https://help.expensify.com/articles/new-expensify/billing-and-subscriptions/explore-plans-subscriptions-and-pricing/Compare-Collect-and-Control-Plans",
+    "https://www.trustpilot.com/review/www.expensify.com"
   ],
   "checkedAt": "2026-12-20"
 }

@@ -50,10 +50,11 @@
       "implementationNote": "Give it a role you filled recently and see whether it finds the people you actually interviewed."
     }
   ],
-  "evidence": "Vendor sources only: LinkedIn's July 2026 data says recruiters view 83% fewer profiles per match; one named agency founder credits it with 12 placements worth nearly $300,000.",
+  "evidence": "ERE's October 2025 report found hiring leaders largely positive, with cost the main complaint; it repeats LinkedIn's figure of four recruiter hours saved per role but says this is not independently verified.",
   "sources": [
     "https://business.linkedin.com/hire/hiring-assistant",
-    "https://news.linkedin.com/2025/hiring-assistant-globally-available"
+    "https://news.linkedin.com/2025/hiring-assistant-globally-available",
+    "https://newsletter.ere.net/p/inside-linkedin-s-hiring-assistant-rollout"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

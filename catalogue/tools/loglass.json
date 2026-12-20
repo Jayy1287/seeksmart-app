@@ -50,14 +50,15 @@
       "implementationNote": "Agree one set of allocation rules with business units before loading data."
     }
   ],
-  "evidence": "Vendor sources only: customer case pages report Ajinomoto cutting monthly aggregation from a week to two days and Murata budgeting 1,000 projects in 15 minutes; the vendor cites Fuji Chimera research for its top market share.",
+  "evidence": "Japanese software review site Boxil shows 4.86 out of 5 from only seven reviews (seen 20 December 2026), with users praising fast budget and actual updates and drill-down to journal entries.",
   "sources": [
     "https://www.loglass.jp/",
     "https://loglass.jp/solution/ai-analysis",
     "https://loglass.jp/case-study",
-    "https://loglass.jp/news/press-20261210"
+    "https://loglass.jp/news/press-20261210",
+    "https://boxil.jp/service/7195/"
   ],
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-20",
   "slice": "financial-planning",
   "categorySlug": "finance",
   "industries": []

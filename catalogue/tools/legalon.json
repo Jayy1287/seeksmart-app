@@ -53,10 +53,11 @@
       "implementationNote": "Run ten signed contracts through the standard playbooks and mark where your company's position differs."
     }
   ],
-  "evidence": "Vendor sources only: LegalOn reports over 9,000 customer teams and ranked itself first in its own 2026 benchmark of 3,282 contract comparisons, which is not independent.",
+  "evidence": "LawSites reported in July 2025 a $50 million round led by Goldman Sachs and more than 7,000 customers, a count supplied by LegalOn; no independent test of its review accuracy was found.",
   "sources": [
     "https://www.legalontech.com/",
-    "https://www.legalontech.com/post/legalon-roi"
+    "https://www.legalontech.com/post/legalon-roi",
+    "https://www.lawnext.com/2025/07/legalon-closes-50m-series-e-partners-with-openai-to-develop-advanced-ai-agents.html"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

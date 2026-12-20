@@ -35,8 +35,8 @@
   },
   "pricingType": "FREEMIUM",
   "hasFreePlan": true,
-  "startingPrice": null,
-  "pricingNote": "Free for 2 hours of audio a month, with a short Auphonic jingle added. Paid plans run from 9 to 250 hours a month or as one-off credits; amounts could not be read on the page. Checked 19 December 2026.",
+  "startingPrice": 13,
+  "pricingNote": "Free for 2 hours of audio a month, with a jingle added. Paid plans run from $13 a month for 9 hours ($11 if paid yearly) to $290 for 250 hours; one-off credits start at $12 for 5 hours. Before VAT. Seen on Auphonic's pricing page, 20 December 2026.",
   "integrations": [
     "DaVinci Resolve"
   ],
@@ -67,5 +67,5 @@
     "https://auphonic.com/pricing",
     "https://www.buzzsprout.com/blog/auphonic-for-podcasters"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

@@ -65,11 +65,12 @@
       "implementationNote": "Check whether your clients need XRechnung, ZUGFeRD or Peppol format."
     }
   ],
-  "evidence": "Vendor sources only: it cites 50,000 users in Belgium and 4.7 out of 5 from more than 6,500 App Store reviews, and files through the official ELSTER interface.",
+  "evidence": "Trustpilot shows 4.6 out of 5 from 412 reviews of the German service (seen 20 December 2026), praising ease of use and tax support; a recent complaint is that annual filings moved to a dearer plan.",
   "sources": [
     "https://www.accountable.eu/en-be/",
     "https://www.accountable.de/en/pricing/",
-    "https://www.accountable.de/en/income-tax/"
+    "https://www.accountable.de/en/income-tax/",
+    "https://uk.trustpilot.com/review/accountable.de"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

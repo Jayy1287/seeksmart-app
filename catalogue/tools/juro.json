@@ -55,12 +55,13 @@
       "implementationNote": "Start with one high-volume document, such as an NDA or order form, before moving the rest."
     }
   ],
-  "evidence": "Vendor sources only: customer accounts name Deliveroo, Paddle, Luno and Funnel, with Paddle reporting about 25 minutes saved on each sales contract.",
+  "evidence": "TechCrunch reported in January 2022 that publisher Reach had adopted it fully and that Deliveroo and Trustpilot were customers, with 250,000 contracts handled the year before; the figures are Juro's own and now dated.",
   "sources": [
     "https://juro.com/",
     "https://juro.com/pricing",
     "https://juro.com/integrations",
-    "https://juro.com/ai-contract-review"
+    "https://juro.com/ai-contract-review",
+    "https://techcrunch.com/2022/01/17/juro-series-b/"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

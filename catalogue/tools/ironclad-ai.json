@@ -49,10 +49,11 @@
       "implementationNote": "Pick one contract type with clear rules, agree the approval path on paper, then build that workflow first."
     }
   ],
-  "evidence": "Vendor sources only: it reports over 2,000 customers and, in February 2026, more than $200 million in annual recurring revenue; Hormel describes turnaround falling from 12 weeks to 3.",
+  "evidence": "Legal IT Insider's February 2026 interview with its chief executive reports annual recurring revenue above $200 million, up from $150 million a year earlier; the figures are the company's, and no independent test was found.",
   "sources": [
     "https://ironcladapp.com/product/ironclad-ai",
-    "https://ironcladapp.com/pricing"
+    "https://ironcladapp.com/pricing",
+    "https://legaltechnology.com/2026/02/27/ironclad-hits-200m-arr-mark-we-interview-ceo-dan-springer/"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

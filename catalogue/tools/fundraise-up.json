@@ -34,7 +34,7 @@
   "pricingType": "PAID",
   "hasFreePlan": false,
   "startingPrice": null,
-  "pricingNote": "No set-up or monthly fee. It takes a share of donations, said to average about 1% after donors cover costs, plus card processing. Contract rate not published. Checked 2026-12-20.",
+  "pricingNote": "No set-up or monthly fee. It takes a share of donations, said to average about 1% after donors cover costs, plus card processing; TechCrunch gave the fee as 4% in January 2025. Contract rate not published. Checked 2026-12-20.",
   "integrations": [
     "Claude",
     "ChatGPT",
@@ -54,12 +54,13 @@
       "implementationNote": "Run it beside the old form for two months and compare income per visitor, not just average gift."
     }
   ],
-  "evidence": "Vendor sources only: it publishes its own tests, including a 2024 trial on 1.6 million visitors where monthly gifts grew 4.57% but fewer people gave, so income per visitor stayed flat.",
+  "evidence": "TechCrunch reported in January 2025 a $70 million investment led by Summit Partners and over 3,000 nonprofits using it, by its own count; its own 2024 test found more monthly gifts but flat income per visitor.",
   "sources": [
     "https://fundraiseup.com/ai/",
     "https://fundraiseup.com/pricing/",
     "https://fundraiseup.com/donor-experience-hub/smart-suggested-amounts-in-the-donation-form-element/",
-    "https://blog.everraise.com/blog/ai-fundraising-tools"
+    "https://blog.everraise.com/blog/ai-fundraising-tools",
+    "https://techcrunch.com/2025/01/23/fundraise-up-claims-its-ai-can-boost-nonprofit-donations"
   ],
   "checkedAt": "2026-12-20"
 }

@@ -35,7 +35,7 @@
   "pricingType": "PAID",
   "hasFreePlan": false,
   "startingPrice": null,
-  "pricingNote": "The vendor's page asks you to book a quote, based on finished audio. iSpring's November 2026 test lists self-serve plans at $19 and $49 a month and a three-minute trial; confirm they still exist. Checked 20 December 2026.",
+  "pricingNote": "Quote only: WellSaid's pricing page says every plan is scoped to the customer, usually a platform fee plus usage, with no free plan. It offers a demo and a sample made from your script. Seen on its pricing page, 20 December 2026.",
   "integrations": [
     "Adobe Express",
     "Premiere Pro"
@@ -65,7 +65,8 @@
     "https://www.wellsaid.io",
     "https://www.wellsaid.io/ai-voice-pricing",
     "https://www.wellsaid.io/ai-voice-generator",
-    "https://www.ispringsolutions.com/blog/ai-voiceover-tools"
+    "https://www.ispringsolutions.com/blog/ai-voiceover-tools",
+    "https://www.wellsaid.io/pricing"
   ],
   "checkedAt": "2026-12-20"
 }

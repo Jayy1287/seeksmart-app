@@ -30,8 +30,8 @@
   },
   "pricingType": "PAID",
   "hasFreePlan": false,
-  "startingPrice": null,
-  "pricingNote": "Paid yearly, plans work out at $5.42, $9.08 or $26.58 a month, as read from the vendor's page by Toolradar on 14 December 2026. Reviews disagree on month-to-month prices. 14-day trial. Checked 2026-12-20.",
+  "startingPrice": 3.49,
+  "pricingNote": "SaneBox's pricing page data gave Snack $3.49, Lunch $5.99 and Dinner $16.99 month to month, or $29, $49 and $139 a year, on 20 December 2026. Toolradar read higher yearly rates there on 14 December, so check the price you are shown. Free trial.",
   "integrations": [],
   "alternatives": [
     "Spark Mail",
@@ -51,7 +51,8 @@
   "sources": [
     "https://www.sanebox.com/",
     "https://dupple.com/reviews/sanebox",
-    "https://toolradar.com/tools/sanebox"
+    "https://toolradar.com/tools/sanebox",
+    "https://www.sanebox.com/pricing"
   ],
   "checkedAt": "2026-12-20"
 }

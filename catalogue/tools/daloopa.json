@@ -65,13 +65,15 @@
       "implementationNote": "List your covered companies and ask for gaps before signing."
     }
   ],
-  "evidence": "Vendor sources only: in Daloopa's published test of 500 finance questions, with open code and data, eight AI models were up to 13.4 points more accurate with its data than with web search.",
+  "evidence": "AlleyWatch reported in June 2026 a $47 million Series C led by Brighton Park Capital and, by the company's account, over 160 funds and banks as clients; TechCrunch noted in 2024 that it does not claim to be error-free.",
   "sources": [
     "https://daloopa.com/",
     "https://daloopa.com/plans",
     "https://daloopa.com/benchmark",
     "https://docs.daloopa.com/docs/daloopa-mcp",
-    "https://www.bpc.com/insights/building-the-data-layer-for-agentic-finance-our-investment-in-daloopa"
+    "https://www.bpc.com/insights/building-the-data-layer-for-agentic-finance-our-investment-in-daloopa",
+    "https://www.alleywatch.com/2026/06/daloopa-structured-financial-data-infrastructure-ai-investment-research-thomas-li/",
+    "https://techcrunch.com/2024/05/07/daloopa-trains-ai-to-automate-financial-analysts-workflows/"
   ],
   "checkedAt": "2026-12-20"
 }
