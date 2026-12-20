@@ -1,0 +1,76 @@
+{
+  "slug": "miaoshou-erp",
+  "name": "Miaoshou ERP (妙手ERP)",
+  "vendor": "Shenzhen Chengyun Network Technology",
+  "websiteUrl": "https://erp.91miaoshou.com",
+  "slice": "region-east-asia",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Runs many overseas shops from one Chinese screen: listings, translation, orders, stock and ads.",
+  "longDescription": "Miaoshou ERP helps Chinese sellers run shops on TikTok Shop, Shopee, Temu, Ozon, Lazada, Mercado Libre and other marketplaces from one place. A product can be brought in from a supplier site such as 1688, given a title and description in another language, have the words in its pictures translated, and be listed in several shops. Orders, purchasing, labels, stock and profit for each item are handled in the same system. AI tools make pictures and video, suggest products and adjust advertising budgets on a timetable. Small and medium export sellers use it. Only list goods and pictures you have the right to sell, as copied listings can get a shop closed.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It is linked to the sellers' live shops, so translated listings, orders, stock and ad budgets are changed directly and in bulk. An assistant can translate one listing but cannot post it to twenty shops.",
+    "assistantInstead": "With one shop and a few dozen products, use an assistant for the wording and the marketplace's own free seller tools."
+  },
+  "bestFor": "Chinese sellers with several shops on TikTok Shop, Temu, Shopee or Ozon and a small team.",
+  "notFor": "Brands focused on Amazon, or large firms with complicated warehousing and finance needs.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Made for sellers based in China, in Chinese, although the shops it manages are mostly abroad."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free to start. Charged per shop, from CNY 4.5 (about $0.67) a shop each month, or as a package. The full price list could not be read. Checked 20 December 2026.",
+  "integrations": [
+    "TikTok Shop",
+    "Shopee",
+    "Temu",
+    "Ozon",
+    "Lazada",
+    "SHEIN",
+    "Coupang",
+    "1688"
+  ],
+  "alternatives": [
+    "Dianxiaomi",
+    "Lingxing ERP",
+    "Mabang"
+  ],
+  "useCases": [
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 83,
+      "bestFor": "Chinese exporters running several marketplace shops.",
+      "limitations": "Reviewers find its Amazon advertising and complex warehouse features less deep than specialists.",
+      "implementationNote": "Connect one shop first and check stock and profit figures against the marketplace for two weeks."
+    },
+    {
+      "slug": "product-catalogue-content",
+      "fitScore": 77,
+      "bestFor": "Translating titles, descriptions and picture text for many countries.",
+      "limitations": "Bulk machine translation needs a native reader for best sellers and safety wording.",
+      "implementationNote": "Have a native speaker correct your top twenty listings before copying the pattern."
+    }
+  ],
+  "evidence": "A September 2026 comparison on Sohu lists it among the main export systems, praising breadth across newer marketplaces but noting weaker Amazon depth. Its figure of 1.1 million sellers is its own.",
+  "sources": [
+    "https://erp.91miaoshou.com/",
+    "https://m.sohu.com/a/1072894487_122992650",
+    "https://post.smzdm.com/p/a4qn7ew8/"
+  ],
+  "checkedAt": "2026-12-20"
+}

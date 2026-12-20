@@ -1,0 +1,83 @@
+{
+  "slug": "miitel",
+  "name": "MiiTel",
+  "vendor": "RevComm",
+  "websiteUrl": "https://miitel.com/jp/",
+  "slice": "region-east-asia",
+  "categorySlug": "sales",
+  "shortDescription": "Japanese phone and meeting system that records, transcribes and scores sales and support calls.",
+  "longDescription": "MiiTel replaces or sits beside the office phone and listens to business conversations in Japanese. It records each call, writes it out, summarises it and measures habits such as talking speed and how much the customer gets to speak. Staff see weekly advice on their own calls, and managers can search for complaints or copy what the best callers do. It works with existing mobile numbers on Japan's three main networks and fills in customer records after the call. Versions cover online meetings, face-to-face talks, call centres and, since December 2026, shop counters. Sales teams, estate agents, banks and support desks use it. Tell customers that calls are recorded.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It is the phone line itself, so every Japanese call is captured, scored and written to the customer record. An assistant only sees a conversation if someone records and uploads it.",
+    "assistantInstead": "For one recorded meeting that needs a summary, an assistant or ordinary transcription app is enough."
+  },
+  "bestFor": "Japanese sales and support teams making many calls who want to coach staff from evidence.",
+  "notFor": "Firms that make few calls, or buyers wanting a price without speaking to sales.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "real-estate",
+    "banking-and-payments",
+    "human-resources-and-staffing"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia",
+      "southeast-asia"
+    ],
+    "note": "Built mainly for Japan. Trade press reports more than 400 customers in Indonesia as well."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. The vendor shows no set-up fee for the phone product but publishes no monthly price. Checked 20 December 2026.",
+  "integrations": [
+    "Salesforce",
+    "HubSpot",
+    "Zoho CRM"
+  ],
+  "alternatives": [
+    "amptalk",
+    "Gong",
+    "IVRy"
+  ],
+  "useCases": [
+    {
+      "slug": "east-asian-language-ai",
+      "fitScore": 80,
+      "bestFor": "Understanding spoken Japanese business calls at volume.",
+      "limitations": "It is a paid phone system, not a general transcription app.",
+      "implementationNote": "Try it with five callers and check names and product terms in the transcripts."
+    },
+    {
+      "slug": "sales-call-coaching",
+      "fitScore": 86,
+      "bestFor": "Coaching Japanese telephone sales teams.",
+      "limitations": "Scores describe talking habits, and a manager must judge whether the advice was right.",
+      "implementationNote": "Pick one measure, such as listening time, and compare bookings before and after a month."
+    },
+    {
+      "slug": "call-centre-quality",
+      "fitScore": 78,
+      "bestFor": "Spotting complaints across all recorded calls.",
+      "limitations": "The call-centre version is a separate product with its own quote.",
+      "implementationNote": "List the words that signal a complaint and review tagged calls daily for two weeks."
+    }
+  ],
+  "evidence": "The Bridge (Japan) reported in 2026 about 3,100 companies and 120,000 users, with 650 KDDI sales staff on it, and a funding round joined by Salesforce Ventures. Usage figures come from the company.",
+  "sources": [
+    "https://miitel.com/jp/",
+    "https://miitel.com/jp/service/phone/",
+    "https://thebridge.jp/2026/04/revcomm-voice-data-lake-aida-mugenlabo-magazine",
+    "https://thebridge.jp/2026/07/revcomm-raises-series-b-first-close"
+  ],
+  "checkedAt": "2026-12-20"
+}

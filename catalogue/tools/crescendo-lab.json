@@ -1,0 +1,76 @@
+{
+  "slug": "crescendo-lab",
+  "name": "Crescendo Lab (漸強實驗室)",
+  "vendor": "Crescendo Lab",
+  "websiteUrl": "https://www.cresclab.com",
+  "slice": "region-east-asia",
+  "categorySlug": "marketing",
+  "shortDescription": "Runs LINE marketing and chat for shops in Taiwan, Japan and Thailand, choosing who gets which message.",
+  "longDescription": "Crescendo Lab helps brands sell and answer customers through LINE, the main messaging app in Taiwan, Japan and Thailand. Its MAAC product joins LINE friends with website and shop records, picks groups likely to buy, and sends reminders about abandoned baskets or repeat purchases. CAAC is the shared inbox where staff and an AI agent answer chats. DAAC lets managers ask questions about results. It also sends SMS and email and connects Facebook, Instagram and WhatsApp. Retail chains, online shops, restaurants and car dealers use it. Someone must still set the offers, respect customer consent and watch how often people are messaged.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It works inside a brand's official LINE account with live customer and order records, deciding who to message and sending at volume. An assistant can write the message but has no access to those contacts or results.",
+    "assistantInstead": "If you have a few hundred LINE friends, write your messages with an assistant and send them from LINE's own free manager."
+  },
+  "bestFor": "Retail and online brands whose customers mostly talk to them on LINE and who already have order data.",
+  "notFor": "Very small shops, or companies whose customers do not use LINE.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality",
+    "automotive-and-mobility"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia",
+      "southeast-asia"
+    ],
+    "note": "Best suited to LINE markets. The company holds LINE partner status in Taiwan, Japan and Thailand."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. Four plans are charged by monthly active contacts, plus credits for messages sent. No figures are published. Checked 20 December 2026.",
+  "integrations": [
+    "LINE",
+    "Google Analytics 4",
+    "WhatsApp",
+    "Facebook",
+    "Instagram",
+    "SMS"
+  ],
+  "alternatives": [
+    "Omnichat",
+    "Ocard",
+    "Braze"
+  ],
+  "useCases": [
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 85,
+      "bestFor": "Brands that run promotions, service and repeat sales through LINE.",
+      "limitations": "Costs rise with active contacts, and it needs clean customer and order data.",
+      "implementationNote": "Start with one abandoned-basket message and compare sales with a group that receives nothing."
+    },
+    {
+      "slug": "email-marketing",
+      "fitScore": 66,
+      "bestFor": "Automated customer journeys where LINE matters more than email.",
+      "limitations": "Email is a secondary channel, so a dedicated email tool goes deeper.",
+      "implementationNote": "Move one existing welcome series to LINE and compare opens, purchases and blocks."
+    }
+  ],
+  "evidence": "Business Next (Taiwan) reported in 2024 more than 620 clients including IKEA, Starbucks and H&M, and one skincare brand with an 11-fold return on a LINE campaign. That figure came from the company.",
+  "sources": [
+    "https://www.cresclab.com/",
+    "https://www.cresclab.com/tw/pricing",
+    "https://www.bnext.com.tw/article/79906/cresclab-maac-caac"
+  ],
+  "checkedAt": "2026-12-20"
+}

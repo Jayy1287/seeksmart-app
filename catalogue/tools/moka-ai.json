@@ -1,0 +1,69 @@
+{
+  "slug": "moka-ai",
+  "name": "Moka AI",
+  "vendor": "Moka (Beijing Xiruiyasi Technology)",
+  "websiteUrl": "https://www.mokahr.com",
+  "slice": "region-east-asia",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Chinese hiring and staff-records system whose AI screens CVs, books interviews and answers HR questions.",
+  "longDescription": "Moka runs hiring and staff records for companies in China. Job applications from websites, referrals and agencies arrive in one system, where the Eva agent reads CVs, suggests who to see, arranges interviews and prompts the interviewer with follow-up questions. It learns from which candidates were accepted or turned down. A second agent handles leave, attendance, pay checks and staff questions, and a third helps managers review their teams. HR can describe a company rule, such as how late working offsets lateness, and have it built and tested. Mid-sized and large employers use it. People must make hiring decisions and check for unfair patterns in the ranking.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It holds the applications, interview notes, attendance and pay rules, and acts on them with approvals and a record of each step. An assistant can judge one CV but cannot run hiring for hundreds of roles.",
+    "assistantInstead": "If you hire a few people a year, a spreadsheet plus an assistant to draft interview questions is enough."
+  },
+  "bestFor": "Chinese companies hiring at volume, including campus recruitment and staff referrals.",
+  "notFor": "Small firms, or employers who mainly need a source of candidates and not a system to manage them.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "human-resources-and-staffing",
+    "technology-and-cybersecurity",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Main product is in Chinese and follows Chinese employment practice. An international hiring edition is sold separately."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. A trial can be requested, but no prices are published. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Beisen",
+    "BOSS Zhipin",
+    "Feishu Hire"
+  ],
+  "useCases": [
+    {
+      "slug": "recruiting-automation",
+      "fitScore": 84,
+      "bestFor": "Moving many applicants through screening, interviews and offers in China.",
+      "limitations": "Published gains come from the company and its clients, with no outside test found.",
+      "implementationNote": "Run one role type in parallel and compare its shortlist with your recruiters' choices."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 78,
+      "bestFor": "Attendance, leave and pay rules as Chinese employers apply them.",
+      "limitations": "It suits larger teams, and set-up takes real effort.",
+      "implementationNote": "Write down your five most disputed attendance rules and ask to see them working in the trial."
+    }
+  ],
+  "evidence": "36Kr covered the May 2026 launch of its three HR agents and nearly $150 million in funding. Moka's site names clients such as Loctek and 37 Interactive, but no independent test was found.",
+  "sources": [
+    "https://www.mokahr.com/",
+    "https://www.mokahr.com/eva",
+    "https://eu.36kr.com/zh/p/3819979202253189",
+    "https://www.news.cn/enterprise/20260522/bf166f491f914e35a1e49f7946bc9065/c.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "freee",
+  "name": "freee Accounting (freee会計)",
+  "vendor": "freee K.K.",
+  "websiteUrl": "https://www.freee.co.jp",
+  "slice": "region-east-asia",
+  "categorySlug": "finance",
+  "shortDescription": "Japanese cloud accounting that reads receipts, posts entries and prepares tax returns and invoices.",
+  "longDescription": "freee keeps the books for sole traders and small companies in Japan. You photograph receipts and invoices, connect bank accounts, and the software reads the details, suggests the account and posts the entry. It issues invoices, matches customer payments and prepares year-end accounts. It follows Japan's invoice and electronic record rules, and related products cover payroll, company set-up and tax filing. Ready-made AI assistants can post entries from PDF invoices or look for input mistakes, and a connection called freee-mcp lets an outside assistant work with your records. Freelancers, shops, clinics and their tax accountants use it. A tax accountant should still check the final return.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It holds the real ledger, takes in bank records and receipts every day, and produces books that follow Japanese invoice and record-keeping rules. An assistant can explain a rule but does not keep the accounts.",
+    "assistantInstead": "If you only want a Japanese tax term explained or a spreadsheet tidied, ask an assistant and keep your current books."
+  },
+  "bestFor": "Freelancers and small companies in Japan that want one place for receipts, invoices and the yearly return.",
+  "notFor": "Businesses outside Japan, or anyone who wants a tax adviser to take responsibility for the return.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Japan only: it follows Japanese tax, invoice and payroll rules and is in Japanese."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 6.06,
+  "pricingNote": "Sole traders from JPY 980 a month on yearly billing (about $6 converted). Companies from JPY 3,980 month to month, about $25, or JPY 2,980 on yearly billing. Company prices exclude tax, and there is a 30-day trial. Checked 20 December 2026.",
+  "integrations": [
+    "freee-mcp",
+    "Slack"
+  ],
+  "alternatives": [
+    "Money Forward Cloud",
+    "Yayoi",
+    "Bill One"
+  ],
+  "useCases": [
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 89,
+      "bestFor": "Running the books, invoices and tax year of a small Japanese business.",
+      "limitations": "Extra charges apply for expense claims and documents sent, and it takes time to learn.",
+      "implementationNote": "Use the 30-day trial with one month of real receipts and show the result to your tax accountant."
+    },
+    {
+      "slug": "bookkeeping",
+      "fitScore": 86,
+      "bestFor": "Receipt capture and bank matching under Japanese rules.",
+      "limitations": "Suggested accounts can be wrong, especially for mixed private and business spending.",
+      "implementationNote": "Set rules for your ten most common suppliers, then review every automatic entry for a month."
+    },
+    {
+      "slug": "tax-compliance",
+      "fitScore": 74,
+      "bestFor": "Sole traders preparing a blue or white return.",
+      "limitations": "It prepares forms and does not give tax advice.",
+      "implementationNote": "Compare last year's return with what the software produces before filing."
+    }
+  ],
+  "evidence": "Japanese Wikipedia, citing filings and MM Research, gives about 695,000 paying businesses in June 2026 and second place among sole traders with 24.0% in 2025, behind Yayoi at 55.4%.",
+  "sources": [
+    "https://www.freee.co.jp/accounting/ai/",
+    "https://www.freee.co.jp/accounting/new-corporation/pricing/",
+    "https://www.freee.co.jp/pricing/",
+    "https://ja.wikipedia.org/wiki/Freee"
+  ],
+  "checkedAt": "2026-12-20"
+}

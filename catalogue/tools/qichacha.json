@@ -1,0 +1,84 @@
+{
+  "slug": "qichacha",
+  "name": "Qichacha (企查查 / QCC)",
+  "vendor": "Qichacha Technology",
+  "websiteUrl": "https://www.qcc.com",
+  "slice": "region-east-asia",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Looks up Chinese companies: owners, lawsuits, penalties and risk, for people or AI assistants.",
+  "longDescription": "Qichacha collects public records on companies in China and links them together. Type a company name and you can see its registration, shareholders, real owner, court cases, penalties, trademarks and tenders, with alerts when something changes. Its newer agent platform connects this data to AI assistants, so you can ask in Chinese whether a supplier is safe to sign with and get an answer tied to the company's official registration code. An English service, QCC KYC, offers reports and sanctions screening for foreign firms. Buyers, lawyers, banks and investors use it. A trained person must confirm ownership findings and make the final decision.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It holds structured, daily updated records on hundreds of millions of businesses and matches each to its registration code. A general assistant often confuses similarly named Chinese firms or relies on old news.",
+    "assistantInstead": "For background on a famous listed company, its annual report and an assistant with web search will usually do."
+  },
+  "bestFor": "Importers, lawyers and lenders who must check a Chinese company before paying or signing.",
+  "notFor": "Proof that goods exist or that a factory is sound, which still needs a visit or an inspection.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "legal-services",
+    "manufacturing-and-logistics",
+    "private-equity-and-investing"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The main site is in Chinese and centred on mainland China. Foreign firms are pointed to the English service at qcckyc.com."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Basic searches are free on the Chinese site. Member prices need a login and could not be read. The agent platform has a free trial and then uses credits. Checked 20 December 2026.",
+  "integrations": [
+    "Tencent WorkBuddy",
+    "Doubao",
+    "Qwen",
+    "MiniMax Agent"
+  ],
+  "alternatives": [
+    "Tianyancha",
+    "Sayari",
+    "Moody's Orbis"
+  ],
+  "useCases": [
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 86,
+      "bestFor": "Checking a Chinese supplier, customer or partner before a contract.",
+      "limitations": "The Chinese site is hard to use without the language, and records show only what is public.",
+      "implementationNote": "Ask for the 18-digit company code, look it up, and compare the name on the contract and bank account."
+    },
+    {
+      "slug": "third-party-risk",
+      "fitScore": 82,
+      "bestFor": "Watching many Chinese suppliers for penalties, lawsuits or closure.",
+      "limitations": "Coverage outside China is thinner than inside it.",
+      "implementationNote": "Load your twenty largest suppliers and agree who reads the alerts."
+    },
+    {
+      "slug": "identity-and-aml",
+      "fitScore": 74,
+      "bestFor": "Tracing the owners behind a Chinese company.",
+      "limitations": "Complex ownership still needs manual review by compliance staff.",
+      "implementationNote": "Run ten known cases and compare the owners found with your files."
+    }
+  ],
+  "evidence": "Jiemian News reported in 2026 that Tencent and Alibaba agent products connect to its data, covering about 730 million entities, and that ownership checks still need human review.",
+  "sources": [
+    "https://www.qcc.com/",
+    "https://agent.qcc.com/",
+    "https://www.qcckyc.com/",
+    "https://m.jiemian.com/article/14725376.html",
+    "https://www.jiemian.com/article/14689189.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

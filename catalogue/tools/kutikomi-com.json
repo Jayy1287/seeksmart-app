@@ -1,0 +1,75 @@
+{
+  "slug": "kutikomi-com",
+  "name": "Kutikomi.com (口コミコム)",
+  "vendor": "mov inc.",
+  "websiteUrl": "https://kutikomi.com",
+  "slice": "region-east-asia",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Manages shop details and reviews on 32 sites for Japanese chains, including China's Dianping.",
+  "longDescription": "Kutikomi.com lets a Japanese chain keep opening hours, menus and photos correct on 32 maps, restaurant guides, hotel booking sites and social networks from one screen. Reviews from those sites come into the same place. AI summarises what customers praise or complain about, scores service, cleanliness and food, compares rivals, and drafts replies that a person approves. It is also an authorised agent for Dianping, the Chinese review app, so a shop can update its Chinese page in Japanese and read Chinese reviews in translation. Restaurants, hotels, shopping centres and retailers use it. Staff should read replies before they are posted, above all after a serious complaint.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It has working links to Japanese sites such as Tabelog and to Dianping, and updates hundreds of branches at once. An assistant can draft a reply but has no access to those listings or to Chinese shop pages.",
+    "assistantInstead": "A single shop can manage its free Google profile by hand and ask an assistant to draft replies."
+  },
+  "bestFor": "Japanese restaurant, hotel and retail groups with many branches, and those who want Chinese visitors.",
+  "notFor": "One-branch shops on a small budget, or businesses outside Japan.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "travel-and-tourism",
+    "local-services"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Built for premises in Japan and the review sites used by customers and visitors there."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. No prices are published, and some features are paid extras. Checked 20 December 2026.",
+  "integrations": [
+    "Google Business Profile",
+    "Tabelog",
+    "Dianping",
+    "Amap"
+  ],
+  "alternatives": [
+    "Partoo",
+    "Birdeye"
+  ],
+  "useCases": [
+    {
+      "slug": "local-reputation",
+      "fitScore": 82,
+      "bestFor": "Reading and answering reviews for many Japanese branches.",
+      "limitations": "No public price, and the gains shown on its site are its own best cases.",
+      "implementationNote": "Start with ten branches and track reply time and star rating for two months."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 80,
+      "bestFor": "Attracting Chinese visitors through Dianping without Chinese-speaking staff.",
+      "limitations": "Dianping rules and translated shop details still need checking with the provider.",
+      "implementationNote": "Correct your shop name, hours and best-known dishes on Dianping before asking for reviews."
+    }
+  ],
+  "evidence": "Vendor sources only: its customer pages name Watts (1,900 shops), Saint Marc (over 700) and Tokyu Stay (34 hotels). It says it is one of three official Dianping agents in Japan.",
+  "sources": [
+    "https://kutikomi.com/",
+    "https://kutikomi.com/function/",
+    "https://kutikomi.com/case/",
+    "https://kutikomi.com/dianping/",
+    "https://www.commercepick.com/archives/39269"
+  ],
+  "checkedAt": "2026-12-20"
+}

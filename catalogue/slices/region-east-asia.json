@@ -1,0 +1,167 @@
+{
+  "slice": "region-east-asia",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most in China, Japan, Korea and Taiwan where a product is joined to local channels and rules: WeChat, LINE, KakaoTalk, Douyin, Japanese tax law or Chinese company records. Local speech and document tools also beat general ones on accents, Hokkien and Korean office files. It helps less with plain translation and short writing, which an ordinary assistant now does well, and most published savings still come from the sellers themselves.",
+  "useCases": [
+    {
+      "slug": "east-asian-language-ai",
+      "outcome": "Documents, recordings and calls in Chinese, Japanese or Korean are understood and reused without retyping, with a fluent person checking what matters.",
+      "painPoints": [
+        "Translated files lose their tables and layout, above all Korean office documents",
+        "Local accents, Hokkien and mixed languages come out wrong in general transcription",
+        "Names, honorifics and product terms change from one page to the next"
+      ],
+      "requiredInputs": [
+        "Real documents or recordings you are allowed to upload",
+        "A list of names and terms with the agreed translation",
+        "A fluent reader to judge the result"
+      ],
+      "successMetrics": [
+        "Corrections needed per page or per ten minutes of audio",
+        "Hours from receiving a file to a usable version",
+        "Share of key names and terms translated the same way"
+      ],
+      "implementationSteps": [
+        "Pick the one language and file type that causes the most delay",
+        "Test two tools on the same five real files",
+        "Have a fluent colleague mark serious mistakes, not style",
+        "Load the agreed terms and repeat the test before wider use"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "The Korean factory sends files my computer will not open properly and I need them in English",
+        "My grandmother tells stories in Taiwanese and I want them written down",
+        "I have two hours of a Japanese meeting recorded and cannot follow half of it",
+        "When I translate the Chinese manual all the tables fall apart",
+        "Our staff talk to customers in Japanese all day and nobody knows what was said",
+        "The words are inside the picture on the Chinese packaging and I cannot copy them",
+        "Every translator spells our product name differently in Korean",
+        "People in the interview keep switching between Mandarin and English"
+      ]
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "outcome": "A business sells, answers customers, keeps its books and checks partners through the platforms and rules used in that country.",
+      "painPoints": [
+        "Customers use LINE, KakaoTalk, WeChat or Douyin, which foreign software rarely reaches",
+        "Invoice, tax and attendance rules differ in each country and change often",
+        "It is hard to know whether an unfamiliar Chinese company is genuine"
+      ],
+      "requiredInputs": [
+        "The country, platforms and accounts you already use",
+        "A month of real orders, invoices or customer questions",
+        "A local accountant, lawyer or manager who approves the rules"
+      ],
+      "successMetrics": [
+        "Staff hours spent on repeat questions and typing",
+        "Late replies, invoice errors or rejected filings",
+        "Sales or repeat orders from each local channel"
+      ],
+      "implementationSteps": [
+        "Choose one country and one weekly task that costs the most time",
+        "Check the tool connects to your actual local accounts",
+        "Run it beside the old way for two to four weeks",
+        "Ask a local adviser to review the results before you rely on it"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "A supplier in Shenzhen wants a deposit and I do not know if the company is real",
+        "Customers message my shop on Kakao at midnight asking where their parcel is",
+        "I have a box of receipts and the Japanese tax return is due",
+        "How do I get Chinese tourists to find my restaurant in Osaka",
+        "I run six online shops and type the same product into each one",
+        "Suppliers still post us paper invoices and month end is chaos",
+        "I want customers to order inside WeChat but cannot pay a programmer",
+        "Which live-stream host should I pay to sell my face cream",
+        "We have thousands of friends on LINE and no idea what to send them"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "check-a-chinese-supplier-before-paying",
+      "name": "Check a Chinese supplier before paying",
+      "description": "Look up the company's official code, real owners, court cases and penalties, then match them to the contract and bank account.",
+      "painPoint": "Buyers send deposits after seeing only a website, a business card and friendly messages.",
+      "expectedBenefit": "Closed, renamed or penalised companies are noticed before money leaves, and the check is kept on file.",
+      "startingPoint": "Take your five largest Chinese suppliers and compare the name on each invoice with the official record.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Suppliers checked before first payment",
+        "Mismatched names or accounts found",
+        "Minutes spent per check"
+      ],
+      "businessFunction": "operations",
+      "industries": [
+        "manufacturing-and-logistics",
+        "ecommerce",
+        "legal-services",
+        "banking-and-payments"
+      ],
+      "useCases": [
+        "east-asia-business-operations",
+        "third-party-risk"
+      ]
+    },
+    {
+      "slug": "answer-shoppers-on-local-chat-apps",
+      "name": "Answer shoppers on LINE and KakaoTalk day and night",
+      "description": "Let an AI agent handle delivery, exchange and opening-hour questions inside the chat apps customers already use, and pass the rest to staff.",
+      "painPoint": "Small teams repeat the same answers all day and miss messages sent in the evening.",
+      "expectedBenefit": "Customers hear back quickly, and staff spend their time on refunds, complaints and larger orders.",
+      "startingPoint": "Count last week's questions by type and automate only the most common one.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Questions settled without staff",
+        "Wrong answers found in a weekly sample",
+        "Time to first reply"
+      ],
+      "businessFunction": "customer-support",
+      "industries": [
+        "ecommerce",
+        "retail-and-hospitality",
+        "travel-and-tourism"
+      ],
+      "useCases": [
+        "east-asia-business-operations",
+        "ai-customer-service-agents"
+      ]
+    },
+    {
+      "slug": "clear-japanese-invoices-faster",
+      "name": "Clear Japanese invoices without typing",
+      "description": "Send paper and emailed invoices to one place, turn them into checked data and pass them to approval and bookkeeping.",
+      "painPoint": "Branches forward paper by post, and accounting staff type and chase until the last day of the month.",
+      "expectedBenefit": "Books close sooner, fewer invoices go missing and records meet Japanese storage rules.",
+      "startingPoint": "Follow one branch's invoices for a month and note each day lost between arrival and payment.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "3-6 weeks",
+      "successMetrics": [
+        "Days to close the month",
+        "Invoices typed by hand",
+        "Late or duplicate payments"
+      ],
+      "businessFunction": "finance",
+      "industries": [
+        "finance-and-accounting",
+        "construction-and-engineering",
+        "retail-and-hospitality",
+        "healthcare-operations"
+      ],
+      "useCases": [
+        "east-asia-business-operations",
+        "accounts-payable-automation"
+      ]
+    }
+  ],
+  "gaps": "No Korean small-business bookkeeping or tax product could be confirmed as strong enough, and Taiwan and Hong Kong accounting tools were not researched. Prices are often hidden in Japan and China, and several review sites blocked reading or were offline. Independent tests were scarce, so many result figures remain company claims. Cantonese and minority languages such as Uyghur, Tibetan and Ainu were not researched."
+}

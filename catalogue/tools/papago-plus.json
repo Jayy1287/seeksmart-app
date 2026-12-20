@@ -1,0 +1,67 @@
+{
+  "slug": "papago-plus",
+  "name": "Papago Plus",
+  "vendor": "NAVER",
+  "websiteUrl": "https://papago-plus.com",
+  "slice": "region-east-asia",
+  "categorySlug": "localization",
+  "shortDescription": "Naver translator for Korean and Asian-language documents that keeps the layout, including Korean HWPX files.",
+  "longDescription": "Papago Plus is the paid work edition of Naver's Papago translator. You upload a PDF, Word, Excel, PowerPoint or Korean HWPX file and get it back in another language with tables, notes and fonts in place. The result can be corrected in an editor before you download it, and scanned pages can be edited too. It also translates the words inside pictures. A glossary makes product names and technical terms come out the same way each time, and teams of up to 100 people can share glossaries and their monthly allowance. Importers, researchers, exporters and office staff who deal with Korean paperwork are the main users. A person who reads both languages should check contracts and safety instructions.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It reads and returns HWPX, the word-processor format many Korean offices use, and rebuilds the layout of PDFs and images, with a shared glossary of up to 10,000 terms applied across a whole file.",
+    "assistantInstead": "For a short email or a few paragraphs, ChatGPT, Claude or the free Papago translator will do the job."
+  },
+  "bestFor": "Teams that exchange Korean reports, manuals and proposals every week and need the page to look the same.",
+  "notFor": "Certified legal translation, or companies needing a full translation agency workflow with reviewers.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 9.99,
+  "pricingNote": "Free Papago allows 20 documents a month. Plus Basic is $9.99 a month for 30 documents, Standard $29.99 and Advanced $55.99 per member, with a one-month trial on the first two. Checked 20 December 2026.",
+  "integrations": [
+    "Chrome"
+  ],
+  "alternatives": [
+    "DeepL",
+    "Flitto",
+    "Mirai Translate"
+  ],
+  "useCases": [
+    {
+      "slug": "east-asian-language-ai",
+      "fitScore": 88,
+      "bestFor": "Korean business documents, scans and images that must keep their layout.",
+      "limitations": "Monthly document limits are tight on lower plans, and files over 100 MB are refused.",
+      "implementationNote": "Load your product names into a glossary first, then test three real HWPX or PDF files."
+    },
+    {
+      "slug": "translation-and-localization",
+      "fitScore": 79,
+      "bestFor": "Small teams translating between Korean, Japanese, Chinese and English.",
+      "limitations": "There is no translator review process, and coverage outside Asian languages is not its strength.",
+      "implementationNote": "Compare ten pages with your current translator and let a bilingual colleague mark the errors."
+    }
+  ],
+  "evidence": "CIO Korea reported the launch with editable PDF and HWP translation, glossaries and 100-person teams; Naver's own pages now confirm HWPX support. No independent accuracy test was found.",
+  "sources": [
+    "https://papago-plus.com/pricing",
+    "https://papago-plus.com/about/docs",
+    "https://www.cio.com/article/3541805/%ec%9a%a9%ec%96%b4%ec%a7%91-%ec%83%9d%ec%84%b1%c2%b7%eb%ac%b4%ec%a0%9c%ed%95%9c-%eb%b2%88%ec%97%ad-%ec%a7%80%ec%9b%90-%eb%84%a4%ec%9d%b4%eb%b2%84-%eb%b9%84%ec%a6%88%eb%8b%88.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

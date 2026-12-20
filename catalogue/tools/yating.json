@@ -1,0 +1,66 @@
+{
+  "slug": "yating",
+  "name": "Yating Transcript (雅婷逐字稿)",
+  "vendor": "Taiwan AI Labs",
+  "websiteUrl": "https://asr.yating.tw",
+  "slice": "region-east-asia",
+  "categorySlug": "meetings",
+  "shortDescription": "Taiwanese transcription app that understands Taiwan-accented Mandarin, Taiwanese Hokkien and mixed English.",
+  "longDescription": "Yating turns recordings into written text and was trained on the way people speak in Taiwan. It handles Taiwan-accented Mandarin, Taiwanese Hokkien and sentences that mix in English, and it marks who is speaking. You can record on a phone, upload a file on the website, or use a browser add-on during Google Meet. The transcript can be corrected while the matching piece of audio plays, then exported, including as subtitle files. A live caption mode helps people with hearing loss follow a class or meeting. Journalists, students, researchers, lawyers and counsellors in Taiwan use it. Hokkien passages and numbers still need careful checking.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "Its speech model was built for Taiwanese accents and Hokkien, which general transcription often turns into similar-sounding Mandarin. In one magazine test it caught Hokkien phrases that a Whisper-based rival missed.",
+    "assistantInstead": "For clear standard Mandarin or English, the recording feature in your usual assistant or meeting app is normally enough."
+  },
+  "bestFor": "Interviews, meetings and oral history in Taiwan where people switch between Mandarin, Hokkien and English.",
+  "notFor": "Instant results from long files, or transcripts of Hokkien that can be published without correction.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Built for speech as used in Taiwan, and the app is in Chinese."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Pay by recorded time: Taiwanese reviews list NT$160 (about US$5) an hour after 300 free trial minutes. The vendor's current price page could not be read. Checked 20 December 2026.",
+  "integrations": [
+    "Google Meet"
+  ],
+  "alternatives": [
+    "iFlytek Tingjian",
+    "CLOVA Note",
+    "Good Tape"
+  ],
+  "useCases": [
+    {
+      "slug": "east-asian-language-ai",
+      "fitScore": 84,
+      "bestFor": "Taiwan-accented speech and Hokkien that other tools mishear.",
+      "limitations": "Hokkien is better than elsewhere but still needs correcting, and some words are dropped.",
+      "implementationNote": "Test a ten-minute clip with your real mix of languages before uploading a full archive."
+    },
+    {
+      "slug": "audio-transcription",
+      "fitScore": 76,
+      "bestFor": "Multi-speaker interviews recorded in Taiwan.",
+      "limitations": "A reviewer waited about 20 minutes for one hour of audio, and speaker labels cannot always be fixed one by one.",
+      "implementationNote": "Record close to each speaker and proofread names, numbers and dates against the audio."
+    }
+  ],
+  "evidence": "Manager Today (Taiwan) tested three tools in 2024 and rated Yating best for speaker separation and Hokkien, though slower. The App Store shows 4.6 from 5,622 ratings and a November 2026 update.",
+  "sources": [
+    "https://apps.apple.com/tw/app/id1343659994",
+    "https://www.managertoday.com.tw/articles/view/69148",
+    "https://blog.104.com.tw/voicetotext_ai_tools/",
+    "https://asr.yating.tw/"
+  ],
+  "checkedAt": "2026-12-20"
+}

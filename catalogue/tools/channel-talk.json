@@ -1,0 +1,76 @@
+{
+  "slug": "channel-talk",
+  "name": "Channel Talk (채널톡)",
+  "vendor": "Channel Corporation",
+  "websiteUrl": "https://channel.io",
+  "slice": "region-east-asia",
+  "categorySlug": "customer-support",
+  "shortDescription": "Korean customer chat and phone service with an AI agent that tracks deliveries and cancels orders.",
+  "longDescription": "Channel Talk brings a shop's customer questions into one screen: website chat, KakaoTalk, Naver TalkTalk, Instagram messages, email and question boards on Korean marketplaces such as Coupang. Its AI agent, ALF, answers from the company's own documents and can finish jobs such as checking a delivery, changing a booking or cancelling an order. Newer plans add AI phone calls. Staff take over when ALF is unsure, and the same product includes customer records and messaging campaigns. Online shops, beauty brands, travel firms and service marketplaces in Korea and Japan use it. Managers should read a sample of AI answers each week, especially on refunds.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It is connected to KakaoTalk, Naver and Korean marketplace inboxes and to order systems, so it can answer a shopper at night and change the order. An assistant has no link to those channels.",
+    "assistantInstead": "If you get a handful of questions a day, keep saved replies and let an assistant help you word the difficult ones."
+  },
+  "bestFor": "Korean and Japanese online shops that repeat the same delivery, exchange and refund answers all day.",
+  "notFor": "Companies outside Korea and Japan that already run a large support system.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Sold mainly in Korea and Japan. Its main advantage is support for local messaging and marketplaces."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 171.0,
+  "pricingNote": "Free plan for two support seats with limited AI. The Startup plan is KRW 200,000 a month (about $149 converted) on prepaid yearly terms, or 15% more paid monthly, so about $171, plus 10% VAT. Checked 20 December 2026.",
+  "integrations": [
+    "KakaoTalk",
+    "Naver TalkTalk",
+    "Instagram",
+    "Coupang",
+    "Zigzag",
+    "29CM"
+  ],
+  "alternatives": [
+    "Zendesk AI",
+    "Gorgias",
+    "Intercom Fin"
+  ],
+  "useCases": [
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 88,
+      "bestFor": "Answering Korean shoppers across Kakao, Naver and marketplaces.",
+      "limitations": "Paid plans are yearly contracts and AI use beyond the allowance costs extra.",
+      "implementationNote": "Load your return and delivery rules, then let ALF answer delivery questions only for two weeks."
+    },
+    {
+      "slug": "ai-customer-service-agents",
+      "fitScore": 82,
+      "bestFor": "Finishing order changes, not only answering questions.",
+      "limitations": "The resolution rates published come from the company and vary widely by shop.",
+      "implementationNote": "Track solved chats, wrong answers and handovers by question type before widening its permissions."
+    }
+  ],
+  "evidence": "Korea Economic Daily reported the ALF V2 launch in November 2025 with resolution rising from 58% to 80% in a closed test. That is the company's figure; its site also names Lalasweet at 85.8%.",
+  "sources": [
+    "https://channel.io/ko",
+    "https://channel.io/ko/pricing",
+    "https://www.hankyung.com/article/202511067753i"
+  ],
+  "checkedAt": "2026-12-20"
+}

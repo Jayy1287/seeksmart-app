@@ -1,0 +1,69 @@
+{
+  "slug": "bill-one",
+  "name": "Bill One",
+  "vendor": "Sansan",
+  "websiteUrl": "https://bill-one.com",
+  "slice": "region-east-asia",
+  "categorySlug": "finance",
+  "shortDescription": "Receives every supplier invoice for a Japanese company, paper or PDF, and turns it into checked data.",
+  "longDescription": "Bill One takes in invoices on a company's behalf, whether the supplier posts paper, emails a PDF or uploads a file. Software and human operators turn each one into data, which is then passed to approval and bookkeeping. AI can suggest the accounting entry and match invoices to orders line by line, pointing out differences for a person to settle. The service follows Japan's invoice and electronic storage rules. Related products issue invoices, match incoming payments and replace out-of-pocket expenses with a company card. Accounting teams in construction, hospitals, retail and manufacturing use it. Finance staff still decide what to pay and should check unusual suppliers.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model"
+    ],
+    "why": "It gives the company one address for paper and digital invoices, has operators check the reading, and keeps records to Japanese rules. An assistant can read one PDF but cannot receive post or run approvals.",
+    "assistantInstead": "With fewer than a few dozen invoices a month, the scanning built into your accounting software is cheaper."
+  },
+  "bestFor": "Japanese companies with hundreds or thousands of invoices a month arriving at many branches.",
+  "notFor": "Freelancers and very small firms, or companies outside Japan.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "construction-and-engineering",
+    "retail-and-hospitality",
+    "healthcare-operations",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Built for invoices, storage law and accounting practice in Japan."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. A Japanese comparison site also lists the price as on request. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "freee Accounting",
+    "LayerX Bakuraku",
+    "DX Suite"
+  ],
+  "useCases": [
+    {
+      "slug": "accounts-payable-automation",
+      "fitScore": 85,
+      "bestFor": "Large numbers of Japanese invoices arriving on paper and by email.",
+      "limitations": "No public price, and it works beside an accounting system instead of replacing it.",
+      "implementationNote": "Send one branch's invoices through it for a month and count corrections and days saved."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 81,
+      "bestFor": "Keeping up with Japanese invoice and electronic storage rules.",
+      "limitations": "Suppliers must be told the new address, which takes weeks.",
+      "implementationNote": "List your fifty largest suppliers and contact them before the switch date."
+    }
+  ],
+  "evidence": "Vendor case studies name Komeri (about 600 hours saved a month) and Panasonic Homes (8,800 hours a year). Comparison site Meetsmore describes the AI and operator checking but has only one review.",
+  "sources": [
+    "https://bill-one.com/",
+    "https://meetsmore.com/products/bill-one",
+    "https://ja.wikipedia.org/wiki/Sansan"
+  ],
+  "checkedAt": "2026-12-20"
+}

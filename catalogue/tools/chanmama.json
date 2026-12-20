@@ -1,0 +1,80 @@
+{
+  "slug": "chanmama",
+  "name": "Chanmama (蝉妈妈)",
+  "vendor": "Xiamen Chanyu Network Technology",
+  "websiteUrl": "https://www.chanmama.com",
+  "slice": "region-east-asia",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Tracks what sells on Douyin: products, live streams, hosts and rival shops, with AI analysis.",
+  "longDescription": "Chanmama watches Douyin, the Chinese version of TikTok, and estimates what is selling and who is selling it. Merchants search rankings of products, live streams, videos, shops and brands, check a host's past sales before paying for a partnership, and compare up to five brands side by side. It separates paid traffic from free traffic and breaks popular videos down into script and shots. An AI agent called Chanmama Work uses the same data to write market reports or a live-stream review and can send them on a schedule to Feishu, DingTalk or WeCom. Brands, shop owners, hosts and agencies use it. Sales figures are estimates, so check them against your own shop records.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It collects Douyin sales, live-stream and creator data every day and keeps the history. A general assistant cannot see inside Douyin and would be guessing which product or host is doing well.",
+    "assistantInstead": "If you only need ideas for a video script or product description, Doubao, ChatGPT or another assistant will do."
+  },
+  "bestFor": "Brands and merchants who sell on Douyin and must choose products, hosts and launch dates from evidence.",
+  "notFor": "TikTok sellers outside China, or anyone who needs audited sales figures.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality",
+    "media-and-creators",
+    "consulting-and-agencies"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Covers Chinese platforms, mainly Douyin, and the product is in Chinese."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 29.49,
+  "pricingNote": "The App Store lists a personal plan at CNY 198 a month (about $29 converted), an operator plan at CNY 268 and a separate AI membership at CNY 58. The app itself is free with limited data. Checked 20 December 2026.",
+  "integrations": [
+    "Feishu",
+    "DingTalk",
+    "WeCom"
+  ],
+  "alternatives": [
+    "Feigua",
+    "Kolr"
+  ],
+  "useCases": [
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 82,
+      "bestFor": "Choosing what to sell on Douyin and whom to work with.",
+      "limitations": "Figures are estimates, and useful depth needs a paid plan.",
+      "implementationNote": "Pay for one month, then compare its estimate for your own shop with your real sales."
+    },
+    {
+      "slug": "influencer-discovery",
+      "fitScore": 80,
+      "bestFor": "Checking a live-stream host's past sales and audience before paying.",
+      "limitations": "It covers Chinese platforms only and does not manage contracts or payments.",
+      "implementationNote": "Shortlist ten hosts by sales in your category and review their last month of streams."
+    },
+    {
+      "slug": "market-intelligence",
+      "fitScore": 74,
+      "bestFor": "Following rival brands and rising categories in Chinese live commerce.",
+      "limitations": "It misses sales made on other platforms or in shops.",
+      "implementationNote": "Save five rivals and review price, hosts and paid traffic once a week."
+    }
+  ],
+  "evidence": "TMTPost's 2026 report on Douyin's 618 beauty sales used Chanmama data for its yearly brand rankings. The app was updated in December 2026, though its App Store rating is a middling 3.6 from 1,196.",
+  "sources": [
+    "https://www.chanmama.com/",
+    "https://apps.apple.com/cn/app/id1508944184",
+    "https://www.tmtpost.com/8047508.html"
+  ],
+  "checkedAt": "2026-12-20"
+}
