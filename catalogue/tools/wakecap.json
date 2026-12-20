@@ -64,12 +64,14 @@
       "implementationNote": "Feed zone hours back into the weekly look-ahead plan"
     }
   ],
-  "evidence": "Vendor sources only: case studies name Saudi Aramco, BESIX and NEOM, with BESIX over-reported hours down 96%; the company also says it has run on more than 30 very large sites.",
+  "evidence": "BuiltWorlds reported in 2020 that contractor BESIX piloted it on the 340-metre Uptown Dubai tower, with its project director presenting the work. No measured results were given; the 96% hours figure is WakeCap's own.",
   "sources": [
     "https://www.wakecap.com/",
     "https://www.wakecap.com/connected-workers",
     "https://www.zawya.com/en/press-release/companies-news/wakecap-acquires-crews-by-core-to-expand-field-operations-platform-for-worlds-largest-construction-projects-sw7p5lf7",
-    "https://www.worldconstructionnetwork.com/news/wakecap-partners-openspace"
+    "https://www.worldconstructionnetwork.com/news/wakecap-partners-openspace",
+    "https://builtworlds.com/news/wakecap-projects-workshop-job-site-safety-productivity/",
+    "https://constructiondive.com/news/hard-hat-device-facilitates-social-distancing-contact-tracing/580822"
   ],
   "checkedAt": "2026-12-20"
 }

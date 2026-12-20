@@ -62,10 +62,12 @@
       "implementationNote": "Compare two sites you know well before trusting the constraint layers."
     }
   ],
-  "evidence": "Vendor sources only: it names TerraQuest, operator of the Planning Portal, as data partner and quotes Landvest's acquisitions director on its searches.",
+  "evidence": "Trustpilot shows 4.8 out of 5 from 73 reviews, none below four stars, with praise for support, training and time saved on site research; one small firm calls it slightly expensive.",
   "sources": [
     "https://searchland.co.uk/",
-    "https://searchland.co.uk/pricing"
+    "https://searchland.co.uk/pricing",
+    "https://www.trustpilot.com/review/searchland.co.uk",
+    "https://at.trustpilot.com/review/searchland.co.uk"
   ],
   "checkedAt": "2026-12-20"
 }

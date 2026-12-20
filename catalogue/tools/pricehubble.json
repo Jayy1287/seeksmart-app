@@ -59,11 +59,12 @@
       "implementationNote": "Agree which confidence scores trigger a physical valuation with your risk team first."
     }
   ],
-  "evidence": "Vendor sources only: buy-to-let lender Landbay, LSL Land & New Homes, Uinsure and Von Poll Immobilien are named customers with quoted results.",
+  "evidence": "Landbay, a British buy-to-let lender, says data from PriceHubble's WhenFresh business supports its automated valuation mortgages, a process its pilot found three times faster on average than a standard application.",
   "sources": [
     "https://www.pricehubble.com/uk",
     "https://www.pricehubble.com/uk/use-cases/automated-valuation-model-uk",
-    "https://www.pricehubble.com/uk/blog"
+    "https://www.pricehubble.com/uk/blog",
+    "https://landbay.co.uk/landbay-partners-with-property-data-provider-whenfresh/"
   ],
   "checkedAt": "2026-12-20"
 }

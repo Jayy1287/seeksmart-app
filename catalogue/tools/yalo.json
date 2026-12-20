@@ -60,10 +60,11 @@
       "implementationNote": "Agree rules on discounts and substitutions before the agent proposes them."
     }
   ],
-  "evidence": "Vendor sources only: a named Coca-Cola FEMSA executive says over 1 million shops were digitised and 600,000 send orders each month, mostly by WhatsApp; Nestlé México reports a 5.3% larger basket.",
+  "evidence": "DPL News reported in 2024 that Coca-Cola FEMSA, which has used Yalo's chatbot in Brazil since 2019, makes 35% of sales through digital channels, according to its own marketing director; Yalo's share is not split out.",
   "sources": [
     "https://www.yalo.ai",
-    "https://www.yalo.ai/oris"
+    "https://www.yalo.ai/oris",
+    "https://dplnews.com/?p=253981"
   ],
   "checkedAt": "2026-12-20"
 }

@@ -69,12 +69,13 @@
       "implementationNote": "Compare its flags with your own reviewers on 200 calls."
     }
   ],
-  "evidence": "Vendor sources only: WIZ.AI names GoTo Financial at 7 million calls a month with 40% lower cost, and a partnership with Security Bank in the Philippines.",
+  "evidence": "Singapore's government technology agency IMDA lists WIZ.AI as an accredited company (page updated December 2026). Its call volumes and savings, such as GoTo Financial's 7 million calls a month, are its own figures.",
   "sources": [
     "https://www.wiz.ai/",
     "https://www.wiz.ai/insights/22-southeast-asian-banks-ai-agent.html",
     "https://www.wiz.ai/pages/trust.html",
-    "https://en.antaranews.com/news/416283/wizai-launches-wizlynn-a-reliable-multi-agent-inbound-platform-for-enterprises"
+    "https://en.antaranews.com/news/416283/wizai-launches-wizlynn-a-reliable-multi-agent-inbound-platform-for-enterprises",
+    "https://www.imda.gov.sg/resources/innovative-tech-companies-directory/wiz-ai"
   ],
   "checkedAt": "2026-12-20"
 }

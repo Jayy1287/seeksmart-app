@@ -52,11 +52,12 @@
       "implementationNote": "Agree with clinical safety staff which situations are allowed, then build one phrase list for each ward."
     }
   ],
-  "evidence": "Vendor sources only: an intensive care nurse at the Norwegian trust Helse Møre og Romsdal is quoted on waits falling from 36 minutes to 26 seconds. A PubMed search found no published evaluation of it.",
+  "evidence": "A 2023 paper in the European Journal of Pediatrics names it as a fallback in emergency visits when no interpreter is at hand, but warns that such apps are not validated and must not replace one.",
   "sources": [
     "https://www.caretotranslate.com/",
     "https://www.caretotranslate.com/pricing",
-    "https://www.caretotranslate.com/learn/faq"
+    "https://www.caretotranslate.com/learn/faq",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10587207/"
   ],
   "checkedAt": "2026-12-20"
 }

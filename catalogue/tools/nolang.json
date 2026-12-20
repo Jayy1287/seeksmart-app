@@ -71,12 +71,13 @@
       "implementationNote": "Have a native speaker check names and readings, which voices often get wrong."
     }
   ],
-  "evidence": "Vendor sources only: the maker says over 500 companies and 200,000 creators use it, lists ISO 27001 and ISO 9001 certification, and published a school clerk's account of using it.",
+  "evidence": "A writer for the Japanese software site Mado no Mori tested it in July 2024: a promotional video took tens of seconds to make, but the narrator misread a name and edited exports used extra credits.",
   "sources": [
     "https://no-lang.com/",
     "https://no-lang.com/pricing",
     "https://no-lang.com/business",
-    "https://koubo.jp/article/61401"
+    "https://koubo.jp/article/61401",
+    "https://forest.watch.impress.co.jp/docs/serial/yajiuma/1610567.html"
   ],
   "checkedAt": "2026-12-20"
 }

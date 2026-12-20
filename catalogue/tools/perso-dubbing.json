@@ -64,11 +64,12 @@
       "implementationNote": "Start with your calmest single-speaker video before trying group conversations."
     }
   ],
-  "evidence": "Vendor sources only: pricing and features come from ESTsoft, and partner ElevenLabs says the service localised over 50,000 minutes a month in June 2025. Independent quality tests were not found.",
+  "evidence": "Trustpilot shows 2.1 out of 5 from just 11 reviews: some users rate the dubbing and voice cloning as decent or better, but most complain of usage caps, fast credit use, billing and support.",
   "sources": [
     "https://perso.ai/pricing",
     "https://perso.ai/ai-dubbing",
-    "https://elevenlabs.io/blog/persoai"
+    "https://elevenlabs.io/blog/persoai",
+    "https://www.trustpilot.com/review/perso.ai"
   ],
   "checkedAt": "2026-12-20"
 }

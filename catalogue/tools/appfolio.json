@@ -59,12 +59,13 @@
       "implementationNote": "Listen to a sample of its calls each week before extending the hours."
     }
   ],
-  "evidence": "Vendor sources only: Eucalyptus Real Estate, with nearly 14,000 homes, is reported to settle 53% of repair requests without a work order.",
+  "evidence": "Trustpilot shows 2.1 out of 5 from 791 uninvited reviews by managers and tenants: 53% give five stars and 26% one star, with praise for easy daily use and complaints about support, fees and data export.",
   "sources": [
     "https://www.appfolio.com/pricing",
     "https://www.appfolio.com/ai",
     "https://www.appfolio.com/newsroom/appfolio-introduces-the-new-realm-x",
-    "https://propmodo.com/how-proptechs-biggest-platforms-are-taking-different-approaches-to-ai-agents/"
+    "https://propmodo.com/how-proptechs-biggest-platforms-are-taking-different-approaches-to-ai-agents/",
+    "https://www.trustpilot.com/review/www.appfolio.com"
   ],
   "checkedAt": "2026-12-20"
 }

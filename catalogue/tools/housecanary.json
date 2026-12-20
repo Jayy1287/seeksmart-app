@@ -60,10 +60,11 @@
       "implementationNote": "Ask for the testing memo in its trust centre and set a confidence cut-off below which a person reviews."
     }
   ],
-  "evidence": "Vendor sources only: it reports a median 6.8% error on off-market homes, quarterly tests by two outside firms, and use by 6 of the top 10 single-family rental and mortgage groups.",
+  "evidence": "A 2023 Brookings report names it among some two dozen US suppliers of valuation models to lenders, and cites its own estimate that only 40% of homes suit a model alone. Its accuracy figures remain its own.",
   "sources": [
     "https://www.housecanary.com/pricing",
-    "https://www.housecanary.com/resources/our-data-and-avm"
+    "https://www.housecanary.com/resources/our-data-and-avm",
+    "https://www.brookings.edu/wp-content/uploads/2023/10/BR-AVM_report_Finalx.pdf"
   ],
   "checkedAt": "2026-12-20"
 }

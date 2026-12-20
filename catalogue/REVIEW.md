@@ -44,57 +44,54 @@ it is settled.
 - legal-contracts-research: Beck-Noxtua price is from a comparison site; the Jus IA study was run by its maker
 - tax-and-audit: Optro's Forrester marks come from its own page; Avalara's starting price only applies to some sellers
 
-## Vendor evidence only (look for an independent source)
-- search-visibility: OtterlyAI, Advanced Web Ranking
-- phone-voice-agents: Balto, evaluagent
-- sales-prospecting: Clay, folk, Leadfeeder, Store Leads, Unify, Octane AI
-- sales-execution: seven tools, including all six tender tools
-- advertising: six tools
-- ecommerce-growth: Algolia, Claid, Doofinder, Lily AI
-- ecommerce-operations: Omnia, Ravelin
-- legal-contracts-research: LegalOn, Qistas
-- compliance-and-risk: thin for RegASK, Comp AI; TeamLease RegTech usage figures
-- legal-disputes-ip: Solve Intelligence, Supio, Mary, MarqVision
-- people-operations: Quinyx
-- workplace-learning: outcome claims, above all Bodyswaps and Axonify; Yoodli's monthly price
-- meetings-and-transcription: Rev, Trint, Amberscript, Minute Writer, Fyxer; Trint and Auphonic prices
-- testing-and-operations: Datadog, Freshservice; Tricentis's Forrester placing; Atera price
-- coding: Eigen, IBM Bob, GitHub Copilot, Sourcegraph, GAPVelocity, AWS Transform, Devin
-- data-and-ml-engineering: Snowflake CoCo price; FastLabel (site unreadable)
-- app-building: FlutterFlow, Zoho Creator, AppSheet; thin for Gebeya Dala; Unbounce and Miaoda prices
-- document-processing: ScanForm, Parseur, Docsumo, Handwriting OCR, LlamaParse, Expensify; Hyperscience, Nanonets and ABBYY lean on one directory
-- data-and-bi: KNIME, Quick BI, Holistics, Databricks Genie, Power BI Copilot; Pecan and Zoho Analytics prices
-- knowledge-and-search: amber, Guru, Rovo, Slite, Zeta Alpha; amber, Notion and Dust prices may be yearly rates
-- cyber-security: Dropzone, Intruder; Aikido price has no currency on the page
-- three-d-and-games: Layer, Ludo.ai; thin for modl.ai
-- video-generation: Vyond, NoLang; thin for D-ID
-- localisation: Perso Dubbing, Lara Translate, SyncWords, Care to Translate, Mirai Translate
-- design-and-brand: Templafy, Prezent, Frontify
-- writing-and-publishing: Markup AI, Hypotenuse AI, Describely; thin for Spark Mail
-- healthcare-administration: Klinik; Doctolib rests on trade press
-- real-estate: HouseCanary, PriceHubble, Prophia, Searchland, AppFolio, SRE AI Satei Cloud
-- logistics: Routific, Portcast; project44's ranking dates from 2024
-- energy-and-climate: Overstory, Climatiq; Amber SmartShift's weak savings come from search snippets
-- life-sciences: Schrödinger, Benchling
-- fitness-and-nutrition: MacroFactor, Ochy, SwingVision
-- dental-and-veterinary: Scribenote
-- insurance: Inspektlabs, FurtherAI
-- local-and-field-services: Zenoti, NiceJob, Housecall Pro
-- hospitality-and-travel: Hospitable
-- physical-retail: DotActiv, PlanoHero, Nextail, Style Arcade, Placer.ai, Dor
-- investing: Drooms, Daloopa
-- public-and-nonprofit: Instrumentl, Plinth, Fundraise Up
+## Prices still not seen on the vendor's page after the December recheck
+- No price shown or page blocked: Photoroom, Econodata, Kling AI, Fitbod, MAXQDA, Simply Wall St, Paperpal, Consensus, WRITER, Kosmos, Scaleway, Atera, Diagnocat, Meedan Check, Channable, Gamma, Asken, D-ID, Workera
+- Seen only in another currency or partly from others: Adobe Firefly and Podcast, Fresha, Digits, LANDR, Superwhisper yearly rates
+- Monthly rate unclear: Snipd, Make, Copilot Money, Pine AI, SaneBox
+- Ravelin: Worldpay agreed to buy it in February 2025; completion not confirmed
+
+## Vendor evidence only
+Searched for again on 20 December 2026. Nothing independent was found for these, so
+their listings say "Vendor sources only".
+- advertising: Haus, Motion, Shirofune
 - banking-and-fraud: Stripe Radar
-- geospatial-and-drones: SkySpecs, vialytics, DRIVE CHART; also the crash figures for Samsara and Netradyne
-- region-east-asia: Kutikomi; results for Moka AI and Bill One are company claims
-- journalism-and-media: Chequeabot, Factiverse, Truescope
-- region-latin-america: Qive, Yalo, Truora (mostly its own case studies)
-- region-mena: Munsit (accuracy lead is self-reported against older models), WakeCap
-- region-southeast-asia: WIZ.AI, MISA AMIS; accuracy figures for Partly and iApp are the companies' own tests
-- home-travel-and-family: Howz; the evidence for Ting, Flo and ElliQ involves the makers
-- region-europe: DATEV, Silverfin
-- recruiting: LinkedIn Hiring Assistant
-- customer-insight: Appbot, Chattermill, Conjointly, Dovetail, Enterpret, Lyssna, Tastewise
+- coding: Eigen Engineering Agent, GAPVelocity AI, Sourcegraph
+- customer-insight: Chattermill, Conjointly, Enterpret, Lyssna, Tastewise
+- cyber-security: Intruder
+- data-and-bi: Copilot in Power BI reports
+- dental-and-veterinary: Scribenote
+- design-and-brand: Frontify, Markup AI, Prezent, Templafy
+- document-processing: Docsumo, Parseur
+- ecommerce-growth: Algolia, Claid, Describely, Lily AI
+- ecommerce-operations: Omnia Retail
+- fitness-and-nutrition: MacroFactor, Ochy
+- geospatial-and-drones: DRIVE CHART
+- healthcare-administration: Klinik
+- home-travel-and-family: Howz
+- insurance: FurtherAI, Inspektlabs
+- investing: Drooms
+- journalism-and-media: Factiverse
+- knowledge-and-search: Zeta Alpha
+- local-and-field-services: NiceJob
+- localisation: Mirai Translate
+- logistics: Portcast, Routific
+- meetings-and-transcription: Minute Writer
+- people-operations: Quinyx
+- personal-productivity: Fyxer
+- phone-voice-agents: evaluagent
+- physical-retail: DotActiv, Nextail, PlanoHero, Style Arcade
+- public-and-nonprofit: Instrumentl, Plinth
+- real-estate: Prophia, SRE AI Satei Cloud
+- region-east-asia: Kutikomi.com (口コミコム)
+- region-europe: DATEV Automatisierungsservice Rechnungen, Silverfin
+- region-latin-america: Qive
+- region-southeast-asia: MISA AMIS Accounting
+- sales-execution: Altura, AutogenAI, AutoRFP.ai, folk, GovDash, Tendium, Weflow
+- search-visibility: Advanced Web Ranking, OtterlyAI
+- social-and-influence: Kolr, Lucidya
+- teaching: Microsoft Reading Progress
+- testing-and-operations: Datadog Bits Investigation
+- three-d-and-games: Layer, Ludo.ai
 
 ## Researched partly without web search
 The session limit of 200 searches ran out, so later picks came from vendors the
@@ -103,7 +100,6 @@ sales-execution, advertising (email), ecommerce-growth, ecommerce-operations,
 social-and-influence.
 
 ## Ownership changes
-- Fin: a researcher reports Salesforce completed its purchase on 10 September 2026; `intercom-fin` still names Intercom
 - Workera: reported as being bought by Pearson; TechWolf: reported as bought by SAP
 - Cresta: reported as being bought by Salesforce
 

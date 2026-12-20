@@ -75,12 +75,13 @@
       "implementationNote": "Compare the dubbed track with subtitles alone; viewers may prefer the cheaper option."
     }
   ],
-  "evidence": "Vendor sources only: its published case studies name Euronews, Newsmax, the LA Kings, the CDC and Public Safety Canada and describe the workflow of each in detail. No independent accuracy test was found.",
+  "evidence": "Trustpilot shows 4.7 out of 5 from 34 reviews, only two of them from the past year; the lowest, from October 2024, says subtitles appeared about 20 seconds late. No independent accuracy test was found.",
   "sources": [
     "https://www.syncwords.com/pricing/",
     "https://www.syncwords.com/case-studies/",
     "https://www.syncwords.com/case-studies/euronews/",
-    "https://www.syncwords.com/products/dubbing/"
+    "https://www.syncwords.com/products/dubbing/",
+    "https://www.trustpilot.com/review/syncwords.com"
   ],
   "checkedAt": "2026-12-20"
 }

@@ -59,10 +59,11 @@
       "implementationNote": "Test the story with five staff before producing translations."
     }
   ],
-  "evidence": "Vendor sources only: its case studies name KPMG, Amazon teams, Equinix and Advocate Health, which used it in orientation for more than 40,000 nurses.",
+  "evidence": "In a randomised trial at six UK veterinary centres, pet owners shown a two-minute film made in Vyond responded differently to 10 of 13 statements on antibiotic use from those who were not (350 complete responses).",
   "sources": [
     "https://www.vyond.com/plans/",
-    "https://www.vyond.com/case-studies/"
+    "https://www.vyond.com/case-studies/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11073752/"
   ],
   "checkedAt": "2026-12-20"
 }

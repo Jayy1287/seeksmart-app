@@ -58,11 +58,12 @@
       "implementationNote": "Translate a document you already have in both languages and compare the passages it marks as ambiguous."
     }
   ],
-  "evidence": "Vendor sources only: Translated says professional translators rated Lara above rival engines in blind reviews it organised itself with people from its own network. I found no outside confirmation of the ranking.",
+  "evidence": "Trustpilot shows 4.0 out of 5 from only 14 reviews: users praise natural wording and kept file layouts, and report some repetition and XLF errors. Translated's claim to beat rival engines has no outside check.",
   "sources": [
     "https://app.laratranslate.com/pricing",
     "https://laratranslate.com/translate",
-    "https://laratranslate.com/lara-evaluation"
+    "https://laratranslate.com/lara-evaluation",
+    "https://www.trustpilot.com/review/laratranslate.com"
   ],
   "checkedAt": "2026-12-20"
 }

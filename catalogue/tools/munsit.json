@@ -77,12 +77,14 @@
       "implementationNote": "Ask a native listener to check names and numbers"
     }
   ],
-  "evidence": "Vendor sources only: it cites 82% word accuracy averaged over six Arabic test sets, set against older rival models; a 2026 paper testing twelve newer systems did not include Munsit, so the lead is unconfirmed.",
+  "evidence": "Munsit's team had the lowest average error in the NADI 2025 shared task on Arabic dialect speech, ahead of the other entrants, though 35.68% of words were still wrong across eight dialects.",
   "sources": [
     "https://www.munsit.com/",
     "https://www.munsit.com/en/pricing",
     "https://docs.munsit.com",
-    "https://arxiv.org/html/2611.19512"
+    "https://arxiv.org/html/2611.19512",
+    "https://arxiv.org/abs/2509.02038v2",
+    "https://arxiv.org/html/2509.02038v2"
   ],
   "checkedAt": "2026-12-20"
 }

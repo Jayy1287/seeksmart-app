@@ -33,7 +33,7 @@
   "pricingType": "PAID",
   "hasFreePlan": false,
   "startingPrice": null,
-  "pricingNote": "Hardware purchase; the Dream Duo sock and camera bundle was listed at USD 380 by Mommyhood101. Health readings need no plan; Owlet360 is optional. Sock-only price could not be read. Checked 20 December 2026.",
+  "pricingNote": "The sock alone is a one-off $299.99 on Owlet's US shop. Health readings need no plan; the optional Owlet360 subscription is $9.99 a month after a 7-day trial. Checked on owletcare.com on 20 December 2026.",
   "integrations": [],
   "alternatives": [
     "Nanit Pro",
@@ -55,7 +55,8 @@
     "https://owletcare.com/blogs/all/frequently-asked-questions-about-fda-cleared-dream-sock",
     "https://www.goodmorningamerica.com/news/story/owlet-stops-selling-baby-monitoring-smart-socks-fda-81465512",
     "https://mommyhood101.com/best-baby-monitors",
-    "https://www.fda.gov/medical-devices/safety-communications/do-not-use-unauthorized-infant-devices-monitoring-vital-signs-fda-safety-communication"
+    "https://www.fda.gov/medical-devices/safety-communications/do-not-use-unauthorized-infant-devices-monitoring-vital-signs-fda-safety-communication",
+    "https://owletcare.com/collections/all"
   ],
   "checkedAt": "2026-12-20"
 }
