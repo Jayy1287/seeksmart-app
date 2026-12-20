@@ -33,14 +33,15 @@ batch in a new turn. One slice costs roughly 300,000 tokens and 10 to 30 minutes
 ## Plan
 1. [x] Standard, taxonomy, checker
 2. [x] Research every slice (`status` shows progress)
-3. [ ] Cross-slice review: duplicates, score calibration, thin use cases, dead links;
-       settle [REVIEW.md](REVIEW.md)
+3. [x] Cross-slice review: duplicates, score calibration, thin use cases, dead links.
+       Open points are in [REVIEW.md](REVIEW.md)
 4. [x] Schema, migration and loader (`npm run db:seed:catalogue`). It archives rejected
        tools and the general assistants; old links to them lead to their category
 5. [x] MCP discovery from a plain-language problem, by industry and region
        (`seeksmart_discover`). Run `npm run eval:search` again once research is finished
 6. [x] Audit and site: industry, region and "why not just ChatGPT?" (`/discover`)
-7. [ ] Logos, full checks, then production (needs the owner's approval)
+7. [ ] Logos and full checks are done. Production: follow [GO_LIVE.md](GO_LIVE.md)
+       (needs the owner's approval)
 
 ## Decisions
 - Unit of work is a slice: one job area, industry or region, 13 to 16 tools at most.
