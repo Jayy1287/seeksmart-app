@@ -27,6 +27,8 @@ for (const path of paths) {
   const response = await fetch(url, {
     redirect: "manual"
   });
+  // An unread body keeps the connection open and stops the script from exiting.
+  await response.arrayBuffer();
 
   if (response.status < 200 || response.status >= 400) {
     failures.push(`${response.status} ${path}`);
@@ -63,6 +65,7 @@ const gatedPaths = ["/audit/questions", "/audit/questions?industry=ecommerce"];
 
 for (const path of gatedPaths) {
   const response = await fetch(new URL(path, baseUrl), { redirect: "manual" });
+  await response.arrayBuffer();
   const location = response.headers.get("location") ?? "";
 
   if (response.status < 300 || response.status >= 400 || !location.includes("/login?callbackUrl=")) {
