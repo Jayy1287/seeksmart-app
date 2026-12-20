@@ -16,4 +16,4 @@ jobs:
       - name: Health check with database
         run: |
           curl --fail --silent --show-error --max-time 60 \
-            "https://seeksmart.in/api/v1/health?db=1"
+            "https://www.seeksmart.in/api/v1/health?db=1"
