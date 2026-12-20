@@ -1,0 +1,74 @@
+{
+  "slug": "alegra",
+  "name": "Alegra",
+  "vendor": "Alegra",
+  "websiteUrl": "https://www.alegra.com",
+  "slice": "region-latin-america",
+  "categorySlug": "finance",
+  "shortDescription": "Accounting and e-invoicing for small Latin American firms, with a bot that drafts invoices, reports and payment reminders.",
+  "longDescription": "Alegra issues legally valid electronic invoices and keeps the books, stock, till and payroll of small companies in Colombia, Mexico and other Latin American countries. Its built-in agent, Alegra Bot, works on those live records from the web, phone app or WhatsApp. Ask who owes money, or for sales compared by month, and it returns a table, Excel file or PDF; ask for an invoice and it prepares a draft for approval before anything goes to the tax authority. Other functions read photographed bills, match bank movements and send reminders about overdue invoices. Owners share access with their accountant, who should still review the tax position.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "regulated"
+    ],
+    "why": "It is an approved route for electronic invoices under Colombian DIAN and Mexican SAT rules, and the bot acts on the same live ledger. An assistant can explain an invoice but cannot issue a valid one or keep the books.",
+    "assistantInstead": "For a single question about tax wording or a one-off spreadsheet, ask an assistant and confirm the answer with your accountant."
+  },
+  "bestFor": "Small shops, service firms and their accountants in Colombia or Mexico who still invoice and reconcile by hand.",
+  "notFor": "Brazilian companies, or larger groups needing deep manufacturing, multi-company or bespoke finance controls.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "professional-services",
+    "finance-and-accounting",
+    "local-services"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america",
+      "europe"
+    ],
+    "note": "Local versions for Colombia, Mexico, Argentina, Peru, Panama, Costa Rica, the Dominican Republic and Spain."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 10,
+  "pricingNote": "Mexico: till plan MX$199 a month (about $10) and invoicing MX$249, plus IVA. Colombia: accounting from COP 74,900 (about $22). Less if paid yearly; 15-day trial; other countries differ. Checked 20 December 2026.",
+  "integrations": [
+    "WhatsApp",
+    "Zapier"
+  ],
+  "alternatives": [
+    "Siigo",
+    "Contpaqi",
+    "QuickBooks Online"
+  ],
+  "useCases": [
+    {
+      "slug": "latin-america-business",
+      "fitScore": 86,
+      "bestFor": "Issuing DIAN or SAT invoices and asking plain questions about sales and debts.",
+      "limitations": "Colombian plans are capped by income, and features differ by country.",
+      "implementationNote": "Begin with invoicing for one month, then connect the bank and have your accountant check the matches."
+    },
+    {
+      "slug": "bookkeeping",
+      "fitScore": 79,
+      "bestFor": "Keeping books for a small Spanish-speaking business with photo capture and bank matching.",
+      "limitations": "The bot is new and an accountant must still close the period and judge tax matters.",
+      "implementationNote": "Import customers and opening balances at the start of a tax period."
+    }
+  ],
+  "evidence": "Colombian technology magazine Enter.co described the agent in 2026, confirming that invoices stay as drafts until the user approves, and reported over 1.5 million registered users.",
+  "sources": [
+    "https://www.alegra.com/mexico/precios/",
+    "https://www.alegra.com/colombia/contabilidad/precios/",
+    "https://www.alegra.com/colombia/",
+    "https://www.enter.co/empresas/alegra-bot-inteligencia-artificial-contabilidad-pymes/"
+  ],
+  "checkedAt": "2026-12-20"
+}

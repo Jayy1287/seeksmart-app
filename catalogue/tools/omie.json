@@ -1,0 +1,77 @@
+{
+  "slug": "omie",
+  "name": "Omie",
+  "vendor": "Omie",
+  "websiteUrl": "https://www.omie.com.br",
+  "slice": "region-latin-america",
+  "categorySlug": "finance",
+  "shortDescription": "Brazilian management system that issues notas fiscais and has agents for cash flow, overdue customers, purchasing and tax records.",
+  "longDescription": "Omie is an online management system for small and medium Brazilian companies. It covers sales, stock, purchasing, service orders, bank matching and the issue of notas fiscais, with a link to the accountant. Agents inside the system and phone app answer questions about cash flow, late payers, sales by product or missing purchase orders, and can carry out tasks with the user's confirmation. You can also describe a routine, such as chasing customers more than five days late each week, approve the steps and let it run. Managers see what each agent did over the last 30 days. Tax settings still need an accountant's review.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously",
+      "regulated"
+    ],
+    "why": "The agents work inside the company's live sales, stock, bank and nota fiscal records, respect each user's permissions and keep approved collection routines running. An assistant starts with none of that data or authority.",
+    "assistantInstead": "If you already have Omie and like working in an assistant, its connector lets you query the same data there; without Omie, an assistant only handles files you upload."
+  },
+  "bestFor": "Brazilian companies with several staff that want sales, stock, invoices and cash in one system shared with an accountant.",
+  "notFor": "Sole traders who only need to take Pix payments, or any company that does not issue Brazilian tax documents.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "professional-services",
+    "manufacturing-and-logistics",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america"
+    ],
+    "note": "Brazil only: tax documents, banking and support are Brazilian."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 23,
+  "pricingNote": "From R$129 a month (about $23) according to the home page; price rises with monthly revenue, and the pricing page showed R$339 for the standard system. Agents add no charge. Trial offered. Checked 20 December 2026.",
+  "integrations": [
+    "WhatsApp",
+    "ChatGPT",
+    "Claude",
+    "Grok"
+  ],
+  "alternatives": [
+    "Conta Azul",
+    "Bling",
+    "Jota",
+    "Sankhya"
+  ],
+  "useCases": [
+    {
+      "slug": "latin-america-business",
+      "fitScore": 85,
+      "bestFor": "Running invoices, stock, collections and cash for a growing Brazilian company.",
+      "limitations": "Changing management systems takes weeks, and each agent sees only one CNPJ at a time.",
+      "implementationNote": "Move customers, products and tax settings with your accountant, then switch on one collection routine."
+    },
+    {
+      "slug": "accounts-receivable",
+      "fitScore": 77,
+      "bestFor": "Chasing late customers automatically with Pix or payment links.",
+      "limitations": "Useful only if sales and receivables already sit in Omie.",
+      "implementationNote": "Write the tone and timing of reminders, and exclude disputed accounts."
+    }
+  ],
+  "evidence": "El Ecosistema Startup described the agents in detail in late 2026; Omie itself reports 200,000 customers and 25,000 partner accountants.",
+  "sources": [
+    "https://www.omie.com.br",
+    "https://www.omie.com.br/precos/",
+    "https://www.omie.com.br/blog/agentes-de-ia-omie/",
+    "https://ecosistemastartup.com/omie-integra-agentes-de-ia-en-su-erp-para-pymes/"
+  ],
+  "checkedAt": "2026-12-20"
+}

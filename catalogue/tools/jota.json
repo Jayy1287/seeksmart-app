@@ -1,0 +1,72 @@
+{
+  "slug": "jota",
+  "name": "Jota",
+  "vendor": "Jota",
+  "websiteUrl": "https://jota.ai",
+  "slice": "region-latin-america",
+  "categorySlug": "finance",
+  "shortDescription": "Brazilian money assistant on WhatsApp that makes Pix payments, charges customers and tracks who owes a small business.",
+  "longDescription": "Jota is an account and assistant that a Brazilian sole trader or household runs by chatting on WhatsApp or in its app. Send a voice note, photo or PDF and it prepares a Pix transfer or pays a boleto, then asks for a password before money moves. It bills customers by Pix, boleto, link or card, turns the phone into a card reader, keeps a list of debtors and warns when a bill is due or a balance will run short. Through Open Finance it reads accounts at other banks and sorts spending. Banking runs on Celcoin, a payment institution authorised by the Central Bank of Brazil.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It is connected to a real account, Pix, boletos and Open Finance, so it can move and collect money after you enter a password and warn you about bills. A general assistant has no access to those payment rails.",
+    "assistantInstead": "If you only want help setting a budget or reading one exported statement, an assistant can do that from the file."
+  },
+  "bestFor": "Brazilian sole traders, MEIs and families who run their money from WhatsApp and keep debts in a notebook.",
+  "notFor": "Anyone outside Brazil, or companies that need invoicing today: Jota says issuing notas fiscais is still to come.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "local-services",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america"
+    ],
+    "note": "Brazil only: needs a CPF or CNPJ, Pix and Brazilian bank accounts."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 5.3,
+  "pricingNote": "Free with a daily use limit and unlimited transactions; Pro R$30 a month (about $5.30), Max R$200, company plans from R$500. Phone card sales carry a fee per sale. Checked 20 December 2026.",
+  "integrations": [
+    "WhatsApp",
+    "Nubank",
+    "Itaú",
+    "Mercado Pago"
+  ],
+  "alternatives": [
+    "Magie",
+    "Omie",
+    "Conta Azul"
+  ],
+  "useCases": [
+    {
+      "slug": "latin-america-business",
+      "fitScore": 87,
+      "bestFor": "Paying, charging and chasing debts by voice note in a one-person Brazilian business.",
+      "limitations": "Brazil only, and it does not yet issue tax invoices or replace an accountant.",
+      "implementationNote": "Open the free account, try small Pix payments first, then register open debts and due dates."
+    },
+    {
+      "slug": "personal-finance",
+      "fitScore": 78,
+      "bestFor": "Seeing several Brazilian bank accounts and upcoming bills in one chat.",
+      "limitations": "Works only with Brazilian accounts; its money suggestions are not regulated advice.",
+      "implementationNote": "Connect one bank through Open Finance and check its categories for a month."
+    }
+  ],
+  "evidence": "TI Inside reported in June 2026 that Jota had about 300,000 customers and R$3.5 billion in annualised transactions when it raised R$150 million.",
+  "sources": [
+    "https://jota.ai",
+    "https://tiinside.com.br/29/06/2026/jota-levanta-r150-milhoes-para-construir-agente-financeiro-baseado-em-ia/"
+  ],
+  "checkedAt": "2026-12-20"
+}

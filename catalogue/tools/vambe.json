@@ -1,0 +1,75 @@
+{
+  "slug": "vambe",
+  "name": "Vambe",
+  "vendor": "Vambe AI",
+  "websiteUrl": "https://www.vambe.ai",
+  "slice": "region-latin-america",
+  "categorySlug": "sales",
+  "shortDescription": "Spanish-language sales agent that answers WhatsApp and Instagram leads, books visits and takes orders for Latin American firms.",
+  "longDescription": "Vambe puts AI agents on the channels where Latin American customers write: WhatsApp, Instagram, Facebook and web chat, with voice notes and calls as well. An agent asks qualifying questions, recommends a product, closes an order or books an appointment, then updates the CRM and follows up if the person goes quiet. Separate modules use real sales data to steer advertising and handle after-sales questions. Clinics, online shops, car dealers and universities use it. The Vambe team sets up the flows with the buyer and adjusts them over the first 60 days. Offices are in Santiago, Mexico City and São Paulo.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It replies from the company's own WhatsApp number at any hour, reserves the slot or takes the order, and records the result in the CRM. An assistant cannot receive those customers or act in those systems.",
+    "assistantInstead": "If you get a handful of enquiries a day, use an assistant to draft good replies and paste them into WhatsApp yourself."
+  },
+  "bestFor": "Clinics, shops, dealers and colleges in Chile or Mexico that pay for ads and lose leads because replies are slow.",
+  "notFor": "Very small traders who need a published low price, or firms whose customers rarely use messaging.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "healthcare-operations",
+    "automotive-and-mobility",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america"
+    ],
+    "note": "Main markets are Chile and Mexico, with a newer operation in Brazil."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public prices: the plan is quoted on conversations, channels and flows. Checked 20 December 2026.",
+  "integrations": [
+    "WhatsApp",
+    "Instagram",
+    "Facebook"
+  ],
+  "alternatives": [
+    "Blip",
+    "Botmaker",
+    "Treble"
+  ],
+  "useCases": [
+    {
+      "slug": "latin-america-business",
+      "fitScore": 88,
+      "bestFor": "Turning paid WhatsApp and Instagram enquiries into orders or bookings in Spanish.",
+      "limitations": "Quote only, with a guided set-up; the Brazilian operation is recent.",
+      "implementationNote": "Start with one campaign, load prices and stock, and compare conversion with your sales team for a month."
+    },
+    {
+      "slug": "sales-and-service-agents",
+      "fitScore": 80,
+      "bestFor": "Qualifying and following up leads in Spanish without adding sales staff.",
+      "limitations": "Built around messaging in Latin America rather than long enterprise sales cycles.",
+      "implementationNote": "Agree which questions must pass to a person before launch."
+    }
+  ],
+  "evidence": "Chile's Diario Financiero reported more than 1,000 active monthly clients, including Universidad Adolfo Ibáñez and car dealer groups in Chile and Mexico, and a $14 million funding round.",
+  "sources": [
+    "https://www.vambe.ai",
+    "https://www.vambe.ai/pricing",
+    "https://www.df.cl/df-mas/vambe-cierra-serie-a-de-us-14-millones-con-monashees-cathay-y-fundador-de",
+    "https://ecosistemastartup.com/vambe-proyecta-us2m-mes-en-nuevas-ventas-con-ia-en-latam/"
+  ],
+  "checkedAt": "2026-12-20"
+}

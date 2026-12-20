@@ -1,0 +1,73 @@
+{
+  "slug": "toku",
+  "name": "Toku",
+  "vendor": "Toku",
+  "websiteUrl": "https://trytoku.com",
+  "slice": "region-latin-america",
+  "categorySlug": "finance",
+  "shortDescription": "Collections agent for Chile, Mexico and Brazil that calls, writes on WhatsApp, agrees payment plans and takes the money.",
+  "longDescription": "Toku combines a payment system with agents that chase overdue bills. The agent reads each customer's debt and payment history, chooses when and how to make contact, and speaks by phone or writes by WhatsApp, text or email. It can remind, record a promise, agree a plan within the company's rules, send a payment link and match the payment to the invoice. Cases that need a person go to the team with the conversation attached. Insurers, lenders, telecoms firms, schools and utilities with many monthly payers use it. Collection law varies by country, so a compliance lead should approve scripts, hours and how the agent says it is not human.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It phones and messages thousands of debtors, records promises in the company's systems and takes local payments that are matched to invoices. An assistant can only draft the reminder.",
+    "assistantInstead": "If twenty customers owe you money, ask an assistant for polite reminder texts and send them with your own payment link."
+  },
+  "bestFor": "Insurers, lenders, schools and utilities in Chile, Mexico or Brazil with thousands of monthly bills.",
+  "notFor": "Small shops with a few debtors, or firms not ready to supervise what an agent says to people in debt.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "insurance-operations",
+    "banking-and-payments",
+    "education-and-training",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america"
+    ],
+    "note": "Operates in Chile, Mexico and Brazil. Not the US payroll company that uses the same name at toku.com."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public prices. The trade site El Ecosistema Startup reports charging per result, such as a completed collection; pilots against a control group are offered. Checked 20 December 2026.",
+  "integrations": [
+    "WhatsApp"
+  ],
+  "alternatives": [
+    "Moonflow",
+    "CloseOK",
+    "Jota"
+  ],
+  "useCases": [
+    {
+      "slug": "accounts-receivable",
+      "fitScore": 86,
+      "bestFor": "Recovering many small overdue payments by phone and WhatsApp in Spanish or Portuguese.",
+      "limitations": "Suits high volumes; sensitive debtors and disputes still need trained people.",
+      "implementationNote": "Split overdue accounts at random and compare money recovered and complaints after 28 days."
+    },
+    {
+      "slug": "latin-america-business",
+      "fitScore": 82,
+      "bestFor": "Combining local payment methods and collection across Chile, Mexico and Brazil.",
+      "limitations": "Quote only and limited to three countries.",
+      "implementationNote": "Begin with early-stage debts, and approve discounts, contact hours and wording in advance."
+    }
+  ],
+  "evidence": "Chile's Diario Financiero reported the March 2026 launch and its chief executive's figure that one client collected 75% of a portfolio 20 days after the due date, against 60% without the agent.",
+  "sources": [
+    "https://trytoku.com/",
+    "https://trytoku.com/agentes",
+    "https://www.df.cl/df-lab/innovacion-y-startups/toku-lanza-agente-de-inteligencia-artificial-para-automatizar-la-cobranza",
+    "https://ecosistemastartup.com/toku-lleva-ia-a-cobranza-y-apunta-a-1m-de-conversaciones/"
+  ],
+  "checkedAt": "2026-12-20"
+}

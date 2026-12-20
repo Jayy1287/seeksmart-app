@@ -1,0 +1,69 @@
+{
+  "slug": "yalo",
+  "name": "Yalo",
+  "vendor": "Yalo",
+  "websiteUrl": "https://www.yalo.ai",
+  "slice": "region-latin-america",
+  "categorySlug": "sales",
+  "shortDescription": "Sales agent for consumer goods makers that takes and suggests orders from corner shops through WhatsApp, app or phone.",
+  "longDescription": "Yalo serves manufacturers and distributors that sell to thousands of small shops. The shopkeeper orders on WhatsApp, in an app or by phone; the system knows the catalogue, past purchases and prices, proposes a basket and passes the order on. Its agent, Oris, is built to act like a good field rep, suggesting extra products and answering questions between visits. Sales and trade marketing teams use it to reach shops a rep sees only rarely and to send offers to the right ones. Versions also exist for banks, telecoms and online shops. It is a company-wide project with supplier support, not an off-the-shelf app.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It ties WhatsApp and calls to a manufacturer's catalogue, prices and each shop's order history, then places orders at the scale of hundreds of thousands of shops. An assistant has no such link or history.",
+    "assistantInstead": "For one distributor with a few dozen customers, a shared catalogue and an assistant to word messages will do."
+  },
+  "bestFor": "Drinks, food and household goods companies that sell through tienditas, bodegas or mercadinhos across several countries.",
+  "notFor": "A single shop, or a small wholesaler that wants to start this week at a published price.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "agriculture-and-food",
+    "retail-and-hospitality",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america"
+    ],
+    "note": "Strongest in Mexico, Brazil and Colombia; the company says it also works in Africa and Europe."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public prices; sold by quote after contact with the sales team. Checked 20 December 2026.",
+  "integrations": [
+    "WhatsApp"
+  ],
+  "alternatives": [
+    "Blip",
+    "Vambe",
+    "Galo AI"
+  ],
+  "useCases": [
+    {
+      "slug": "latin-america-business",
+      "fitScore": 84,
+      "bestFor": "Taking repeat orders from very large networks of neighbourhood shops.",
+      "limitations": "Enterprise project only; results depend on clean stock, price and customer data.",
+      "implementationNote": "Pilot in one sales territory and track orders per shop against a similar territory."
+    },
+    {
+      "slug": "sales-and-service-agents",
+      "fitScore": 79,
+      "bestFor": "Suggesting a fuller basket to existing trade customers between rep visits.",
+      "limitations": "Made for repeat trade orders, not for winning complex new accounts.",
+      "implementationNote": "Agree rules on discounts and substitutions before the agent proposes them."
+    }
+  ],
+  "evidence": "Vendor sources only: a named Coca-Cola FEMSA executive says over 1 million shops were digitised and 600,000 send orders each month, mostly by WhatsApp; Nestlé México reports a 5.3% larger basket.",
+  "sources": [
+    "https://www.yalo.ai",
+    "https://www.yalo.ai/oris"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "nubimetrics",
+  "name": "Nubimetrics",
+  "vendor": "Nubimetrics",
+  "websiteUrl": "https://www.nubimetrics.com",
+  "slice": "region-latin-america",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Market data for Mercado Libre sellers: which products sell, what rivals charge and where demand is growing.",
+  "longDescription": "Nubimetrics reads the Mercado Libre marketplace and shows sellers what is moving in each category, which listings and rivals win the sales, and how their own account compares. A seller can look for a product worth importing, follow a set list of competitors and listings, check price position and see weak points in their own operation. The Premium plan adds AI reports on categories and on the business, more tracked rivals and a connector so the data can be questioned from an AI assistant. Shops, importers and brand teams in Spanish and Portuguese-speaking markets use it before buying stock or changing a price.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It keeps collected sales, price and demand data across Mercado Libre categories and named rivals. An assistant can look at a few public listings but cannot see how much a whole category sells over time.",
+    "assistantInstead": "If you sell one or two items, check rival listings by hand and ask an assistant to improve your title and description."
+  },
+  "bestFor": "Established Mercado Libre sellers and importers choosing stock or defending prices in crowded categories.",
+  "notFor": "Brand-new sellers, Amazon-only sellers and anyone who needs order, invoice or shipping management.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america"
+    ],
+    "note": "Useful only where Mercado Libre operates; available in Spanish, Portuguese and English."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Pack 360 and Premium plans, with prices given on request. The 14-day trial requires at least 10 sales and $300 in one main category in the past 90 days. Checked 20 December 2026.",
+  "integrations": [
+    "Mercado Libre"
+  ],
+  "alternatives": [
+    "Real Trends",
+    "Jaguar Sheet"
+  ],
+  "useCases": [
+    {
+      "slug": "market-intelligence",
+      "fitScore": 83,
+      "bestFor": "Seeing what sells, and for whom, across a Mercado Libre category.",
+      "limitations": "Covers that marketplace only, and figures for rivals are estimates to test with a small order.",
+      "implementationNote": "Pick one category, list ten rivals and check the data weekly before placing a stock order."
+    },
+    {
+      "slug": "latin-america-business",
+      "fitScore": 79,
+      "bestFor": "Choosing products and prices for a marketplace business in Latin America.",
+      "limitations": "Gives information, not order handling, and prices are not public.",
+      "implementationNote": "Use the trial to test one buying decision you are already facing."
+    }
+  ],
+  "evidence": "A March 2026 comparison by rival tool Jaguar Sheet names it as the choice for sellers deciding what to sell and studying competitors; customers named on its site include Norauto Argentina.",
+  "sources": [
+    "https://www.nubimetrics.com/",
+    "https://www.nubimetrics.com/precios",
+    "https://jaguarsheet.com/es/blog/herramientas-vendedores-mercado-libre"
+  ],
+  "checkedAt": "2026-12-20"
+}

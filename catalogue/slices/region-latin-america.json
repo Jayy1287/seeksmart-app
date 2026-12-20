@@ -1,0 +1,133 @@
+{
+  "slice": "region-latin-america",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most in Latin America where it is wired into local life: WhatsApp, Pix, official electronic invoices, national identity numbers and Mercado Libre. Brazil has the deepest choice, followed by Chile, Mexico and Colombia. It helps least where a product only writes messages, and tax, debt collection, identity and lending decisions still need a responsible person.",
+  "useCases": [
+    {
+      "slug": "latin-america-business",
+      "outcome": "Customers are answered, invoices are valid, money is collected and records are kept using the channels and rules people already live with.",
+      "painPoints": [
+        "Orders, questions and complaints pile up in one WhatsApp phone",
+        "Electronic invoice and tax rules differ by country and change often",
+        "Late payers and fake identities eat the profit"
+      ],
+      "requiredInputs": [
+        "The country, tax number and invoicing rules that apply",
+        "A business WhatsApp number and a list of common questions",
+        "Records of products, prices, customers and unpaid bills"
+      ],
+      "successMetrics": [
+        "Minutes until a customer gets a first answer",
+        "Share of invoices issued or matched without correction",
+        "Share of overdue money collected within 30 days"
+      ],
+      "implementationSteps": [
+        "Pick one problem: replies, invoices, late payments or fraud",
+        "Check that the product supports your country, tax authority and payment method",
+        "Run it beside the old way for a month with a person approving",
+        "Keep it if the numbers improve, then add the next task"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "I get hundreds of WhatsApp messages and lose sales because I answer late",
+        "I need to make the factura for the SAT and I never have time",
+        "Who still owes me money this month? I write it all in a notebook",
+        "I want to pay a boleto or send a Pix just by sending a voice message",
+        "Suppliers send notas fiscais everywhere and we always miss one",
+        "Someone took out a loan using another person's CPF",
+        "Customers do not pay on time and I hate phoning them",
+        "What should I sell on Mercado Libre that people are really buying",
+        "My drivers brake hard and burn too much petrol and I cannot see why",
+        "How do I take orders from thousands of corner shops without visiting each one"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "answer-whatsapp-customers-at-once",
+      "name": "Answer WhatsApp customers at once",
+      "description": "Let an agent reply on the company's own number, give prices, book or take the order, and pass harder cases to staff.",
+      "painPoint": "Messages arrive at night and in bursts, and buyers go to whoever replies first.",
+      "expectedBenefit": "Fewer lost enquiries and more time for staff to handle the conversations that need judgement.",
+      "startingPoint": "Read last month's chats, list the ten commonest questions and automate only those.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "successMetrics": [
+        "Time to first reply",
+        "Orders or bookings per 100 chats",
+        "Chats passed to a person and solved"
+      ],
+      "businessFunction": "sales",
+      "industries": [
+        "ecommerce",
+        "healthcare-operations",
+        "retail-and-hospitality",
+        "education-and-training"
+      ],
+      "useCases": [
+        "latin-america-business",
+        "sales-and-service-agents",
+        "ai-customer-service-agents"
+      ]
+    },
+    {
+      "slug": "keep-latin-american-tax-invoices-in-order",
+      "name": "Keep local tax invoices in order",
+      "description": "Issue valid electronic invoices and gather every supplier invoice from official sources, matched to orders and payments.",
+      "painPoint": "Files sit in email, WhatsApp and portals, so some are missed, paid twice or declared wrongly.",
+      "expectedBenefit": "A quicker month end, fewer late fees and a complete file for the accountant.",
+      "startingPoint": "Choose one company tax number and compare a month of invoices with what the official portal shows.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "3-8 weeks",
+      "successMetrics": [
+        "Invoices missing at month end",
+        "Hours spent typing invoices",
+        "Interest and fines paid"
+      ],
+      "businessFunction": "finance",
+      "industries": [
+        "finance-and-accounting",
+        "retail-and-hospitality",
+        "manufacturing-and-logistics",
+        "professional-services"
+      ],
+      "useCases": [
+        "latin-america-business",
+        "accounts-payable-automation",
+        "bookkeeping"
+      ]
+    },
+    {
+      "slug": "collect-late-payments-politely-at-scale",
+      "name": "Collect late payments without awkward calls",
+      "description": "Send timely reminders with a Pix, transfer or card link, agree simple plans and bring in a person when someone is in difficulty.",
+      "painPoint": "Owners and staff put off chasing, so small debts grow old and are written off.",
+      "expectedBenefit": "Money arrives sooner, with a clear record of every promise made.",
+      "startingPoint": "Take debts less than 30 days late and test reminders on half of them.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-4 weeks",
+      "successMetrics": [
+        "Share collected by day 30",
+        "Promises kept",
+        "Complaints per 1,000 contacts"
+      ],
+      "businessFunction": "finance",
+      "industries": [
+        "insurance-operations",
+        "banking-and-payments",
+        "education-and-training",
+        "local-services"
+      ],
+      "useCases": [
+        "latin-america-business",
+        "accounts-receivable"
+      ]
+    }
+  ],
+  "gaps": "No strong choice was confirmed for clinical AI in Brazilian hospitals, for legal research in Argentina, Colombia or Mexico (vLex's Vincent lists several of these countries but was already a near miss elsewhere on price and proof), or for Central America, Bolivia, Paraguay and indigenous languages. Prices are often hidden, and several results are vendor figures only. BridgeWise at Brazil's exchange was checked and not listed."
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "kilimo",
+  "name": "Kilimo",
+  "vendor": "Kilimo",
+  "websiteUrl": "https://kilimo.com",
+  "slice": "region-latin-america",
+  "categorySlug": "agriculture-and-environment",
+  "shortDescription": "Irrigation advice for growers from satellite, weather and soil data, paid for largely by companies with water targets.",
+  "longDescription": "Kilimo tells growers when and how much to irrigate, using satellite images, weather, soil data and the farm's own irrigation records, without fitting sensors. Its agronomists visit and train farmers and can help move a field to drip or sprinkler irrigation. The other side of the service is for companies: they fund projects in a river basin where they operate, and Kilimo measures the cubic metres saved with a recognised accounting method, so the result can be audited. Projects run in Chile, Mexico, Argentina, Brazil and other countries. The grower remains in charge and should check advice against the crop and local water rights.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It combines farm irrigation records with satellite, weather and soil models through the season, then produces auditable water savings. An assistant can explain irrigation but cannot measure a field or certify a volume.",
+    "assistantInstead": "For a garden or one small plot, ask an assistant for a basic watering plan and check the soil by hand."
+  },
+  "bestFor": "Food, drink and technology companies funding water projects, and the irrigated farms in those river basins.",
+  "notFor": "Rain-fed farms, or a single grower who wants to buy an app online today without joining a project.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "agriculture-and-food",
+    "energy-and-utilities",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america",
+      "north-america"
+    ],
+    "note": "Projects are tied to selected river basins; the company also works in California."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public prices: projects are agreed with the company or grower after contact. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "OneSoil",
+    "Auravant",
+    "Agrosmart"
+  ],
+  "useCases": [
+    {
+      "slug": "crop-monitoring",
+      "fitScore": 77,
+      "bestFor": "Irrigation timing for orchards, vineyards and field crops in dry basins.",
+      "limitations": "Covers water rather than pests or general scouting, and access often depends on a funded project.",
+      "implementationNote": "Share past irrigation records for a few fields and compare water used over one season."
+    },
+    {
+      "slug": "latin-america-business",
+      "fitScore": 74,
+      "bestFor": "Meeting a company water target by paying for savings on nearby farms.",
+      "limitations": "Works for firms with real water exposure; volumes need an independent check.",
+      "implementationNote": "Map which basins your plants depend on before asking for a project proposal."
+    }
+  ],
+  "evidence": "Expansión described an Intel-funded project in Mexico's Lerma basin that restored 73 million gallons of water a year between November 2022 and September 2023, twice its target.",
+  "sources": [
+    "https://kilimo.com/",
+    "https://expansion.mx/tecnologia/2024/06/05/ia-puede-reducir-estres-hidrico-agricultura",
+    "https://revista.drclas.harvard.edu/water-stewardship-is-strategy-not-philanthropy-a-field-note-from-latin-america/"
+  ],
+  "checkedAt": "2026-12-20"
+}

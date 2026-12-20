@@ -1,0 +1,73 @@
+{
+  "slug": "unico-idcloud",
+  "name": "Unico IDCloud",
+  "vendor": "Unico",
+  "websiteUrl": "https://www.unico.io",
+  "slice": "region-latin-america",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Checks a selfie against the face already linked to a Brazilian CPF, to stop fake accounts, loans and hires.",
+  "longDescription": "IDCloud lets a bank, shop or employer confirm that the person in front of the camera is the owner of a CPF, Brazil's tax number. The customer types the number and takes a selfie; the service checks that the face is live and compares it with the face record in Unico's network. It returns a match, a mismatch or an inconclusive result, often with no identity document to photograph. A newer function weighs device, location and behaviour to decide when a returning customer needs another face check. Large banks and retailers buy direct, while smaller companies can reach it through the Didit platform. A compliance lead must set the rules and handle refusals.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It holds face records tied to CPFs for about 96% of Brazil's economically active people and tests whether a selfie is live. No assistant can reach that network or confirm who someone is.",
+    "assistantInstead": "For drafting an identity policy or comparing suppliers, an assistant is enough; it must never be used to judge whether a face is real."
+  },
+  "bestFor": "Brazilian banks, lenders, shops and employers losing money to people opening accounts in another person's name.",
+  "notFor": "Businesses outside Brazil, or cases where a simple password or a known customer makes face data unnecessary.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "retail-and-hospitality",
+    "human-resources-and-staffing",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america"
+    ],
+    "note": "The face network described here is tied to Brazilian CPF numbers. The vendor site refused automated reading."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Direct contracts are quoted. Through Didit, a conclusive check costs $0.20, or $0.30 to $0.35 with a live-person test, per Biometric Update in September 2026. Checked 20 December 2026.",
+  "integrations": [
+    "Didit"
+  ],
+  "alternatives": [
+    "Truora",
+    "idwall",
+    "Caf",
+    "Serpro Datavalid"
+  ],
+  "useCases": [
+    {
+      "slug": "identity-and-aml",
+      "fitScore": 86,
+      "bestFor": "Confirming that a new customer really owns the CPF they give.",
+      "limitations": "Depends on a face already being on file; some answers are inconclusive, and sensitive data duties apply.",
+      "implementationNote": "Set a human route for inconclusive or refused people and record the legal basis for using face data."
+    },
+    {
+      "slug": "latin-america-business",
+      "fitScore": 80,
+      "bestFor": "Cutting fake accounts and credit sign-ups at a Brazilian lender or shop.",
+      "limitations": "Solves one problem, identity, and works for Brazil rather than the whole region.",
+      "implementationNote": "Run it silently beside your present check for a month and compare fraud found and good customers refused."
+    }
+  ],
+  "evidence": "Trade title Biometric Update reported in September 2026 on its coverage of Brazil, its bank and retail clients and its opening to smaller firms through Didit.",
+  "sources": [
+    "https://www.biometricupdate.com/202609/unico-opens-idcloud-biometrics-to-smaller-brazilian-businesses-through-didit",
+    "https://www.biometricupdate.com/202609/unico-responds-to-diy-deepfakes-fraud-spike-with-authentication-orchestration"
+  ],
+  "checkedAt": "2026-12-20"
+}

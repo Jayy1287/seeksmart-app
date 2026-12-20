@@ -1,0 +1,76 @@
+{
+  "slug": "qive",
+  "name": "Qive",
+  "vendor": "Qive (formerly Arquivei)",
+  "websiteUrl": "https://qive.com.br",
+  "slice": "region-latin-america",
+  "categorySlug": "finance",
+  "shortDescription": "Collects Brazilian tax invoices from official sources and matches them to orders, boletos and payments in SAP, TOTVS or Oracle.",
+  "longDescription": "Qive, known until recently as Arquivei, gathers the electronic documents issued against a Brazilian company: product and service invoices, freight documents, boletos and utility bills. It takes them from official sources, checks them, links each to its supplier, order and boleto, then passes the result through approval to a payment file or the company's main finance system. Rules flag errors, cancelled invoices and possible undue payments, and an AI layer helps teams decide before closing. Finance, tax and purchasing teams in retail, freight and online sales use it, and accounting firms have their own plan. It sits beside the finance system rather than replacing it.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It fetches every tax document issued against your CNPJs from official sources and posts matched records into SAP, TOTVS or Oracle. An assistant can read one uploaded invoice but not gather thousands or prepare payments.",
+    "assistantInstead": "For a few invoices a month, download the files and ask an assistant to put them in a spreadsheet for your accountant."
+  },
+  "bestFor": "Brazilian companies with several CNPJs and hundreds or thousands of supplier invoices arriving each month.",
+  "notFor": "Very small firms with few supplier invoices, and companies that do not receive Brazilian fiscal documents.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "manufacturing-and-logistics",
+    "ecommerce",
+    "finance-and-accounting"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america"
+    ],
+    "note": "Brazil only: built around Brazilian fiscal documents."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Plans are described but prices are by quote; a free trial is offered. Checked 20 December 2026.",
+  "integrations": [
+    "SAP",
+    "TOTVS",
+    "Oracle",
+    "Mercado Livre",
+    "Tiny",
+    "Bling"
+  ],
+  "alternatives": [
+    "Basware",
+    "Omie",
+    "V360"
+  ],
+  "useCases": [
+    {
+      "slug": "accounts-payable-automation",
+      "fitScore": 85,
+      "bestFor": "Capturing and matching Brazilian invoices, freight documents and boletos at volume.",
+      "limitations": "Brazil only, quote-based, and large links to finance systems need a project.",
+      "implementationNote": "Start with one CNPJ and one document type, and measure how many pass without hand entry."
+    },
+    {
+      "slug": "latin-america-business",
+      "fitScore": 83,
+      "bestFor": "Keeping supplier bills and tax files complete for a multi-branch Brazilian company.",
+      "limitations": "Handles what comes in from suppliers, not sales or general management.",
+      "implementationNote": "List all CNPJs and digital certificates first; gaps there cause missing documents."
+    }
+  ],
+  "evidence": "Vendor sources only: named cases include iFood with over 95% of payments on time, Rappi registering 98% of invoices in the current month, and Riachuelo managing 800,000 documents.",
+  "sources": [
+    "https://qive.com.br",
+    "https://qive.com.br/planos",
+    "https://qive.com.br/llms.txt"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "truora",
+  "name": "Truora",
+  "vendor": "Truora",
+  "websiteUrl": "https://www.truora.com",
+  "slice": "region-latin-america",
+  "categorySlug": "security-and-compliance",
+  "shortDescription": "Identity and background checks for new customers, couriers and suppliers in Mexico, Colombia and nearby countries, also on WhatsApp.",
+  "longDescription": "Truora helps lenders, delivery platforms and marketplaces decide whether a new person is genuine. The applicant photographs an identity document and takes a selfie, in an app or inside a WhatsApp chat; the service looks for altered documents, tests that the face is live and compares it with faces linked to past fraud. A separate check gathers court, sanctions, credit and vehicle records from national sources, shows where each finding came from and can repeat the search later. Signed contracts can be added. A person must review any adverse finding, since records can be wrong or belong to a namesake, and local privacy and hiring law applies.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It queries official records in several Latin American countries and tests faces and documents against known fraud. An assistant cannot reach those registers or tell whether a live person matches an identity card.",
+    "assistantInstead": "To write a vetting policy or list the papers a supplier should send, an assistant is enough."
+  },
+  "bestFor": "Lenders, delivery apps and marketplaces that sign up many people in Mexico, Colombia, Peru or Chile.",
+  "notFor": "Firms that hire a few people a year, or lenders working only in Brazil, where Unico has deeper face coverage.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "ecommerce",
+    "manufacturing-and-logistics",
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america"
+    ],
+    "note": "Background records were reported for Brazil, Colombia, Chile, Costa Rica, Mexico and Peru."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public prices; sold through the sales team. Checked 20 December 2026.",
+  "integrations": [
+    "WhatsApp"
+  ],
+  "alternatives": [
+    "Unico IDCloud",
+    "Incode",
+    "idwall",
+    "Didit"
+  ],
+  "useCases": [
+    {
+      "slug": "identity-and-aml",
+      "fitScore": 81,
+      "bestFor": "Combining identity, background and sanctions checks in Spanish-speaking countries.",
+      "limitations": "Record coverage differs by country, and namesakes cause false matches.",
+      "implementationNote": "Test 200 past applicants with known outcomes in each country before relying on scores."
+    },
+    {
+      "slug": "latin-america-business",
+      "fitScore": 78,
+      "bestFor": "Signing up couriers, sellers or borrowers through WhatsApp.",
+      "limitations": "Narrow to onboarding and trust checks, with no public price.",
+      "implementationNote": "Offer a human appeal for every refusal and keep the source record."
+    }
+  ],
+  "evidence": "Named cases on its site include Rappi, with 3.8 million checks from 2019 to 2023, and lender Addi; rival Didit ranked it second in its own October 2026 review of regional providers.",
+  "sources": [
+    "https://www.truora.com/",
+    "https://www.truora.com/en/truchecks",
+    "https://www.truora.com/historias-de-exito/rappi",
+    "https://www.truora.com/historias-de-exito/addi",
+    "https://didit.me/es/blog/top-kyc-providers-latam-es/"
+  ],
+  "checkedAt": "2026-12-20"
+}

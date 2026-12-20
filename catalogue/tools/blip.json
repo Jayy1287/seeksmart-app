@@ -1,0 +1,74 @@
+{
+  "slug": "blip",
+  "name": "Blip",
+  "vendor": "Blip",
+  "websiteUrl": "https://www.blip.ai",
+  "slice": "region-latin-america",
+  "categorySlug": "customer-support",
+  "shortDescription": "Brazilian WhatsApp platform where large firms build agents for service, sales and credit, with staff taking over when needed.",
+  "longDescription": "Blip lets a company run customer service, campaigns, sales and payments through WhatsApp and other messaging channels. Teams draw conversation flows without code, build agents in Blip Studio, send bulk notices, and move a customer to a human on Blip Desk with the history intact. Reports show volumes and outcomes, and a store of add-ons links customer and finance systems. Banks, utilities, car makers and universities use the main platform under an enterprise contract. Blip Go, a simpler version with a trainable attendant for small firms, is sold with the operator Claro in Brazil. The main site and plans are in Portuguese.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It runs official WhatsApp numbers at very high volume, links them to company systems and hands over to staff with the history intact. An assistant cannot receive, route or record those conversations.",
+    "assistantInstead": "To write a few saved replies or a service script for the free WhatsApp Business app, an assistant is enough."
+  },
+  "bestFor": "Large Brazilian banks, utilities, colleges and retailers whose customers expect to solve everything on WhatsApp.",
+  "notFor": "Small shops wanting a transparent low monthly price on the main platform, or firms served mainly by phone.",
+  "audience": [
+    "mid-market",
+    "enterprise",
+    "small-team"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "energy-and-utilities",
+    "retail-and-hospitality",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america"
+    ],
+    "note": "Strongest in Brazil and in Portuguese."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Enterprise is by quote. The plans page lists limits for Plus and Super but no base fee: extra conversations cost R$1.40 or R$1.25, and extra attendants R$150 or R$100. Checked 20 December 2026.",
+  "integrations": [
+    "WhatsApp"
+  ],
+  "alternatives": [
+    "Botmaker",
+    "Zenvia",
+    "Vambe",
+    "Yalo"
+  ],
+  "useCases": [
+    {
+      "slug": "latin-america-business",
+      "fitScore": 86,
+      "bestFor": "Running all WhatsApp service and sales for a large Brazilian consumer company.",
+      "limitations": "Needs a project team, and conversation volume drives the bill.",
+      "implementationNote": "Choose the one request with most volume, automate it, and keep an easy route to a person."
+    },
+    {
+      "slug": "ai-customer-service-agents",
+      "fitScore": 82,
+      "bestFor": "Service in Portuguese on messaging channels with human handover.",
+      "limitations": "Weaker choice where email tickets or phone calls matter most.",
+      "implementationNote": "Test answers on 200 past conversations before opening to customers."
+    }
+  ],
+  "evidence": "Trade title Mobile Time reported in September 2026 that its clients held 140 million financial services conversations, and Teletime reported Claro reselling Blip Go to small firms, with over 800 clients already using it.",
+  "sources": [
+    "https://www.blip.ai/",
+    "https://www.blip.ai/planos/",
+    "https://www.mobiletime.com.br/noticias/03/09/2026/blip-modelo-outcome/",
+    "https://teletime.com.br/10/08/2026/claro-empresas-pmes/"
+  ],
+  "checkedAt": "2026-12-20"
+}

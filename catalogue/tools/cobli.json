@@ -1,0 +1,71 @@
+{
+  "slug": "cobli",
+  "name": "Cobli",
+  "vendor": "Cobli",
+  "websiteUrl": "https://www.cobli.co",
+  "slice": "region-latin-america",
+  "categorySlug": "logistics-and-supply-chain",
+  "shortDescription": "Brazilian fleet tracking with cameras that warn drivers of tailgating or distraction and send the clip to the manager.",
+  "longDescription": "Cobli fits vehicles with trackers and cameras that watch the road and the cab. When the camera recognises a short following distance, collision risk, distraction or fatigue, it sounds a warning and sends a clip with time and speed to the manager's dashboard. The same system records routes, stops, idling, fuel and maintenance, ranks drivers and answers plain questions about the fleet's own data in Portuguese. Service firms, carriers, farm co-operatives and energy contractors use it to coach drivers, settle accident disputes and cut waste. Installation is by a national network of fitters. Managers should review each clip before any disciplinary step.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "In-cab cameras recognise risky driving and warn the driver at that moment, while trackers log every trip. An assistant has no camera, vehicle link or way to alert someone at the wheel.",
+    "assistantInstead": "To analyse one month of fuel receipts or write a driver policy, an assistant with your spreadsheet is enough."
+  },
+  "bestFor": "Brazilian firms with roughly six or more vans, cars or lorries on the road every day.",
+  "notFor": "Fleets outside Brazil wanting local fitters, or owners who only need to find one personal car.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "local-services",
+    "energy-and-utilities",
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "latin-america"
+    ],
+    "note": "Support, fitters and the main product are in Brazil."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote only, based on fleet size and equipment. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Geotab",
+    "Samsara",
+    "Sascar"
+  ],
+  "useCases": [
+    {
+      "slug": "vehicle-and-fleet-safety",
+      "fitScore": 84,
+      "bestFor": "Coaching drivers with short clips and instant cab warnings in Portuguese.",
+      "limitations": "Needs hardware in every vehicle and honest communication with drivers about filming.",
+      "implementationNote": "Fit five vehicles first, record a baseline without sound alerts, then switch them on."
+    },
+    {
+      "slug": "latin-america-business",
+      "fitScore": 77,
+      "bestFor": "Controlling fuel, idling and field visits for a Brazilian service company.",
+      "limitations": "Covers vehicles only and is sold mainly in Brazil.",
+      "implementationNote": "Choose one cost, such as idling, and review it weekly with team leaders."
+    }
+  ],
+  "evidence": "TI Inside reported in January 2024 that internet provider Azza Telecom cut risky driving behaviour by 65% and distance driven by 19% after fitting it.",
+  "sources": [
+    "https://www.cobli.co/",
+    "https://www.cobli.co/products/dashcam/",
+    "https://tiinside.com.br/29/01/2024/azza-telecom-reduz-65-de-riscos-no-transito-com-inteligencia-artificial-nas-frotas/"
+  ],
+  "checkedAt": "2026-12-20"
+}
