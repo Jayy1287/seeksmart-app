@@ -1,0 +1,80 @@
+{
+  "slug": "staple-ai",
+  "name": "Staple AI",
+  "vendor": "Staple AI",
+  "websiteUrl": "https://www.staple.ai",
+  "slice": "region-southeast-asia",
+  "categorySlug": "finance",
+  "shortDescription": "Reads invoices and trade papers in many Asian languages and checks suppliers and tax numbers against registries.",
+  "longDescription": "Staple takes invoices, purchase orders, delivery notes, contracts and identity papers that arrive in different languages and layouts across a regional business. It splits and sorts the files, extracts line items, matches related documents and flags signs of editing. It can check a company name, registration number or tax ID against official registries and confirm an e-invoice with the tax authority. Clean records then go to SAP or another finance system with a trail of each step. Finance teams and shared service centres in Asia use it. Staff should decide every flagged mismatch before payment.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It processes large volumes, compares documents with each other and with tax and company registries, and posts to SAP with an audit trail. An assistant can read one invoice but cannot run those checks unattended.",
+    "assistantInstead": "For a few foreign-language invoices a month, upload them to an assistant and check the totals yourself."
+  },
+  "bestFor": "Regional finance teams handling thousands of invoices in Thai, Chinese, Vietnamese, Bahasa and other languages.",
+  "notFor": "Small firms, since the entry plan needs a three-year contract, or businesses working in one language and country.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "banking-and-payments",
+    "finance-and-accounting",
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Based in Singapore, with separate service regions for Asia Pacific, Europe and China."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 500,
+  "pricingNote": "Standard is $6,000 a year, $500 a month, with a three-year minimum contract. China and India e-invoice checks sit in the Premium plan by quote. Checked 20 December 2026.",
+  "integrations": [
+    "SAP Business One",
+    "SAP S/4HANA",
+    "SAP Concur"
+  ],
+  "alternatives": [
+    "ABBYY Vantage",
+    "Rossum"
+  ],
+  "useCases": [
+    {
+      "slug": "document-extraction",
+      "fitScore": 82,
+      "bestFor": "Mixed-language supplier papers across several Asian countries.",
+      "limitations": "Three-year minimum contract at the entry level.",
+      "implementationNote": "Send your worst hundred documents to the demo before discussing price."
+    },
+    {
+      "slug": "southeast-asia-business",
+      "fitScore": 80,
+      "bestFor": "Regional shared service centres that check suppliers in several countries.",
+      "limitations": "Too large a commitment for a small firm.",
+      "implementationNote": "Confirm in writing which country registries are covered."
+    },
+    {
+      "slug": "accounts-payable-automation",
+      "fitScore": 77,
+      "bestFor": "Matching invoices to orders and deliveries before payment.",
+      "limitations": "Approval and payment stay in your finance system.",
+      "implementationNote": "Start with one country and one document type."
+    }
+  ],
+  "evidence": "Google Cloud published a customer story on its 300+ language processing, and Singapore regulator IMDA lists it as a Spark company.",
+  "sources": [
+    "https://www.staple.ai/pricing",
+    "https://www.staple.ai/platform/data-layer/external-validation-e-invoicing",
+    "https://cloud.google.com/customers/staple-ai",
+    "https://www.imda.gov.sg/resources/innovative-tech-companies-directory/staple-ai"
+  ],
+  "checkedAt": "2026-12-20"
+}

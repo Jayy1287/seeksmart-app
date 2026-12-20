@@ -1,0 +1,76 @@
+{
+  "slug": "misa-amis-accounting",
+  "name": "MISA AMIS Accounting",
+  "vendor": "MISA",
+  "websiteUrl": "https://amis.misa.vn/amis-ke-toan/",
+  "slice": "region-southeast-asia",
+  "categorySlug": "finance",
+  "shortDescription": "Vietnamese online accounting that collects supplier e-invoices, checks them and drafts the entries.",
+  "longDescription": "MISA AMIS Accounting (AMIS Kế toán) keeps the books of a Vietnamese company under local accounting circulars. It pulls in electronic invoices from suppliers, checks that each is valid, warns about risky sellers and drafts the purchase entry. The built-in assistant, AVA, recognises the supplier and type of service, compares bank statements and supplier balances, and looks up reduced VAT items. It connects to the tax authority, banks, e-invoicing and marketplace sales, and prepares tax returns and statutory reports. The bookkeeper sets posting rules and approves entries, and a qualified accountant should check filings.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It works inside the company ledger with live e-invoices, bank records and the tax authority connection, then drafts entries under Vietnamese rules. An assistant can explain a circular but cannot collect or post the invoices.",
+    "assistantInstead": "If you only need a Vietnamese tax rule explained or one spreadsheet tidied, ask an assistant and check the source."
+  },
+  "bestFor": "Vietnamese small and mid-sized companies and accounting teams handling many supplier e-invoices each month.",
+  "notFor": "Companies outside Vietnam, or foreign groups that need one English ledger across several countries.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "retail-and-hospitality",
+    "manufacturing-and-logistics",
+    "construction-and-engineering"
+  ],
+  "regions": {
+    "availability": [
+      "southeast-asia"
+    ],
+    "note": "Built for Vietnamese accounting and tax rules; mainly in Vietnamese."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 12,
+  "pricingNote": "Standard with AVA is VND 4,550,000 a year for 3 users, about $15 a month, billed yearly. Starter at VND 3,650,000 lacks AVA. Posting supplier e-invoices automatically needs a separate paid service. Free trial. Checked 20 December 2026.",
+  "integrations": [
+    "MISA meInvoice"
+  ],
+  "alternatives": [
+    "FlowAccount",
+    "EasyBooks"
+  ],
+  "useCases": [
+    {
+      "slug": "southeast-asia-business",
+      "fitScore": 87,
+      "bestFor": "Vietnamese firms that want local books, e-invoices and tax returns joined up.",
+      "limitations": "Vietnam only, and automatic supplier invoice posting is a separate purchase.",
+      "implementationNote": "Connect e-invoices first and review drafted entries for one month."
+    },
+    {
+      "slug": "bookkeeping",
+      "fitScore": 83,
+      "bestFor": "Drafting entries from supplier e-invoices and bank lines.",
+      "limitations": "Supplier invoice posting needs a separate MISA service and rules set by supplier or type.",
+      "implementationNote": "Set rules for your twenty largest suppliers before switching on bulk drafting."
+    },
+    {
+      "slug": "accounts-payable-automation",
+      "fitScore": 75,
+      "bestFor": "Checking supplier invoices for validity and matching balances.",
+      "limitations": "Approval steps are simpler than in a dedicated payables product.",
+      "implementationNote": "Decide who handles invoices flagged as risky."
+    }
+  ],
+  "evidence": "Vendor sources only: MISA's help centre documents each AVA function step by step and cites nearly 200,000 business customers for the AMIS suite.",
+  "sources": [
+    "https://amis.misa.vn/amis-ke-toan/",
+    "https://amis.misa.vn/271895/tu-dong-hach-toan-hoa-don-dich-vu-dau-vao-voi-ava-ke-toan/",
+    "https://helpact.misa.vn/kb/tro-thu-ai-tren-amis-ke-toan/"
+  ],
+  "checkedAt": "2026-12-20"
+}

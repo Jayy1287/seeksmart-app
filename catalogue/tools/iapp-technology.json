@@ -1,0 +1,83 @@
+{
+  "slug": "iapp-technology",
+  "name": "iApp Technology",
+  "vendor": "iApp Technology",
+  "websiteUrl": "https://iapp.co.th",
+  "slice": "region-southeast-asia",
+  "categorySlug": "ai-infrastructure",
+  "shortDescription": "Pay-per-use services that read Thai documents and ID cards, transcribe Thai speech and check faces.",
+  "longDescription": "iApp sells ready-made Thai language services that a company connects to its own forms and systems. One reads a Thai identity card into separate fields, others read receipts, tax invoices, bank statements, driving licences and number plates. There is also Thai speech to text, text to speech, and checks that a face is live and matches the card. Firms use prepaid credits, a dedicated cloud or an installation on their own servers. Lenders, insurers, hospitals and property managers use it to stop retyping forms. A developer is needed to connect it, and staff should review low-confidence readings and any identity decision.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "Its models are trained on Thai cards, forms and speech and return separate fields with confidence scores at volume. An assistant can read one photo but gives no steady field format, liveness test or on-site option.",
+    "assistantInstead": "For a handful of Thai pages or one short recording, upload them to an assistant and check the result yourself."
+  },
+  "bestFor": "Thai lenders, insurers, hospitals and software teams that process many Thai documents, cards or calls.",
+  "notFor": "Firms without a developer, or work in languages other than Thai and English.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "insurance-operations",
+    "healthcare-operations",
+    "real-estate",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "southeast-asia"
+    ],
+    "note": "Models and documents are Thai; processing runs on servers in Thailand. A Thai mobile number is needed for the free credits."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Prepaid credits from THB 125 for 100, plus 25 free. Thai ID card front about THB 1.56, general Thai page about THB 0.06, before VAT. Dedicated cloud from THB 50,000 a month; on-site licence from THB 270,000. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "ABBYY Vantage",
+    "Google Cloud Vision"
+  ],
+  "useCases": [
+    {
+      "slug": "speech-and-vision-apis",
+      "fitScore": 86,
+      "bestFor": "Adding Thai reading, speech or face checks to your own software.",
+      "limitations": "Accuracy figures are measured by the company itself.",
+      "implementationNote": "Test 100 of your own worst scans using the free credits."
+    },
+    {
+      "slug": "document-extraction",
+      "fitScore": 82,
+      "bestFor": "Thai receipts, statements and identity cards at volume.",
+      "limitations": "Delivers fields, not a finished approval workflow.",
+      "implementationNote": "Send low-confidence fields to a person for checking."
+    },
+    {
+      "slug": "southeast-asia-business",
+      "fitScore": 78,
+      "bestFor": "Thai firms that want data kept on servers in Thailand or on site.",
+      "limitations": "Needs a developer to connect it to your forms.",
+      "implementationNote": "Pick one form that staff retype daily and start there."
+    },
+    {
+      "slug": "identity-and-aml",
+      "fitScore": 70,
+      "bestFor": "Card reading, face matching and a liveness check in Thai onboarding.",
+      "limitations": "Covers steps of the process only; you remain responsible for meeting regulator rules.",
+      "implementationNote": "Have compliance approve how failed checks are handled."
+    }
+  ],
+  "evidence": "Thansettakij reported in October 2026 that iApp's published test beat Google Cloud Vision on 1,654 of 2,825 Thai pages; the test is the company's own.",
+  "sources": [
+    "https://iapp.co.th/",
+    "https://iapp.co.th/pricing",
+    "https://www.thansettakij.com/technology/670701"
+  ],
+  "checkedAt": "2026-12-20"
+}

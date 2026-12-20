@@ -1,0 +1,69 @@
+{
+  "slug": "lawnet",
+  "name": "LawNet",
+  "vendor": "Singapore Academy of Law",
+  "websiteUrl": "https://www.lawnet.com",
+  "slice": "region-southeast-asia",
+  "categorySlug": "legal",
+  "shortDescription": "Singapore legal research service with AI answers and case summaries tied to official law reports.",
+  "longDescription": "LawNet is the research service run by the Singapore Academy of Law, holding judgments, law reports, legislation, tribunal decisions, journals and commentaries. Version 4.0 lets a lawyer ask a question in plain English and get an answer with the cases and statutes behind it. GPT-Legal, built with the government agency IMDA, also drafts summaries of judgments that had none. Doubtful paragraphs are highlighted, terms missing from the source are marked red, and footnotes lead back to the original passage. Law firms, in-house teams and law schools use it. A qualified lawyer must read the sources before citing them.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It holds the Singapore Law Reports and related collections behind a subscription, and its model was tuned on that material with lawyers marking the answers. An assistant has no access to the full collection.",
+    "assistantInstead": "For a general explanation of a Singapore statute that is free online, an assistant plus the official statutes site is enough."
+  },
+  "bestFor": "Singapore lawyers, in-house counsel and law students who must cite Singapore authority accurately.",
+  "notFor": "Members of the public seeking advice, or teams whose work is mostly outside Singapore law.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services",
+    "public-sector",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Open to subscribers elsewhere, but the content centres on Singapore law."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Subscription price could not be read. The Academy said version 4.0 and its AI features carry no extra charge for existing subscribers. Ask LawNet for a quote. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Anycase.ai",
+    "Lexis+ with Protege"
+  ],
+  "useCases": [
+    {
+      "slug": "legal-research",
+      "fitScore": 87,
+      "bestFor": "Finding and checking Singapore authority on a point.",
+      "limitations": "The question feature was first built around contract law, so check coverage in other fields.",
+      "implementationNote": "Use the marked paragraphs and footnotes as a checklist before citing."
+    },
+    {
+      "slug": "southeast-asia-business",
+      "fitScore": 74,
+      "bestFor": "Firms elsewhere in the region advising on contracts under Singapore law.",
+      "limitations": "Legal research only, and centred on one country.",
+      "implementationNote": "Ask which foreign collections your subscription level includes."
+    }
+  ],
+  "evidence": "GovInsider reports GPT-Legal has summarised more than 15,000 judgments, each needing a 90% score in automated fact checks before release.",
+  "sources": [
+    "https://release-notes.lawnet.com/2025/12/11/q4-2025-lawnet-release/",
+    "https://govinsider.asia/intl-en/article/from-hours-to-minutes-speeding-up-legal-research-with-an-ai-assistant",
+    "https://www.finews.asia/finance/43988-singapore-law-goes-global-academy-of-law-techlawfest"
+  ],
+  "checkedAt": "2026-12-20"
+}

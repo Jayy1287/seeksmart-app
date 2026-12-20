@@ -1,0 +1,68 @@
+{
+  "slug": "anycase-ai",
+  "name": "Anycase.ai",
+  "vendor": "Anycase.ai",
+  "websiteUrl": "https://anycase.ai",
+  "slice": "region-southeast-asia",
+  "categorySlug": "legal",
+  "shortDescription": "Legal research and drafting workspace for Philippine law, with answers cited to full-text cases and statutes.",
+  "longDescription": "A lawyer types a question or uploads a document, and Anycase.ai answers with the controlling Philippine cases, laws or agency issuances cited and linked to the full text. The library holds more than 140,000 documents and is updated daily. Staff collect papers that are not online from government agencies, and lawyers review them before they are added. The same sources feed a drafting area for pleadings, memos and provisions. It is used by solo practitioners, firms and law students, who get a cheaper plan with a teaching mode. A lawyer must check every authority and draft before relying on it.",
+  "edge": {
+    "types": [
+      "proprietary-data"
+    ],
+    "why": "Philippine rulings and issuances are scattered across more than 150 agencies, many only on paper or in scans. Anycase.ai has collected, digitised and checked them, so it can cite documents an assistant cannot find on the web.",
+    "assistantInstead": "For a plain explanation of a well-known Philippine law, or polishing a letter you have already researched, an ordinary assistant will do."
+  },
+  "bestFor": "Philippine lawyers, small firms and law students who need citable local authority quickly and at a modest monthly price.",
+  "notFor": "Anyone researching law outside the Philippines, or members of the public wanting legal advice without a lawyer.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "legal-services",
+    "education-and-training",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "southeast-asia"
+    ],
+    "note": "Covers Philippine law only."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 16,
+  "pricingNote": "Free trial tier gives 15 AI credits valid for 14 days. Pro is PHP 999 a month, about $16, or PHP 799 a month billed yearly. Education is PHP 599 a month with an .edu address. Team plans by quote. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Digest PH",
+    "LawNet"
+  ],
+  "useCases": [
+    {
+      "slug": "legal-research",
+      "fitScore": 84,
+      "bestFor": "Finding and reading the controlling Philippine case or issuance on a point.",
+      "limitations": "Philippine law only, and no independent accuracy test was found.",
+      "implementationNote": "Run five questions you already know the answer to and open every cited source."
+    },
+    {
+      "slug": "southeast-asia-business",
+      "fitScore": 80,
+      "bestFor": "Small Philippine practices that need local law without a large database contract.",
+      "limitations": "Serves one country and one profession.",
+      "implementationNote": "Start on the free credits, then buy one Pro seat before rolling out."
+    }
+  ],
+  "evidence": "Daily Tribune reported in July 2026 that it was one of five Southeast Asian startups invited to OpenAI Founder Day and described its lawyer-checked document collection.",
+  "sources": [
+    "https://anycase.ai/",
+    "https://anycase.ai/pricing",
+    "https://tribune.net.ph/2026/07/24/how-a-phl-startup-is-making-legal-ai-more-reliable"
+  ],
+  "checkedAt": "2026-12-20"
+}

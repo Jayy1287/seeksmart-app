@@ -1,0 +1,77 @@
+{
+  "slug": "kaituhi",
+  "name": "Kaituhi",
+  "vendor": "Te Hiku Media",
+  "websiteUrl": "https://kaituhi.nz",
+  "slice": "region-southeast-asia",
+  "categorySlug": "localization",
+  "shortDescription": "Transcribes te reo Māori, New Zealand English and speech that switches between the two, with a review stage.",
+  "longDescription": "Kaituhi turns audio and video into time-coded text in te reo Māori, New Zealand English or a mix of both. The recording is split into short captions, then a transcriber and a second reviewer correct them against the sound. Teams can label speakers, add notes, limit who sees a recording and export transcripts or subtitles. It was first made for iwi radio and also suits researchers working with interviews and groups caring for archives. It comes from Te Hiku Media, a Māori broadcaster, and uploads are covered by its guardianship licence. Fluent speakers should still review the result.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data"
+    ],
+    "why": "Its speech model was trained on te reo Māori recordings from archives and present-day speakers that general assistants do not have. It keeps each language as spoken when people switch mid-sentence.",
+    "assistantInstead": "For a clear recording in English only, your phone or any ordinary transcription service will do."
+  },
+  "bestFor": "Māori broadcasters, researchers, archives and public bodies transcribing te reo or bilingual recordings.",
+  "notFor": "Teams needing live captions, meeting notes or languages other than te reo Māori and New Zealand English.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "media-and-creators",
+    "science-and-academia",
+    "public-sector",
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "australia-nz"
+    ],
+    "note": "Supports te reo Māori and New Zealand English only."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Sold as a monthly or yearly subscription in New Zealand dollars, with Business and Enterprise accounts. No figure was readable without signing in. Whānau projects are asked to make contact. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Transkribus",
+    "Rev"
+  ],
+  "useCases": [
+    {
+      "slug": "audio-transcription",
+      "fitScore": 86,
+      "bestFor": "Interviews, radio and archives in te reo Māori or mixed with English.",
+      "limitations": "Reported accuracy is lower for mixed speech than for te reo alone.",
+      "implementationNote": "Try one clear and one difficult recording, and have a fluent speaker count the corrections."
+    },
+    {
+      "slug": "accessible-content",
+      "fitScore": 73,
+      "bestFor": "Making Māori or bilingual captions for video.",
+      "limitations": "Captions need a human check before release.",
+      "implementationNote": "Give one person the transcriber role and another the reviewer role."
+    },
+    {
+      "slug": "southeast-asia-business",
+      "fitScore": 72,
+      "bestFor": "New Zealand organisations with duties or audiences in te reo Māori.",
+      "limitations": "Solves transcription only, not translation or customer service.",
+      "implementationNote": "Read the guardianship licence and agree who holds the recordings before uploading."
+    }
+  ],
+  "evidence": "IEEE Spectrum and NVIDIA report 92% accuracy for te reo Māori and 82% for bilingual speech; the figures come from the developer.",
+  "sources": [
+    "https://kaituhi.nz/",
+    "https://kaituhi.nz/terms-of-service",
+    "https://blogs.nvidia.com/blog/te-hiku-media-maori-speech-ai/",
+    "https://spectrum.ieee.org/indigenous-ai-voice-models-maori"
+  ],
+  "checkedAt": "2026-12-20"
+}

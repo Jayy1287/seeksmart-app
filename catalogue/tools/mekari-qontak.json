@@ -1,0 +1,82 @@
+{
+  "slug": "mekari-qontak",
+  "name": "Mekari Qontak",
+  "vendor": "Mekari",
+  "websiteUrl": "https://qontak.com",
+  "slice": "region-southeast-asia",
+  "categorySlug": "customer-support",
+  "shortDescription": "Indonesian WhatsApp, marketplace chat and sales system with AI agents that book, check payments and log cases.",
+  "longDescription": "Mekari Qontak puts WhatsApp, social media, email and chats from Tokopedia and Shopee into one inbox with a customer record and sales pipeline. AI agents answer in Indonesian, check availability, make bookings, look at proof of transfer, update orders and open complaints, then pass harder cases to staff. Managers set what each agent may do and test it on sample conversations. Broadcasts, tickets, call recording and field sales tracking are sold in suites. Clinics, hotels, retailers and travel firms in Indonesia use it. Staff should confirm payments against the bank before goods leave.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It is connected to the official WhatsApp service, Tokopedia and Shopee, and can change bookings, deals and tickets with a record of each step. An assistant can draft a reply but never sees the customer message arrive.",
+    "assistantInstead": "If one person answers a few chats a day, the free WhatsApp Business app and an assistant for wording will do."
+  },
+  "bestFor": "Indonesian businesses with several staff answering WhatsApp and marketplace customers and wanting local billing and support.",
+  "notFor": "Very small sellers, or companies whose customers mainly write by email or live outside Indonesia.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "ecommerce",
+    "healthcare-operations",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "southeast-asia"
+    ],
+    "note": "Priced in rupiah and built mainly for Indonesia."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 41,
+  "pricingNote": "Broadcast plan from IDR 750,000 a month, about $41. Sales or service suites from IDR 2,000,000, about $108. Plus includes 100 AI conversations a month and Ultimate 1,000. Meta message fees are separate. Checked 20 December 2026.",
+  "integrations": [
+    "WhatsApp",
+    "Tokopedia",
+    "Shopee"
+  ],
+  "alternatives": [
+    "respond.io",
+    "Qiscus",
+    "SleekFlow"
+  ],
+  "useCases": [
+    {
+      "slug": "southeast-asia-business",
+      "fitScore": 86,
+      "bestFor": "Indonesian firms selling and serving through WhatsApp and local marketplaces.",
+      "limitations": "The 100 AI conversations in Plus run out quickly.",
+      "implementationNote": "Count last month of chats by type before choosing a plan."
+    },
+    {
+      "slug": "ai-customer-service-agents",
+      "fitScore": 78,
+      "bestFor": "Bookings, order status and first-line complaints in Indonesian.",
+      "limitations": "Monthly AI conversation limits and setup work for each task.",
+      "implementationNote": "Launch one task, such as booking, and read every transcript in week one."
+    },
+    {
+      "slug": "customer-support",
+      "fitScore": 79,
+      "bestFor": "Teams sharing one WhatsApp number with tickets and history.",
+      "limitations": "Features are split across suites that are bought separately.",
+      "implementationNote": "Agree who owns each kind of enquiry before inviting staff."
+    }
+  ],
+  "evidence": "Mostly vendor evidence: OPPO Indonesia's call centre lead describes 400+ WhatsApp chats a day; rival SleekFlow's comparison confirms the AI conversation limits.",
+  "sources": [
+    "https://qontak.com/harga/",
+    "https://qontak.com/fitur/agentic-ai/",
+    "https://qontak.com/klien-kami/oppo-indonesia/",
+    "https://sleekflow.io/blog/qontak-comparison"
+  ],
+  "checkedAt": "2026-12-20"
+}

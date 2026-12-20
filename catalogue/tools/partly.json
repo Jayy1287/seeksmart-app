@@ -1,0 +1,71 @@
+{
+  "slug": "partly",
+  "name": "Partly",
+  "vendor": "Partly",
+  "websiteUrl": "https://www.partly.com/nz",
+  "slice": "region-southeast-asia",
+  "categorySlug": "ecommerce-and-retail",
+  "shortDescription": "Identifies the exact vehicle and correct parts for a repair, then helps the workshop order from its suppliers.",
+  "longDescription": "Partly, founded in Christchurch, gives repairers and parts suppliers a shared way to identify the exact vehicle and the parts that fit it. A workshop enters the car and the job, checks the suggested parts list, asks its suppliers for prices and sends the order. Suppliers receive structured orders with part numbers already checked. Its Interpreter model is trained on licensed maker catalogues and repair data, and passes uncertain cases to a person. The parts service runs in New Zealand, Australia, the United Kingdom and the Nordics, while a wider assistant for body shops launched first in the United States.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It draws on licensed catalogue data from more than 50 vehicle makers and a model trained on repair. General assistants do not hold those catalogues and often cannot tell one vehicle variant from another.",
+    "assistantInstead": "For a common service item on your own car, the owner manual or a question to an assistant and a parts counter is enough."
+  },
+  "bestFor": "Collision and mechanical workshops, and the dealers and parts suppliers who serve them, losing time to wrong parts.",
+  "notFor": "Private car owners, or workshops whose main suppliers do not trade through Partly.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "automotive-and-mobility",
+    "insurance-operations",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "australia-nz",
+      "uk-ireland",
+      "europe",
+      "north-america"
+    ],
+    "note": "Parts service covers New Zealand, Australia, the UK and the Nordics; the body shop assistant launched in the United States in November 2026."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price published on the pages read; sold through a demo. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "PartsTech"
+  ],
+  "useCases": [
+    {
+      "slug": "southeast-asia-business",
+      "fitScore": 82,
+      "bestFor": "New Zealand and Australian workshops sourcing parts from several suppliers.",
+      "limitations": "Value depends on your own suppliers being on the network.",
+      "implementationNote": "Ask which of your top five suppliers are connected before booking a trial."
+    },
+    {
+      "slug": "product-catalogue-content",
+      "fitScore": 66,
+      "bestFor": "Parts suppliers that need fitment checked before an order is accepted.",
+      "limitations": "Built for vehicle parts only, not general catalogues.",
+      "implementationNote": "Compare returns for wrong parts before and after one month."
+    }
+  ],
+  "evidence": "Automotive World reported in November 2026 that Partly's own benchmark found the right maker part first 75% of the time, against 63% for the best general model.",
+  "sources": [
+    "https://www.partly.com/nz",
+    "https://www.partly.com/nz/repair",
+    "https://www.partly.com/us/articles/partly-raises-series-b-to-bring-frontier-ai-to-the-repair-industry",
+    "https://www.automotiveworld.com/news/partly-launches-interpreter-3-ai-model-for-vehicle-repair/"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "wiz-ai",
+  "name": "WIZ.AI",
+  "vendor": "WIZ Holdings",
+  "websiteUrl": "https://www.wiz.ai",
+  "slice": "region-southeast-asia",
+  "categorySlug": "customer-support",
+  "shortDescription": "Phone voice agents for banks, lenders and telecoms that speak Singlish, Bahasa, Thai, Tagalog, Malay and Vietnamese.",
+  "longDescription": "WIZ.AI makes and answers phone calls for large companies in Southeast Asian languages and accents. Talkbot handles outbound work such as payment reminders, card activation and sales calls. Wizlynn answers inbound calls, deals with several requests in one conversation and passes hard cases to staff. A third product reviews every call against conduct rules. Customers start with one defined flow, connect it to customer records and expand. It sells mainly to banks, digital lenders, insurers and telecoms. Compliance staff must approve scripts, calling hours and collection wording before launch.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It places and answers live calls at very large volume, with speech models tuned to local accents and people mixing languages mid-call. An assistant cannot dial customers or write outcomes back to a lending system.",
+    "assistantInstead": "For writing a call script or translating a reminder message, an assistant is enough."
+  },
+  "bestFor": "Banks, lenders, insurers and telecoms making or taking large numbers of calls across Southeast Asia.",
+  "notFor": "Small businesses wanting a simple receptionist, or anyone needing a published price and self-service setup.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "insurance-operations",
+    "automotive-and-mobility",
+    "technology-and-cybersecurity"
+  ],
+  "regions": {
+    "availability": [
+      "southeast-asia",
+      "latin-america",
+      "east-asia",
+      "middle-east-north-africa"
+    ],
+    "note": "Strongest in Southeast Asia; also offers Brazilian Portuguese and Mexican Spanish."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price published; quoted by market, use and call volume. The contact form groups buyers by monthly calls, starting under 100,000. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Bolna",
+    "PolyAI"
+  ],
+  "useCases": [
+    {
+      "slug": "phone-answering",
+      "fitScore": 80,
+      "bestFor": "High-volume customer calls in Southeast Asian languages.",
+      "limitations": "Enterprise sale with systems work, not for a single shop.",
+      "implementationNote": "Pilot one flow with a control group that still gets human calls."
+    },
+    {
+      "slug": "southeast-asia-business",
+      "fitScore": 79,
+      "bestFor": "Regional lenders and telecoms needing one supplier for several languages.",
+      "limitations": "Collections calls carry legal and reputational risk in each country.",
+      "implementationNote": "Ask for recordings in each language you need and have native speakers score them."
+    },
+    {
+      "slug": "call-centre-quality",
+      "fitScore": 72,
+      "bestFor": "Checking every call against required wording instead of a sample.",
+      "limitations": "Best suited to firms already using its calling products.",
+      "implementationNote": "Compare its flags with your own reviewers on 200 calls."
+    }
+  ],
+  "evidence": "Vendor sources only: WIZ.AI names GoTo Financial at 7 million calls a month with 40% lower cost, and a partnership with Security Bank in the Philippines.",
+  "sources": [
+    "https://www.wiz.ai/",
+    "https://www.wiz.ai/insights/22-southeast-asian-banks-ai-agent.html",
+    "https://www.wiz.ai/pages/trust.html",
+    "https://en.antaranews.com/news/416283/wizai-launches-wizlynn-a-reliable-multi-agent-inbound-platform-for-enterprises"
+  ],
+  "checkedAt": "2026-12-20"
+}

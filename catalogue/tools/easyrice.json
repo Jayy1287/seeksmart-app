@@ -1,0 +1,66 @@
+{
+  "slug": "easyrice",
+  "name": "Easyrice",
+  "vendor": "Easy Rice Digital Technology",
+  "websiteUrl": "https://www.easyrice.ai/en",
+  "slice": "region-southeast-asia",
+  "categorySlug": "agriculture-and-environment",
+  "shortDescription": "Checks rice quality and paddy variety from images of the grains, for mills, exporters and surveyors in Thailand.",
+  "longDescription": "Easyrice replaces much of the slow grain-by-grain inspection done when rice changes hands. A sample is imaged, and the system grades milled rice against Thai standards or checks whether paddy is the variety the seller claims. Press reports put a 25 gram quality check at three to five minutes, against 15 to 20 by eye. Results are stored, so a mill can compare deliveries and settle disputes over price. Mills, exporters, importers, surveyors and farmer groups use it. Trained inspectors should still sign off results used for trade, and unusual varieties need checking against a laboratory test.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "It measures real kernels with imaging and a model trained on Thai rice varieties and grading standards. A general assistant shown a phone photograph cannot produce a repeatable grade or purity result for trade.",
+    "assistantInstead": "To learn what a grade means or how to store rice, ask an assistant. You do not need this unless you buy or sell by the lot."
+  },
+  "bestFor": "Rice mills, exporters, importers and surveyors in Thailand that test many samples a week.",
+  "notFor": "Household buyers, very small growers acting alone, or businesses dealing in crops other than rice.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "agriculture-and-food",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "southeast-asia"
+    ],
+    "note": "Built around Thai rice; the company describes Vietnam as an expansion market."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price published; the site invites a free trial and a quote is needed. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Cognex OneVision"
+  ],
+  "useCases": [
+    {
+      "slug": "visual-inspection",
+      "fitScore": 85,
+      "bestFor": "Grading milled rice and checking paddy variety at purchase.",
+      "limitations": "Rice only, and published accuracy comes from the company.",
+      "implementationNote": "Run fifty samples alongside your own inspector and compare grades before relying on it."
+    },
+    {
+      "slug": "southeast-asia-business",
+      "fitScore": 79,
+      "bestFor": "Thai rice trade businesses arguing over grade or mixed varieties.",
+      "limitations": "Serves one crop and mainly one country.",
+      "implementationNote": "Start at the buying point where price disputes are most common."
+    }
+  ],
+  "evidence": "Thai paper Naewna covered its August 2026 industry seminar with the state digital agency; iTnews Asia reported 3 to 5 minute checks in 2023.",
+  "sources": [
+    "https://www.easyrice.ai/en",
+    "https://www.naewna.com/n/women/26023/",
+    "https://www.itnews.asia/news/thailands-agritech-firm-uses-ai-to-enhance-rice-inspection-procedures-599410"
+  ],
+  "checkedAt": "2026-12-20"
+}

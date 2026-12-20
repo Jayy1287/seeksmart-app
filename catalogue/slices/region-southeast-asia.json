@@ -1,0 +1,106 @@
+{
+  "slice": "region-southeast-asia",
+  "checkedAt": "2026-12-20",
+  "summary": "Local products help most where the language, tax rules, court records or messaging habits are ones that global tools handle poorly: Thai and Vietnamese books, Philippine and Singapore law, Indonesian WhatsApp selling, calls in mixed languages and te reo Māori recordings. They help least with general writing and translation, where an ordinary assistant is already good. Most serve one country, so a business trading across the region will still need several.",
+  "useCases": [
+    {
+      "slug": "southeast-asia-business",
+      "outcome": "Invoices, calls, customer chats, staff pay and legal questions are handled in the local language and under local rules, with a person checking the exceptions.",
+      "painPoints": [
+        "Bills, cards and forms arrive in Thai, Vietnamese, Bahasa or Chinese and are typed in by hand",
+        "Customers expect a quick WhatsApp or marketplace reply, at night and in mixed languages",
+        "Tax, payroll and e-invoice rules differ by country and change often"
+      ],
+      "requiredInputs": [
+        "The countries and languages you work in, and which tax or labour rules apply",
+        "A sample of real documents, chats or recordings, including the messy ones",
+        "The accounting, sales or staff system the result must go into"
+      ],
+      "successMetrics": [
+        "Share of documents or chats finished without retyping",
+        "Corrections made by a fluent local reviewer per hundred items",
+        "Days from month end to a filed return or completed payroll"
+      ],
+      "implementationSteps": [
+        "Pick one country and one repeated task that costs the most hours",
+        "Test two local products on fifty real examples, scored by a fluent colleague",
+        "Connect the chosen one to your system and run it beside the old method for a month",
+        "Have an accountant, lawyer or compliance lead sign off before widening its use"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-6 weeks",
+      "asks": [
+        "My shop in Bangkok has a shoebox of receipts and I hate typing them in for the accountant",
+        "Customers message me on WhatsApp all night in Jakarta and I can't keep up",
+        "I need to find a Supreme Court case in the Philippines without reading for hours",
+        "Our supplier invoices come in Vietnamese and Chinese and nobody here reads both",
+        "Staff keep asking HR why their payslip is lower this month",
+        "We recorded my nan speaking Māori and want it written down properly",
+        "I keep getting sent the wrong part for the car I'm fixing",
+        "The rice mill says my paddy is mixed and I can't prove it isn't",
+        "We ring thousands of people to remind them about loan payments, in Tagalog and Malay",
+        "I run a cafe in Brisbane and never know if I'm paying the right weekend rates"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "stop-retyping-local-language-bills",
+      "name": "Stop retyping local-language bills",
+      "description": "Photograph or collect supplier bills in Thai, Vietnamese or Chinese, have the details read and checked, and send a draft entry to the books for approval.",
+      "painPoint": "Global scanning tools misread local scripts and tax layouts, so staff type each bill and mistakes surface at filing time.",
+      "expectedBenefit": "Less typing at month end and fewer invoices rejected for a wrong tax number.",
+      "startingPoint": "Take last month's fifty hardest bills, run them through a local product and count the fields a bookkeeper had to fix.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Fields corrected per hundred bills",
+        "Hours spent on data entry each month",
+        "Invoices queried by the tax office"
+      ],
+      "businessFunction": "finance",
+      "industries": [
+        "finance-and-accounting",
+        "ecommerce",
+        "manufacturing-and-logistics",
+        "retail-and-hospitality"
+      ],
+      "useCases": [
+        "southeast-asia-business",
+        "bookkeeping",
+        "document-extraction"
+      ]
+    },
+    {
+      "slug": "answer-whatsapp-customers-after-hours",
+      "name": "Answer WhatsApp customers after hours",
+      "description": "Let an agent handle routine WhatsApp and marketplace questions, bookings and order checks in the local language, and leave the rest for staff in the morning.",
+      "painPoint": "Buyers message late, in mixed languages, and go elsewhere when nobody replies.",
+      "expectedBenefit": "Quicker first replies and more bookings kept, without adding a night shift.",
+      "startingPoint": "Read one week of late messages, list the five commonest questions and automate only those.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "2-4 weeks",
+      "successMetrics": [
+        "Time to first reply outside opening hours",
+        "Share of chats finished without staff",
+        "Complaints about wrong answers"
+      ],
+      "businessFunction": "customer-support",
+      "industries": [
+        "retail-and-hospitality",
+        "ecommerce",
+        "healthcare-operations",
+        "travel-and-tourism"
+      ],
+      "useCases": [
+        "southeast-asia-business",
+        "ai-customer-service-agents",
+        "customer-support"
+      ]
+    }
+  ],
+  "gaps": "No Malaysian product cleared the bar: searches returned e-invoicing packages and government tools with little AI evidence. Nothing distinct was confirmed for Pacific island nations, Cambodia, Laos or Myanmar. Vietnamese voice (Vbee) and Indonesian camera analytics (Nodeflux) were seen but not fully assessed. Bizzi's site did not load and Hukumonline refused automated reading. Marketplace seller tools were mostly free features inside Shopee and Lazada or near copies. Prices for Kaituhi, LawNet, Partly, Easyrice, WIZ.AI and Sprout could not be read, and independent accuracy tests are rare across the region."
+}

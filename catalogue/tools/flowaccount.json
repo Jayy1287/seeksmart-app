@@ -1,0 +1,82 @@
+{
+  "slug": "flowaccount",
+  "name": "FlowAccount",
+  "vendor": "FlowAccount",
+  "websiteUrl": "https://flowaccount.com",
+  "slice": "region-southeast-asia",
+  "categorySlug": "finance",
+  "shortDescription": "Thai cloud accounting with bill scanning, withholding tax, e-Tax invoices, payroll and online shop links.",
+  "longDescription": "FlowAccount lets a Thai business issue quotations, invoices and receipts, record spending and keep its books in Thai formats. AutoKey photographs bills and receipts, reads them with Thai-capable text recognition and fills in the expense record for a person to check. Paid plans prepare withholding tax and VAT, reconcile bank entries and show live financial statements. Higher plans bring in orders and stock from Shopee, Lazada and TikTok Shop. A connector lets an owner question the books or draft documents from an outside assistant. Accounting offices use the same file as their clients. An accountant should review filings.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It keeps the actual Thai ledger, numbers the tax invoices, prepares withholding tax and pulls in bank and marketplace records. An assistant can read one receipt but does not hold the books or issue e-Tax documents.",
+    "assistantInstead": "If you only need a few receipts typed into a spreadsheet, or a Thai tax term explained, an assistant is enough."
+  },
+  "bestFor": "Thai freelancers, shops and small companies that keep their own books or share them with an outside accountant.",
+  "notFor": "Businesses outside Thailand, or larger groups needing consolidated accounts and complex manufacturing costs.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "ecommerce",
+    "local-services",
+    "retail-and-hospitality"
+  ],
+  "regions": {
+    "availability": [
+      "southeast-asia"
+    ],
+    "note": "Built for Thai tax rules, documents and banks."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 6,
+  "pricingNote": "Free plan for one user. Standard THB 199 a month, about $6, with 100 AutoKey scans a month; Pro THB 299; Pro Business THB 549. Yearly billing is about 17% less. Payroll, marketplace links and e-Tax can cost extra. Checked 20 December 2026.",
+  "integrations": [
+    "Shopee",
+    "Lazada",
+    "TikTok Shop",
+    "Stripe",
+    "Claude",
+    "ChatGPT"
+  ],
+  "alternatives": [
+    "PEAK",
+    "MISA AMIS Accounting"
+  ],
+  "useCases": [
+    {
+      "slug": "southeast-asia-business",
+      "fitScore": 88,
+      "bestFor": "Thai small firms wanting invoices, tax and books in one low-cost place.",
+      "limitations": "Thailand only, and some links and e-Tax volumes are paid extras.",
+      "implementationNote": "Set up company tax details with your accountant, then run one month alongside the old method."
+    },
+    {
+      "slug": "bookkeeping",
+      "fitScore": 82,
+      "bestFor": "Turning Thai paper bills into checked expense entries.",
+      "limitations": "Paid small plans include 100 scans a month, and a person must confirm each entry.",
+      "implementationNote": "Agree expense categories first and scan bills weekly."
+    },
+    {
+      "slug": "tax-compliance",
+      "fitScore": 76,
+      "bestFor": "Preparing Thai withholding tax and VAT from recorded sales and costs.",
+      "limitations": "Does not replace an accountant for annual accounts.",
+      "implementationNote": "Ask your accountant to check the first two filings."
+    }
+  ],
+  "evidence": "Signalbase reported a $5.2 million Series A in June 2026 and more than 120,000 users; the public price list shows functions in detail.",
+  "sources": [
+    "https://flowaccount.com/pricing",
+    "https://flowaccount.com/autokey",
+    "https://www.trysignalbase.com/news/funding/flowaccount-secures-52"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "sprout-solutions",
+  "name": "Sprout Solutions",
+  "vendor": "Sprout Solutions",
+  "websiteUrl": "https://sprout.ph",
+  "slice": "region-southeast-asia",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "Philippine HR and payroll system with a built-in assistant that explains payslips, leave and labour rules.",
+  "longDescription": "Sprout holds employee records, attendance, leave and payroll for Philippine employers, with pay worked out under local tax and social contribution rules. Its assistant, Sidekick, sits inside the system. It explains a person their own payslip and deductions, guides leave requests, answers labour questions from government sources and can prepare a certificate of employment from verified records. Access follows the role of whoever asks. Sprout can also run payroll as a managed service, and has a starter version for very small firms. HR staff keep all decisions, and a lawyer or accountant should review disputed pay.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "Sidekick answers from the employee's real payslip, leave balance and records with role limits, inside software that runs Philippine payroll. An assistant has none of that data and cannot file leave or issue certificates.",
+    "assistantInstead": "For a general question about holiday pay or maternity leave, ask an assistant and check the labour department page."
+  },
+  "bestFor": "Philippine employers whose HR team spends its days on payslip questions, leave forms and certificates.",
+  "notFor": "Employers outside the Philippines, or anyone wanting only a chatbot without moving payroll.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "human-resources-and-staffing",
+    "retail-and-hospitality",
+    "finance-and-accounting",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "southeast-asia"
+    ],
+    "note": "Payroll and labour rules are for the Philippines."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No figure found on the pages read; sold through a demo. Sidekick is included with the HR and payroll subscription at no extra cost. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Employment Hero"
+  ],
+  "useCases": [
+    {
+      "slug": "southeast-asia-business",
+      "fitScore": 81,
+      "bestFor": "Philippine employers wanting payroll and staff questions handled in one place.",
+      "limitations": "One country, quote-only, and few independent tests of the assistant.",
+      "implementationNote": "Run one pay period in parallel and compare every deduction."
+    },
+    {
+      "slug": "employee-support",
+      "fitScore": 80,
+      "bestFor": "Payslip, leave and certificate requests from staff.",
+      "limitations": "Needs Sprout HR as the system of record.",
+      "implementationNote": "List the ten questions HR hears most and test each one."
+    }
+  ],
+  "evidence": "InsiderPH reported the assistant suite in 2025 and quoted Pepper Money Philippines, which says it cut basic HR queries; savings figures are the vendor's.",
+  "sources": [
+    "https://sprout.ph/",
+    "https://sprout.ph/product/ai-sidekick/",
+    "https://sprout.ph/articles/sprout-ai-sidekick-for-philippine-smes/",
+    "https://insiderph.com/sprouts-sidekick-central-bridges-productivity-gap-in-ph-workplaces"
+  ],
+  "checkedAt": "2026-12-20"
+}

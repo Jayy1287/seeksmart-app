@@ -1,0 +1,80 @@
+{
+  "slug": "employment-hero",
+  "name": "Employment Hero",
+  "vendor": "Employment Hero",
+  "websiteUrl": "https://employmenthero.com",
+  "slice": "region-southeast-asia",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "HR, rostering and payroll for Australian and regional employers, with agents that check claims before pay day.",
+  "longDescription": "Employment Hero keeps staff records, leave, rosters, timesheets and payroll together for small and mid-sized employers. In Australia it calculates pay under modern awards, lodges with the tax office and processes superannuation. Its Payroll Agent compares each timesheet, leave request and expense claim with the company policy and warns the employee and manager. Another agent answers staff questions with links to the policy, and hiring tools screen and interview applicants. Separate versions serve New Zealand, Singapore, Malaysia, the UK and Canada. A payroll or workplace adviser should check award settings and any hiring decision.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It runs the payroll itself, with award rates, tax lodgement and super built in, and checks every claim as it is submitted. An assistant can explain an award but cannot pay staff or keep the record.",
+    "assistantInstead": "For a single question about an award or a draft of a leave policy, ask an assistant and confirm with the Fair Work site."
+  },
+  "bestFor": "Australian and New Zealand employers with ten or more staff on awards, shifts or mixed contracts.",
+  "notFor": "Firms with fewer than ten staff, who still pay the ten-person minimum, or large groups with their own payroll engine.",
+  "audience": [
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "local-services",
+    "healthcare-operations",
+    "construction-and-engineering",
+    "human-resources-and-staffing"
+  ],
+  "regions": {
+    "availability": [
+      "australia-nz",
+      "southeast-asia",
+      "uk-ireland",
+      "north-america"
+    ],
+    "note": "In Southeast Asia, sold in Singapore and Malaysia. Features and prices differ by country; award pay is Australian."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Australia: payroll usually AUD 10 and HR AUD 11 per employee a month, ten-person minimum. New Zealand payroll NZD 7.50. Singapore HR from SGD 5, minimum SGD 100 a month. Conditions apply. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Deputy",
+    "Sprout Solutions"
+  ],
+  "useCases": [
+    {
+      "slug": "southeast-asia-business",
+      "fitScore": 83,
+      "bestFor": "Australian and New Zealand small employers joining rosters, awards and pay.",
+      "limitations": "Feature depth is greatest in Australia, and agents are recent.",
+      "implementationNote": "Run two pay cycles in parallel and compare award results by person."
+    },
+    {
+      "slug": "workforce-scheduling",
+      "fitScore": 75,
+      "bestFor": "Rosters with award costing and clock-in from the same staff record.",
+      "limitations": "Less specialised than a dedicated rostering product.",
+      "implementationNote": "Load award and availability rules before building the first roster."
+    },
+    {
+      "slug": "employee-support",
+      "fitScore": 72,
+      "bestFor": "Answering staff policy questions with a link to the source.",
+      "limitations": "Only as good as the policies you upload.",
+      "implementationNote": "Update leave and expense policies before switching it on."
+    }
+  ],
+  "evidence": "HR Leader covered its April 2026 HeroForce launch; payroll accuracy claims come from the company, and its agent only warns, never blocks.",
+  "sources": [
+    "https://employmenthero.com/pricing/",
+    "https://employmenthero.com/products/payroll-agent/",
+    "https://employmenthero.com/nz/pricing/",
+    "https://employmenthero.com/sg/pricing/",
+    "https://www.hrleader.com.au/business/28066-employment-hero-launches-automated-infrastructure-to-address-admin-strains"
+  ],
+  "checkedAt": "2026-12-20"
+}
