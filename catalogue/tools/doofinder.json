@@ -56,11 +56,12 @@
       "implementationNote": "Use the trial to compare sales from searchers before and after, and fix the twenty most common searches that find nothing."
     }
   ],
-  "evidence": "Vendor sources only: it claims over 10,000 stores and names customers such as the toy retailer Eurekakids, whose assistant handles 40 per cent of pre-purchase questions.",
+  "evidence": "Merchants on the Shopify App Store rate it 4.7 out of 5 across 756 reviews, praising search on large catalogues; 2026 complaints cover a steep price rise, outages and refunds.",
   "sources": [
     "https://www.doofinder.com/en/",
     "https://www.doofinder.com/en/price",
-    "https://apps.shopify.com/doofinder"
+    "https://apps.shopify.com/doofinder",
+    "https://apps.shopify.com/doofinder/reviews"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

@@ -51,13 +51,14 @@
       "implementationNote": "Run the trial beside Google Alerts for a week and count useful mentions that only Awario found."
     }
   ],
-  "evidence": "Vendor sources only: it reports over 6,000 customers and publishes named case studies from GivingTuesday, RingBoost and The Independent Group; its blog was still being updated in October 2026.",
+  "evidence": "Blogging Wizard's hands-on review, updated February 2026 and carrying affiliate links, found it easy to learn and lead finding its best feature, but its mood scoring mislabelled a good share of mentions.",
   "sources": [
     "https://awario.com/",
     "https://awario.com/pricing/",
     "https://awario.com/case-studies/",
     "https://awario.com/about/",
-    "https://awario.com/blog/"
+    "https://awario.com/blog/",
+    "https://bloggingwizard.com/awario-review/"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

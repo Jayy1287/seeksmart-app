@@ -54,10 +54,11 @@
       "implementationNote": "Pilot one category of 200 products and count wrong facts before letting it publish."
     }
   ],
-  "evidence": "Vendor sources only: its site quotes a Crunchyroll ecommerce head who says output tripled; no independent test was found.",
+  "evidence": "TechRadar's hands-on review found it fast and good at bulk product descriptions from a spreadsheet or Shopify, though text needed editing; it dates from March 2023, before the current product-data focus.",
   "sources": [
     "https://www.hypotenuse.ai/",
-    "https://www.hypotenuse.ai/pricing"
+    "https://www.hypotenuse.ai/pricing",
+    "https://techradar.com/reviews/hypotenuseai-review"
   ],
   "checkedAt": "2026-12-20"
 }

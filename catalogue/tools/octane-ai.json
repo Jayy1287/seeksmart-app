@@ -60,11 +60,12 @@
       "implementationNote": "Map each answer to a customer field first, then write one welcome email per main answer."
     }
   ],
-  "evidence": "Vendor sources only: published case studies report Neuro reaching 83% quiz completion and 14% quiz-to-purchase, and over 5,000 Shopify brands are claimed.",
+  "evidence": "Merchants on the Shopify App Store rate it 4.6 out of 5 across 211 reviews, praising support and flexible quiz logic; late 2026 complaints cover setup effort and paying more to remove its logo.",
   "sources": [
     "https://www.octaneai.com/",
     "https://www.octaneai.com/pricing",
-    "https://www.octaneai.com/case-studies"
+    "https://www.octaneai.com/case-studies",
+    "https://apps.shopify.com/octane-ai-quiz-personalization/reviews"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

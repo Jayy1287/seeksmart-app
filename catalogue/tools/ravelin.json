@@ -60,12 +60,13 @@
       "implementationNote": "Agree which cases go to manual review and who checks wrongly blocked customers."
     }
   ],
-  "evidence": "Vendor sources only: River Island is reported to have cut more than 300 rules to under 40, ended manual review and kept fraud rates low.",
+  "evidence": "PYMNTS reported in October 2024 that Trainline's fraud director credits it with a 40% fall in fraudulent high-risk refunds, and interviewed River Island's risk manager, who uses it to spot refund fraud.",
   "sources": [
     "https://www.ravelin.com/",
     "https://www.ravelin.com/solutions/refund-abuse-prevention",
     "https://www.ravelin.com/case-studies/river-island-transforms-fraud-strategy-with-automated-decisioning",
-    "https://www.ravelin.com/press"
+    "https://www.ravelin.com/press",
+    "https://www.pymnts.com/news/retail/2024/brands-rethink-policies-as-returns-fraud-escalates-with-ecommerce-growth/"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

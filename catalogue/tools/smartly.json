@@ -62,10 +62,11 @@
       "implementationNote": "Set spending limits and a holdout group before letting predictive budget rules act alone."
     }
   ],
-  "evidence": "Vendor sources only: published cases include Just Eat Takeaway.com cutting production from eight weeks to five minutes and talabat lowering Google cost per action by 15%.",
+  "evidence": "AdExchanger reported in October 2024 that Forrester named it one of two leaders in creative advertising technology, citing its road map, cross-channel reach and warnings of tired adverts.",
   "sources": [
     "https://www.smartly.io/",
-    "https://www.smartly.io/resource-categories/case-studies"
+    "https://www.smartly.io/resource-categories/case-studies",
+    "https://www.adexchanger.com/creative/smartly-and-flashtalking-lead-the-pack-in-forresters-2024-creative-ad-tech-wave/"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

@@ -37,7 +37,7 @@
   "pricingType": "FREEMIUM",
   "hasFreePlan": true,
   "startingPrice": 35,
-  "pricingNote": "Free plan for basic signing, 5 documents a month. Starter $35 monthly or $19 billed annually; Business $65 or $49, per user. Enterprise by quote; extra documents cost more. Taken from reviews as PandaDoc's site could not be read. Checked 20 December 2026.",
+  "pricingNote": "Free plan with 5 documents a month. Starter is $35 a seat monthly, or $19 billed annually; Business is $65, or $49. Enterprise by quote, per seat or per document. Prices exclude tax. Seen on PandaDoc's pricing page, 20 December 2026.",
   "integrations": [
     "HubSpot",
     "Salesforce",
@@ -63,7 +63,8 @@
   "sources": [
     "https://pipeline.zoominfo.com/sales/pandadoc-review",
     "https://eversign.com/blog/pandadoc-pricing-guide",
-    "https://www.activepieces.com/blog/pandadoc-pricing-2026-plans-costs-and-totals.md"
+    "https://www.activepieces.com/blog/pandadoc-pricing-2026-plans-costs-and-totals.md",
+    "https://www.pandadoc.com/pricing/"
   ],
   "checkedAt": "2026-12-20"
 }

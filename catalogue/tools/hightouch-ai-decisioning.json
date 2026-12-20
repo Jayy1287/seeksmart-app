@@ -63,11 +63,12 @@
       "implementationNote": "Limit the first trial to one offer family and set a weekly cap on messages for each person."
     }
   ],
-  "evidence": "Vendor sources only: WHOOP is named with a 10% lift in cross-sell conversions, and its lifecycle lead says six weeks taught more than a year of manual tests.",
+  "evidence": "In buyer interviews published by Alium in November 2026, a food subscription firm a year into using it said it works for one easily measured event but less well for longer-term order goals.",
   "sources": [
     "https://hightouch.com/platform/ai-decisioning",
     "https://hightouch.com/customers",
-    "https://hightouch.com/pricing"
+    "https://hightouch.com/pricing",
+    "https://www.alium.io/research/compare/hightouch-vs-braze"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

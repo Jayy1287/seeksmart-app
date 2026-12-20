@@ -33,7 +33,7 @@
   "pricingType": "FREEMIUM",
   "hasFreePlan": true,
   "startingPrice": 6.99,
-  "pricingNote": "Free with AI features on two episodes a week. Premium from $6.99 a month on the vendor page, where the annual or monthly basis was unclear; an iPhone review lists $9.99 month to month. Checked 2026-12-20.",
+  "pricingNote": "Free with AI features on two episodes a week. Premium shows $6.99 a month on the vendor page, which matches the $83.90 item on the US App Store if billed yearly; a separate $11.90 item there is probably the month-to-month price, though neither is labelled. Checked 20 December 2026.",
   "integrations": [
     "Notion",
     "Obsidian",
@@ -59,7 +59,8 @@
   "sources": [
     "https://www.snipd.com/",
     "https://www.snipd.com/pricing",
-    "https://www.tapsmart.com/apps/review-snipd/"
+    "https://www.tapsmart.com/apps/review-snipd/",
+    "https://apps.apple.com/us/app/snipd-ai-podcast-player/id1557206126"
   ],
   "checkedAt": "2026-12-20"
 }

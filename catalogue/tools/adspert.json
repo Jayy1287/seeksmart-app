@@ -56,11 +56,12 @@
       "implementationNote": "Set the goal from your real margin per product, and leave it alone for the first few weeks of learning."
     }
   ],
-  "evidence": "Vendor sources only: TOMS EMEA reports 65% better return on ad spend across six Amazon markets; subtel and ARCTIC are also named cases.",
+  "evidence": "Users on the German review site OMR rate it 4.7 out of 5 across 110 reviews, praising saved bidding time and support, while some call it opaque or too dear for small catalogues.",
   "sources": [
     "https://www.adspert.net/",
     "https://www.adspert.net/pricing/",
-    "https://www.adspert.net/case-studies/"
+    "https://www.adspert.net/case-studies/",
+    "https://omr.com/en/reviews/product/adspert"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }
