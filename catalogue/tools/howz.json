@@ -1,0 +1,75 @@
+{
+  "slug": "howz",
+  "name": "Howz",
+  "vendor": "Intelesant",
+  "websiteUrl": "https://www.howz.com/",
+  "slice": "home-travel-and-family",
+  "categorySlug": "personal-life",
+  "shortDescription": "UK home sensor service that learns an older person's routine and alerts family or carers when it changes.",
+  "longDescription": "Howz watches for changes in daily life without cameras. Small door and movement sensors, smart plugs, a wearable button or an existing smart meter show when someone gets up, boils the kettle or opens the fridge. The software learns what is normal for that person, then flags a late start, a restless night, a door left open or a slow drift over weeks. Family members see a timeline and choose their alerts in an app, with access the person can grant or remove. Councils, home care agencies and the NHS use a separate portal to decide on support. It is made in Manchester and was developed with Lancaster University.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It reads sensors in the home all day and compares each day with that person's own pattern. An assistant cannot notice that your mother did not boil the kettle this morning.",
+    "assistantInstead": "If you need help weighing up care options, benefits or a hard conversation with a parent, talk it through with ChatGPT or Claude instead."
+  },
+  "bestFor": "Families, councils and home care agencies in the UK supporting an older person or someone with early dementia who lives alone.",
+  "notFor": "Instant fall detection or emergencies, homes with several people or pets, or anyone who has not agreed to be monitored.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "healthcare-operations",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "uk-ireland"
+    ],
+    "note": "Sold and supported in the UK; smart meter monitoring relies on UK meters."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No public price: the site asks families and organisations to book a demo. Ask about monthly fees and contract length. Checked 20 December 2026.",
+  "integrations": [
+    "Smart meters",
+    "Smart plugs",
+    "REST API"
+  ],
+  "alternatives": [
+    "Canary Care",
+    "TruSense"
+  ],
+  "useCases": [
+    {
+      "slug": "family-and-care",
+      "fitScore": 81,
+      "bestFor": "Noticing slow or sudden changes in someone living alone",
+      "limitations": "No public price, and it shows patterns rather than raising an emergency alarm",
+      "implementationNote": "Agree with the person who sees what, and start with two or three alerts only"
+    },
+    {
+      "slug": "remote-patient-monitoring",
+      "fitScore": 68,
+      "bestFor": "Discharge and short-term assessment by councils and the NHS",
+      "limitations": "Activity data only unless other devices are linked",
+      "implementationNote": "A care professional must review alerts before changing a care package"
+    }
+  ],
+  "evidence": "Vendor sources only: Howz cites a 2021 health economic report by Kent Surrey Sussex AHSN, commissioned by an NHS trust, that links the approach to 32% fewer emergency admissions.",
+  "sources": [
+    "https://www.howz.com/reassure/",
+    "https://www.howz.com/who-we-help/families/",
+    "https://www.howz.com/research/",
+    "https://www.howz.com/nhs-report/"
+  ],
+  "checkedAt": "2026-12-20"
+}

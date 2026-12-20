@@ -1,0 +1,65 @@
+{
+  "slug": "moen-flo",
+  "name": "Moen Flo Smart Water Monitor and Shutoff",
+  "vendor": "Moen",
+  "websiteUrl": "https://flo.moen.com/pages/flo-smart-water-monitor",
+  "slice": "home-travel-and-family",
+  "categorySlug": "personal-life",
+  "shortDescription": "Valve on the main water pipe that learns normal use and shuts the water off when it detects a leak.",
+  "longDescription": "The Flo unit is fitted by a plumber on the cold water pipe where it enters the house. Sensors measure flow, pressure and temperature, and the software learns the household's usual pattern. If water keeps running, or pressure falls in a way that suggests a leak, it sends a warning to the phone and then closes the valve unless you override it. You can also turn the water off from anywhere, and see how much showers, toilets or the garden use. Optional puddle sensors and a battery back-up are sold with it. Insurers sometimes recommend or discount it. It suits houses left empty, second homes and places with old pipes.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It measures the pipe and physically closes a valve at three in the morning while you are away. An assistant can only tell you how to find the stopcock once the floor is wet.",
+    "assistantInstead": "If a tap drips or a toilet runs, describe it to ChatGPT or Claude for a simple repair before buying any hardware."
+  },
+  "bestFor": "House owners in the US and Canada who have had a leak, travel often, or look after a second home or rental.",
+  "notFor": "Flats without their own water main, homes outside North America, and anyone without a good Wi-Fi signal near the pipe.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "App and power supply are supported only in the US and Canada."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "About USD 559 for the 3/4 inch model on Amazon in December 2026, plus a plumber; an optional FloProtect plan extends cover. Checked 20 December 2026.",
+  "integrations": [
+    "Amazon Alexa",
+    "Google Home",
+    "Home Assistant"
+  ],
+  "alternatives": [
+    "Phyn Plus",
+    "YoLink FlowSmart"
+  ],
+  "useCases": [
+    {
+      "slug": "home-and-garden",
+      "fitScore": 83,
+      "bestFor": "Stopping a burst pipe or hidden leak while nobody is home",
+      "limitations": "High price, nuisance shutoffs while it learns, and some reports of early failure",
+      "implementationNote": "Ask your insurer about a discount, and leave it in learning mode before allowing automatic shutoff"
+    }
+  ],
+  "evidence": "A 2020 LexisNexis study of 2,306 homes, announced jointly with the maker, linked the device to 96% fewer water claims.",
+  "sources": [
+    "https://flo.moen.com/pages/flo-smart-water-monitor",
+    "https://www.claimsjournal.com/news/national/2020/05/15/297091.htm",
+    "https://smarthomecompared.com/water-shutoff-valves/moen-flo-smart-water-monitor-shutoff",
+    "https://9to5mac.com/2020/06/12/review-flo-moen-smart-water-shutoff-iphone-control/"
+  ],
+  "checkedAt": "2026-12-20"
+}

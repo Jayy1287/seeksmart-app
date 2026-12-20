@@ -1,0 +1,67 @@
+{
+  "slug": "nanit",
+  "name": "Nanit Pro",
+  "vendor": "Nanit",
+  "websiteUrl": "https://www.nanit.com/",
+  "slice": "home-travel-and-family",
+  "categorySlug": "personal-life",
+  "shortDescription": "Overhead cot camera that tracks a baby's sleep and breathing motion and turns nights into sleep reports.",
+  "longDescription": "Nanit is a baby monitor built around a camera that looks straight down on the cot. Computer vision records when the baby falls asleep, wakes and is visited, then builds nightly sleep reports with age-based tips. Breathing motion is followed by watching a patterned band or sleepwear, with no electronics on the baby, and an alarm sounds if expected movement stops. Parents see live video on a phone, share access with carers, and keep clips. A paid plan is needed for longer sleep history and stored video. It is a comfort and sleep tool, not a medical device for detecting illness.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "A fixed camera and a vision model watch one cot all night and log sleep and breathing motion. An assistant has no eyes in the nursery and cannot raise an alarm.",
+    "assistantInstead": "If you want advice on naps, bedtimes or sleep training, describe the problem to ChatGPT or Claude and save the cost of a camera."
+  },
+  "bestFor": "Parents who want to understand and improve a baby's sleep, and share one log between several carers.",
+  "notFor": "Families wanting a monitor without Wi-Fi, any medical monitoring, or a way to prevent sudden infant death.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Store and prices checked were for the United States."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Camera from USD 289.99 before offers. Sleep plan free for 3 months, then under USD 10 a month; Memories USD 120 a year; Milestones USD 300 a year, all billed yearly. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Owlet Dream Sock",
+    "CuboAi",
+    "Infant Optics DXR-8 PRO"
+  ],
+  "useCases": [
+    {
+      "slug": "family-and-care",
+      "fitScore": 88,
+      "bestFor": "Seeing sleep patterns and breathing motion from birth to toddler years",
+      "limitations": "Costly, depends on Wi-Fi, and the better reports sit behind a plan",
+      "implementationNote": "Fit the overhead stand, since sleep analysis needs it, and keep to safe-sleep advice from your doctor"
+    },
+    {
+      "slug": "sleep-and-chronic-conditions",
+      "fitScore": 62,
+      "bestFor": "A night log to show a health visitor or doctor",
+      "limitations": "Infants only, and not a diagnostic record",
+      "implementationNote": "Export or screenshot a fortnight of nights before the appointment"
+    }
+  ],
+  "evidence": "Named best smart baby monitor of 2026 by Mommyhood101 and best overall by Reviewed, both after hands-on testing; Mommyhood101 warns it is not a medical breathing monitor.",
+  "sources": [
+    "https://www.nanit.com/",
+    "https://www.nanit.com/pages/memberships",
+    "https://mommyhood101.com/best-baby-monitors",
+    "https://www.reviewed.com/parenting/best-right-now/best-video-baby-monitors"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "ting-fire-sensor",
+  "name": "Ting",
+  "vendor": "Whisker Labs",
+  "websiteUrl": "https://www.tingfire.com/",
+  "slice": "home-travel-and-family",
+  "categorySlug": "personal-life",
+  "shortDescription": "Plug-in sensor that listens to home wiring for tiny electrical arcs and warns of fire hazards early.",
+  "longDescription": "Ting is a small plug that goes into one wall socket and watches the electrical signal of the whole house. Its model looks for the faint arcing that loose connections, failing appliances or damaged wires give off before a fire. If it finds a pattern, the app warns you, and the company puts up to USD 1,000 towards the repair. It also reports power quality problems from the grid, and warns of frozen pipes when power fails in the cold. About a dozen large American insurers, including State Farm and Nationwide, give it to customers at no charge. It works best in a home with its own electricity meter, and it does not replace smoke alarms.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It measures the wiring itself, all day, and compares it with signals from a very large set of monitored homes. An assistant can only talk you through symptoms you have already noticed.",
+    "assistantInstead": "If a breaker keeps tripping or a socket is warm, you do not need a sensor: ask ChatGPT or Claude what it may mean and call an electrician."
+  },
+  "bestFor": "Owners of houses in the United States, above all older ones, whose insurer will provide the sensor free.",
+  "notFor": "Flats without their own meter, homes outside the United States, or use in place of smoke alarms and an inspection.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Sold for United States homes, directly or through partner insurers."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "USD 99 including the first year, then USD 49 a year for the monitoring it needs; often free through a home insurer. From SlashGear, December 2025, as the vendor's site could not be read. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Moen Flo"
+  ],
+  "useCases": [
+    {
+      "slug": "home-and-garden",
+      "fitScore": 79,
+      "bestFor": "Finding loose or damaged wiring before it overheats",
+      "limitations": "Cannot see every fault or stop fires from cooking or heaters",
+      "implementationNote": "Ask your home insurer first, since many supply it without charge"
+    }
+  ],
+  "evidence": "A 2025 Insurance Information Institute study, done with the maker, found fewer fire claims in homes with Ting. SlashGear notes little fully independent evidence. The vendor's site could not be read.",
+  "sources": [
+    "https://www.slashgear.com/2059254/small-plug-in-gadget-that-can-detect-electrical-fires/",
+    "https://restechtoday.com/how-whisker-lab-gen-2-ting-sensors-help-prevent-electrical-fires/"
+  ],
+  "checkedAt": "2026-12-20"
+}

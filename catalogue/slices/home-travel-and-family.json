@@ -1,0 +1,237 @@
+{
+  "slice": "home-travel-and-family",
+  "checkedAt": "2026-12-20",
+  "summary": "Specialised AI earns its place here when it has live data or a sensor: fares and flight delays, rail waitlists, a cot camera, a water pipe, or a trained eye for birds and insects. General assistants already handle itineraries, recipes, repair advice, family schedules and most questions about a photo, so tools that only chat or restyle pictures were left out. Nothing here replaces a doctor, an electrician or safe-sleep advice.",
+  "useCases": [
+    {
+      "slug": "trip-planning",
+      "outcome": "You book at a fair price, know your real chance of a seat, and hear about trouble early enough to change plans.",
+      "painPoints": [
+        "Fares move daily and nobody knows whether to wait",
+        "Airlines announce delays late and in small steps",
+        "Waitlists and charging stops make a journey feel like a gamble"
+      ],
+      "requiredInputs": [
+        "Route and dates, or how flexible you can be",
+        "Booking references or flight numbers",
+        "Exact car model for an electric road trip"
+      ],
+      "successMetrics": [
+        "Fare paid against the usual price for the route",
+        "Minutes of warning before an official delay",
+        "Trips finished without a missed connection or flat battery"
+      ],
+      "implementationSteps": [
+        "Use a general assistant to settle where and roughly when",
+        "Track the fare or check the seat chance with a live tool",
+        "Book directly with the airline or railway where you can",
+        "Add the trip to a tracker the day before you leave"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1 day to 4 weeks",
+      "asks": [
+        "should I book this flight now or wait for it to get cheaper",
+        "my train ticket is on the waiting list, will I actually get a seat",
+        "the airline never tells us about delays until we are already at the gate",
+        "can I drive my electric car to my sister's without getting stranded",
+        "find me somewhere warm and cheap to fly to in February",
+        "I have 50 minutes to change planes, is that enough",
+        "I need to pick up my mum from the airport and never know when she lands",
+        "all the trains home for Diwali are full"
+      ]
+    },
+    {
+      "slug": "home-and-garden",
+      "outcome": "Leaks, wiring faults and sick plants are noticed while they are still small and cheap to put right.",
+      "painPoints": [
+        "Leaks and bad wiring stay hidden until there is damage",
+        "Plants die before anyone works out why",
+        "It is hard to know when a job needs a professional"
+      ],
+      "requiredInputs": [
+        "Access to the main water pipe or a free wall socket",
+        "Clear photos of the plant, leaf or fault",
+        "Your home insurance details, since some insurers pay for sensors"
+      ],
+      "successMetrics": [
+        "Leaks or faults caught before damage",
+        "Change in the home insurance premium",
+        "Plants still alive after three months"
+      ],
+      "implementationSteps": [
+        "Decide which risk worries you most: water, wiring or the garden",
+        "Ask your insurer whether it supplies or discounts a sensor",
+        "Fit it and let it learn normal use for a few weeks",
+        "Call a plumber or electrician when it raises a real alert"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-4 weeks",
+      "asks": [
+        "we came home from holiday to a flooded kitchen",
+        "my water bill has doubled and I can't find a leak",
+        "the lights keep flickering and I'm worried about the wiring",
+        "the leaves on my houseplant are going brown and dropping",
+        "is this a weed or something I planted",
+        "is this plant poisonous for my cat",
+        "I kill every plant I buy because I forget to water it",
+        "our house is old and I worry about an electrical fire"
+      ]
+    },
+    {
+      "slug": "family-and-care",
+      "outcome": "You can tell that a baby or an older relative is all right without hovering, and you notice changes sooner.",
+      "painPoints": [
+        "Parents lie awake checking whether the baby is all right",
+        "Families living far away only hear about problems after a crisis",
+        "One relative ends up carrying all the worry"
+      ],
+      "requiredInputs": [
+        "Agreement from the older person about what is watched and who sees it",
+        "Reliable home Wi-Fi",
+        "Advice from a doctor or midwife on any health worry"
+      ],
+      "successMetrics": [
+        "Night-time checks avoided",
+        "Days between a change in routine and someone acting on it",
+        "Number of relatives sharing the job"
+      ],
+      "implementationSteps": [
+        "Write down the one worry you want to solve",
+        "Talk it through with the person being cared for, or the baby's doctor",
+        "Start with few alerts and test them in the daytime",
+        "Review after a month and remove anything that causes stress"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-4 weeks",
+      "asks": [
+        "I keep getting up to check the baby is still breathing",
+        "our baby wakes every two hours and I can't see a pattern",
+        "mum lives alone three hours away and I worry all day",
+        "dad has started forgetting things and wandering at night",
+        "my nan is lonely and hardly speaks to anyone all week",
+        "how do I know if my father got out of bed this morning",
+        "I'm the only one of us looking after our parents and I'm worn out",
+        "she refuses to wear one of those alarm buttons"
+      ]
+    },
+    {
+      "slug": "identify-nature-and-objects",
+      "outcome": "You get a reliable name for the plant, bird or insect in front of you, and know how sure to be.",
+      "painPoints": [
+        "Field guides are slow when you do not know where to start",
+        "Quick photo searches give confident wrong answers",
+        "Not knowing what is poisonous or invasive"
+      ],
+      "requiredInputs": [
+        "Sharp close-up photos from two angles, or a clear recording",
+        "Where and when you saw it",
+        "Patience to check with a person when it matters"
+      ],
+      "successMetrics": [
+        "Share of finds named to species",
+        "Names confirmed by another person",
+        "New species learned in a season"
+      ],
+      "implementationSteps": [
+        "Choose an app for the type of thing and your region",
+        "Photograph more than one part, or record for a full minute",
+        "Compare the result with reference photos or sounds",
+        "Ask an expert before eating, touching or treating anything"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "Same day",
+      "asks": [
+        "what bird is making that noise outside my window",
+        "what is this bug I found in the kitchen",
+        "my daughter picked some berries, what are they",
+        "what is this flower I saw on my walk",
+        "is this the plant that gives you a rash",
+        "there's a strange beetle all over my garden",
+        "the kids keep asking what every tree is called",
+        "I hear lots of birds in the morning but can't see any of them"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "notice-changes-when-a-parent-lives-alone",
+      "name": "Notice early when a parent living alone is struggling",
+      "description": "Use quiet home sensors or a talking companion so relatives see changes in routine and share the job of checking in.",
+      "painPoint": "Families find out about falls, poor sleep or missed meals only after a hospital visit.",
+      "expectedBenefit": "Earlier conversations and visits, and less worry for the one relative who does most of the checking.",
+      "startingPoint": "Ask your parent what they would accept, then call the council or local ageing office to see what they already supply.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-6 weeks",
+      "successMetrics": [
+        "Days from a change in routine to a call or visit",
+        "Number of relatives who check in each week",
+        "Whether the older person still agrees to it after a month"
+      ],
+      "businessFunction": "personal",
+      "industries": [
+        "individuals-and-households",
+        "healthcare-operations",
+        "public-sector"
+      ],
+      "useCases": [
+        "family-and-care",
+        "remote-patient-monitoring"
+      ]
+    },
+    {
+      "slug": "stop-home-damage-before-it-starts",
+      "name": "Stop leaks and electrical faults before they do damage",
+      "description": "Fit sensors on the water main or wiring that learn normal behaviour and warn you, or close the valve, when something is wrong.",
+      "painPoint": "A hidden leak or loose wire gives no sign until there is a flood or a fire.",
+      "expectedBenefit": "Small repairs in place of large claims, and less worry when the house is empty.",
+      "startingPoint": "Ring your home insurer and ask which sensors it supplies free or discounts.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "LOW",
+      "timeToValue": "1-4 weeks",
+      "successMetrics": [
+        "Faults found before damage",
+        "Repair cost against a typical claim",
+        "False alarms per month"
+      ],
+      "businessFunction": "personal",
+      "industries": [
+        "individuals-and-households",
+        "real-estate",
+        "insurance-operations"
+      ],
+      "useCases": [
+        "home-and-garden"
+      ]
+    },
+    {
+      "slug": "travel-with-fewer-surprises",
+      "name": "Book at the right time and hear about delays first",
+      "description": "Track the fare before you buy and the aircraft, seat or battery once you travel, so you can change plans while there are still options.",
+      "painPoint": "Prices jump, trains sell out and delays are announced when every other flight is full.",
+      "expectedBenefit": "A fairer fare and more time to rebook, rest or leave home later.",
+      "startingPoint": "Turn on price tracking for your next trip today, and add the booked flight to a tracker.",
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1 day to 4 weeks",
+      "successMetrics": [
+        "Fare paid against the typical range",
+        "Warning time before an official delay",
+        "Missed connections per year"
+      ],
+      "businessFunction": "personal",
+      "industries": [
+        "individuals-and-households",
+        "travel-and-tourism"
+      ],
+      "useCases": [
+        "trip-planning"
+      ]
+    }
+  ],
+  "gaps": "No proven AI tool was found for diagnosing home repairs beyond what a general assistant offers, nor for valuing antiques, coins or stamps: listings claimed 99% accuracy with no outside test. Fall detection for private homes is thin; Nobi has a university evaluation but is sold to care homes. Family organisers overlap with assistants linked to a calendar. Evidence for sensor and companion products leans on studies made with the maker. Trip.com could not be read, and Africa, Latin America and the Middle East were not searched in depth."
+}

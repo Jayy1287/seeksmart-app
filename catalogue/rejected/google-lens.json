@@ -1,0 +1,8 @@
+{
+  "slug": "google-lens",
+  "name": "Google Lens",
+  "websiteUrl": "https://search.google/ways-to-search/lens/",
+  "slice": "home-travel-and-family",
+  "reason": "Useful and free, but naming an object from a photo is something ChatGPT, Gemini or Claude already do about as well. In the 2026 Royal Entomological Society article it named 28% of test insects to species against 61% for ObsIdentify.",
+  "checkedAt": "2026-12-20"
+}

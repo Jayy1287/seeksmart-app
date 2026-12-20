@@ -1,0 +1,63 @@
+{
+  "slug": "obsidentify",
+  "name": "ObsIdentify",
+  "vendor": "Observation International",
+  "websiteUrl": "https://observation.org/apps/obsidentify/",
+  "slice": "home-travel-and-family",
+  "categorySlug": "personal-life",
+  "shortDescription": "Free app that names wild insects, animals, plants and fungi in Europe from one photo, with a certainty score.",
+  "longDescription": "ObsIdentify is run by a Dutch non-profit with the Naturalis museum and the Belgian group Natuurpunt. You photograph a beetle, moth, bird, flower or mushroom and it returns a name with a percentage for how sure it is. Saved sightings go to your account on Observation.org, where volunteers can check them, and you earn badges and join local challenges. The model learned from millions of sightings logged on Dutch, Belgian and international recording sites. It covers Europe and the Dutch Caribbean only, and it ignores pets, houseplants and garden plants. Families, schools and amateur naturalists use it, above all for insects.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data"
+    ],
+    "why": "It is trained on verified sightings from European naturalists, so it knows local insects that general tools confuse with American species. It also states how certain it is.",
+    "assistantInstead": "For a large, common animal, ChatGPT, Claude or your phone's built-in photo lookup is usually right; use this when small local insects matter."
+  },
+  "bestFor": "Families, schools and amateur naturalists in Europe who keep finding beetles, moths and bugs they cannot name.",
+  "notFor": "People outside Europe and the Dutch Caribbean, garden and house plants, pets, or formal survey records without an expert.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "europe",
+      "uk-ireland"
+    ],
+    "note": "Recognises wild species in Europe and the Dutch Caribbean only."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free, run by a non-profit that accepts donations. Checked 20 December 2026.",
+  "integrations": [
+    "Observation.org"
+  ],
+  "alternatives": [
+    "iNaturalist",
+    "Insect.id",
+    "Seek"
+  ],
+  "useCases": [
+    {
+      "slug": "identify-nature-and-objects",
+      "fitScore": 87,
+      "bestFor": "Naming live insects and other wild animals in Europe",
+      "limitations": "Drops sharply on dead or poorly lit specimens; needs an account to save",
+      "implementationNote": "Take a sharp photo from above, and treat anything under about 90% certainty as a hint"
+    }
+  ],
+  "evidence": "In a 2026 test by Buglife's Craig Macadam for the Royal Entomological Society it led five tools, with 61% to species against 28% for Google Lens. The test was small and covered only caddisflies.",
+  "sources": [
+    "https://observation.org/apps/obsidentify/",
+    "https://www.royensoc.co.uk/antenna-50-1-ai-powered-species-identification/",
+    "https://apps.apple.com/us/app/obsidentify/id1464543488"
+  ],
+  "checkedAt": "2026-12-20"
+}

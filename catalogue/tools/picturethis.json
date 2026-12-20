@@ -1,0 +1,69 @@
+{
+  "slug": "picturethis",
+  "name": "PictureThis",
+  "vendor": "Glority",
+  "websiteUrl": "https://www.picturethisai.com/",
+  "slice": "home-travel-and-family",
+  "categorySlug": "personal-life",
+  "shortDescription": "Plant app that names a plant, flags toxic ones, diagnoses sick leaves and sets watering reminders.",
+  "longDescription": "PictureThis is a plant identification and care app aimed at home gardeners and houseplant owners. A photo returns a name, care instructions, and a warning if the plant is toxic to children or pets. A second photo of damaged leaves gives a likely cause with treatment steps. You can keep a list of your plants, get watering and feeding reminders that change with the season, measure light with the phone camera, and message a human adviser. It works in more than 25 languages. Free use is limited, and the app pushes a yearly subscription that renews by itself. Poison centres have tested it, and researchers say it should not decide what is safe to eat.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It pairs a plant-only recognition model, tested in several medical studies, with a record of your own plants and reminders that run for months. An assistant forgets your plants unless you keep telling it.",
+    "assistantInstead": "For one sick houseplant, a clear photo and a description of how you water it will get useful advice from ChatGPT or Claude at no extra cost."
+  },
+  "bestFor": "New gardeners and houseplant owners who want name, care plan and reminders in one place, above all with children or pets.",
+  "notFor": "Foragers, poisoning emergencies, or anyone who only wants a free name for a plant.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Premium was USD 29.99 a year in a TechRadar review; the US App Store now lists plans at USD 3.99, 7.99 and 39.99 without saying the period. It renews automatically. Checked 20 December 2026.",
+  "integrations": [
+    "iOS",
+    "Android"
+  ],
+  "alternatives": [
+    "Pl@ntNet",
+    "Flora Incognita",
+    "Planta"
+  ],
+  "useCases": [
+    {
+      "slug": "home-and-garden",
+      "fitScore": 82,
+      "bestFor": "Care plans, watering reminders and a first opinion on sick leaves",
+      "limitations": "Diagnosis accuracy is not independently proven; strong push to subscribe",
+      "implementationNote": "Try the free version first and set a reminder before any trial renews"
+    },
+    {
+      "slug": "identify-nature-and-objects",
+      "fitScore": 84,
+      "bestFor": "Garden and house plants, with toxicity warnings",
+      "limitations": "Weaker at exact species: 64% in one toxic-plant test",
+      "implementationNote": "In a suspected poisoning call your poison centre at once and use the app only as a clue"
+    }
+  ],
+  "evidence": "In a 2022 Journal of Medical Toxicology study of 369 toxic plant photos it named the right genus in 82% and the right species in 64%.",
+  "sources": [
+    "https://www.picturethisai.com/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8938528/",
+    "https://www.techradar.com/computing/websites-apps/picturethis",
+    "https://apps.apple.com/us/app/picturethis-plant-identifier/id1252497129"
+  ],
+  "checkedAt": "2026-12-20"
+}

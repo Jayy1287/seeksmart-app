@@ -1,0 +1,61 @@
+{
+  "slug": "owlet-dream-sock",
+  "name": "Owlet Dream Sock",
+  "vendor": "Owlet Baby Care",
+  "websiteUrl": "https://owletcare.com/",
+  "slice": "home-travel-and-family",
+  "categorySlug": "personal-life",
+  "shortDescription": "FDA-cleared sock that shows a healthy baby's pulse and oxygen level and alerts parents outside set ranges.",
+  "longDescription": "The Dream Sock wraps a small pulse oximeter round a baby's foot during sleep. It sends live pulse rate and oxygen level to a phone and sounds a base station when a reading leaves its preset range. In the United States it is cleared by the FDA for sale without a prescription, for babies from 1 to 18 months and 6 to 30 lb. An optional Owlet360 plan adds longer trends, a morning report and sleep position, and a matching camera is sold separately or as a bundle. It is meant for healthy babies at home. Doctors can prescribe the separate BabySat for infants who need medical monitoring.",
+  "edge": {
+    "types": [
+      "regulated",
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It holds an FDA De Novo clearance (DEN220091) as an over-the-counter infant pulse and oxygen monitor, and measures the baby directly all night. No chatbot can take a reading.",
+    "assistantInstead": "If your baby is well and you only want reassurance about what is normal, ask your midwife or doctor, with ChatGPT or Claude for general reading."
+  },
+  "bestFor": "Parents of healthy babies from 1 to 18 months who want a cleared pulse and oxygen reading rather than video alone.",
+  "notFor": "Preventing sudden infant death, replacing supervision, or babies with a known heart or lung condition unless a doctor advises it.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The FDA clearance applies in the United States; features, versions and approvals differ by country."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Hardware purchase; the Dream Duo sock and camera bundle was listed at USD 380 by Mommyhood101. Health readings need no plan; Owlet360 is optional. Sock-only price could not be read. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Nanit Pro",
+    "CuboAi"
+  ],
+  "useCases": [
+    {
+      "slug": "family-and-care",
+      "fitScore": 82,
+      "bestFor": "Live pulse and oxygen readings with alarms while a healthy baby sleeps",
+      "limitations": "False alarms and worry are possible, and doctors do not advise it against sudden infant death",
+      "implementationNote": "Talk to your baby's doctor first and agree what you will do if it alarms"
+    }
+  ],
+  "evidence": "The FDA granted De Novo clearance DEN220091 in 2023, after a 2021 warning letter had taken the earlier Smart Sock off sale in the United States.",
+  "sources": [
+    "https://owletcare.com/",
+    "https://owletcare.com/pages/owlet360",
+    "https://owletcare.com/blogs/all/frequently-asked-questions-about-fda-cleared-dream-sock",
+    "https://www.goodmorningamerica.com/news/story/owlet-stops-selling-baby-monitoring-smart-socks-fda-81465512",
+    "https://mommyhood101.com/best-baby-monitors",
+    "https://www.fda.gov/medical-devices/safety-communications/do-not-use-unauthorized-infant-devices-monitoring-vital-signs-fda-safety-communication"
+  ],
+  "checkedAt": "2026-12-20"
+}

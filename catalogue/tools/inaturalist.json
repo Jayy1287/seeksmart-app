@@ -1,0 +1,59 @@
+{
+  "slug": "inaturalist",
+  "name": "iNaturalist",
+  "vendor": "iNaturalist",
+  "websiteUrl": "https://www.inaturalist.org/",
+  "slice": "home-travel-and-family",
+  "categorySlug": "personal-life",
+  "shortDescription": "Free non-profit app that suggests a name for any wild species, then lets people confirm or correct it.",
+  "longDescription": "iNaturalist covers plants, animals and fungi anywhere in the world. You take a photo or sound recording and get instant suggestions from its image model. You then share it as an observation with place and date, and other members, many of them specialists, agree or propose a better name. When enough people agree, the record can be used by scientists. You can follow species, join projects and keep a life list. The human check is the main reason to use it, as the first automatic guess can be wrong, especially for small insects. Exact places of sensitive species can matter, so think about what you share from home.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "After the model guesses, real naturalists around the world review your photo and correct it. ChatGPT and Claude give one answer with nobody behind it to check.",
+    "assistantInstead": "If a quick, unconfirmed guess at a common animal is enough, ChatGPT or Claude is faster than posting and waiting for replies."
+  },
+  "bestFor": "Curious people anywhere who want a person to confirm an unusual plant, insect or mushroom, and like contributing to science.",
+  "notFor": "Instant certainty, deciding what is safe to eat or touch, or identifying pets and garden varieties.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "science-and-academia"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free, run by a non-profit on donations, according to its App Store page. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "ObsIdentify",
+    "Pl@ntNet",
+    "Seek"
+  ],
+  "useCases": [
+    {
+      "slug": "identify-nature-and-objects",
+      "fitScore": 80,
+      "bestFor": "Unusual wild species anywhere, with people confirming the name",
+      "limitations": "Automatic guesses are weak for some insects, and replies can take days or never come",
+      "implementationNote": "Add two or three angles and the right location, then wait for a second person to agree"
+    }
+  ],
+  "evidence": "In a 2026 Royal Entomological Society article its automatic guess named only 22% of UK caddisflies to species, so the community check matters. Its main site blocks automated reading.",
+  "sources": [
+    "https://apps.apple.com/us/app/inaturalist/id6475737561",
+    "https://www.royensoc.co.uk/antenna-50-1-ai-powered-species-identification/"
+  ],
+  "checkedAt": "2026-12-20"
+}

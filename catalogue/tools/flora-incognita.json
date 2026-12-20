@@ -1,0 +1,66 @@
+{
+  "slug": "flora-incognita",
+  "name": "Flora Incognita",
+  "vendor": "TU Ilmenau and Max Planck Institute for Biogeochemistry",
+  "websiteUrl": "https://floraincognita.com/",
+  "slice": "home-travel-and-family",
+  "categorySlug": "personal-life",
+  "shortDescription": "Free, ad-free research app that names wild plants, mosses, lichens and fungi from phone photos.",
+  "longDescription": "Flora Incognita is a plant identification app run by two German research institutes. You photograph the flower, and it may ask for the leaf or another part before it commits to a name. It then opens a fact sheet with features, protection status and distribution, and saves the find with its place. The project says it separates more than 30,000 vascular plants, about 500 mosses and, since 2025, about 3,000 lichens and fungi. It works without a constant connection, so it suits fields and woods with poor signal. Saved finds feed research on vegetation and climate. Walkers, gardeners, teachers and field ecologists use it.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data"
+    ],
+    "why": "A classifier trained only on plants, with a published accuracy test behind it. It asks for the plant part it needs and records the sighting for research, rather than guessing from one photo.",
+    "assistantInstead": "If you only want a rough name for a common garden or house plant, a photo sent to ChatGPT or Claude will usually do."
+  },
+  "bestFor": "Walkers, gardeners and school groups who want a careful name for a wild plant, with no adverts or subscription.",
+  "notFor": "Deciding whether a plant, berry or mushroom is safe to eat, or diagnosing what is wrong with a sick houseplant.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "German and English are complete; over 30 other languages are partly translated. Published accuracy tests mostly use European plants."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free with no adverts or paid tier. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Pl@ntNet",
+    "iNaturalist",
+    "PictureThis"
+  ],
+  "useCases": [
+    {
+      "slug": "identify-nature-and-objects",
+      "fitScore": 93,
+      "bestFor": "Naming wild flowers, trees and grasses from sharp close-up photos",
+      "limitations": "Weaker evidence outside Europe; a photo misses smell, soil and season",
+      "implementationNote": "Take the flower and the leaf separately, and confirm with an expert before eating or handling anything"
+    },
+    {
+      "slug": "home-and-garden",
+      "fitScore": 66,
+      "bestFor": "Finding out whether a garden seedling is a weed or something to keep",
+      "limitations": "Names the plant but gives no care or treatment plan",
+      "implementationNote": "Photograph the seedling again once it flowers"
+    }
+  ],
+  "evidence": "A 2024 paper in People and Nature, by the app's own team with expert checking, found it right on 819 of 842 photos already named by botanists.",
+  "sources": [
+    "https://floraincognita.com/",
+    "https://floraincognita.com/faq/",
+    "https://www.botany.one/plant-id-apps-can-match-expert-botanists-at-species-recognition/"
+  ],
+  "checkedAt": "2026-12-20"
+}

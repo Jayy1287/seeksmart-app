@@ -1,0 +1,67 @@
+{
+  "slug": "elliq",
+  "name": "ElliQ",
+  "vendor": "Intuition Robotics",
+  "websiteUrl": "https://elliq.com/",
+  "slice": "home-travel-and-family",
+  "categorySlug": "personal-life",
+  "shortDescription": "Tabletop companion robot that starts conversations with older people living alone and keeps family informed.",
+  "longDescription": "ElliQ is a small lamp-like robot with a screen, leased to older people in the United States who spend most of the day alone. It speaks first: it asks how someone slept, suggests a walk or a game, gives reminders, plays music and starts video calls with family. It moves and lights up as it talks, and answers to its name or a touch. With the person's permission it shares wellbeing updates with relatives or carers. It needs Wi-Fi and power but no skill with computers. New York State's Office for the Aging has placed units with hundreds of residents since 2022. It complements visits from people and is not an emergency alarm.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It sits in the room, notices when someone is near and begins the conversation, day after day. ChatGPT or Claude wait to be opened, which a lonely or less confident person may never do.",
+    "assistantInstead": "If your parent already uses a phone or tablet happily and only wants someone to chat with, voice mode in ChatGPT may be enough."
+  },
+  "bestFor": "People over 60 in the United States who live alone, like company at home and find phones or tablets hard work.",
+  "notFor": "Detecting falls or emergencies, moderate or severe dementia without a carer's help, or anyone outside the United States.",
+  "audience": [
+    "individual",
+    "enterprise"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "north-america"
+    ],
+    "note": "Leased, shipped and supported only within the United States, in English."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Lease only: a one-time USD 249 initiation fee plus a monthly membership whose price could not be read on the page. Some state and local ageing offices provide it free. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Hyodol",
+    "Amazon Echo Show"
+  ],
+  "useCases": [
+    {
+      "slug": "family-and-care",
+      "fitScore": 77,
+      "bestFor": "Daily conversation, reminders and gentle activity for someone living alone",
+      "limitations": "Some people never take to it; outcome figures come from the maker and its state partner",
+      "implementationNote": "Ask your local office for the ageing about a free unit, and use the 30-day return period as a trial"
+    },
+    {
+      "slug": "mental-wellbeing",
+      "fitScore": 63,
+      "bestFor": "Easing everyday loneliness between visits",
+      "limitations": "Not treatment for depression or grief",
+      "implementationNote": "Keep human contact going and tell the doctor if mood worsens"
+    }
+  ],
+  "evidence": "New York's Office for the Aging extended its programme in 2026 and reported 94% of users feeling less lonely. These are survey answers published with the maker, not a controlled trial.",
+  "sources": [
+    "https://elliq.com/",
+    "https://elliq.com/pages/faqs",
+    "https://roboticsandautomationnews.com/2026/10/10/new-york-extends-ai-companion-program-in-partnership-with-intuition-robotics/105806/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10917141/"
+  ],
+  "checkedAt": "2026-12-20"
+}

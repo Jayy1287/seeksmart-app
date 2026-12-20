@@ -1,0 +1,64 @@
+{
+  "slug": "google-flights",
+  "name": "Google Flights",
+  "vendor": "Google",
+  "websiteUrl": "https://www.google.com/travel/flights",
+  "slice": "home-travel-and-family",
+  "categorySlug": "hospitality-and-travel",
+  "shortDescription": "Free flight search that compares live fares from 300+ sellers, tracks routes and warns of likely price rises.",
+  "longDescription": "Google Flights shows current fares from more than 300 airlines, travel agents and comparison sites, and sends you to the seller to pay. You can turn on tracking for set dates or for any date on a route, and it emails when the price drops or when it expects a rise, with a stated confidence. Its Flight Deals page takes a plain request, such as a week somewhere warm with no stops, and ranks trips by how far the fare sits below its usual level for that route and season. Results can be filtered by bags, stops and emissions. It suits anyone who can wait a few weeks for a better fare or is flexible on where to go.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It holds live fares and years of price history, so it can say whether today's price is low and keep watching for you. Going's 2026 guide warns that chatbots often invent fares.",
+    "assistantInstead": "Use ChatGPT or Claude to choose a region, shape the days and understand visa or bag rules, then check the fare here."
+  },
+  "bestFor": "Flexible travellers who want to know if a fare is good and be told when it changes, without paying for a service.",
+  "notFor": "Booking support when things go wrong, some airlines that do not share fares, or building a daily itinerary.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Features such as Flight Deals and price tracking can differ by country and need a Google account."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free; you pay the airline or agent you book with. Checked 20 December 2026.",
+  "integrations": [
+    "Google account",
+    "Email alerts"
+  ],
+  "alternatives": [
+    "Skyscanner",
+    "Kayak",
+    "Hopper",
+    "Going"
+  ],
+  "useCases": [
+    {
+      "slug": "trip-planning",
+      "fitScore": 92,
+      "bestFor": "Judging whether a fare is good and tracking it until you book",
+      "limitations": "No help from Google once you book, and not every offer or airline is shown",
+      "implementationNote": "Track \"any dates\" on your route early, and book direct with the airline when the price is close"
+    }
+  ],
+  "evidence": "Going, which sells a rival deal service, named it best overall AI flight scanner in its 2026 comparison of eight tools.",
+  "sources": [
+    "https://www.google.com/travel/flights/deals",
+    "https://support.google.com/travel/answer/6235879",
+    "https://support.google.com/travel/answer/7664728",
+    "https://www.going.com/guides/best-ai-tools-for-cheap-flights-2026"
+  ],
+  "checkedAt": "2026-12-20"
+}

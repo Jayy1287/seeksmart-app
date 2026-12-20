@@ -1,0 +1,61 @@
+{
+  "slug": "merlin-bird-id",
+  "name": "Merlin Bird ID",
+  "vendor": "Cornell Lab of Ornithology",
+  "websiteUrl": "https://merlin.allaboutbirds.org/",
+  "slice": "home-travel-and-family",
+  "categorySlug": "personal-life",
+  "shortDescription": "Free app that listens to birdsong and names each bird live, or works from a photo or a few questions.",
+  "longDescription": "Merlin Bird ID names birds by ear or eye. With Sound ID you hold up the phone and species light up as they call, each with sample recordings to compare. You can also upload a photo or answer a few questions on size, colour and behaviour. Suggestions are narrowed by place and date using eBird, a large public database of sightings, and regional packs cover most of the world. You can save birds to a personal list. Beginners, families and experienced birders use it to learn songs and to notice birds they would miss. It needs a second look for rarities, mimics and noisy places.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data",
+      "real-world-input"
+    ],
+    "why": "It analyses live sound from the phone and weighs the result against eBird records for your place and date. ChatGPT and Claude do not offer a comparable live birdsong listener.",
+    "assistantInstead": "If you have a clear photo of a common garden bird and only want its name, ChatGPT or Claude will often be enough."
+  },
+  "bestFor": "Anyone curious about the birds singing outside right now, from children to keen birders learning songs.",
+  "notFor": "Scientific counts or claims of a rare bird based on the app alone, and long unattended recordings.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Regional packs cover most of the world, but Sound ID covers fewer species than photo and question-based search."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free, funded by Cornell Lab members and donors, according to its App Store page. Checked 20 December 2026.",
+  "integrations": [
+    "eBird",
+    "iOS"
+  ],
+  "alternatives": [
+    "BirdNET",
+    "iNaturalist"
+  ],
+  "useCases": [
+    {
+      "slug": "identify-nature-and-objects",
+      "fitScore": 94,
+      "bestFor": "Naming several birds singing at once on a walk or in the garden",
+      "limitations": "Mimics, background noise and distant birds cause mistakes",
+      "implementationNote": "Let it listen for a minute, then find the bird and compare the recording before you log it"
+    }
+  ],
+  "evidence": "In a peer-reviewed study of 144 paired counts, people detected more birds than Merlin, so treat it as a learning aid rather than proof. The vendor's own site could not be read automatically.",
+  "sources": [
+    "https://apps.apple.com/us/app/merlin-bird-id-by-cornell-lab/id773457673",
+    "https://americanornithology.org/humans-outperform-merlin-sound-id-in-field-based-point-count-surveys/",
+    "https://www.audubon.org/magazine/merlin-magical-it-still-makes-mistakes"
+  ],
+  "checkedAt": "2026-12-20"
+}

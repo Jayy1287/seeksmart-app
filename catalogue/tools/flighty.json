@@ -1,0 +1,66 @@
+{
+  "slug": "flighty",
+  "name": "Flighty",
+  "vendor": "Flighty",
+  "websiteUrl": "https://flighty.com/",
+  "slice": "home-travel-and-family",
+  "categorySlug": "hospitality-and-travel",
+  "shortDescription": "iPhone flight tracker that predicts delays from inbound aircraft and air traffic data, often before the airline.",
+  "longDescription": "Flighty follows your flights and tells you early when something is going wrong. You add a flight by hand, or let the paid version import it from email, calendar or TripIt. It then tracks the aircraft due to fly you from 25 hours before departure, reads air traffic control notices and airport data, and predicts a new departure time with the reason for the delay. It also sends gate and baggage belt changes, and warns when a connection looks tight. Family or friends can follow along. Frequent flyers and people meeting arrivals use it to rebook or leave home later.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It watches live aircraft positions and aviation authority feeds without being asked and runs a delay model on your exact flight. A chatbot can look up a status when you ask, but will not warn you.",
+    "assistantInstead": "If you fly once a year, the airline app or asking an assistant with web search for the flight status is enough."
+  },
+  "bestFor": "Frequent flyers with an iPhone, people with tight connections, and families meeting someone at the airport.",
+  "notFor": "Android users, planning where to go, or claiming compensation after a delay.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Apple devices only; there is no Android app. The richest delay data comes from the US aviation authority."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 4.99,
+  "pricingNote": "Free tracking; Pro is USD 59.99 a year, shown as USD 4.99 a month. Weekly, family and lifetime options exist. All Pro features are free on your first flight. Checked 20 December 2026.",
+  "integrations": [
+    "Apple Watch",
+    "Calendar",
+    "Email",
+    "TripIt"
+  ],
+  "alternatives": [
+    "FlightAware",
+    "Flightradar24",
+    "TripIt Pro"
+  ],
+  "useCases": [
+    {
+      "slug": "trip-planning",
+      "fitScore": 84,
+      "bestFor": "Early warning of delays, gate changes and missed connections",
+      "limitations": "Helps on travel days, not with choosing or booking a trip; iPhone only",
+      "implementationNote": "Turn on calendar or email import so every booking is tracked without typing"
+    }
+  ],
+  "evidence": "TechCrunch reported that its model flags late-aircraft delays up to six hours early; the 95% accuracy figure is the company's own. Techweez's August 2026 review noted a 4.8 rating from over 100,000 users.",
+  "sources": [
+    "https://flighty.com/",
+    "https://flighty.com/pricing",
+    "https://techcrunch.com/2024/08/06/flightys-popular-flight-tracking-app-can-now-predict-delays-using-machine-learning/",
+    "https://techweez.com/2026/08/21/flighty-flight-tracking-app-review/"
+  ],
+  "checkedAt": "2026-12-20"
+}

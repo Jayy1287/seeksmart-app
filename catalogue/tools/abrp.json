@@ -1,0 +1,65 @@
+{
+  "slug": "abrp",
+  "name": "A Better Routeplanner (ABRP)",
+  "vendor": "Rivian",
+  "websiteUrl": "https://abetterrouteplanner.com/",
+  "slice": "home-travel-and-family",
+  "categorySlug": "personal-life",
+  "shortDescription": "Route planner for electric cars that works out where to charge, for how long, and what charge you will arrive with.",
+  "longDescription": "ABRP plans long drives in an electric car. You pick your exact model, starting charge and destination, and it chooses charging stops and times that give the quickest trip, or one that follows your own rules. Its energy model covers more than 1,000 vehicle versions and allows for hills, weather, heating and battery temperature, using data from thousands of drivers. Premium adds live charger status, traffic, a link to the car's own battery reading, and use on CarPlay or Android Auto. Version 8, released in November 2026, suggests better stops while you drive. Rivian owns it, but it supports all major makes.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data",
+      "runs-continuously"
+    ],
+    "why": "It calculates energy use for your exact car on a real route and adjusts as you drive, using measured data from other owners. A chatbot cannot reliably work out where the battery will run low.",
+    "assistantInstead": "For deciding whether an electric car suits your life, or for sights to see on the way, ChatGPT or Claude is the better place to start."
+  },
+  "bestFor": "Electric car drivers planning trips beyond one charge, and buyers comparing how models would cope with a regular long drive.",
+  "notFor": "Petrol and diesel cars, short local trips, or places where chargers are poorly mapped.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "automotive-and-mobility"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Charger detail is only as good as local data; coverage is strongest in Europe and North America."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 4.99,
+  "pricingNote": "Free planning with ranges and charging stops. Premium, with live data and in-car navigation, is USD 4.99 a month or USD 49.99 a year on the US App Store. Checked 20 December 2026.",
+  "integrations": [
+    "Apple CarPlay",
+    "Android Auto",
+    "Apple Watch"
+  ],
+  "alternatives": [
+    "Google Maps",
+    "Chargemap",
+    "PlugShare"
+  ],
+  "useCases": [
+    {
+      "slug": "trip-planning",
+      "fitScore": 86,
+      "bestFor": "Long drives in an electric car with the fewest surprises",
+      "limitations": "Premium is needed for live charger status and in-car use",
+      "implementationNote": "Set your real arrival charge and winter temperature, then compare one known trip before trusting it"
+    }
+  ],
+  "evidence": "A 4.7 App Store rating from 6,800 users, and Mobiflip's November 2026 coverage of version 8 describes live re-planning around battery level, traffic and free chargers.",
+  "sources": [
+    "https://abetterrouteplanner.com/premium",
+    "https://abetterrouteplanner.com/resources/article/2026-01-21_abrp-7-0",
+    "https://apps.apple.com/us/app/a-better-routeplanner-abrp/id1490860521",
+    "https://www.mobiflip.de/a-better-routeplanner-8-0-bringt-neue-karten-und-intelligente-hinweise/"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "confirmtkt",
+  "name": "ConfirmTkt",
+  "vendor": "ixigo",
+  "websiteUrl": "https://www.confirmtkt.com/",
+  "slice": "home-travel-and-family",
+  "categorySlug": "hospitality-and-travel",
+  "shortDescription": "Indian rail app that predicts if a waitlisted ticket will confirm and finds other ways to get a seat.",
+  "longDescription": "ConfirmTkt is a train booking app for India and an authorised partner of the state rail booking service, IRCTC. Many Indian trains sell out weeks ahead and leave buyers on a waiting list. The app estimates the chance that a waitlisted ticket will be confirmed from past bookings, cancellations, quota, season and holidays. It also suggests a longer or split booking on the same train that does have seats, or a bus and train mix. An AI Seat Finder added in 2026 searches these options by conversation. You can book in the app, track the live train, and pay extra for cover that refunds a multiple of the fare if the ticket does not confirm.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It predicts from years of Indian waitlist outcomes and books real seats as an authorised rail partner. An assistant has neither the booking history nor access to the ticket system.",
+    "assistantInstead": "If you only need to understand quotas, waitlist codes or which route to take, ChatGPT or Claude will explain it well."
+  },
+  "bestFor": "People booking long-distance trains in India, mainly at festivals and holidays when confirmed seats run out.",
+  "notFor": "Travel outside India, guaranteed seats, or visitors without an IRCTC login.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "travel-and-tourism"
+  ],
+  "regions": {
+    "availability": [
+      "south-asia"
+    ],
+    "note": "Indian Railways tickets only, and booking needs an IRCTC account."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Status checks and predictions are free. Optional refund cover costs extra, and no booking fees were listed on the pages read, so check the total before paying. Checked 20 December 2026.",
+  "integrations": [
+    "IRCTC",
+    "UPI"
+  ],
+  "alternatives": [
+    "ixigo trains",
+    "RailYatri"
+  ],
+  "useCases": [
+    {
+      "slug": "trip-planning",
+      "fitScore": 88,
+      "bestFor": "Deciding whether to risk a waitlisted Indian train ticket",
+      "limitations": "A probability, not a promise; accuracy is not independently audited",
+      "implementationNote": "Check the prediction before paying, and compare the same-train alternatives first"
+    }
+  ],
+  "evidence": "Over 100 million Google Play downloads and a 4.9 rating from 1.78 million reviews; a 2026 report by The Traveler describes the prediction method. No independent accuracy audit was found.",
+  "sources": [
+    "https://www.confirmtkt.com/",
+    "https://www.confirmtkt.com/pnr-status",
+    "https://play.google.com/store/apps/details?id=com.confirmtkt.lite",
+    "https://www.thetraveler.org/how-confirmtkt-uses-ai-to-tackle-train-seat-scarcity/"
+  ],
+  "checkedAt": "2026-12-20"
+}

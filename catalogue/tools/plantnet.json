@@ -1,0 +1,71 @@
+{
+  "slug": "plantnet",
+  "name": "Pl@ntNet",
+  "vendor": "Cirad, INRAE, Inria and IRD",
+  "websiteUrl": "https://plantnet.org/en/",
+  "slice": "home-travel-and-family",
+  "categorySlug": "personal-life",
+  "shortDescription": "Free citizen-science app and API that names plants worldwide from photos, checked by its community.",
+  "longDescription": "Pl@ntNet is a plant identification service run by four French public research bodies. You take or upload photos of a flower, leaf, fruit or bark and get ranked species with reference pictures to compare. You can share the sighting, where other members review the name, and shared records reach open biodiversity data. The same engine is sold as an API that covers more than 87,000 species, with names in over 50 languages, plus some plant diseases and varieties. Reserve managers have used it too: at Lewa in Kenya a visitor's shared photo led staff to act on an invasive weed. Home users pay nothing.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "proprietary-data"
+    ],
+    "why": "Its model is trained on a worldwide plant collection that members keep correcting, and it shows ranked matches with reference photos. The API gives apps and reserves the same engine, which a chat window does not.",
+    "assistantInstead": "If you want a chat about what to plant or how to prune, ask ChatGPT or Claude; Pl@ntNet only tells you what the plant is."
+  },
+  "bestFor": "People outside Europe, travellers, and small developers who need plant names across many regions at no cost.",
+  "notFor": "Judging whether something is edible or poisonous, or getting step-by-step care advice for a houseplant.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "science-and-academia"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "The app is free. The API is free up to 500 identifications a day; the Pro contract is EUR 1,000 a year for 200,000 identifications. Checked 20 December 2026.",
+  "integrations": [
+    "REST API",
+    "GBIF"
+  ],
+  "alternatives": [
+    "Flora Incognita",
+    "iNaturalist",
+    "PictureThis"
+  ],
+  "useCases": [
+    {
+      "slug": "identify-nature-and-objects",
+      "fitScore": 90,
+      "bestFor": "Wild and cultivated plants on any continent",
+      "limitations": "Results are ranked guesses; tropical and rare species are less certain",
+      "implementationNote": "Add photos of two or more plant parts and compare them with the reference pictures"
+    },
+    {
+      "slug": "home-and-garden",
+      "fitScore": 64,
+      "bestFor": "Checking an unknown shrub or a possible invasive weed",
+      "limitations": "Little care guidance in the app",
+      "implementationNote": "Use it to name the plant, then look up local advice"
+    }
+  ],
+  "evidence": "A 2020 paper in Ecological Solutions and Evidence describes its use in protected areas, including Lewa in Kenya, where a shared photo exposed an invasive weed.",
+  "sources": [
+    "https://plantnet.org/en/",
+    "https://my.plantnet.org/pricing",
+    "https://plantnet.org/en/2020/09/22/how-does-plntnet-help-the-lewa-wildlife-conservatory-to-fight-against-invasive-species/"
+  ],
+  "checkedAt": "2026-12-20"
+}
