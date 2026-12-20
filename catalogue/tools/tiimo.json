@@ -1,0 +1,63 @@
+{
+  "slug": "tiimo",
+  "name": "Tiimo",
+  "vendor": "Tiimo",
+  "websiteUrl": "https://www.tiimoapp.com/",
+  "slice": "personal-productivity",
+  "categorySlug": "personal-life",
+  "shortDescription": "Visual day planner that breaks jobs into timed steps, made with ADHD and autistic people in mind.",
+  "longDescription": "Tiimo shows the day as a coloured timeline with icons, so you can see what is now, what is next and how long is left. Type or say everything on your mind and its planner splits it into steps, guesses how long each takes and places them in the day. If plans change, you tell it and it reshuffles the rest. A countdown timer, phone widgets and Apple Watch prompts help with starting and switching tasks. It brings in Apple, Google and Outlook calendars, and works on iPhone, iPad, Android, Mac and the web. Time estimates can be wrong, so correct the first few. It is a planning aid and does not treat ADHD or any condition.",
+  "edge": {
+    "types": [
+      "runs-continuously"
+    ],
+    "why": "It stays on your phone and wrist all day with timers, prompts and a moving picture of the plan, and re-plans when you slip. An assistant can write the same list but leaves you to notice the time.",
+    "assistantInstead": "If you only need one big job split into steps, ask ChatGPT or Claude and copy the list onto paper."
+  },
+  "bestFor": "People who lose track of time, freeze at the start of tasks or find ordinary calendars hard to follow.",
+  "notFor": "Teams that need shared project tracking, or people whose day is mostly meetings set by others.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "individuals-and-households",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 11.99,
+  "pricingNote": "Free version on phones. Pro was $11.99 a month or $45 a year when TechRadar reviewed it; the web planner needs Pro. Prices vary by store. Checked 2026-12-20.",
+  "integrations": [
+    "Apple Calendar",
+    "Google Calendar",
+    "Outlook Calendar",
+    "Apple Watch"
+  ],
+  "alternatives": [
+    "Structured",
+    "Reclaim",
+    "Goblin Tools"
+  ],
+  "useCases": [
+    {
+      "slug": "calendar-and-time-planning",
+      "fitScore": 83,
+      "bestFor": "Seeing and following a personal day when time feels slippery.",
+      "limitations": "Web planning costs extra, and it will not defend time in a shared work calendar.",
+      "implementationNote": "Plan only tomorrow morning at first, using five tasks, and correct the time guesses as you go."
+    }
+  ],
+  "evidence": "Apple named it iPhone App of the Year for 2025, and a TechRadar writer found it turned a jumbled list into a timed plan and reshuffled it well, with some manual fixing.",
+  "sources": [
+    "https://www.tiimoapp.com/",
+    "https://www.tiimoapp.com/faq",
+    "https://www.techradar.com/computing/websites-apps/timo"
+  ],
+  "checkedAt": "2026-12-20"
+}

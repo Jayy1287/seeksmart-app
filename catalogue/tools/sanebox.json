@@ -1,0 +1,57 @@
+{
+  "slug": "sanebox",
+  "name": "SaneBox",
+  "vendor": "SaneBox",
+  "websiteUrl": "https://www.sanebox.com/",
+  "slice": "personal-productivity",
+  "categorySlug": "productivity",
+  "shortDescription": "Sorts low-priority mail into folders in whatever email service and app you already use.",
+  "longDescription": "SaneBox connects to an existing email account and needs no new app. It studies who you answer and how fast, leaves the messages that matter in the inbox and moves the rest to a folder you check when it suits you. A daily digest lists what was moved. Drag a sender into one folder and you never hear from them again; another folder shows sent mail nobody has answered. You can snooze messages, and newer add-ons draft replies and summarise folders. It suits freelancers, managers and others with 50 or more messages a day, including those on smaller mail providers that rivals do not support. Expect wrong guesses in the first weeks, so look through the digest daily and drag mistakes back. A third party will have access to your mail.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It files every new message around the clock on almost any mail provider, learning from your own replies. An assistant connected to a mailbox generally supports only Gmail or Outlook and waits to be asked.",
+    "assistantInstead": "With fewer than about 20 emails a day, the free filters in your mail app are enough."
+  },
+  "bestFor": "People who like their current mail app and simply want less in the inbox, whatever provider they use.",
+  "notFor": "People who want a faster email app, or whose employer bars outside access to mail.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Paid yearly, plans work out at $5.42, $9.08 or $26.58 a month, as read from the vendor's page by Toolradar on 14 December 2026. Reviews disagree on month-to-month prices. 14-day trial. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Spark Mail",
+    "Superhuman Mail",
+    "Inbox Zero"
+  ],
+  "useCases": [
+    {
+      "slug": "email-management",
+      "fitScore": 82,
+      "bestFor": "Quietly clearing unimportant mail without changing app or provider.",
+      "limitations": "The cheapest plan limits which features you get, and early sorting needs correcting.",
+      "implementationNote": "Use the 14-day trial, read the digest every day and move mistakes back so it learns."
+    }
+  ],
+  "evidence": "G2 shows 4.8 out of 5 from 243 reviews and Capterra 4.8 from 71, as reported by Toolradar; no independent measure of its sorting accuracy was found.",
+  "sources": [
+    "https://www.sanebox.com/",
+    "https://dupple.com/reviews/sanebox",
+    "https://toolradar.com/tools/sanebox"
+  ],
+  "checkedAt": "2026-12-20"
+}

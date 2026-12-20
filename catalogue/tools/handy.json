@@ -1,0 +1,57 @@
+{
+  "slug": "handy",
+  "name": "Handy",
+  "vendor": "Handy (open source, CJ Pais)",
+  "websiteUrl": "https://handy.computer/",
+  "slice": "personal-productivity",
+  "categorySlug": "productivity",
+  "shortDescription": "Free, open-source dictation for Windows, Mac and Linux that never sends your voice off the computer.",
+  "longDescription": "Handy does one job: hold a key, speak, let go, and your words are pasted wherever the cursor is. All speech recognition happens on your own computer with a downloaded model, and there is no account, word limit or paid tier. You choose between models that suit a graphics card and one that runs on an ordinary processor and detects the language itself. It does not rewrite your speech, so hesitations and clumsy phrasing may stay in, and text arrives a few seconds after you stop. It suits people on tight budgets, Linux users, and offices that cannot send speech to an outside company. There is no phone version. Check names and figures before sending.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It turns speech into text inside any desktop program with the sound never leaving the machine, at no cost. An assistant must upload your voice and shows the words in its own window.",
+    "assistantInstead": "If you are online and want the spoken text tidied or rewritten, speak to ChatGPT or Claude and copy the answer."
+  },
+  "bestFor": "Budget-conscious or privacy-minded people who want plain dictation on a Windows, Mac or Linux computer.",
+  "notFor": "People who want polished emails from rambling speech, or who mostly write on a phone.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free under an open-source licence; paid for by donations and sponsors. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Superwhisper",
+    "VoiceInk",
+    "Wispr Flow"
+  ],
+  "useCases": [
+    {
+      "slug": "dictation",
+      "fitScore": 82,
+      "bestFor": "Free, fully offline dictation on any desktop system.",
+      "limitations": "No tidying by AI, no phone app and a short wait for the text.",
+      "implementationNote": "Try the processor-friendly model first, then a larger one if it mishears your accent or trade terms."
+    }
+  ],
+  "evidence": "TechCrunch listed it in May 2026 as a free option for Mac, Windows and Linux, and its public code page shows 43,300 stars with recent releases.",
+  "sources": [
+    "https://handy.computer/",
+    "https://github.com/cjpais/Handy",
+    "https://techcrunch.com/2026/05/02/the-best-ai-powered-dictation-apps-of-2025/"
+  ],
+  "checkedAt": "2026-12-20"
+}

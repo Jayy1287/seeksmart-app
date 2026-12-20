@@ -1,0 +1,65 @@
+{
+  "slug": "snipd",
+  "name": "Snipd",
+  "vendor": "Snipd",
+  "websiteUrl": "https://www.snipd.com/",
+  "slice": "personal-productivity",
+  "categorySlug": "knowledge-management",
+  "shortDescription": "Podcast player that saves a written note and the clip when you tap your headphones.",
+  "longDescription": "Snipd is a podcast app for iPhone and Android. When you hear something worth keeping, tap your headphones and it saves the passage with the words, the sound and a short summary, so you can do it while driving or walking. Popular shows already have chapters, named speakers and a searchable written version. Saved notes copy themselves to Notion, Obsidian or Readwise, and a daily recap brings old ones back. You can add YouTube videos and your own audio files on the paid plan. Students, journalists and people who learn by listening are the natural users. It sometimes catches the wrong moment, and names may be misheard, so replay the clip before you quote it.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "real-world-input"
+    ],
+    "why": "It holds written versions of more than a million episodes and reacts to a tap on your headphones in mid-listen. An assistant cannot hear what you are playing or save that moment with its sound.",
+    "assistantInstead": "If you want the gist of one episode with a published transcript, paste it into ChatGPT or Claude."
+  },
+  "bestFor": "People who learn from podcasts while driving, walking or doing chores and keep forgetting the good parts.",
+  "notFor": "People who listen for entertainment and want a simple player.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "media-and-creators",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "AI features cover 26 languages."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 6.99,
+  "pricingNote": "Free with AI features on two episodes a week. Premium from $6.99 a month on the vendor page, where the annual or monthly basis was unclear; an iPhone review lists $9.99 month to month. Checked 2026-12-20.",
+  "integrations": [
+    "Notion",
+    "Obsidian",
+    "Readwise",
+    "CarPlay",
+    "Android Auto",
+    "Apple Watch"
+  ],
+  "alternatives": [
+    "Apple Podcasts",
+    "Readwise Reader"
+  ],
+  "useCases": [
+    {
+      "slug": "personal-knowledge",
+      "fitScore": 81,
+      "bestFor": "Keeping ideas from podcasts without stopping to write.",
+      "limitations": "Only useful for listening, and less popular shows may need a wait of around 20 minutes for processing.",
+      "implementationNote": "Listen to one favourite show for a week on the free plan and link it to your notes app."
+    }
+  ],
+  "evidence": "TapSmart's review found its summaries accurate and the headphone capture useful for researchers and students, but the app crowded and too much for casual listeners.",
+  "sources": [
+    "https://www.snipd.com/",
+    "https://www.snipd.com/pricing",
+    "https://www.tapsmart.com/apps/review-snipd/"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "superwhisper",
+  "name": "Superwhisper",
+  "vendor": "Superwhisper",
+  "websiteUrl": "https://superwhisper.com/",
+  "slice": "personal-productivity",
+  "categorySlug": "productivity",
+  "shortDescription": "Dictation app that can turn speech into text on your own computer, with no internet connection needed.",
+  "longDescription": "Superwhisper types what you say into any program on Mac, Windows or Linux, and on iPhone and Android phones. You can pick a speech model that runs on the device, so the recording need not leave it, or a faster online one. Modes decide what happens next: plain words, a tidied message, an email, or a format you describe yourself. The paid version also turns audio files into text, and on a Mac it records meetings and labels speakers. Writers, developers and people with private material are typical users. The settings matter: a local speech model can still pass the text to an online model for tidying, so check both steps before dictating anything confidential. Read names, figures and dates before you send.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It runs speech recognition on your own machine and types into any open program, even without a connection. ChatGPT and Claude need your voice or text to reach their servers, and the result stays in their window.",
+    "assistantInstead": "If you are online and only want to talk through an idea, the voice button in ChatGPT or Claude will do."
+  },
+  "bestFor": "People who dictate private or technical material and want to choose where their speech is processed.",
+  "notFor": "Anyone who wants one button and no settings, or who works mainly on an iPad or Android tablet.",
+  "audience": [
+    "individual",
+    "small-team",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 8.49,
+  "pricingNote": "Free plan with local speech models. Pro $8.49 a month, $84.99 a year or $249.99 once, as listed by independent and rival reviews; the vendor's own price table could not be read. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Wispr Flow",
+    "Handy",
+    "VoiceInk"
+  ],
+  "useCases": [
+    {
+      "slug": "dictation",
+      "fitScore": 88,
+      "bestFor": "Offline or private dictation with control over how the text is tidied.",
+      "limitations": "Offline tidying is limited to message and email styles, and the settings take time to learn.",
+      "implementationNote": "Start on the free plan with a local model, turn off Wi-Fi and confirm it still works before using it for private notes."
+    },
+    {
+      "slug": "audio-transcription",
+      "fitScore": 70,
+      "bestFor": "Turning your own recordings and interviews into text on a computer.",
+      "limitations": "File transcription needs the paid plan, and the interface is built for dictation first.",
+      "implementationNote": "Switch to the plain voice mode before opening a file, or it may be rewritten as a message."
+    }
+  ],
+  "evidence": "TechCrunch included it in its May 2026 list of dictation apps, noting the choice of downloadable speech models; G2 reviewers rate it 4.4 out of 5 from 28 reviews.",
+  "sources": [
+    "https://superwhisper.com/",
+    "https://superwhisper.com/docs/get-started/introduction",
+    "https://techcrunch.com/2026/05/02/the-best-ai-powered-dictation-apps-of-2025/",
+    "https://usevoicy.com/blog/superwhisper-review/",
+    "https://dupple.com/reviews/superwhisper"
+  ],
+  "checkedAt": "2026-12-20"
+}

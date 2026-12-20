@@ -1,0 +1,62 @@
+{
+  "slug": "doubao-input",
+  "name": "Doubao Input Method",
+  "vendor": "ByteDance (Beijing Chuntian Zhiyun)",
+  "websiteUrl": "https://shurufa.doubao.com/pc",
+  "slice": "personal-productivity",
+  "categorySlug": "productivity",
+  "shortDescription": "Free Chinese keyboard and voice typing app that copes with dialects and mixed Chinese and English.",
+  "longDescription": "Doubao Input Method (豆包输入法) replaces the Chinese keyboard on Windows, Mac, iPhone, Android and HarmonyOS. You can type as usual or hold a key and speak. Words appear while you are still talking, and the app goes back to correct earlier mistakes once it has heard the rest of the sentence. It recognises several dialects, quiet speech and English terms dropped into Chinese, and can reorganise rambling speech into tidy text. Copied text moves between your devices. In a Chinese press test against three rivals it was the fastest and kept written Cantonese as Cantonese. An input app sees everything you type, so read its privacy terms and follow your employer's rules before installing it on a work machine.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It is the keyboard itself, so spoken Chinese appears as you talk in every app, with dialects and mixed English handled by a speech model made for it. An assistant returns text in its own window for you to copy.",
+    "assistantInstead": "To polish a Chinese paragraph you have already written, any general assistant is enough."
+  },
+  "bestFor": "People who write in Chinese all day on a phone or computer and would rather speak, including Cantonese speakers.",
+  "notFor": "People who write mainly in other languages, or workplaces that restrict input apps from outside suppliers.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Built for Chinese, with a Chinese-only site and interface; Chinese speakers elsewhere may find it useful."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "No price is shown on the vendor's download page, and a June 2026 Chinese press test described it as free. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Qwen voice input",
+    "Sogou Input Method",
+    "Typeless"
+  ],
+  "useCases": [
+    {
+      "slug": "dictation",
+      "fitScore": 86,
+      "bestFor": "Speaking Chinese, Cantonese or mixed Chinese and English into any app.",
+      "limitations": "It does little beyond typing, and it is of no use for most other languages.",
+      "implementationNote": "Try it on one phone chat app for a few days, then install the desktop version if it suits your accent."
+    },
+    {
+      "slug": "east-asian-language-ai",
+      "fitScore": 78,
+      "bestFor": "Everyday Chinese text entry by voice, including dialects.",
+      "limitations": "An input tool only; translation and drafting need another product.",
+      "implementationNote": "Test your own dialect and the English terms you use at work before switching keyboard."
+    }
+  ],
+  "evidence": "Lei Keji compared it with Qwen, Sogou and Typeless in June 2026 and found it the fastest and steadiest at voice typing, including long passages and Cantonese.",
+  "sources": [
+    "https://shurufa.doubao.com/pc",
+    "https://www.thepaper.cn/newsDetail_forward_33320841"
+  ],
+  "checkedAt": "2026-12-20"
+}

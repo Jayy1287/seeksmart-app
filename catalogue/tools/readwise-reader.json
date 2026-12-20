@@ -1,0 +1,75 @@
+{
+  "slug": "readwise-reader",
+  "name": "Readwise Reader",
+  "vendor": "Readwise",
+  "websiteUrl": "https://readwise.io/read",
+  "slice": "personal-productivity",
+  "categorySlug": "knowledge-management",
+  "shortDescription": "Keeps articles, PDFs, newsletters, ebooks and videos in one place and brings your highlights back later.",
+  "longDescription": "Reader is one library for everything you mean to read: web pages, PDFs, ebooks, newsletters, news feeds and YouTube videos with their words written out. You highlight as you go, search the full text of all you have saved, or have it read aloud. Its sister service collects highlights from Kindle, Apple and Kobo books too, then sends a short daily selection so ideas are not forgotten. A built-in helper explains or sums up a page, and highlights copy themselves to Notion or Obsidian. You can also let ChatGPT or Claude search the library. Researchers, writers and students who read a lot get the most from it. Summaries can miss nuance, so go back to the passage before quoting.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It stores the full text of years of reading, pulls highlights from Kindle and other sources by itself and resurfaces them daily. An assistant knows only the pages you hand it and keeps no reading library.",
+    "assistantInstead": "To sum up one article or PDF, give it to ChatGPT or Claude and skip the subscription."
+  },
+  "bestFor": "People who read and underline a lot across books, papers and the web and want to find it again.",
+  "notFor": "Casual readers who only want to save a few links, or anyone who needs a lasting free plan.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "science-and-academia",
+    "media-and-creators",
+    "education-and-training"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 12.99,
+  "pricingNote": "Full Readwise, which includes Reader, is $9.99 a month paid yearly on the vendor page; an independent comparison in September 2026 gives $12.99 month to month. 30-day trial. Checked 2026-12-20.",
+  "integrations": [
+    "Kindle",
+    "Kobo",
+    "Notion",
+    "Obsidian",
+    "ChatGPT",
+    "MCP"
+  ],
+  "alternatives": [
+    "Matter",
+    "Instapaper",
+    "Cubox",
+    "Raindrop.io"
+  ],
+  "useCases": [
+    {
+      "slug": "personal-knowledge",
+      "fitScore": 89,
+      "bestFor": "Saving, marking and finding again what you read across many formats.",
+      "limitations": "No free plan, and the many features can feel heavy if you only save links.",
+      "implementationNote": "Import your Kindle highlights and ten articles first, then see whether you open the daily review for two weeks."
+    },
+    {
+      "slug": "research-synthesis",
+      "fitScore": 65,
+      "bestFor": "Gathering marked passages from many sources before writing.",
+      "limitations": "It collects and finds passages but does not search the scholarly literature.",
+      "implementationNote": "Tag by project and export the highlights into your notes before drafting."
+    }
+  ],
+  "evidence": "The maker of a rival app, who tested nine read-it-later services in 2026, called it the best power tool in the category, while noting the lack of a free plan.",
+  "sources": [
+    "https://readwise.io/pricing",
+    "https://dev.to/gomilesf/i-tested-9-read-it-later-apps-in-2026-after-pocket-died-3fg9",
+    "https://makerstack.co/reviews/readwise-reader-review/"
+  ],
+  "checkedAt": "2026-12-20"
+}

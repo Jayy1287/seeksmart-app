@@ -1,0 +1,67 @@
+{
+  "slug": "karakeep",
+  "name": "Karakeep",
+  "vendor": "Localhost Labs",
+  "websiteUrl": "https://karakeep.com/",
+  "slice": "personal-productivity",
+  "categorySlug": "knowledge-management",
+  "shortDescription": "Saves links, notes, pictures and PDFs, tags them for you and can run on your own server.",
+  "longDescription": "Karakeep, once called Hoarder, is a private store for things you find and want to keep. Save a link, photo, note or PDF from a phone or browser and it fetches the title and text, adds tags and files it in a searchable library. It reads words inside pictures, so a screenshot of a recipe can be found later, and you can search by meaning when you forget the exact words. Full copies of pages can be kept in case the original disappears. It also watches news feeds and can share lists with family or colleagues. Use the paid online version, or run it free on your own machine with a local AI model so nothing leaves the house. Tags are sometimes off, so rely on search as well.",
+  "edge": {
+    "types": [
+      "runs-continuously",
+      "acts-in-systems"
+    ],
+    "why": "It captures from phone and browser, stores the page itself and tags every new item unattended for years, on your own server if you wish. An assistant keeps no such library and cannot recover a page that has vanished.",
+    "assistantInstead": "If you save a handful of links a month, browser bookmarks and an assistant's web search will do."
+  },
+  "bestFor": "People who save lots of links, screenshots and recipes and can never find them again, above all those who value privacy.",
+  "notFor": "Heavy highlighters of books and papers, or people who want to write long linked notes.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "individuals-and-households"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 4,
+  "pricingNote": "Online: free for 50 items, then $4 a month or $40 a year for 50,000. Free without limits on your own server, where you supply the AI model. Checked 2026-12-20.",
+  "integrations": [
+    "Chrome",
+    "Firefox",
+    "Safari",
+    "Obsidian",
+    "Ollama",
+    "MCP"
+  ],
+  "alternatives": [
+    "Raindrop.io",
+    "Readwise Reader",
+    "Cubox"
+  ],
+  "useCases": [
+    {
+      "slug": "personal-knowledge",
+      "fitScore": 80,
+      "bestFor": "Keeping and finding saved links, pictures and PDFs at low cost or on your own server.",
+      "limitations": "Running it yourself takes technical skill, and automatic tags need an occasional tidy.",
+      "implementationNote": "Try the free online plan with 50 items before paying or setting up a server."
+    }
+  ],
+  "evidence": "Japan's Gigazine set it up and walked through tagging, search, sharing and feeds in May 2026; its public code page shows more than 31,000 stars.",
+  "sources": [
+    "https://karakeep.com/",
+    "https://karakeep.com/pricing/",
+    "https://gigazine.net/gsc_news/en/20260530-karakeep/",
+    "https://github.com/karakeep-app/karakeep"
+  ],
+  "checkedAt": "2026-12-20"
+}

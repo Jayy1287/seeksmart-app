@@ -1,0 +1,60 @@
+{
+  "slug": "talon-voice",
+  "name": "Talon",
+  "vendor": "Talon",
+  "websiteUrl": "https://talonvoice.com/",
+  "slice": "personal-productivity",
+  "categorySlug": "accessibility",
+  "shortDescription": "Hands-free control of a computer by voice, mouth sounds and eye tracking, including writing code.",
+  "longDescription": "Talon replaces the keyboard and mouse. You speak commands to type, select, switch windows and browse, make a pop sound to click and a hiss to scroll, and can move the pointer by looking if you add an eye tracker. It runs on Mac, Windows and some Linux systems. Programmers use it because it handles symbols and code style that ordinary dictation gets wrong, and every command can be changed or added in a small text file. People with hand pain, limb difference or repetitive strain injury are its main users. Expect real effort: you learn a short spoken alphabet and a set of commands, and the volunteer-written command set is strongly advised. Long days of speaking can strain the voice, so take medical advice on an injury.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model"
+    ],
+    "why": "It listens and watches your eyes all the time and operates the whole computer, from clicks to code symbols, with no hands. Voice chat with an assistant gives you words back but does not replace a mouse and keyboard.",
+    "assistantInstead": "If your hands are fine and you just want to speak a message, use normal dictation or an assistant's voice button."
+  },
+  "bestFor": "People who cannot comfortably use a keyboard or mouse, above all programmers and others who work at a computer all day.",
+  "notFor": "Anyone wanting quick dictation with no learning, or people who need a phone or tablet app.",
+  "audience": [
+    "individual"
+  ],
+  "industries": [
+    "technology-and-cybersecurity",
+    "science-and-academia"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "The command set and help pages read this session are in English."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free to use. A supporter version, Talon+, gives extra features and support through Patreon; its price could not be read. An eye tracker is a separate purchase. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Voiceitt",
+    "Wispr Flow",
+    "Apple Voice Control"
+  ],
+  "useCases": [
+    {
+      "slug": "dictation",
+      "fitScore": 78,
+      "bestFor": "Writing and editing, including code, entirely without hands.",
+      "limitations": "It takes weeks to learn and is heavier than most people need for plain text.",
+      "implementationNote": "Install the community command set, learn the spoken alphabet first, and practise 15 minutes a day."
+    }
+  ],
+  "evidence": "Developer Josh Comeau documented doing nearly all his coding with Talon and an eye tracker while injured in 2020; a community wiki covers hardware, commands and troubleshooting.",
+  "sources": [
+    "https://talonvoice.com/",
+    "https://talon.wiki/",
+    "https://www.joshwcomeau.com/blog/hands-free-coding/",
+    "https://www.patreon.com/cw/lunixbochs"
+  ],
+  "checkedAt": "2026-12-20"
+}

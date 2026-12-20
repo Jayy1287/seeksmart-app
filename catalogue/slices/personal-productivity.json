@@ -1,0 +1,210 @@
+{
+  "slice": "personal-productivity",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps here when it sits inside the inbox, calendar, keyboard or phone and works without being asked: sorting new mail, moving tasks around meetings, typing speech into any program and keeping what you read. It adds little for a quiet inbox or a one-off plan, where a general assistant or the free features of a phone are enough. Sorting still hides the odd important message and dictation still mishears names, so both need checking.",
+  "useCases": [
+    {
+      "slug": "email-management",
+      "outcome": "The messages that need you are easy to see, the rest wait out of the way, and nobody is left without an answer.",
+      "painPoints": [
+        "Important messages are buried under newsletters and notices",
+        "The same kinds of reply are typed again and again",
+        "Follow-ups are forgotten when nobody answers"
+      ],
+      "requiredInputs": [
+        "An email account you are allowed to connect to an outside service",
+        "A list of the people and topics that always matter",
+        "A few weeks of sent mail for it to learn your habits from"
+      ],
+      "successMetrics": [
+        "Minutes a day spent on email",
+        "Important messages wrongly filed each week",
+        "Share of drafts sent with only small edits"
+      ],
+      "implementationSteps": [
+        "Check that your employer or clients allow outside access to the mailbox",
+        "Decide whether you want a new mail app or sorting inside the one you have",
+        "Run a trial for a normal week and look at the filtered folder every day",
+        "Correct its mistakes, and read every draft before sending"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I have 9,000 unread emails and I've given up",
+        "I missed a message from a customer because it was under all the junk",
+        "I spend my whole evening answering emails",
+        "how do I stop all these newsletters",
+        "I know someone sent me that price last year but I can't find it",
+        "I keep writing the same reply over and over",
+        "I forget to chase people who never wrote back",
+        "I've got four email addresses and keep missing things"
+      ]
+    },
+    {
+      "slug": "calendar-and-time-planning",
+      "outcome": "Your day has room for the work that matters, and the plan mends itself when something changes.",
+      "painPoints": [
+        "Meetings fill every gap and real work moves to the evening",
+        "Work and home calendars clash because neither shows the other",
+        "Long to-do lists never turn into a plan for today"
+      ],
+      "requiredInputs": [
+        "Access to each calendar you use",
+        "A short list of tasks with deadlines and rough lengths",
+        "Times you want kept free, such as lunch or school pick-up"
+      ],
+      "successMetrics": [
+        "Hours of uninterrupted work kept each week",
+        "Double bookings a month",
+        "Share of planned tasks done on the day"
+      ],
+      "implementationSteps": [
+        "Connect every calendar, starting with the busiest",
+        "Mark what can move and what cannot",
+        "Add only two or three habits or tasks in the first week",
+        "Correct its time guesses, then add more once the plan feels realistic"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I'm in meetings all day and do my actual work at night",
+        "I never have time for lunch",
+        "my work diary and family diary keep clashing",
+        "I write a to-do list every morning and finish none of it",
+        "I have ADHD and lose track of time",
+        "it takes ten messages just to find a time to meet",
+        "I always think things will take less time than they do",
+        "I don't know where to start when there is so much to do"
+      ]
+    },
+    {
+      "slug": "dictation",
+      "outcome": "You speak at your own pace and usable text appears where you need it, with little fixing afterwards.",
+      "painPoints": [
+        "Typing is slow or painful",
+        "Built-in dictation trips over names, accents and trade words",
+        "Speech with pauses and restarts has to be cleaned up by hand"
+      ],
+      "requiredInputs": [
+        "A decent microphone and a reasonably quiet place",
+        "A list of names and special terms you use often",
+        "A decision on whether your speech may leave the device"
+      ],
+      "successMetrics": [
+        "Corrections needed per 100 words",
+        "Minutes saved on a typical email or note",
+        "Hours of typing avoided each week"
+      ],
+      "implementationSteps": [
+        "Decide first whether you need offline, hands-free or tidied dictation",
+        "Try a free version in the program you write in most",
+        "Add your names and terms to its word list",
+        "Read back names, figures and dates before sending anything"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "Under a week",
+      "asks": [
+        "my hands hurt from typing",
+        "I can talk much faster than I can type",
+        "I think of things while driving and forget them",
+        "the dictation on my phone gets every name wrong",
+        "I've broken my wrist and still have to work",
+        "I'm a slow typist and the reports take me all night",
+        "I don't want my patient notes going to some company's computer",
+        "I mix Chinese and English and it never understands me"
+      ]
+    },
+    {
+      "slug": "personal-knowledge",
+      "outcome": "What you read, hear and save is in one place, and you can find it again when you need it.",
+      "painPoints": [
+        "Saved links, screenshots and notes are scattered over many apps",
+        "Good ideas from books and podcasts are forgotten in days",
+        "Filing everything by hand never lasts"
+      ],
+      "requiredInputs": [
+        "The places you already save things, such as bookmarks or Kindle highlights",
+        "A rough idea of what you want to look up later",
+        "A few minutes a week to review what was saved"
+      ],
+      "successMetrics": [
+        "Time taken to find something you saved",
+        "Saved items opened again within a month",
+        "Number of places you have to search"
+      ],
+      "implementationSteps": [
+        "Choose by what you collect most: reading, podcasts or links and pictures",
+        "Bring in existing highlights or bookmarks once",
+        "Save everything new to that one place for two weeks",
+        "Check that you can export it all before paying for a year"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "LOW",
+      "timeToValue": "2-4 weeks",
+      "asks": [
+        "I know I read something about this but can't remember where",
+        "I've got thousands of screenshots and can't find anything",
+        "I save articles and never read them",
+        "I finish a book and forget it a week later",
+        "I heard something great on a podcast and lost it",
+        "my bookmarks are a complete mess",
+        "the recipe I saved has gone from the website",
+        "I have notes in five different apps"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "win-back-the-first-hour-of-email",
+      "name": "Win back the first hour of email",
+      "description": "Let a tool sort new mail before you open it, so you start with the few messages that need a person and deal with the rest in one sitting.",
+      "painPoint": "The day starts with a long unsorted inbox, and urgent customer messages are found late.",
+      "expectedBenefit": "Less time sorting, quicker answers to the people who matter and fewer forgotten follow-ups.",
+      "startingPoint": "Take a trial on one mailbox for a normal week and check the filtered folder every day for mistakes.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Minutes a day spent sorting mail",
+        "Important messages wrongly filed each week"
+      ],
+      "businessFunction": "personal",
+      "industries": [
+        "professional-services",
+        "consulting-and-agencies",
+        "real-estate"
+      ],
+      "useCases": [
+        "email-management"
+      ]
+    },
+    {
+      "slug": "speak-your-written-work",
+      "name": "Speak your emails and notes instead of typing them",
+      "description": "Use dictation that types into every program, choosing an offline version where the words are confidential and a hands-free one where typing hurts.",
+      "painPoint": "Long emails, reports and notes take hours to type, and for some people typing causes pain.",
+      "expectedBenefit": "Faster first drafts and less strain on hands, with a short check at the end.",
+      "startingPoint": "Dictate all emails for three days with a free version and count the corrections.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "Under a week",
+      "successMetrics": [
+        "Corrections per 100 words",
+        "Minutes to finish a typical note"
+      ],
+      "businessFunction": "personal",
+      "industries": [
+        "professional-services",
+        "technology-and-cybersecurity",
+        "individuals-and-households"
+      ],
+      "useCases": [
+        "dictation"
+      ]
+    }
+  ],
+  "gaps": "Independent tests are thin: most dictation and planner comparisons are written by rival vendors, and no neutral accuracy benchmark was found. Calendar planning is thin after Clockwise closed and Motion broadened into a general suite. Outside Europe and North America only Chinese products were searched for; Africa, South Asia and Latin America were not searched separately. China's Get笔记 looked promising for voice notes in dialects, but its own site was not read, so it was left out. Full-screen memory recorders and always-on wearables were not researched."
+}

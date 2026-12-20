@@ -1,0 +1,68 @@
+{
+  "slug": "morgen",
+  "name": "Morgen",
+  "vendor": "Morgen AG",
+  "websiteUrl": "https://www.morgen.so/",
+  "slice": "personal-productivity",
+  "categorySlug": "personal-life",
+  "shortDescription": "Joins several calendars and to-do lists in one planner and suggests a day plan for you to approve.",
+  "longDescription": "Morgen, made in Switzerland, shows Google, Outlook, iCloud and Fastmail calendars together with tasks from apps such as Todoist, Notion and ClickUp. Its planner proposes when to do each task around your meetings and proposes again when the day changes, but nothing moves until you agree. You can block out regular times for types of work, add travel time and gaps automatically, and share booking links that read all your calendars, so a private appointment shows only as busy at work. It runs on Windows, Mac, Linux, phones and the web. Consultants and people with two jobs or several clients gain most. A tester who used it for five weeks rated the calendar highly and the AI planner as still rough.",
+  "edge": {
+    "types": [
+      "acts-in-systems"
+    ],
+    "why": "It keeps calendars from rival providers in step, blocks matching time across them and writes the agreed plan into them. An assistant can read a linked calendar but does not hold several in sync or offer live booking links.",
+    "assistantInstead": "If everything is in one Google or Outlook calendar, an assistant linked to it can suggest a plan for the day."
+  },
+  "bestFor": "People juggling work and personal calendars from different providers who want to approve every change.",
+  "notFor": "People who want tasks moved without being asked, or who need a free plan.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "consulting-and-agencies",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 30,
+  "pricingNote": "$30 month to month, or $15 a month paid yearly. Teams pay $25 a seat monthly, or $10 paid yearly. 14-day trial and 30-day refund. Checked 2026-12-20.",
+  "integrations": [
+    "Google Calendar",
+    "Outlook",
+    "iCloud",
+    "Fastmail",
+    "Todoist",
+    "Notion",
+    "ClickUp",
+    "MCP"
+  ],
+  "alternatives": [
+    "Reclaim",
+    "Sunsama",
+    "Akiflow"
+  ],
+  "useCases": [
+    {
+      "slug": "calendar-and-time-planning",
+      "fitScore": 82,
+      "bestFor": "Planning one realistic day from several calendars and task lists.",
+      "limitations": "Costly month to month, and its suggestions are less clever than its calendar.",
+      "implementationNote": "Link every calendar in the trial, set two regular work blocks and approve its plan each morning for a week."
+    }
+  ],
+  "evidence": "The Business Dive scored it 4.2 out of 5 in October 2026 after five weeks of use, praising reliable calendar syncing and faulting the AI planner and lack of a free plan.",
+  "sources": [
+    "https://www.morgen.so/pricing",
+    "https://thebusinessdive.com/morgen-review",
+    "https://thesweetbits.com/tools/morgen-review/"
+  ],
+  "checkedAt": "2026-12-20"
+}
