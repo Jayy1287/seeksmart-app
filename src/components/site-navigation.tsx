@@ -7,5 +7,5 @@ export const navigationLinks: Array<{ href: Route; label: string }> = [
   { href: "/industries", label: "Industries" },
   { href: "/playbooks", label: "Playbooks" },
   { href: "/audit", label: "AI audit" },
-  { href: "/resources", label: "Resources" }
+  { href: "/mcp", label: "MCP" }
 ];

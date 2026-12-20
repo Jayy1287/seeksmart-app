@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { HeroAuditDemo } from "@/features/home/hero-audit-demo";
+import { McpCallout } from "@/features/mcp/mcp-callout";
 import { HowItWorks } from "@/features/home/how-it-works";
 import { playbooks } from "@/lib/platform-content";
 import { listCategorySummaries } from "@/server/categories/queries";
@@ -145,6 +146,11 @@ export default async function Home() {
       {/* ---------- How it works ---------- */}
       <section className="app-container section">
         <HowItWorks />
+      </section>
+
+      {/* ---------- MCP server ---------- */}
+      <section className="app-container pb-24 md:pb-36">
+        <McpCallout />
       </section>
 
       {/* ---------- Industries ---------- */}

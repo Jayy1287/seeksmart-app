@@ -37,6 +37,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${siteConfig.url}/playbooks`, lastModified: editorialLastModified, changeFrequency: "monthly", priority: 0.75 },
     { url: `${siteConfig.url}/articles`, lastModified: editorialLastModified, changeFrequency: "weekly", priority: 0.7 },
     { url: `${siteConfig.url}/methodology`, lastModified: editorialLastModified, changeFrequency: "monthly", priority: 0.65 },
+    { url: `${siteConfig.url}/mcp`, lastModified: new Date("2026-12-20"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${siteConfig.url}/audit`, lastModified: editorialLastModified, changeFrequency: "monthly", priority: 0.7 },
     { url: `${siteConfig.url}/resources`, lastModified: editorialLastModified, changeFrequency: "monthly", priority: 0.6 },
     { url: `${siteConfig.url}/feedback`, lastModified: editorialLastModified, changeFrequency: "yearly", priority: 0.3 },

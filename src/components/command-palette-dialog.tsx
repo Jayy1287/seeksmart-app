@@ -14,6 +14,7 @@ import {
   Gauge,
   LayoutDashboard,
   LibraryBig,
+  Plug,
   Search,
   Settings,
   ShieldCheck,
@@ -273,6 +274,12 @@ function buildStaticCommands({
       href: "/resources",
       icon: BarChart3,
       label: "Resources"
+    },
+    {
+      description: "Connect the MCP server to your assistant",
+      href: "/mcp",
+      icon: Plug,
+      label: "Use SeekSmart in Claude"
     }
   ];
 

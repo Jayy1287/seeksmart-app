@@ -12,7 +12,7 @@
 - **AI audit.** An 11-step wizard that asks about the business, its systems and its pain points, then ranks AI opportunities with a deterministic rules engine (no LLM in the loop) and produces a pilot plan with recommended tools. Results get a permanent URL.
 - **Guides.** Use-case pages, industry guides, opportunity write-ups, playbooks and a published methodology.
 - **Discovery.** Describe a problem in everyday words at `/discover` and get the jobs AI can do, with tools for each. It is ranked search, so it costs nothing per question.
-- **MCP server.** Claude and other AI assistants can search, open and compare the catalogue directly at `https://www.seeksmart.in/api/mcp`. Setup in [docs/MCP.md](docs/MCP.md).
+- **MCP server.** Claude and other AI assistants can search, open and compare the catalogue directly at `https://www.seeksmart.in/api/mcp`. Set it up at [seeksmart.in/mcp](https://www.seeksmart.in/mcp); details in [docs/MCP.md](docs/MCP.md).
 - **Accounts.** Google and magic-link sign-in to save audits and like tools. An admin workspace reviews submissions and edits the catalogue.
 
 Everything renders server-side with long CDN caching, so the site is fast and cheap to run on a free Netlify and Supabase tier.

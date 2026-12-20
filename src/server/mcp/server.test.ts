@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { Client, StreamableHTTPClientTransport } from "@modelcontextprotocol/client";
 import { createMcpHandler } from "@modelcontextprotocol/server";
 import { buildCatalogue, type CatalogueTool } from "@/server/catalogue/catalogue";
+import { MCP_TOOLS } from "@/shared/mcp";
 import { createSeekSmartMcpServer } from "./server";
 
 // Drives the server through a real MCP client and the HTTP handler, in process
@@ -172,7 +173,8 @@ async function main() {
 
   assert.equal(client.getServerCapabilities()?.tools?.listChanged, false);
   const { tools } = await client.listTools();
-  assert.equal(tools.length, 7);
+  // The public /mcp page must list exactly what the server offers.
+  assert.deepEqual(tools.map(({ name }) => name).sort(), MCP_TOOLS.map(({ name }) => name).sort());
   for (const definition of tools) {
     assert.ok(definition.name.startsWith("seeksmart_"));
     assert.equal(definition.annotations?.readOnlyHint, true);

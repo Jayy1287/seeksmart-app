@@ -6,6 +6,7 @@ import { SplitReveal } from "@/components/motion/split-reveal";
 import { Stagger, StaggerItem } from "@/components/motion/stagger";
 import { DiscoverForm } from "@/features/discover/discover-form";
 import { DiscoveredJob } from "@/features/discover/discovered-job";
+import { McpCallout } from "@/features/mcp/mcp-callout";
 import { discover } from "@/server/catalogue/discover";
 import { getCatalogue } from "@/server/catalogue/snapshot";
 import { AUDIENCES, REGIONS } from "@/shared/catalogue";
@@ -127,6 +128,10 @@ export default async function DiscoverPage({ searchParams }: DiscoverPageProps) 
           </Link>
         </section>
       ) : null}
+
+      <section className="app-container pb-24 md:pb-32">
+        <McpCallout />
+      </section>
     </main>
   );
 }

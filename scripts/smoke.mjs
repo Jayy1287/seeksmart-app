@@ -12,6 +12,7 @@ const paths = [
   "/discover?q=chase+unpaid+invoices",
   "/use-cases/customer-support",
   "/methodology",
+  "/mcp",
   "/sitemap.xml",
   "/robots.txt",
   "/feedback",

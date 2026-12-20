@@ -13,13 +13,15 @@ redirects.
 
 ## Connect
 
-**Claude (web and desktop):** Settings, Connectors, Add custom connector, then
-paste the URL.
+The same steps, with copy buttons, are at <https://www.seeksmart.in/mcp>.
+
+**Claude (web and desktop):** open <https://claude.ai/customize/connectors>, choose Add,
+then Add custom connector. Paste the URL, continue, pick No sign-in and add it.
 
 **Claude Code:**
 
 ```bash
-claude mcp add --transport http seeksmart https://www.seeksmart.in/api/mcp
+claude mcp add --transport http --scope user seeksmart https://www.seeksmart.in/api/mcp
 ```
 
 **Clients with a JSON config:**

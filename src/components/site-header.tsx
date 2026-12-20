@@ -66,7 +66,7 @@ export function SiteHeader() {
 
           <nav
             aria-label="Main"
-            className="ml-6 hidden items-center lg:flex"
+            className="ml-6 hidden items-center xl:flex"
             onMouseLeave={() => setHovered(null)}
           >
             {navigationLinks.map((link) => {
@@ -74,7 +74,7 @@ export function SiteHeader() {
               return (
                 <Link
                   aria-current={active ? "page" : undefined}
-                  className="nav-link isolate"
+                  className="nav-link isolate whitespace-nowrap"
                   data-active={active ? "true" : undefined}
                   href={link.href}
                   key={link.href}
@@ -102,7 +102,7 @@ export function SiteHeader() {
           <div className="ml-auto flex items-center gap-1.5">
             <CommandPalette trigger="header" />
             {isSignedIn ? (
-              <div className="hidden items-center gap-1 lg:flex">
+              <div className="hidden items-center gap-1 xl:flex">
                 {isAdmin ? (
                   <Link className="nav-link" href="/admin">
                     Admin
@@ -121,7 +121,7 @@ export function SiteHeader() {
                 </button>
               </div>
             ) : (
-              <Link className="nav-link hidden lg:inline-flex" href="/login">
+              <Link className="nav-link hidden xl:inline-flex" href="/login">
                 Sign in
               </Link>
             )}
@@ -132,7 +132,7 @@ export function SiteHeader() {
             <button
               aria-expanded={menuOpen}
               aria-label={menuOpen ? "Close menu" : "Open menu"}
-              className="relative flex h-10 w-10 items-center justify-center rounded-full lg:hidden"
+              className="relative flex h-10 w-10 items-center justify-center rounded-full xl:hidden"
               onClick={() => setMenuOpen((open) => !open)}
               type="button"
             >
@@ -156,7 +156,7 @@ export function SiteHeader() {
         {menuOpen ? (
           <motion.div
             animate={{ clipPath: "inset(0 0 0% 0)" }}
-            className="fixed inset-x-0 bottom-0 top-0 -z-10 flex flex-col bg-paper px-4 pb-8 pt-24 lg:hidden"
+            className="fixed inset-x-0 bottom-0 top-0 -z-10 flex flex-col bg-paper px-4 pb-8 pt-24 xl:hidden"
             exit={{ clipPath: "inset(0 0 100% 0)" }}
             initial={reduce ? false : { clipPath: "inset(0 0 100% 0)" }}
             transition={{ duration: 0.6, ease }}
