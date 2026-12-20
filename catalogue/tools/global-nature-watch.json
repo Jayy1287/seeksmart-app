@@ -1,0 +1,73 @@
+{
+  "slug": "global-nature-watch",
+  "name": "Global Nature Watch",
+  "vendor": "World Resources Institute",
+  "websiteUrl": "https://www.globalnaturewatch.org/",
+  "slice": "geospatial-and-drones",
+  "categorySlug": "geospatial",
+  "shortDescription": "Free forest map, formerly Global Forest Watch, that emails you when satellites see trees being cleared in your area.",
+  "longDescription": "Global Nature Watch is the new name, from 2026, for Global Forest Watch, run by the World Resources Institute. You draw or pick an area, such as a village forest, park or supplier region, and subscribe to alerts when satellites detect clearing. Maps and dashboards show yearly tree loss, fires, concessions and protected land, and the Forest Watcher app takes alerts into the field. For parts of the tropics, a model suggests the likely cause, such as mining, road building or farming. Horizon, a preview version, lets people question the data in plain language and adds grassland. Communities, rangers, reporters, companies and governments use it. Alerts can be wrong or late, so check recent images or visit safely before accusing anyone.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It scans satellite passes around the world, classifies new clearing and notifies you about your own saved area. An assistant can explain deforestation but does not keep watch on a place.",
+    "assistantInstead": "For background reading on forest law or for drafting a complaint letter, an assistant with web search is enough."
+  },
+  "bestFor": "Community groups, park staff, journalists and buyers who need free warning of clearing across large or remote areas.",
+  "notFor": "Single garden trees, small city plots, or legal proof of who cleared land and whether they had permission.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "nonprofits",
+    "public-sector",
+    "agriculture-and-food",
+    "media-and-creators"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Cause labels were first published for the Amazon, Congo Basin and Indonesia only."
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "Free to use; the newer Horizon version is in preview. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "MapBiomas Alerta",
+    "Satelligence",
+    "Planet"
+  ],
+  "useCases": [
+    {
+      "slug": "geospatial-analysis",
+      "fitScore": 88,
+      "bestFor": "Continuous, free warning of forest loss anywhere, without mapping skills.",
+      "limitations": "Coarse detail means small clearings are missed, and alerts need confirming.",
+      "implementationNote": "Save one area, switch on email alerts, and verify the first five against recent images."
+    },
+    {
+      "slug": "climate-risk",
+      "fitScore": 66,
+      "bestFor": "Checking whether a supplier region has recent clearing or fires.",
+      "limitations": "Shows an area, not a full supplier or legal compliance record.",
+      "implementationNote": "Load plot boundaries from suppliers and keep dated screenshots with your own checks."
+    }
+  ],
+  "evidence": "Mongabay reported in December 2025 on its model that labels likely causes of clearing, built with Wageningen University; WRI says millions of people use its free data to watch over 600 million hectares.",
+  "sources": [
+    "https://www.globalnaturewatch.org/",
+    "https://www.wri.org/news/release-global-forest-watch-becomes-global-nature-watch-expanding-cover-more-land-ecosystems",
+    "https://www.globalforestwatch.org/blog/data-and-tools/gfw-now-global-nature-watch/",
+    "https://news.mongabay.com/2025/12/real-time-deforestation-alerts-get-an-ai-boost-to-identify-the-causes"
+  ],
+  "checkedAt": "2026-12-20"
+}

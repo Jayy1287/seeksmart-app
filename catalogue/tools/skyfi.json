@@ -1,0 +1,73 @@
+{
+  "slug": "skyfi",
+  "name": "SkyFi",
+  "vendor": "SkyFi",
+  "websiteUrl": "https://skyfi.com/",
+  "slice": "geospatial-and-drones",
+  "categorySlug": "geospatial",
+  "shortDescription": "Lets anyone buy a satellite photo of a place, book a new one, or order an automated count or change check on it.",
+  "longDescription": "SkyFi is a shop for commercial satellite and aerial images. You mark an area on a web or phone map, see the price at once, then buy an existing picture or ask for a satellite to take a new one. Radar images work at night and through cloud. Extra analysis can be ordered on top, including object detection, change detection, stockpile measurement, oil storage estimates and surface height models. It draws on more than 50 image partners, among them Planet, Iceye and Vantor, and developers can order through an API. Users range from individuals to energy, insurance, mining and defence organisations. Automated findings are indications, so important ones should be checked by an image analyst or on the ground.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It sells licensed recent images and can point a satellite at a chosen place on request. An assistant has no access to those commercial archives and cannot commission a new picture.",
+    "assistantInstead": "For an old or general view, free Google Earth history or Copernicus images are enough, and an assistant can explain how to find them."
+  },
+  "bestFor": "People who need one recent, dated picture of a place they cannot visit, without a contract or a mapping team.",
+  "notFor": "Continuous monitoring of thousands of sites, or anyone who needs to identify people or number plates, which satellites cannot show.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "insurance-operations",
+    "energy-and-utilities",
+    "media-and-creators",
+    "construction-and-engineering"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Per order, no contract: archive optical images from $15, a new optical image from $200, radar from $450, aerial from $35, analytics from $5. Open multispectral images are free. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Planet",
+    "UP42",
+    "Mapflow"
+  ],
+  "useCases": [
+    {
+      "slug": "geospatial-analysis",
+      "fitScore": 87,
+      "bestFor": "Getting a dated high-resolution picture of one site, with optional change or object analysis.",
+      "limitations": "Cost rises quickly with area and repeat orders, and cloud can spoil optical images.",
+      "implementationNote": "Search the archive first; commission a new image only if nothing recent enough exists, and use radar for cloudy places."
+    },
+    {
+      "slug": "fact-checking-and-verification",
+      "fitScore": 71,
+      "bestFor": "Checking whether a reported building, fire or ship was really there on a given date.",
+      "limitations": "Shows the scene from above only; interpretation needs training and a second source.",
+      "implementationNote": "Record the capture date and provider with every image you publish, and check the licence."
+    }
+  ],
+  "evidence": "Via Satellite reported a $12.7 million funding round in January 2026 and a network of more than 50 image partners; DNV, the assurance company, invested through its venture arm.",
+  "sources": [
+    "https://skyfi.com/",
+    "https://skyfi.com/en/pricing",
+    "https://www.satellitetoday.com/finance/2026/01/15/skyfi-raises-13m-in-series-a-round-to-expand-satellite-imagery-access/",
+    "https://www.dnv.com/news/2026/dnvventures-invest-in-SkyFi/"
+  ],
+  "checkedAt": "2026-12-20"
+}

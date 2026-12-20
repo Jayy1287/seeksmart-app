@@ -1,0 +1,67 @@
+{
+  "slug": "mapflow",
+  "name": "Mapflow",
+  "vendor": "Geoalert",
+  "websiteUrl": "https://mapflow.ai/",
+  "slice": "geospatial-and-drones",
+  "categorySlug": "geospatial",
+  "shortDescription": "Draws buildings, roads and trees from satellite, aerial or drone images as editable map layers, in a browser or QGIS.",
+  "longDescription": "Mapflow runs trained image models over an area you draw or a photo you upload. Ready models outline each building, trace a connected road network and map tree cover; models for solar panels, pools, field boundaries and construction sites are connected on request. Results come back as vector layers that can be corrected in ordinary mapping software or downloaded as GeoJSON. Work can be done in the browser, inside QGIS or through an API, and a beta chat agent sets up jobs from a written request. The Canadian Wildlife Service used it to map farm fields across Prince Edward Island, and Arup ecologists use it for habitat mapping. Someone should check outlines against the image before they support a legal, safety or payment decision.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It applies segmentation models to georeferenced imagery across whole towns and returns correctly located polygons. An assistant can describe a picture but will not reliably outline thousands of buildings in map coordinates.",
+    "assistantInstead": "If OpenStreetMap already covers your area, download that data free and ask an assistant to help you load and count it."
+  },
+  "bestFor": "Planners, ecologists, charities and survey firms that need a base map of a place where existing maps are missing or old.",
+  "notFor": "Anyone needing survey-grade boundaries, daily alerts about change, or objects too small to see in the available imagery.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "nonprofits",
+    "construction-and-engineering",
+    "science-and-academia"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 100,
+  "pricingNote": "Free account with 250 credits, 25 km2 limit and no downloads. Pay-as-you-go credits from $50; Teams $100 a month for 1,300 credits; Premium $300. Buildings cost 10 credits per km2 plus imagery. Checked 2026-12-20.",
+  "integrations": [
+    "QGIS"
+  ],
+  "alternatives": [
+    "FlyPix AI",
+    "SkyFi",
+    "Google Earth Engine"
+  ],
+  "useCases": [
+    {
+      "slug": "geospatial-analysis",
+      "fitScore": 85,
+      "bestFor": "Extracting buildings, roads and tree cover over towns or regions without writing code.",
+      "limitations": "Outlines need checking, and the default imagery may be older than you expect.",
+      "implementationNote": "Test one square kilometre you know well, then compare the count and shapes by hand before buying more credits."
+    }
+  ],
+  "evidence": "A 2024 peer-reviewed comparison tested its building outlines and found two conventional methods more accurate, so it is fast but needs checking; Arup and the Canadian Wildlife Service are named users.",
+  "sources": [
+    "https://mapflow.ai/",
+    "https://mapflow.ai/pricing",
+    "https://docs.mapflow.ai/userguides/pipelines.html",
+    "https://isprs-annals.copernicus.org/articles/X-4-2024/59/2024/"
+  ],
+  "checkedAt": "2026-12-20"
+}

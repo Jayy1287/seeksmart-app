@@ -1,0 +1,68 @@
+{
+  "slug": "skyspecs",
+  "name": "SkySpecs",
+  "vendor": "SkySpecs",
+  "websiteUrl": "https://skyspecs.com/",
+  "slice": "geospatial-and-drones",
+  "categorySlug": "geospatial",
+  "shortDescription": "Drones that photograph wind turbine blades on their own in about 15 minutes, with damage graded and repairs tracked.",
+  "longDescription": "SkySpecs inspects wind turbines for their owners and operators. A crew brings a self-flying drone that photographs every blade surface in about 15 minutes on land, and a small rover films the inside of blades where hidden faults start. Images go into its blade management software, where damage is categorised by type and severity and can be compared from year to year. The same system handles work orders, repair suppliers, drivetrain monitoring and budgets, and the company also offers solar site and transmission line inspections. EDF UK used it at the Teesside offshore wind farm and ScottishPower Renewables at East Anglia ONE. Blade engineers should confirm serious findings before a turbine is stopped or repaired.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It collects consistent close-up images of blades that people would otherwise climb to see, then grades the damage by type and severity. An assistant has neither the images nor the past records.",
+    "assistantInstead": "To understand a blade report you already have, or to draft questions for a repair contractor, an assistant is enough."
+  },
+  "bestFor": "Wind farm owners and operators who need regular blade records for repair planning, warranty claims or insurance.",
+  "notFor": "A single small or farm turbine, or general building and bridge inspection.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Field teams are needed on site; the company reports inspections in 30 countries."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; no price shown. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Aerones",
+    "Perceptual Robotics",
+    "Sulzer Schmid"
+  ],
+  "useCases": [
+    {
+      "slug": "drone-inspection",
+      "fitScore": 90,
+      "bestFor": "Regular inspection of wind turbine blades, inside and out.",
+      "limitations": "Built for wind first; other assets are a newer sideline.",
+      "implementationNote": "Inspect before the warranty ends and keep the same image set each year so growth in damage is visible."
+    },
+    {
+      "slug": "predictive-maintenance",
+      "fitScore": 70,
+      "bestFor": "Combining blade damage records with drivetrain monitoring to time repairs.",
+      "limitations": "Useful mainly to larger wind portfolios with their data in order.",
+      "implementationNote": "Load past inspection reports first so that trends do not start from zero."
+    }
+  ],
+  "evidence": "Vendor sources only: a named ScottishPower Renewables project lead described joining offshore inspections at East Anglia ONE, and EDF UK reported 25 turbines inspected in one day at Teesside.",
+  "sources": [
+    "https://skyspecs.com/",
+    "https://skyspecs.com/inspections/",
+    "https://skyspecs.com/about/",
+    "https://skyspecs.com/blog/offshore-wind-inspections-2025/"
+  ],
+  "checkedAt": "2026-12-20"
+}

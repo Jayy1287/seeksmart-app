@@ -1,0 +1,69 @@
+{
+  "slug": "drive-chart",
+  "name": "DRIVE CHART",
+  "vendor": "GO Drive",
+  "websiteUrl": "https://drive-chart.com/",
+  "slice": "geospatial-and-drones",
+  "categorySlug": "logistics-and-supply-chain",
+  "shortDescription": "Japanese fleet camera service that spots missed stops, glancing away and tailgating, and reports on each driver.",
+  "longDescription": "DRIVE CHART is a driving safety service for Japanese taxis, lorries and company cars. Separate cameras face the road and the driver. The device warns at once about looking away, drowsiness, short following distance and possible collision. Afterwards it reports risky habits such as failing to stop fully at a stop line, speeding and harsh steering, with video of each scene. Recognising the driver's face, or a card, keeps records straight when a vehicle is shared. Drivers and managers see reports in a browser, and a support team helps the firm set rules and targets. Yoshida Kaiun, a haulier, fitted it to its fleet. Managers should watch the scene with the driver before drawing conclusions.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It compares road video, location and driver attention to catch habits like rolling through stop lines on Japanese roads. An assistant has no camera in the vehicle and no driving record.",
+    "assistantInstead": "For preparing a morning safety talk or translating accident forms, an assistant is enough."
+  },
+  "bestFor": "Japanese taxi firms, hauliers and sales fleets that want guided help to cut accidents, not just a recorder.",
+  "notFor": "Fleets outside Japan, private motorists, or firms wanting a month-to-month deal.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "travel-and-tourism",
+    "automotive-and-mobility"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Japan only; the service and support are in Japanese."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. Buy the device and pay a lower monthly fee on a one-year contract, or rent with no upfront cost for two years; data charges are included. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Netradyne",
+    "Samsara"
+  ],
+  "useCases": [
+    {
+      "slug": "vehicle-and-fleet-safety",
+      "fitScore": 86,
+      "bestFor": "Japanese fleets that need local road rules, local support and shared-vehicle driver records.",
+      "limitations": "Japan only, and the accident results come from a customer survey run by the company.",
+      "implementationNote": "Pick one habit, such as full stops at stop lines, and track it for three months."
+    },
+    {
+      "slug": "east-asia-business-operations",
+      "fitScore": 70,
+      "bestFor": "Running the safety side of a transport business in Japan.",
+      "limitations": "Covers driving safety, not dispatch or payroll.",
+      "implementationNote": "Ask about subsidies, which the company says it supports."
+    }
+  ],
+  "evidence": "Vendor sources only: in a 2026 survey of 148 customers, 84 percent reported fewer accidents or fewer serious accidents after fitting it, though taking part was voluntary.",
+  "sources": [
+    "https://drive-chart.com/",
+    "https://prtimes.jp/main/html/rd/p/000000025.000166508.html",
+    "https://www.lnews.jp/2026/01/s0107602.html"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "netradyne-driveri",
+  "name": "Netradyne Driver-i",
+  "vendor": "Netradyne",
+  "websiteUrl": "https://www.netradyne.com/",
+  "slice": "geospatial-and-drones",
+  "categorySlug": "logistics-and-supply-chain",
+  "shortDescription": "Vehicle camera that scores the whole drive and credits good driving as well as warning about risky moments.",
+  "longDescription": "Driver-i is a fleet camera that analyses all driving time on the device instead of only saving clips after a hard brake. It warns the driver about distraction, close following, speeding or missed stop signs, and builds a score that also rises for good driving. Managers get video evidence, automatic coaching and, if wanted, tracking, fuel and maintenance records. An added sensor watches for drowsiness, and up to four extra cameras can be connected. It is sold in North America, India, Britain, Germany, Australia and other markets. Amazon delivery fleets, Nestlé India and Domino's franchises use it. Tell drivers what is recorded and why, and have a person review events before any penalty.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It interprets road signs, following distance and driver attention through the entire journey on the camera itself. An assistant cannot observe a drive or correct it while it is happening.",
+    "assistantInstead": "For a one-off driver refresher or a plain summary of road rules, an assistant is enough."
+  },
+  "bestFor": "Delivery, haulage and bus fleets where drivers distrust cameras and the firm wants to reward safe driving.",
+  "notFor": "Firms that mainly need dispatch or accounting links, very small fleets, or workplaces where cab video is not acceptable.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "travel-and-tourism",
+    "retail-and-hospitality",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "north-america",
+      "south-asia",
+      "uk-ireland",
+      "europe",
+      "australia-nz",
+      "middle-east-north-africa",
+      "east-asia"
+    ],
+    "note": "Local sites exist for these markets; driver monitoring rules differ by country."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; no price shown. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Samsara",
+    "Lytx",
+    "Motive"
+  ],
+  "useCases": [
+    {
+      "slug": "vehicle-and-fleet-safety",
+      "fitScore": 88,
+      "bestFor": "Fair driver scoring and coaching based on the whole journey, not just incidents.",
+      "limitations": "Safety is its strength; wider fleet management is newer, and results quoted come from customers and the vendor.",
+      "implementationNote": "Share scores with drivers for a month before managers use them, and correct wrong alerts openly."
+    }
+  ],
+  "evidence": "Business Fleet reported in 2026 that a Domino's franchisee with over 600 cameras saw at-fault crashes fall 66 percent in the first quarter; the figure comes from the vendor and customer.",
+  "sources": [
+    "https://www.netradyne.com/",
+    "https://www.netradyne.com/in",
+    "https://www.businessfleet.com/news/netradyne-delivers-66-reduction-in-at-fault-crashes-across-dominos-franchise-network",
+    "https://techcrunch.com/2025/01/17/netradyne-snags-90m-at-1-25b-valuation-to-expand-smart-dashcams-for-commercial-fleets"
+  ],
+  "checkedAt": "2026-12-20"
+}

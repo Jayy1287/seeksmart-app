@@ -1,0 +1,67 @@
+{
+  "slug": "hibimikke",
+  "name": "Hibimikke",
+  "vendor": "Fujifilm",
+  "websiteUrl": "https://www.fujifilm.com/jp/ja/business/inspection/infraservice/hibimikke",
+  "slice": "geospatial-and-drones",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Finds and measures cracks in photos of concrete bridges and tunnels, then exports them as drawings (Japanese service).",
+  "longDescription": "Hibimikke is Fujifilm's crack detection service for bare concrete. An inspector photographs a bridge pier, deck, tunnel lining, dam or culvert with a good camera or drone and uploads the overlapping pictures. The software joins them into one flat image, marks each crack, estimates its width and can also flag spalling, exposed rebar and water leaks. Results can be corrected on screen and exported to CAD with separate layers for each crack width. It is listed in the Japanese transport ministry's catalogue of inspection support technology, and Fujifilm says more than 1,800 organisations use it. It does not work on painted or tiled walls. A qualified inspector must confirm the cracks and decide what they mean.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It stitches dozens of photos to scale and traces hairline cracks with width classes into CAD layers, using a model trained on large numbers of damage images. An assistant cannot measure crack widths reliably.",
+    "assistantInstead": "To learn whether one crack in a wall looks worrying, an assistant can suggest questions to put to a structural engineer."
+  },
+  "bestFor": "Japanese inspection firms and councils that must record cracks on bridges and tunnels, including small contractors with few jobs.",
+  "notFor": "Painted, tiled or plastered buildings, Mac or phone users, and teams that cannot work in Japanese.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "construction-and-engineering",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "east-asia"
+    ],
+    "note": "Japanese-language service built around Japanese inspection rules; Windows only."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No set-up or account fee. Up to 400 yen per image for cracks and up to 800 yen for chalk marks, before tax, with volume discounts; a preview is shown before paying. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Bentley iTwin",
+    "DroneDeploy"
+  ],
+  "useCases": [
+    {
+      "slug": "drone-inspection",
+      "fitScore": 86,
+      "bestFor": "Turning drone or camera photos of bare concrete into measured crack drawings.",
+      "limitations": "Needs sharp, overlapping photos and bare concrete; it does not supply the drone.",
+      "implementationNote": "Photograph one pier with at least 30 percent overlap and compare the result with a hand sketch."
+    },
+    {
+      "slug": "visual-inspection",
+      "fitScore": 72,
+      "bestFor": "Recording cracks on dams, culverts and unpainted concrete buildings.",
+      "limitations": "Not suited to factory lines or to painted and tiled surfaces.",
+      "implementationNote": "Check camera resolution against the photo guide before the site day."
+    }
+  ],
+  "evidence": "The Japanese transport ministry's March 2026 technology catalogue lists it for automatic crack detection and width measurement on bridges; Fujifilm reports use by over 1,800 organisations.",
+  "sources": [
+    "https://www.fujifilm.com/jp/ja/business/inspection/infraservice/hibimikke",
+    "https://www.fujifilm.com/jp/ja/business/inspection/infraservice/hibimikke/price",
+    "https://www.mlit.go.jp/road/sisaku/inspection-support/pdf/c/BR010024.pdf"
+  ],
+  "checkedAt": "2026-12-20"
+}

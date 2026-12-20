@@ -1,0 +1,68 @@
+{
+  "slug": "uveye",
+  "name": "UVeye",
+  "vendor": "UVeye",
+  "websiteUrl": "https://uveye.com/",
+  "slice": "geospatial-and-drones",
+  "categorySlug": "manufacturing-and-engineering",
+  "shortDescription": "Drive-through camera arch that checks a vehicle for tyre wear, leaks, rust and body damage in seconds.",
+  "longDescription": "UVeye installs camera arches that a car, van or truck drives through slowly. Cameras under, beside and above the vehicle take thousands of pictures, and trained models look for worn or mismatched tyres, leaks, cracks, rust, dents and scratches. Staff get a dated photo report to show a customer, settle a damage dispute or send a vehicle for repair before it goes out. Dealerships, rental firms, auctions, ports and delivery fleets use it; Amazon, Hertz and General Motors were named by FreightWaves. A version for heavy trucks and buses covers a 17-point check. A mechanic must confirm safety faults, and customers charged for damage should be shown the evidence and have a way to dispute it.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It captures the underside, tyres and bodywork of each passing vehicle with fixed cameras and compares them automatically. An assistant only sees the few photos somebody thinks to take.",
+    "assistantInstead": "For one car, a mechanic or a few phone photos and an assistant to explain the jargon will do."
+  },
+  "bestFor": "Dealers, rental sites, delivery depots and truck fleets with many vehicles passing one gate each day.",
+  "notFor": "Small garages or fleets spread across many sites, because each location needs equipment and space.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "automotive-and-mobility",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Offices in the United States, Israel and the United Kingdom; installation elsewhere needs checking."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed; hardware is installed at each site and no price is shown. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Ravin AI",
+    "Tractable",
+    "Inspektlabs"
+  ],
+  "useCases": [
+    {
+      "slug": "vehicle-and-fleet-safety",
+      "fitScore": 86,
+      "bestFor": "Checking every vehicle at a depot or dealership gate for tyre, underbody and body faults.",
+      "limitations": "Fixed hardware at each site; it inspects vehicles and does nothing about driving behaviour.",
+      "implementationNote": "Run it beside manual checks for a month and record what each one misses."
+    },
+    {
+      "slug": "visual-inspection",
+      "fitScore": 76,
+      "bestFor": "Spotting defects and transit damage on finished vehicles at factories and ports.",
+      "limitations": "Made for whole vehicles, not for parts on a general production line.",
+      "implementationNote": "Agree in advance which marks count as damage and who signs off disputes."
+    }
+  ],
+  "evidence": "FreightWaves reported in October 2025 that Amazon is putting it into its delivery network and that Hertz, General Motors and hundreds of dealerships use it.",
+  "sources": [
+    "https://uveye.com/",
+    "https://uveye.com/fleets/",
+    "https://www.freightwaves.com/news/uveye-expands-ai-vehicle-inspections-to-heavy-duty-fleets"
+  ],
+  "checkedAt": "2026-12-20"
+}

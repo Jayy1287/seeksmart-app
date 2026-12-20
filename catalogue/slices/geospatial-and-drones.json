@@ -1,0 +1,200 @@
+{
+  "slice": "geospatial-and-drones",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most here by looking at far more pictures than people can: scanning satellite images for change, grading blades, bridges and roads, and warning a driver before a crash. It finds and sorts; it does not decide whether a bridge is safe, who cleared a forest or whether a driver was at fault. Much of the proof comes from sellers, so a small side-by-side trial matters more than any accuracy claim.",
+  "useCases": [
+    {
+      "slug": "geospatial-analysis",
+      "outcome": "A dated, mapped record of what is on the ground and what has changed, without visiting every place.",
+      "painPoints": [
+        "Sites are too many, too far or too dangerous to visit often",
+        "Existing maps are missing or years out of date",
+        "Changes such as clearing, building or road damage are noticed too late"
+      ],
+      "requiredInputs": [
+        "A clear boundary or list of places",
+        "The size of the smallest thing you need to see",
+        "Someone who knows the ground to check a sample"
+      ],
+      "successMetrics": [
+        "Share of flagged changes confirmed on the ground",
+        "Days between a change and someone knowing",
+        "Staff hours per square kilometre mapped"
+      ],
+      "implementationSteps": [
+        "Write down the one question the map must answer",
+        "Try free sources on a place you know well",
+        "Buy sharper images or analysis only where the free view is too coarse",
+        "Check a sample on the ground before acting"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-4 weeks",
+      "asks": [
+        "Can I see what my land looked like a few years ago?",
+        "Someone is cutting down trees near our village and we find out too late",
+        "I need a recent picture from above of a place I can't get to",
+        "How do I count all the houses in this district when there is no proper map?",
+        "Our roads are full of potholes and I don't know which to fix first",
+        "Is there a way to tell if boats are fishing inside our reserve at night?",
+        "The neighbour has built over the boundary and I want to show when",
+        "Did that building really get destroyed like the post says?"
+      ]
+    },
+    {
+      "slug": "drone-inspection",
+      "outcome": "Close, repeatable pictures of structures with likely faults marked, so fewer people climb, hang from ropes or enter tanks.",
+      "painPoints": [
+        "Climbing, rope work and confined spaces put people at risk",
+        "Shutting a road, tank or turbine for inspection costs more than the inspection",
+        "Thousands of photos come back and nobody has time to go through them"
+      ],
+      "requiredInputs": [
+        "A list or map of assets with access permission",
+        "A qualified drone pilot and flight approval",
+        "A competent engineer to confirm findings"
+      ],
+      "successMetrics": [
+        "Hours people spend at height or inside confined spaces",
+        "Cost and downtime per asset inspected",
+        "Share of marked faults confirmed by an engineer"
+      ],
+      "implementationSteps": [
+        "Choose one asset type with a recent manual inspection",
+        "Fly it with a contractor and compare the findings",
+        "Agree the photo list, fault grades and who signs off",
+        "Buy equipment only if repeat work justifies it"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-3 months",
+      "asks": [
+        "I need to check the roof but I don't want anyone going up there",
+        "How can we look inside the tank without sending a man in?",
+        "We close the road every time we check the bridge and people complain",
+        "There are cracks in the concrete and I need to know if they are getting bigger",
+        "Climbing the turbine takes a whole day for one",
+        "I've got hundreds of photos of pylons and no time to look at them",
+        "Is there a flying camera that can go down a sewer?",
+        "After a storm we have no idea which poles are damaged"
+      ]
+    },
+    {
+      "slug": "vehicle-and-fleet-safety",
+      "outcome": "Fewer crashes and breakdowns, with fair evidence when something goes wrong.",
+      "painPoints": [
+        "Managers hear about bad habits only after a crash",
+        "It is one driver's word against another's in a claim",
+        "Worn tyres, leaks and damage get past hurried daily checks"
+      ],
+      "requiredInputs": [
+        "A list of vehicles, routes and past incidents",
+        "Written camera rules agreed with drivers and checked against privacy law",
+        "A manager with time to review events and coach"
+      ],
+      "successMetrics": [
+        "Collisions per million kilometres",
+        "Cost of claims per vehicle",
+        "Roadside breakdowns and failed checks"
+      ],
+      "implementationSteps": [
+        "Record a baseline of crashes, claims and defects",
+        "Agree with drivers what is filmed, who sees it and for how long",
+        "Trial ten vehicles for two to three months",
+        "Review wrong alerts, then decide whether to widen"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-3 months",
+      "asks": [
+        "My drivers keep having little bumps and nobody owns up",
+        "The other driver says it was our van's fault and I can't prove it wasn't",
+        "I'm worried one of my lads is on the phone while driving",
+        "How do I stop drivers nodding off on night runs?",
+        "Our insurance has gone up again because of crashes",
+        "The van came back scratched and I don't know who did it",
+        "We keep getting flat tyres and breakdowns that someone should have spotted",
+        "I want to reward the good drivers, not just tell off the bad ones"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "warn-drivers-before-a-crash",
+      "name": "Warn drivers before a crash",
+      "description": "Fit cameras that speak up when a driver is distracted, tired or too close, and use short clips for fair coaching.",
+      "painPoint": "Most firms learn about risky driving only after a collision or complaint.",
+      "expectedBenefit": "Fewer collisions and quicker settlement of disputed claims, if managers actually coach on what they see.",
+      "startingPoint": "Trial road-facing cameras on ten vehicles and agree the privacy rules with drivers first.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "2-3 months",
+      "successMetrics": [
+        "Collisions per million kilometres",
+        "Claims cost per vehicle",
+        "Alerts drivers dispute as wrong"
+      ],
+      "businessFunction": "production-and-field",
+      "industries": [
+        "manufacturing-and-logistics",
+        "travel-and-tourism",
+        "public-sector",
+        "construction-and-engineering"
+      ],
+      "useCases": [
+        "vehicle-and-fleet-safety"
+      ]
+    },
+    {
+      "slug": "inspect-without-climbing",
+      "name": "Inspect structures without climbing or entering",
+      "description": "Use a drone and trained image analysis to check blades, bridges, poles and tanks, with an engineer confirming the faults.",
+      "painPoint": "Manual inspection is slow, risky and often means closing the asset.",
+      "expectedBenefit": "Less time at height and in confined spaces, and pictures that can be compared year on year.",
+      "startingPoint": "Hire a contractor to fly one asset you have just inspected by hand, then compare results.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "HIGH",
+      "timeToValue": "1-3 months",
+      "successMetrics": [
+        "Hours worked at height or in confined spaces",
+        "Downtime per inspection",
+        "Faults confirmed by an engineer"
+      ],
+      "businessFunction": "production-and-field",
+      "industries": [
+        "energy-and-utilities",
+        "construction-and-engineering",
+        "public-sector"
+      ],
+      "useCases": [
+        "drone-inspection",
+        "predictive-maintenance"
+      ]
+    },
+    {
+      "slug": "watch-land-from-above",
+      "name": "Watch land and roads you cannot visit often",
+      "description": "Set up satellite alerts for remote land, or record road condition from vehicles already on their rounds.",
+      "painPoint": "Damage and clearing are found weeks or months late because nobody passes by.",
+      "expectedBenefit": "Earlier notice, and a dated record to support budgets, complaints or investigations.",
+      "startingPoint": "Save one area in a free forest or sea map and check the first few alerts yourself.",
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "successMetrics": [
+        "Days from change to response",
+        "Share of alerts confirmed"
+      ],
+      "businessFunction": "production-and-field",
+      "industries": [
+        "public-sector",
+        "nonprofits",
+        "agriculture-and-food"
+      ],
+      "useCases": [
+        "geospatial-analysis"
+      ]
+    }
+  ],
+  "gaps": "No current, independent like-for-like accuracy test of fleet cameras was found; crash figures come from sellers or their customers. Most drone and fleet products hide prices. Strong choices built in Africa, Latin America or Southeast Asia with English buying information were not found; MapBiomas Alerta (Brazil) and SatSure (India) looked promising but were not researched fully. Raptor Maps for solar sites, Nearmap for United States property images and FlyPix AI, whose price page could not be read, also deserve a later look. A cheap, proven crack-checking tool for painted or tiled buildings is missing."
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "flyability-elios",
+  "name": "Flyability Elios 3",
+  "vendor": "Flyability",
+  "websiteUrl": "https://www.flyability.com/",
+  "slice": "geospatial-and-drones",
+  "categorySlug": "geospatial",
+  "shortDescription": "Caged drone that flies inside tanks, sewers and boilers so that nobody has to enter, mapping the space in 3D as it goes.",
+  "longDescription": "Elios 3 is a small drone in a protective cage that can bump into walls and recover. It works where there is no satellite signal or light, building a live 3D map with laser scanning so the pilot knows where it is and where each picture was taken. Add-ons measure metal thickness by ultrasound, radiation or flammable gas, and an autonomous scanning mode flies a set pattern for mapping. The Inspector software then places findings on the 3D model and produces a PDF report. Operators use it in storage tanks, ship holds, power station boilers, mines and sewers; Maryland's highway administration bought one for pipes and stockpiles. Certified inspectors must still interpret the data, and some rules still require a person to enter.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "professional-output"
+    ],
+    "why": "It physically goes into dark, enclosed and contaminated spaces and returns located video, laser maps and thickness readings. An assistant has no way to see inside a sealed tank.",
+    "assistantInstead": "For writing the confined space risk assessment or summarising a past inspection report, an assistant is enough."
+  },
+  "bestFor": "Owners and inspection contractors dealing with tanks, boilers, sewers, ship holds or mine voids that are dangerous to enter.",
+  "notFor": "Outdoor roofs, bridges in strong wind, or occasional jobs where hiring a drone contractor costs far less than buying.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "energy-and-utilities",
+    "manufacturing-and-logistics",
+    "construction-and-engineering",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Sold through distributors, so support varies by country."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price published; bought or tested through Flyability and its distributors. Checked 2026-12-20.",
+  "integrations": [
+    "WinCan"
+  ],
+  "alternatives": [
+    "Skydio R10",
+    "Terra Drone"
+  ],
+  "useCases": [
+    {
+      "slug": "drone-inspection",
+      "fitScore": 88,
+      "bestFor": "Looking inside tanks, boilers, sewers and tunnels without sending people in.",
+      "limitations": "Specialised and costly; it finds and locates faults but does not judge them automatically.",
+      "implementationNote": "Ask a distributor to fly one real asset beside your normal inspection, then compare findings and downtime."
+    }
+  ],
+  "evidence": "Offshore Magazine reported in February 2025 that two of its drones inspected 63 offshore tanks in two weeks; Bureau Veritas, a ship classification body, has a collaboration with the company.",
+  "sources": [
+    "https://www.flyability.com/",
+    "https://www.flyability.com/elios-3",
+    "https://www.flyability.com/blog/maryland-dot-drone-inspections",
+    "https://www.flyability.com/news/flyability-and-bureau-veritas-collaboration-ut-drones",
+    "https://www.offshore-mag.com/resources/company/55271282/flyability"
+  ],
+  "checkedAt": "2026-12-20"
+}

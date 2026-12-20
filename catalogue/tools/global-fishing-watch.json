@@ -1,0 +1,71 @@
+{
+  "slug": "global-fishing-watch",
+  "name": "Global Fishing Watch",
+  "vendor": "Global Fishing Watch",
+  "websiteUrl": "https://globalfishingwatch.org/",
+  "slice": "geospatial-and-drones",
+  "categorySlug": "geospatial",
+  "shortDescription": "Free world map of fishing boats and other vessels, including ones spotted by satellite when their trackers are off.",
+  "longDescription": "Global Fishing Watch is a non-profit that publishes a free map of vessel activity at sea from 2012 to the present. Machine learning reads ship tracking signals to judge when a vessel is fishing, and scans satellite images for ships that are not broadcasting. Users can search for a vessel, filter by flag, date or area, see port visits and meetings between ships, load their own boundary and download a report. A separate Marine Manager tool helps those who run protected areas, and researchers can use an API. Governments, scientists, journalists, charities and seafood buyers use it. A detection is a lead, not proof of an offence; officials must confirm who the vessel is and what rules apply.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It combines years of vessel signals with detections from radar and optical satellites and classifies likely fishing. An assistant has no live ship positions and cannot find vessels that have gone silent.",
+    "assistantInstead": "For background on fishing rules, quotas or what a protected area is, an assistant with web search is enough."
+  },
+  "bestFor": "Marine park staff, fisheries officers, reporters and seafood buyers who want evidence of activity in a sea area at no cost.",
+  "notFor": "Navigation, search and rescue, or proving an offence alone. Very small boats are often missed.",
+  "audience": [
+    "individual",
+    "small-team",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "nonprofits",
+    "media-and-creators",
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREE",
+  "hasFreePlan": true,
+  "startingPrice": null,
+  "pricingNote": "The map is free. The API has its own access terms, so check them before commercial use. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Skylight",
+    "Windward"
+  ],
+  "useCases": [
+    {
+      "slug": "geospatial-analysis",
+      "fitScore": 84,
+      "bestFor": "Watching fishing and vessel activity inside a bay, reserve or national waters.",
+      "limitations": "Sea only; satellite detections arrive days later and some services have short gaps.",
+      "implementationNote": "Upload your boundary, run a report for the last year, then compare it with patrol logs."
+    },
+    {
+      "slug": "fact-checking-and-verification",
+      "fitScore": 74,
+      "bestFor": "Checking where a named ship went and whether it met another at sea.",
+      "limitations": "Tracking signals can be switched off or falsified, and vessel track downloads were paused when checked.",
+      "implementationNote": "Save the workspace link and cross-check with port records before naming a vessel."
+    }
+  ],
+  "evidence": "A 2025 study reported by Space.com used satellite radar and AI to check 1,380 marine protected areas and found no commercial fishing in 78.5 percent of them, an example of the method at scale.",
+  "sources": [
+    "https://globalfishingwatch.org/",
+    "https://globalfishingwatch.org/our-map/",
+    "https://globalfishingwatch.org/platform-update/",
+    "https://www.space.com/space-exploration/satellites/how-satellites-and-ai-are-helping-protect-earths-oceans-from-illegal-fishing"
+  ],
+  "checkedAt": "2026-12-20"
+}

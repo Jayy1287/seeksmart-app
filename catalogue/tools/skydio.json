@@ -1,0 +1,63 @@
+{
+  "slug": "skydio",
+  "name": "Skydio",
+  "vendor": "Skydio",
+  "websiteUrl": "https://www.skydio.com/",
+  "slice": "geospatial-and-drones",
+  "categorySlug": "geospatial",
+  "shortDescription": "Self-flying drones and docks that photograph power poles, substations and bridges on a schedule, with no pilot on site.",
+  "longDescription": "Skydio makes drones that steer themselves around obstacles using cameras rather than satellite positioning, which helps near live power lines and under bridges. With Asset Command, a utility loads its own list or map of poles, towers and substations and defines the photos each type needs. The drone then flies the route from a weatherproof dock or a field crew's case, tags each picture to the right asset and marks it inspected. Thermal and zoom cameras show hot joints and fine cracks, and 3D Scan captures a structure for modelling. American Electric Power and Veolia are named users. Engineers still judge the defects, often with separate image analysis software, and remote flights need approval from the aviation authority.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It physically flies close to structures, avoids wires and girders by itself, and files every image against the correct asset record. An assistant can comment on photos only after someone has taken them.",
+    "assistantInstead": "For a single roof or wall, hire a local drone pilot and use an assistant to help describe what the photos show."
+  },
+  "bestFor": "Utilities, transport departments and large sites that repeat the same inspections across hundreds of structures.",
+  "notFor": "One-off jobs, tight budgets, or buyers who want to mix drones from several makers; the system works best all from Skydio.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "energy-and-utilities",
+    "construction-and-engineering",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Flights beyond the pilot's sight need local aviation approval; Skydio's nationwide waiver covers the United States."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No prices published; drones, docks and software are sold by quote or through resellers. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "DroneDeploy",
+    "Percepto",
+    "Flyability"
+  ],
+  "useCases": [
+    {
+      "slug": "drone-inspection",
+      "fitScore": 91,
+      "bestFor": "Repeat inspection of power networks, substations and bridges without sending people up.",
+      "limitations": "Captures and sorts images; spotting defects may need another product and always needs an engineer.",
+      "implementationNote": "Start with one substation or circuit, agree the exact photo list, and apply for flight approval early."
+    }
+  ],
+  "evidence": "A Drone Girl reporter (travel paid by Skydio) ran a dock at a Florida utility site from Las Vegas in September 2026; American Electric Power credits drones with avoiding about 30 million customer outage minutes.",
+  "sources": [
+    "https://www.skydio.com/solutions/asset-inspection",
+    "https://www.skydio.com/software/asset-command",
+    "https://www.skydio.com/solutions/asset-inspection/faq",
+    "https://www.thedronegirl.com/2026/09/28/skydio-ascend-2026/amp/"
+  ],
+  "checkedAt": "2026-12-20"
+}

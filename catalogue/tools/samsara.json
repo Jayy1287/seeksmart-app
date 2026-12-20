@@ -1,0 +1,74 @@
+{
+  "slug": "samsara",
+  "name": "Samsara",
+  "vendor": "Samsara",
+  "websiteUrl": "https://www.samsara.com/",
+  "slice": "geospatial-and-drones",
+  "categorySlug": "logistics-and-supply-chain",
+  "shortDescription": "Lorry and van cameras that warn drivers of danger as it happens, tied to vehicle tracking, maintenance and driver hours.",
+  "longDescription": "Samsara fits cameras and trackers to vans, lorries, buses and plant, and shows the whole fleet in one system. The camera watches the road, and the driver if a dual model is chosen, and speaks a warning for tailgating, phone use, drowsiness, lane drift or someone stepping out. Managers see short clips of serious events, assign coaching and pull video when a claim is disputed. The same account covers live location, routes, vehicle checks, maintenance, trailers and United States driver hours records. Customers include the Memphis utility MLGW and many haulage and construction firms. Cab cameras record people at work, so consult drivers and check privacy law first, and have a manager review clips before any discipline.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "specialised-model",
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It watches the road and cab on every trip, warns within the moment and links the clip to the vehicle and driver record. An assistant is not in the cab and cannot act in time.",
+    "assistantInstead": "For writing a safe driving policy, a toolbox talk or an incident letter, an assistant is enough."
+  },
+  "bestFor": "Fleets that want cameras, tracking, maintenance and compliance from one supplier rather than several.",
+  "notFor": "One or two vehicles needing only a recorder, fleets wary of multi-part contracts, or firms unwilling to film staff.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "manufacturing-and-logistics",
+    "construction-and-engineering",
+    "public-sector",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "north-america",
+      "uk-ireland"
+    ],
+    "note": "Regional sites seen for the United States, Canada and the UK; ask about other countries and their camera rules."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "No price published; the site asks for fleet size, starting at 1 to 5 vehicles, and then quotes. Checked 2026-12-20.",
+  "integrations": [],
+  "alternatives": [
+    "Netradyne",
+    "Motive",
+    "Lytx",
+    "Geotab"
+  ],
+  "useCases": [
+    {
+      "slug": "vehicle-and-fleet-safety",
+      "fitScore": 89,
+      "bestFor": "Fleets wanting crash warnings, coaching and vehicle records in a single system.",
+      "limitations": "Quote-only pricing and a broad platform that smaller fleets may not fully use.",
+      "implementationNote": "Pilot ten vehicles with road-facing cameras, agree the rules on cab video with drivers, then widen."
+    },
+    {
+      "slug": "route-optimisation",
+      "fitScore": 68,
+      "bestFor": "Planning and tracking daily routes when vehicles already carry its trackers.",
+      "limitations": "Not the strongest planner for complex multi-drop work.",
+      "implementationNote": "Compare planned and actual stops for two weeks before changing driver rounds."
+    }
+  ],
+  "evidence": "Vendor analysis only: a 2025 study of more than 2,600 customer fleets, reported by FreightWaves, found crash rates 73 percent lower after 30 months with its full camera and coaching package.",
+  "sources": [
+    "https://www.samsara.com/products/cameras",
+    "https://www.samsara.com/pricing",
+    "https://www.freightwaves.com/news/ai-safety-solutions-see-73-reduction-in-crash-rates-samsara-report"
+  ],
+  "checkedAt": "2026-12-20"
+}
