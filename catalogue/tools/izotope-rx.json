@@ -1,7 +1,7 @@
 {
   "slug": "izotope-rx",
   "name": "iZotope RX",
-  "vendor": "iZotope",
+  "vendor": "iZotope (Boris FX)",
   "websiteUrl": "https://www.izotope.com/en/products/rx.html",
   "slice": "voice-and-audio",
   "categorySlug": "audio",
@@ -36,7 +36,7 @@
   "pricingType": "PAID",
   "hasFreePlan": false,
   "startingPrice": null,
-  "pricingNote": "One-off licence. The vendor's site refused automated reading; GearNews showed RX 12 Standard at $384 from one retailer. Elements costs less and Advanced far more. Checked 20 December 2026.",
+  "pricingNote": "One-off licences on iZotope's product page: RX 12 Elements $99, Standard $399 and Advanced $1,399. Owners of other iZotope products may pay less, and a subscription is also offered. Checked 20 December 2026.",
   "integrations": [
     "Pro Tools"
   ],
@@ -66,7 +66,9 @@
     "https://www.soundonsound.com/reviews/izotope-rx12-advanced",
     "https://www.gearnews.com/?p=249425",
     "https://www.musicradar.com/music-tech/izotope-upgrades-rx-with-a-film-focused-stem-separation-module-and-improved-machine-learning",
-    "https://www.production-expert.com/production-expert-1/dialogue-noise-reduction-shootout-2025-the-results"
+    "https://www.production-expert.com/production-expert-1/dialogue-noise-reduction-shootout-2025-the-results",
+    "https://www.izotope.com/en/products/rx.html",
+    "https://mixdownmag.com.au/news/boris-fx-acquires-izotope-bringing-rx-and-ozone-under-one-roof/"
   ],
   "checkedAt": "2026-12-20"
 }

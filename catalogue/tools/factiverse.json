@@ -60,10 +60,11 @@
       "implementationNote": "Agree the list of channels with editors and review it monthly for balance."
     }
   ],
-  "evidence": "Vendor sources only: its May 2026 case study quotes a named editor at the Swedish broadcaster SVT on using it to follow political parties on YouTube before the election.",
+  "evidence": "Vendor sources only: a 2024 paper by a Factiverse researcher and a Delft colleague says its live system caught all 30 claims PolitiFact checked in a US debate; its own case study quotes an SVT editor.",
   "sources": [
     "https://www.factiverse.ai/industries/media-and-research",
     "https://www.factiverse.ai/blog/how-svt-can-now-see-every-story-before-it-breaks",
-    "https://hellofuture.orange.com/en/factiverse-reliable-ai-fact-checking-in-more-than-100-languages"
+    "https://hellofuture.orange.com/en/factiverse-reliable-ai-fact-checking-in-more-than-100-languages",
+    "https://arxiv.org/html/2408.07448v2"
   ]
 }

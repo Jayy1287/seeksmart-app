@@ -65,11 +65,12 @@
       "implementationNote": "Use it for alerts and keep a specialist service if social research is central to your work."
     }
   ],
-  "evidence": "Vendor sources only: published customer accounts include New Zealand Rugby and Omaha Public Schools, and it reports being an AFR BOSS 2026 innovation finalist.",
+  "evidence": "A Mediaweek journalist who tried it briefly in July 2025 said it wrote a coverage report from a prompt in about a minute; the writer once worked for its founder, and the 600 clients cited are the company's figure.",
   "sources": [
     "https://truescope.com/pricing",
     "https://truescope.com/customers",
     "https://truescope.com/news/truescope-named-on-afr-2026-most-innovative-companies",
-    "https://truescope.com/news/telum-media-truescope-partnership"
+    "https://truescope.com/news/telum-media-truescope-partnership",
+    "https://mediaweek.com.au/ai-data/i-have-seen-the-future-of-media-monitoring-and-it-is-truescope"
   ]
 }

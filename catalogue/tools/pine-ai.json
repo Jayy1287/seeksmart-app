@@ -32,8 +32,8 @@
   },
   "pricingType": "FREEMIUM",
   "hasFreePlan": true,
-  "startingPrice": null,
-  "pricingNote": "Free tier with a 25% fee on confirmed bill savings and a temporary card hold. Plus is shown at $99.90 a month billed annually; a May 2026 report gave plans from $30 a month. Checked 19 December 2026.",
+  "startingPrice": 99.9,
+  "pricingNote": "Pine's pricing page shows Plus at $99.90, Max at $174.90 and Team at $291.60 a month, all billed annually; monthly rates are higher but were not readable. A free tier exists, with a 25% fee on confirmed bill savings seen on 19 December. Checked 20 December 2026.",
   "integrations": [],
   "alternatives": [
     "Rocket Money",
@@ -62,5 +62,5 @@
     "https://www.19pine.ai/blog/pine-bill-negotiation",
     "https://siliconangle.com/2026/05/06/pine-ai-aims-consumer-ai-agent-complex-customer-service-interactions/"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

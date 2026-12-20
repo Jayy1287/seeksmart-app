@@ -34,7 +34,7 @@
   "pricingType": "PAID",
   "hasFreePlan": false,
   "startingPrice": 13,
-  "pricingNote": "About $10 per single master. Studio plans are $13, $20 and $25 a month, or $8.25, $12 and $16 on yearly billing, according to a rival's 2026 comparison. Only top plan has unlimited WAV. Checked 2026-12-19.",
+  "pricingNote": "LANDR's mastering page gives $10 for a single track without a subscription. Studio has Essentials, Standard and Pro tiers; a rival's 2026 comparison lists $13, $20 and $25 a month, or $8.25, $12 and $16 billed yearly. WAV masters need Standard or Pro. Checked 20 December 2026.",
   "integrations": [
     "Spotify",
     "Apple Music"
@@ -60,5 +60,5 @@
     "https://www.roexaudio.com/blog/best-ai-mixing-and-mastering-services-compared/",
     "https://artistrack.com/?p=310518"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

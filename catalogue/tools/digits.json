@@ -36,7 +36,7 @@
   "pricingType": "PAID",
   "hasFreePlan": false,
   "startingPrice": 65,
-  "pricingNote": "Business plans were listed at $65 and $100 a month in autumn 2026 by two trackers. The live page now shows partner terms for firms without prices, and the home page says it is offered through certified firms. Checked 19 December 2026.",
+  "pricingNote": "Digits' pricing page names Essentials and Core plans, charged per client account, but shows no prices. Two trackers listed business plans at $65 and $100 a month in autumn 2026, so confirm first. A firm's own books are free. Checked 20 December 2026.",
   "integrations": [],
   "alternatives": [
     "QuickBooks Online",
@@ -60,5 +60,5 @@
     "https://www.certumsolutions.com/library/digits-vs-quickbooks-online",
     "https://www.usagepricing.com/blueprint/activity/digits-2026-09-23-firm-pricing-partner-only"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

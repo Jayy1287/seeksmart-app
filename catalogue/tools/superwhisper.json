@@ -32,7 +32,7 @@
   "pricingType": "FREEMIUM",
   "hasFreePlan": true,
   "startingPrice": 8.49,
-  "pricingNote": "Free plan with local speech models. Pro $8.49 a month, $84.99 a year or $249.99 once, as listed by independent and rival reviews; the vendor's own price table could not be read. Checked 2026-12-20.",
+  "pricingNote": "Superwhisper's pricing page shows a free plan with unlimited Whisper models and Pro at $8.49 a month, with 40% off for students. Yearly and lifetime prices were not readable there; reviews list $84.99 and $249.99. Checked 20 December 2026.",
   "integrations": [],
   "alternatives": [
     "Wispr Flow",
@@ -61,7 +61,8 @@
     "https://superwhisper.com/docs/get-started/introduction",
     "https://techcrunch.com/2026/05/02/the-best-ai-powered-dictation-apps-of-2025/",
     "https://usevoicy.com/blog/superwhisper-review/",
-    "https://dupple.com/reviews/superwhisper"
+    "https://dupple.com/reviews/superwhisper",
+    "https://superwhisper.com/pricing"
   ],
   "checkedAt": "2026-12-20"
 }

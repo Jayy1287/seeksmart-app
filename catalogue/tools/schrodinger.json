@@ -51,12 +51,14 @@
       "implementationNote": "Run it on compounds you have already measured and check the ranking before trusting new predictions."
     }
   ],
-  "evidence": "Vendor sources only: a peer-reviewed 2023 Communications Chemistry study by Schrödinger staff found its method can match the repeatability of lab assays when structures are carefully prepared.",
+  "evidence": "Merck KGaA scientists, with two Schrödinger co-authors, reported in a 2020 peer-reviewed paper on using its FEP+ method in live drug projects; a later outside review puts the average error at 1.24 kcal/mol.",
   "sources": [
     "https://www.schrodinger.com/platform/",
     "https://www.schrodinger.com/platform/products/fep/",
     "https://www.schrodinger.com/life-science/",
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s42004-023-01019-9&format=json&resultType=core"
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s42004-023-01019-9&format=json&resultType=core",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10009785",
+    "https://pubmed.ncbi.nlm.nih.gov/32813975/"
   ],
   "checkedAt": "2026-12-20"
 }

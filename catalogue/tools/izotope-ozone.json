@@ -34,7 +34,7 @@
   "pricingType": "PAID",
   "hasFreePlan": false,
   "startingPrice": null,
-  "pricingNote": "One-off licences listed by reviewers at launch: Elements £55, Standard £209, Advanced £479 (Sweetwater listed Advanced at $499). The vendor's site could not be read, so check current prices. Checked 2026-12-19.",
+  "pricingNote": "iZotope's product page shows Ozone 12 Advanced at $499 as a one-off licence, with a 10-day trial; it is also in the iZotope subscription. Elements and Standard prices were not readable; reviewers listed £55 and £209 at launch. Checked 20 December 2026.",
   "integrations": [],
   "alternatives": [
     "LANDR",
@@ -54,7 +54,8 @@
     "https://www.soundonsound.com/reviews/izotope-ozone-12-advanced",
     "https://musictech.com/reviews/plug-ins-effects/izotope-ozone-12-review/",
     "https://www.musicradar.com/music-tech/fx/izotope-ozone-12-advanced-review",
-    "https://mixdownmag.com.au/news/boris-fx-acquires-izotope-bringing-rx-and-ozone-under-one-roof/"
+    "https://mixdownmag.com.au/news/boris-fx-acquires-izotope-bringing-rx-and-ozone-under-one-roof/",
+    "https://www.izotope.com/en/products/ozone.html"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

@@ -31,8 +31,8 @@
   },
   "pricingType": "PAID",
   "hasFreePlan": false,
-  "startingPrice": 13,
-  "pricingNote": "$13 a month or $95 a year, as reported by The Penny Hoarder; the pricing page text did not show the figure. Checked 19 December 2026.",
+  "startingPrice": 9.08,
+  "pricingNote": "The vendor's pricing page shows $109 billed yearly, about $9.08 a month, as a limited-time offer instead of $119. The month-to-month price was not readable; The Penny Hoarder earlier reported $13. New users get one month free. Checked 20 December 2026.",
   "integrations": [
     "Apple Card",
     "Venmo",
@@ -55,7 +55,9 @@
   "evidence": "The Penny Hoarder's 2026 review found its categorisation learns from corrections within weeks; it was an Apple Design Awards finalist and shows 4.8 stars from over 31,000 ratings.",
   "sources": [
     "https://www.copilot.money/",
-    "https://www.thepennyhoarder.com/budgeting/budgeting-copilot-money-review/"
+    "https://www.thepennyhoarder.com/budgeting/budgeting-copilot-money-review/",
+    "https://www.copilot.money/pricing",
+    "https://www.copilot.money/faq"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

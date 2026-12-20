@@ -71,12 +71,13 @@
       "implementationNote": "Set project permissions before turning on AI search across teams."
     }
   ],
-  "evidence": "Vendor sources only: Benchling reports 1,300 companies on the platform and 500 using its AI, with scientists at Beam Therapeutics, ArkeaBio and Mammoth Biosciences describing specific tasks.",
+  "evidence": "On G2, as mirrored by AWS Marketplace, 65 user reviews average 4.5 of 5; one from October 2025 describes using it for batch and study data under Part 11 rules, while several find navigation and search hard.",
   "sources": [
     "https://www.benchling.com/ai",
     "https://www.benchling.com/pricing",
     "https://www.benchling.com/academic",
-    "https://www.benchling.com/blog/benchling-ai-now-generally-available"
+    "https://www.benchling.com/blog/benchling-ai-now-generally-available",
+    "https://aws.amazon.com/marketplace/reviews/reviews-list/prodview-j5trjlcagthtu"
   ],
   "checkedAt": "2026-12-20"
 }

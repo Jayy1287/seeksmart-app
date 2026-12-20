@@ -51,10 +51,11 @@
       "implementationNote": "Contact Chequeado with your country, sources and volume, and ask to trial it on a recorded debate."
     }
   ],
-  "evidence": "Vendor sources only: Chequeado says it is used in seven countries, and that the Catalan fact checker Verificat adopted it to follow podcasts.",
+  "evidence": "Poynter reported in January 2019 that about one in five of Chequeado's weekly fact checks began with a suggestion from the bot; no recent independent test of its accuracy was found.",
   "sources": [
     "https://chequeado.com/chequeabot/",
     "https://chequeado.com/chequeabot-ahora-chequea-podcasts/",
-    "https://chequeado.com/inteligencia-artificial/"
+    "https://chequeado.com/inteligencia-artificial/",
+    "https://poynter.org/?p=550139"
   ]
 }

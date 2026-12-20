@@ -37,7 +37,7 @@
   "pricingType": "PAID",
   "hasFreePlan": false,
   "startingPrice": 49,
-  "pricingNote": "Core from $49 a month billed annually and team plans from $199, as reported by TechRadar in June 2026. The vendor site blocked our check and its prices change often, so confirm before buying. Checked 19 December 2026.",
+  "pricingNote": "Jobber's pricing page shows Core at $49 a month, Connect $139 and Grow $199, or $29, $99 and $149 a month billed annually, each with one user. Plus is $399 a month billed annually. Extra users cost $29 a month. 14-day trial. Checked 20 December 2026.",
   "integrations": [
     "QuickBooks",
     "Stripe",
@@ -68,7 +68,8 @@
   "sources": [
     "https://www.techradar.com/pro/software-services/jobber-crm-review",
     "https://play.google.com/store/apps/details?id=com.getjobber.jobber",
-    "https://www.activepieces.com/blog/jobber-pricing-2026-plans-add-ons-and-total-cost"
+    "https://www.activepieces.com/blog/jobber-pricing-2026-plans-add-ons-and-total-cost",
+    "https://www.getjobber.com/pricing/"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }

@@ -34,8 +34,8 @@
   },
   "pricingType": "PAID",
   "hasFreePlan": false,
-  "startingPrice": null,
-  "pricingNote": "Price by quote for each location; a third-party review lists about $399 a month for Core and $599 for Premium. Checked 19 December 2026.",
+  "startingPrice": 399,
+  "pricingNote": "Slang AI's pricing page says Core starts at $399 and Premium at $599 a month for each location, or $379 and $539 with annual billing. Multi-location groups need a quote. Checked 20 December 2026.",
   "integrations": [
     "OpenTable",
     "SevenRooms",
@@ -77,5 +77,5 @@
     "https://www.slang.ai/pricing",
     "https://www.perfectvenue.com/post/slang-ai-review"
   ],
-  "checkedAt": "2026-12-19"
+  "checkedAt": "2026-12-20"
 }
