@@ -23,6 +23,7 @@ const privacySections: LegalSection[] = [
     body: [
       "Account information: when you sign in with Google or passwordless email, SeekSmart receives the account information needed to create and secure your account, such as your email address, name when available, profile image when available, provider account identifier, and related authentication metadata.",
       "Audit information: when you run an AI audit, SeekSmart stores your structured audit answers, generated recommendation brief, readiness score, top opportunity, rules version, and timestamps so the audit can be shown in your dashboard.",
+      "MCP key information: when you create a key for the MCP server, SeekSmart stores its name, its last four characters, a one-way hash of the key, and when it was created, expires and was last used. The key itself and the questions your assistant sends are not stored.",
       "Submission and feedback information: when you submit a tool or send feedback, SeekSmart stores the submitted content and contact details needed for review, follow-up, quality improvement, and abuse prevention.",
       "Usage and device information: SeekSmart collects product analytics events, page paths, referral information, browser and device information, approximate technical location signals, timestamps, and diagnostic information needed to understand product usage, detect errors, protect the service, and improve the beta.",
       "Admin and operational information: admin actions, review decisions, authentication events, rate-limit signals, server logs, and security-relevant events may be kept to operate and protect the service."
@@ -102,6 +103,7 @@ const privacySections: LegalSection[] = [
   {
     title: "Retention and deletion",
     body: [
+      "MCP keys expire within six months. Revoking a key deletes its record straight away, and deleting an account deletes its keys.",
       "Saved audits remain attached to the signed-in account so users can return to their decision history. Tool submissions, feedback, analytics events, logs, and admin records may be retained for editorial review, product improvement, security, legal compliance, and operational history.",
       "Retention periods may vary by record type, operational need, legal requirement, backup cycle, and whether the record is needed to prevent abuse or preserve an audit trail.",
       "For account, deletion, or privacy requests, contact seeksmartapp@gmail.com from the email address associated with the account. Some records may be retained where required or permitted for security, compliance, dispute resolution, or backup integrity."
@@ -124,7 +126,7 @@ export default function PrivacyPage() {
       lines={[["Privacy"], [{ text: "and cookies.", className: "ghost-word" }]]}
       sections={privacySections}
       sibling={{ href: "/terms", label: "Read the terms" }}
-      updated="17 Jun 2026"
+      updated="20 Dec 2026"
     />
   );
 }

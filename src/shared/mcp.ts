@@ -3,8 +3,22 @@
 /** The www address on purpose: the bare domain redirects and some clients do not follow. */
 export const MCP_URL = "https://www.seeksmart.in/api/mcp";
 
+export const MCP_KEYS_URL = "https://www.seeksmart.in/dashboard/keys";
+
+/** Stands in for a real key in instructions. */
+const KEY_PLACEHOLDER = "YOUR_KEY";
+
+export function claudeCodeCommand(key = KEY_PLACEHOLDER) {
+  // The header goes last: the flag takes several values and would swallow the address.
+  return `claude mcp add --transport http --scope user seeksmart ${MCP_URL} --header "Authorization: Bearer ${key}"`;
+}
+
 export const MCP_CONFIG = JSON.stringify(
-  { mcpServers: { seeksmart: { type: "http", url: MCP_URL } } },
+  {
+    mcpServers: {
+      seeksmart: { type: "http", url: MCP_URL, headers: { Authorization: `Bearer ${KEY_PLACEHOLDER}` } }
+    }
+  },
   null,
   2
 );

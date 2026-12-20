@@ -329,6 +329,27 @@ model Submission {
   @@map("submissions")
 }
 
+/// Personal key for the MCP server. The key itself is shown once and never stored.
+model McpKey {
+  id         String    @id @default(cuid())
+  userId     String    @map("user_id")
+  name       String
+  /// SHA-256 of the key.
+  keyHash    String    @unique @map("key_hash")
+  /// Last four characters, so people can tell their keys apart.
+  hint       String
+  /// At most six months after creation; the database enforces it too.
+  expiresAt  DateTime  @map("expires_at")
+  /// Updated at most once an hour.
+  lastUsedAt DateTime? @map("last_used_at")
+  createdAt  DateTime  @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@map("mcp_keys")
+}
+
 model ToolLike {
   id        String   @id @default(cuid())
   userId    String   @map("user_id")
@@ -358,6 +379,7 @@ model User {
   sessions   Session[]
   auditRuns  AuditRun[]
   toolLikes  ToolLike[]
+  mcpKeys    McpKey[]
   submission Submission?
 
   @@map("users")

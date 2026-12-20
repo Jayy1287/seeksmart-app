@@ -160,11 +160,11 @@ The MCP server does not use this. It has its own ranked search, described next.
 
 ### MCP server
 
-`/api/mcp` lets AI assistants use the catalogue through six read-only tools.
+`/api/mcp` lets AI assistants use the catalogue through seven read-only tools. Callers need a personal key.
 See [MCP.md](MCP.md) for setup.
 
 ```text
-POST /api/mcp -> origin and rate checks -> createSeekSmartMcpServer
+POST /api/mcp -> origin, rate and key checks -> createSeekSmartMcpServer
               -> getCatalogue (in-memory copy, refreshed every 10 minutes)
               -> searchIndex (BM25: rare words count more, word order ignored)
 ```

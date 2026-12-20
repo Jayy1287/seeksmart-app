@@ -1,13 +1,11 @@
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Reveal } from "@/components/motion/reveal";
-import { MCP_URL } from "@/shared/mcp";
-import { CopyField } from "./copy-field";
 
 /** Points people who already use an assistant to the MCP server. */
 export function McpCallout() {
   return (
-    <Reveal className="grid gap-8 border-y border-ink/10 py-10 md:py-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-center lg:gap-16">
+    <Reveal className="grid gap-8 border-y border-ink/10 py-10 md:py-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-end lg:gap-16">
       <div>
         <p className="eyebrow">MCP server</p>
         <h2 className="h2 mt-5">
@@ -16,15 +14,17 @@ export function McpCallout() {
       </div>
       <div>
         <p className="text-lg text-ink/60">
-          Add one address and your assistant can search this catalogue. Free, no account.
+          Connect SeekSmart and your assistant can search this catalogue. Free with an account.
         </p>
-        <div className="mt-5">
-          <CopyField label="address" value={MCP_URL} />
+        <div className="mt-6 flex flex-wrap gap-3">
+          <Link className="btn btn-primary" href="/mcp">
+            See how it works
+            <ArrowRight aria-hidden="true" size={16} />
+          </Link>
+          <Link className="btn btn-ghost" href="/dashboard/keys">
+            Get your key
+          </Link>
         </div>
-        <Link className="link-underline mt-5" href="/mcp">
-          Set it up
-          <ArrowUpRight aria-hidden="true" size={15} />
-        </Link>
       </div>
     </Reveal>
   );

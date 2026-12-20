@@ -149,6 +149,22 @@ export default async function DashboardPage() {
         )}
       </section>
 
+      {/* ---------- MCP keys ---------- */}
+      <section className="app-container pb-20 md:pb-28">
+        <Link
+          className="row-item group grid-cols-[minmax(0,1fr)_auto] border-t border-ink/10 py-7"
+          href="/dashboard/keys"
+        >
+          <span>
+            <span className="h3 block">Use SeekSmart in Claude</span>
+            <span className="mt-1 block text-ink/60">Create and manage your MCP keys.</span>
+          </span>
+          <span className="row-arrow">
+            <ArrowRight aria-hidden="true" size={16} />
+          </span>
+        </Link>
+      </section>
+
       {/* ---------- Liked tools ---------- */}
       <section className="app-container pb-24 md:pb-32">
         <SectionHead count={likedTools.length} title="Liked tools" />

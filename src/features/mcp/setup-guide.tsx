@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { pad } from "@/features/content/slug";
-import { MCP_CONFIG, MCP_URL } from "@/shared/mcp";
+import { claudeCodeCommand, MCP_CONFIG, MCP_URL } from "@/shared/mcp";
 import { CopyField } from "./copy-field";
 
 type Client = {
@@ -14,7 +14,8 @@ type Client = {
   steps: string[];
 };
 
-// Steps follow each vendor's own help page, checked on 20 December 2026.
+// Steps follow each vendor's own help page, checked on 20 December 2026. ChatGPT is
+// missing on purpose: it accepts OAuth or no sign-in, but not a key.
 const clients: Client[] = [
   {
     name: "Claude",
@@ -23,50 +24,40 @@ const clients: Client[] = [
     steps: [
       "Open Connectors, then choose Add and Add custom connector.",
       "Paste the address and continue.",
-      "Pick No sign-in, then Add.",
+      "Set Sign-in method to API key and Send as to Authorization: Bearer.",
+      "Paste your key, then Add.",
       "In a chat, press +, open Connectors and switch SeekSmart on."
     ],
-    note: "Works on free plans too. On Team and Enterprise, an owner adds it first."
+    note: "Works on free plans too. On Team and Enterprise, an owner adds it and everyone shares that key."
   },
   {
     name: "Claude Code",
-    copy: {
-      label: "command",
-      value: `claude mcp add --transport http --scope user seeksmart ${MCP_URL}`
-    },
-    steps: ["Run the command in a terminal.", "Start Claude Code and type /mcp to see it listed.", "Ask your question."]
-  },
-  {
-    name: "ChatGPT",
-    copy: { label: "address", value: MCP_URL },
-    link: { href: "https://chatgpt.com/plugins", label: "Open ChatGPT plugins" },
+    copy: { label: "command", value: claudeCodeCommand() },
     steps: [
-      "Press + and choose Add custom MCP server.",
-      "Name it SeekSmart and paste the address as the Server URL.",
-      "Choose No authentication, accept the notice and create it.",
-      "Install it, then type @ in a chat and pick SeekSmart."
-    ],
-    note: "Some plans and workspaces do not allow custom servers."
+      "Replace YOUR_KEY with your key and run the command in a terminal.",
+      "Start Claude Code and type /mcp to see it listed.",
+      "Ask your question."
+    ]
   },
   {
     name: "VS Code",
-    copy: { label: "address", value: MCP_URL },
+    copy: { label: "settings", value: MCP_CONFIG },
     steps: [
-      "Open the command palette and run MCP: Add Server.",
-      "Choose HTTP and paste the address.",
-      "Name it seeksmart and save it for all projects.",
+      "Open the file .copilot/mcp-config.json in your home folder, or create it.",
+      "Paste these settings and replace YOUR_KEY with your key.",
       "Ask in Copilot Chat."
-    ]
+    ],
+    note: "Keep the key out of files you share or commit."
   },
   {
     name: "Other apps",
     copy: { label: "settings", value: MCP_CONFIG },
     steps: [
       "Find the MCP settings in your app.",
-      "Paste these settings, or only the address if it asks for a URL.",
-      "Leave sign-in and keys empty."
+      "Paste these settings and replace YOUR_KEY with your key.",
+      "If it asks for a header, use Authorization with Bearer and your key."
     ],
-    note: "The app must support remote servers over HTTP."
+    note: "The app must support remote servers with a key. ChatGPT does not yet."
   }
 ];
 

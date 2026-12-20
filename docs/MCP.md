@@ -2,7 +2,7 @@
 
 Use the SeekSmart catalogue from Claude or any assistant that supports the
 [Model Context Protocol](https://modelcontextprotocol.io). It is read-only and
-needs no account or key.
+free, and needs a personal key from a SeekSmart account.
 
 ```text
 https://www.seeksmart.in/api/mcp
@@ -15,20 +15,35 @@ redirects.
 
 The same steps, with copy buttons, are at <https://www.seeksmart.in/mcp>.
 
+**First, get a key:** sign in and open <https://www.seeksmart.in/dashboard/keys>. Choose
+an end date up to six months away. The key is shown once.
+
 **Claude (web and desktop):** open <https://claude.ai/customize/connectors>, choose Add,
-then Add custom connector. Paste the URL, continue, pick No sign-in and add it.
+then Add custom connector. Paste the URL and continue. Set Sign-in method to API key and
+Send as to Authorization: Bearer, then paste the key. On Team and Enterprise plans an
+owner does this and everyone shares that key.
 
 **Claude Code:**
 
 ```bash
-claude mcp add --transport http --scope user seeksmart https://www.seeksmart.in/api/mcp
+claude mcp add --transport http --scope user seeksmart https://www.seeksmart.in/api/mcp --header "Authorization: Bearer YOUR_KEY"
 ```
 
 **Clients with a JSON config:**
 
 ```json
-{ "mcpServers": { "seeksmart": { "type": "http", "url": "https://www.seeksmart.in/api/mcp" } } }
+{
+  "mcpServers": {
+    "seeksmart": {
+      "type": "http",
+      "url": "https://www.seeksmart.in/api/mcp",
+      "headers": { "Authorization": "Bearer YOUR_KEY" }
+    }
+  }
+}
 ```
+
+**ChatGPT** does not work yet: it accepts OAuth or no sign-in, but not a key.
 
 For local development, run `npm run dev` and use `http://localhost:3000/api/mcp`.
 
@@ -58,13 +73,28 @@ For local development, run `npm run dev` and use `http://localhost:3000/api/mcp`
 - Prices carry the date they were checked. Confirm them with the vendor.
 - Entries marked `basic` have not had a full write-up.
 - Catalogue text is CC BY-NC-SA 4.0: credit SeekSmart, non-commercial use only.
-- Limits: 300 requests a minute per address and 64 KB per request.
+- Limits: 120 requests a minute per key, 300 per address, 64 KB per request and five
+  active keys per account.
+
+## How keys work
+
+- A key is `ssk_` plus 256 random bits. The database holds only its SHA-256 hash and last
+  four characters, so a leaked database does not leak keys.
+- Every request looks the key up, with no cache: revoking or expiry takes effect at once.
+- The six-month limit is checked in the form, on the server and by the database.
+- A missing, wrong, expired or revoked key gets a 401 that says where to make a new one.
+  A database outage gets a 503, so nobody replaces a good key.
+- OAuth is the standard the MCP specification describes, and it would add ChatGPT and
+  one-click sign-in. It can be added beside keys: both send `Authorization: Bearer`.
 
 ## Code
 
 | File | Role |
 |---|---|
-| `src/app/api/mcp/route.ts` | HTTP endpoint, origin and rate checks |
+| `src/app/api/mcp/route.ts` | HTTP endpoint: origin, rate and key checks |
+| `src/server/mcp/keys.ts` | Finds and lists keys, records last use |
+| `src/server/mcp/key-actions.ts` | Creates and revokes keys for the signed-in user |
+| `src/shared/mcp-keys.ts` | Expiry rules shared by the form and the server |
 | `src/server/mcp/server.ts` | Tool definitions and output shapes |
 | `src/server/catalogue/snapshot.ts` | Loads and caches the published catalogue |
 | `src/server/catalogue/discover.ts` | Matches a problem to jobs and tools; calls no model |
