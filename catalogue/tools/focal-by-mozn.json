@@ -1,0 +1,76 @@
+{
+  "slug": "focal-by-mozn",
+  "name": "FOCAL",
+  "vendor": "Mozn",
+  "websiteUrl": "https://www.getfocal.ai",
+  "slice": "region-mena",
+  "categorySlug": "insurance-and-banking",
+  "shortDescription": "Money laundering and fraud checks for Gulf financial firms, with name matching built for Arabic spellings.",
+  "longDescription": "FOCAL is the financial crime system from Mozn, an AI company in Riyadh. Banks, payment firms and finance apps use it to check new customers against sanctions and politically exposed person lists, score their risk, watch transactions and spot device or account abuse. Its name matching handles the many ways one Arabic name can be written in Arabic and Latin letters, which is a common cause of false alarms. Agents summarise cases, suggest next steps and can close low-risk alerts. It connects to existing banking systems. The output is a ranked queue of alerts with evidence, and a trained compliance officer must review decisions and file reports.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model",
+      "runs-continuously"
+    ],
+    "why": "It screens customers and payments against more than 1,300 sanctions and watch lists using patented matching for Arabic and Latin names, inside live banking systems with a record of each alert.",
+    "assistantInstead": "To understand a rule or draft a policy, ChatGPT or Claude can help; they must not be used to clear a customer."
+  },
+  "bestFor": "Banks, wallets, lenders and payment firms in Saudi Arabia and the Gulf that screen many customers with Arabic names.",
+  "notFor": "Small businesses that need one identity check, or firms with no compliance officer to review alerts.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "finance-and-accounting",
+    "insurance-operations"
+  ],
+  "regions": {
+    "availability": [
+      "middle-east-north-africa"
+    ],
+    "note": "Sold mainly in Saudi Arabia and the Gulf, with regional watch lists."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. The site offers a demo and mentions a 30-day free demo, with no public prices. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "ComplyAdvantage",
+    "Sumsub",
+    "Tookitaki"
+  ],
+  "useCases": [
+    {
+      "slug": "identity-and-aml",
+      "fitScore": 88,
+      "bestFor": "Screening Arabic names against sanctions and regional watch lists",
+      "limitations": "Prices and match accuracy are not published",
+      "implementationNote": "Run your last year of alerts through it and compare false alarms"
+    },
+    {
+      "slug": "fraud-detection",
+      "fitScore": 78,
+      "bestFor": "Spotting account takeover, device abuse and mule accounts",
+      "limitations": "Newer than its money laundering checks",
+      "implementationNote": "Start in alert-only mode before blocking any payment"
+    },
+    {
+      "slug": "mena-business-operations",
+      "fitScore": 74,
+      "bestFor": "Meeting Saudi and Gulf financial crime rules",
+      "limitations": "Relevant to regulated financial firms only",
+      "implementationNote": "Have your compliance officer map each rule to a control"
+    }
+  ],
+  "evidence": "Arab News reported in January 2026 that Chartis Research named FOCAL a Category Leader for both transaction monitoring and customer checks in its RiskTech Quadrant 2025.",
+  "sources": [
+    "https://www.getfocal.ai",
+    "https://www.getfocal.ai/products/customer-screening",
+    "https://www.arabnews.pk/node/2631121"
+  ],
+  "checkedAt": "2026-12-20"
+}

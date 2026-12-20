@@ -1,0 +1,76 @@
+{
+  "slug": "alef-education",
+  "name": "Alef Education",
+  "vendor": "Alef Education",
+  "websiteUrl": "https://www.alefeducation.com",
+  "slice": "region-mena",
+  "categorySlug": "education",
+  "shortDescription": "School learning platform from Abu Dhabi that adapts lessons in Arabic, maths, science and English to each pupil.",
+  "longDescription": "Alef Education supplies digital lessons and practice to schools, starting with UAE state schools. Pupils work through short lessons and quizzes, and the system picks the next activity from their results. Teachers see who is stuck and set extra work. Separate products cover Arabic for native speakers (Abjadiyat), Arabic as a second language (Arabits) and catch-up practice in four subjects (Alef Pathways), which includes an AI tutor. The company is listed on the Abu Dhabi stock exchange and also works in Indonesia and Morocco. Ministries, school groups and teachers are the buyers and users, and teachers should check results before grouping or grading pupils.",
+  "edge": {
+    "types": [
+      "proprietary-data",
+      "specialised-model"
+    ],
+    "why": "It has curriculum-matched Arabic and bilingual lessons with each pupil's answer history, and uses them to choose the next task and report gaps across a class, school or country.",
+    "assistantInstead": "For one pupil who needs a single topic explained, ChatGPT or Claude with a parent nearby is enough."
+  },
+  "bestFor": "Schools and ministries in the UAE and nearby countries that want adaptive lessons in Arabic as well as English.",
+  "notFor": "Individual families, or schools whose curriculum does not match the countries it already covers.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "education-and-training",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "middle-east-north-africa",
+      "southeast-asia"
+    ],
+    "note": "Works mainly in the UAE, Morocco and Indonesia, with content matched to those school systems."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. Schools request a demo and no prices are published. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Khan Academy",
+    "Kamkalima",
+    "Maths-Whizz"
+  ],
+  "useCases": [
+    {
+      "slug": "tutoring",
+      "fitScore": 80,
+      "bestFor": "Adaptive practice for whole classes in Gulf schools",
+      "limitations": "Sold to schools, not families, and needs a device per pupil",
+      "implementationNote": "Pilot one year group for a term and compare with a matched class"
+    },
+    {
+      "slug": "language-learning",
+      "fitScore": 74,
+      "bestFor": "Teaching Arabic to non-native pupils in UAE schools",
+      "limitations": "Built for school-age pupils and the UAE ministry standards",
+      "implementationNote": "Use Arabits for non-native speakers and Abjadiyat for native ones"
+    },
+    {
+      "slug": "arabic-language-ai",
+      "fitScore": 72,
+      "bestFor": "Arabic lessons and reading practice for children",
+      "limitations": "It teaches Arabic and does not process documents or speech for work",
+      "implementationNote": "Ask for the Arabic results separately from maths when you review evidence"
+    }
+  ],
+  "evidence": "Its Q1 2026 results cite an independent study of 116 schools and over 31,000 pupils in which users scored higher in five subjects; the evaluator is not named in that release.",
+  "sources": [
+    "https://www.alefeducation.com/",
+    "https://www.alefeducation.com/products/arabits",
+    "https://www.alefeducation.com/products/alef-pathways",
+    "https://www.zawya.com/en/press-release/companies-news/alef-education-delivers-resilient-q1-2026-performance-shflwu4k"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "munsit",
+  "name": "Munsit",
+  "vendor": "CNTXT AI",
+  "websiteUrl": "https://www.munsit.com",
+  "slice": "region-mena",
+  "categorySlug": "audio",
+  "shortDescription": "Arabic speech to text and Arabic voices across dialects, as a web app, phone app, meeting notetaker and developer API.",
+  "longDescription": "Munsit is an Arabic voice product from CNTXT AI in the United Arab Emirates. People upload a recording or let it join a Teams or Meet call, and get an Arabic transcript that keeps the dialect as spoken and copes with switches into English. It also writes meeting summaries and task lists, and produces voice-overs, dubbing and subtitles with Gulf and standard Arabic voices. Developers can call the same models through an API for live transcription, speaker labels, speech and adding vowel marks. Ministries and banks that cannot send audio out can run it on their own servers or on a device.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "Its speech models are built for Arabic dialects, work live on calls and meetings, and can run on your own servers or on a device with no network. ChatGPT and Claude do not offer that for long Arabic recordings.",
+    "assistantInstead": "For a short, clear recording in standard Arabic, the voice input in ChatGPT is often enough."
+  },
+  "bestFor": "Organisations with Gulf or mixed-dialect calls and meetings to transcribe, and developers adding Arabic speech to a product.",
+  "notFor": "Verbatim legal or medical records without a human check, because roughly one word in five can still be wrong on hard audio.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": "Sold online worldwide, but built for Arabic, with voices strongest in Gulf dialects."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 10,
+  "pricingNote": "Free: 10,000 credits once, about 100 minutes of transcription. Basic is $8 a month billed yearly; the page says yearly is 20% less than monthly, which makes it $10 month to month. Build is $39 monthly. Checked 20 December 2026.",
+  "integrations": [
+    "LiveKit",
+    "Pipecat",
+    "Microsoft Teams",
+    "Google Meet",
+    "Vapi",
+    "Ultravox"
+  ],
+  "alternatives": [
+    "Speechmatics",
+    "Intella",
+    "ElevenLabs"
+  ],
+  "useCases": [
+    {
+      "slug": "arabic-language-ai",
+      "fitScore": 84,
+      "bestFor": "Transcribing and voicing Arabic dialects, above all Gulf speech",
+      "limitations": "Its accuracy lead is self-reported, and newer ElevenLabs, Google and OpenAI speech models may come close",
+      "implementationNote": "Test the free credits on your own recordings in each dialect you handle"
+    },
+    {
+      "slug": "audio-transcription",
+      "fitScore": 80,
+      "bestFor": "Arabic calls, interviews and meetings, including mixed Arabic and English",
+      "limitations": "Not a good reason to switch if your audio is mostly English",
+      "implementationNote": "Have an Arabic speaker correct a sample hour and note the typical mistakes"
+    },
+    {
+      "slug": "speech-and-vision-apis",
+      "fitScore": 78,
+      "bestFor": "Developers who need live Arabic transcription or speech in an app",
+      "limitations": "Concurrent request limits are low on the smaller plans",
+      "implementationNote": "Check concurrency and data location before choosing a plan"
+    },
+    {
+      "slug": "voice-generation",
+      "fitScore": 72,
+      "bestFor": "Arabic voice-overs with Emirati, Saudi and Kuwaiti voices",
+      "limitations": "The voices shown centre on Gulf dialects and standard Arabic",
+      "implementationNote": "Ask a native listener to check names and numbers"
+    }
+  ],
+  "evidence": "Vendor sources only: it cites 82% word accuracy averaged over six Arabic test sets, set against older rival models; a 2026 paper testing twelve newer systems did not include Munsit, so the lead is unconfirmed.",
+  "sources": [
+    "https://www.munsit.com/",
+    "https://www.munsit.com/en/pricing",
+    "https://docs.munsit.com",
+    "https://arxiv.org/html/2611.19512"
+  ],
+  "checkedAt": "2026-12-20"
+}

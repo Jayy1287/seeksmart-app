@@ -1,0 +1,8 @@
+{
+  "slug": "fanar",
+  "name": "Fanar",
+  "websiteUrl": "https://fanar.qa",
+  "slice": "region-mena",
+  "reason": "Qatar's national Arabic assistant, with chat, image and speech features and sourced Islamic answers. It is a general assistant, so it overlaps with ChatGPT or Claude for most people, and API access is by request. Usul is the stronger choice for Islamic texts.",
+  "checkedAt": "2026-12-20"
+}

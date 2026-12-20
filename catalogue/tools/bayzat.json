@@ -1,0 +1,77 @@
+{
+  "slug": "bayzat",
+  "name": "Bayzat",
+  "vendor": "Bayzat",
+  "websiteUrl": "https://www.bayzat.com",
+  "slice": "region-mena",
+  "categorySlug": "hr-and-recruiting",
+  "shortDescription": "HR and payroll for Gulf employers, covering local wage files, gratuity, permits and an assistant for staff policy questions.",
+  "longDescription": "Bayzat runs employee records, leave, attendance, hiring and payroll for companies in the UAE, Saudi Arabia and nearby countries. It prepares wage protection files, works out end-of-service pay under UAE law, calculates Saudi social insurance and tracks residence permits and national hiring targets. Employees use a phone app to ask for leave or a payslip, and an assistant answers policy questions from the company's own documents. Managers can ask for attendance and payroll reports that point out gaps. Small firms to groups of several hundred staff use it, and it also arranges health insurance. HR should review every pay run before release.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "regulated"
+    ],
+    "why": "It holds the employee record and produces the wage files and social insurance figures that Gulf authorities expect. It is built around UAE and Saudi systems such as MOHRE, GOSI, Mudad and Muqeem.",
+    "assistantInstead": "To draft a job advert or a leave policy for a lawyer to check, use ChatGPT or Claude instead."
+  },
+  "bestFor": "Employers of roughly 11 to several hundred staff in the UAE or Saudi Arabia who run payroll and permits in spreadsheets.",
+  "notFor": "Employers outside the Gulf, or anyone looking mainly for an AI product, since most of the value is in payroll and records.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "construction-and-engineering",
+    "healthcare-operations",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "middle-east-north-africa"
+    ],
+    "note": "Payroll and labour rules are built for the UAE, Saudi Arabia and the wider Gulf."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. The pages read show a demo request and no prices. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Jisr",
+    "ZenHR",
+    "Cercli"
+  ],
+  "useCases": [
+    {
+      "slug": "mena-business-operations",
+      "fitScore": 87,
+      "bestFor": "Running compliant payroll and HR records in the UAE and Saudi Arabia",
+      "limitations": "Countries beyond these two get less detail on the site",
+      "implementationNote": "Run one month in parallel with your current payroll and compare every line"
+    },
+    {
+      "slug": "employee-support",
+      "fitScore": 72,
+      "bestFor": "Answering staff questions on leave, pay and policy",
+      "limitations": "Answers are only as good as the policies you upload",
+      "implementationNote": "Load the handbook first and test it with twenty real questions"
+    },
+    {
+      "slug": "workforce-scheduling",
+      "fitScore": 62,
+      "bestFor": "Simple shift planning tied to attendance and pay",
+      "limitations": "It does not forecast demand like a dedicated rota tool",
+      "implementationNote": "Use it where shifts are steady and pay accuracy matters most"
+    }
+  ],
+  "evidence": "Dealroom profiled it in 2025 as a Gulf HR specialist that raised over $25 million from backers including Mubadala, and Gymnation describes running HR for 115 staff on it in a vendor case study.",
+  "sources": [
+    "https://www.bayzat.com",
+    "https://www.bayzat.com/ae-en/case-studies/gym-nation",
+    "https://dealroom.co/news/56849-bayzat-hr-and-healthtech-gulf-optimized/"
+  ],
+  "checkedAt": "2026-12-20"
+}

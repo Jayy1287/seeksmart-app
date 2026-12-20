@@ -1,0 +1,75 @@
+{
+  "slug": "supy",
+  "name": "Supy",
+  "vendor": "Supy",
+  "websiteUrl": "https://supy.io",
+  "slice": "region-mena",
+  "categorySlug": "hospitality-and-travel",
+  "shortDescription": "Restaurant purchasing, stock and recipe costing for groups with several branches, with suggested orders and invoice reading.",
+  "longDescription": "Supy runs the back of house for restaurant groups. Staff count stock, receive deliveries, record waste and move goods between branches on a phone, while head office sets recipes, supplier prices and approval limits. The system compares what each dish should have used with what left the store room, so a manager can see which branch or ingredient is over cost. Paid add-ons suggest order quantities, forecast sales and read supplier invoices. It was built in Dubai and is used by cafes, cloud kitchens and full-service groups. The result is approved purchase orders, priced stock records, food cost reports and invoices pushed to the accounts package.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It holds live stock, recipe and supplier price records for every branch, takes sales from the till, and raises and routes purchase orders with approval limits. An assistant has no standing record of what is in the store room.",
+    "assistantInstead": "A single cafe that counts stock weekly can keep a spreadsheet and ask ChatGPT or Claude to cost its recipes."
+  },
+  "bestFor": "Restaurant, cafe and cloud kitchen groups with several branches that find out about food cost overruns only at month end.",
+  "notFor": "A single small outlet, or a group that wants a till system, as Supy connects to one and does not replace it.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "retail-and-hospitality",
+    "agriculture-and-food"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 250,
+  "pricingNote": "Pricing page says plans start from $250 a month, with a tailored quote by number of locations. AI ordering, AI invoice scanning, AI sales forecasting and accounting integration are listed as add-ons priced on request. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Nory",
+    "MarketMan",
+    "Foodics"
+  ],
+  "useCases": [
+    {
+      "slug": "restaurant-operations",
+      "fitScore": 84,
+      "bestFor": "Multi-branch groups controlling food cost, stock and supplier orders",
+      "limitations": "The AI ordering, forecasting and invoice features cost extra, and results depend on accurate recipes and counts",
+      "implementationNote": "Load recipes and supplier prices first, then run two full stock counts before trusting variance reports"
+    },
+    {
+      "slug": "mena-business-operations",
+      "fitScore": 80,
+      "bestFor": "Restaurant groups in the Gulf that want Arabic screens and local support",
+      "limitations": "Covers restaurants only, not general accounting or tax filing",
+      "implementationNote": "Start with two branches and confirm your till and accounts package are supported"
+    },
+    {
+      "slug": "demand-forecasting",
+      "fitScore": 66,
+      "bestFor": "Forecasting branch sales to suggest ingredient orders",
+      "limitations": "Forecasting is an add-on and serves restaurant ordering only",
+      "implementationNote": "Compare suggested orders with the chef's own orders for a month before relying on them"
+    }
+  ],
+  "evidence": "Entrepreneur UK interviewed the chief executive in April 2026, and the vendor publishes named case studies including tashas and Mamaesh; its count of 5,000 restaurants is its own figure.",
+  "sources": [
+    "https://supy.io",
+    "https://supy.io/supy-pricing",
+    "https://uk.entrepreneur.com/business-news/supy-ai-restaurant-back-of-house-operations-cost-reduction"
+  ],
+  "checkedAt": "2026-12-20"
+}

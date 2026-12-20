@@ -1,0 +1,142 @@
+{
+  "slice": "region-mena",
+  "checkedAt": "2026-12-20",
+  "summary": "AI helps most here where general assistants are weakest: hearing Arabic dialects on calls and in meetings, searching classical texts, matching Arabic names, and following Gulf tax, payroll and payment rules. For everyday written Arabic a good general assistant is often enough. Independent testing is thin, so most accuracy figures come from vendors and should be checked on your own recordings and documents.",
+  "useCases": [
+    {
+      "slug": "arabic-language-ai",
+      "outcome": "Arabic calls, documents and texts are transcribed, checked or searched accurately enough that a person only corrects the last details.",
+      "painPoints": [
+        "Tools built for English or formal Arabic misread dialect and mixed Arabic and English speech",
+        "Staff retype recordings, scans and handwritten pages by hand",
+        "Spelling, vowel marks and name spellings vary, so searches and checks miss things"
+      ],
+      "requiredInputs": [
+        "Sample recordings or pages in each dialect you handle",
+        "A list of names, places and terms that must be right",
+        "An Arabic speaker who can mark the errors"
+      ],
+      "successMetrics": [
+        "Word error rate on your own samples, by dialect",
+        "Minutes of correction per hour of audio or per page",
+        "Share of items sent back for rework"
+      ],
+      "implementationSteps": [
+        "Pick one task and collect twenty real samples across dialects",
+        "Run the same samples through two tools and a general assistant",
+        "Have an Arabic speaker mark errors and time the corrections",
+        "Start with the best one, and keep human review for legal, medical and published text"
+      ],
+      "effortLevel": "LOW",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "1-2 weeks",
+      "asks": [
+        "I have hours of interviews in Egyptian Arabic and need them typed up",
+        "My customers talk in Gulf dialect and the software writes nonsense",
+        "Is there something that checks my Arabic spelling and hamzas properly",
+        "I need the tashkeel added to a children's story",
+        "Our meetings jump between Arabic and English and nobody can write the minutes",
+        "I need an Emirati voice for an advert but cannot afford a studio",
+        "Where in the old fiqh books is this question discussed",
+        "We have boxes of scanned Arabic papers we cannot search",
+        "My son is not a native speaker and is struggling with Arabic at school"
+      ]
+    },
+    {
+      "slug": "mena-business-operations",
+      "outcome": "Invoices, pay, spending and customer calls meet local rules and are dealt with in Arabic and English without spreadsheets and chasing.",
+      "painPoints": [
+        "E-invoicing, wage file and hiring quota rules change and differ by country",
+        "Receipts, bills and permits are scattered over WhatsApp, email and paper",
+        "Foreign software lacks Arabic screens, local tax formats or local support"
+      ],
+      "requiredInputs": [
+        "Trade licence and tax registration details",
+        "Clean lists of customers, suppliers and employees",
+        "The rules and deadlines that apply to your country and size"
+      ],
+      "successMetrics": [
+        "Invoices or wage files rejected by the authority each month",
+        "Days to close the month",
+        "Calls or receipts left unanswered or missing"
+      ],
+      "implementationSteps": [
+        "Write down the one deadline or leak that costs you most",
+        "Check on the official site which rules apply to you",
+        "Run the new tool beside the old way for one full month",
+        "Have your accountant or HR lead sign off before you switch"
+      ],
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-8 weeks",
+      "asks": [
+        "The tax people say my shop has to send electronic invoices and I do not know how",
+        "I spend every month end chasing drivers for petrol receipts",
+        "My restaurant is busy but I never know where the food money goes",
+        "Paying staff in Dubai and Riyadh means different forms and I keep getting them wrong",
+        "Customers phone at night in Arabic and nobody picks up",
+        "How do I work out end of service pay for someone who is leaving",
+        "We have three thousand labourers on site and cannot tell who actually turned up",
+        "The same Arabic name is spelled five ways and our checks flag the wrong people"
+      ]
+    }
+  ],
+  "opportunities": [
+    {
+      "slug": "get-ready-for-gulf-e-invoicing",
+      "name": "Get ready for Gulf e-invoicing before the deadline",
+      "description": "Move from PDF or paper invoices to software that checks, sends and stores tax e-invoices, and drafts incoming bills at the same time.",
+      "painPoint": "Small firms still send PDF invoices and will have them refused once electronic invoicing becomes compulsory for their size.",
+      "expectedBenefit": "Fewer rejected invoices, less typing of supplier bills and VAT records that are ready when the return is due.",
+      "startingPoint": "Check your deadline with your tax authority, then clean customer names and tax numbers before choosing software.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "4-6 weeks",
+      "successMetrics": [
+        "Share of invoices accepted first time",
+        "Hours spent on bills each month"
+      ],
+      "businessFunction": "finance",
+      "industries": [
+        "finance-and-accounting",
+        "local-services",
+        "ecommerce",
+        "professional-services"
+      ],
+      "useCases": [
+        "mena-business-operations",
+        "tax-compliance",
+        "bookkeeping"
+      ]
+    },
+    {
+      "slug": "answer-every-arabic-call",
+      "name": "Answer and review every Arabic call",
+      "description": "Use dialect-trained speech tools to pick up routine calls, pass on the rest and turn each recording into searchable text.",
+      "painPoint": "Calls in dialect go unanswered after hours, and managers hear only a handful of recordings.",
+      "expectedBenefit": "More callers get an answer, and repeated complaints show up in days instead of months.",
+      "startingPoint": "Take fifty recorded calls in your main dialects and test two tools on them before any customer hears an agent.",
+      "effortLevel": "MEDIUM",
+      "riskLevel": "MEDIUM",
+      "timeToValue": "3-6 weeks",
+      "successMetrics": [
+        "Missed call rate",
+        "Calls settled without a transfer",
+        "Transcript errors by dialect"
+      ],
+      "businessFunction": "customer-support",
+      "industries": [
+        "retail-and-hospitality",
+        "healthcare-operations",
+        "banking-and-payments",
+        "ecommerce"
+      ],
+      "useCases": [
+        "arabic-language-ai",
+        "phone-answering",
+        "call-centre-quality"
+      ]
+    }
+  ],
+  "gaps": "No independent head-to-head test of Arabic call tools was found, and a November 2026 paper comparing twelve speech systems left out Munsit, Maqsam and Intella. Bayut's Dubai property estimates look useful but the site refused automated access. Nothing strong enough was confirmed for Egypt, Morocco, Tunisia or Iraq small businesses, for Arabic health advice, or for Persian, Kurdish and Amazigh. Hebrew tools were only glanced at. Most regional business software hides its prices."
+}

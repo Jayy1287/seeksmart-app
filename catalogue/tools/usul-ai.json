@@ -1,0 +1,74 @@
+{
+  "slug": "usul-ai",
+  "name": "Usul",
+  "vendor": "The Seemore Foundation",
+  "websiteUrl": "https://usul.ai",
+  "slice": "region-mena",
+  "categorySlug": "research",
+  "shortDescription": "Search and question answering over more than 15,000 classical Islamic texts, with answers that point to the source passage.",
+  "longDescription": "Usul is a library and research tool for Islamic texts, run by a non-profit whose board includes law professors at Harvard and Boston College. A reader can browse by author, period, region or subject, search inside works, or ask a question in plain language and get an answer built from retrieved passages. The collection covers jurisprudence, hadith, Quranic sciences, theology, philosophy and biography, and the site runs in several languages. Students, imams and historians use it to find where a point is discussed and then read the original. The team says the chat is a search aid and not a source of religious rulings, so a qualified scholar must check anything relied on.",
+  "edge": {
+    "types": [
+      "proprietary-data"
+    ],
+    "why": "Answers are drawn from a curated library of classical Arabic works, with the passage to check. In a small test by a Berlin research centre it scored above ChatGPT, DeepSeek and Mistral on Islamic law questions.",
+    "assistantInstead": "For a general introduction to Islamic history or a well-known verse, ChatGPT or Claude will do."
+  },
+  "bestFor": "Students, scholars and teachers who need to find and cite passages in classical Arabic and Islamic works.",
+  "notFor": "Anyone wanting a religious ruling on a personal matter, or modern Arabic news and business sources.",
+  "audience": [
+    "individual",
+    "small-team"
+  ],
+  "industries": [
+    "science-and-academia",
+    "education-and-training",
+    "nonprofits"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 5,
+  "pricingNote": "Free plan with limited daily chat. Starter is $5, Research $25 and Enterprise $100 a month, each with a token allowance and API access. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Tarteel",
+    "Al-Maktaba al-Shamela"
+  ],
+  "useCases": [
+    {
+      "slug": "arabic-language-ai",
+      "fitScore": 82,
+      "bestFor": "Reading and searching classical Arabic religious and legal works",
+      "limitations": "Covers the Islamic scholarly tradition, not everyday or business Arabic",
+      "implementationNote": "Open every cited passage and read the page around it before quoting"
+    },
+    {
+      "slug": "web-research",
+      "fitScore": 66,
+      "bestFor": "Finding which works discuss a question and where",
+      "limitations": "Only searches its own library, not the open web",
+      "implementationNote": "Use it for primary texts and a separate database for modern articles"
+    },
+    {
+      "slug": "research-synthesis",
+      "fitScore": 68,
+      "bestFor": "Comparing what several jurists said on one point",
+      "limitations": "Answers can flatten differences between schools",
+      "implementationNote": "Ask school by school and keep a note of each source"
+    }
+  ],
+  "evidence": "A blog post from the Leibniz-Zentrum Moderner Orient scored it best overall against ChatGPT, DeepSeek and Mistral, though on only three questions marked by one person.",
+  "sources": [
+    "https://usul.ai",
+    "https://usul.ai/plans",
+    "https://usul.ai/team",
+    "https://www.zmo.de/wissenstransfer/zmo-blog/18"
+  ],
+  "checkedAt": "2026-12-20"
+}

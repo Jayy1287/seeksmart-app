@@ -1,0 +1,90 @@
+{
+  "slug": "wafeq",
+  "name": "Wafeq",
+  "vendor": "Wafeq",
+  "websiteUrl": "https://www.wafeq.com/en",
+  "slice": "region-mena",
+  "categorySlug": "finance",
+  "shortDescription": "Arabic and English accounting for small Gulf firms, with tax e-invoicing built in and supplier bills read into drafts.",
+  "longDescription": "Wafeq is online accounting for small and mid-sized firms in the UAE, Saudi Arabia and nearby countries. It covers quotes, invoices, bills, stock, payroll and VAT reports in Arabic and English. Each business gets an inbox address: forward a supplier invoice, or send a receipt photo on WhatsApp, and it drafts the bill for approval. It also suggests matches between bank lines and documents. Invoices are checked against local e-invoicing rules before they go out, and UAE ones are sent to the tax authority through Wafeq itself. Owners and bookkeepers use it day to day. An accountant should review VAT and corporate tax figures before filing.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "regulated"
+    ],
+    "why": "It keeps the ledger, sends tax e-invoices in the format the UAE requires and drafts bills as they arrive. The vendor states it is an accredited UAE e-invoicing provider, number 129932.",
+    "assistantInstead": "If you only need an invoice wording checked or a tax term explained, ChatGPT or Claude will do that free."
+  },
+  "bestFor": "Small and mid-sized firms in the UAE or Saudi Arabia that must issue tax e-invoices and want their books in Arabic and English.",
+  "notFor": "Businesses outside the region, or large groups that already run a full enterprise finance system.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "finance-and-accounting",
+    "local-services",
+    "ecommerce",
+    "professional-services"
+  ],
+  "regions": {
+    "availability": [
+      "middle-east-north-africa"
+    ],
+    "note": "Tax and e-invoicing rules are built for Gulf states and nearby countries, with country versions such as the UAE, Saudi Arabia, Bahrain and Egypt."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": 32,
+  "pricingNote": "Starter is $32, Plus $39 and Premium $67 a month when paid monthly, less when paid yearly. Starter is for firms not registered for VAT. Enterprise is quoted. 14-day free trial. Checked 20 December 2026.",
+  "integrations": [
+    "WhatsApp",
+    "Claude",
+    "ChatGPT"
+  ],
+  "alternatives": [
+    "Qoyod",
+    "Zoho Books",
+    "QuickBooks Online"
+  ],
+  "useCases": [
+    {
+      "slug": "mena-business-operations",
+      "fitScore": 90,
+      "bestFor": "Issuing compliant e-invoices and keeping books in Gulf firms",
+      "limitations": "Coverage is deepest in the UAE and Saudi Arabia",
+      "implementationNote": "Check your e-invoicing deadline on the tax authority's site, then clean customer tax numbers first"
+    },
+    {
+      "slug": "bookkeeping",
+      "fitScore": 84,
+      "bestFor": "Turning emailed bills and receipts into draft entries",
+      "limitations": "Every draft needs approval, and unusual items need an accountant",
+      "implementationNote": "Teach it your usual suppliers and accounts during the trial"
+    },
+    {
+      "slug": "tax-compliance",
+      "fitScore": 80,
+      "bestFor": "VAT reports and e-invoice checks in the UAE and Saudi Arabia",
+      "limitations": "It prepares figures; it does not replace a tax adviser",
+      "implementationNote": "Compare one past VAT return with what it produces"
+    },
+    {
+      "slug": "accounts-payable-automation",
+      "fitScore": 70,
+      "bestFor": "Drafting supplier bills from email or WhatsApp",
+      "limitations": "Built for small volumes, not a large payables team",
+      "implementationNote": "Give suppliers the inbox address and route approvals to one person"
+    }
+  ],
+  "evidence": "Entrepreneur Middle East reported its $7.5 million round in December 2024 with a former Xero chief executive taking part; the accreditation number and the 18,000 customers are the vendor's statements.",
+  "sources": [
+    "https://www.wafeq.com/en",
+    "https://www.wafeq.com/en/pricing",
+    "https://www.wafeq.com/en-ae/asp-e-invoicing-uae",
+    "https://www.wafeq.com/en/product-updates/wafeq-product-update-whats-new-in-wafeq-inbox-ai-validation-rounding-fx",
+    "https://mena.entrepreneur.com/growth-strategies/we-got-funded-uae-based-wafeq-raises-a-us75-million/484423"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "intella",
+  "name": "Intella",
+  "vendor": "Intella",
+  "websiteUrl": "https://intella.me/en",
+  "slice": "region-mena",
+  "categorySlug": "customer-support",
+  "shortDescription": "Arabic speech analysis for large contact centres: transcribes every call across dialects and flags mood, friction and risk.",
+  "longDescription": "Intella builds Arabic speech models and sells them in three forms. IntellaCX listens to all recorded calls in a contact centre and turns them into transcripts with sentiment and recurring complaints, so managers do not rely on a small sample. Ziila is a voice agent that answers or places calls in dialect. A media product translates and subtitles Arabic programmes for broadcasters. The company was founded in 2021 and sells mainly in Egypt and Saudi Arabia. Operations and quality managers are the usual users, and the output is searchable transcripts, trend reports and flagged calls that a supervisor should listen to before acting on them.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "runs-continuously",
+      "real-world-input"
+    ],
+    "why": "It processes every call in a contact centre with speech models built for about 25 Arabic dialects, where an assistant would need each recording uploaded and checked by hand.",
+    "assistantInstead": "To summarise one recorded meeting in clear standard Arabic, a general assistant or a cheap transcription app will do."
+  },
+  "bestFor": "Banks, telecoms firms and outsourcers in Egypt and the Gulf with thousands of recorded Arabic calls and few quality reviewers.",
+  "notFor": "Small teams that want a price online and a same-day start, or firms whose calls are not in Arabic.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "banking-and-payments",
+    "insurance-operations",
+    "media-and-creators",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "middle-east-north-africa"
+    ],
+    "note": "Models and sales are aimed at Arabic-speaking markets, chiefly Egypt and Saudi Arabia."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. The site offers a demo request and no public prices. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Maqsam",
+    "Munsit",
+    "Lucidya"
+  ],
+  "useCases": [
+    {
+      "slug": "call-centre-quality",
+      "fitScore": 85,
+      "bestFor": "Reviewing all Arabic calls instead of a small sample",
+      "limitations": "The 95.73% accuracy figure is the vendor's own and the test is not explained",
+      "implementationNote": "Ask for a trial on a month of your recordings, including noisy ones"
+    },
+    {
+      "slug": "arabic-language-ai",
+      "fitScore": 83,
+      "bestFor": "Transcribing Egyptian, Gulf and other dialects at volume",
+      "limitations": "No self-service plan for occasional users",
+      "implementationNote": "Score a sample by dialect, not as one average"
+    },
+    {
+      "slug": "phone-answering",
+      "fitScore": 74,
+      "bestFor": "Arabic voice agents for large inbound or outbound campaigns",
+      "limitations": "Newer than the analytics product, with fewer public results",
+      "implementationNote": "Limit the agent to one task and review handovers daily"
+    },
+    {
+      "slug": "video-localization",
+      "fitScore": 66,
+      "bestFor": "Subtitling Arabic dialect programmes",
+      "limitations": "Aimed at broadcasters, not single creators",
+      "implementationNote": "Have a subtitle editor check timing and idiom"
+    }
+  ],
+  "evidence": "SiliconANGLE reported a $12.5 million round led by Prosus in September 2025, which shows investor backing; the accuracy figure comes from the company.",
+  "sources": [
+    "https://intella.me/en",
+    "https://intella.me/en/about-us",
+    "https://siliconangle.com/2025/09/02/intella-raises-12-5m-scale-arabic-speech-intelligence-platform/"
+  ],
+  "checkedAt": "2026-12-20"
+}

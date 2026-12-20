@@ -1,0 +1,75 @@
+{
+  "slug": "wakecap",
+  "name": "WakeCap",
+  "vendor": "WakeCap Technologies",
+  "websiteUrl": "https://www.wakecap.com",
+  "slice": "region-mena",
+  "categorySlug": "construction-and-property",
+  "shortDescription": "Sensors in hard hats show where every worker is on a large building site, for headcount, safety drills and verified hours.",
+  "longDescription": "WakeCap fits a small battery-powered sensor to ordinary safety helmets. On a large site it reports who is present, in which zone and for how long, with no phone or training for the worker. Managers see a live headcount, run evacuation drills, get heat and lone-worker alerts, and send verified hours to payroll. The same system can track vehicles and use site cameras to spot safety problems. It grew up in Saudi Arabia and the UAE and has offices in both, as well as the United States. Because it records the movements of named workers, the contractor needs clear rules on consent, access and how long data is kept.",
+  "edge": {
+    "types": [
+      "real-world-input",
+      "runs-continuously"
+    ],
+    "why": "It collects live location and attendance from a sensor on each helmet across a site of thousands of people, data that does not exist until the hardware is in place.",
+    "assistantInstead": "To write a toolbox talk or summarise a safety report, ChatGPT or Claude is enough."
+  },
+  "bestFor": "Owners and main contractors on very large sites with thousands of workers from many subcontractors.",
+  "notFor": "Small builders and fit-out firms, where a sign-in app costs far less and does the job.",
+  "audience": [
+    "enterprise"
+  ],
+  "industries": [
+    "construction-and-engineering",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "middle-east-north-africa",
+      "north-america"
+    ],
+    "note": "Offices and sales lines are listed in Saudi Arabia, the UAE and the United States."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. No prices are published; cost depends on hardware and site size. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "OpenSpace",
+    "viAct",
+    "Buildots"
+  ],
+  "useCases": [
+    {
+      "slug": "site-progress-and-safety",
+      "fitScore": 84,
+      "bestFor": "Headcount, evacuation and verified hours on very large sites",
+      "limitations": "Needs sensors on every helmet, and worker tracking raises privacy duties",
+      "implementationNote": "Agree the data rules with subcontractors and workers before handing out helmets"
+    },
+    {
+      "slug": "mena-business-operations",
+      "fitScore": 72,
+      "bestFor": "Gulf megaprojects that must control labour hours and heat risk",
+      "limitations": "Suits very large sites only, with a hardware roll-out",
+      "implementationNote": "Compare one month of sensor hours with subcontractor timesheets"
+    },
+    {
+      "slug": "workforce-scheduling",
+      "fitScore": 60,
+      "bestFor": "Seeing where crews actually spend time",
+      "limitations": "It measures attendance and does not write the rota",
+      "implementationNote": "Feed zone hours back into the weekly look-ahead plan"
+    }
+  ],
+  "evidence": "Vendor sources only: case studies name Saudi Aramco, BESIX and NEOM, with BESIX over-reported hours down 96%; the company also says it has run on more than 30 very large sites.",
+  "sources": [
+    "https://www.wakecap.com/",
+    "https://www.wakecap.com/connected-workers",
+    "https://www.zawya.com/en/press-release/companies-news/wakecap-acquires-crews-by-core-to-expand-field-operations-platform-for-worlds-largest-construction-projects-sw7p5lf7",
+    "https://www.worldconstructionnetwork.com/news/wakecap-partners-openspace"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "maqsam",
+  "name": "Maqsam",
+  "vendor": "Maqsam",
+  "websiteUrl": "https://maqsam.com",
+  "slice": "region-mena",
+  "categorySlug": "customer-support",
+  "shortDescription": "Arabic call centre software with phone agents that understand regional dialects, searchable transcripts and call tagging.",
+  "longDescription": "Maqsam is a cloud call centre founded in Amman and sold across the Middle East. A team gets local phone numbers, a web and mobile dialler, call menus, recordings and WhatsApp in one place. Its own Arabic speech model turns each call into a transcript, summary and sentiment tag, so a supervisor can search calls by topic. A separate AI agent answers or places calls in Arabic and English, completes routine requests through connected systems and passes the rest to a person. Shops, clinics, delivery firms and banks use it, and the agent can also sit in front of an existing call centre.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "specialised-model",
+      "real-world-input"
+    ],
+    "why": "It owns the phone line as well as the Arabic speech model, so it can pick up a live call in dialect, act through connected systems, transfer to staff and keep the recording.",
+    "assistantInstead": "If customers only send a few written messages a day, drafting Arabic replies in ChatGPT or Claude is enough."
+  },
+  "bestFor": "Customer service and sales teams in the Middle East that take many Arabic phone calls and want calls answered, recorded and reviewed in one system.",
+  "notFor": "Businesses outside the region, or teams that only need chat replies with no phone line.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "ecommerce",
+    "retail-and-hospitality",
+    "healthcare-operations",
+    "banking-and-payments",
+    "manufacturing-and-logistics"
+  ],
+  "regions": {
+    "availability": [
+      "middle-east-north-africa"
+    ],
+    "note": "Sold and supported for the Middle East and North Africa, with local numbers and sales lines in Saudi Arabia, the UAE and Jordan."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. The page describes prepaid balance, a charge per agent seat, per number and per outbound minute, with inbound calls included and no software set-up fee. Seven-day trial with 60 minutes. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Wittify",
+    "Intella",
+    "Unifonic"
+  ],
+  "useCases": [
+    {
+      "slug": "phone-answering",
+      "fitScore": 86,
+      "bestFor": "Answering and routing Arabic calls day and night",
+      "limitations": "Prices are not public and the agent needs clear rules for handover",
+      "implementationNote": "Begin with one call type, such as order status, and listen to every call for two weeks"
+    },
+    {
+      "slug": "arabic-language-ai",
+      "fitScore": 84,
+      "bestFor": "Understanding spoken regional dialects on real phone lines",
+      "limitations": "The published accuracy comparison is the vendor's own",
+      "implementationNote": "Use the trial minutes with callers from each country you serve"
+    },
+    {
+      "slug": "call-centre-quality",
+      "fitScore": 78,
+      "bestFor": "Transcribing, tagging and searching Arabic calls",
+      "limitations": "Its pages describe summaries, sentiment and tags, not detailed agent scorecards",
+      "implementationNote": "Agree five call tags with supervisors before switching on automatic tagging"
+    },
+    {
+      "slug": "mena-business-operations",
+      "fitScore": 76,
+      "bestFor": "Firms needing local numbers in several Arab countries",
+      "limitations": "Covers customer contact only, not finance or HR",
+      "implementationNote": "Check number rules and set-up fees for each country first"
+    }
+  ],
+  "evidence": "MENA Startup Digest, citing the newspaper Alghad, reported in August 2026 that it serves over 2,000 clients in more than 15 countries and handled over 100 million calls in 2025, on company figures.",
+  "sources": [
+    "https://maqsam.com/",
+    "https://maqsam.com/pricing",
+    "https://menastartupdigest.com/jordanian-startup-miqsam-serves-2000-clients-with-arabic-ai-contact-centre-platform/"
+  ],
+  "checkedAt": "2026-12-20"
+}

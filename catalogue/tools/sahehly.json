@@ -1,0 +1,77 @@
+{
+  "slug": "sahehly",
+  "name": "Sahehly",
+  "vendor": "Sakhr Software",
+  "websiteUrl": "https://sahehly.com",
+  "slice": "region-mena",
+  "categorySlug": "writing",
+  "shortDescription": "Arabic spelling and grammar checker that explains each error and adds vowel marks in full, in part or on word endings.",
+  "longDescription": "Sahehly checks written Arabic. A user pastes text on the site, or uses the Chrome extension or phone app, and it marks spelling, grammar and punctuation errors with a short explanation. It suggests formal words for colloquial or foreign ones, and turns figures into written numbers for contracts and cheques. Its other main job is adding vowel marks, either to every letter, only where the meaning is unclear, or only on word endings to show grammar. It comes from Sakhr, a long-standing Arabic software company. Students, journalists, teachers and translators use it. A human editor should still read anything published, since context errors are often missed.",
+  "edge": {
+    "types": [
+      "specialised-model"
+    ],
+    "why": "It combines hand-built Arabic grammar rules with error prediction, marks each error by type and offers four kinds of vowel marking. A chat assistant tends to rewrite the sentence and can change the meaning.",
+    "assistantInstead": "For tidying an email or rewording a paragraph, ChatGPT or Claude usually handles modern Arabic well."
+  },
+  "bestFor": "Students, editors, teachers and officials who write formal Arabic and want errors shown and explained, or need vowelled text.",
+  "notFor": "Dialect writing, or long documents where style, argument and flow matter more than spelling.",
+  "audience": [
+    "individual",
+    "small-team",
+    "mid-market"
+  ],
+  "industries": [
+    "education-and-training",
+    "media-and-creators",
+    "public-sector"
+  ],
+  "regions": {
+    "availability": [
+      "global"
+    ],
+    "note": null
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 8.99,
+  "pricingNote": "Free plan corrects up to 1,500 characters a day with no card. The professional plan is listed at $8.99 for up to 100,000 words a month, and business plans with API access are quoted. A temporary 25% discount was showing. Checked 20 December 2026.",
+  "integrations": [
+    "Google Chrome"
+  ],
+  "alternatives": [
+    "Qalam",
+    "LanguageTool"
+  ],
+  "useCases": [
+    {
+      "slug": "arabic-language-ai",
+      "fitScore": 80,
+      "bestFor": "Checking formal Arabic and adding vowel marks",
+      "limitations": "Misses split words, long-vowel errors and errors of context",
+      "implementationNote": "Paste a page you have already proofread and see what it catches and what it gets wrong"
+    },
+    {
+      "slug": "writing-assistant",
+      "fitScore": 74,
+      "bestFor": "Correcting Arabic essays, articles and official letters",
+      "limitations": "Corrects language; it does not plan or restructure a text",
+      "implementationNote": "Read each explanation before accepting the change"
+    },
+    {
+      "slug": "accessible-content",
+      "fitScore": 62,
+      "bestFor": "Adding vowel marks for learners and readers who need them",
+      "limitations": "Names and rare words need checking by hand",
+      "implementationNote": "Use full marks for children and partial marks for general readers"
+    }
+  ],
+  "evidence": "A 2025 research paper on Arabic writing tools says Sahehly and Qalam correct common errors well but miss subtler ones such as merged or split words and shortened vowels.",
+  "sources": [
+    "https://sahehly.com/",
+    "https://sahehly.com/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%D9%86%D8%A7",
+    "https://sahehly.com/%D9%85%D8%B2%D8%A7%D9%8A%D8%A7-%D8%B5%D8%AD%D8%AD%D9%84%D9%8A",
+    "https://arxiv.org/html/2504.11814"
+  ],
+  "checkedAt": "2026-12-20"
+}

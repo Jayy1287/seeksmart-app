@@ -1,0 +1,87 @@
+{
+  "slug": "alaan",
+  "name": "Alaan",
+  "vendor": "Alaan",
+  "websiteUrl": "https://www.alaan.com",
+  "slice": "region-mena",
+  "categorySlug": "finance",
+  "shortDescription": "Company cards, supplier bills and expense records for UAE and Saudi firms, with receipts read and matched automatically.",
+  "longDescription": "Alaan gives a business in the UAE or Saudi Arabia a set of company cards and one place to control what is spent. The finance lead sets limits by person, category or transaction. Staff send a receipt by WhatsApp or email, and the software reads the tax details, matches it to the payment and proposes an account code. The plan for small and mid-sized firms adds bill payments, approval steps and a local business account. The result is a list of coded, VAT-ready expenses that syncs to the accounts package. An accountant should still review coding and VAT treatment before a return is filed.",
+  "edge": {
+    "types": [
+      "acts-in-systems",
+      "runs-continuously"
+    ],
+    "why": "It issues the cards, blocks or allows each payment, collects the receipt and posts the coded entry to the ledger. An assistant can read one receipt but has no control over spending or the books.",
+    "assistantInstead": "For a sole trader with a few receipts a month, a photo and a ChatGPT or Claude table is enough."
+  },
+  "bestFor": "UAE and Saudi firms where many staff spend on cards or petty cash and month-end means chasing receipts.",
+  "notFor": "Companies with no entity in the UAE or Saudi Arabia, or firms that want full accounting software instead of spend control.",
+  "audience": [
+    "small-team",
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "real-estate",
+    "manufacturing-and-logistics",
+    "healthcare-operations",
+    "ecommerce"
+  ],
+  "regions": {
+    "availability": [
+      "middle-east-north-africa"
+    ],
+    "note": "Cards, bank account and tax handling are set up for companies in the UAE and Saudi Arabia."
+  },
+  "pricingType": "FREEMIUM",
+  "hasFreePlan": true,
+  "startingPrice": 136,
+  "pricingNote": "Starter is AED 0 a month for up to 10 users, with accounting integration as a paid add-on. Premium is AED 499 a month, about $136 at the fixed dollar rate, shown with three months free. Checked 20 December 2026.",
+  "integrations": [
+    "Xero",
+    "QuickBooks",
+    "Zoho",
+    "Wafeq",
+    "Odoo",
+    "ERPNext",
+    "Oracle NetSuite",
+    "SAP"
+  ],
+  "alternatives": [
+    "Pluto",
+    "Pleo",
+    "Ramp"
+  ],
+  "useCases": [
+    {
+      "slug": "spend-policy-review",
+      "fitScore": 86,
+      "bestFor": "Controlling card spend and collecting receipts in UAE and Saudi firms",
+      "limitations": "Works best when spending moves onto its own cards",
+      "implementationNote": "Move one department first and set limits by merchant type"
+    },
+    {
+      "slug": "mena-business-operations",
+      "fitScore": 85,
+      "bestFor": "Keeping VAT-ready expense records in the Gulf",
+      "limitations": "Serves the UAE and Saudi Arabia, not the whole region",
+      "implementationNote": "Ask your accountant to agree the code list before you connect the ledger"
+    },
+    {
+      "slug": "accounts-payable-automation",
+      "fitScore": 74,
+      "bestFor": "Reading supplier invoices and paying them after approval",
+      "limitations": "Bill tools are lighter than a dedicated payables system",
+      "implementationNote": "Check which bank transfers and currencies your plan covers"
+    }
+  ],
+  "evidence": "Entrepreneur Middle East covered its $48 million Series A in August 2025, and Khaleej Times reported in-principle approval from the UAE central bank for two payment licences in September 2026.",
+  "sources": [
+    "https://www.alaan.com",
+    "https://www.alaan.com/pricing",
+    "https://mena.entrepreneur.com/finance/we-got-funded-uae-based-fintech-alaan-raises-a-us48/495462",
+    "https://www.khaleejtimes.com/kt-network/alaan-receives-key-in-principle-approval-from-the-central-bank-of-the-uae-for-svf-and-rps-licences"
+  ],
+  "checkedAt": "2026-12-20"
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "arabic-ai",
+  "name": "Arabic.AI",
+  "vendor": "Arabic.AI (Tarjama group)",
+  "websiteUrl": "https://arabic.ai",
+  "slice": "region-mena",
+  "categorySlug": "localization",
+  "shortDescription": "Arabic language models, translation, document reading and agent building for governments, banks and large companies.",
+  "longDescription": "Arabic.AI grew out of the translation company Tarjama and sells a controlled Arabic AI system to large organisations. Staff work in Atelier, where they draft documents, translate with the layout kept, summarise files and question company knowledge in Arabic or English. Vision models read printed and handwritten Arabic pages and flag low-confidence fields for review. A second product, Sadu, lets technical teams build and govern agents that draft, check and pass work to a human reviewer. Behind both are its own language and speech models. Buyers are ministries, banks, telecoms firms and hospitals, and software makers can license the models too.",
+  "edge": {
+    "types": [
+      "specialised-model",
+      "acts-in-systems"
+    ],
+    "why": "It offers its own Arabic language, speech and page-reading models with governed workflows under the buyer's control. Its LLM-X model had the top mean score on two Arabic leaderboards hosted by Stanford.",
+    "assistantInstead": "For everyday Arabic writing, translation and summaries by one person, ChatGPT or Claude is already good enough."
+  },
+  "bestFor": "Arab governments, banks and large firms that need Arabic document work and agents under their own control.",
+  "notFor": "Individuals and small firms, as there is no public price or self-service plan on the pages read.",
+  "audience": [
+    "mid-market",
+    "enterprise"
+  ],
+  "industries": [
+    "public-sector",
+    "banking-and-payments",
+    "healthcare-operations",
+    "legal-services",
+    "energy-and-utilities"
+  ],
+  "regions": {
+    "availability": [
+      "middle-east-north-africa"
+    ],
+    "note": "Sold through offices in Dubai, Riyadh, Amman and Doha for Arabic-speaking organisations."
+  },
+  "pricingType": "PAID",
+  "hasFreePlan": false,
+  "startingPrice": null,
+  "pricingNote": "Quote needed. No prices are shown on the site, which asks buyers to talk to the team. Checked 20 December 2026.",
+  "integrations": [],
+  "alternatives": [
+    "Cohere",
+    "Fanar",
+    "Lara Translate"
+  ],
+  "useCases": [
+    {
+      "slug": "arabic-language-ai",
+      "fitScore": 88,
+      "bestFor": "Large organisations that want one controlled system for Arabic documents",
+      "limitations": "The benchmarks were produced with Stanford jointly, and exclude models that cannot turn reasoning off",
+      "implementationNote": "Test it on fifty of your own documents beside the assistant you already pay for"
+    },
+    {
+      "slug": "translation-and-localization",
+      "fitScore": 79,
+      "bestFor": "English and Arabic business and legal documents with layout kept",
+      "limitations": "Legal and public texts still need a professional translator to review",
+      "implementationNote": "Load your approved term list before the first project"
+    },
+    {
+      "slug": "idp-forms-and-records",
+      "fitScore": 72,
+      "bestFor": "Reading Arabic scans, handwriting, stamps and tables",
+      "limitations": "Handwriting and stamps are the weakest areas on its own sample",
+      "implementationNote": "Send pages under your confidence limit to a person"
+    },
+    {
+      "slug": "agent-building",
+      "fitScore": 70,
+      "bestFor": "Arabic agents with approval steps inside a large organisation",
+      "limitations": "Needs technical staff and a sales process",
+      "implementationNote": "Begin with one drafting task that already has a human approver"
+    }
+  ],
+  "evidence": "Stanford's research centre reported in May 2026 that LLM-X had the highest mean score, 0.826, on HELM Arabic Enterprise, a benchmark it produced together with Arabic.AI.",
+  "sources": [
+    "https://arabic.ai",
+    "https://arabic.ai/resources/customer-stories/",
+    "https://crfm.stanford.edu/2026/05/26/helm-arabic-enterprise.html",
+    "https://crfm.stanford.edu/2025/12/18/helm-arabic.html"
+  ],
+  "checkedAt": "2026-12-20"
+}
