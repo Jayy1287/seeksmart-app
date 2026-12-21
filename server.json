@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "in.seeksmart/catalogue",
+  "title": "SeekSmart",
+  "description": "Find the specialised AI tool for a job, and when ChatGPT or Claude alone is enough. Read-only.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.seeksmart.in/mcp",
+  "repository": {
+    "url": "https://github.com/Jayy1287/seeksmart-app",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.seeksmart.in/brand/seeksmart-logo-v3.png",
+      "mimeType": "image/png",
+      "sizes": ["500x500"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.seeksmart.in/api/mcp"
+    }
+  ]
+}

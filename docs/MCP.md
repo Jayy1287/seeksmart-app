@@ -142,3 +142,14 @@ checks the OAuth rules (PKCE, return addresses, signed client assertions, discov
 `npm run eval:search` scores discovery on 35 fixed problems. On 2026-12-19, with 12 of
 77 research areas done, the right job came first for 26 and in the top three for 29.
 Most misses were in areas not yet researched.
+
+## Listings
+
+| Where | How | State |
+|---|---|---|
+| Official MCP Registry | `server.json` + `scripts/publish-mcp-registry.sh` (DNS TXT on `seeksmart.in` proves the `in.seeksmart` name) | Ready; needs the TXT record |
+| Glama | Copies the official registry; claim at `glama.ai/mcp/connectors/in.seeksmart/catalogue` | After the registry |
+| PulseMCP | Will copy the official registry when its submissions reopen | Paused by PulseMCP |
+| Smithery | Curated only since October 2026; no submissions | Closed |
+| Claude directory | Submit at `claude.ai/directory/manage` (paid plan): OAuth, tool titles and read-only hints are in place | To submit |
+| ChatGPT apps | Submit at `platform.openai.com` after organisation verification; needs a demo video and a test account | To submit |
