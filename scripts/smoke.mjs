@@ -72,6 +72,25 @@ reportMcp(
   refused.response.status === 401 && refused.response.headers.has("www-authenticate")
 );
 
+// Apps that sign in with OAuth follow the 401 to the discovery documents. The issuer
+// must match exactly, or clients refuse the metadata.
+{
+  const challenge = refused.response.headers.get("www-authenticate") ?? "";
+  const metadataUrl = /resource_metadata="([^"]+)"/.exec(challenge)?.[1];
+  const resource = metadataUrl ? await fetch(metadataUrl).then((r) => (r.ok ? r.json() : null)) : null;
+  const issuer = resource?.authorization_servers?.[0];
+  const server = issuer
+    ? await fetch(`${issuer}/.well-known/oauth-authorization-server`).then((r) => (r.ok ? r.json() : null))
+    : null;
+  const ok =
+    Boolean(resource?.resource?.endsWith("/api/mcp")) &&
+    server?.issuer === issuer &&
+    server?.code_challenge_methods_supported?.includes("S256") &&
+    server?.client_id_metadata_document_supported === true;
+  if (!ok) failures.push(`OAuth discovery (${metadataUrl ?? "no resource_metadata in WWW-Authenticate"})`);
+  console.log(`${ok ? "ok" : "FAILED"} OAuth discovery -> issuer ${issuer ?? "none"}`);
+}
+
 if (process.env.SMOKE_MCP_KEY) {
   const answered = await callMcp(process.env.SMOKE_MCP_KEY);
   reportMcp("with key", answered, answered.response.ok && answered.body.includes("pricing_checked_on"));

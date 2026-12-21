@@ -4,9 +4,13 @@ import { getCatalogue } from "@/server/catalogue/snapshot";
 import { assertRateLimit, getClientIp, RateLimitError } from "@/server/http/rate-limit";
 import { assertSameOrigin, isApiRequestError } from "@/server/http/request";
 import { readBearerKey } from "@/server/mcp/key-format";
+import { CORS_HEADERS, endpoints, oauthOrigin } from "@/server/oauth/endpoints";
+import { findActiveAccessToken, recordConnectionUse } from "@/server/oauth/flow";
+import { readBearerAccessToken } from "@/server/oauth/format";
 import { findActiveMcpKey, recordMcpKeyUse } from "@/server/mcp/keys";
 import { createSeekSmartMcpServer } from "@/server/mcp/server";
 import { MCP_KEYS_URL } from "@/shared/mcp";
+import { OAUTH_SCOPE } from "@/shared/oauth";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 15;
@@ -30,7 +34,10 @@ async function loadCatalogue() {
   }
 }
 
-/** Read-only MCP endpoint (Streamable HTTP, stateless). Needs a personal key. See docs/MCP.md. */
+/**
+ * Read-only MCP endpoint (Streamable HTTP, stateless). Needs a personal key or an
+ * OAuth access token from signing in through the app. See docs/MCP.md.
+ */
 export async function POST(request: Request) {
   try {
     // Browsers on other sites have no business here; MCP clients send no Origin.
@@ -39,18 +46,18 @@ export async function POST(request: Request) {
     // many users through a few addresses, so this one is generous.
     assertRateLimit({ key: `mcp:${getClientIp(request)}`, limit: 300, windowMs: MINUTE_MS });
 
-    const key = readBearerKey(request.headers.get("authorization"));
-    const activeKey = key ? await lookUpKey(key) : null;
-    if (activeKey === "unavailable") {
-      return protocolError(503, "SeekSmart cannot check keys right now. Try again in a minute.");
+    const caller = await identify(request.headers.get("authorization"));
+    if (caller === "unavailable") {
+      return protocolError(503, "SeekSmart cannot check sign-ins right now. Try again in a minute.");
     }
-    if (!activeKey) {
-      return unauthorized(request.headers.has("authorization"));
+    if (!caller) {
+      return unauthorized(request, request.headers.has("authorization"));
     }
-    assertRateLimit({ key: `mcp-key-use:${activeKey.id}`, limit: 120, windowMs: MINUTE_MS });
+    // One allowance per key or per connected app.
+    assertRateLimit({ key: `mcp-use:${caller.id}`, limit: 120, windowMs: MINUTE_MS });
 
     after(() =>
-      recordMcpKeyUse(activeKey).catch((error) => console.error("Recording MCP key use failed.", error))
+      caller.record().catch((error) => console.error("Recording MCP use failed.", error))
     );
   } catch (error) {
     if (error instanceof RateLimitError) {
@@ -68,30 +75,49 @@ export async function POST(request: Request) {
 }
 
 // A database outage must not look like a bad key, or people would replace good ones.
-async function lookUpKey(key: string) {
+async function identify(authorization: string | null) {
   try {
-    return await findActiveMcpKey(key);
+    const key = readBearerKey(authorization);
+    if (key) {
+      const found = await findActiveMcpKey(key);
+      return found ? { id: `key:${found.id}`, record: () => recordMcpKeyUse(found) } : null;
+    }
+    const token = readBearerAccessToken(authorization);
+    if (token) {
+      const found = await findActiveAccessToken(token);
+      return found ? { id: `app:${found.id}`, record: () => recordConnectionUse(found) } : null;
+    }
+    return null;
   } catch (error) {
-    console.error("MCP key lookup failed.", error);
+    console.error("MCP sign-in lookup failed.", error);
     return "unavailable" as const;
   }
 }
 
-function unauthorized(sentCredentials: boolean) {
+/**
+ * 401 with where to sign in (RFC 9728): MCP clients that support OAuth start the
+ * sign-in from this header; people with a key read the message.
+ */
+function unauthorized(request: Request, sentCredentials: boolean) {
+  const challenge = [
+    'Bearer realm="SeekSmart"',
+    `resource_metadata="${endpoints(oauthOrigin(request.url)).resourceMetadata}"`,
+    `scope="${OAUTH_SCOPE}"`,
+    ...(sentCredentials ? ['error="invalid_token"'] : [])
+  ].join(", ");
   return protocolError(
     401,
     sentCredentials
-      ? `This SeekSmart key is wrong, expired or revoked. Create a new one at ${MCP_KEYS_URL}`
-      : `SeekSmart needs a key. Create one free at ${MCP_KEYS_URL}`,
-    {
-      "WWW-Authenticate": `Bearer realm="SeekSmart"${sentCredentials ? ', error="invalid_token"' : ""}`
-    }
+      ? `This SeekSmart key or sign-in is wrong, expired or revoked. Connect again, or create a key at ${MCP_KEYS_URL}`
+      : `SeekSmart needs you to sign in. Connect your app, or create a free key at ${MCP_KEYS_URL}`,
+    { "WWW-Authenticate": challenge }
   );
 }
 
-function protocolError(status: number, message: string, headers?: HeadersInit) {
+function protocolError(status: number, message: string, headers?: Record<string, string>) {
   return Response.json(
     { jsonrpc: "2.0", id: null, error: { code: -32000, message } },
-    { headers, status }
+    // Lets browser-based clients (MCP Inspector) read the sign-in challenge.
+    { headers: { "Access-Control-Expose-Headers": CORS_HEADERS["Access-Control-Expose-Headers"], ...headers }, status }
   );
 }
