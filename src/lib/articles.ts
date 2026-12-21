@@ -28,6 +28,7 @@ export type Article = {
 };
 
 const articleDates = {
+  assistantCatalogue: "2026-12-21",
   automation: "2026-05-02",
   checklist: "2026-05-16",
   choosing: "2026-04-18",
@@ -36,6 +37,110 @@ const articleDates = {
 };
 
 export const articles: Article[] = [
+  {
+    audience: "People building for AI assistants, and anyone curious how SeekSmart works",
+    description:
+      "How SeekSmart lets Claude and ChatGPT query a researched catalogue of 1,045 AI tools through an MCP server, measures its answers, and signs apps in with OAuth.",
+    intro: [
+      "Ask ChatGPT or Claude which AI tool to use for a job and you get a confident list. Some of the tools changed their pricing last quarter, one shut down, and none of the answers tell you what you actually need to know: is a specialised tool worth paying for, or would the assistant you already have do the job?",
+      "SeekSmart is a catalogue of 1,045 AI tools, each researched for the jobs it does, with a judgement on what it does that a general assistant cannot. This article is about letting the assistants themselves query it, through an MCP server, so their answer comes from checked data instead of the model's memory.",
+      "The code is open source on GitHub at github.com/Jayy1287/seeksmart-app, including the sign-in server described below."
+    ],
+    keywords: [
+      "MCP server",
+      "Model Context Protocol",
+      "AI tool catalogue",
+      "MCP OAuth",
+      "Claude connector",
+      "ChatGPT app"
+    ],
+    publishedAt: articleDates.assistantCatalogue,
+    readingTime: "8 min read",
+    related: [
+      { href: "/mcp", label: "Connect SeekSmart to your assistant" },
+      { href: "/methodology", label: "How tools are judged" },
+      { href: "/discover", label: "Try the same search on the site" }
+    ],
+    slug: "building-a-tool-catalogue-ai-assistants-can-query",
+    title: "Building a tool catalogue that AI assistants can query",
+    updatedAt: articleDates.assistantCatalogue,
+    blocks: [
+      {
+        heading: "Why a catalogue still matters when assistants exist",
+        kind: "section",
+        body: [
+          "A model's knowledge of tools is frozen at training time and has no opinions it can defend. The catalogue holds what the model cannot: the date each price was checked, who each tool is not for, and the field that matters most here, its edge: what the tool does that ChatGPT or Claude alone cannot.",
+          "Tools that fail that test are not listed. 129 entries were archived on the last rebuild for exactly that reason. That makes SeekSmart a better data source rather than a better chatbot, so the natural step is to give it to the chatbots."
+        ]
+      },
+      {
+        heading: "The MCP server",
+        kind: "section",
+        body: [
+          "The Model Context Protocol lets an assistant call tools on a remote server. SeekSmart's server runs inside the same Next.js app as this website, at www.seeksmart.in/api/mcp, and offers seven read-only tools: discover (from a problem in plain words to the jobs AI can do and the tools for them), search tools, get a tool, compare tools, search and read use cases, and find where AI fits an industry.",
+          "There is no language model inside the server. The assistant calling it is already a very good one, so the server's job is to return the right records quickly, and a call costs no AI tokens. Discovery is a BM25-style keyword ranking over jobs and tools. The fields that say who a tool is not for are left out of the search on purpose: matching 'not for large teams' to a question about large teams would recommend exactly the wrong tool.",
+          "Each request builds a fresh, stateless server, which suits serverless hosting. The published catalogue is held in memory and refreshed every ten minutes, so most calls never touch the database, and a failed refresh keeps the previous copy serving.",
+          "Tool descriptions are written for the model: they say when to call the tool, not only what it does. Every tool is marked read-only and has a title, which the Claude and ChatGPT directories require."
+        ]
+      },
+      {
+        heading: "Measuring the answers",
+        kind: "section",
+        body: [
+          "A catalogue that recommends the wrong thing confidently is worse than none, so search quality is a number. A fixed set of problems runs through the same discovery function the server uses.",
+          "On 35 known problems, the right job comes first 27 times and is in the top three 30 times. On 45 problems written later and never tuned against, it comes first 38 times and is in the top three 43 times.",
+          "The misses are instructive. 'I sleep badly' and 'workers not wearing helmets on site' match nothing useful, because the catalogue has no good entry for them yet. The fix there is research, not a cleverer ranking."
+        ]
+      },
+      {
+        heading: "Sign-in: from keys to OAuth",
+        kind: "section",
+        body: [
+          "The first sign-in was a personal key: sign in on the site, create a key with an end date up to six months away, and paste it into your app. Keys are stored only as a one-way hash and their last four characters, and are looked up on every request with no cache, so revoking one works instantly. A database outage returns 'try again later' rather than 'wrong key', so nobody throws away a good key.",
+          "Keys kept two doors shut. ChatGPT connects to MCP servers only with OAuth or no sign-in at all, and the Claude and ChatGPT directories expect OAuth. So SeekSmart is now its own OAuth 2.1 sign-in server, following the MCP authorization specification."
+        ]
+      },
+      {
+        heading: "What happens when you connect an app",
+        kind: "checklist",
+        items: [
+          "The app calls the server without a token and gets a 401 that points to SeekSmart's discovery documents.",
+          "The documents say where to sign in and what is supported: PKCE with S256, and app identity by metadata document or registration.",
+          "You see a consent page naming the app, who published it and where it will send you back, while signed in to SeekSmart.",
+          "Allow sends a one-time code back to the app, together with the state it sent and SeekSmart's issuer.",
+          "The app swaps the code and its PKCE verifier for an access token that lasts an hour and a refresh token that is replaced on every use.",
+          "The connection lasts up to six months, and you can end it at any time from your dashboard."
+        ]
+      },
+      {
+        heading: "What was harder than expected",
+        kind: "section",
+        body: [
+          "How apps identify themselves has changed. Registering every app on the fly is now deprecated in the specification in favour of Client ID Metadata Documents: the app's client id is a web address, and the document there lists its name and return addresses. Claude Code publishes one at claude.ai, and ChatGPT at chatgpt.com. The consent page can therefore say 'Published by claude.ai' instead of trusting a name the app chose for itself. It also means the server fetches addresses strangers give it, so it only fetches public https addresses, without redirects, under 32 KB, and keeps each document for a day.",
+          "ChatGPT goes a step further and proves who it is by signing a short-lived token with a key it publishes. SeekSmart checks the signature, the audience, the expiry, and that the same token is never used twice.",
+          "OAuth clients compare the server's address character for character, but the site answers on both seeksmart.in and www. Everything is anchored to the address the request actually reached, and only known addresses are accepted.",
+          "The site's security policy only lets forms post to SeekSmart, and browsers apply that to the redirect after a form post too. The consent buttons therefore ask the server for the return address and navigate there directly.",
+          "A refresh token used twice could be a stolen token or an app retrying after a network error. A second use within a minute is simply refused; later than that, it ends the whole connection.",
+          "Building this also showed that the database exposed its tables through Supabase's web API unless row-level security was on. The app never used that API, but every table now has row-level security, and a test fails if a new table is added without it."
+        ]
+      },
+      {
+        heading: "How it was tested",
+        kind: "section",
+        body: [
+          "The sign-in was tested end to end with the official MCP client library, through both ways an app can identify itself, including Claude Code's real metadata document, with a browser pressing Allow. It was also tested against 32 failure cases: a wrong PKCE verifier, a reused code, an unregistered return address, a refusal, expired tokens and connections, refresh token reuse, and disconnecting from the dashboard.",
+          "The running cost stays small. The assistant brings the intelligence, the catalogue sits in memory, and sign-in is one indexed lookup per request, so there is no model bill: just the web host and a small Postgres database."
+        ]
+      },
+      {
+        heading: "Try it",
+        kind: "section",
+        body: [
+          "Add www.seeksmart.in/api/mcp as a custom connector in Claude or ChatGPT, sign in, and ask something like: 'We keep running out of stock. What should I use?' The setup steps for each app are on the MCP page."
+        ]
+      }
+    ]
+  },
   {
     audience: "Buyers comparing AI software",
     description:
