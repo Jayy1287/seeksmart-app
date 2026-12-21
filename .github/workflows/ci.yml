@@ -25,3 +25,4 @@ jobs:
       - run: npm run test:recommendations
       - run: npm run test:catalogue
       - run: npm run test:mcp
+      - run: npm run test:schema

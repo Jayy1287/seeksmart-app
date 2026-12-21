@@ -24,6 +24,7 @@
     "test:recommendations": "tsx src/server/recommendations/scoring.test.ts",
     "test:catalogue": "tsx prisma/base-fits.test.ts",
     "test:mcp": "tsx src/server/mcp/server.test.ts && tsx src/server/mcp/keys.test.ts",
+    "test:schema": "tsx prisma/row-security.test.ts",
     "eval:search": "tsx scripts/eval-catalogue-search.ts",
     "test:smoke": "node scripts/smoke.mjs",
     "typecheck": "next typegen && tsc --noEmit",

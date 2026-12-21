@@ -472,7 +472,7 @@ Seed data:
 prisma/seed.ts
 ```
 
-Migrations currently include:
+Migrations currently include (oldest first; see `prisma/migrations` for the full list):
 
 ```text
 20260502081716_init
@@ -480,6 +480,9 @@ Migrations currently include:
 20260503134945_add_intelligence_taxonomy
 20260508193626_add_auth_and_audit_runs
 20260516080100_add_tool_likes
+...
+20261220100000_add_mcp_keys
+20261221090000_enable_row_level_security
 ```
 
 Content source split:
@@ -681,7 +684,7 @@ Netlify meters function invocations, function compute time, image transformation
 - `SKIP_BUILD_PRERENDER=1` makes builds skip database-backed prerendering (pages render on first request and then cache). Recommended on Netlify.
 - Robots block every filtered or paginated `/tools?` variant. `public/favicon.ico` exists so browser and bot favicon requests are static hits, not function 404s.
 
-Production database: a Supabase Postgres project. `DATABASE_URL` uses the transaction pooler (port 6543, `?pgbouncer=true&connection_limit=5`), `DIRECT_URL` and `BUILD_DATABASE_URL` the session pooler (port 5432). The Data API is disabled; only Prisma talks to it. A free-plan project auto-pauses after a week without traffic and a failed restore once came back empty, so: keep the daily `GET /api/v1/health?db=1` ping running, export the user tables regularly (`tmp/` is gitignored), and know that the whole database can be rebuilt from migrations, `prisma/seed.ts`, `prisma/seed-tools-v2.ts`, `scripts/sync-tool-media.mjs --all` plus a CSV import of users, accounts, likes, audit runs, and submissions.
+Production database: a Supabase Postgres project. `DATABASE_URL` uses the transaction pooler (port 6543, `?pgbouncer=true&connection_limit=5`), `DIRECT_URL` and `BUILD_DATABASE_URL` the session pooler (port 5432). The Data API is meant to be disabled; only Prisma talks to it. As a second guard every public table has row-level security on with no policy (migration `enable_row_level_security`, checked by `npm run test:schema`), so Supabase's `anon` and `authenticated` roles see nothing even if the Data API is switched on. The app connects as the table owner `postgres`, which row security does not restrict. A free-plan project auto-pauses after a week without traffic and a failed restore once came back empty, so: keep the daily `GET /api/v1/health?db=1` ping running, export the user tables regularly (`tmp/` is gitignored), and know that the whole database can be rebuilt from migrations, `prisma/seed.ts`, `prisma/seed-tools-v2.ts`, `scripts/sync-tool-media.mjs --all` plus a CSV import of users, accounts, likes, audit runs, and submissions.
 
 Netlify dashboard settings that also matter: turn off deploy previews and branch deploys (Site configuration, Build and deploy, Deploy contexts), keep `DATABASE_URL` on the transaction pooler with `&connection_limit=5`, set `BUILD_DATABASE_URL` and `SKIP_BUILD_PRERENDER=1`, and check Usage to see which meter is actually being consumed.
 

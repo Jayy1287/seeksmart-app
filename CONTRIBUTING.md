@@ -55,7 +55,7 @@ Dependency direction is `app -> features/server -> shared/lib`. UI components ne
    npm run build
    ```
 
-4. If you change the schema, add a Prisma migration and keep the seeds working.
+4. If you change the schema, add a Prisma migration and keep the seeds working. A migration that creates a table must also turn on row-level security for it (`ALTER TABLE "name" ENABLE ROW LEVEL SECURITY;`); `npm run test:schema` fails otherwise.
 5. If you change scoring rules, bump the rule version noted in `HANDOFF.md` and add a case to `src/server/recommendations/scoring.test.ts`.
 6. Commit messages: imperative subject under 72 characters, a blank line, then short bullets on what changed and why. No AI attribution lines.
 
