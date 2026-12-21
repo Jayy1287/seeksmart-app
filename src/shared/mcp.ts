@@ -8,12 +8,18 @@ export const MCP_KEYS_URL = "https://www.seeksmart.in/dashboard/keys";
 /** Stands in for a real key in instructions. */
 const KEY_PLACEHOLDER = "YOUR_KEY";
 
-export function claudeCodeCommand(key = KEY_PLACEHOLDER) {
+/** Without a key, Claude Code signs in through the browser (OAuth) on first use. */
+export function claudeCodeCommand(key?: string) {
+  const base = `claude mcp add --transport http --scope user seeksmart ${MCP_URL}`;
   // The header goes last: the flag takes several values and would swallow the address.
-  return `claude mcp add --transport http --scope user seeksmart ${MCP_URL} --header "Authorization: Bearer ${key}"`;
+  return key ? `${base} --header "Authorization: Bearer ${key}"` : base;
 }
 
-export const MCP_CONFIG = JSON.stringify(
+/** For apps that sign in themselves (OAuth). */
+export const MCP_CONFIG = JSON.stringify({ mcpServers: { seeksmart: { type: "http", url: MCP_URL } } }, null, 2);
+
+/** For apps that only take a fixed header. */
+export const MCP_CONFIG_WITH_KEY = JSON.stringify(
   {
     mcpServers: {
       seeksmart: { type: "http", url: MCP_URL, headers: { Authorization: `Bearer ${KEY_PLACEHOLDER}` } }

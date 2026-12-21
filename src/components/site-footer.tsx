@@ -13,7 +13,7 @@ const groups: Array<{ heading: string; links: Array<{ href: Route; label: string
       { href: "/industries", label: "Industries" },
       { href: "/categories", label: "Categories" },
       { href: "/playbooks", label: "Playbooks" },
-      { href: "/mcp", label: "Use in Claude (MCP)" }
+      { href: "/mcp", label: "Use in your assistant (MCP)" }
     ]
   },
   {

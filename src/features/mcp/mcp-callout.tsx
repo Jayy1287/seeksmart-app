@@ -9,7 +9,7 @@ export function McpCallout() {
       <div>
         <p className="eyebrow">MCP server</p>
         <h2 className="h2 mt-5">
-          Already use Claude? <span className="ghost-word">Ask it there.</span>
+          Already use Claude or ChatGPT? <span className="ghost-word">Ask it there.</span>
         </h2>
       </div>
       <div>
@@ -21,8 +21,8 @@ export function McpCallout() {
             See how it works
             <ArrowRight aria-hidden="true" size={16} />
           </Link>
-          <Link className="btn btn-ghost" href="/dashboard/keys">
-            Get your key
+          <Link className="btn btn-ghost" href="/mcp#setup">
+            Connect your assistant
           </Link>
         </div>
       </div>

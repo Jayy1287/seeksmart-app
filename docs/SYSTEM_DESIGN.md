@@ -160,11 +160,14 @@ The MCP server does not use this. It has its own ranked search, described next.
 
 ### MCP server
 
-`/api/mcp` lets AI assistants use the catalogue through seven read-only tools. Callers need a personal key.
-See [MCP.md](MCP.md) for setup.
+`/api/mcp` lets AI assistants use the catalogue through seven read-only tools. Callers
+sign in with OAuth (SeekSmart is its own authorization server) or send a personal key.
+See [MCP.md](MCP.md) for setup and how sign-in works.
 
 ```text
-POST /api/mcp -> origin, rate and key checks -> createSeekSmartMcpServer
+POST /api/mcp -> origin and rate checks
+              -> ssk_ key or ssa_ OAuth token, looked up by hash (401 names the sign-in server)
+              -> createSeekSmartMcpServer
               -> getCatalogue (in-memory copy, refreshed every 10 minutes)
               -> searchIndex (BM25: rare words count more, word order ignored)
 ```
@@ -174,6 +177,15 @@ POST /api/mcp -> origin, rate and key checks -> createSeekSmartMcpServer
 - **Requests rarely touch Postgres.** One load per server instance serves
   everything for ten minutes. If a refresh fails, the old copy keeps serving.
 - **Stateless.** Each request builds a fresh server, which suits serverless.
+- **Sign-in costs one indexed lookup.** Keys and tokens are stored as SHA-256 hashes
+  with no cache, so revoking takes effect at once.
+
+```text
+App -> 401 -> /.well-known/oauth-protected-resource/api/mcp -> /.well-known/oauth-authorization-server
+    -> /oauth/authorize (checks app: metadata document or registration)
+    -> /oauth/consent/<id> (signed in, Allow) -> app gets a one-time code
+    -> /oauth/token (code + PKCE verifier) -> access token (1 h) + refresh token (rotated)
+```
 - **`notFor` and limitations are not searched.** They name jobs a tool is bad
   at, so matching them would recommend the wrong tool.
 

@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { pad } from "@/features/content/slug";
-import { claudeCodeCommand, MCP_CONFIG, MCP_URL } from "@/shared/mcp";
+import { claudeCodeCommand, MCP_CONFIG, MCP_CONFIG_WITH_KEY, MCP_URL } from "@/shared/mcp";
 import { CopyField } from "./copy-field";
 
 type Client = {
@@ -14,8 +14,8 @@ type Client = {
   steps: string[];
 };
 
-// Steps follow each vendor's own help page, checked on 20 December 2026. ChatGPT is
-// missing on purpose: it accepts OAuth or no sign-in, but not a key.
+// Steps follow each vendor's own help pages, checked on 21 December 2026. Apps that
+// support OAuth sign people in through SeekSmart; the rest use a personal key.
 const clients: Client[] = [
   {
     name: "Claude",
@@ -23,41 +23,52 @@ const clients: Client[] = [
     link: { href: "https://claude.ai/customize/connectors", label: "Open Claude connectors" },
     steps: [
       "Open Connectors, then choose Add and Add custom connector.",
-      "Paste the address and continue.",
-      "Set Sign-in method to API key and Send as to Authorization: Bearer.",
-      "Paste your key, then Add.",
+      "Paste the address and add it. Leave the advanced settings empty.",
+      "Choose Connect, sign in to SeekSmart and press Allow.",
       "In a chat, press +, open Connectors and switch SeekSmart on."
     ],
-    note: "Works on free plans too. On Team and Enterprise, an owner adds it and everyone shares that key."
+    note: "Works on free plans too. On Team and Enterprise, an owner adds it and each person signs in."
+  },
+  {
+    name: "ChatGPT",
+    copy: { label: "address", value: MCP_URL },
+    steps: [
+      "On chatgpt.com, open Settings and find where to add your own app or MCP server.",
+      "Paste the address and choose OAuth as the sign-in method.",
+      "Sign in to SeekSmart when asked and press Allow.",
+      "Turn SeekSmart on in a chat and ask your question."
+    ],
+    note: "Which ChatGPT plans can add their own servers keeps changing. If you cannot find the option, ask your workspace admin."
   },
   {
     name: "Claude Code",
     copy: { label: "command", value: claudeCodeCommand() },
     steps: [
-      "Replace YOUR_KEY with your key and run the command in a terminal.",
-      "Start Claude Code and type /mcp to see it listed.",
-      "Ask your question."
-    ]
+      "Run the command in a terminal.",
+      "Start Claude Code, type /mcp, choose seeksmart and then Authenticate.",
+      "Sign in to SeekSmart in the browser that opens and press Allow."
+    ],
+    note: "Prefer a key? Create one in your dashboard; it shows the command with the key in it."
   },
   {
     name: "VS Code",
     copy: { label: "settings", value: MCP_CONFIG },
     steps: [
-      "Open the file .copilot/mcp-config.json in your home folder, or create it.",
-      "Paste these settings and replace YOUR_KEY with your key.",
+      "Run MCP: Open User Configuration from the command palette.",
+      "Add the seeksmart entry from these settings.",
+      "Start the server when asked, sign in to SeekSmart and press Allow.",
       "Ask in Copilot Chat."
-    ],
-    note: "Keep the key out of files you share or commit."
+    ]
   },
   {
     name: "Other apps",
-    copy: { label: "settings", value: MCP_CONFIG },
+    copy: { label: "settings", value: MCP_CONFIG_WITH_KEY },
     steps: [
-      "Find the MCP settings in your app.",
-      "Paste these settings and replace YOUR_KEY with your key.",
+      "If your app can sign in to MCP servers (OAuth), just give it the address.",
+      "Otherwise create a key in your dashboard, paste these settings and replace YOUR_KEY.",
       "If it asks for a header, use Authorization with Bearer and your key."
     ],
-    note: "The app must support remote servers with a key. ChatGPT does not yet."
+    note: "Keep keys out of files you share or commit."
   }
 ];
 

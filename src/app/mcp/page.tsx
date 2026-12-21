@@ -35,9 +35,9 @@ const questions = [
 ];
 
 const facts = [
-  { title: "Free with an account", body: "Make a key, choose when it ends and stop it any time." },
+  { title: "Free with an account", body: "Sign in from your app, or make a key. Disconnect any time." },
   { title: "It only reads", body: "It cannot change anything in your apps or files." },
-  { title: "Your questions are not saved", body: "We only note when a key was last used. Your assistant keeps its own history." },
+  { title: "Your questions are not saved", body: "We only note when a key or app was last used. Your assistant keeps its own history." },
   { title: "Scores are our judgement", body: "They are not user ratings. Prices carry the date we checked them." }
 ];
 
@@ -71,15 +71,15 @@ export default async function McpPage() {
       >
         <div className="flex flex-wrap gap-3">
           <Magnetic>
-            <Link className="btn btn-primary btn-lg" href="/dashboard/keys">
-              Get your key
-              <ArrowRight aria-hidden="true" size={18} />
-            </Link>
+            <a className="btn btn-primary btn-lg" href="#setup">
+              How to connect
+              <ArrowDown aria-hidden="true" size={18} />
+            </a>
           </Magnetic>
-          <a className="btn btn-ghost btn-lg" href="#setup">
-            How to connect
-            <ArrowDown aria-hidden="true" size={18} />
-          </a>
+          <Link className="btn btn-ghost btn-lg" href="/dashboard/keys">
+            Your keys and apps
+            <ArrowRight aria-hidden="true" size={18} />
+          </Link>
         </div>
         <p className="mt-5 flex items-center gap-2 text-sm text-ink/60">
           <span className="h-1.5 w-1.5 rounded-full bg-success" />
@@ -117,11 +117,14 @@ export default async function McpPage() {
               as="h2"
               className="h2 mt-5"
               inView
-              lines={[["One key."], [{ text: "A minute's work.", className: "ghost-word" }]]}
+              lines={[["Paste. Sign in."], [{ text: "A minute's work.", className: "ghost-word" }]]}
             />
             <Reveal delay={0.15}>
-              <Link className="link-underline mt-8" href="/dashboard/keys">
-                Get your key first
+              <p className="mt-8 max-w-sm text-ink/70">
+                Claude, ChatGPT and most apps sign you in to SeekSmart. For the rest, use a personal key.
+              </p>
+              <Link className="link-underline mt-4" href="/dashboard/keys">
+                Get a key
                 <ArrowRight aria-hidden="true" size={15} />
               </Link>
             </Reveal>
