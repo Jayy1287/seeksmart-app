@@ -1,0 +1,34 @@
+{
+ "generated": "2026-12-24",
+ "items": [
+  {
+   "checkedAt": "2026-12-19",
+   "file": "catalogue/tools/ansys-simai.json",
+   "findings": [
+    {
+     "key": "website-moved",
+     "message": "now leads to https://ansys.synopsys.com/products/ai/simai (\"Ansys SimAI | AI for Accelerated Simulation\")",
+     "severity": "warning",
+     "url": "https://www.ansys.com/products/ai/simai"
+    }
+   ],
+   "reason": "flagged",
+   "slug": "ansys-simai"
+  },
+  {
+   "checkedAt": "2026-12-19",
+   "file": "catalogue/tools/dozee.json",
+   "findings": [
+    {
+     "key": "website-moved",
+     "message": "now leads to https://www.dozeehealth.ai/ (\"Welcome to Dozee | India's 1st Contactless Vitals Monitor\")",
+     "severity": "warning",
+     "url": "https://www.dozee.health/"
+    }
+   ],
+   "reason": "flagged",
+   "slug": "dozee"
+  }
+ ],
+ "overdueDays": 180
+}

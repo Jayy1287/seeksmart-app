@@ -1,0 +1,3238 @@
+{
+ "lastRun": "2026-12-24",
+ "lastRunStats": {
+  "outcomes": {
+   "blocked": 11,
+   "ok": 589,
+   "robots": 1
+  },
+  "pages": 601,
+  "tools": 150
+ },
+ "tools": {
+  "360learning": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://360learning.com/pricing/": {
+     "baseline": {
+      "prices": [
+       "8"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "8"
+     ]
+    }
+   }
+  },
+  "3play-media": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.3playmedia.com/plans-pricing/": {
+     "outcome": "ok",
+     "prices": []
+    }
+   }
+  },
+  "7learnings": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://7learnings.com/price-optimization/": {
+     "outcome": "ok",
+     "prices": []
+    }
+   }
+  },
+  "abridge": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.healthcaredive.com/news/Abridge-Microsoft-earn-top-spots-for-revenue-cycle-tech/883665/": {
+     "outcome": "blocked",
+     "status": 403
+    }
+   }
+  },
+  "acapela-my-own-voice": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://uk.tobiidynavox.com/blogs/product-news/acapela-my-own-voice-now-included-at-no-additional-cost-with-qualifying-td-devices": {
+     "outcome": "ok",
+     "prices": []
+    }
+   }
+  },
+  "accountfy": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "adalat-ai": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "adaptive-construction": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.adaptive.build/pricing": {
+     "baseline": {
+      "prices": [
+       "1",
+       "5000000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "1",
+      "5000000"
+     ]
+    }
+   }
+  },
+  "addis-ai": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://addisassistant.com/pricing": {
+     "baseline": {
+      "prices": [
+       "0.13",
+       "1",
+       "2",
+       "3.17",
+       "5",
+       "6",
+       "8",
+       "13",
+       "16",
+       "22",
+       "32",
+       "51",
+       "63"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "0.13",
+      "1",
+      "2",
+      "3.17",
+      "5",
+      "6",
+      "8",
+      "13",
+      "16",
+      "22",
+      "32",
+      "51",
+      "63"
+     ]
+    }
+   }
+  },
+  "advanced-web-ranking": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.advancedwebranking.com/pricing": {
+     "baseline": {
+      "prices": [
+       "139",
+       "279",
+       "699",
+       "980"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "139",
+      "279",
+      "699",
+      "980"
+     ]
+    }
+   }
+  },
+  "aerobotics": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://aerobotics.com/pricing": {
+     "outcome": "ok",
+     "prices": []
+    }
+   }
+  },
+  "agicap": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://agicap.com/en/pricing/": {
+     "outcome": "ok",
+     "prices": []
+    }
+   }
+  },
+  "ahrefs": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://ahrefs.com/pricing": {
+     "baseline": {
+      "prices": [
+       "10",
+       "15",
+       "20",
+       "29",
+       "40",
+       "50",
+       "60",
+       "80",
+       "99",
+       "100",
+       "129",
+       "199",
+       "200",
+       "249",
+       "250",
+       "299",
+       "449"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "10",
+      "15",
+      "20",
+      "29",
+      "40",
+      "50",
+      "60",
+      "80",
+      "99",
+      "100",
+      "129",
+      "199",
+      "200",
+      "249",
+      "250",
+      "299",
+      "449"
+     ]
+    }
+   }
+  },
+  "aidoc": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "airhelp": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.airhelp.com/en-int/price-list/": {
+     "baseline": {
+      "prices": [
+       "19.99",
+       "29.99",
+       "30",
+       "39.9",
+       "39.99",
+       "74.9",
+       "79.9",
+       "99.99",
+       "109.9",
+       "139.9",
+       "179.99",
+       "189.9",
+       "249.9",
+       "249.99",
+       "479.9",
+       "699.9"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "19.99",
+      "29.99",
+      "30",
+      "39.9",
+      "39.99",
+      "74.9",
+      "79.9",
+      "99.99",
+      "109.9",
+      "139.9",
+      "179.99",
+      "189.9",
+      "249.9",
+      "249.99",
+      "479.9",
+      "699.9"
+     ]
+    }
+   }
+  },
+  "airtable-ai": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.airtable.com/pricing": {
+     "baseline": {
+      "prices": [
+       "20",
+       "45"
+      ],
+      "since": "2026-12-24"
+     },
+     "final": "https://airtable.com/pricing",
+     "outcome": "ok",
+     "prices": [
+      "20",
+      "45"
+     ]
+    }
+   }
+  },
+  "aisensy": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://m.aisensy.com/pricing/": {
+     "baseline": {
+      "prices": [
+       "1",
+       "1.09",
+       "10",
+       "50",
+       "145",
+       "299",
+       "1215",
+       "1350",
+       "2000",
+       "2250",
+       "2500"
+      ],
+      "since": "2026-12-24"
+     },
+     "final": "https://aisensy.com/pricing",
+     "outcome": "ok",
+     "prices": [
+      "1",
+      "1.09",
+      "10",
+      "50",
+      "145",
+      "299",
+      "1215",
+      "1350",
+      "2000",
+      "2250",
+      "2500"
+     ]
+    }
+   }
+  },
+  "akeneo": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "aleph": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.getaleph.com/plans": {
+     "outcome": "ok",
+     "prices": []
+    }
+   }
+  },
+  "alex-ai-recruiter": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "algolia": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.algolia.com/pricing": {
+     "baseline": {
+      "prices": [
+       "0.4",
+       "0.5",
+       "0.6",
+       "0.8",
+       "1.75",
+       "3540000",
+       "4470000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "0.4",
+      "0.5",
+      "0.6",
+      "0.8",
+      "1.75",
+      "3540000",
+      "4470000"
+     ]
+    }
+   }
+  },
+  "alice-technologies": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.alicetechnologies.com/pricing": {
+     "baseline": {
+      "prices": [
+       "10",
+       "50",
+       "10000000",
+       "50000000",
+       "75000000",
+       "250000000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "10",
+      "50",
+      "10000000",
+      "50000000",
+      "75000000",
+      "250000000"
+     ]
+    }
+   }
+  },
+  "altura": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://altura.io/en/pricing": {
+     "outcome": "ok",
+     "prices": []
+    }
+   }
+  },
+  "amboss": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.amboss.com/us/pricing": {
+     "baseline": {
+      "prices": [
+       "12.5",
+       "19.99",
+       "21.58",
+       "29.99",
+       "89.88",
+       "100",
+       "149",
+       "448",
+       "1199"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "12.5",
+      "19.99",
+      "21.58",
+      "29.99",
+      "89.88",
+      "100",
+      "149",
+      "448",
+      "1199"
+     ]
+    }
+   }
+  },
+  "amira-learning": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "ansys-simai": {
+   "findings": [
+    {
+     "key": "website-moved",
+     "message": "now leads to https://ansys.synopsys.com/products/ai/simai (\"Ansys SimAI | AI for Accelerated Simulation\")",
+     "severity": "warning",
+     "url": "https://www.ansys.com/products/ai/simai"
+    }
+   ],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "apollo": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://woodpecker.co/blog/apollo-io-pricing/": {
+     "baseline": {
+      "prices": [
+       "24",
+       "25",
+       "49",
+       "59",
+       "79",
+       "99",
+       "119",
+       "149"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "24",
+      "25",
+      "49",
+      "59",
+      "79",
+      "99",
+      "119",
+      "149"
+     ]
+    },
+    "https://www.apollo.io/pricing": {
+     "baseline": {
+      "prices": [
+       "1200000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "1200000"
+     ]
+    }
+   }
+  },
+  "appzen": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "aquabyte": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "articulate-360": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.articulate.com/pricing/": {
+     "baseline": {
+      "prices": [
+       "250",
+       "500",
+       "1198",
+       "1749",
+       "3600"
+      ],
+      "since": "2026-12-24"
+     },
+     "final": "https://www.articulate.com/360/pricing/special-offer/",
+     "outcome": "ok",
+     "prices": [
+      "250",
+      "500",
+      "1198",
+      "1749",
+      "3600"
+     ]
+    }
+   }
+  },
+  "ashby": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.ashbyhq.com/pricing": {
+     "baseline": {
+      "prices": [
+       "90",
+       "100",
+       "400",
+       "1000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "90",
+      "100",
+      "400",
+      "1000"
+     ]
+    },
+    "https://www.selectsoftwarereviews.com/buyer-guide/applicant-tracking-systems": {
+     "baseline": {
+      "prices": [
+       "5",
+       "6",
+       "8",
+       "10",
+       "12",
+       "15",
+       "17",
+       "25",
+       "30",
+       "35",
+       "50",
+       "55",
+       "60",
+       "75",
+       "83",
+       "95",
+       "99",
+       "110",
+       "119",
+       "135",
+       "149",
+       "157",
+       "165",
+       "199",
+       "215",
+       "229",
+       "249",
+       "250",
+       "273",
+       "299",
+       "300",
+       "324",
+       "335",
+       "345",
+       "350",
+       "399",
+       "439",
+       "499",
+       "549",
+       "599",
+       "600",
+       "719",
+       "900",
+       "1000",
+       "1200",
+       "1500",
+       "2750",
+       "3480",
+       "5000",
+       "5508",
+       "6000",
+       "14000",
+       "14500",
+       "15000",
+       "20800",
+       "26000",
+       "33500",
+       "50000",
+       "500000",
+       "600000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "5",
+      "6",
+      "8",
+      "10",
+      "12",
+      "15",
+      "17",
+      "25",
+      "30",
+      "35",
+      "50",
+      "55",
+      "60",
+      "75",
+      "83",
+      "95",
+      "99",
+      "110",
+      "119",
+      "135",
+      "149",
+      "157",
+      "165",
+      "199",
+      "215",
+      "229",
+      "249",
+      "250",
+      "273",
+      "299",
+      "300",
+      "324",
+      "335",
+      "345",
+      "350",
+      "399",
+      "439",
+      "499",
+      "549",
+      "599",
+      "600",
+      "719",
+      "900",
+      "1000",
+      "1200",
+      "1500",
+      "2750",
+      "3480",
+      "5000",
+      "5508",
+      "6000",
+      "14000",
+      "14500",
+      "15000",
+      "20800",
+      "26000",
+      "33500",
+      "50000",
+      "500000",
+      "600000"
+     ]
+    }
+   }
+  },
+  "asteroid": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://asteroid.ai/pricing/": {
+     "baseline": {
+      "prices": [
+       "0.01",
+       "0.07",
+       "0.12",
+       "0.5",
+       "8",
+       "20",
+       "35",
+       "100",
+       "300",
+       "330",
+       "1000",
+       "1150",
+       "2917",
+       "10000100000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "0.01",
+      "0.07",
+      "0.12",
+      "0.5",
+      "8",
+      "20",
+      "35",
+      "100",
+      "300",
+      "330",
+      "1000",
+      "1150",
+      "2917",
+      "10000100000"
+     ]
+    }
+   }
+  },
+  "attensi": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "attest": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.askattest.com/pricing": {
+     "outcome": "ok",
+     "prices": []
+    }
+   }
+  },
+  "attio": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://attio.com/pricing": {
+     "baseline": {
+      "prices": [
+       "30",
+       "35",
+       "44",
+       "50",
+       "70",
+       "79",
+       "85",
+       "99",
+       "120",
+       "150",
+       "189",
+       "240",
+       "260",
+       "300",
+       "330",
+       "400",
+       "475",
+       "500",
+       "595",
+       "1000",
+       "125100"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "30",
+      "35",
+      "44",
+      "50",
+      "70",
+      "79",
+      "85",
+      "99",
+      "120",
+      "150",
+      "189",
+      "240",
+      "260",
+      "300",
+      "330",
+      "400",
+      "475",
+      "500",
+      "595",
+      "1000",
+      "125100"
+     ]
+    }
+   }
+  },
+  "audioshake": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "augury": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "aura-repricer": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://goaura.com/pricing": {
+     "baseline": {
+      "prices": [
+       "37",
+       "77",
+       "157",
+       "237",
+       "451",
+       "931",
+       "1891",
+       "2851",
+       "15000",
+       "50000",
+       "250000",
+       "1000000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "37",
+      "77",
+      "157",
+      "237",
+      "451",
+      "931",
+      "1891",
+      "2851",
+      "15000",
+      "50000",
+      "250000",
+      "1000000"
+     ]
+    },
+    "https://sellersonar.com/blog/compare/best-amazon-repricers/": {
+     "baseline": {
+      "prices": [
+       "1",
+       "15",
+       "19",
+       "19.95",
+       "19.98",
+       "22.5",
+       "22.95",
+       "25",
+       "29",
+       "37",
+       "39.95",
+       "39.98",
+       "39.99",
+       "45.48",
+       "47",
+       "49",
+       "50",
+       "69.97",
+       "84.95",
+       "97",
+       "99",
+       "99.95",
+       "100",
+       "149",
+       "197",
+       "199",
+       "212",
+       "250",
+       "297",
+       "299",
+       "300",
+       "425",
+       "451",
+       "499",
+       "500",
+       "5000",
+       "15000",
+       "20000",
+       "30000",
+       "37250",
+       "50000",
+       "250000",
+       "1000000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "1",
+      "15",
+      "19",
+      "19.95",
+      "19.98",
+      "22.5",
+      "22.95",
+      "25",
+      "29",
+      "37",
+      "39.95",
+      "39.98",
+      "39.99",
+      "45.48",
+      "47",
+      "49",
+      "50",
+      "69.97",
+      "84.95",
+      "97",
+      "99",
+      "99.95",
+      "100",
+      "149",
+      "197",
+      "199",
+      "212",
+      "250",
+      "297",
+      "299",
+      "300",
+      "425",
+      "451",
+      "499",
+      "500",
+      "5000",
+      "15000",
+      "20000",
+      "30000",
+      "37250",
+      "50000",
+      "250000",
+      "1000000"
+     ]
+    }
+   }
+  },
+  "autodesk-fusion": {
+   "findings": [
+    {
+     "key": "unreadable",
+     "message": "refused automated readers (403)",
+     "severity": "info",
+     "url": "https://www.autodesk.com/products/fusion-360/"
+    }
+   ],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://vagon.io/blog/fusion-360-pricing": {
+     "baseline": {
+      "prices": [
+       "0.99",
+       "3",
+       "3.99",
+       "56.67",
+       "85",
+       "150",
+       "340",
+       "595",
+       "680",
+       "1000",
+       "1020",
+       "1275",
+       "1465",
+       "2040",
+       "2145",
+       "2190",
+       "100000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "0.99",
+      "3",
+      "3.99",
+      "56.67",
+      "85",
+      "150",
+      "340",
+      "595",
+      "680",
+      "1000",
+      "1020",
+      "1275",
+      "1465",
+      "2040",
+      "2145",
+      "2190",
+      "100000"
+     ]
+    },
+    "https://www.autodesk.com/products/fusion-360/": {
+     "outcome": "blocked",
+     "status": 403
+    }
+   }
+  },
+  "autogenai": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "automation-anywhere": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "autorfp-ai": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://autorfp.ai/pricing": {
+     "baseline": {
+      "prices": [
+       "50",
+       "360",
+       "400",
+       "490",
+       "750",
+       "833",
+       "1299",
+       "1500",
+       "5880",
+       "9000",
+       "9996",
+       "15588"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "50",
+      "360",
+      "400",
+      "490",
+      "750",
+      "833",
+      "1299",
+      "1500",
+      "5880",
+      "9000",
+      "9996",
+      "15588"
+     ]
+    }
+   }
+  },
+  "axe-devtools": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.deque.com/axe/devtools/pricing/": {
+     "outcome": "ok",
+     "prices": []
+    }
+   }
+  },
+  "axiom-ai": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://axiom.ai/pricing/": {
+     "baseline": {
+      "prices": [
+       "15",
+       "50",
+       "150",
+       "250"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "15",
+      "50",
+      "150",
+      "250"
+     ]
+    }
+   }
+  },
+  "axonify": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://axonify.com": {
+     "final": "https://axonify.com/",
+     "outcome": "error",
+     "status": 502
+    },
+    "https://axonify.com/pricing/": {
+     "baseline": {
+      "prices": [
+       "450000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "450000"
+     ]
+    }
+   }
+  },
+  "backflip-ai": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.backflip.ai/pricing": {
+     "baseline": {
+      "prices": [
+       "20",
+       "40",
+       "200"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "20",
+      "40",
+      "200"
+     ]
+    }
+   }
+  },
+  "basis": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "basware": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "be-my-eyes": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "beam-ai-takeoff": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.constructiondive.com/press-release/20251111-attentiveai-secures-305-million-series-b-to-accelerate-ai-innovation-in/": {
+     "outcome": "blocked",
+     "status": 403
+    },
+    "https://www.ibeam.ai/pricing": {
+     "baseline": {
+      "prices": [
+       "8000",
+       "10000",
+       "25000",
+       "900000",
+       "2000000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "8000",
+      "10000",
+      "25000",
+      "900000",
+      "2000000"
+     ]
+    }
+   }
+  },
+  "beck-noxtua": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "bhashini": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2239132": {
+     "final": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2239132",
+     "outcome": "blocked",
+     "status": 403
+    }
+   }
+  },
+  "birdeye": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://birdeye.com/pricing/": {
+     "outcome": "ok",
+     "prices": []
+    },
+    "https://www.socialpilot.co/reviews/blogs/birdeye-pricing": {
+     "baseline": {
+      "prices": [
+       "25.5",
+       "30",
+       "299",
+       "349",
+       "449"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "25.5",
+      "30",
+      "299",
+      "349",
+      "449"
+     ]
+    }
+   }
+  },
+  "black-ore": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://blackore.ai/pricing": {
+     "baseline": {
+      "prices": [
+       "60"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "60"
+     ]
+    }
+   }
+  },
+  "bloomberg-regology": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.regology.com/pricing": {
+     "outcome": "ok",
+     "prices": []
+    }
+   }
+  },
+  "blue-j": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.bluej.com/pricing": {
+     "baseline": {
+      "prices": [
+       "125",
+       "1498"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "125",
+      "1498"
+     ]
+    }
+   }
+  },
+  "board-intelligence-minute-writer": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "bodyswaps": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://bodyswaps.co/pricing": {
+     "baseline": {
+      "prices": [
+       "2"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "2"
+     ]
+    }
+   }
+  },
+  "boldin": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.boldin.com/retirement/pricing/": {
+     "baseline": {
+      "prices": [
+       "14",
+       "168",
+       "3200"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "14",
+      "168",
+      "3200"
+     ]
+    }
+   }
+  },
+  "bolna": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.bolna.ai/pricing": {
+     "baseline": {
+      "prices": [
+       "1.5",
+       "3.68",
+       "3.83",
+       "4.25",
+       "5",
+       "5.52",
+       "10",
+       "40",
+       "300",
+       "500",
+       "5000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "1.5",
+      "3.68",
+      "3.83",
+      "4.25",
+      "5",
+      "5.52",
+      "10",
+      "40",
+      "300",
+      "500",
+      "5000"
+     ]
+    }
+   }
+  },
+  "boss-zhipin": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "botika": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://botika.com/pricing": {
+     "baseline": {
+      "prices": [
+       "20",
+       "48",
+       "80"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "20",
+      "48",
+      "80"
+     ]
+    }
+   }
+  },
+  "brainomix-360-stroke": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "brand24": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://brand24.com/prices/": {
+     "baseline": {
+      "prices": [
+       "149",
+       "199",
+       "249",
+       "299",
+       "349",
+       "399",
+       "499",
+       "599",
+       "699",
+       "1499"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "149",
+      "199",
+      "249",
+      "299",
+      "349",
+      "399",
+      "499",
+      "599",
+      "699",
+      "1499"
+     ]
+    }
+   }
+  },
+  "brandwatch": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.brandwatch.com/plans/": {
+     "outcome": "ok",
+     "prices": []
+    }
+   }
+  },
+  "braze": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.braze.com/pricing": {
+     "outcome": "ok",
+     "prices": []
+    }
+   }
+  },
+  "brevo": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.brevo.com/pricing/": {
+     "baseline": {
+      "prices": [
+       "9",
+       "18",
+       "97",
+       "194",
+       "499",
+       "5389"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "9",
+      "18",
+      "97",
+      "194",
+      "499",
+      "5389"
+     ]
+    }
+   }
+  },
+  "browserbase": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.browserbase.com/pricing": {
+     "baseline": {
+      "prices": [
+       "0.1",
+       "0.12",
+       "0.2",
+       "0.24",
+       "0.4",
+       "0.48",
+       "0.5",
+       "1",
+       "4",
+       "5",
+       "7",
+       "10",
+       "12",
+       "20",
+       "99"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "0.1",
+      "0.12",
+      "0.2",
+      "0.24",
+      "0.4",
+      "0.48",
+      "0.5",
+      "1",
+      "4",
+      "5",
+      "7",
+      "10",
+      "12",
+      "20",
+      "99"
+     ]
+    }
+   }
+  },
+  "buffer": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://buffer.com/pricing": {
+     "baseline": {
+      "prices": [
+       "5",
+       "10",
+       "60",
+       "120"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "5",
+      "10",
+      "60",
+      "120"
+     ]
+    }
+   }
+  },
+  "buildots": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "cad4tb": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.clintonhealthaccess.org/news/unitaid-and-chai-cut-cost-of-ai-screening-software-unlocking-affordable-tb-detection-in-communities-without-radiologists/": {
+     "baseline": {
+      "prices": [
+       "4",
+       "2500",
+       "2850",
+       "7000",
+       "7500",
+       "12000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "4",
+      "2500",
+      "2850",
+      "7000",
+      "7500",
+      "12000"
+     ]
+    }
+   }
+  },
+  "callbi": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "callminer": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "capcut": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "carbon-robotics-laserweeder": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.gadgetreview.com/optical-sensors-ai-sprayers-and-laser-weeders-are-replacing-blanket-herbicide-spraying-at-costs-up-to-1-million": {
+     "baseline": {
+      "prices": [
+       "1",
+       "320",
+       "19000",
+       "360000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "1",
+      "320",
+      "19000",
+      "360000"
+     ]
+    }
+   }
+  },
+  "caseware": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "cattleeye": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://cattleeye.com/en-gb/buy": {
+     "baseline": {
+      "prices": [
+       "1",
+       "99",
+       "110",
+       "330",
+       "650"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "1",
+      "99",
+      "110",
+      "330",
+      "650"
+     ]
+    }
+   }
+  },
+  "channable": {
+   "findings": [
+    {
+     "key": "unreadable",
+     "message": "refused automated readers (403)",
+     "severity": "info",
+     "url": "https://www.channable.com"
+    }
+   ],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.channable.com": {
+     "final": "https://www.channable.com/",
+     "outcome": "blocked",
+     "status": 403
+    }
+   }
+  },
+  "chargeflow": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.chargeflow.io/pricing": {
+     "baseline": {
+      "prices": [
+       "0.1",
+       "29",
+       "60",
+       "1680",
+       "7500",
+       "10000",
+       "10427",
+       "112617",
+       "800000",
+       "200000000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "0.1",
+      "29",
+      "60",
+      "1680",
+      "7500",
+      "10000",
+      "10427",
+      "112617",
+      "800000",
+      "200000000"
+     ]
+    }
+   }
+  },
+  "chaser": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.chaserhq.com/chaser-pricing": {
+     "baseline": {
+      "prices": [
+       "4",
+       "10",
+       "100",
+       "179",
+       "199",
+       "215",
+       "233",
+       "239",
+       "240",
+       "259",
+       "288",
+       "312",
+       "359",
+       "399",
+       "480",
+       "539",
+       "599",
+       "647",
+       "700",
+       "719",
+       "720",
+       "779",
+       "809",
+       "864",
+       "899",
+       "944",
+       "948",
+       "970",
+       "1049",
+       "1050",
+       "1079",
+       "1080",
+       "1169",
+       "1199",
+       "1259",
+       "1308",
+       "1428",
+       "1439",
+       "1440",
+       "1599",
+       "1619",
+       "1664",
+       "1799",
+       "1849",
+       "1919",
+       "1934",
+       "2099",
+       "2149",
+       "2159",
+       "2160",
+       "2219",
+       "2449",
+       "2519",
+       "2579",
+       "2744",
+       "2799",
+       "3049",
+       "3359",
+       "3659",
+       "3999"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "4",
+      "10",
+      "100",
+      "179",
+      "199",
+      "215",
+      "233",
+      "239",
+      "240",
+      "259",
+      "288",
+      "312",
+      "359",
+      "399",
+      "480",
+      "539",
+      "599",
+      "647",
+      "700",
+      "719",
+      "720",
+      "779",
+      "809",
+      "864",
+      "899",
+      "944",
+      "948",
+      "970",
+      "1049",
+      "1050",
+      "1079",
+      "1080",
+      "1169",
+      "1199",
+      "1259",
+      "1308",
+      "1428",
+      "1439",
+      "1440",
+      "1599",
+      "1619",
+      "1664",
+      "1799",
+      "1849",
+      "1919",
+      "1934",
+      "2099",
+      "2149",
+      "2159",
+      "2160",
+      "2219",
+      "2449",
+      "2519",
+      "2579",
+      "2744",
+      "2799",
+      "3049",
+      "3359",
+      "3659",
+      "3999"
+     ]
+    }
+   }
+  },
+  "chattermill": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "circuit-mind": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "claid": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://claid.ai/pricing": {
+     "baseline": {
+      "prices": [
+       "120"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "120"
+     ]
+    }
+   }
+  },
+  "claimable": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "clearbrief": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "cleartax": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "clerkminutes": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.clerkminutes.com/pricing": {
+     "baseline": {
+      "prices": [
+       "99",
+       "129",
+       "249",
+       "299",
+       "1188",
+       "2988"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "99",
+      "129",
+      "249",
+      "299",
+      "1188",
+      "2988"
+     ]
+    }
+   }
+  },
+  "close": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.close.com/pricing": {
+     "baseline": {
+      "prices": [
+       "0.02",
+       "1",
+       "9",
+       "19",
+       "35",
+       "49",
+       "50",
+       "99",
+       "109",
+       "120",
+       "139",
+       "149",
+       "168",
+       "100000"
+      ],
+      "since": "2026-12-24"
+     },
+     "final": "https://close.com/pricing",
+     "outcome": "ok",
+     "prices": [
+      "0.02",
+      "1",
+      "9",
+      "19",
+      "35",
+      "49",
+      "50",
+      "99",
+      "109",
+      "120",
+      "139",
+      "149",
+      "168",
+      "100000"
+     ]
+    }
+   }
+  },
+  "cloudnc-cam-assist": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://cloudnc.com/pricing": {
+     "final": "https://www.cloudnc.com/pricing",
+     "outcome": "ok",
+     "prices": []
+    }
+   }
+  },
+  "clova-note": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://naver.worksmobile.com/pricing/clovanote/": {
+     "outcome": "ok",
+     "prices": []
+    },
+    "https://v.daum.net/v/20260331064659286": {
+     "outcome": "robots"
+    }
+   }
+  },
+  "cocounsel": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://legal.thomsonreuters.com/en/c/compare-cocounsel-plans-for-your-legal-team": {
+     "baseline": {
+      "prices": [
+       "735.25",
+       "1286.05",
+       "1694.9"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "735.25",
+      "1286.05",
+      "1694.9"
+     ]
+    }
+   }
+  },
+  "cognex-onevision": {
+   "findings": [
+    {
+     "key": "unreadable",
+     "message": "refused automated readers (429)",
+     "severity": "info",
+     "url": "https://www.cognex.com/products/onevision"
+    }
+   ],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.cognex.com/products/onevision": {
+     "outcome": "blocked",
+     "status": 429
+    }
+   }
+  },
+  "cognism": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.cognism.com/pricing": {
+     "outcome": "ok",
+     "prices": []
+    }
+   }
+  },
+  "colossyan": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.colossyan.com/pricing/": {
+     "baseline": {
+      "prices": [
+       "27",
+       "30",
+       "59",
+       "1000",
+       "1500"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "27",
+      "30",
+      "59",
+      "1000",
+      "1500"
+     ]
+    }
+   }
+  },
+  "comp-ai": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.trycomp.ai/pricing": {
+     "outcome": "ok",
+     "prices": []
+    }
+   }
+  },
+  "conductor": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.conductor.com/pricing/": {
+     "outcome": "ok",
+     "prices": []
+    }
+   }
+  },
+  "conjointly": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://conjointly.com/pricing/": {
+     "baseline": {
+      "prices": [
+       "0.01",
+       "0.05",
+       "0.1",
+       "0.55",
+       "0.8",
+       "1",
+       "1.55",
+       "1.6",
+       "5",
+       "10",
+       "20",
+       "100",
+       "800",
+       "2895",
+       "3000",
+       "10000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "0.01",
+      "0.05",
+      "0.1",
+      "0.55",
+      "0.8",
+      "1",
+      "1.55",
+      "1.6",
+      "5",
+      "10",
+      "20",
+      "100",
+      "800",
+      "2895",
+      "3000",
+      "10000"
+     ]
+    }
+   }
+  },
+  "constructor": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "conveo": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "creativex": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "cresta": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "cube": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "culture-amp": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.cultureamp.com/platform/plans-and-pricing": {
+     "outcome": "ok",
+     "prices": []
+    }
+   }
+  },
+  "darli-ai": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "datarails": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.cfodive.com/news/finance-tech-firm-datarails-raises-70m-rolls-ai-agents/810174/": {
+     "outcome": "blocked",
+     "status": 403
+    },
+    "https://www.datarails.com/pricing/": {
+     "baseline": {
+      "prices": [
+       "14",
+       "113280",
+       "900000",
+       "2400000",
+       "8100000",
+       "40700000",
+       "41600000",
+       "63200000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "14",
+      "113280",
+      "900000",
+      "2400000",
+      "8100000",
+      "40700000",
+      "41600000",
+      "63200000"
+     ]
+    }
+   }
+  },
+  "datasnipper": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.datasnipper.com/pricing": {
+     "outcome": "ok",
+     "prices": []
+    }
+   }
+  },
+  "decagon": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "deeppcb": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://deeppcb.ai/pricing": {
+     "baseline": {
+      "prices": [
+       "30",
+       "280",
+       "800"
+      ],
+      "since": "2026-12-24"
+     },
+     "final": "https://deeppcb.com/pricing/",
+     "outcome": "ok",
+     "prices": [
+      "30",
+      "280",
+      "800"
+     ]
+    }
+   }
+  },
+  "deputy": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.deputy.com/pricing": {
+     "baseline": {
+      "prices": [
+       "1.5",
+       "1.95",
+       "2",
+       "5",
+       "6.5",
+       "8",
+       "9",
+       "20",
+       "30",
+       "49"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "1.5",
+      "1.95",
+      "2",
+      "5",
+      "6.5",
+      "8",
+      "9",
+      "20",
+      "30",
+      "49"
+     ]
+    }
+   }
+  },
+  "descript": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.descript.com/pricing": {
+     "baseline": {
+      "prices": [
+       "16",
+       "24",
+       "35",
+       "50",
+       "65"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "16",
+      "24",
+      "35",
+      "50",
+      "65"
+     ]
+    }
+   }
+  },
+  "descrybe": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://descrybe.com/pricing": {
+     "baseline": {
+      "prices": [
+       "25",
+       "50"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "25",
+      "50"
+     ]
+    }
+   }
+  },
+  "dext": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://dext.com/us/business/pricing": {
+     "baseline": {
+      "prices": [
+       "0.32",
+       "0.5",
+       "4",
+       "7.5",
+       "10.5",
+       "13",
+       "20.5",
+       "25.21",
+       "302.5"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "0.32",
+      "0.5",
+      "4",
+      "7.5",
+      "10.5",
+      "13",
+      "20.5",
+      "25.21",
+      "302.5"
+     ]
+    },
+    "https://dext.com/us/partner/pricing": {
+     "baseline": {
+      "prices": [
+       "7",
+       "7.5"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "7",
+      "7.5"
+     ]
+    }
+   }
+  },
+  "disprz": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://disprz.ai/pricing": {
+     "baseline": {
+      "prices": [
+       "2"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "2"
+     ]
+    }
+   }
+  },
+  "doccla": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "dozee": {
+   "findings": [
+    {
+     "key": "website-moved",
+     "message": "now leads to https://www.dozeehealth.ai/ (\"Welcome to Dozee | India's 1st Contactless Vitals Monitor\")",
+     "severity": "warning",
+     "url": "https://www.dozee.health/"
+    }
+   ],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "drata": {
+   "findings": [
+    {
+     "key": "unreadable",
+     "message": "refused automated readers (403)",
+     "severity": "info",
+     "url": "https://drata.com/"
+    }
+   ],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://drata.com/": {
+     "outcome": "blocked",
+     "status": 403
+    }
+   }
+  },
+  "dronedeploy": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.dronedeploy.com/pricing": {
+     "baseline": {
+      "prices": [
+       "1",
+       "2",
+       "4",
+       "10000000",
+       "25000000",
+       "75000000",
+       "250000000",
+       "500000000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "1",
+      "2",
+      "4",
+      "10000000",
+      "25000000",
+      "75000000",
+      "250000000",
+      "500000000"
+     ]
+    }
+   }
+  },
+  "dusty-robotics": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.dustyrobotics.com/pricing": {
+     "outcome": "ok",
+     "prices": []
+    }
+   }
+  },
+  "dynamics-365-sales": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.microsoft.com/en-us/dynamics-365/products/sales/pricing": {
+     "baseline": {
+      "prices": [
+       "65",
+       "105",
+       "150",
+       "200"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "65",
+      "105",
+      "150",
+      "200"
+     ]
+    }
+   }
+  },
+  "ecart": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "econodata": {
+   "findings": [
+    {
+     "key": "unreadable",
+     "message": "refused automated readers (403)",
+     "severity": "info",
+     "url": "https://www.econodata.com.br"
+    }
+   ],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.econodata.com.br": {
+     "final": "https://www.econodata.com.br/",
+     "outcome": "blocked",
+     "status": 403
+    },
+    "https://www.econodata.com.br/": {
+     "outcome": "blocked",
+     "status": 403
+    }
+   }
+  },
+  "ecorobotix-ara": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://ecorobotix.com/plant-detection-models/": {
+     "outcome": "ok",
+     "prices": []
+    },
+    "https://www.fwi.co.uk/machinery/technology/ecorobotix-spot-sprayer-slashes-chemical-costs-by-over-90": {
+     "baseline": {
+      "prices": [
+       "5500",
+       "106000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "5500",
+      "106000"
+     ]
+    }
+   }
+  },
+  "eedi": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "eightfold-ai": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "ekascribe": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "eleven-music": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://decrypt.co/369237/elevenlabs-stability-ai-new-music-models-suno": {
+     "outcome": "blocked",
+     "status": 403
+    },
+    "https://elevenlabs.io/pricing": {
+     "baseline": {
+      "prices": [
+       "0.17",
+       "0.18",
+       "0.2",
+       "0.36",
+       "1",
+       "5",
+       "6",
+       "11",
+       "18.33",
+       "22",
+       "60",
+       "82.5",
+       "99",
+       "220",
+       "249.17",
+       "299",
+       "825",
+       "990",
+       "2990",
+       "9900"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "0.17",
+      "0.18",
+      "0.2",
+      "0.36",
+      "1",
+      "5",
+      "6",
+      "11",
+      "18.33",
+      "22",
+      "60",
+      "82.5",
+      "99",
+      "220",
+      "249.17",
+      "299",
+      "825",
+      "990",
+      "2990",
+      "9900"
+     ]
+    }
+   }
+  },
+  "embat": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.embat.io/pricing": {
+     "outcome": "ok",
+     "prices": []
+    }
+   }
+  },
+  "enhesa": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "enterpret": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.enterpret.com/pricing": {
+     "baseline": {
+      "prices": [
+       "0.2",
+       "250"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "0.2",
+      "250"
+     ]
+    }
+   }
+  },
+  "epidemic-sound": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://lesfm.net/blog/epidemic-sound-pricing": {
+     "baseline": {
+      "prices": [
+       "2.9",
+       "9.99",
+       "16.99",
+       "29.99",
+       "119.88",
+       "203.88",
+       "359.88",
+       "1500",
+       "1921",
+       "5000",
+       "8000"
+      ],
+      "since": "2026-12-24"
+     },
+     "final": "https://les.fm/blog/epidemic-sound-pricing/",
+     "outcome": "ok",
+     "prices": [
+      "2.9",
+      "9.99",
+      "16.99",
+      "29.99",
+      "119.88",
+      "203.88",
+      "359.88",
+      "1500",
+      "1921",
+      "5000",
+      "8000"
+     ]
+    },
+    "https://weraveyou.com/2025/09/this-new-ai-tool-helps-creators-adapt-music-to-their-content/": {
+     "outcome": "blocked",
+     "status": 403
+    },
+    "https://www.epidemicsound.com/our-plans/creator-plan/": {
+     "outcome": "ok",
+     "prices": []
+    },
+    "https://www.epidemicsound.com/pricing/": {
+     "baseline": {
+      "prices": [
+       "60000",
+       "200000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "60000",
+      "200000"
+     ]
+    }
+   }
+  },
+  "evaluagent": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.evaluagent.com/pricing/": {
+     "baseline": {
+      "prices": [
+       "35",
+       "65"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "35",
+      "65"
+     ]
+    }
+   }
+  },
+  "everlaw": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.everlaw.com/pricing/": {
+     "outcome": "ok",
+     "prices": []
+    }
+   }
+  },
+  "eyeart": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "farmerchat": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "fathom": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.fathomhq.com/pricing": {
+     "baseline": {
+      "prices": [
+       "0.67",
+       "17",
+       "18",
+       "67",
+       "450"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "0.67",
+      "17",
+      "18",
+      "67",
+      "450"
+     ]
+    }
+   }
+  },
+  "fathom-ai-notetaker": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.fathom.ai/pricing": {
+     "baseline": {
+      "prices": [
+       "15",
+       "16",
+       "19",
+       "20",
+       "25",
+       "34",
+       "35"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "15",
+      "16",
+      "19",
+      "20",
+      "25",
+      "34",
+      "35"
+     ]
+    }
+   }
+  },
+  "fero-labs": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.fastmarkets.com/insights/optimization-software-cuts-steelmakers-costs-carbon-fero-labs/": {
+     "baseline": {
+      "prices": [
+       "3",
+       "190",
+       "1990"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "3",
+      "190",
+      "1990"
+     ]
+    }
+   }
+  },
+  "fieldguide": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "finanzguru": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "fireflies-ai": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://fireflies.ai/pricing": {
+     "baseline": {
+      "prices": [
+       "10",
+       "18",
+       "19",
+       "29",
+       "39"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "10",
+      "18",
+      "19",
+      "29",
+      "39"
+     ]
+    }
+   }
+  },
+  "float-cash-flow": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://floatapp.com/pricing": {
+     "baseline": {
+      "prices": [
+       "47",
+       "55",
+       "59",
+       "63",
+       "69",
+       "78",
+       "90",
+       "99",
+       "113",
+       "159",
+       "185",
+       "199",
+       "215",
+       "230",
+       "235",
+       "265",
+       "275",
+       "295",
+       "300",
+       "315",
+       "345",
+       "379",
+       "389",
+       "450",
+       "565",
+       "2000000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "47",
+      "55",
+      "59",
+      "63",
+      "69",
+      "78",
+      "90",
+      "99",
+      "113",
+      "159",
+      "185",
+      "199",
+      "215",
+      "230",
+      "235",
+      "265",
+      "275",
+      "295",
+      "300",
+      "315",
+      "345",
+      "379",
+      "389",
+      "450",
+      "565",
+      "2000000"
+     ]
+    },
+    "https://floatapp.com/pricing-for-small-businesses": {
+     "baseline": {
+      "prices": [
+       "79",
+       "95",
+       "99",
+       "105",
+       "115",
+       "130",
+       "155",
+       "189",
+       "2000000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "79",
+      "95",
+      "99",
+      "105",
+      "115",
+      "130",
+      "155",
+      "189",
+      "2000000"
+     ]
+    }
+   }
+  },
+  "floqast": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.floqast.com/pricing": {
+     "outcome": "ok",
+     "prices": []
+    }
+   }
+  },
+  "folk": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.folk.app/pricing": {
+     "baseline": {
+      "prices": [
+       "24",
+       "48",
+       "80"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "24",
+      "48",
+      "80"
+     ]
+    }
+   }
+  },
+  "fonio-ai": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.fonio.ai/en/pricing": {
+     "baseline": {
+      "prices": [
+       "0.08",
+       "0.1",
+       "0.12",
+       "6",
+       "9",
+       "15",
+       "19",
+       "20",
+       "42",
+       "49",
+       "67",
+       "79",
+       "84",
+       "99",
+       "119",
+       "125",
+       "144",
+       "149",
+       "183",
+       "199",
+       "219",
+       "240",
+       "288",
+       "299",
+       "359",
+       "375",
+       "432",
+       "449",
+       "499",
+       "539",
+       "599",
+       "720"
+      ],
+      "since": "2026-12-24"
+     },
+     "final": "https://www.fonio.ai/en/pricing/",
+     "outcome": "ok",
+     "prices": [
+      "0.08",
+      "0.1",
+      "0.12",
+      "6",
+      "9",
+      "15",
+      "19",
+      "20",
+      "42",
+      "49",
+      "67",
+      "79",
+      "84",
+      "99",
+      "119",
+      "125",
+      "144",
+      "149",
+      "183",
+      "199",
+      "219",
+      "240",
+      "288",
+      "299",
+      "359",
+      "375",
+      "432",
+      "449",
+      "499",
+      "539",
+      "599",
+      "720"
+     ]
+    }
+   }
+  },
+  "freshdesk": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.freshworks.com/freshdesk/pricing/": {
+     "baseline": {
+      "prices": [
+       "2",
+       "7",
+       "12",
+       "15",
+       "19",
+       "29",
+       "49",
+       "55",
+       "80",
+       "89"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "2",
+      "7",
+      "12",
+      "15",
+      "19",
+      "29",
+      "49",
+      "55",
+      "80",
+      "89"
+     ]
+    }
+   }
+  },
+  "front": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://front.com/pricing": {
+     "baseline": {
+      "prices": [
+       "0.39",
+       "20",
+       "25",
+       "65",
+       "105",
+       "200",
+       "12000",
+       "25000"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "0.39",
+      "20",
+      "25",
+      "65",
+      "105",
+      "200",
+      "12000",
+      "25000"
+     ]
+    }
+   }
+  },
+  "fyxer-ai": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://www.fyxer.com/pricing": {
+     "baseline": {
+      "prices": [
+       "37",
+       "49",
+       "64",
+       "99"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "37",
+      "49",
+      "64",
+      "99"
+     ]
+    }
+   }
+  },
+  "garfield": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  },
+  "genio-notes": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {
+    "https://genio.co/pricing/individuals": {
+     "baseline": {
+      "prices": [
+       "12",
+       "144",
+       "258",
+       "360",
+       "450"
+      ],
+      "since": "2026-12-24"
+     },
+     "outcome": "ok",
+     "prices": [
+      "12",
+      "144",
+      "258",
+      "360",
+      "450"
+     ]
+    }
+   }
+  },
+  "gleamer-boneview": {
+   "findings": [],
+   "lastRun": "2026-12-24",
+   "urls": {}
+  }
+ },
+ "version": 1
+}
