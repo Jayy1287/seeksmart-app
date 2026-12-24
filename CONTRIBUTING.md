@@ -67,7 +67,7 @@ Dependency direction is `app -> features/server -> shared/lib`. UI components ne
 
 ## Adding or correcting tools in the catalogue
 
-The catalogue is data, not code. Read `catalogue/STANDARD.md`, edit the tool's file in `catalogue/tools/`, or open an issue with the correction, and run `node scripts/catalogue.mjs check` to validate. Never estimate a fit score: leave the use case out until someone has assessed it. Every entry needs a source URL for pricing claims. By contributing catalogue content you license it under CC BY-NC-SA 4.0 with the rest of the dataset.
+The catalogue is data, not code. Read `catalogue/STANDARD.md`, edit the tool's file in `catalogue/tools/`, or open an issue with the correction, and run `node scripts/catalogue.mjs check` to validate. To suggest a new tool, run `node scripts/catalogue.mjs propose <https://address>` first: it tells you whether the tool is already listed or was turned down before, and prints a record to fill in. Listings flagged by the weekly recheck are a good place to start; see `catalogue/RECHECK.md`. Never estimate a fit score: leave the use case out until someone has assessed it. Every entry needs a source URL for pricing claims. By contributing catalogue content you license it under CC BY-NC-SA 4.0 with the rest of the dataset.
 
 ## Code of conduct
 

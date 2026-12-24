@@ -142,7 +142,8 @@ adjustments for budget, technical comfort and the systems already in use.
 3. **The weights are judgement, not measurement.** No labelled examples exist
    to show that one set of weights beats another.
 4. **Fit scores are desk research.** Each one is a judgement from the vendor's
-   public pages, not hands-on testing, and nothing rechecks them over time.
+   public pages, not hands-on testing. A weekly recheck now catches listings whose facts
+   have moved (section 10), but it does not re-judge the scores themselves.
 
 A fit score may be null, meaning the tool is listed for a job but not assessed.
 The audit ranks only assessed fits and ignores the rest when it works out
@@ -223,13 +224,44 @@ Every step of the load is an upsert, so an interrupted run continues when run ag
 tools and their old links lead to the category. Separate scripts fetch logos, capture
 screenshots and upload both to Supabase Storage.
 
-Prices were checked in December 2026 and nothing refreshes them. The older files
+### Keeping it fresh
+
+Listings decay: prices change, products are renamed, sold or closed. A weekly GitHub
+workflow runs `scripts/catalogue.mjs recheck`, which re-reads about 150 tools' own pages
+(the whole catalogue every seven weeks) and compares them with the records. It flags
+dead or moved websites, shutdown notices, dead sources, and price pages whose prices no
+longer match `pricingNote` or have changed since the tool was last verified. Flags go into
+a queue; when an `ANTHROPIC_API_KEY` secret is set, Claude Code verifies the top few as
+`catalogue/STANDARD.md` requires, and the workflow keeps one pull request for the owner.
+
+```text
+weekly cron -> recheck (no AI, free) -> state.json, queue.json, REPORT.md
+            -> agent verifies top N (optional, capped) -> edits to tools/, rejected/
+            -> check -> one rolling pull request -> owner merges -> diff -> publish
+```
+
+Design choices worth knowing:
+
+- **The machine flags, it never decides.** Only a verification moves a tool's
+  `checkedAt`, and that date resets the price baseline. A script reading a page is not
+  evidence.
+- **Polite by construction.** It names itself, obeys robots.txt, sends one request at a
+  time per site and never works around a refusal, matching the listing standard.
+- **Precision over recall.** Prices are judged only when a price page shows prices at
+  all (many draw them with JavaScript), a dead website becomes an error only on the second
+  run in a row, and redirects within one company do not count as moves. On its first run
+  over 150 tools it flagged two, both real (an acquisition and a domain change).
+- **No database access.** `catalogue/PUBLISHED.json` records the commit that is live, so
+  `diff` can say what a publish would change from git alone.
+
+Details: `catalogue/RECHECK.md`. The older files
 (`prisma/data/tools-v2.json`, `base-tool-fits.json`, `seed-tools-v2.ts`) stay as a way
 back until the new catalogue is live.
 
 ## 11. Quality checks
 
-CI runs lint, typecheck, the scoring tests and the MCP server tests. `npm run test:smoke` checks
+CI runs lint, typecheck, the scoring tests, the catalogue data and tooling tests and the
+MCP server tests. `npm run test:smoke` checks
 that the main routes respond. `npm run eval:search` scores
 catalogue search on 24 fixed problems. There are no tests for site search, auth,
 submissions or admin, and no measure of audit recommendation quality.

@@ -8,10 +8,17 @@ cannot, mapped to use cases, industries and regions. The bar is in
 All state is in these files; nothing depends on a chat session.
 
 ```
-node scripts/catalogue.mjs status      # what is done
+node scripts/catalogue.mjs status      # what is done, how fresh, what is flagged
 node scripts/catalogue.mjs next 8      # what to do next
 node scripts/catalogue.mjs check       # is it all valid
+node scripts/catalogue.mjs help        # every command
 ```
+
+The catalogue is live, so most work now is keeping it fresh: a weekly recheck flags
+listings that may have gone out of date and queues them for verification. That loop is
+in [RECHECK.md](RECHECK.md). To suggest a new tool, start with
+`node scripts/catalogue.mjs propose <https://address>`, which checks for duplicates and
+earlier rejections.
 
 To continue: take the next slices, give each to one researcher with the prompt
 below, then run `check` and commit `catalogue/`. A `partial` slice resumes where
@@ -41,6 +48,8 @@ batch in a new turn. One slice costs roughly 300,000 tokens and 10 to 30 minutes
        (`seeksmart_discover`). Run `npm run eval:search` again once research is finished
 6. [x] Audit and site: industry, region and "why not just ChatGPT?" (`/discover`)
 7. [x] Live since 2026-12-20. Logo upload is still open: [GO_LIVE.md](GO_LIVE.md), step 6
+8. [x] Keeping it fresh: weekly recheck, verification queue, optional agent, publish diff
+       ([RECHECK.md](RECHECK.md)). `PUBLISHED.json` records the commit that is live
 
 ## Decisions
 - Unit of work is a slice: one job area, industry or region, 13 to 16 tools at most.
