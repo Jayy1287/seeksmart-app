@@ -47,6 +47,12 @@ the rest of the database changes after it.
    Expect 1,045 tools published and 129 archived. No tool is deleted, and users, likes and
    audits are not touched. Later catalogue updates go out the same way.
 
+   For a later update, run `node scripts/catalogue.mjs diff` first: it lists what the publish
+   will change since the commit in `catalogue/PUBLISHED.json`, and warns about deleted tool
+   files that have no rejected record (the loader would leave those live). The script refuses
+   to publish uncommitted or invalid files, and after `--commit` records the new commit in
+   `PUBLISHED.json`; commit that file.
+
 6. **Logos, in this order.** Upload first, or the pages link to files that are not there.
    Needs `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY`, which are not in `.env`.
 

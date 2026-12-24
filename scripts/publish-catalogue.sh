@@ -8,13 +8,20 @@
 #
 #   TARGET_URL=postgresql://...  LOCAL_URL=postgresql://localhost/scratch \
 #     bash scripts/publish-catalogue.sh            # rehearse: rolls back at the end
-#   ... bash scripts/publish-catalogue.sh --commit # for real
+#   ... bash scripts/publish-catalogue.sh --commit # for real, then records catalogue/PUBLISHED.json
 #
 # LOCAL_URL must name an existing, empty local database. Needs PostgreSQL 17 client tools.
 set -euo pipefail
 : "${TARGET_URL:?}" "${LOCAL_URL:?}"
 case "$LOCAL_URL" in *localhost*|*127.0.0.1*) ;; *) echo "LOCAL_URL must be local"; exit 1;; esac
 end=ROLLBACK; [ "${1:-}" = "--commit" ] && end=COMMIT
+
+# Publish only valid, committed files, so catalogue/PUBLISHED.json can name the exact
+# commit that is live and `node scripts/catalogue.mjs diff` stays truthful.
+node scripts/catalogue.mjs check
+if [ "$end" = COMMIT ] && [ -n "$(git status --porcelain -- catalogue/tools catalogue/rejected catalogue/slices catalogue/taxonomy.json)" ]; then
+  echo "Commit the catalogue files before publishing for real."; exit 1
+fi
 work=$(mktemp -d); trap 'rm -rf "$work"' EXIT
 
 # Parents before children. Rows here are added or updated, never deleted.
@@ -51,3 +58,7 @@ echo "SELECT status, count(*) FROM public.tools GROUP BY 1;" >> "$sql"
 echo "$end;" >> "$sql"
 psql "$TARGET_URL" -v ON_ERROR_STOP=1 -At -f "$sql"
 echo "Finished with $end."
+if [ "$end" = COMMIT ]; then
+  node scripts/catalogue.mjs published
+  echo "Commit catalogue/PUBLISHED.json so later diffs start from this publish."
+fi
