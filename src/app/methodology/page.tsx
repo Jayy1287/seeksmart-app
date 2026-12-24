@@ -28,6 +28,9 @@ export const metadata: Metadata = {
   }
 };
 
+// Must match BOT_TOKEN in scripts/catalogue/fetcher.mjs, which the tests check.
+const RECHECK_BOT = "SeekSmartCatalogueCheck";
+
 const weights = [
   { label: "Business impact", note: "Time, money or quality it moves", value: 42 },
   { label: "Effort fit", note: "Team size and process clarity", value: 20 },
@@ -187,6 +190,41 @@ export default function MethodologyPage() {
               </StaggerItem>
             ))}
           </Stagger>
+        </div>
+      </section>
+
+      {/* ---------- Rechecks: how listings stay current ---------- */}
+      <section className="app-container section-tight scroll-mt-24" id="rechecks">
+        <div className="grid gap-10 lg:grid-cols-[minmax(0,0.75fr)_minmax(0,1.25fr)] lg:gap-20">
+          <div>
+            <Reveal>
+              <p className="eyebrow">Keeping it current</p>
+            </Reveal>
+            <SplitReveal
+              as="h2"
+              className="h2 mt-5"
+              inView
+              lines={[["Checked"], [{ text: "again.", className: "ghost-word" }]]}
+            />
+          </div>
+          <Reveal className="max-w-2xl space-y-5 text-ink/65 md:pt-2" delay={0.1}>
+            <p>
+              Every listing shows the date it was last verified. Each week a script named{" "}
+              <code className="font-mono text-sm text-ink">{RECHECK_BOT}</code> reads a share of the vendors&apos; own
+              pages again and flags addresses that have gone, products that have moved or closed, and prices that no
+              longer match. A person then checks each flag against the vendor&apos;s pages before anything changes.
+            </p>
+            <p>
+              It reads one page at a time per site, obeys robots.txt and leaves alone any site that refuses automated
+              readers. To opt out, add <code className="font-mono text-sm text-ink">User-agent: {RECHECK_BOT}</code>{" "}
+              with <code className="font-mono text-sm text-ink">Disallow: /</code> to your robots.txt. To correct a
+              listing, use the{" "}
+              <Link className="underline decoration-ink/30 underline-offset-4 hover:decoration-ink" href="/feedback">
+                feedback form
+              </Link>
+              .
+            </p>
+          </Reveal>
         </div>
       </section>
 
