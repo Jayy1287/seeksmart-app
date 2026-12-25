@@ -2,6 +2,8 @@ import { PublishStatus } from "@prisma/client";
 import { resolveMediaUrl } from "@/lib/media";
 import { prisma } from "@/lib/prisma";
 import { isSlug } from "@/lib/slug";
+import { orderBySlugs, rankedSlugs } from "@/server/catalogue/ranked-slugs";
+import { getCatalogue } from "@/server/catalogue/snapshot";
 import {
   toPublicToolCard,
   toPublicToolDetail,
@@ -53,6 +55,69 @@ function buildPublishedToolsWhere({
   };
 }
 
+// Paged, so the order must be total: the slug breaks every tie, or pages can
+// repeat or skip tools.
+const browseOrder = [
+  { isFeatured: "desc" as const },
+  { topFit: "desc" as const },
+  { isVerified: "desc" as const },
+  { publishedAt: { sort: "desc" as const, nulls: "last" as const } },
+  { slug: "asc" as const }
+];
+
+type ToolsWhere = ReturnType<typeof buildPublishedToolsWhere>;
+
+async function browseToolPage(where: ToolsWhere, skip: number, take: number) {
+  const [tools, total] = await Promise.all([
+    prisma.tool.findMany({
+      where,
+      include: toolCardInclude,
+      orderBy: browseOrder,
+      skip,
+      take
+    }),
+    prisma.tool.count({ where })
+  ]);
+  return { tools, total };
+}
+
+/**
+ * A text search ranks by relevance, so "chase unpaid invoices" finds tools
+ * that mention any of its words, not only the exact phrase.
+ */
+async function rankedToolPage(
+  query: string,
+  where: ToolsWhere,
+  filters: Pick<ListToolsInput, "categorySlug" | "pricingType">,
+  skip: number,
+  take: number
+) {
+  const [catalogue, substringMatches] = await Promise.all([
+    getCatalogue(),
+    prisma.tool.findMany({
+      where,
+      select: { slug: true },
+      orderBy: browseOrder
+    })
+  ]);
+  const slugs = rankedSlugs(
+    catalogue.toolIndex,
+    query,
+    (tool) =>
+      (!filters.categorySlug || tool.category.slug === filters.categorySlug) &&
+      (!filters.pricingType || tool.pricingType === filters.pricingType),
+    substringMatches.map(({ slug }) => slug)
+  );
+  const pageSlugs = slugs.slice(skip, skip + take);
+  const rows = pageSlugs.length
+    ? await prisma.tool.findMany({
+        where: { status: PublishStatus.PUBLISHED, slug: { in: pageSlugs } },
+        include: toolCardInclude
+      })
+    : [];
+  return { tools: orderBySlugs(rows, pageSlugs), total: slugs.length };
+}
+
 export async function searchPublishedTools({
   query,
   categorySlug,
@@ -63,24 +128,16 @@ export async function searchPublishedTools({
   const take = Math.min(limit, 48);
   const currentPage = Math.max(page, 1);
   const where = buildPublishedToolsWhere({ query, categorySlug, pricingType });
-  const [tools, total] = await Promise.all([
-    prisma.tool.findMany({
-      where,
-      include: toolCardInclude,
-      // Paged, so the order must be total: the slug breaks every tie, or pages
-      // can repeat or skip tools.
-      orderBy: [
-        { isFeatured: "desc" },
-        { topFit: "desc" },
-        { isVerified: "desc" },
-        { publishedAt: { sort: "desc", nulls: "last" } },
-        { slug: "asc" }
-      ],
-      skip: (currentPage - 1) * take,
-      take
-    }),
-    prisma.tool.count({ where })
-  ]);
+  const skip = (currentPage - 1) * take;
+  const { tools, total } = query?.trim()
+    ? await rankedToolPage(
+        query,
+        where,
+        { categorySlug, pricingType },
+        skip,
+        take
+      )
+    : await browseToolPage(where, skip, take);
   const totalPages = Math.max(Math.ceil(total / take), 1);
 
   return {
@@ -101,9 +158,7 @@ export async function listPublishedTools(
   return result.tools;
 }
 
-export async function listFeaturedTools(
-  limit = 6
-): Promise<PublicToolCard[]> {
+export async function listFeaturedTools(limit = 6): Promise<PublicToolCard[]> {
   const tools = await prisma.tool.findMany({
     where: {
       status: PublishStatus.PUBLISHED,
@@ -122,9 +177,7 @@ export async function listFeaturedTools(
   return tools.map(toPublicToolCard);
 }
 
-export async function listTrendingTools(
-  limit = 6
-): Promise<PublicToolCard[]> {
+export async function listTrendingTools(limit = 6): Promise<PublicToolCard[]> {
   const tools = await prisma.tool.findMany({
     where: {
       status: PublishStatus.PUBLISHED
@@ -219,5 +272,8 @@ export async function listToolLogos(limit = 36) {
     orderBy: [{ topFit: "desc" }, { name: "asc" }],
     take: Math.min(limit, 60)
   });
-  return tools.map((tool) => ({ ...tool, logoUrl: resolveMediaUrl(tool.logoUrl) }));
+  return tools.map((tool) => ({
+    ...tool,
+    logoUrl: resolveMediaUrl(tool.logoUrl)
+  }));
 }

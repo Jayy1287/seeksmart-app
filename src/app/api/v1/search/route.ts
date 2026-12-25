@@ -2,6 +2,8 @@ import { NextResponse } from "next/server";
 import { PublishStatus } from "@prisma/client";
 import { prisma } from "@/lib/prisma";
 import { playbooks } from "@/lib/platform-content";
+import { rankedSlugs } from "@/server/catalogue/ranked-slugs";
+import { getCatalogue } from "@/server/catalogue/snapshot";
 import {
   assertRateLimit,
   getClientIp,
@@ -50,7 +52,14 @@ export async function GET(request: Request) {
     mode: "insensitive" as const
   };
 
-  const [tools, useCases, industries, opportunities] = await Promise.all([
+  const [
+    catalogue,
+    substringTools,
+    substringUseCases,
+    industries,
+    substringOpportunities
+  ] = await Promise.all([
+    getCatalogue(),
     prisma.tool.findMany({
       where: {
         status: PublishStatus.PUBLISHED,
@@ -131,14 +140,58 @@ export async function GET(request: Request) {
     })
   ]);
 
-  const normalizedQuery = query.toLowerCase();
+  // Ranked matches from the catalogue index come first, so a phrase finds
+  // results that share any of its words; substring matches from the database
+  // fill in anything newer than the cached index.
+  const topSlugs = <T extends { slug: string }>(
+    index: Parameters<typeof rankedSlugs<T>>[0],
+    rows: Array<{ slug: string }>
+  ) =>
+    rankedSlugs(
+      index,
+      query,
+      () => true,
+      rows.map((row) => row.slug)
+    ).slice(0, maxItemsPerGroup);
+  const pickRows = <
+    Indexed extends { slug: string },
+    Row extends { slug: string }
+  >(
+    slugs: string[],
+    indexed: Map<string, Indexed>,
+    rows: Row[]
+  ) => {
+    const rowsBySlug = new Map(rows.map((row) => [row.slug, row]));
+    return slugs.flatMap((slug) => {
+      const item = indexed.get(slug) ?? rowsBySlug.get(slug);
+      return item ? [item] : [];
+    });
+  };
+
+  const tools = pickRows(
+    topSlugs(catalogue.toolIndex, substringTools),
+    catalogue.toolsBySlug,
+    substringTools
+  );
+  const useCases = pickRows(
+    topSlugs(catalogue.useCaseIndex, substringUseCases),
+    catalogue.useCasesBySlug,
+    substringUseCases
+  );
+  const opportunities = pickRows(
+    topSlugs(catalogue.opportunityIndex, substringOpportunities),
+    new Map(catalogue.opportunities.map((item) => [item.slug, item])),
+    substringOpportunities
+  );
+
+  const words = query.toLowerCase().split(/\s+/).filter(Boolean);
   const playbookItems = playbooks
-    .filter((playbook) =>
-      [playbook.title, playbook.description, playbook.outcome]
+    .filter((playbook) => {
+      const text = [playbook.title, playbook.description, playbook.outcome]
         .join(" ")
-        .toLowerCase()
-        .includes(normalizedQuery)
-    )
+        .toLowerCase();
+      return words.every((word) => text.includes(word));
+    })
     .slice(0, maxItemsPerGroup)
     .map(
       (playbook): CommandSearchItem => ({
@@ -157,7 +210,7 @@ export async function GET(request: Request) {
         (tool): CommandSearchItem => ({
           description: tool.shortDescription,
           href: `/tools/${tool.slug}`,
-          id: tool.id,
+          id: tool.slug,
           label: tool.name,
           type: "tool"
         })
@@ -169,7 +222,7 @@ export async function GET(request: Request) {
         (useCase): CommandSearchItem => ({
           description: useCase.outcome ?? useCase.description,
           href: `/use-cases/${useCase.slug}`,
-          id: useCase.id,
+          id: useCase.slug,
           label: useCase.name,
           type: "use-case"
         })
@@ -193,7 +246,7 @@ export async function GET(request: Request) {
         (opportunity): CommandSearchItem => ({
           description: opportunity.expectedBenefit ?? opportunity.description,
           href: `/opportunities/${opportunity.slug}`,
-          id: opportunity.id,
+          id: opportunity.slug,
           label: opportunity.name,
           type: "opportunity"
         })

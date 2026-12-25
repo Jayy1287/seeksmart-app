@@ -22,7 +22,7 @@
     "start": "next start",
     "lint": "eslint .",
     "test:recommendations": "tsx src/server/recommendations/scoring.test.ts && tsx src/lib/request-input.test.ts",
-    "test:catalogue": "tsx prisma/base-fits.test.ts && node scripts/catalogue/catalogue.test.mjs",
+    "test:catalogue": "tsx prisma/base-fits.test.ts && tsx src/server/catalogue/ranked-slugs.test.ts && node scripts/catalogue/catalogue.test.mjs",
     "catalogue": "node scripts/catalogue.mjs",
     "test:mcp": "tsx src/server/mcp/server.test.ts && tsx src/server/mcp/keys.test.ts && tsx src/server/oauth/oauth.test.ts",
     "test:schema": "tsx prisma/row-security.test.ts",
