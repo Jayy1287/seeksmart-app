@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { safeLocalPath } from "./safe-path";
+import { isSlug } from "./slug";
 import { parseToolsPageQuery } from "./validation";
 
 // Redirect targets stay on this site.
@@ -43,5 +44,12 @@ assert.equal(messy.limit, 24);
 assert.equal(parseToolsPageQuery({ pricing: "cheap", page: "-2" }).pricing, undefined);
 assert.equal(parseToolsPageQuery({ page: "-2" }).page, 1);
 assert.equal(parseToolsPageQuery({ q: "   " }).q, undefined);
+
+// A null byte in a query or slug never reaches Postgres, which would answer with an error.
+assert.equal(parseToolsPageQuery({ q: "\u0000" }).q, undefined);
+assert.equal(parseToolsPageQuery({ q: "inv\u0000oice" }).q, "invoice");
+assert.equal(isSlug("clay"), true);
+assert.equal(isSlug("ai-for-x-2"), true);
+for (const bad of ["\u0000", "Clay", "a--b", "-a", "a_b", "", "x".repeat(161)]) assert.equal(isSlug(bad), false, bad);
 
 console.log("Request input tests passed.");

@@ -1,5 +1,6 @@
 import { PublishStatus } from "@prisma/client";
 import { prisma } from "@/lib/prisma";
+import { isSlug } from "@/lib/slug";
 
 export type PublicBusinessFunction = {
   id: string;
@@ -129,6 +130,7 @@ export async function listIndustrySummaries(): Promise<
 export async function getIndustryBySlug(
   slug: string
 ): Promise<PublicIndustryDetail | null> {
+  if (!isSlug(slug)) return null;
   const record = await prisma.industry.findFirst({
     where: {
       slug,
@@ -207,6 +209,7 @@ export async function listOpportunitySummaries(): Promise<
 export async function getOpportunityBySlug(
   slug: string
 ): Promise<PublicOpportunityDetail | null> {
+  if (!isSlug(slug)) return null;
   const record = await prisma.opportunity.findFirst({
     where: {
       slug,

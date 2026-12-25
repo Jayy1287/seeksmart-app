@@ -1,6 +1,7 @@
 import { PublishStatus } from "@prisma/client";
 import { resolveMediaUrl } from "@/lib/media";
 import { prisma } from "@/lib/prisma";
+import { isSlug } from "@/lib/slug";
 import {
   toPublicToolCard,
   toPublicToolDetail,
@@ -163,6 +164,7 @@ export async function listRecentlyAddedTools(
 export async function getPublishedToolBySlug(
   slug: string
 ): Promise<PublicToolDetail | null> {
+  if (!isSlug(slug)) return null;
   const tool = await prisma.tool.findFirst({
     where: {
       slug,

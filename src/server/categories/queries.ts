@@ -1,5 +1,6 @@
 import { prisma } from "@/lib/prisma";
 import type { PublicCategory, PublicCategorySummary } from "@/shared/domain";
+import { isSlug } from "@/lib/slug";
 
 export async function listCategories(): Promise<PublicCategory[]> {
   return prisma.category.findMany({
@@ -18,6 +19,7 @@ export async function listCategories(): Promise<PublicCategory[]> {
 export async function getCategoryBySlug(
   slug: string
 ): Promise<PublicCategory | null> {
+  if (!isSlug(slug)) return null;
   return prisma.category.findUnique({
     where: {
       slug
@@ -67,6 +69,7 @@ export async function listCategorySummaries(): Promise<PublicCategorySummary[]> 
 export async function getCategorySummaryBySlug(
   slug: string
 ): Promise<PublicCategorySummary | null> {
+  if (!isSlug(slug)) return null;
   const category = await prisma.category.findUnique({
     where: {
       slug

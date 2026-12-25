@@ -33,6 +33,10 @@ export const toolSubmissionSchema = z.object({
   companyName: z.string().max(0).optional()
 });
 
+// Control characters (a null byte above all, which Postgres refuses) never belong in text
+// from a form or an address; they are dropped before any length or emptiness check.
+const stripControl = (value: string) => value.replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/g, "");
+
 const optionalTrimmedString = (maxLength: number) =>
   z.preprocess(
     (value) => {
@@ -40,7 +44,7 @@ const optionalTrimmedString = (maxLength: number) =>
         return value;
       }
 
-      const trimmed = value.trim();
+      const trimmed = stripControl(value).trim();
       return trimmed.length > 0 ? trimmed : undefined;
     },
     z.string().max(maxLength).optional()
@@ -75,7 +79,7 @@ export const listToolsQuerySchema = z.object({
 function firstText(value: unknown, maxLength: number) {
   const first = Array.isArray(value) ? value[0] : value;
   if (typeof first !== "string") return undefined;
-  const trimmed = first.trim().slice(0, maxLength).trim();
+  const trimmed = stripControl(first).trim().slice(0, maxLength).trim();
   return trimmed.length > 0 ? trimmed : undefined;
 }
 

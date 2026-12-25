@@ -3,6 +3,7 @@ import { prisma } from "@/lib/prisma";
 import { toPublicToolCard, toolCardInclude } from "@/server/tools/mappers";
 import type { PublicTaxonomyItem, PublicToolCard } from "@/shared/domain";
 import { withoutGeneratedFit } from "@/shared/recommendations/fits";
+import { isSlug } from "@/lib/slug";
 
 export type PublicUseCaseSummary = PublicTaxonomyItem & {
   businessFunction: {
@@ -92,6 +93,7 @@ export async function listUseCaseSummaries(): Promise<PublicUseCaseSummary[]> {
 export async function getUseCaseBySlug(
   slug: string
 ): Promise<PublicUseCaseDetail | null> {
+  if (!isSlug(slug)) return null;
   const useCase = await prisma.useCase.findUnique({
     where: {
       slug
