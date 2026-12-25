@@ -7,6 +7,7 @@ import { Reveal } from "@/components/motion/reveal";
 import { SplitReveal } from "@/components/motion/split-reveal";
 import { Stagger, StaggerItem } from "@/components/motion/stagger";
 import { articles, getArticleBySlug, type ArticleBlock } from "@/lib/articles";
+import { fitTitle } from "@/lib/meta-text";
 import { JsonLd } from "@/lib/structured-data";
 import { absoluteUrl, siteConfig } from "@/lib/site";
 import { ReadingProgress } from "@/features/content/reading-progress";
@@ -36,7 +37,7 @@ export async function generateMetadata({
   }
 
   return {
-    title: article.title,
+    title: fitTitle(article.title, article.title.split(":")[0]),
     description: article.description,
     keywords: article.keywords,
     alternates: {

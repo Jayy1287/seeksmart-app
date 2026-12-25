@@ -21,6 +21,7 @@ import { Stagger, StaggerItem } from "@/components/motion/stagger";
 import { ScoreDial } from "@/components/ui/score-dial";
 import { JsonLd, breadcrumbJsonLd } from "@/lib/structured-data";
 import { byFitScore } from "@/shared/recommendations/fits";
+import { fitDescription, fitTitle } from "@/lib/meta-text";
 
 export const revalidate = 86400;
 
@@ -54,13 +55,18 @@ export async function generateMetadata({ params }: UseCasePageProps): Promise<Me
     };
   }
 
-  const description =
+  const description = fitDescription(
     useCase.outcome ??
-    useCase.description ??
-    `Decision guide and AI tools for ${useCase.name.toLowerCase()}.`;
+      useCase.description ??
+      `Decision guide and AI tools for ${useCase.name.toLowerCase()}.`
+  );
 
   return {
-    title: `${useCase.name} AI Decision Guide`,
+    title: fitTitle(
+      `${useCase.name} AI Decision Guide`,
+      `${useCase.name} AI Guide`,
+      useCase.name
+    ),
     description,
     alternates: {
       canonical: `/use-cases/${useCase.slug}`
