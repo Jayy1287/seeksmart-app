@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { cookies } from "next/headers";
 import { notFound } from "next/navigation";
 import { UserRole } from "@prisma/client";
 import { CheckCircle2 } from "lucide-react";
@@ -12,7 +11,6 @@ import {
 import { AuditShareBar } from "@/features/audit/audit-share-bar";
 import { AuditSignInPanel } from "@/features/audit/audit-sign-in-panel";
 import { absoluteUrl } from "@/lib/site";
-import { AUDIT_RUNS_COOKIE } from "@/server/audit-runs/cookies";
 import { claimAuditRun, getAuditRunById } from "@/server/audit-runs/queries";
 import type { AuditInput, AuditResult } from "@/shared/recommendations/audit";
 
@@ -34,11 +32,7 @@ type AuditRunPageProps = {
 
 export default async function AuditRunPage({ params }: AuditRunPageProps) {
   const { id } = await params;
-  const [run, session, cookieStore] = await Promise.all([
-    getAuditRunById(id),
-    auth(),
-    cookies()
-  ]);
+  const [run, session] = await Promise.all([getAuditRunById(id), auth()]);
 
   if (!run) {
     notFound();
@@ -46,8 +40,6 @@ export default async function AuditRunPage({ params }: AuditRunPageProps) {
 
   const userId = session?.user?.id ?? null;
   const isAdmin = session?.user?.role === UserRole.ADMIN;
-  const rememberedIds = (cookieStore.get(AUDIT_RUNS_COOKIE)?.value ?? "").split(",");
-  const createdInThisBrowser = rememberedIds.includes(run.id);
   const sameEmail =
     Boolean(session?.user?.email) &&
     run.email !== null &&
@@ -56,7 +48,7 @@ export default async function AuditRunPage({ params }: AuditRunPageProps) {
   let unlocked = Boolean(run.unlockedAt);
   let ownedByViewer = Boolean(userId) && run.userId === userId;
 
-  if (userId && !run.userId && (createdInThisBrowser || sameEmail)) {
+  if (userId && !run.userId && sameEmail) {
     const claimed = await claimAuditRun({ id: run.id, userId });
     if (claimed) {
       unlocked = true;
@@ -68,7 +60,20 @@ export default async function AuditRunPage({ params }: AuditRunPageProps) {
     unlocked = true;
   }
 
-  const result = run.result as unknown as AuditResult;
+  const storedResult = run.result as unknown as AuditResult;
+  // A locked brief shows a preview. Send only what the preview shows, so the rest
+  // is not sitting in the page payload.
+  const result: AuditResult = unlocked
+    ? storedResult
+    : {
+        ...storedResult,
+        topOpportunities: storedResult.topOpportunities.map((opportunity) => ({
+          ...opportunity,
+          cautions: [],
+          reasons: opportunity.reasons.slice(0, 3),
+          useCases: []
+        }))
+      };
   const input = run.input as unknown as AuditInput;
   const shareUrl = absoluteUrl(`/audit/r/${run.id}`);
 
