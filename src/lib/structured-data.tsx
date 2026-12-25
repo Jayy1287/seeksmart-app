@@ -2,6 +2,16 @@ import { absoluteUrl, siteConfig } from "@/lib/site";
 
 type JsonLdValue = Record<string, unknown>;
 
+// JSON inside <script> ends at the first "</script>", whatever the quotes say.
+// Escaping "<" (and the two line separators JavaScript dislikes) keeps text from
+// the database, such as a tool description, from closing the tag.
+export function serializeJsonLd(value: unknown) {
+  return JSON.stringify(value)
+    .replace(/</g, "\\u003c")
+    .replace(/\u2028/g, "\\u2028")
+    .replace(/\u2029/g, "\\u2029");
+}
+
 export function JsonLd({ data }: { data: JsonLdValue | JsonLdValue[] }) {
   const items = Array.isArray(data) ? data : [data];
 
@@ -9,7 +19,7 @@ export function JsonLd({ data }: { data: JsonLdValue | JsonLdValue[] }) {
     <>
       {items.map((item, index) => (
         <script
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(item) }}
+          dangerouslySetInnerHTML={{ __html: serializeJsonLd(item) }}
           key={index}
           type="application/ld+json"
         />

@@ -7,6 +7,7 @@ import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { auth, signIn, signOut } from "@/auth";
 import { SESSION_HINT_COOKIE } from "@/components/session-provider";
+import { safeLocalPath } from "@/lib/safe-path";
 import {
   isEmailAuthConfigured,
   normalizeEmail
@@ -287,19 +288,7 @@ function GoogleMark() {
 }
 
 function sanitizeCallbackUrl(value: string | string[] | undefined) {
-  const rawValue = getSingle(value);
-
-  if (
-    rawValue &&
-    rawValue.length <= 500 &&
-    rawValue.startsWith("/") &&
-    !rawValue.startsWith("//") &&
-    !rawValue.startsWith("/api/")
-  ) {
-    return rawValue;
-  }
-
-  return "/dashboard";
+  return safeLocalPath(getSingle(value));
 }
 
 function getSingle(value: string | string[] | undefined) {

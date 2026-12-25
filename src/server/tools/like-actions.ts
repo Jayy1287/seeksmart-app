@@ -9,6 +9,7 @@ import { prisma } from "@/lib/prisma";
 import { assertRateLimit } from "@/server/http/rate-limit";
 import { getToolLikeState } from "@/server/tools/likes";
 import type { ToolLikeState } from "@/shared/domain";
+import { safeLocalPath } from "@/lib/safe-path";
 
 type ToggleToolLikeInput = {
   redirectTo?: string;
@@ -136,16 +137,7 @@ function readFormValue(formData: FormData, key: string) {
 }
 
 function sanitizeRedirectPath(value: string | null) {
-  if (
-    value &&
-    value.startsWith("/") &&
-    !value.startsWith("//") &&
-    !value.startsWith("/api/")
-  ) {
-    return value.slice(0, 500);
-  }
-
-  return "/dashboard";
+  return safeLocalPath(value);
 }
 
 function revalidateLikeSurfaces(toolSlug: string, redirectTo: string) {

@@ -5,6 +5,7 @@ import { ArrowRight } from "lucide-react";
 import { Reveal } from "@/components/motion/reveal";
 import { Stagger, StaggerItem } from "@/components/motion/stagger";
 import { articles } from "@/lib/articles";
+import { JsonLd } from "@/lib/structured-data";
 import { absoluteUrl } from "@/lib/site";
 import { ContentHero } from "@/features/content/content-hero";
 import { formatShortDate, pad } from "@/features/content/slug";
@@ -40,10 +41,7 @@ export default function ArticlesPage() {
 
   return (
     <main>
-      <script
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListJsonLd) }}
-        type="application/ld+json"
-      />
+      <JsonLd data={itemListJsonLd} />
       <ContentHero
         eyebrow="Articles"
         lead="Plain-English buying guides. Fit, risk, price and payback."

@@ -7,6 +7,7 @@ import { Reveal } from "@/components/motion/reveal";
 import { SplitReveal } from "@/components/motion/split-reveal";
 import { Stagger, StaggerItem } from "@/components/motion/stagger";
 import { articles, getArticleBySlug, type ArticleBlock } from "@/lib/articles";
+import { JsonLd } from "@/lib/structured-data";
 import { absoluteUrl, siteConfig } from "@/lib/site";
 import { ReadingProgress } from "@/features/content/reading-progress";
 import { formatShortDate, headingId, pad } from "@/features/content/slug";
@@ -119,14 +120,8 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
 
   return (
     <main>
-      <script
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
-        type="application/ld+json"
-      />
-      <script
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
-        type="application/ld+json"
-      />
+      <JsonLd data={articleJsonLd} />
+      <JsonLd data={breadcrumbJsonLd} />
       <ReadingProgress />
 
       <header className="app-container page-hero">

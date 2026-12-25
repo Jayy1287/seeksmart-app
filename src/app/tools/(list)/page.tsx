@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import type { UrlObject } from "node:url";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, SearchX } from "lucide-react";
-import { listToolsQuerySchema } from "@/lib/validation";
+import { parseToolsPageQuery } from "@/lib/validation";
 import { listCategories } from "@/server/categories/queries";
 import { searchPublishedTools } from "@/server/tools/queries";
 import { ToolFilterBar } from "@/features/tools/tool-filter-bar";
@@ -31,16 +31,16 @@ export const metadata: Metadata = {
 
 type ToolsPageProps = {
   searchParams: Promise<{
-    q?: string;
-    category?: string;
-    pricing?: "FREE" | "PAID" | "FREEMIUM";
-    page?: string;
+    q?: string | string[];
+    category?: string | string[];
+    pricing?: string | string[];
+    page?: string | string[];
   }>;
 };
 
 export default async function ToolsPage({ searchParams }: ToolsPageProps) {
   const rawParams = await searchParams;
-  const params = listToolsQuerySchema.parse(rawParams);
+  const params = parseToolsPageQuery(rawParams);
   const [result, categories] = await Promise.all([
     searchPublishedTools({
       query: params.q,

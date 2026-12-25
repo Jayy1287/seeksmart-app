@@ -69,6 +69,32 @@ export const listToolsQuerySchema = z.object({
   limit: z.coerce.number().int().min(1).max(48).catch(24)
 });
 
+// Pages take whatever is in the address bar: a repeated parameter arrives as an
+// array, a hand-typed filter may be lowercase, a pasted query may be long. The
+// page tidies these up instead of failing; the API keeps the strict schema.
+function firstText(value: unknown, maxLength: number) {
+  const first = Array.isArray(value) ? value[0] : value;
+  if (typeof first !== "string") return undefined;
+  const trimmed = first.trim().slice(0, maxLength).trim();
+  return trimmed.length > 0 ? trimmed : undefined;
+}
+
+export function parseToolsPageQuery(raw: Record<string, unknown>) {
+  const pricing = firstText(raw.pricing, 20)?.toUpperCase();
+  const number = (value: unknown, max: number, fallback: number) => {
+    const parsed = Number(firstText(value, 10));
+    return Number.isInteger(parsed) && parsed >= 1 && parsed <= max ? parsed : fallback;
+  };
+
+  return {
+    q: firstText(raw.q, 120),
+    category: firstText(raw.category, 80),
+    pricing: pricingTypeSchema.safeParse(pricing).data,
+    page: number(raw.page, 100, 1),
+    limit: number(raw.limit, 48, 24)
+  };
+}
+
 export const adminLoginSchema = z.object({
   password: z.string().min(1).max(1024)
 });
