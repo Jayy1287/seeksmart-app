@@ -160,10 +160,15 @@ export function readClientCredentials(form: URLSearchParams, authorization: stri
     const decoded = Buffer.from(basic, "base64").toString("utf8");
     const split = decoded.indexOf(":");
     if (split > 0) {
-      return {
-        clientId: decodeURIComponent(decoded.slice(0, split)),
-        secret: decodeURIComponent(decoded.slice(split + 1))
-      };
+      try {
+        return {
+          clientId: decodeURIComponent(decoded.slice(0, split)),
+          secret: decodeURIComponent(decoded.slice(split + 1))
+        };
+      } catch {
+        // A stray "%" is a malformed credential, not a server error.
+        throw new OAuthError("invalid_client", "The client credentials are malformed.", 401);
+      }
     }
   }
   const assertion = form.get("client_assertion") ?? undefined;

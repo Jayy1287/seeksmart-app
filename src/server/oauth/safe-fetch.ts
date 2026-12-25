@@ -1,4 +1,5 @@
 import { lookup } from "node:dns/promises";
+import { get as httpsGet } from "node:https";
 import { isIP } from "node:net";
 
 // Client metadata documents and key sets are fetched from addresses an app gives
@@ -19,6 +20,9 @@ function isPrivateAddress(address: string) {
       (a === 169 && b === 254) ||
       (a === 172 && b >= 16 && b <= 31) ||
       (a === 192 && b === 168) ||
+      (a === 192 && b === 0) ||
+      (a === 198 && b === 51) ||
+      (a === 203 && b === 0) ||
       (a === 198 && (b === 18 || b === 19))
     );
   }
@@ -26,13 +30,14 @@ function isPrivateAddress(address: string) {
   if (lower.startsWith("::ffff:")) return isPrivateAddress(lower.slice(7));
   return (
     lower === "::" || lower === "::1" ||
+    lower.startsWith("64:ff9b:") || lower.startsWith("2001:db8:") ||
     lower.startsWith("fc") || lower.startsWith("fd") ||
     lower.startsWith("fe8") || lower.startsWith("fe9") || lower.startsWith("fea") || lower.startsWith("feb") ||
     lower.startsWith("ff")
   );
 }
 
-export async function assertPublicHttpsUrl(value: string) {
+async function resolvePublicHttpsUrl(value: string) {
   let url: URL;
   try {
     url = new URL(value);
@@ -42,37 +47,71 @@ export async function assertPublicHttpsUrl(value: string) {
   if (url.protocol !== "https:" || url.username || url.password || url.port) {
     throw new UnsafeUrlError("Only plain https addresses are fetched.");
   }
-  const addresses = isIP(url.hostname) ? [{ address: url.hostname }] : await lookup(url.hostname, { all: true });
+  const hostname = url.hostname.replace(/^\[|\]$/g, "");
+  const addresses = isIP(hostname)
+    ? [{ address: hostname, family: isIP(hostname) }]
+    : await lookup(hostname, { all: true });
   if (addresses.length === 0 || addresses.some(({ address }) => isPrivateAddress(address))) {
     throw new UnsafeUrlError("That address is not on the public internet.");
   }
-  return url;
+  return { address: addresses[0], url };
 }
 
-export async function fetchPublicJson(value: string): Promise<unknown> {
-  const url = await assertPublicHttpsUrl(value);
-  const response = await fetch(url, {
-    headers: { accept: "application/json" },
-    redirect: "error",
-    signal: AbortSignal.timeout(TIMEOUT_MS)
-  });
-  if (!response.ok || !response.body) throw new UnsafeUrlError(`The address answered ${response.status}.`);
+export async function assertPublicHttpsUrl(value: string) {
+  return (await resolvePublicHttpsUrl(value)).url;
+}
 
-  const reader = response.body.getReader();
-  const chunks: Uint8Array[] = [];
-  let size = 0;
-  for (;;) {
-    const { done, value: chunk } = await reader.read();
-    if (done) break;
-    size += chunk.byteLength;
-    if (size > MAX_BYTES) {
-      await reader.cancel();
-      throw new UnsafeUrlError("The document is too large.");
-    }
-    chunks.push(chunk);
-  }
+/**
+ * Fetches a small JSON document from a public https address. The connection goes
+ * to the address that was checked: looking the name up a second time would let a
+ * rebinding DNS server answer "public" first and "private" next.
+ */
+export async function fetchPublicJson(value: string): Promise<unknown> {
+  const { address, url } = await resolvePublicHttpsUrl(value);
+  const body = await new Promise<Buffer>((resolve, reject) => {
+    const request = httpsGet(
+      url,
+      {
+        headers: { accept: "application/json" },
+        lookup: (_hostname, options, callback) => {
+          if (typeof options === "object" && options?.all) {
+            callback(null, [{ address: address.address, family: address.family }]);
+          } else {
+            callback(null, address.address, address.family);
+          }
+        },
+        timeout: TIMEOUT_MS
+      },
+      (response) => {
+        const status = response.statusCode ?? 0;
+        if (status < 200 || status >= 300) {
+          // Redirects count as failures too: they could lead anywhere.
+          response.resume();
+          reject(new UnsafeUrlError(`The address answered ${status}.`));
+          return;
+        }
+        const chunks: Buffer[] = [];
+        let size = 0;
+        response.on("data", (chunk: Buffer) => {
+          size += chunk.byteLength;
+          if (size > MAX_BYTES) {
+            request.destroy();
+            reject(new UnsafeUrlError("The document is too large."));
+            return;
+          }
+          chunks.push(chunk);
+        });
+        response.on("end", () => resolve(Buffer.concat(chunks)));
+        response.on("error", reject);
+      }
+    );
+    request.on("timeout", () => request.destroy(new UnsafeUrlError("The address took too long.")));
+    request.on("error", (error) =>
+      reject(error instanceof UnsafeUrlError ? error : new UnsafeUrlError("The address could not be reached."))
+    );
+  });
   try {
-    return JSON.parse(Buffer.concat(chunks).toString("utf8"));
+    return JSON.parse(body.toString("utf8"));
   } catch {
     throw new UnsafeUrlError("The document is not JSON.");
   }

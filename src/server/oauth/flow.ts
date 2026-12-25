@@ -213,7 +213,8 @@ export async function refreshTokens(form: URLSearchParams, client: OAuthClientRe
   if (connection.revokedAt || connection.expiresAt <= now || token.expiresAt <= now) throw invalid();
 
   if (token.usedAt) {
-    // Used before: a quick retry is harmless, a late reuse means someone copied it.
+    // Used before. A quick retry (a lost response) is refused but leaves the
+    // connection alone; a late reuse means someone copied it, so end the connection.
     if (now.getTime() - token.usedAt.getTime() > RETRY_GRACE_MS) {
       await prisma.oAuthConnection.updateMany({ data: { revokedAt: now }, where: { id: connection.id, revokedAt: null } });
     }

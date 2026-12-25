@@ -40,8 +40,14 @@ export function assertRateLimit({
   const now = Date.now();
   pruneExpiredBuckets(now);
 
-  if (buckets.size > maxBuckets) {
-    buckets.clear();
+  // Over the cap, drop the oldest buckets (a Map keeps insertion order). Clearing
+  // them all would let anyone with enough addresses reset every limit at will.
+  if (buckets.size >= maxBuckets) {
+    let excess = buckets.size - maxBuckets + 1;
+    for (const oldest of buckets.keys()) {
+      if (excess-- <= 0) break;
+      buckets.delete(oldest);
+    }
   }
 
   const normalizedKey = key.slice(0, 240);
