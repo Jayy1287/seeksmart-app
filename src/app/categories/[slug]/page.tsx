@@ -66,7 +66,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   const { slug } = await params;
   const [category, tools] = await Promise.all([
     getCategorySummaryBySlug(slug),
-    listPublishedTools({ categorySlug: slug })
+    listPublishedTools({ categorySlug: slug, limit: 48 })
   ]);
 
   if (!category) {
@@ -121,7 +121,17 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
 
       <section className="app-container pb-24 md:pb-32">
         {tools.length > 0 ? (
-          <ToolList tools={tools} />
+          <>
+            <ToolList tools={tools} />
+            {category.toolCount > tools.length ? (
+              <p className="mt-10 text-sm text-ink/60">
+                Showing {tools.length} of {category.toolCount}.{" "}
+                <Link className="link-underline" href={`/tools?category=${category.slug}&page=2&limit=${tools.length}`}>
+                  See the rest in the directory
+                </Link>
+              </p>
+            ) : null}
+          </>
         ) : (
           <Reveal className="empty-state" y={16}>
             <span className="empty-state-icon">

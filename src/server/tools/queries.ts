@@ -66,11 +66,14 @@ export async function searchPublishedTools({
     prisma.tool.findMany({
       where,
       include: toolCardInclude,
+      // Paged, so the order must be total: the slug breaks every tie, or pages
+      // can repeat or skip tools.
       orderBy: [
         { isFeatured: "desc" },
         { topFit: "desc" },
         { isVerified: "desc" },
-        { publishedAt: "desc" }
+        { publishedAt: { sort: "desc", nulls: "last" } },
+        { slug: "asc" }
       ],
       skip: (currentPage - 1) * take,
       take
@@ -109,7 +112,8 @@ export async function listFeaturedTools(
     orderBy: [
       { topFit: "desc" },
       { isVerified: "desc" },
-      { publishedAt: "desc" }
+      { publishedAt: { sort: "desc", nulls: "last" } },
+      { slug: "asc" }
     ],
     take: Math.min(limit, 12)
   });
@@ -128,7 +132,8 @@ export async function listTrendingTools(
     orderBy: [
       { topFit: "desc" },
       { isFeatured: "desc" },
-      { isVerified: "desc" }
+      { isVerified: "desc" },
+      { slug: "asc" }
     ],
     take: Math.min(limit, 12)
   });
@@ -144,7 +149,11 @@ export async function listRecentlyAddedTools(
       status: PublishStatus.PUBLISHED
     },
     include: toolCardInclude,
-    orderBy: [{ publishedAt: "desc" }, { createdAt: "desc" }],
+    orderBy: [
+      { publishedAt: { sort: "desc", nulls: "last" } },
+      { createdAt: "desc" },
+      { slug: "asc" }
+    ],
     take: Math.min(limit, 12)
   });
 

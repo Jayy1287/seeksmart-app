@@ -1,5 +1,5 @@
-import { PublishStatus, SubmissionStatus } from "@prisma/client";
-import type { Prisma } from "@prisma/client";
+import { Prisma, PublishStatus, SubmissionStatus } from "@prisma/client";
+import { revalidatePath } from "next/cache";
 import { prisma } from "@/lib/prisma";
 import { slugify } from "@/lib/slug";
 import {
@@ -94,27 +94,37 @@ export async function createToolSubmission(
     user.id
   );
 
-  return prisma.submission.create({
-    data: {
-      userId: user.id,
-      toolName: submission.toolName,
-      websiteUrl,
-      submitterEmail: user.email,
-      payload: {
+  try {
+    return await prisma.submission.create({
+      data: {
+        userId: user.id,
         toolName: submission.toolName,
         websiteUrl,
-        description: submission.description,
-        category: submission.category,
-        pricingType: submission.pricingType,
-        submitterEmail: user.email
+        submitterEmail: user.email,
+        payload: {
+          toolName: submission.toolName,
+          websiteUrl,
+          description: submission.description,
+          category: submission.category,
+          pricingType: submission.pricingType,
+          submitterEmail: user.email
+        }
+      },
+      select: {
+        id: true,
+        status: true,
+        createdAt: true
       }
-    },
-    select: {
-      id: true,
-      status: true,
-      createdAt: true
+    });
+  } catch (error) {
+    // Each account may hold one submission (Submission.userId is unique).
+    if (error instanceof Prisma.PrismaClientKnownRequestError && error.code === "P2002") {
+      throw new DuplicateSubmissionError(
+        "This account has already submitted a tool. We review one submission per account."
+      );
     }
-  });
+    throw error;
+  }
 }
 
 async function createUniqueToolSlug(name: string, requestedSlug?: string) {
@@ -174,7 +184,7 @@ export async function approveSubmission(
   const toolSlug = await createUniqueToolSlug(review.name, review.slug);
   const now = new Date();
 
-  return prisma.$transaction(async (tx) => {
+  const approved = await prisma.$transaction(async (tx) => {
     const category = review.categoryId
       ? await tx.category.findUnique({
           where: {
@@ -289,6 +299,9 @@ export async function approveSubmission(
       tool
     };
   });
+  // The new tool is published: drop cached listings so it shows up now.
+  revalidatePath("/", "layout");
+  return approved;
 }
 
 export async function rejectSubmission(

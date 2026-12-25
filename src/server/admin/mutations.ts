@@ -219,6 +219,7 @@ export async function upsertAdminBusinessFunction(id: string | null, input: unkn
     }
   });
 
+  revalidatePath("/", "layout");
   return record;
 }
 
@@ -267,6 +268,7 @@ export async function upsertAdminIndustry(id: string | null, input: unknown) {
     }
   });
 
+  revalidatePath("/", "layout");
   return record;
 }
 
@@ -274,7 +276,7 @@ export async function upsertAdminOpportunity(id: string | null, input: unknown) 
   const data = adminOpportunitySchema.parse(input);
   const slug = slugify(data.slug ?? data.name);
 
-  return prisma.$transaction(async (tx) => {
+  const saved = await prisma.$transaction(async (tx) => {
     const record = id
       ? await tx.opportunity.update({
           where: { id },
@@ -366,6 +368,8 @@ export async function upsertAdminOpportunity(id: string | null, input: unknown) 
 
     return record;
   });
+  revalidatePath("/", "layout");
+  return saved;
 }
 
 export async function updateAdminUseCaseIntelligence(
@@ -401,5 +405,6 @@ export async function updateAdminUseCaseIntelligence(
     }
   });
 
+  revalidatePath("/", "layout");
   return record;
 }
