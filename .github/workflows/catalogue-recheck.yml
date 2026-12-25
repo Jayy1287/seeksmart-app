@@ -55,12 +55,15 @@ jobs:
             git fetch --quiet origin "$BRANCH"
             git checkout -B "$BRANCH" "origin/$BRANCH"
             if ! git merge --quiet --no-edit origin/main; then
-              # Someone changed the same listings on main. Start again from main, keeping
-              # only the recheck's memory; the report will flag those tools again.
+              # Someone changed the same listings on main. Keep the old branch under a dated
+              # name so no verified work is lost, then start again from main with the
+              # recheck's memory and ignores; the report will flag those tools again.
               git merge --abort
+              backup="$BRANCH-conflict-$(date -u +%Y%m%d)"
+              git push --quiet origin "origin/$BRANCH:refs/heads/$backup"
               git checkout -B "$BRANCH" origin/main
-              git checkout "origin/$BRANCH" -- catalogue/recheck/state.json || true
-              echo "::warning::The open recheck branch conflicted with main and was restarted from main."
+              git checkout "origin/$BRANCH" -- catalogue/recheck/state.json catalogue/recheck/ignore.json || true
+              echo "::warning::The recheck branch conflicted with main and was restarted from main. The old work is on branch $backup: carry over any verified listings, then delete it."
             fi
           else
             git checkout -B "$BRANCH" origin/main
@@ -78,8 +81,10 @@ jobs:
           VERIFY_LIMIT: ${{ inputs.verify_limit || '8' }}
         run: |
           case "$VERIFY_LIMIT" in ''|*[!0-9]*) echo "::error::verify_limit must be a whole number"; exit 1;; esac
+          # Base 10, so "08" is eight rather than a bad octal number.
+          limit=$((10#$VERIFY_LIMIT))
           items=$(node -p 'require("./catalogue/recheck/queue.json").items.length')
-          count=$(( items < VERIFY_LIMIT ? items : VERIFY_LIMIT ))
+          count=$(( items < limit ? items : limit ))
           echo "count=$count" >> "$GITHUB_OUTPUT"
           if [ "$HAS_KEY" = "true" ] && [ "$count" -gt 0 ]; then
             echo "verify=true" >> "$GITHUB_OUTPUT"
@@ -89,6 +94,9 @@ jobs:
 
       - name: Verify the top of the queue with Claude Code
         if: steps.plan.outputs.verify == 'true'
+        # Running out of turns must not throw away the week's recheck: the steps below still
+        # commit the report and whatever the agent finished.
+        continue-on-error: true
         uses: anthropics/claude-code-action@v1
         with:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -118,9 +126,9 @@ jobs:
             Finish with one line per tool: slug, what you changed or decided, and what you
             could not settle.
           claude_args: >-
-            --model claude-sonnet-5-5
+            --model claude-sonnet-5-6
             --max-turns 80
-            --allowedTools "Read,Edit,Write,Glob,Grep,WebSearch,WebFetch,Bash(node scripts/catalogue.mjs:*)"
+            --allowedTools "Read,Edit,Write,Glob,Grep,WebSearch,WebFetch,Bash(node scripts/catalogue.mjs check:*),Bash(node scripts/catalogue.mjs ignore:*),Bash(node scripts/catalogue.mjs brief:*)"
 
       - name: Stay on the recheck branch
         run: |
@@ -130,6 +138,14 @@ jobs:
             git checkout "$BRANCH"
             git merge --no-edit "$current"
           fi
+
+      - name: Keep only the files the agent may change
+        if: steps.plan.outputs.verify == 'true'
+        run: |
+          # The agent may edit listings and ignores. Anything else it touched is put back,
+          # so the pull request carries nothing it was not allowed to change.
+          git checkout -- . ':(exclude)catalogue/tools' ':(exclude)catalogue/rejected' ':(exclude)catalogue/recheck'
+          git clean -fdq -- . ':(exclude)catalogue/tools' ':(exclude)catalogue/rejected'
 
       - name: Rebuild the report after verification
         if: steps.plan.outputs.verify == 'true'
@@ -152,12 +168,13 @@ jobs:
           CHECK_OK: ${{ steps.check.outputs.ok }}
           VERIFIED: ${{ steps.plan.outputs.verify == 'true' && steps.plan.outputs.count || '0' }}
         run: |
-          git add catalogue/
+          git add catalogue/tools catalogue/rejected catalogue/recheck
           if git diff --cached --quiet; then
             echo "Nothing changed."
             exit 0
           fi
-          edited=$(git diff --cached --name-only -- catalogue/tools catalogue/rejected | wc -l | tr -d ' ')
+          # Listing files this pull request changes, over every week it has been open.
+          edited=$(git diff --cached --name-only origin/main -- catalogue/tools catalogue/rejected | wc -l | tr -d ' ')
           flagged=$(node -p 'require("./catalogue/recheck/queue.json").items.filter((item) => item.reason === "flagged").length')
           git commit --quiet \
             -m "Recheck the catalogue on $(date -u +%F)" \
@@ -167,7 +184,8 @@ jobs:
 
           body="$RUNNER_TEMP/body.md"
           {
-            cat catalogue/recheck/REPORT.md
+            # The report links to ../tools/<slug>.json, which works only inside the repository.
+            sed "s#](\.\./tools/#](https://github.com/$GITHUB_REPOSITORY/blob/$BRANCH/catalogue/tools/#g" catalogue/recheck/REPORT.md
             echo
             node scripts/catalogue.mjs diff
             echo "## This run"

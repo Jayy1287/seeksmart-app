@@ -34,8 +34,11 @@ it reads the website and every source page in the record. About 4,300 pages acro
 sites means the whole catalogue comes round every seven weeks.
 
 - It names itself (`SeekSmartCatalogueCheck`, with a link to `/methodology#rechecks`).
-- It obeys robots.txt, sends one request at a time to any one site with a pause between
-  them, gives up after 20 seconds and reads at most 3 MB.
+- It obeys robots.txt as RFC 9309 describes: a group for `SeekSmartCatalogueCheck` (or else
+  `*`) decides, and a robots.txt that answers with a server error or cannot be reached at
+  all means the site is left alone. It sends one request at a time to any one site with a
+  pause between them, gives up after 20 seconds (one retry for a timeout) and reads at most
+  3 MB.
 - A site that refuses automated readers (401, 403, 429, a bot shield) or asks them to stay
   out is noted as `unreadable` and left alone. As STANDARD.md says, a blocked site is not
   worked around, and it is not a reason to reject.
@@ -45,7 +48,8 @@ sites means the whole catalogue comes round every seven weeks.
 | Finding | Severity | What it means | What to do |
 |---|---|---|---|
 | `website-unreachable` | warning, then error on the second run in a row | 404, 410 or the domain no longer resolves | Find out why. Renamed: file under the new name, with a rejected record for the old slug saying "renamed to `<new-slug>`". Closed: move it to `rejected/` with the evidence. |
-| `website-moved` | warning | The website redirects to another company's domain | Usually an acquisition or rename. Update `websiteUrl`, `vendor` and the description, or reject it if the product was folded into something else. |
+| `website-error` | warning, from the third run in a row | The website keeps failing: server errors, a broken certificate, timeouts | Check by hand. A long outage often comes before a shutdown. |
+| `website-moved` | warning | The website redirects to another company's domain (on platforms such as `vercel.app` or `github.io`, another host) | Usually an acquisition or rename. Update `websiteUrl`, `vendor` and the description, or reject it if the product was folded into something else. |
 | `shutdown-notice` | warning | The website says the product is closing | Confirm, then reject with the date. |
 | `source-unreachable` | warning | A source page has gone | Replace it with a working page that supports the same claim, or drop the claim. Two sources are still required. |
 | `price-not-found` | warning | The price page shows prices, but none of those in `pricingNote` | Read the price page and rewrite `pricingNote`, `startingPrice` and `pricingType`. |
@@ -57,8 +61,10 @@ for a full re-verification.
 
 Prices are only judged when a price page answered and shows prices at all. Many price pages
 draw their prices with JavaScript, show none to a script, and are left alone rather than
-guessed at. An address counts as a price page when its path says so (`/pricing`, `/plans`,
-`/tarifs`, `/preise` and the like).
+guessed at. An address counts as a price page when a short part of its path names prices
+as a whole word (`/pricing`, `/canva-pricing`, `/compare-plans`, `/tarifs`, `/preise` and
+the like). Long article slugs do not count, even when they mention prices: news stories
+change the numbers around them and raised false alarms.
 
 ## Verifying a queued tool
 
@@ -93,8 +99,10 @@ entries that name an unknown tool or finding.
 When the repository has an `ANTHROPIC_API_KEY` secret, the workflow asks Claude Code to
 verify the top of the queue: 8 tools by default, set with the `verify_limit` input. It may
 read and edit files under `catalogue/tools` and `catalogue/rejected`, search the web, read
-pages and run this script, nothing else. It does not commit; the workflow does, and opens
-the pull request. Without the secret the workflow still runs the free recheck and opens the
+pages, and run this script's `check`, `brief` and `ignore` commands, nothing else. After it
+finishes, the workflow puts back any other file it touched and commits only listings,
+rejected records and `catalogue/recheck/`, then opens the pull request. If the agent runs
+out of turns, the report and whatever it finished are still committed. Without the secret the workflow still runs the free recheck and opens the
 pull request with the report only.
 
 The same instructions work in a local Claude Code session. Paste this prompt:
@@ -125,6 +133,11 @@ Vercel builds only `main` (`vercel.json` ignores other branches), so the recheck
 costs no builds. Pull requests opened by a workflow do not start CI; the workflow runs
 `check` itself, and closing and reopening the pull request starts CI.
 
+If someone changes the same listings on `main` while the recheck pull request is open, the
+next run cannot merge them. It keeps the old branch as `catalogue-recheck-conflict-<date>`,
+starts again from `main` with the recheck's memory and ignores, and warns in the run log.
+Carry any verified listings over from the old branch, then delete it.
+
 ## Files
 
 | File | Written by | Purpose |
@@ -139,8 +152,9 @@ costs no builds. Pull requests opened by a workflow do not start CI; the workflo
 
 ```sh
 node scripts/catalogue.mjs recheck [--limit 150] [--tools a,b] [--all] [--dry-run]
-node scripts/catalogue.mjs report                   # after verifying by hand, reads nothing
-node scripts/catalogue.mjs stale [--days 180] [--json]
+                                   [--concurrency 6] [--overdue-days 180] [--quiet]
+node scripts/catalogue.mjs report [--overdue-days 180]   # after verifying by hand, reads nothing
+node scripts/catalogue.mjs stale [--days 0] [--json]     # --days 180 lists only overdue tools
 node scripts/catalogue.mjs ignore <slug> <finding> <reason...> [--days 90] [--url <page>]
 node scripts/catalogue.mjs propose <https://address> [--name "Tool name"]
 node scripts/catalogue.mjs diff [--from <ref>] [--json]
