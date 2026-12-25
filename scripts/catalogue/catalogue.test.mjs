@@ -11,15 +11,17 @@ import { toolChanges } from "./diff.mjs";
 import { BOT_TOKEN, createFetcher, USER_AGENT } from "./fetcher.mjs";
 import { propose } from "./propose.mjs";
 import { buildQueue, freshness, inspectTool, openFindings, renderReport, runRecheck, selectTools } from "./recheck.mjs";
-import { isAllowed, parseRobots } from "./robots.mjs";
+import { isAllowed, parseRobots, ruleMatches } from "./robots.mjs";
 import {
   canonicalAmount,
   extractAmounts,
   htmlToText,
   looksBlocked,
   looksLikePricingUrl,
+  pageTitle,
   registrableDomain,
-  shutdownNotice
+  shutdownNotice,
+  siteIdentity
 } from "./web.mjs";
 
 let passed = 0;
@@ -458,6 +460,129 @@ await test("cli: ignore refuses unknown findings and short reasons", () => {
   const [first] = JSON.parse(cli("stale", "--json").stdout);
   assert.notEqual(cli("ignore", first.slug, "made-up", "a long enough reason here").status, 0);
   assert.notEqual(cli("ignore", first.slug, "price-changed", "short").status, 0);
+});
+
+// --- Hardening found by adversarial testing ----------------------------------------
+
+await test("robots wildcards match in linear time and as RFC 9309 says", () => {
+  const started = Date.now();
+  const groups = parseRobots("User-agent: *\nDisallow: /*a*a*a*a*a*a*a*a*a*a*a*a*b");
+  assert.equal(isAllowed(groups, BOT_TOKEN, `/${"a".repeat(5000)}`), true);
+  assert.ok(Date.now() - started < 200, "a hostile rule must not stall the run");
+  assert.equal(ruleMatches("/*.pdf$", "/a/b.pdf"), true);
+  assert.equal(ruleMatches("/*.pdf$", "/a/b.pdf?x"), false);
+  assert.equal(ruleMatches("/a*b*c", "/aXbYc/z"), true);
+  assert.equal(ruleMatches("/a*b*c", "/aXcYb"), false);
+  // Our token, case and version aside; not any group whose name is part of it.
+  assert.equal(isAllowed(parseRobots("User-agent: S\nDisallow: /\nUser-agent: *\nDisallow: /x"), BOT_TOKEN, "/y"), true);
+  assert.equal(isAllowed(parseRobots("\uFEFFUser-agent: seeksmartcataloguecheck/1.0\r\nDisallow: /"), BOT_TOKEN, "/y"), false);
+  // Percent-encoding is compared decoded.
+  assert.equal(isAllowed(parseRobots("User-agent: *\nDisallow: /preços"), BOT_TOKEN, "/pre%C3%A7os"), false);
+});
+
+await test("page reading stays fast and careful on malformed HTML", () => {
+  const started = Date.now();
+  htmlToText("<!--".repeat(50000));
+  htmlToText("<script>".repeat(50000));
+  assert.ok(Date.now() - started < 500, "unclosed openers must not rescan the page");
+  assert.equal(htmlToText("1 < 2 and 3 > 2 <b>yes</b>"), "1 < 2 and 3 > 2 yes");
+  assert.equal(htmlToText("a <!-- open forever $5"), "a");
+  assert.equal(pageTitle('<svg><title>icon</title></svg><title>Real</title>'), "Real");
+});
+
+await test("price pages are whole words in short path segments", () => {
+  for (const path of ["/pricing", "/canva-pricing/", "/pricing.md", "/compare-plans/", "/fr/tarifs", "/en-gb/buy"]) {
+    assert.equal(looksLikePricingUrl(`https://x.com${path}`), true, path);
+  }
+  for (const path of ["/blog/planning-tips", "/coffee", "/feedback", "/airplane", "/?utm_campaign=plan", "/2025/08/autodesk-cuts-prices-of-flow-studio-subscriptions/"]) {
+    assert.equal(looksLikePricingUrl(`https://x.com${path}`), false, path);
+  }
+  assert.deepEqual(extractAmounts("$19 M users, from $8K, 100 kr"), ["19", "100", "8000"]);
+});
+
+await test("shutdown notices are about the product, not a part of it", () => {
+  assert.equal(shutdownNotice("We are shutting down our legacy API in June."), null);
+  assert.equal(shutdownNotice("Feature X has been discontinued."), null);
+  assert.equal(shutdownNotice("Our clinic is no longer accepting new customers.", "Acme Scan"), null);
+  assert.match(shutdownNotice("We're shutting down Acme on 1 June.", "Acme Scan") ?? "", /shutting down/);
+});
+
+await test("site identity ignores ports and keeps shared platforms apart", () => {
+  assert.equal(registrableDomain("acme.co.uk:8443"), "acme.co.uk");
+  assert.equal(registrableDomain("192.168.0.1"), "192.168.0.1");
+  assert.equal(siteIdentity("www.app.acme.com"), "acme.com");
+  assert.notEqual(siteIdentity("foo.vercel.app"), siteIdentity("parked.vercel.app"));
+});
+
+await test("a real timeout (DOMException code 20) is retried and named", async () => {
+  let attempts = 0;
+  const fetch = async (url) => {
+    if (url.endsWith("robots.txt")) return response(url, 404, "");
+    attempts += 1;
+    throw new DOMException("This operation was aborted", "AbortError");
+  };
+  const result = await createFetcher({ fetch, ...instant }).get("https://t.com/");
+  assert.equal(attempts, 2);
+  assert.equal(result.detail, "timed out");
+});
+
+await test("robots.txt on a dead domain means dead; unreachable means hands off", async () => {
+  const dns = Object.assign(new Error("fetch failed"), { cause: { code: "ENOTFOUND" } });
+  const refused = Object.assign(new Error("fetch failed"), { cause: { code: "ECONNREFUSED" } });
+  const dead = await createFetcher({ fetch: async () => { throw dns; }, ...instant }).get("https://gone.example/");
+  assert.equal(dead.outcome, "dead");
+  let pageRequests = 0;
+  const shy = await createFetcher({
+    fetch: async (url) => {
+      if (url.endsWith("robots.txt")) throw refused;
+      pageRequests += 1;
+      return response(url, 200, "x");
+    },
+    ...instant
+  }).get("https://down.example/");
+  assert.equal(shy.outcome, "error");
+  assert.equal(pageRequests, 0, "RFC 9309: an unreachable robots.txt means do not crawl");
+});
+
+await test("a website that keeps failing is flagged; an error does not reset a dead streak", () => {
+  const failing = results(["https://acme.com", { outcome: "error", detail: "server answered 502" }]);
+  let previous = {};
+  for (let run = 1; run <= 3; run += 1) previous = inspectTool(baseTool, failing, previous, { today: "2026-12-24" }).entry;
+  assert.equal(previous.errorStreak, 3);
+  assert.ok(previous.findings.some(({ key }) => key === "website-error"));
+  const dead = results(["https://acme.com", { outcome: "dead", detail: "page not found (404)" }]);
+  let entry = inspectTool(baseTool, dead, {}, { today: "2026-12-24" }).entry;
+  entry = inspectTool(baseTool, failing, entry, { today: "2026-12-31" }).entry;
+  entry = inspectTool(baseTool, dead, entry, { today: "2027-01-07" }).entry;
+  assert.equal(entry.deadStreak, 2);
+});
+
+await test("diff ignores key order inside nested objects", () => {
+  const before = { slug: "a", edge: { x: 1, y: 2 }, useCases: [] };
+  const after = { slug: "a", edge: { y: 2, x: 1 }, useCases: [] };
+  assert.deepEqual(toolChanges(before, after).fields, []);
+});
+
+await test("propose names products on shared platforms and refuses an empty slug", () => {
+  const github = propose({ url: "https://acme-tools.github.io/", tools: [], rejected: [], today: "2027-01-05" });
+  assert.equal(github.suggestedSlug, "acme-tools");
+  assert.throws(() => propose({ url: "https://x.ai", name: "!!!", tools: [], rejected: [], today: "2027-01-05" }), /no slug/);
+});
+
+await test("cli: mistakes are refused clearly, with no stack trace and no full crawl", () => {
+  for (const args of [["recheck", "--dry-run", "--tools", ","], ["stale", "--days", "abc"], ["stale", "--bogus"], ["check", "no-such-slice"], ["next", "abc"]]) {
+    const result = cli(...args);
+    assert.equal(result.status, 2, args.join(" "));
+    assert.doesNotMatch(result.stderr, /\n\s+at /, `${args.join(" ")} printed a stack trace`);
+  }
+  const [first] = JSON.parse(cli("stale", "--json").stdout);
+  assert.equal(cli("ignore", first.slug, "toString", "a long enough reason here").status, 2);
+  const badDate = spawnSync(process.execPath, ["scripts/catalogue.mjs", "stale"], {
+    encoding: "utf8",
+    env: { ...process.env, CATALOGUE_TODAY: "2026-02-30" }
+  });
+  assert.equal(badDate.status, 2);
+  assert.match(badDate.stderr, /CATALOGUE_TODAY/);
 });
 
 console.log(`Catalogue tooling tests passed (${passed}).`);

@@ -46,7 +46,15 @@ function changedFiles(cwd, ref) {
 
 const readOld = (cwd, ref, file) => JSON.parse(git(cwd, ["show", `${ref}:${file}`]));
 const readNew = (cwd, file) => JSON.parse(readFileSync(path.join(cwd, file), "utf8"));
-const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+// Compared with keys sorted, so reordering keys inside an object is not a change.
+const canonical = (value) =>
+  Array.isArray(value)
+    ? value.map(canonical)
+    : value && typeof value === "object"
+      ? Object.fromEntries(Object.keys(value).sort().map((key) => [key, canonical(value[key])]))
+      : value;
+const same = (a, b) => JSON.stringify(canonical(a)) === JSON.stringify(canonical(b));
+const count = (items, word) => `${items.length} ${word}${items.length === 1 ? "" : "s"}`;
 
 /** Field-level differences between two versions of one tool record. */
 export function toolChanges(before, after) {
@@ -116,26 +124,26 @@ export function renderDiff(diff) {
     : `${diff.from.ref} (${diff.from.commit.slice(0, 7)})`;
   const lines = ["## What publishing would change", "", `Compared with ${since}.`, ""];
   if (isEmpty(diff)) return [...lines, "Nothing: the catalogue files match.", ""].join("\n");
-  if (diff.added.length) lines.push(`- ${diff.added.length} tools added: ${names(diff.added)}`);
+  if (diff.added.length) lines.push(`- ${count(diff.added, "tool")} added: ${names(diff.added)}`);
   const archived = diff.removed.filter((tool) => tool.nowRejected);
   const orphaned = diff.removed.filter((tool) => !tool.nowRejected);
   if (archived.length) {
-    lines.push(`- ${archived.length} tools taken off and archived, so old links lead to their category: ${names(archived)}`);
+    lines.push(`- ${count(archived, "tool")} taken off and archived, so old links lead to their category: ${names(archived)}`);
   }
   if (orphaned.length) {
     lines.push(
-      `- **${orphaned.length} tool files deleted without a rejected record: the loader only archives rejected tools, so these would stay live.** Add \`catalogue/rejected/<slug>.json\` for: ${names(orphaned)}`
+      `- **${count(orphaned, "tool file")} deleted without a rejected record: the loader only archives rejected tools, so these would stay live.** Add \`catalogue/rejected/<slug>.json\` for: ${names(orphaned)}`
     );
   }
   if (diff.changed.length) {
-    lines.push(`- ${diff.changed.length} tools changed:`);
+    lines.push(`- ${count(diff.changed, "tool")} changed:`);
     for (const tool of diff.changed.slice(0, 60)) {
       const parts = [tool.fields.join(", "), tool.fits.length ? `fits: ${tool.fits.join("; ")}` : ""].filter(Boolean);
       lines.push(`  - ${tool.name}: ${parts.join("; ")}`);
     }
     if (diff.changed.length > 60) lines.push(`  - and ${diff.changed.length - 60} more`);
   }
-  if (diff.rejected.length) lines.push(`- ${diff.rejected.length} rejected records added or changed`);
+  if (diff.rejected.length) lines.push(`- ${count(diff.rejected, "rejected record")} added or changed`);
   if (diff.slices.length) lines.push(`- Slice files changed: ${diff.slices.map(({ slug }) => slug).join(", ")}`);
   if (diff.taxonomy) lines.push("- `taxonomy.json` changed: use cases, industries or regions may move. Rehearse the publish first.");
   lines.push("", "Publish with `scripts/publish-catalogue.sh` as `catalogue/GO_LIVE.md` step 5 describes; it records the new commit in `catalogue/PUBLISHED.json`.", "");

@@ -21,6 +21,7 @@
 import { execFileSync } from "node:child_process";
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import { catalogueDiff, isEmpty, PUBLISHED_FILE, renderDiff } from "./catalogue/diff.mjs";
 import { createFetcher } from "./catalogue/fetcher.mjs";
@@ -39,7 +40,13 @@ import {
   writeJson
 } from "./catalogue/recheck.mjs";
 
-const root = path.join(process.cwd(), "catalogue");
+// Paths come from this file's place in the repository, so the script works from any folder.
+const repo = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const root = path.join(repo, "catalogue");
+const git = (...args) => execFileSync("git", args, { cwd: repo, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+
+// A mistake by the person running the command: shown without a stack trace, exit code 2.
+class UsageError extends Error {}
 const read = (file) => JSON.parse(readFileSync(file, "utf8"));
 const errors = [];
 
@@ -72,7 +79,7 @@ const slugify = (value) =>
 
 // The earlier catalogue, each tool in the slice that owns its strongest use case.
 function earlierTools() {
-  const data = path.join(process.cwd(), "prisma", "data");
+  const data = path.join(repo, "prisma", "data");
   const all = [
     ...read(path.join(data, "tools-v2.json")).map((tool) => ({ ...tool, slug: slugify(tool.name) })),
     ...read(path.join(data, "base-tool-fits.json"))
@@ -99,6 +106,8 @@ function progress(slice) {
 }
 
 function check(only) {
+  // A mistyped slice would otherwise check nothing and report success.
+  if (only && !slices.has(only)) throw new UsageError(`Unknown slice: ${only}. Run "next 100" to list them.`);
   const inScope = (record) => !only || record.slice === only;
   const fail = (record, message) => inScope(record) && errors.push(`${record.file}: ${message}`);
   const known = (record, label, values, allowed) => {
@@ -185,13 +194,29 @@ function check(only) {
   } catch (error) {
     if (error.code !== "ENOENT") errors.push(`recheck/ignore.json: ${error.message}`);
   }
-  for (const [index, item] of (Array.isArray(ignores) ? ignores : []).entries()) {
+  if (!Array.isArray(ignores)) {
+    errors.push("recheck/ignore.json: must be a list ([]) of ignore entries");
+    ignores = [];
+  }
+  // The recheck memory must parse, or the next status, report or recheck fails.
+  const stateFile = path.join(root, "recheck", "state.json");
+  if (existsSync(stateFile)) {
+    try {
+      const state = JSON.parse(readFileSync(stateFile, "utf8"));
+      if (!state || typeof state !== "object" || typeof state.tools !== "object" || state.tools === null) {
+        errors.push("recheck/state.json: must be an object with a tools object");
+      }
+    } catch (error) {
+      errors.push(`recheck/state.json: ${error.message}`);
+    }
+  }
+  for (const [index, item] of ignores.entries()) {
     const where = `recheck/ignore.json entry ${index + 1}`;
     if (only) continue;
     if (!toolSlugs.has(item.slug)) errors.push(`${where}: unknown tool ${item.slug}`);
-    if (!RECHECK_FINDINGS.includes(item.finding)) errors.push(`${where}: unknown finding ${item.finding}`);
+    if (!RECHECK_FINDINGS.includes(item?.finding)) errors.push(`${where}: unknown finding ${item.finding}`);
     if (typeof item.reason !== "string" || item.reason.trim().length < 20) errors.push(`${where}: needs a reason of 20 or more characters`);
-    if (!/^\d{4}-\d\d-\d\d$/.test(item.until ?? "")) errors.push(`${where}: bad until date`);
+    if (!isIsoDate(item.until)) errors.push(`${where}: bad until date`);
   }
 
   const opportunitySlugs = new Map();
@@ -240,15 +265,27 @@ function check(only) {
 function options(spec) {
   return parseArgs({ args: process.argv.slice(3), options: spec, allowPositionals: true, strict: true });
 }
+/** A real calendar date written YYYY-MM-DD (so 2026-02-30 is refused). */
+function isIsoDate(value) {
+  if (typeof value !== "string" || !/^\d{4}-\d\d-\d\d$/.test(value)) return false;
+  const date = new Date(`${value}T00:00:00Z`);
+  return !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === value;
+}
 // CATALOGUE_TODAY pins the date, for tests and for replaying a run.
 function today() {
-  return process.env.CATALOGUE_TODAY ?? todayIso();
+  const pinned = process.env.CATALOGUE_TODAY;
+  if (pinned === undefined || pinned === "") return todayIso();
+  if (!isIsoDate(pinned)) throw new UsageError(`CATALOGUE_TODAY must be a date written YYYY-MM-DD (is "${pinned}")`);
+  return pinned;
 }
-function positiveInteger(value, label, max = 10_000) {
-  const number = Number(value);
-  if (!Number.isInteger(number) || number < 1 || number > max) throw new Error(`${label} must be a whole number from 1 to ${max}`);
+function wholeNumber(value, label, min, max) {
+  const number = /^\d+$/.test(String(value).trim()) ? Number(value) : NaN;
+  if (!Number.isInteger(number) || number < min || number > max) {
+    throw new UsageError(`${label} must be a whole number from ${min} to ${max} (is "${value}")`);
+  }
   return number;
 }
+const positiveInteger = (value, label, max = 10_000) => wholeNumber(value, label, 1, max);
 
 const recheckDir = path.join(root, "recheck");
 const recheckFiles = {
@@ -287,6 +324,8 @@ async function recheckCommand() {
   const previous = readJson(recheckFiles.state, { version: 1, tools: {} });
   const ignores = readIgnores();
   const slugs = values.tools?.split(",").map((slug) => slug.trim()).filter(Boolean);
+  // An empty list must not fall through to a full run of 150 sites.
+  if (values.tools !== undefined && slugs.length === 0) throw new UsageError("--tools needs at least one tool slug");
 
   const started = Date.now();
   const { state, stats } = await runRecheck({
@@ -341,8 +380,7 @@ function reportCommand() {
 
 function staleCommand() {
   const { values } = options({ days: { type: "string", default: "0" }, json: { type: "boolean", default: false } });
-  const days = Number(values.days);
-  if (!Number.isInteger(days) || days < 0) throw new Error("--days must be a whole number of 0 or more");
+  const days = wholeNumber(values.days, "--days", 0, 100_000);
   const date = today();
   const rowsByAge = tools
     .map((tool) => ({ slug: tool.slug, slice: tool.slice, checkedAt: tool.checkedAt, ageDays: daysBetween(tool.checkedAt, date) }))
@@ -357,10 +395,11 @@ function ignoreCommand() {
   const { values, positionals } = options({ days: { type: "string", default: "90" }, url: { type: "string" } });
   const [slug, finding, ...words] = positionals;
   const reason = words.join(" ").trim();
-  if (!slug || !finding || !reason) throw new Error('Usage: ignore <slug> <finding> <reason...> [--days 90] [--url <page>]');
-  if (!tools.some((tool) => tool.slug === slug)) throw new Error(`Unknown tool: ${slug}`);
-  if (!FINDINGS[finding]) throw new Error(`Unknown finding: ${finding}. One of: ${Object.keys(FINDINGS).join(", ")}`);
-  if (reason.length < 20) throw new Error("Say why in 20 characters or more, so the next person can judge it.");
+  if (!slug || !finding || !reason) throw new UsageError('Usage: ignore <slug> <finding> <reason...> [--days 90] [--url <page>]');
+  if (!tools.some((tool) => tool.slug === slug)) throw new UsageError(`Unknown tool: ${slug}`);
+  // Own keys only: "toString" or "constructor" are not findings.
+  if (!Object.hasOwn(FINDINGS, finding)) throw new UsageError(`Unknown finding: ${finding}. One of: ${Object.keys(FINDINGS).join(", ")}`);
+  if (reason.length < 20) throw new UsageError("Say why in 20 characters or more, so the next person can judge it.");
   const days = positiveInteger(values.days, "--days", 365);
   const until = new Date(Date.parse(today()) + days * 86_400_000).toISOString().slice(0, 10);
   const entries = readIgnores().filter((item) => !(item.slug === slug && item.finding === finding && (item.url ?? null) === (values.url ?? null)));
@@ -372,7 +411,7 @@ function ignoreCommand() {
 
 function proposeCommand() {
   const { values, positionals } = options({ name: { type: "string" } });
-  if (!positionals[0]) throw new Error('Usage: propose <https://tool-address> [--name "Tool name"]');
+  if (!positionals[0]) throw new UsageError('Usage: propose <https://tool-address> [--name "Tool name"]');
   const result = propose({ url: positionals[0], name: values.name, tools, rejected, today: today() });
   console.log(JSON.stringify(result, null, 1));
   if (result.blocking) process.exitCode = 1;
@@ -380,20 +419,33 @@ function proposeCommand() {
 
 function diffCommand() {
   const { values } = options({ from: { type: "string" }, json: { type: "boolean", default: false } });
-  const diff = catalogueDiff({ cwd: process.cwd(), from: values.from });
+  const diff = catalogueDiff({ cwd: repo, from: values.from });
   console.log(values.json ? JSON.stringify({ ...diff, empty: isEmpty(diff) }, null, 1) : renderDiff(diff));
 }
 
 function publishedCommand() {
   const { values } = options({ commit: { type: "string" }, date: { type: "string" } });
-  const commit = execFileSync("git", ["rev-parse", "--verify", `${values.commit ?? "HEAD"}^{commit}`], { encoding: "utf8" }).trim();
-  const dirty = execFileSync("git", ["status", "--porcelain", "--", "catalogue/tools", "catalogue/rejected", "catalogue/slices", "catalogue/taxonomy.json"], {
-    encoding: "utf8"
-  }).trim();
-  if (dirty && !values.commit) throw new Error("Catalogue files have uncommitted changes, so no commit matches what was published. Commit first.");
+  let commit;
+  try {
+    commit = git("rev-parse", "--verify", `${values.commit ?? "HEAD"}^{commit}`).trim();
+  } catch {
+    throw new UsageError(`No such commit: ${values.commit}`);
+  }
+  const head = git("rev-parse", "HEAD").trim();
+  // The working tree only describes the published catalogue if that commit is checked out
+  // and nothing in the catalogue has changed since.
+  if (commit === head) {
+    const dirty = git("status", "--porcelain", "--", "catalogue/tools", "catalogue/rejected", "catalogue/slices", "catalogue/taxonomy.json").trim();
+    if (dirty) throw new UsageError("Catalogue files have uncommitted changes, so no commit matches what was published. Commit first.");
+  }
   const publishedAt = values.date ?? today();
-  if (!/^\d{4}-\d\d-\d\d$/.test(publishedAt)) throw new Error("--date must be YYYY-MM-DD");
-  writeJson(path.join(process.cwd(), PUBLISHED_FILE), { commit, publishedAt, tools: tools.length, rejected: rejected.length });
+  if (!isIsoDate(publishedAt)) throw new UsageError("--date must be a real date written YYYY-MM-DD");
+  // Count the files in the published commit, not in whatever is checked out now.
+  const count = (folder) =>
+    git("ls-tree", "--name-only", `${commit}:catalogue/${folder}`)
+      .split("\n")
+      .filter((name) => name.endsWith(".json")).length;
+  writeJson(path.join(repo, PUBLISHED_FILE), { commit, publishedAt, tools: count("tools"), rejected: count("rejected") });
   console.log(`Recorded ${commit.slice(0, 7)} as published on ${publishedAt}. Commit ${PUBLISHED_FILE}.`);
 }
 
@@ -413,8 +465,9 @@ Keeping it fresh (catalogue/RECHECK.md)
     --concurrency <n>         pages read at once across sites (default 6)
     --overdue-days <n>        when a verification counts as overdue (default ${DEFAULT_OVERDUE_DAYS})
     --dry-run                 print the report, write nothing
-  report                      rebuild queue and report from the last run, reading nothing
-  stale [--days n] [--json]   tools by how long ago they were verified
+    --quiet                   no progress lines
+  report [--overdue-days n]   rebuild queue and report from the last run, reading nothing
+  stale [--days n] [--json]   tools by how long ago they were verified (default: all)
   ignore <slug> <finding> <reason...> [--days 90] [--url <page>]
                               silence a finding that is not a problem
   propose <url> [--name "X"]  duplicate check and record skeleton; exit 1 if listed
@@ -429,65 +482,83 @@ Publishing (catalogue/GO_LIVE.md)
 
 const [command = "status", argument] = process.argv.slice(2);
 const rows = taxonomy.slices.map(progress);
+// Only check reports unreadable files as its result; every other command would quietly
+// work on a catalogue missing them (and report would drop their recheck memory).
+const READS_ONLY_HELP = new Set(["check", "help", "--help", "-h"]);
 
-if (command === "status") {
-  for (const row of rows) {
-    const state = row.done ? "done   " : row.accepted ? "partial" : "todo   ";
-    console.log(`${state} ${row.id.padEnd(30)} ${String(row.accepted).padStart(3)}/${row.target}  to re-vet: ${row.toVet.length}`);
+async function main() {
+  if (errors.length && !READS_ONLY_HELP.has(command)) {
+    throw new Error(`Some catalogue files could not be read:\n${errors.join("\n")}\nFix them (run "check") and try again.`);
   }
-  console.log(`\n${tools.length} accepted, ${rejected.length} rejected, ${finishedIds.size}/${rows.length} slices done.`);
-  console.log(recheckSummary());
-} else if (command === "next") {
-  console.log(rows.filter((row) => !row.done).slice(0, Number(argument) || 8).map((row) => row.id).join("\n"));
-} else if (command === "brief") {
-  const row = rows.find(({ id }) => id === argument);
-  if (!row) throw new Error(`Unknown slice: ${argument}`);
-  const own = tools.filter((tool) => tool.slice === row.id);
-  console.log(
-    JSON.stringify(
-      {
-        slice: row.id,
-        name: row.name,
-        target: row.target,
-        useCases: row.useCases.map((slug) => useCases.get(slug)),
-        existingToolsToVet: row.toVet.map(({ slug, note }) => (note ? `${slug} (${note})` : slug)),
-        alreadyDoneInThisSlice: own.map(({ slug }) => slug),
-        rejectedInThisSlice: rejected.filter((item) => item.slice === row.id).map(({ slug }) => slug),
-        acceptedElsewhere: tools.filter((tool) => tool.slice !== row.id).map(({ slug }) => slug).join(" "),
-        allowed: {
-          categories: [...slugSet("categories")].join(" "),
-          industries: [...slugSet("industries")].join(" "),
-          regions: taxonomy.regions.map(({ slug, name }) => `${slug} = ${name}`),
-          businessFunctions: [...slugSet("businessFunctions")].join(" "),
-          allUseCases: [...useCases.keys()].join(" ")
-        }
-      },
-      null,
-      1
-    )
-  );
-} else if (command === "check") {
-  check(argument);
-  if (errors.length) console.error(errors.join("\n"));
-  console.log(`${tools.length} tools, ${rejected.length} rejected, ${finished.length} slices checked: ${errors.length} problems.`);
-  process.exitCode = errors.length ? 1 : 0;
-} else if (command === "recheck") {
-  await recheckCommand();
-} else if (command === "report") {
-  reportCommand();
-} else if (command === "stale") {
-  staleCommand();
-} else if (command === "ignore") {
-  ignoreCommand();
-} else if (command === "propose") {
-  proposeCommand();
-} else if (command === "diff") {
-  diffCommand();
-} else if (command === "published") {
-  publishedCommand();
-} else if (command === "help" || command === "--help" || command === "-h") {
-  console.log(HELP);
-} else {
-  console.error(`Unknown command: ${command}\n\n${HELP}`);
-  process.exitCode = 2;
+
+  if (command === "status") {
+    for (const row of rows) {
+      const state = row.done ? "done   " : row.accepted ? "partial" : "todo   ";
+      console.log(`${state} ${row.id.padEnd(30)} ${String(row.accepted).padStart(3)}/${row.target}  to re-vet: ${row.toVet.length}`);
+    }
+    console.log(`\n${tools.length} accepted, ${rejected.length} rejected, ${finishedIds.size}/${rows.length} slices done.`);
+    console.log(recheckSummary());
+  } else if (command === "next") {
+    const count = argument === undefined ? 8 : positiveInteger(argument, "next <n>", 1000);
+    console.log(rows.filter((row) => !row.done).slice(0, count).map((row) => row.id).join("\n"));
+  } else if (command === "brief") {
+    const row = rows.find(({ id }) => id === argument);
+    if (!row) throw new UsageError(`Unknown slice: ${argument}`);
+    const own = tools.filter((tool) => tool.slice === row.id);
+    console.log(
+      JSON.stringify(
+        {
+          slice: row.id,
+          name: row.name,
+          target: row.target,
+          useCases: row.useCases.map((slug) => useCases.get(slug)),
+          existingToolsToVet: row.toVet.map(({ slug, note }) => (note ? `${slug} (${note})` : slug)),
+          alreadyDoneInThisSlice: own.map(({ slug }) => slug),
+          rejectedInThisSlice: rejected.filter((item) => item.slice === row.id).map(({ slug }) => slug),
+          acceptedElsewhere: tools.filter((tool) => tool.slice !== row.id).map(({ slug }) => slug).join(" "),
+          allowed: {
+            categories: [...slugSet("categories")].join(" "),
+            industries: [...slugSet("industries")].join(" "),
+            regions: taxonomy.regions.map(({ slug, name }) => `${slug} = ${name}`),
+            businessFunctions: [...slugSet("businessFunctions")].join(" "),
+            allUseCases: [...useCases.keys()].join(" ")
+          }
+        },
+        null,
+        1
+      )
+    );
+  } else if (command === "check") {
+    check(argument);
+    if (errors.length) console.error(errors.join("\n"));
+    console.log(`${tools.length} tools, ${rejected.length} rejected, ${finished.length} slices checked: ${errors.length} problems.`);
+    process.exitCode = errors.length ? 1 : 0;
+  } else if (command === "recheck") {
+    await recheckCommand();
+  } else if (command === "report") {
+    reportCommand();
+  } else if (command === "stale") {
+    staleCommand();
+  } else if (command === "ignore") {
+    ignoreCommand();
+  } else if (command === "propose") {
+    proposeCommand();
+  } else if (command === "diff") {
+    diffCommand();
+  } else if (command === "published") {
+    publishedCommand();
+  } else if (command === "help" || command === "--help" || command === "-h") {
+    console.log(HELP);
+  } else {
+    console.error(`Unknown command: ${command}\n\n${HELP}`);
+    process.exitCode = 2;
+  }
+}
+
+try {
+  await main();
+} catch (error) {
+  const usage = error instanceof UsageError || String(error?.code ?? "").startsWith("ERR_PARSE_ARGS");
+  console.error(`${error.message}${usage ? '\nRun "node scripts/catalogue.mjs help" for every option.' : ""}`);
+  process.exitCode = usage ? 2 : 1;
 }

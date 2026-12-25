@@ -7,12 +7,13 @@
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
-import { extractAmounts, htmlToText, looksLikePricingUrl, pageTitle, registrableDomain, shutdownNotice } from "./web.mjs";
+import { extractAmounts, htmlToText, looksLikePricingUrl, pageTitle, shutdownNotice, siteIdentity } from "./web.mjs";
 
 export const SEVERITIES = ["error", "warning", "info"];
 export const FINDINGS = {
   "website-unreachable": "The tool's own website does not answer: renamed, sold or closed?",
   "website-moved": "The website now redirects to another domain: renamed or acquired?",
+  "website-error": "The website has failed on several runs in a row (server errors, certificate, timeouts)",
   "shutdown-notice": "The website announces that the product is closing",
   "source-unreachable": "A source page no longer exists",
   "price-not-found": "The price page shows prices, but none of those in the pricing note",
@@ -20,6 +21,8 @@ export const FINDINGS = {
   unreadable: "The site refused automated readers or asked them to stay out"
 };
 export const DEFAULT_OVERDUE_DAYS = 180;
+// Runs in a row a website must fail before it is flagged: one bad night is normal.
+const ERROR_RUNS = 3;
 
 const DAY = 86_400_000;
 export const daysBetween = (from, to) => Math.round((Date.parse(to) - Date.parse(from)) / DAY);
@@ -116,7 +119,19 @@ export function inspectTool(tool, results, previous = {}, { today }) {
 
   // The website itself.
   const site = results.get(tool.websiteUrl) ?? { outcome: "error" };
-  const deadStreak = site.outcome === "dead" ? (previous.deadStreak ?? 0) + 1 : 0;
+  // A run that could not tell (an error, a refusal) neither extends nor breaks a streak of
+  // "not found"; only a page that answers does.
+  const deadStreak =
+    site.outcome === "dead" ? (previous.deadStreak ?? 0) + 1 : site.outcome === "ok" ? 0 : (previous.deadStreak ?? 0);
+  const errorStreak = site.outcome === "error" ? (previous.errorStreak ?? 0) + 1 : 0;
+  if (errorStreak >= ERROR_RUNS) {
+    findings.push({
+      key: "website-error",
+      severity: "warning",
+      url: tool.websiteUrl,
+      message: `${site.detail ?? "failed"}; seen on ${errorStreak} runs in a row`
+    });
+  }
   if (site.outcome === "dead") {
     findings.push({
       key: "website-unreachable",
@@ -125,8 +140,8 @@ export function inspectTool(tool, results, previous = {}, { today }) {
       message: `${site.detail ?? "not found"}; seen on ${deadStreak} run${deadStreak === 1 ? "" : "s"} in a row`
     });
   } else if (site.outcome === "ok") {
-    const from = registrableDomain(new URL(tool.websiteUrl).host);
-    const to = site.finalUrl ? registrableDomain(new URL(site.finalUrl).host) : from;
+    const from = siteIdentity(new URL(tool.websiteUrl).hostname);
+    const to = site.finalUrl ? siteIdentity(new URL(site.finalUrl).hostname) : from;
     if (from !== to) {
       const title = site.text ? pageTitle(site.text) : null;
       findings.push({
@@ -136,7 +151,7 @@ export function inspectTool(tool, results, previous = {}, { today }) {
         message: `now leads to ${site.finalUrl}${title ? ` ("${title}")` : ""}`
       });
     }
-    const notice = site.text ? shutdownNotice(htmlText(site)) : null;
+    const notice = site.text ? shutdownNotice(htmlText(site), tool.name) : null;
     if (notice) findings.push({ key: "shutdown-notice", severity: "warning", url: tool.websiteUrl, message: `"${notice}"` });
   } else if (site.outcome === "blocked" || site.outcome === "robots") {
     findings.push({ key: "unreadable", severity: "info", url: tool.websiteUrl, message: site.detail ?? site.outcome });
@@ -164,7 +179,10 @@ export function inspectTool(tool, results, previous = {}, { today }) {
   }
 
   findings.sort((a, b) => rank(a.severity) - rank(b.severity) || a.key.localeCompare(b.key));
-  return { entry: { lastRun: today, ...(deadStreak ? { deadStreak } : {}), urls, findings }, findings };
+  return {
+    entry: { lastRun: today, ...(deadStreak ? { deadStreak } : {}), ...(errorStreak ? { errorStreak } : {}), urls, findings },
+    findings
+  };
 }
 
 // The fetcher hands back raw HTML; text is worked out once per page and kept on it.
@@ -345,5 +363,19 @@ export function writeJson(file, value) {
 }
 
 export function readJson(file, fallback) {
-  return existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : fallback;
+  if (!existsSync(file)) return fallback;
+  const relative = path.relative(process.cwd(), file) || file;
+  let value;
+  try {
+    value = JSON.parse(readFileSync(file, "utf8"));
+  } catch (error) {
+    throw new Error(`${relative} is not valid JSON (${error.message}). Fix it or restore it from git.`);
+  }
+  // The file must hold the same kind of value as the fallback: a list or an object.
+  if (fallback !== null && fallback !== undefined) {
+    const expected = Array.isArray(fallback) ? "list" : "object";
+    const actual = Array.isArray(value) ? "list" : value === null ? "null" : typeof value;
+    if (expected !== actual) throw new Error(`${relative} should hold a JSON ${expected}, not ${actual}.`);
+  }
+  return value;
 }

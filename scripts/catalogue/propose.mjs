@@ -2,7 +2,7 @@
 // and what does a finished record need? Works offline on the catalogue files; reading the
 // vendor's pages is the researcher's job, as catalogue/STANDARD.md describes.
 
-import { registrableDomain } from "./web.mjs";
+import { registrableDomain, SHARED_PLATFORMS as SHARED } from "./web.mjs";
 
 export const slugify = (value) =>
   String(value)
@@ -14,21 +14,32 @@ export const slugify = (value) =>
 
 const hostOf = (url) => {
   try {
-    return new URL(url).host.toLowerCase().replace(/^www\./, "");
+    return new URL(url).hostname.toLowerCase().replace(/^www\./, "");
   } catch {
     return null;
   }
 };
-// Platforms that host many unrelated products, where sharing a domain proves nothing.
-const SHARED = new Set(["google.com", "microsoft.com", "apple.com", "amazon.com", "github.com", "github.io", "notion.site", "vercel.app", "webflow.io", "framer.website", "adobe.com", "autodesk.com", "salesforce.com", "ibm.com", "oracle.com", "sap.com"]);
+
+// On a shared platform the product is the subdomain (acme.github.io) or the first part of
+// the path (github.com/acme/tool), not the platform.
+function guessName(url, host, domain) {
+  let word = domain.split(".")[0];
+  if (SHARED.has(domain)) {
+    const sub = host.slice(0, -domain.length - 1).split(".").pop();
+    const segments = new URL(url).pathname.split("/").filter(Boolean);
+    word = sub || segments.at(-1) || word;
+  }
+  return word.replace(/^./, (letter) => letter.toUpperCase());
+}
 
 /** Duplicate check and a record skeleton for a tool someone suggests. */
 export function propose({ url, name, tools, rejected, today }) {
   const host = hostOf(url);
   if (!host || !/^https:$/.test(new URL(url).protocol)) throw new Error("Give the tool's https:// address.");
   const domain = registrableDomain(host);
-  const displayName = name?.trim() || domain.split(".")[0].replace(/^./, (letter) => letter.toUpperCase());
+  const displayName = name?.trim() || guessName(url, host, domain);
   const slug = slugify(displayName);
+  if (!slug) throw new Error(`"${displayName}" gives no slug: pass --name with Latin letters or digits.`);
 
   const matches = [];
   for (const [kind, records] of [["listed", tools], ["rejected", rejected]]) {

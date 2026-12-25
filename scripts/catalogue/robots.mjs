@@ -8,7 +8,7 @@ export function parseRobots(text) {
   const groups = [];
   let current = null;
   let lastWasAgent = false;
-  for (const rawLine of String(text).split(/\r?\n/)) {
+  for (const rawLine of String(text).replace(/^\uFEFF/, "").split(/\r?\n/)) {
     const line = rawLine.replace(/#.*/, "").trim();
     const colon = line.indexOf(":");
     if (colon < 1) continue;
@@ -32,20 +32,44 @@ export function parseRobots(text) {
   return groups;
 }
 
-function ruleMatches(rule, path) {
-  const anchored = rule.endsWith("$");
-  const body = anchored ? rule.slice(0, -1) : rule;
-  const pattern = body
-    .split("*")
-    .map((part) => part.replace(/[.+?^${}()|[\]\\]/g, "\\$&"))
-    .join(".*");
-  return new RegExp(`^${pattern}${anchored ? "$" : ""}`).test(path);
+// Percent-encoding is compared decoded, so "/preços" and "/pre%C3%A7os" are one path.
+// decodeURI leaves reserved characters such as %2F encoded, which keeps them distinct.
+function normalise(path) {
+  try {
+    return decodeURI(path);
+  } catch {
+    return path;
+  }
 }
+
+// "*" matches any run of characters and a final "$" anchors the end. Matched by scanning
+// with indexOf, in linear time: a regular expression built from a vendor's rule could
+// backtrack for minutes on a pattern like "/*a*a*a*a*b".
+export function ruleMatches(rule, path) {
+  const anchored = rule.endsWith("$");
+  const parts = normalise(anchored ? rule.slice(0, -1) : rule).split("*");
+  const target = normalise(path);
+  if (!target.startsWith(parts[0])) return false;
+  let position = parts[0].length;
+  if (parts.length === 1) return !anchored || position === target.length;
+  for (const part of parts.slice(1, -1)) {
+    const found = target.indexOf(part, position);
+    if (found === -1) return false;
+    position = found + part.length;
+  }
+  const last = parts.at(-1);
+  if (anchored) return target.length - last.length >= position && target.endsWith(last);
+  return target.indexOf(last, position) !== -1;
+}
+
+// A group is ours when its user-agent value is our product token, compared without case
+// and without a version ("SeekSmartCatalogueCheck/1.0" counts; "check" or "S" does not).
+const agentName = (value) => value.split("/")[0].trim().toLowerCase();
 
 /** Whether `token` may fetch `pathWithQuery` under the parsed rules. */
 export function isAllowed(groups, token, pathWithQuery) {
   const name = token.toLowerCase();
-  const own = groups.filter((group) => group.agents.some((agent) => agent !== "*" && name.includes(agent)));
+  const own = groups.filter((group) => group.agents.some((agent) => agentName(agent) === name));
   const chosen = own.length ? own : groups.filter((group) => group.agents.includes("*"));
   const rules = chosen.flatMap((group) => group.rules);
   let best = null;

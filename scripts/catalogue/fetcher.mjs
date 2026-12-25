@@ -69,7 +69,8 @@ export function createFetcher({
         }
       });
       const contentType = response.headers.get("content-type") ?? "";
-      const readable = asText && /text\/|html|xml|json/i.test(contentType);
+      // No content type at all is common on small sites; read those too.
+      const readable = asText && (!contentType || /text\/|html|xml|json/i.test(contentType));
       const text = readable ? await readLimited(response, maxBytes) : "";
       if (!readable) await response.body?.cancel?.().catch(() => undefined);
       return { status: response.status, finalUrl: response.url || url, contentType, headers: response.headers, text };
@@ -89,8 +90,11 @@ export function createFetcher({
             if (result.status >= 500) return { disallowAll: true };
             if (result.status >= 400) return { groups: [] };
             return { groups: parseRobots(result.text) };
-          } catch {
-            return { groups: [] };
+          } catch (error) {
+            // A domain that no longer resolves is dead, not shy: say so for every page.
+            if (errorCode(error) === "ENOTFOUND") return { dead: true };
+            // Unreachable for another reason: RFC 9309 says assume complete disallow.
+            return { disallowAll: true, unreachable: true };
           }
         })()
       );
@@ -106,8 +110,13 @@ export function createFetcher({
     } catch {
       return { url, outcome: "error", detail: "not a valid address" };
     }
-    return onHost(parsed.host, async () => {
+    // www.acme.com and acme.com are one server: one queue, one pause between requests.
+    return onHost(parsed.host.replace(/^www\./, ""), async () => {
       const robots = await robotsFor(parsed.origin);
+      if (robots.dead) return { url, outcome: "dead", detail: "the domain no longer resolves" };
+      if (robots.unreachable) {
+        return { url, outcome: "error", detail: "robots.txt could not be read, so the site is left alone" };
+      }
       if (robots.disallowAll || !isAllowed(robots.groups, BOT_TOKEN, parsed.pathname + parsed.search)) {
         return { url, outcome: "robots", detail: "robots.txt asks automated readers to stay out" };
       }
@@ -116,7 +125,7 @@ export function createFetcher({
           const result = await request(url);
           return { url, ...classify(result) };
         } catch (error) {
-          const code = error?.cause?.code ?? error?.code ?? error?.name;
+          const code = errorCode(error);
           if (code === "ENOTFOUND") return { url, outcome: "dead", detail: "the domain no longer resolves" };
           // One more try for a timeout or a dropped connection; refusals are never retried.
           if (attempt < 2 && ["AbortError", "ECONNRESET", "UND_ERR_SOCKET", "EAI_AGAIN"].includes(code)) {
@@ -130,6 +139,13 @@ export function createFetcher({
   }
 
   return { get };
+}
+
+// A timeout surfaces as a DOMException whose numeric `code` (20) would hide its name.
+function errorCode(error) {
+  if (error?.cause?.code) return error.cause.code;
+  if (error?.name === "AbortError" || error?.name === "TimeoutError") return "AbortError";
+  return error?.code ?? error?.name;
 }
 
 function classify({ status, finalUrl, contentType, headers, text }) {
