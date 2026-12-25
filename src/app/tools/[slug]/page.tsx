@@ -31,6 +31,7 @@ import { Reveal } from "@/components/motion/reveal";
 import { SplitReveal } from "@/components/motion/split-reveal";
 import { Stagger, StaggerItem } from "@/components/motion/stagger";
 import { ScoreDial } from "@/components/ui/score-dial";
+import { fitDescription, fitTitle } from "@/lib/meta-text";
 import {
   JsonLd,
   breadcrumbJsonLd,
@@ -81,9 +82,16 @@ export async function generateMetadata({
     return leaveMissingTool(slug);
   }
 
+  const title = fitTitle(
+    tool.metaTitle ?? `${tool.name} review, pricing, and alternatives`,
+    `${tool.name}: pricing and alternatives`,
+    tool.name
+  );
+  const description = fitDescription(tool.metaDescription ?? tool.shortDescription);
+
   return {
-    title: tool.metaTitle ?? `${tool.name} Review, Use Cases, and Alternatives`,
-    description: tool.metaDescription ?? tool.shortDescription,
+    title,
+    description,
     // Only editorially featured tools carry enough original content to be
     // worth indexing; the rest stay crawlable but out of the index until
     // their write-ups are enriched (see docs/REVAMP_PLAN.md, Phase 2).
@@ -92,8 +100,8 @@ export async function generateMetadata({
       canonical: `/tools/${tool.slug}`
     },
     openGraph: {
-      title: tool.metaTitle ?? `${tool.name} Review, Use Cases, and Alternatives`,
-      description: tool.metaDescription ?? tool.shortDescription,
+      title,
+      description,
       url: `/tools/${tool.slug}`,
       type: "website"
     }

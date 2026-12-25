@@ -19,6 +19,7 @@ import { AnimatedNumber } from "@/components/motion/animated-number";
 import { Reveal } from "@/components/motion/reveal";
 import { SplitReveal } from "@/components/motion/split-reveal";
 import { Stagger, StaggerItem } from "@/components/motion/stagger";
+import { fitDescription, fitTitle } from "@/lib/meta-text";
 import { JsonLd, breadcrumbJsonLd } from "@/lib/structured-data";
 
 export const revalidate = 86400;
@@ -55,10 +56,12 @@ export async function generateMetadata({ params }: IndustryPageProps): Promise<M
   }
 
   const guide = getIndustryGuide(industry.slug);
-  const title = guide?.headline ?? `${industry.name} AI Roadmap`;
-  const description = guide
-    ? `${guide.answerFirst.split(". ").slice(0, 2).join(". ")}.`
-    : industry.description ?? `AI roadmap for ${industry.name}.`;
+  const title = fitTitle(guide?.headline, `AI for ${industry.name.toLowerCase()}`, `${industry.name} AI Roadmap`);
+  const description = fitDescription(
+    guide
+      ? `${guide.answerFirst.split(". ").slice(0, 2).join(". ")}.`
+      : industry.description ?? `AI roadmap for ${industry.name}.`
+  );
 
   return {
     title,

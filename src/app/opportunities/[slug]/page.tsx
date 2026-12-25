@@ -10,6 +10,7 @@ import { SplitReveal } from "@/components/motion/split-reveal";
 import { Stagger, StaggerItem } from "@/components/motion/stagger";
 import { ScoreDial } from "@/components/ui/score-dial";
 import { JsonLd, breadcrumbJsonLd } from "@/lib/structured-data";
+import { fitDescription } from "@/lib/meta-text";
 
 export const revalidate = 86400;
 
@@ -44,15 +45,17 @@ export async function generateMetadata({ params }: OpportunityPageProps): Promis
     };
   }
 
+  const description = fitDescription(opportunity.description ?? `AI opportunity plan for ${opportunity.name}.`);
+
   return {
     title: opportunity.name,
-    description: opportunity.description ?? `AI opportunity plan for ${opportunity.name}.`,
+    description,
     alternates: {
       canonical: `/opportunities/${opportunity.slug}`
     },
     openGraph: {
       title: opportunity.name,
-      description: opportunity.description ?? `AI opportunity plan for ${opportunity.name}.`,
+      description,
       url: `/opportunities/${opportunity.slug}`,
       type: "website"
     }
