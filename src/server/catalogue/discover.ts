@@ -1,6 +1,6 @@
 import { UNKNOWN_REGION_POINTS, isOfferedIn, mayNotBeOffered } from "@/shared/catalogue";
 import type { Catalogue, CatalogueTool, CatalogueUseCase } from "./catalogue";
-import { searchIndex } from "./search";
+import { searchIndex, tokenize } from "./search";
 
 // Turns a problem in someone's own words into jobs AI can do, each with
 // specialised tools. Deterministic and free to run: the caller may be a model,
@@ -45,8 +45,11 @@ export function discover(catalogue: Catalogue, input: DiscoverInput): Discovered
   const madeForIndustry = (tool: CatalogueTool) =>
     Boolean(input.industry) && tool.industries.some(({ slug }) => slug === input.industry);
 
-  const useCaseHits = input.problem ? searchIndex(catalogue.useCaseIndex, input.problem) : [];
-  const toolHits = (input.problem ? searchIndex(catalogue.toolIndex, input.problem) : []).filter(
+  // A problem made only of stop words ("how can we") says nothing: treat it as no
+  // problem, so an industry still gets its own ranking.
+  const problem = input.problem && tokenize(input.problem).length > 0 ? input.problem : undefined;
+  const useCaseHits = problem ? searchIndex(catalogue.useCaseIndex, problem) : [];
+  const toolHits = (problem ? searchIndex(catalogue.toolIndex, problem) : []).filter(
     ({ item }) => eligible(item)
   );
   const bestUseCase = useCaseHits[0]?.score ?? 1;
@@ -68,7 +71,8 @@ export function discover(catalogue: Catalogue, input: DiscoverInput): Discovered
   const votes = new Map<string, number>();
   for (const { item, matchedTerms, score } of toolHits) {
     for (const { fitScore, useCase } of item.useCaseFits) {
-      const vote = (score / bestTool) * ((fitScore ?? 50) / 100);
+      if (fitScore === null) continue; // unassessed: no score to vote with
+      const vote = (score / bestTool) * (fitScore / 100);
       if (vote > (votes.get(useCase.slug) ?? 0)) {
         votes.set(useCase.slug, vote);
         addTerms(useCase.slug, matchedTerms);
@@ -81,7 +85,7 @@ export function discover(catalogue: Catalogue, input: DiscoverInput): Discovered
 
   if (input.industry) {
     const weights = industryWeights(catalogue, input.industry);
-    if (input.problem) {
+    if (problem) {
       for (const [slug, score] of scores) {
         scores.set(slug, weights.has(slug) ? score * INDUSTRY_BOOST : score);
       }
@@ -93,7 +97,7 @@ export function discover(catalogue: Catalogue, input: DiscoverInput): Discovered
   const ranked = [...scores]
     .map(([slug, score]) => ({ score, useCase: catalogue.useCasesBySlug.get(slug) }))
     .sort((a, b) => b.score - a.score);
-  const floor = input.problem ? (ranked[0]?.score ?? 0) * RELEVANCE_FLOOR : 0;
+  const floor = problem ? (ranked[0]?.score ?? 0) * RELEVANCE_FLOOR : 0;
 
   const results: DiscoveredUseCase[] = [];
   for (const { score, useCase } of ranked) {
@@ -139,9 +143,10 @@ function industryWeights(catalogue: Catalogue, industry: string) {
   for (const tool of catalogue.tools) {
     if (tool.industries.some(({ slug }) => slug === industry)) {
       // A tool made for one industry says more about it than one listed for five.
-      tool.useCaseFits.forEach(({ fitScore, useCase }) =>
-        add(useCase.slug, (fitScore ?? 50) / 100 / tool.industries.length)
-      );
+      // Unassessed fits carry no score, so they add no weight (no default score).
+      tool.useCaseFits.forEach(({ fitScore, useCase }) => {
+        if (fitScore !== null) add(useCase.slug, fitScore / 100 / tool.industries.length);
+      });
     }
   }
   return weights;

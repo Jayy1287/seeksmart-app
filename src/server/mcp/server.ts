@@ -129,7 +129,7 @@ const querySchema = z
 const slugSchema = z.string().trim().toLowerCase().min(1).max(120);
 const industrySchema = slugSchema
   .optional()
-  .describe("Industry slug, e.g. 'agriculture-and-food', 'local-services'. A wrong one returns the full list");
+  .describe("Industry slug, e.g. 'agriculture-and-food', 'local-services'. An unknown one is refused with the list of valid slugs");
 const regionSchema = z
   .enum(keysOf(REGIONS))
   .optional()
