@@ -331,7 +331,7 @@ function scoreOpportunity({
   }
 
   if (input.urgency === "urgent") {
-    impactScore += opportunity.timeToValue?.includes("1") ? 8 : 3;
+    impactScore += paybackWeeks !== null && paybackWeeks <= 4 ? 8 : 3;
   } else if (input.urgency === "soon") {
     impactScore += 4;
   }
@@ -489,17 +489,36 @@ type RankedOpportunity = AuditOpportunityRecommendation & {
   industryPriority: number;
 };
 
-/** Parse "2-4 weeks" style strings to the upper bound in weeks. */
-function parsePaybackWeeks(value: string | null) {
+const WEEKS_PER_UNIT: Record<string, number> = {
+  day: 1 / 7,
+  week: 1,
+  month: 4.35,
+  year: 52
+};
+
+/**
+ * Read a payback text such as "2-4 weeks", "1-3 months", "1 day to 4 weeks" or
+ * "Same day" as its upper bound in weeks. Each number is read with its own unit,
+ * so "1-3 months" is 13 weeks, not 3. Returns null when the text gives no time.
+ */
+export function parsePaybackWeeks(value: string | null) {
   if (!value) {
     return null;
   }
-  const numbers = value.match(/\d+/g)?.map(Number) ?? [];
-  if (numbers.length === 0) {
-    return null;
+  const text = value.toLowerCase();
+  const spans = [
+    ...text.matchAll(
+      /(\d+(?:\.\d+)?)\s*(?:(?:-|–|to)\s*(\d+(?:\.\d+)?)\s*)?(day|week|month|year)s?\b/g
+    )
+  ];
+  const last = spans.at(-1);
+  if (last) {
+    return Number(last[2] ?? last[1]) * WEEKS_PER_UNIT[last[3]];
   }
-  const weeks = Math.max(...numbers);
-  return value.toLowerCase().includes("day") ? weeks / 7 : weeks;
+  if (/\bsame day\b/.test(text)) return 0;
+  if (/\b(?:under|within|less than) a week\b/.test(text)) return 1;
+  if (/\bseason\b/.test(text)) return 13;
+  return null;
 }
 
 /**

@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { scoreAudit, type AuditDataset, type AuditDatasetToolFit } from "./scoring";
+import { parsePaybackWeeks, scoreAudit, type AuditDataset, type AuditDatasetToolFit } from "./scoring";
 import type { AuditInput } from "@/shared/recommendations/audit";
 import { byFitScore, withoutGeneratedFit } from "@/shared/recommendations/fits";
 
@@ -274,5 +274,24 @@ assert.deepEqual(
   scoreAudit({ ...supportInput, problem: "zzz" }, dataset).topOpportunities,
   supportResult.topOpportunities
 );
+
+// Payback texts are read with their own units, as the upper bound in weeks.
+for (const [text, weeks] of [
+  ["2-4 weeks", 4],
+  ["1-3 months", 13.05],
+  ["1-3 days", 3 / 7],
+  ["1 day to 4 weeks", 4],
+  ["Same day to 1 week", 1],
+  ["Same day", 0],
+  ["Under a week", 1],
+  ["One growing season", 13],
+  ["Varies", null],
+  [null, null]
+] as const) {
+  const parsed = parsePaybackWeeks(text);
+  assert.equal(parsed === null ? null : Math.round(parsed * 100) / 100, weeks === null ? null : Math.round(weeks * 100) / 100, String(text));
+}
+// Months are slower than weeks, not faster.
+assert.ok((parsePaybackWeeks("1-3 months") ?? 0) > (parsePaybackWeeks("4-8 weeks") ?? 0));
 
 console.log("Recommendation scoring tests passed.");
